@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gallery · Ayaan Patel Wildlife Photography</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="index.html" class="nav-brand">Ayaan Patel</a>
+    <button class="nav-toggle" aria-label="Toggle menu">Menu</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="stories.html">Stories</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="section" style="padding-top: 8rem;">
+    <div class="section-head reveal">
+      <div class="label">— The Archive</div>
+      <h2 class="title">Indian subcontinent.<br/><em>Frame by frame.</em></h2>
+    </div>
+
+    <!-- FILTERS -->
+    <div class="filters reveal">
+      <div class="filter-group">
+        <span class="filter-label">Park</span>
+        <div id="park-filters" style="display:flex; gap:0.6rem; flex-wrap:wrap;"></div>
+      </div>
+      <div class="filter-group">
+        <span class="filter-label">Species</span>
+        <div id="species-filters" style="display:flex; gap:0.6rem; flex-wrap:wrap;"></div>
+      </div>
+    </div>
+
+    <!-- GRID -->
+    <div class="gallery-grid reveal" id="gallery-grid"></div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">Ayaan Patel · Wildlife Photography</div>
+      <div class="footer-meta">© 2026 · Ahmedabad, India</div>
+    </div>
+  </footer>
+
+  <script src="js/photos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
