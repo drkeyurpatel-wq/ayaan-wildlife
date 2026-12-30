@@ -1,0 +1,464 @@
+{
+  "slug": "rajaji",
+  "name": "Rajaji National Park & Tiger Reserve",
+  "type": "national_park",
+  "designations": [
+    "National Park",
+    "Tiger Reserve"
+  ],
+  "state": "Uttarakhand",
+  "districts": [
+    "Haridwar",
+    "Dehradun",
+    "Pauri Garhwal"
+  ],
+  "center": {
+    "lat": 30.058,
+    "lng": 78.173
+  },
+  "area_sq_km": 820,
+  "established": 1983,
+  "summary": "A sal-forest park in the Shivalik hills where the Ganga leaves the Himalaya, right beside Haridwar, Rishikesh and Dehradun. It is best known for wild Asian elephants and also holds tigers, leopards and more than 300 bird species. Formed in 1983 by joining the Rajaji, Motichur and Chilla sanctuaries, it became a tiger reserve in 2015.",
+  "forest_types": [
+    "moist_deciduous",
+    "terai_sal",
+    "grassland"
+  ],
+  "forest_notes": "Sal-dominated Shivalik foothill forest with riverine grassland along the Ganga and its seasonal streams (general description; not from a page read this session).",
+  "flagship_species": [
+    "Asian Elephant",
+    "Bengal Tiger"
+  ],
+  "mammals": [
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Black Bear",
+      "scientific": "Ursus thibetanus laniger",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 315,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Black Francolin",
+        "scientific": "Francolinus francolinus"
+      },
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Egyptian Vulture",
+        "scientific": "Neophron percnopterus"
+      },
+      {
+        "name": "Red-headed Vulture",
+        "scientific": "Sarcogyps calvus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau / Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Great Cormorant",
+        "scientific": "Phalacrocorax carbo",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and the Tibetan Plateau (also resident in parts of India)",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Red-crested Pochard",
+        "scientific": "Netta rufina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Mallard",
+        "scientific": "Anas platyrhynchos",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia / Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Himalayan Vulture (Himalayan Griffon)",
+        "scientific": "Gyps himalayensis",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "High Himalaya",
+        "flyway": "Altitudinal migrant within the Himalaya (not a long-distance flyway)"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rajaji_National_Park",
+      "https://rajajitigerreserve.uk.gov.in/About.aspx",
+      "https://rajajitigerreserve.uk.gov.in/chilla-zone.aspx"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "16 June – 14 November (closed for day visits). Chaurasi Kutia (Beatles Ashram), Rishikesh, stays open all year. One official zone page gives 15 October as Chilla's opening date.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://rajajitigerreserve.uk.gov.in/chilla-zone.aspx",
+      "https://rajajitigerreserve.uk.gov.in/jungle-safari-booking.aspx",
+      "https://rajajitigerreserve.uk.gov.in/chaurasi-kutiya-zone.aspx"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Chilla Gate",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Chilla"
+      ],
+      "nearest_railway": {
+        "name": "Haridwar Junction",
+        "code": "HW",
+        "distance_km": 8
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Dehradun (Jolly Grant)",
+        "iata": "DED",
+        "distance_km": 40
+      },
+      "highway": "Chilla power-channel road, off the Haridwar highway after the Ganga bridge from Chandi Ghat (official page calls it NH 58)",
+      "nearest_town": "Haridwar (about 8 km); Rishikesh about 18–20 km"
+    },
+    {
+      "name": "Motichur Gate",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Motichur"
+      ],
+      "nearest_railway": {
+        "name": "Haridwar Junction",
+        "code": "HW",
+        "distance_km": 9
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Dehradun (Jolly Grant)",
+        "iata": "DED",
+        "distance_km": 35
+      },
+      "highway": "Dehradun–Haridwar National Highway, near the Motichur overbridge",
+      "nearest_town": "Haridwar (about 9 km); Rishikesh about 20 km"
+    },
+    {
+      "name": "Ranipur Gate (Haridwar zone)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Haridwar (Ranipur)"
+      ],
+      "nearest_railway": {
+        "name": "Haridwar Junction",
+        "code": "HW",
+        "distance_km": null
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Dehradun (Jolly Grant)",
+        "iata": "DED",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Haridwar (near BHEL, Ranipur)"
+    },
+    {
+      "name": "Mohand Gate (Chillawali zone)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Chillawali"
+      ],
+      "nearest_railway": {
+        "name": "Dehradun",
+        "code": "DDN",
+        "distance_km": 25
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Dehradun (Jolly Grant)",
+        "iata": "DED",
+        "distance_km": 48
+      },
+      "highway": "Delhi–Dehradun National Highway near Ganeshpur (official page calls it NH 72A)",
+      "nearest_town": "Dehradun (about 25 km)"
+    },
+    {
+      "name": "Ramgarh Gate",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Ramgarh"
+      ],
+      "nearest_railway": {
+        "name": "Dehradun",
+        "code": "DDN",
+        "distance_km": null
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Dehradun (Jolly Grant)",
+        "iata": "DED",
+        "distance_km": null
+      },
+      "highway": "Dehradun–Mohand–Saharanpur–Delhi Highway",
+      "nearest_town": "Dehradun"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep"
+    ],
+    "slots": [
+      {
+        "name": "Morning entry",
+        "time": "06:00–10:00",
+        "months": "15 Nov–15 Jun",
+        "note": "Entry window on the official Chilla and Haridwar zone pages. Another official page lists roughly 05:30–08:00 depending on season. A safari lasts about 2.5–3 hours; reach the gate 20 minutes before last entry."
+      },
+      {
+        "name": "Evening entry",
+        "time": "14:00–18:00",
+        "months": "15 Nov–15 Jun",
+        "note": "Another official page lists roughly 13:30–16:30 depending on season."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Day-visit entry fee per person (Chilla, Motichur, Haridwar, Chillawali, Ramgarh)",
+        "indian_inr": 150,
+        "foreigner_inr": 600,
+        "note": "Indian rate also applies to SAARC visitors. Covers the person's entry only. One official page shows Ramgarh at ₹300 / ₹1,200.",
+        "as_of": "Official site fee table, undated — season not stated"
+      },
+      {
+        "item": "Vehicle entry fee per jeep",
+        "indian_inr": 250,
+        "foreigner_inr": null,
+        "note": "Foreigner rate is ₹250 on one official table and ₹500 on another, so left blank. Does not include hiring the jeep.",
+        "as_of": "Official site fee table, undated"
+      },
+      {
+        "item": "Online booking fee",
+        "indian_inr": 50,
+        "foreigner_inr": 100,
+        "note": "Per booking.",
+        "as_of": "Official site fee table, undated"
+      },
+      {
+        "item": "Chaurasi Kutia (Beatles Ashram) entry per person",
+        "indian_inr": 200,
+        "foreigner_inr": 1200,
+        "note": "Walk-in site at Rishikesh; no vehicle charge.",
+        "as_of": "Official site fee table, undated"
+      }
+    ],
+    "extra_costs": "Jeep (gypsy) hire is paid to the vehicle owner/driver and depends on the track length; a jeep carries 6–7 adults. No official amount; travel sites quote roughly ₹2,500–4,000 per vehicle. Guide and camera charges not confirmed.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://rajajitigerreserve.uk.gov.in/jungle-safari-booking.aspx",
+      "authority": "Rajaji Tiger Reserve, Uttarakhand Forest Department",
+      "note": "Safaris can be booked online on the official site or at the zone gate, where the safari vehicle is also arranged. Safari booking office: 5/1 Ansari Marg, Dehradun, phone +91 9411568917 (10 AM–5 PM), email support-rtr@uk.gov.in. Look-alike sites that are not government: rajajitigerreserve.co.in, rajajinationalparkofficial.com, rajajinationalpark.co.in."
+    },
+    "sources": [
+      "https://rajajitigerreserve.uk.gov.in/jungle-safari-booking.aspx",
+      "https://rajajitigerreserve.uk.gov.in/chilla-zone.aspx",
+      "https://rajajitigerreserve.uk.gov.in/motichur-zone.aspx",
+      "https://rajajitigerreserve.uk.gov.in/haridwar-zone.aspx",
+      "https://rajajitigerreserve.uk.gov.in/chillawali-zone.aspx",
+      "https://www.rajajitigerreserve.uk.gov.in/ramgarh-zone.aspx",
+      "https://rajajitigerreserve.uk.gov.in/chaurasi-kutiya-zone.aspx",
+      "https://rajajitigerreserve.uk.gov.in/contact-us.aspx"
+    ],
+    "last_verified": "2026-12-30"
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Wild Brook Retreat",
+        "address": "Near the Gohri range of Rajaji, via Kaudia village, close to Vindhyavasini Temple",
+        "phone": null,
+        "website": null,
+        "note": "Eco-retreat with cottages and tents; price band not confirmed. Phone numbers appeared only on a third-party page, so left out."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "GMVN Tourist Rest House, Chilla",
+        "address": "Beside the Chilla gate and Chilla dam, near Haridwar",
+        "phone": null,
+        "website": null,
+        "note": "State tourism (Garhwal Mandal Vikas Nigam) rest house. Listings give several different phone numbers, so none is given; GMVN head office is at 74/1 Rajpur Road, Dehradun 248001."
+      },
+      {
+        "name": "Motichur Forest Rest House",
+        "address": "Motichur zone, off the Dehradun–Haridwar highway",
+        "phone": null,
+        "website": "https://rajajitigerreserve.uk.gov.in/motichur-zone.aspx",
+        "note": "Forest department rest house with 2 suites; booked through the reserve (booking office 5/1 Ansari Marg, Dehradun)."
+      },
+      {
+        "name": "Ranipur Forest Rest House",
+        "address": "Near BHEL, Ranipur, Haridwar",
+        "phone": null,
+        "website": "https://rajajitigerreserve.uk.gov.in/haridwar-zone.aspx",
+        "note": "Forest department rest house in the Haridwar zone."
+      }
+    ],
+    "sources": [
+      "https://rajajitigerreserve.uk.gov.in/motichur-zone.aspx",
+      "https://rajajitigerreserve.uk.gov.in/haridwar-zone.aspx",
+      "https://www.euttaranchal.com/hotels/gmvn-chilla-trh.php"
+    ]
+  },
+  "rules": [
+    "Reach the gate at least 20 minutes before the last entry time",
+    "A safari vehicle carries 6–7 adults"
+  ],
+  "confidence_notes": "Research method: direct page fetching failed in this session (Firecrawl out of credits; the Uttarakhand government sites reset the connection), so every fact here was taken from web-search extracts of the pages listed in 'sources', not from reading the full pages. Treat prices, timings and phone numbers as needing one more check against the source page. Area: national park 820 sq km; the tiger reserve declared in 2015 is 1,075 sq km (the official site says 2017 in places). Bird count 315 is from Wikipedia; the official Chilla page says 150+ species are easily seen there. Season: official pages give 15 November mostly, 15 October on the Chilla page. Entry-time windows differ between official pages. Vehicle fee for foreigners and the Ramgarh entry fee conflict between official tables. Distances are from travel sites and vary: Haridwar station to Chilla 5–10 km (8 used), Jolly Grant airport 35–48 km depending on gate, Mohand from Dehradun 20–25 km; the official pages use old highway numbers (NH 58, NH 72A). Gate coordinates, Ranipur and Ramgarh distances, a booking window and any guide fee were not found. Jhilmil Jheel did not appear on the official site. Forest type, mammal sighting chances and migrant months/origins are general knowledge; only five migrants (four named by the official site plus Himalayan Vulture from Wikipedia) and eight residents could be tied to a source, so the bird lists are shorter than asked. Reptiles: none sourced. Stays: no premium property could be verified (Aalia Jungle Retreat not found); GMVN and Wild Brook phone numbers conflicted across third-party pages; a director's office number (0135-2621669) appeared only on a third-party page."
+}

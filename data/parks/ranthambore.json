@@ -1,0 +1,535 @@
+{
+  "slug": "ranthambore",
+  "name": "Ranthambore National Park & Tiger Reserve",
+  "type": "national_park",
+  "designations": [
+    "National Park",
+    "Tiger Reserve"
+  ],
+  "state": "Rajasthan",
+  "districts": [
+    "Sawai Madhopur",
+    "Karauli"
+  ],
+  "center": {
+    "lat": 26.0173,
+    "lng": 76.5026
+  },
+  "area_sq_km": 1334,
+  "established": 1980,
+  "summary": "One of India's best-known places to see wild tigers in daylight, set among dry Aravalli–Vindhyan hills, lakes and the ruins of Ranthambore Fort. It began as a game sanctuary in 1955, joined Project Tiger in the 1970s and became a national park in 1980. Safaris run in ten zones by 6-seat gypsy or 20-seat canter.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Northern tropical dry deciduous forest dominated by dhok (Anogeissus pendula) mixed with khair, raunj and goya, with lakes and open scrub.",
+  "flagship_species": [
+    "Bengal Tiger"
+  ],
+  "mammals": [
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Caracal",
+      "scientific": "Caracal caracal",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Chinkara (Indian Gazelle)",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile",
+    "Bengal Monitor",
+    "Indian Rock Python"
+  ],
+  "birds": {
+    "species_count": 342,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Painted Spurfowl",
+        "scientific": "Galloperdix lunulata"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "Rufous Treepie",
+        "scientific": "Dendrocitta vagabunda"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Brown Fish Owl",
+        "scientific": "Ketupa zeylonensis"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Sarus Crane",
+        "scientific": "Antigone antigone"
+      },
+      {
+        "name": "Plum-headed Parakeet",
+        "scientific": "Psittacula cyanocephala"
+      },
+      {
+        "name": "Indian Vulture",
+        "scientific": "Gyps indicus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Black Stork",
+        "scientific": "Ciconia nigra",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia / temperate Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Tibetan Plateau / Central Asia / Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greylag Goose",
+        "scientific": "Anser anser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia / Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau / Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia / Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia / Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia / Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Southern India / Sri Lanka (comes north to breed in the monsoon)",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://ebird.org/hotspot/L946220",
+      "https://datazone.birdlife.org/site/factsheet/ranthambore-national-park-and-tiger-reserve-iba-india/text"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "1 July – 30 September (monsoon). One travel source says some buffer zones may stay open depending on rain.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://en.wikivoyage.org/wiki/Ranthambhore_National_Park",
+      "https://www.tourism.rajasthan.gov.in/ranthambore.html",
+      "https://www.tajhotels.com/en-in/hotels/taj-sawai-ranthambore/places-to-visit/ranthambore-tiger-safari"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Main park entrance (core zones 1–5)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Zone 1",
+        "Zone 2",
+        "Zone 3",
+        "Zone 4",
+        "Zone 5"
+      ],
+      "nearest_railway": {
+        "name": "Sawai Madhopur Junction",
+        "code": "SWM",
+        "distance_km": 11
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Jaipur International",
+        "iata": "JAI",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Sawai Madhopur (11–13 km)"
+    },
+    {
+      "name": "Buffer-zone entry points (zones 6–10)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Zone 6",
+        "Zone 7",
+        "Zone 8",
+        "Zone 9",
+        "Zone 10"
+      ],
+      "nearest_railway": {
+        "name": "Sawai Madhopur Junction",
+        "code": "SWM",
+        "distance_km": null
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Jaipur International",
+        "iata": "JAI",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Sawai Madhopur"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "canter"
+    ],
+    "slots": [
+      {
+        "name": "Morning",
+        "time": "06:30–10:00",
+        "months": "1–31 Oct and 1 Feb–31 Mar",
+        "note": "As listed on the Taj Sawai hotel page; not confirmed on a forest department page."
+      },
+      {
+        "name": "Afternoon",
+        "time": "14:30–18:00",
+        "months": "1–31 Oct and 1 Feb–31 Mar",
+        "note": "Another travel site gives 07:00–10:30 for October mornings."
+      },
+      {
+        "name": "Morning",
+        "time": "07:00–10:30",
+        "months": "1 Nov–31 Jan",
+        "note": null
+      },
+      {
+        "name": "Afternoon",
+        "time": "14:00–17:30",
+        "months": "1 Nov–31 Jan",
+        "note": null
+      },
+      {
+        "name": "Morning",
+        "time": "06:00–09:30",
+        "months": "1 Apr–30 Jun",
+        "note": null
+      },
+      {
+        "name": "Afternoon",
+        "time": "15:00–18:30",
+        "months": "1 Apr–16 May",
+        "note": null
+      },
+      {
+        "name": "Afternoon",
+        "time": "15:30–19:00",
+        "months": "17 May–30 Jun",
+        "note": null
+      }
+    ],
+    "prices": [
+      {
+        "item": "Gypsy (6-seat jeep) safari, per person",
+        "indian_inr": 1611.8,
+        "foreigner_inr": 3024.8,
+        "note": "Total per-seat fare as reported by news outlets quoting the forest department (was ₹1,455.17 / ₹2,743.17). The reports do not break down what is included.",
+        "as_of": "From 1 April 2026 (2026-27)"
+      },
+      {
+        "item": "Canter (20-seat open bus) safari, per person",
+        "indian_inr": 986.63,
+        "foreigner_inr": 2399.63,
+        "note": "Total per-seat fare as reported (was ₹888 / ₹2,176.10).",
+        "as_of": "From 1 April 2026 (2026-27)"
+      },
+      {
+        "item": "Park entry fee component, per person (included in the fares above, not extra)",
+        "indian_inr": 215,
+        "foreigner_inr": 1575,
+        "note": "Includes eco-development charges; student rate ₹65. Reported by PTI/ThePrint.",
+        "as_of": "From 1 April 2026 (2026-27)"
+      }
+    ],
+    "extra_costs": "Not confirmed. Agents and hotels add their own service charge on top of the official fare.",
+    "advance_booking_window": "Reported as opening 90 days ahead (Wikivoyage and travel guides); other sites say up to 365 days. Not confirmed on an official page.",
+    "booking": {
+      "official_url": "https://forest.rajasthan.gov.in/content/raj/forest/en/citizen-services/safari-zoo-ticket-booking.html",
+      "authority": "Rajasthan Forest Department",
+      "note": "This is the Forest Department's own 'Online Safari/Zoo Ticket Booking' page, which links to the live booking system. The system itself has changed: the older FMDSS site (fmdss.forest.rajasthan.gov.in, login through Rajasthan SSO) and the newer state OBMS portal (obms-tourist.rajasthan.gov.in) are both government sites, and a Sept 2026 news report says police named booking.forestrajasthan.com as the authorised Ranthambore site — I could not confirm which one takes Ranthambore advance bookings today. Many look-alike agent sites exist (names such as ranthamborenationalpark.com/.org/.info). Photo ID is needed for every visitor and must be carried on safari; vehicle, guide and zone driver are allotted by the department; confirmed bookings are reported as non-refundable. Wildlife office phone shown on the FMDSS page: 07462-220105 (dated listing)."
+    },
+    "sources": [
+      "https://www.patrika.com/en/sawai-madhopur-news/ranthambore-tiger-safari-gets-costlier-with-10-fee-hike-20465999",
+      "https://www.etvbharat.com/en/state/rajasthan-forest-department-hikes-entry-fees-for-ranthambore-sariska-by-10-percent-enn26040104436",
+      "https://theprint.in/india/jungle-safari-in-rajasthan-to-become-costly-from-april-1/2893461",
+      "https://www.tajhotels.com/en-in/hotels/taj-sawai-ranthambore/places-to-visit/ranthambore-tiger-safari",
+      "https://forest.rajasthan.gov.in/content/raj/forest/en/citizen-services/safari-zoo-ticket-booking.html",
+      "https://fmdss.forest.rajasthan.gov.in/",
+      "https://obms-tourist.rajasthan.gov.in/",
+      "https://www.freepressjournal.in/india/ranthambore-tourism-season-rajasthan-police-launches-24x7-tourist-helpline-from-october-1",
+      "https://en.wikivoyage.org/wiki/Ranthambhore_National_Park"
+    ],
+    "last_verified": "2026-12-30"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The Oberoi Vanyavilas",
+        "address": "Ranthambhore Road, Sawai Madhopur 322001, Rajasthan",
+        "phone": "+91 7462 35 3999",
+        "website": "https://www.oberoihotels.com/hotels-in-ranthambhore-vanyavilas-resort",
+        "note": "Luxury tented resort; address and phone from the hotel's own travel-information page."
+      },
+      {
+        "name": "SUJÁN Sher Bagh",
+        "address": "Sherpur–Khiljipur, Sawai Madhopur 322001 (from a hotel listing; verify)",
+        "phone": null,
+        "website": null,
+        "note": "Luxury tented camp on the park edge. No phone found on a page I could trust."
+      },
+      {
+        "name": "Khem Villas",
+        "address": "VPO Sherpur–Khiljipur, Dist. Sawai Madhopur 322001",
+        "phone": null,
+        "website": null,
+        "note": "Eco-lodge on reclaimed land at the park edge. Third-party sites list different phone numbers, so none is given."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Ranthambhore Palace",
+        "address": "Main Ranthambore Road, Sawai Madhopur 322001",
+        "phone": "+91 94140 30263",
+        "website": "https://hotelranthambhorepalace.com/",
+        "note": "Small 9-room hotel; details from its own site. Rating not checked."
+      },
+      {
+        "name": "Hotel Trinetra Vinayak",
+        "address": "Ranthambore Road, Sawai Madhopur",
+        "phone": "+91 99505 96417",
+        "website": "https://www.trinetravinayak.com/",
+        "note": "Family-run; its site quotes AC rooms from ₹1,790/night. Rating not checked."
+      },
+      {
+        "name": "Hotel Green View",
+        "address": "Ranthambore Road, Sawai Madhopur 322001",
+        "phone": "+91 8209518917",
+        "website": "https://www.greenviewranthambore.com/",
+        "note": "Details from its own site. Rating not checked."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "RTDC Hotel Castle Jhoomar Baori",
+        "address": "Ranthambhore Road, Sawai Madhopur",
+        "phone": null,
+        "website": null,
+        "note": "State tourism (RTDC) hotel in a former hunting lodge. Phone found only in a third-party directory, so left out."
+      },
+      {
+        "name": "RTDC Hotel Vinayak",
+        "address": "Ranthambhore Road, Sawai Madhopur",
+        "phone": null,
+        "website": null,
+        "note": "State tourism (RTDC) hotel. Phone found only in a third-party directory, so left out."
+      }
+    ],
+    "sources": [
+      "https://www.oberoihotels.com/hotels-in-ranthambhore-vanyavilas-resort/travel-information/",
+      "https://hotelranthambhorepalace.com/",
+      "https://www.trinetravinayak.com/",
+      "https://www.greenviewranthambore.com/contact-us/",
+      "https://www.indiacustomercare.com/rajasthan-hotel-tourism"
+    ]
+  },
+  "rules": [
+    "Carry the original photo ID used for the booking for every visitor",
+    "Vehicle, guide and zone are allotted by the forest department",
+    "Reach the boarding/permit point well before entry time (the Taj page advises 45 minutes)",
+    "Confirmed bookings are reported as non-refundable"
+  ],
+  "confidence_notes": "Research method: direct page fetching failed in this session (Firecrawl out of credits; government sites refused or reset the connection), so every fact here was taken from web-search extracts of the pages listed in 'sources', not from reading the full pages. Treat prices, timings and phone numbers as needing one more check against the source page. Area: Wikipedia gives 1,334 sq km for the reserve including Kailadevi and Sawai Man Singh sanctuaries (core about 275 sq km); an NTCA report gives 1,473 sq km (1,113 core + 360 buffer); the national park proper is about 274.5 sq km. Tiger reserve year is 1973 in most sources, 1974 on Wikipedia. Weekly closure: one travel site says the park is closed every Wednesday; not confirmed, so left null. Safari timings come from a hotel page, not the department. Gate names, gate coordinates, the Jaipur airport distance and the highway were not found on any page — left null (centre point is approximate). Advance-booking window conflicts (90 vs 365 days). Official booking system is uncertain between FMDSS, OBMS and booking.forestrajasthan.com — see booking.note. Mammal list and sighting chances, and all migrant birds except Black Stork (BirdLife: 30–40 winter here) and Sarus Crane (BirdLife: resident), are from general knowledge of the region rather than a page read this session; check against the eBird hotspot list. Bird count: eBird hotspot 342, BirdLife 272 (older). Budget hotels were not checked for ratings; no homestay with a verifiable address was found."
+}

@@ -1,0 +1,578 @@
+{
+  "slug": "corbett",
+  "name": "Jim Corbett National Park & Tiger Reserve",
+  "type": "national_park",
+  "designations": [
+    "National Park",
+    "Tiger Reserve"
+  ],
+  "state": "Uttarakhand",
+  "districts": [
+    "Nainital",
+    "Pauri Garhwal"
+  ],
+  "center": {
+    "lat": 29.5486,
+    "lng": 78.9353
+  },
+  "area_sq_km": 520.8,
+  "established": 1936,
+  "summary": "India's first national park, created in 1936 as Hailey National Park in the Himalayan foothills along the Ramganga river. Dense sal forest, riverside grasslands (chaurs) and a large reservoir hold tigers, wild elephants and around 580 bird species. Visitors enter through separate zones from Ramnagar, and Dhikala's forest rest houses allow overnight stays inside the park.",
+  "forest_types": [
+    "moist_deciduous",
+    "terai_sal",
+    "grassland"
+  ],
+  "forest_notes": "About 73% dense moist deciduous forest dominated by sal (Shorea robusta), with riverine grassland (chaur) along the Ramganga.",
+  "flagship_species": [
+    "Bengal Tiger",
+    "Asian Elephant"
+  ],
+  "mammals": [
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Hog Deer",
+      "scientific": "Axis porcinus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Yellow-throated Marten",
+      "scientific": "Martes flavigula",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    }
+  ],
+  "reptiles_and_others": [
+    "Gharial",
+    "Mugger Crocodile",
+    "King Cobra",
+    "Indian Rock Python",
+    "Golden Mahseer (fish)"
+  ],
+  "birds": {
+    "species_count": 580,
+    "resident": [
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Lesser Fish Eagle",
+        "scientific": "Icthyophaga humilis"
+      },
+      {
+        "name": "Crested Kingfisher",
+        "scientific": "Megaceryle lugubris"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Great Slaty Woodpecker",
+        "scientific": "Mulleripicus pulverulentus"
+      },
+      {
+        "name": "Collared Falconet",
+        "scientific": "Microhierax caerulescens"
+      },
+      {
+        "name": "Brown Fish Owl",
+        "scientific": "Ketupa zeylonensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Ibisbill",
+        "scientific": "Ibidorhyncha struthersii",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "High Himalayan rivers",
+        "flyway": "Altitudinal migrant within the Himalaya (not a long-distance flyway)"
+      },
+      {
+        "name": "Wallcreeper",
+        "scientific": "Tichodroma muraria",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "High Himalaya",
+        "flyway": "Altitudinal migrant within the Himalaya (not a long-distance flyway)"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau / Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Great Cormorant",
+        "scientific": "Phalacrocorax carbo",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and the Tibetan Plateau (also resident in parts of India)",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Merganser (Goosander)",
+        "scientific": "Mergus merganser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau / Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black Stork",
+        "scientific": "Ciconia nigra",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia / temperate Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Southern India / Sri Lanka (comes north to breed)",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jim_Corbett_National_Park",
+      "https://datazone.birdlife.org/country/factsheet/india"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "The reserve as a whole is open 15 November – 15 June. Dhikala: 15 Nov – 15 Jun. Bijrani: closed for day visits 30 June – 14 October. Durgadevi: closed in the monsoon (official pages give both 15 Oct and 15 Nov as the opening date). Jhirna (and, per the official tariff notes, Dhela) stays open for day safaris all year when roads and weather are safe.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://corbettonline.uk.gov.in/crbt_junglesafari.aspx",
+      "https://corbettonline.uk.gov.in/crbt_jhirnaZone.aspx",
+      "https://corbettonline.uk.gov.in/crbt_DurgadeviZone.aspx",
+      "https://www.corbettonline.uk.gov.in/crbt_BijraniZonenew.aspx"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Dhangarhi Gate",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Dhikala"
+      ],
+      "nearest_railway": {
+        "name": "Ramnagar",
+        "code": "RMR",
+        "distance_km": 19
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Pantnagar",
+        "iata": "PGH",
+        "distance_km": 80
+      },
+      "highway": "NH 309",
+      "nearest_town": "Ramnagar (about 19 km)"
+    },
+    {
+      "name": "Amdanda Gate",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Bijrani"
+      ],
+      "nearest_railway": {
+        "name": "Ramnagar",
+        "code": "RMR",
+        "distance_km": null
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Pantnagar",
+        "iata": "PGH",
+        "distance_km": 80
+      },
+      "highway": "NH 309",
+      "nearest_town": "Ramnagar (sources say 1–6 km)"
+    },
+    {
+      "name": "Dhela Gate",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Jhirna",
+        "Dhela"
+      ],
+      "nearest_railway": {
+        "name": "Ramnagar",
+        "code": "RMR",
+        "distance_km": 15
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Pantnagar",
+        "iata": "PGH",
+        "distance_km": 80
+      },
+      "highway": null,
+      "nearest_town": "Ramnagar (about 15 km)"
+    },
+    {
+      "name": "Durgadevi Gate",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Durgadevi"
+      ],
+      "nearest_railway": {
+        "name": "Ramnagar",
+        "code": "RMR",
+        "distance_km": 28
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Pantnagar",
+        "iata": "PGH",
+        "distance_km": 80
+      },
+      "highway": null,
+      "nearest_town": "Ramnagar (28 km)"
+    },
+    {
+      "name": "Vatanvasa Gate (Kotdwar side)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Sonanadi"
+      ],
+      "nearest_railway": {
+        "name": "Kotdwar",
+        "code": "KTW",
+        "distance_km": null
+      },
+      "major_railway": null,
+      "nearest_airport": null,
+      "highway": null,
+      "nearest_town": "Kotdwar"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "canter"
+    ],
+    "slots": [
+      {
+        "name": "Morning",
+        "time": "07:00–10:00",
+        "months": "Winter (15 Nov–15 Feb)",
+        "note": "Bijrani, Durgadevi and Jhirna, per the official zone pages; subject to change by season."
+      },
+      {
+        "name": "Evening",
+        "time": "14:00–17:30",
+        "months": "Winter (15 Nov–15 Feb)",
+        "note": null
+      },
+      {
+        "name": "Morning",
+        "time": "06:00–09:30",
+        "months": "Summer",
+        "note": "Official pages; exact changeover dates between winter and summer timings were not in the extract."
+      },
+      {
+        "name": "Evening",
+        "time": "15:00–18:30",
+        "months": "Summer",
+        "note": null
+      },
+      {
+        "name": "Dhikala entry at Dhangarhi Gate",
+        "time": "10:00–16:00",
+        "months": "15 Nov–15 Jun",
+        "note": "Gate entry window from the official FAQ. Day visits to Dhikala are only by the department's conducted bus (canter) tour."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Day-visit entry fee per person (Bijrani, Durgadevi, Pakhro, Dhela, Jhirna, Sonanadi, Garjiya)",
+        "indian_inr": 100,
+        "foreigner_inr": 450,
+        "note": "Indian rate also applies to SAARC visitors. Covers the person's entry only. From the official tariff page.",
+        "as_of": "Official tariff page, undated — season not stated"
+      },
+      {
+        "item": "Vehicle entry fee per jeep, day visit",
+        "indian_inr": 250,
+        "foreigner_inr": 500,
+        "note": "Plus ₹100 driver entry fee. Does not include hiring the jeep.",
+        "as_of": "Official tariff page, undated"
+      },
+      {
+        "item": "Online booking fee",
+        "indian_inr": 50,
+        "foreigner_inr": 100,
+        "note": "Per booking, per the official tariff page.",
+        "as_of": "Official tariff page, undated"
+      },
+      {
+        "item": "Dhikala conducted (canter) day tour, per person",
+        "indian_inr": 1000,
+        "foreigner_inr": 2000,
+        "note": "Plus GST. Listed as the 'Ramganga Conducted Tour'.",
+        "as_of": "Official tariff page, undated"
+      },
+      {
+        "item": "Night-stay entry fee per person (visitors staying in forest rest houses)",
+        "indian_inr": 200,
+        "foreigner_inr": 900,
+        "note": "Vehicle entry for night stay ₹500 / ₹1,500. Room tariff is extra, e.g. Jhirna FRH ₹1,000 / ₹2,000 and Dhela FRH ₹750 / ₹1,500.",
+        "as_of": "Official tariff page, undated"
+      }
+    ],
+    "extra_costs": "Jeep (gypsy) hire and the guide fee are paid separately — the guide is paid directly at the end of the visit. The official extract gives no amounts; an unofficial site quotes about ₹3,000 for the vehicle and ₹900 for the guide. Children up to 5 are exempt from entry fee.",
+    "advance_booking_window": "Forest rest house stays: up to 45 days ahead for Indians and 90 days for foreign nationals (official FAQ; the Dhikala page says 46/91). Day-visit booking opens by a schedule announced on the portal at 10 AM; one travel guide says 45 days ahead. No advance booking for Jhirna in the monsoon — permits are issued on the day.",
+    "booking": {
+      "official_url": "https://corbettonline.uk.gov.in/",
+      "authority": "Corbett Tiger Reserve, Uttarakhand Forest Department (Ramnagar)",
+      "note": "The official portal ends in .uk.gov.in. Look-alike agent sites include corbettonline.in, corbettnationalpark.org and corbettbookings.com; one travel guide wrongly calls corbettgov.org official. Permits are for one named zone only. Private vehicles are not allowed in with tourists — a registered jeep is hired at the gate/Ramnagar (it cannot be booked on the portal) and a registered guide is compulsory. Sonanadi day permits are issued at the Kotdwar reception centre or the Ramnagar office, not online."
+    },
+    "sources": [
+      "https://corbettonline.uk.gov.in/crbt_Tariff.aspx",
+      "https://www.corbettonline.uk.gov.in/crbt_faqs.aspx",
+      "https://corbettonline.uk.gov.in/crbt_junglesafari.aspx",
+      "https://corbettonline.uk.gov.in/crbt_jhirnaZone.aspx",
+      "https://corbettonline.uk.gov.in/crbt_DhikalaZone.aspx",
+      "https://corbettonline.uk.gov.in/crbt_DurgadeviZone.aspx",
+      "https://www.corbettonline.uk.gov.in/corbettdefaultnew.aspx"
+    ],
+    "last_verified": "2026-12-30"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Taj Corbett Resort & Spa",
+        "address": "Zero Garjiya, Dhikuli, Ramnagar, Uttarakhand 244715",
+        "phone": "+91 74550 28252",
+        "website": "https://www.tajhotels.com/en-in/hotels/taj-corbett-uttarakhand",
+        "note": "Riverside luxury resort; address and reservations number from the hotel's own page."
+      },
+      {
+        "name": "Jim's Jungle Retreat",
+        "address": "Village & PO Dhela, Ramnagar, Uttarakhand (most listings; verify)",
+        "phone": null,
+        "website": null,
+        "note": "Well-known jungle lodge on the Dhela/Jhirna side. Listings give several different phone numbers and addresses, so no phone is given."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Corbett Kingdom",
+        "address": "Bhagat Singh Street, Ramnagar",
+        "phone": "+91-9837068883",
+        "website": "http://www.corbettkingdom.com/",
+        "note": "Town hotel in Ramnagar; details from its own site. Rating not checked."
+      },
+      {
+        "name": "Corbett Cottage Resort",
+        "address": "Near Dhela Gate, Ramnagar",
+        "phone": "+91 90909 79781",
+        "website": "https://thecorbettcottage.com/",
+        "note": "Small resort by the Dhela/Jhirna gate; details from its own site. Price band and rating not checked."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Forest Rest Houses inside the reserve (Dhikala, Jhirna, Dhela and others)",
+        "address": "Inside Corbett Tiger Reserve — reached through the zone's gate",
+        "phone": null,
+        "website": "https://corbettonline.uk.gov.in/",
+        "note": "Forest department rooms booked only on the official portal, 45 days ahead (90 for foreigners). Listed tariffs: Jhirna FRH ₹1,000 Indian / ₹2,000 foreigner, Dhela FRH ₹750 / ₹1,500 (undated)."
+      }
+    ],
+    "sources": [
+      "https://www.tajhotels.com/en-in/hotels/taj-corbett-uttarakhand",
+      "http://www.corbettkingdom.com/contact-us.html",
+      "https://thecorbettcottage.com/contact/",
+      "https://corbettonline.uk.gov.in/crbt_Tariff.aspx",
+      "https://www.corbettonline.uk.gov.in/crbt_faqs.aspx"
+    ]
+  },
+  "rules": [
+    "A registered guide/naturalist is compulsory on every visit",
+    "Private vehicles are not allowed in with tourists",
+    "The permit is valid only for the zone booked",
+    "Day visits to Dhikala are only by the department's conducted bus tour"
+  ],
+  "confidence_notes": "Research method: direct page fetching failed in this session (Firecrawl out of credits; the Uttarakhand government sites reset the connection), so every fact here was taken from web-search extracts of the pages listed in 'sources', not from reading the full pages. Treat prices, timings and phone numbers as needing one more check against the source page. Area is the national park (520.8 sq km, Wikipedia); the wider tiger reserve figure was not confirmed this session. Bird count: Wikipedia says 580 in one place and 'more than 586' in another. The official tariff page is undated and its fees look low next to what agents quote (one unofficial mirror lists a ₹3,380 Indian / ₹6,680 foreigner permit for Jhirna/Dhela) — the official figures may be per-person components only, or out of date; check before publishing. Safari timings differ slightly between sources (a tourism portal gives 06:00–09:30 and 14:30–18:00). Durgadevi opening date conflicts on official pages (15 Oct vs 15 Nov). Amdanda gate distance from Ramnagar varies from 1–2 km to 6 km, so left null. Pantnagar airport: 77–82 km (Wikipedia) or 80–90 km (park site). Gate coordinates, a 'major' railway station, highway numbers for the Dhela and Durgadevi roads, and any official phone number for the Ramnagar office were not found. Mammal list, sighting chances, reptiles and all named birds (residents and migrants, with months and origins) are general knowledge of the park, not from a page read this session. Stays: KMVN Ramnagar rest house and homestays could not be verified; ratings not checked."
+}
