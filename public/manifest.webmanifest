@@ -1,0 +1,10 @@
+{
+  "name": "Wild India",
+  "short_name": "Wild India",
+  "description": "A map of India's national parks and wildlife sanctuaries.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#eef0e4",
+  "theme_color": "#1f4a3a",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

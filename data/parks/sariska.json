@@ -1,0 +1,374 @@
+{
+  "slug": "sariska",
+  "name": "Sariska Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve"
+  ],
+  "state": "Rajasthan",
+  "districts": [
+    "Alwar"
+  ],
+  "center": {
+    "lat": 27.37,
+    "lng": 76.39
+  },
+  "area_sq_km": 1203.34,
+  "established": 1955,
+  "summary": "A tiger reserve in the Aravalli hills, the world's oldest mountain range, a few hours from Delhi and Jaipur. Its tigers were wiped out around 2004 and brought back from 2008 — the first tiger reintroduction of its kind. Very high numbers of sambar and nilgai, old temples and Kankwari Fort sit inside the forest.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub",
+    "grassland"
+  ],
+  "forest_notes": "Tropical dry deciduous and thorn forest dominated by dhok (Anogeissus pendula), with salar, dhak, ber and khair on rocky hills.",
+  "flagship_species": [
+    "Bengal Tiger"
+  ],
+  "mammals": [
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Caracal",
+      "scientific": "Caracal caracal",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 211,
+    "resident": [
+      {
+        "name": "Painted Spurfowl",
+        "scientific": "Galloperdix lunulata"
+      },
+      {
+        "name": "Red Spurfowl (Aravalli subspecies)",
+        "scientific": "Galloperdix spadicea caurina"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "Rufous Treepie",
+        "scientific": "Dendrocitta vagabunda"
+      },
+      {
+        "name": "Plum-headed Parakeet",
+        "scientific": "Psittacula cyanocephala"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Garganey",
+        "scientific": "Spatula querquedula",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia / Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Tufted Duck",
+        "scientific": "Aythya fuligula",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia / Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau / Central Asia / Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greylag Goose",
+        "scientific": "Anser anser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia / Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Southern India / Sri Lanka (comes north to breed in the monsoon)",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://ntca.gov.in/assets/uploads/briefnote/sariska.pdf",
+      "https://en.wikipedia.org/wiki/Sariska_Tiger_Reserve",
+      "https://datazone.birdlife.org/site/factsheet/sariska-tiger-reserve-iba-india",
+      "https://www.natureinfocus.in/travel/guide/sariska",
+      "https://ebird.org/india/hotspot/L3456567"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "July – September (monsoon; core safari zones closed)",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": "Wednesday (weekly holiday for tourism/safari, per the state OBMS booking page)",
+    "sources": [
+      "https://obms-tourist.rajasthan.gov.in/place-details/Sariska-Tiger-Reserve",
+      "https://traveltriangle.com/blog/sariska-national-park/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Sariska Gate (main gate)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Zone 1",
+        "Zone 2"
+      ],
+      "nearest_railway": {
+        "name": "Alwar Junction",
+        "code": "AWR",
+        "distance_km": 37
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Jaipur International",
+        "iata": "JAI",
+        "distance_km": 122
+      },
+      "highway": null,
+      "nearest_town": "Alwar (about 37 km)"
+    },
+    {
+      "name": "Tehla Gate",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Zone 3 (Tehla–Kabri gate – Kankwari – Neelkanth Mahadev – Dabkan route)"
+      ],
+      "nearest_railway": null,
+      "major_railway": {
+        "name": "Alwar Junction",
+        "code": "AWR",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Jaipur International",
+        "iata": "JAI",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": null
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "canter"
+    ],
+    "slots": [
+      {
+        "name": "Morning",
+        "time": null,
+        "months": "Oct–Jun",
+        "note": "Not confirmed on an official page. Travel sites disagree: 06:30–10:30 (winter) and 06:00–10:00 (summer) on one, 06:30–09:30 on another."
+      },
+      {
+        "name": "Evening",
+        "time": null,
+        "months": "Oct–Jun",
+        "note": "Not confirmed. One travel site gives 14:00–18:00 (winter) and 14:30–18:30 (summer). Each safari is about 3.5 hours."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Gypsy (6-seat jeep) safari, per person, advance booking — Sariska or Tehla gate",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "Sources conflict, so no figure is given. The state OBMS page as indexed shows ₹1,152 Indian / ₹1,892 foreigner; a third-party page that says it read OBMS on 20 Dec 2026 gives ₹1,359 / ₹2,253; agent sites quote ₹1,495 / ₹2,620 (includes their charges). A 10% rise took effect on 2 April 2026.",
+        "as_of": "Unresolved for 2026-27"
+      },
+      {
+        "item": "Canter (20-seat) safari, per person, advance booking",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "Sources conflict: OBMS page as indexed ₹776 / ₹1,516; third-party reading of OBMS on 20 Dec 2026 ₹916.75 / ₹1,810.75; agent sites ₹1,040 / ₹2,170.",
+        "as_of": "Unresolved for 2026-27"
+      }
+    ],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://obms-tourist.rajasthan.gov.in/place-details/Sariska-Tiger-Reserve",
+      "authority": "Rajasthan Forest Department (via the Government of Rajasthan OBMS booking portal)",
+      "note": "Book on the government OBMS portal; prices are the same from both gates. No safaris on Wednesdays. Agent look-alikes include sariskasafari.in, sariskaonlinebooking.com and sariskatigerreserve.co.in — these are not government sites. An older guide says a printed copy of the online ticket and a form are needed at the gate."
+    },
+    "sources": [
+      "https://obms-tourist.rajasthan.gov.in/place-details/Sariska-Tiger-Reserve",
+      "https://obms-tourist.rajasthan.gov.in/",
+      "https://www.etvbharat.com/en/state/rajasthan-forest-department-hikes-entry-fees-for-ranthambore-sariska-by-10-percent-enn26040104436",
+      "https://theprint.in/india/jungle-safari-in-rajasthan-to-become-costly-from-april-1/2893461"
+    ],
+    "last_verified": null,
+    "collected_on": "2026-12-30"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The Sariska Palace",
+        "address": "Sariska, Alwar 301022, Rajasthan",
+        "phone": null,
+        "website": null,
+        "note": "Former royal hunting lodge under a kilometre from the reserve. Listings show three different phone numbers and no official site was found, so none is given."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "RTDC Hotel Tiger Den",
+        "address": "Near Forest Rest House, Sariska, Alwar",
+        "phone": "0144-2841342",
+        "website": "https://rtdc.tourism.rajasthan.gov.in/Client/HotelDetails.aspx?HotelID=SariskaTigerDen",
+        "note": "State tourism hotel beside the main gate. Number from the RTDC page (also lists 0144-2841344 and mobile 9784604323); the page is about two years old."
+      }
+    ],
+    "sources": [
+      "https://rtdc.tourism.rajasthan.gov.in/Client/HotelDetails.aspx?HotelID=SariskaTigerDen"
+    ]
+  },
+  "rules": [
+    "No safaris on Wednesdays",
+    "Core zones are closed in the monsoon (July–September)"
+  ],
+  "confidence_notes": "Area: NTCA brief note and Wikipedia give 1,203.34 sq km (881.11 core + 322.23 buffer); older documents say about 866 sq km. 'Established' is the 1955 wildlife reserve date; it became a tiger reserve in 1978 (Wikipedia's infobox says 1979). Centre point is the middle of the NTCA bounding box (27°05'–27°39'N, 76°14'–76°33'E). Safari prices and timings could not be settled — see the notes in each entry; both are null. Gate coordinates, highway numbers, the Tehla gate's nearest station and distances were not found. Jaipur airport distance varies by source (120–133 km). Tiger sighting chance is my own cautious estimate. Bird count 211 (120 resident, 73 migrant, 18 vagrant) is from Wikipedia; only six migrants and six residents could be tied to a source, so the lists are shorter than asked; months and origins for migrants are general species knowledge. Reptiles: none sourced. No budget stay or homestay with verifiable details was found; Amanbagh (luxury, Ajabgarh) could not be checked."
+}

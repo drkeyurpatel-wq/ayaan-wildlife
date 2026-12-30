@@ -1,0 +1,28 @@
+import { allParks } from "@/lib/parks";
+
+export const metadata = { title: "About the data" };
+
+export default function About() {
+  const n = allParks().length;
+  return (
+    <main className="page prose">
+      <h1>About this guide</h1>
+      <p className="lede">Wild India is a project by Ayaan Patel: one map for planning a visit to India&apos;s national parks and wildlife sanctuaries, whether it is your first safari or your fiftieth.</p>
+      <h2>What is covered</h2>
+      <p>The guide covers {n} parks and sanctuaries so far, starting with the best known. More are being added in batches.</p>
+      <h2>Where the information comes from</h2>
+      <p>Each park guide is put together from public web pages: forest department and tiger reserve sites, official booking portals, bird checklists and established travel references. The sources are listed at the foot of every guide, with the date the safari details were collected. Most details came from web searches and have not yet been checked against the official page; each guide says which.</p>
+      <p>Safari timings, prices and booking rules change every season, and sometimes at short notice. Treat them as a planning aid and confirm on the official site before you pay for anything. Where something could not be confirmed, the guide says so instead of guessing.</p>
+      <h2>Booking links</h2>
+      <p>We link only to sites we believe the park or its forest department runs, and we say so when the address is not a .gov.in one. Many travel agents run sites that look official; if a site asks for a service fee on top of the permit price, it is probably one of them.</p>
+      <h2>Places to stay</h2>
+      <p>Stays are listed with a name, address and phone number so you can book directly. This guide earns nothing from them.</p>
+      <h2>Bird migration routes</h2>
+      <p>The routes on the map show the general direction birds travel. They are drawn from published flyway descriptions and are not tracking data.</p>
+      <h2>Using it without signal</h2>
+      <p>Add the site to your phone&apos;s home screen and press “Save all park guides for offline use” on the map page while you still have a connection. The guides will then open inside the park, where there is usually no signal. Map tiles are kept only for areas you have already looked at.</p>
+      <h2>The map</h2>
+      <p>The base map comes from OpenStreetMap contributors. Boundaries shown on it are drawn by that project and are not an official statement of any border.</p>
+    </main>
+  );
+}

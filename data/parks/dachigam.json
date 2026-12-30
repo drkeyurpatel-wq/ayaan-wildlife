@@ -1,0 +1,431 @@
+{
+  "slug": "dachigam",
+  "name": "Dachigam National Park",
+  "type": "national_park",
+  "designations": [
+    "Important Bird Area"
+  ],
+  "state": "Jammu & Kashmir",
+  "districts": [
+    "Srinagar"
+  ],
+  "center": {
+    "lat": 34.137,
+    "lng": 75.038
+  },
+  "area_sq_km": 141,
+  "established": 1981,
+  "summary": "A mountain park on the edge of Srinagar, in the Zabarwan range, that holds almost the entire world population of the hangul (Kashmir stag). Lower Dachigam is an easy half-day walk through riverine and broadleaf forest; Upper Dachigam is a full-day or longer trek to alpine meadows. Entry is by online permit only and the park is shut on Tuesdays.",
+  "forest_types": [
+    "montane_temperate",
+    "alpine",
+    "grassland"
+  ],
+  "forest_notes": "Himalayan moist temperate forest (broadleaf riverine woodland, oak and blue pine/conifers) rising to birch-juniper scrub and alpine meadows in Upper Dachigam.",
+  "flagship_species": [
+    "Hangul (Kashmir Stag)",
+    "Himalayan Black Bear"
+  ],
+  "mammals": [
+    {
+      "name": "Hangul (Kashmir Stag)",
+      "scientific": "Cervus hanglu hanglu",
+      "iucn": "CR",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Himalayan (Asiatic) Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Leopard",
+      "scientific": "Panthera pardus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Kashmir Gray Langur",
+      "scientific": "Semnopithecus ajax",
+      "iucn": "EN",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Himalayan Serow",
+      "scientific": "Capricornis sumatraensis thar",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Kashmir Musk Deer",
+      "scientific": "Moschus cupreus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Brown Bear",
+      "scientific": "Ursus arctos isabellinus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Leopard Cat",
+      "scientific": "Prionailurus bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Red (Hill) Fox",
+      "scientific": "Vulpes vulpes",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Long-tailed Marmot",
+      "scientific": "Marmota caudata",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 201,
+    "resident": [
+      {
+        "name": "Golden Eagle",
+        "scientific": "Aquila chrysaetos"
+      },
+      {
+        "name": "Lammergeier (Bearded Vulture)",
+        "scientific": "Gypaetus barbatus"
+      },
+      {
+        "name": "Himalayan Monal",
+        "scientific": "Lophophorus impejanus"
+      },
+      {
+        "name": "Koklass Pheasant",
+        "scientific": "Pucrasia macrolopha"
+      },
+      {
+        "name": "Orange Bullfinch",
+        "scientific": "Pyrrhula aurantiaca"
+      },
+      {
+        "name": "Kashmir Nuthatch",
+        "scientific": "Sitta cashmirensis"
+      },
+      {
+        "name": "Himalayan Woodpecker",
+        "scientific": "Dendrocopos himalayensis"
+      },
+      {
+        "name": "Streaked Laughingthrush",
+        "scientific": "Trochalopteron lineatum"
+      },
+      {
+        "name": "Yellow-billed Blue Magpie",
+        "scientific": "Urocissa flavirostris"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Kashmir Flycatcher",
+        "scientific": "Ficedula subrubra",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in Sri Lanka and the southern Western Ghats",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Tytler's Leaf Warbler",
+        "scientific": "Phylloscopus tytleri",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in the Western Ghats",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Western Crowned Warbler",
+        "scientific": "Phylloscopus occipitalis",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in peninsular India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Rusty-tailed Flycatcher",
+        "scientific": "Ficedula ruficauda",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in south-west India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Paradise Flycatcher",
+        "scientific": "Terpsiphone paradisi",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in peninsular India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Golden Oriole",
+        "scientific": "Oriolus kundoo",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in peninsular India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Hoopoe",
+        "scientific": "Upupa epops",
+        "kind": "summer_visitor",
+        "months_present": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "comes_from": "Winters in the plains of the Indian subcontinent",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black-throated Thrush",
+        "scientific": "Turdus atrogularis",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia / Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Wallcreeper",
+        "scientific": "Tichodroma muraria",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Altitudinal migrant from high Himalayan cliffs",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/dachigam-national-park-iba-india",
+      "https://www.keybiodiversityareas.org/site/factsheet/18181",
+      "https://ebird.org/hotspot/L2743097",
+      "https://www.incredibleindia.gov.in/en/jammu-and-kashmir/srinagar/dachigam-national-park"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": null,
+    "best_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "weekly_closure": "Tuesday (park closed every Tuesday, per the official booking portal)",
+    "sources": [
+      "http://dachigambooking-front.jkwildlife.com/dachigam/portal/login_front/main.asp?client=dachigam",
+      "https://holidify.com/places/dachigam-national-park/best-time-to-visit.html",
+      "https://www.makemytrip.com/tripideas/attractions/dachigam-national-park"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Dachigam main gate (Harwan / New Theed)",
+      "lat": 34.154,
+      "lng": 74.915,
+      "zones": [
+        "Lower Dachigam",
+        "Upper Dachigam (separate special permit, guide required)"
+      ],
+      "nearest_railway": {
+        "name": "Srinagar (Nowgam)",
+        "code": "SINA",
+        "distance_km": 22
+      },
+      "major_railway": {
+        "name": "Jammu Tawi",
+        "code": "JAT",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Srinagar International Airport (Sheikh ul-Alam)",
+        "iata": "SXR",
+        "distance_km": 25
+      },
+      "highway": "Srinagar city road along Dal Lake via Shalimar Bagh and Harwan (no national highway to the gate)",
+      "nearest_town": "Srinagar (22 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Day visit on foot",
+        "time": null,
+        "months": "All year except Tuesdays",
+        "note": "Timings conflict between sources (07:00/08:00/09:00/10:00 to 16:00/17:00); early morning is best for hangul. Lower Dachigam takes 4–5 hours on foot; Upper Dachigam is a full-day trek."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry permit, per person",
+        "indian_inr": 25,
+        "foreigner_inr": 50,
+        "note": "Children under 10 free. Maximum 15 people per booking, one booking per applicant per day (schools up to 80 students). Indians and foreigners must be booked separately. No refund or date change.",
+        "as_of": "As shown on the official Dachigam booking portal (seen via search, December 2026; portal does not state a season)"
+      },
+      {
+        "item": "Still camera permit, per camera",
+        "indian_inr": 100,
+        "foreigner_inr": 200,
+        "note": "Charged in addition to entry.",
+        "as_of": "As shown on the official Dachigam booking portal (seen via search, December 2026)"
+      }
+    ],
+    "extra_costs": "Guide charges (compulsory for Upper Dachigam) and any vehicle charges are not published on the portal; one blog quotes vehicle charges of ₹200–500.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "http://dachigambooking-front.jkwildlife.com/dachigam/portal/login_front/main.asp?client=dachigam",
+      "authority": "Department of Wildlife Protection, UT of Jammu & Kashmir",
+      "note": "No jeep safari – visits are on foot, so 'safari' here means walking. Entry permission must be booked online on the Wildlife Protection Department portal (also linked from jkwildlife.com and the J&K e-UNNAT services portal); upload a photo ID of one group member (passport for foreigners). The portal is an http-only address. Upper Dachigam needs a separate special permit and a guide. Closed every Tuesday."
+    },
+    "sources": [
+      "http://dachigambooking-front.jkwildlife.com/dachigam/portal/login_front/main.asp?client=dachigam",
+      "https://jkwildlife.com/wild/Files/act.asp",
+      "https://srinagar.nic.in/tourist-place/dachigam-national-park/",
+      "https://awaamkibaat.jk.gov.in/lt-governor-inaugurates-wildlife-week-2021-e-inaugurates-online-entry-permission-for-dachigam-hangul-eco-stop-near-parimahal/"
+    ],
+    "last_verified": null,
+    "collected_on": "2026-12-30"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Vivanta Dal View (Taj Dal View), Srinagar",
+        "address": "Kralsangri, Brein, Srinagar, Jammu & Kashmir 191121",
+        "phone": "+91 194 246 1111",
+        "website": "https://www.vivantahotels.com/en-in/dal-view-srinagar/",
+        "note": "Hilltop hotel above Dal Lake on the Brein/Nishat side of Srinagar, the same side as the park."
+      },
+      {
+        "name": "The LaLiT Grand Palace Srinagar",
+        "address": "Gupkar Road, Srinagar 190001, Jammu & Kashmir",
+        "phone": "+91-194-2501001",
+        "website": null,
+        "note": "Former maharaja's palace above Dal Lake; phone as listed by the Hotel Association of India."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": [
+      "https://www.vivantahotels.com/en-in/dal-view-srinagar/",
+      "https://www.travelweekly-asia.com/Hotels/Srinagar-India/Vivanta-by-Taj-Dal-View-Srinagar-p8428040",
+      "https://www.hotelassociationofindia.com/pdf/Srinagar/The LaLiT Grand Palace Srinagar.pdf"
+    ]
+  },
+  "rules": [
+    "Entry only with an online permit; carry the ID uploaded at booking",
+    "Closed on Tuesdays",
+    "Maximum 15 people per group",
+    "Upper Dachigam only with a special permit and a guide",
+    "Filming and trekking need separate permission",
+    "No refund or date change once paid"
+  ],
+  "confidence_notes": "Coordinates are approximate (not surveyed). Area: Wikipedia 141 sq km, BirdLife IBA 171.25 sq km. Entry fees are from the official portal (₹25/₹50; camera ₹100/₹200); travel blogs quote higher figures (Indians ₹50–100, foreigners ₹100–500) and one names jkforest.gov.in with a 120-day window – not confirmed, so advance_booking_window is null. Opening hours conflict (start 07:00–10:00, end 16:00–17:00) so slot time is null; one site says closed Fridays, but the official portal says Tuesdays. Hangul numbers: ~237 in a 2019 count per press. Wikipedia also lists snow leopard for the park – not included as it is unconfirmed elsewhere. Bird count 201 is the eBird hotspot total; a 2018 study recorded 134 and tourism pages say 150+. Only golden eagle, lammergeier, monal, koklass, orange bullfinch, Kashmir flycatcher and Tytler's leaf warbler were confirmed for the site in the pages seen; the other residents/migrants are regular Kashmir-valley species not confirmed at site level. Station and airport distances (22 km / 25 km) come from a single travel site; Jammu Tawi distance not found. Gate coordinates approximate. No budget stay, JKTDC or forest rest house accommodation could be verified (a JKTDC Dachigam page exists but its content was not seen)."
+}

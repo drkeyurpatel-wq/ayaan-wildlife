@@ -1,0 +1,650 @@
+{
+  "slug": "kaziranga",
+  "name": "Kaziranga National Park & Tiger Reserve",
+  "type": "national_park",
+  "designations": [
+    "UNESCO World Heritage Site",
+    "Tiger Reserve",
+    "Important Bird Area"
+  ],
+  "state": "Assam",
+  "districts": [
+    "Golaghat",
+    "Nagaon"
+  ],
+  "center": {
+    "lat": 26.667,
+    "lng": 93.35
+  },
+  "area_sq_km": 430,
+  "established": 1974,
+  "summary": "Brahmaputra floodplain of tall elephant grass, beels (oxbow lakes) and forest that holds about two-thirds of the world's greater one-horned rhinos. Rhino, wild water buffalo, swamp deer and elephant are seen on almost every drive, and it is a tiger reserve with one of the highest tiger densities anywhere. Protected since 1905; national park since 1974.",
+  "forest_types": [
+    "grassland",
+    "wetland",
+    "semi_evergreen",
+    "moist_deciduous"
+  ],
+  "forest_notes": "Alluvial tall-grass floodplain with beels and marshes, plus tropical semi-evergreen and moist deciduous woodland on higher ground.",
+  "flagship_species": [
+    "Greater One-horned Rhinoceros",
+    "Wild Water Buffalo",
+    "Eastern Swamp Deer",
+    "Asian Elephant",
+    "Bengal Tiger"
+  ],
+  "mammals": [
+    {
+      "name": "Greater One-horned Rhinoceros",
+      "scientific": "Rhinoceros unicornis",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Wild Water Buffalo",
+      "scientific": "Bubalus arnee",
+      "iucn": "EN",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Eastern Swamp Deer (Barasingha)",
+      "scientific": "Rucervus duvaucelii ranjitsinhi",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Hog Deer",
+      "scientific": "Axis porcinus",
+      "iucn": "EN",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Capped Langur",
+      "scientific": "Trachypithecus pileatus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Western Hoolock Gibbon",
+      "scientific": "Hoolock hoolock",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Leopard",
+      "scientific": "Panthera pardus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Burmese Python",
+    "King Cobra",
+    "Bengal Monitor",
+    "Water Monitor",
+    "Assam Roofed Turtle"
+  ],
+  "birds": {
+    "species_count": 521,
+    "resident": [
+      {
+        "name": "Greater Adjutant",
+        "scientific": "Leptoptilos dubius"
+      },
+      {
+        "name": "Lesser Adjutant",
+        "scientific": "Leptoptilos javanicus"
+      },
+      {
+        "name": "Black-necked Stork",
+        "scientific": "Ephippiorhynchus asiaticus"
+      },
+      {
+        "name": "Spot-billed Pelican",
+        "scientific": "Pelecanus philippensis"
+      },
+      {
+        "name": "Swamp Francolin",
+        "scientific": "Ortygornis gularis"
+      },
+      {
+        "name": "Bengal Florican",
+        "scientific": "Houbaropsis bengalensis"
+      },
+      {
+        "name": "Grey-headed Fish Eagle",
+        "scientific": "Icthyophaga ichthyaetus"
+      },
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Blue-bearded Bee-eater",
+        "scientific": "Nyctyornis athertoni"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau / Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greylag Goose",
+        "scientific": "Anser anser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia / Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau / Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia / northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia / Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ferruginous Duck",
+        "scientific": "Aythya nyroca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia / Tibetan Plateau",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Wigeon",
+        "scientific": "Mareca penelope",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia / northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Falcated Duck",
+        "scientific": "Mareca falcata",
+        "kind": "winter_visitor",
+        "months_present": [
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Eastern Siberia / north-east China",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Baer's Pochard",
+        "scientific": "Aythya baeri",
+        "kind": "winter_visitor",
+        "months_present": [
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Russian Far East / north-east China (rare)",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Greater Spotted Eagle",
+        "scientific": "Clanga clanga",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia / northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Siberian Rubythroat",
+        "scientific": "Calliope calliope",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia",
+        "flyway": "East Asian–Australasian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://journal.bnhs.org/articles/166378",
+      "https://www.orientalbirdclub.org/s/Barua-Kaziranga.pdf",
+      "https://en.wikipedia.org/wiki/List_of_birds_of_Kaziranga_National_Park",
+      "https://avibase.bsc-eoc.org/checklist.jsp?region=INneas02&list=howardmoore"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "Monsoon, roughly June–September, with a phased reopening: for 2026-27 Kohora and Bagori reopened on 3 October 2026, Agaratoli in mid-October, and elephant safaris around 27 October–1 November. Jeep safaris are reported to run to 31 May on shortened tracks; elephant safaris to about 30 April. An older official page gives the closure as 1 May–31 October.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://theprint.in/india/kaziranga-reopens-for-tourists-after-annual-monsoon-closure/3061035/",
+      "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-kaziranga-national-park-opens-for-2026-27-tourism-season",
+      "https://www.sentinelassam.com/north-east-india-news/assam-news/agoratoli-safari-welcomes-tourists-as-kaziranga-national-park-opens-for-the-season",
+      "https://assamtribune.com/assam/kaziranga-records-22000-visitors-in-26-days-elephant-safaris-to-resume-on-nov-1-1621472",
+      "http://kaziranga.assam.gov.in/wp/tourism-at-kaziranga/",
+      "https://www.nezotours.com/kaziranga/safari-guide"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Kohora (Central Range) – Mihimukh",
+      "lat": 26.588,
+      "lng": 93.411,
+      "zones": [
+        "Central Range (Kohora)",
+        "Mihimukh elephant safari point"
+      ],
+      "nearest_railway": {
+        "name": "Furkating Junction",
+        "code": "FKG",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Guwahati",
+        "code": "GHY",
+        "distance_km": 210
+      },
+      "nearest_airport": {
+        "name": "Jorhat (Rowriah)",
+        "iata": "JRH",
+        "distance_km": 105
+      },
+      "highway": "NH 715 (formerly NH 37), which runs along the park's southern boundary",
+      "nearest_town": "Kohora (range HQ, on the highway)"
+    },
+    {
+      "name": "Bagori (Western Range)",
+      "lat": 26.577,
+      "lng": 93.23,
+      "zones": [
+        "Western Range (Bagori)",
+        "Bagori elephant safari point"
+      ],
+      "nearest_railway": {
+        "name": "Jakhalabandha",
+        "code": "JKB",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Guwahati",
+        "code": "GHY",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Jorhat (Rowriah)",
+        "iata": "JRH",
+        "distance_km": null
+      },
+      "highway": "NH 715 (formerly NH 37), which runs along the park's southern boundary",
+      "nearest_town": "Bagori / Kohora (distance not found)"
+    },
+    {
+      "name": "Agaratoli (Eastern Range)",
+      "lat": 26.64,
+      "lng": 93.555,
+      "zones": [
+        "Eastern Range (Agaratoli)"
+      ],
+      "nearest_railway": {
+        "name": "Furkating Junction",
+        "code": "FKG",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Guwahati",
+        "code": "GHY",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Jorhat (Rowriah)",
+        "iata": "JRH",
+        "distance_km": null
+      },
+      "highway": "NH 715 (formerly NH 37), which runs along the park's southern boundary",
+      "nearest_town": "Bokakhat (distance not found)"
+    },
+    {
+      "name": "Burapahar (Ghorakati)",
+      "lat": 26.575,
+      "lng": 93.09,
+      "zones": [
+        "Burapahar Range"
+      ],
+      "nearest_railway": {
+        "name": "Jakhalabandha",
+        "code": "JKB",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Guwahati",
+        "code": "GHY",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Guwahati (Lokpriya Gopinath Bordoloi International)",
+        "iata": "GAU",
+        "distance_km": null
+      },
+      "highway": "NH 715 (formerly NH 37), which runs along the park's southern boundary",
+      "nearest_town": "Jakhalabandha (distance not found)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "elephant"
+    ],
+    "slots": [
+      {
+        "name": "Jeep – morning",
+        "time": "07:30–10:00 (entry window)",
+        "months": "Oct–May",
+        "note": "Entry slots reported by PTI for the 2026-27 reopening; some guides say 07:00 start."
+      },
+      {
+        "name": "Jeep – afternoon",
+        "time": "13:30–15:00 (entry window)",
+        "months": "Oct–May",
+        "note": "Official page: vehicles allowed inside only 07:30–15:00 (or dusk)."
+      },
+      {
+        "name": "Elephant – early morning",
+        "time": "05:30–07:30 (two one-hour rides: 05:30–06:30 and 06:30–07:30)",
+        "months": "Nov–Apr",
+        "note": "Morning only, from Mihimukh (Kohora) and Bagori. Foreign visitors are reported (commercial sources only) to be restricted to Kohora."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Elephant safari, per seat per trip",
+        "indian_inr": 1200,
+        "foreigner_inr": 2000,
+        "note": "Raised from ₹750 / ₹1,250 by Assam government notification. Park entry is charged separately. Two sites (Guwahati Plus, Waytoindia) instead report ₹1,350 / ₹2,700; commercial sellers quote more.",
+        "as_of": "Effective 1 November 2025 (Sentinel Assam); still reported for 2026-27"
+      },
+      {
+        "item": "Park entry fee, per person per trip",
+        "indian_inr": 100,
+        "foreigner_inr": 650,
+        "note": "From secondary guides quoting the booking portal; not confirmed on a government page. One 2025-26 table shows ₹115 / ₹700 (apparently with a service charge).",
+        "as_of": "2026 guides (secondary)"
+      },
+      {
+        "item": "Jeep hire, per vehicle (varies by range)",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "Reported ₹2,200 Kohora, ₹2,300 Bagori, ₹2,700 Agaratoli, ₹3,200 Burapahar, same for all nationalities — secondary source; another guide says the portal does not label which rate belongs to which range, so left null.",
+        "as_of": "2026 guides (secondary)"
+      }
+    ],
+    "extra_costs": "Reported (secondary sources): road toll ₹300 and welfare fee ₹100 per jeep, seat fee ₹50 per person; camera/video fees extra. Resorts and agents add ₹500–1,500 or more per jeep.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Kaziranga National Park & Tiger Reserve Authority, Assam Forest Department (Director's office, Bokakhat)",
+      "note": "No booking URL could be confirmed on a government page. Several 2026 guides name kazirangasafari.in as the park authority's own ticket portal (the park's bird checklist PDF is hosted on that domain), and some point to Assam's Sewa Setu portal, but neither was verified here; the Assam Tribune reported in August 2026 that a full online booking system was still being built. Tickets are sold at the range counters; the official page says elephant tickets are obtained the previous evening at Kohora Range. Many look-alike agent sites exist (e.g. kazirangaforestsafari.in, kaziranganationalparkindia.in, kazirangasafaribooking.in). Official information page: http://kaziranga.assam.gov.in/wp/tourism-at-kaziranga/. No special entry permit is needed for Assam."
+    },
+    "sources": [
+      "http://kaziranga.assam.gov.in/wp/tourism-at-kaziranga/",
+      "https://theprint.in/india/kaziranga-reopens-for-tourists-after-annual-monsoon-closure/3061035/",
+      "https://www.sentinelassam.com/topheadlines/assam-elephant-safari-fees-hiked-across-all-national-parks-and-sanctuaries-in-state",
+      "https://www.northeastscoop.in/kohora-range-opens-tourists-return-to-kazirangas-wild-heart/",
+      "https://www.guwahatiplus.com/assam/kaziranga-national-park-revises-elephant-safari-rates-from-november-1",
+      "https://www.tigersafarisinindia.com/kaziranga/safari-cost",
+      "https://discoverwithdheeraj.com/kaziranga-assam-travel-guide-2026/",
+      "https://assamtribune.com/assam-govt-mulls-safari-fee-hike-at-kaziranga-as-online-booking-takes-shape",
+      "https://www.journeyfork.com/kaziranga-safari-booking/"
+    ],
+    "last_verified": null,
+    "collected_on": "2026-12-30"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Diphlu River Lodge",
+        "address": "Kuthori, near Bagori Police Outpost, Kaziranga",
+        "phone": "+91 8011418540",
+        "website": null,
+        "note": "Riverside lodge near the Western Range; second number +91 8811036371 (Assam government listing)."
+      },
+      {
+        "name": "IORA – The Retreat",
+        "address": "Bogorijuri, Kohora, Golaghat",
+        "phone": "+91 99571 93550",
+        "website": "https://iorahotels.com/iora-the-retreat-kaziranga/",
+        "note": "Large resort near the Central Range; phone from the hotel's own contact page."
+      },
+      {
+        "name": "Borgos Resort",
+        "address": "No. 2 Sildubi, Kohora",
+        "phone": "+91 7399041193",
+        "website": null,
+        "note": "Resort near Kohora; numbers from the Assam government listing (other directories show different numbers)."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Kaziranga Guest House",
+        "address": "A.T. Road, Kohora",
+        "phone": "+91 78968 50963",
+        "website": "https://kazirangaguesthouse.in/",
+        "note": "Budget guest house in Kohora; check-in 12:00, check-out 11:00."
+      },
+      {
+        "name": "Green Reed Resort by Meenakshi",
+        "address": "NH-37, Kohora",
+        "phone": "+91 93959 99045",
+        "website": "https://greenreedresortkaziranga.in/",
+        "note": "Family-run budget resort on the highway."
+      },
+      {
+        "name": "Wild Grass Lodge",
+        "address": "Bochagaon, Kaziranga",
+        "phone": null,
+        "website": null,
+        "note": "Long-running lodge in the government listing; no phone found from an official source."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Aranya Tourist Lodge (Assam Tourism)",
+        "address": "Central Range, Kohora",
+        "phone": "+91 3776 262429",
+        "website": null,
+        "note": "State tourism lodge."
+      },
+      {
+        "name": "Bonani Lodge (Assam Tourism)",
+        "address": "Central Range, Kohora",
+        "phone": "+91 3776 262423",
+        "website": null,
+        "note": "State tourism lodge; same number serves Banashree and Kunjaban lodges."
+      },
+      {
+        "name": "Homestaytion",
+        "address": "No. 1 Kohora, Kohora, Assam 785609",
+        "phone": "+91 70867 39600",
+        "website": null,
+        "note": "Homestay close to the Kohora gate; 4.9 from 85 Google reviews at time of search."
+      }
+    ],
+    "sources": [
+      "https://environmentandforest.assam.gov.in/frontimpotentdata/accommodation-in-around-kaziranga-0",
+      "https://iorahotels.com/iora-the-retreat-kaziranga/contact-us.html",
+      "https://kazirangaguesthouse.in/contact-us/",
+      "https://greenreedresortkaziranga.in/",
+      "https://www.google.com/travel/hotels/entity/ChkIwarBlu7Hiuh1Gg0vZy8xMWdncjdyZ2pmEAE"
+    ]
+  },
+  "rules": [
+    "Vehicles are allowed inside only between 07:30 and 15:00 (or dusk)",
+    "Entry, vehicle and camera fees are paid per trip at the range counter",
+    "Elephant safari runs in the early morning only and seats are limited — arrange the ticket the evening before",
+    "Stay in the vehicle or on the elephant; no getting down inside the park"
+  ],
+  "confidence_notes": "Gate coordinates, railway station names/codes, IATA codes, highway numbers, IUCN statuses and scientific names come from general reference knowledge and are approximate/unverified unless a source is named; distances are given only where a source excerpt stated them (otherwise null). Bird lists are representative species known for the area; the migrant origin/flyway attributions are general ornithological knowledge, not taken line-by-line from a checklist. Area: Wikipedia's main article says 378 sq km, the 1974 notification 429.93 sq km (used here as 430), and pages counting later additions give up to 1,090 sq km. Jeep timings differ slightly between sources (07:00 vs 07:30 start; afternoon 13:30–15:00 vs 14:00–15:30). Elephant fee: Sentinel Assam and most sources say ₹1,200/₹2,000 from 1 Nov 2025; Guwahati Plus and Waytoindia say ₹1,350/₹2,700. Entry fee and jeep hire figures are from travel guides only. Burapahar's 2026-27 opening status conflicted between reports. A weekly closure day and a mobile-phone ban were under consideration in 2026 (Assam Tribune headlines) but not confirmed. Jorhat distance to Kohora: 105 km from the airport (park page) vs 89 km from Jorhat town (forest department page); Guwahati airport 239–250 km. Furkating (commonly cited nearest railhead, roughly 75 km) and Jakhalabandha were not mentioned on any page seen, so distances are null. Elephant-safari start date conflicted (27 Oct vs 1 Nov 2026). Booking window not found. 'Well rated' could not be checked for the budget stays apart from Homestaytion."
+}

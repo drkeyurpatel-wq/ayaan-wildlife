@@ -1,0 +1,550 @@
+{
+  "slug": "mudumalai",
+  "name": "Mudumalai National Park & Tiger Reserve",
+  "type": "national_park",
+  "designations": [
+    "National Park",
+    "Tiger Reserve",
+    "Nilgiri Biosphere Reserve",
+    "Important Bird Area"
+  ],
+  "state": "Tamil Nadu",
+  "districts": [
+    "Nilgiris"
+  ],
+  "center": {
+    "lat": 11.58,
+    "lng": 76.58
+  },
+  "area_sq_km": 321,
+  "established": 1940,
+  "summary": "Mudumalai lies at the foot of the Nilgiris where Tamil Nadu, Karnataka and Kerala meet, next to Bandipur and Wayanad. It is known for elephants, gaur and the century-old Theppakadu elephant camp, and for some of South India's last breeding vultures in the Moyar valley. Only Forest Department vehicles run safaris, from the Theppakadu reception.",
+  "forest_types": [
+    "dry_deciduous",
+    "moist_deciduous",
+    "thorn_scrub",
+    "semi_evergreen"
+  ],
+  "forest_notes": "Teak-rich moist deciduous forest in the west, dry deciduous in the centre and thorn scrub towards Masinagudi and the Moyar gorge.",
+  "flagship_species": [
+    "Asian Elephant",
+    "Bengal Tiger",
+    "Gaur",
+    "Dhole",
+    "White-rumped Vulture"
+  ],
+  "mammals": [
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Dhole (Asiatic Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Four-horned Antelope",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Tufted Gray Langur",
+      "scientific": "Semnopithecus priam",
+      "iucn": "NT",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile",
+    "Indian Rock Python",
+    "Bengal Monitor",
+    "Indian Star Tortoise",
+    "King Cobra (rare)"
+  ],
+  "birds": {
+    "species_count": 260,
+    "resident": [
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Malabar Parakeet (Blue-winged Parakeet)",
+        "scientific": "Psittacula columboides"
+      },
+      {
+        "name": "White-cheeked Barbet",
+        "scientific": "Psilopogon viridis"
+      },
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "Grey-headed Bulbul",
+        "scientific": "Brachypodius priocephalus"
+      },
+      {
+        "name": "White-rumped Vulture",
+        "scientific": "Gyps bengalensis"
+      },
+      {
+        "name": "Red-headed Vulture",
+        "scientific": "Sarcogyps calvus"
+      },
+      {
+        "name": "Indian Vulture",
+        "scientific": "Gyps indicus"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Malabar Whistling Thrush",
+        "scientific": "Myophonus horsfieldii"
+      },
+      {
+        "name": "White-bellied Woodpecker",
+        "scientific": "Dryocopus javensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayan foothills / central India (within the subcontinent)",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalaya / Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blyth's Reed Warbler",
+        "scientific": "Acrocephalus dumetorum",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia / Russia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Blue Robin",
+        "scientific": "Larvivora brunnea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Brown Shrike",
+        "scientific": "Lanius cristatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia / East Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ashy Drongo",
+        "scientific": "Dicrurus leucophaeus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalaya / Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Booted Eagle",
+        "scientific": "Hieraaetus pennatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia / Southern Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://www.outlooktraveller.com/experiences/nature/tiger-reserves-of-tamil-nadu",
+      "https://datazone.birdlife.org/site/factsheet/mudumalai-national-park-iba-india",
+      "https://en.wikipedia.org/wiki/Mudumalai_National_Park"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No fixed annual closure found. The reserve has been shut at short notice for forest fires (e.g. February 2019), wildlife census and VIP visits.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.tamilnadutourism.tn.gov.in/destinations/masinagudi",
+      "https://www.dtnext.in/tamilnadu/2019/02/24/mudumalai-tiger-reserve-closed-for-tourists-after-fire"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Theppakadu Reception Centre",
+      "lat": 11.578,
+      "lng": 76.585,
+      "zones": [
+        "Mudumalai tourism zone",
+        "Theppakadu Elephant Camp"
+      ],
+      "nearest_railway": {
+        "name": "Udhagamandalam (Ooty)",
+        "code": "UAM",
+        "distance_km": 67
+      },
+      "major_railway": {
+        "name": "Mysuru Junction",
+        "code": "MYS",
+        "distance_km": 90
+      },
+      "nearest_airport": {
+        "name": "Mysuru (Mandakalli)",
+        "iata": "MYQ",
+        "distance_km": 95
+      },
+      "highway": "NH 181 (Mysuru-Gudalur-Ooty road)",
+      "nearest_town": "Gudalur (about 17 km); Masinagudi village (about 7 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "canter"
+    ],
+    "slots": [
+      {
+        "name": "Morning batch",
+        "time": null,
+        "months": "All year",
+        "note": "First gypsy leaves 06:30 and only once enough guests have boarded (older official page). Report at Theppakadu reception 30 minutes before the slot."
+      },
+      {
+        "name": "Afternoon batch",
+        "time": null,
+        "months": "All year",
+        "note": "Last vehicle leaves 17:00 (older official page). Exact slot times are shown on the booking site; one third-party guide lists 06:30, 08:00, 09:30, 14:00, 15:30 and 17:00."
+      },
+      {
+        "name": "Elephant camp feeding",
+        "time": "08:30–09:00 and 17:30–18:00",
+        "months": "All year",
+        "note": "Theppakadu Elephant Camp (official site)"
+      }
+    ],
+    "prices": [
+      {
+        "item": "Camper / Bolero safari - vehicle hire, whole vehicle (max 8 seats)",
+        "indian_inr": 4000,
+        "foreigner_inr": 4000,
+        "note": "Plus entry fee per person below. Example on the booking site: 2 Indian visitors + vehicle = ₹4,460 including GST.",
+        "as_of": "Official booking site excerpt, December 2026"
+      },
+      {
+        "item": "Entry fee, per person (added to safari booking)",
+        "indian_inr": 130,
+        "foreigner_inr": 400,
+        "note": "Foreign nationals book with passport.",
+        "as_of": "Official booking site excerpt, December 2026"
+      },
+      {
+        "item": "Bus safari (2.5 hours, 30 seats)",
+        "indian_inr": 800,
+        "foreigner_inr": null,
+        "note": "Shown as 'starting from ₹800'; unit and foreigner rate not clear from the excerpt.",
+        "as_of": "Official booking site excerpt, December 2026"
+      },
+      {
+        "item": "Jeep safari (3 hours)",
+        "indian_inr": 2500,
+        "foreigner_inr": null,
+        "note": "Shown as 'starting from ₹2,500'; unit not clear from the excerpt.",
+        "as_of": "Official booking site excerpt, December 2026"
+      },
+      {
+        "item": "Elephant camp visit (2 hours)",
+        "indian_inr": 500,
+        "foreigner_inr": null,
+        "note": "Shown as 'starting from ₹500'. An older official page lists camp entry at ₹30 Indian / ₹300 foreigner.",
+        "as_of": "Official booking site excerpt, December 2026"
+      }
+    ],
+    "extra_costs": "Camera permit: still ₹53, video ₹315 (official booking site).",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://mudumalaitigerreserve.tn.gov.in/",
+      "authority": "Tamil Nadu Forest Department - Mudumalai Tiger Reserve ('MTR BookingHub')",
+      "note": "Tickets are also sold at the Theppakadu reception, about 100 m off the main road. The site warns about fake booking websites in the reserve's name. An older site, mudumalaitigerreserve.com, still shows reserve information. Private jeep 'safaris' sold around Masinagudi are not Forest Department safaris. Cancellation: 10% forfeited if more than 7 days ahead; nothing refunded inside 24 hours or for no-shows."
+    },
+    "sources": [
+      "https://mudumalaitigerreserve.tn.gov.in/",
+      "https://mudumalaitigerreserve.tn.gov.in/activities",
+      "https://mudumalaitigerreserve.tn.gov.in/home-landing",
+      "https://mudumalaitigerreserve.tn.gov.in/policy",
+      "https://www.mudumalaitigerreserve.com/",
+      "https://nilgiris.nic.in/tourist-place/mudumalai-tiger-reserve/",
+      "https://www.forestopedia.com/tiger-reserves/mudumalai-tiger-reserve"
+    ],
+    "last_verified": null,
+    "collected_on": "2026-12-30"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Jungle Hut",
+        "address": "Bokkapuram, Masinagudi, The Nilgiris, Tamil Nadu 643223",
+        "phone": null,
+        "website": null,
+        "note": "Family-run 20-acre estate below the Nilgiri slopes; phone seen only on an aggregator, so not given."
+      },
+      {
+        "name": "Jungle Retreat",
+        "address": "Bokkapuram, Masinagudi PO, The Nilgiris, Tamil Nadu 643223",
+        "phone": null,
+        "website": null,
+        "note": "Long-running wildlife lodge; no official contact page found."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Theppakadu Log House (Forest Department)",
+        "address": "Theppakadu, Mudumalai Tiger Reserve, The Nilgiris, Tamil Nadu",
+        "phone": null,
+        "website": "https://mudumalaitigerreserve.tn.gov.in/",
+        "note": "Elite Suite (Tectona) shown at ₹5,510 per night incl. GST and fees for 31 Dec 2026 (a peak date). Booked on the official site."
+      },
+      {
+        "name": "Sylvan Lodge (Forest Department)",
+        "address": "Theppakadu, Mudumalai Tiger Reserve, The Nilgiris, Tamil Nadu",
+        "phone": null,
+        "website": "https://mudumalaitigerreserve.tn.gov.in/",
+        "note": "Listed with other Forest Department rooms; tariff not found."
+      },
+      {
+        "name": "Theppakadu dormitories, Abhayaranyam and Masinagudi rest houses (Forest Department)",
+        "address": "Theppakadu / Abhayaranyam / Masinagudi, Mudumalai Tiger Reserve, The Nilgiris, Tamil Nadu",
+        "phone": null,
+        "website": "https://mudumalaitigerreserve.tn.gov.in/",
+        "note": "Bed counts are listed but no tariff was found."
+      }
+    ],
+    "sources": [
+      "https://mudumalaitigerreserve.tn.gov.in/",
+      "https://www.mudumalaitigerreserve.com/accommadation",
+      "https://www.bharatonline.com/hotels/masinagudi/jungle-hut.php",
+      "https://lbb.in/delhi/live-on-the-wild-side-jungle-retreat",
+      "https://www.inkl.com/news/closure-notices-issued-to-55-homestays-and-resorts-in-mtr-buffer-zone"
+    ]
+  },
+  "rules": [
+    "Book only on the official site or at Theppakadu reception",
+    "Report 30 minutes before the slot",
+    "Foreign nationals need a passport",
+    "No private vehicles or private jeeps for safari inside the reserve",
+    "No stopping, feeding animals or getting out on the highway through the reserve",
+    "No plastic"
+  ],
+  "confidence_notes": "Species lists, IUCN categories, sighting chances, migrant months/origins, coordinates, rail/air distances and highway names are from general reference knowledge, are approximate, and were not checked against a page. Mudumalai specifics: (1) Third-party fees conflict widely (vehicle ₹4,200 vs ₹4,000; bus ₹340/₹350/₹135; elephant items); only figures from the official booking-site excerpts are recorded, and three of them are 'starting from' prices whose unit is unclear. (2) Exact safari slot times were not confirmed from the official site. Booking window not found. (3) No reception phone number was found on an official page; numbers on aggregator pages were left out. (4) Tiger reserve area (about 688 sq km) and the bird count (260+ from a magazine guide) are not confirmed; 321 sq km and 'protected since 1940' were. (5) IMPORTANT for stays: news reports describe closure notices to 55 homestays and resorts in the buffer zone, earlier sealing of resorts in the Sigur elephant corridor, and (September 2026) court-ordered limits on tourist vehicles on the Kalhatty ghat road with a 200-vehicle quota and a protest shutdown in Masinagudi. Whether Jungle Hut and Jungle Retreat are affected was not checked - confirm they are operating before listing. No budget stay could be confirmed. (6) Coordinates and distances are approximate; Ooty station is about 36 km by the steep Kalhatty road (restricted) or about 67 km via Gudalur. Coimbatore (CJB) and Kozhikode (CCJ) airports are alternatives at roughly 130-150 km."
+}

@@ -1,0 +1,565 @@
+{
+  "slug": "kali-dandeli",
+  "name": "Kali Tiger Reserve (Dandeli-Anshi)",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve",
+    "National Park (Anshi)",
+    "Wildlife Sanctuary (Dandeli)"
+  ],
+  "state": "Karnataka",
+  "districts": [
+    "Uttara Kannada"
+  ],
+  "center": {
+    "lat": 15.05,
+    "lng": 74.45
+  },
+  "area_sq_km": 1345.6,
+  "established": 2007,
+  "summary": "Kali Tiger Reserve joins Dandeli Wildlife Sanctuary and Anshi National Park in the wet forests of the northern Western Ghats along the Kali river. It is better for hornbills, giant squirrels and forest birding than for big cats, though it is one of the few places with regular black panther (melanistic leopard) records. River rafting, a canopy walk and state-run nature camps make it an easy family stop.",
+  "forest_types": [
+    "moist_deciduous",
+    "semi_evergreen",
+    "tropical_wet_evergreen"
+  ],
+  "forest_notes": "Teak-and-bamboo moist deciduous forest around Dandeli, turning to semi-evergreen and wet evergreen forest towards Anshi and Castle Rock.",
+  "flagship_species": [
+    "Leopard (incl. melanistic 'black panther')",
+    "Great Hornbill",
+    "Malabar Pied Hornbill",
+    "Indian Giant Squirrel",
+    "Bengal Tiger"
+  ],
+  "mammals": [
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Leopard (incl. melanistic form)",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Dhole (Asiatic Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Muntjac (Barking Deer)",
+      "scientific": "Muntiacus muntjak",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Black-footed Gray Langur",
+      "scientific": "Semnopithecus hypoleucos",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "King Cobra",
+    "Mugger Crocodile",
+    "Malabar Pit Viper",
+    "Draco (Southern Flying Lizard)",
+    "Indian Rock Python"
+  ],
+  "birds": {
+    "species_count": 200,
+    "resident": [
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Malabar Pied Hornbill",
+        "scientific": "Anthracoceros coronatus"
+      },
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "Flame-throated Bulbul",
+        "scientific": "Rubigula gularis"
+      },
+      {
+        "name": "Yellow-browed Bulbul",
+        "scientific": "Acritillas indica"
+      },
+      {
+        "name": "Dark-fronted Babbler",
+        "scientific": "Dumetia atriceps"
+      },
+      {
+        "name": "Brown-cheeked Fulvetta",
+        "scientific": "Alcippe poioicephala"
+      },
+      {
+        "name": "Grey-fronted Green Pigeon",
+        "scientific": "Treron affinis"
+      },
+      {
+        "name": "Malabar Barbet",
+        "scientific": "Psilopogon malabaricus"
+      },
+      {
+        "name": "Little Spiderhunter",
+        "scientific": "Arachnothera longirostra"
+      },
+      {
+        "name": "Sri Lanka Frogmouth",
+        "scientific": "Batrachostomus moniliger"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Rusty-tailed Flycatcher",
+        "scientific": "Ficedula ruficauda",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Western Himalaya / Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blyth's Reed Warbler",
+        "scientific": "Acrocephalus dumetorum",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia / Russia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Blue Robin",
+        "scientific": "Larvivora brunnea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayan foothills / central India (within the subcontinent)",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalaya / Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Asian Brown Flycatcher",
+        "scientific": "Muscicapa dauurica",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya / East Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Forest Wagtail",
+        "scientific": "Dendronanthus indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Russian Far East / north-east China",
+        "flyway": "East Asian-Australasian Flyway (winters in south-west India)"
+      },
+      {
+        "name": "Ashy Drongo",
+        "scientific": "Dicrurus leucophaeus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://birdingplaces.eu/birdingplaces/india/old-magazine-house",
+      "https://guides.travel.sygic.com/production/en/Anshi_National_Park",
+      "https://en.wikipedia.org/wiki/Kali_Tiger_Reserve"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "Safari is reported as usually closed in the monsoon, June-September (travel guide, not an official notice)",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.trawell.in/karnataka/dandeli/jeep-safari-kulgi"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Phansoli (Pansoli) safari reporting point",
+      "lat": 15.19,
+      "lng": 74.58,
+      "zones": [
+        "Phansoli range, Dandeli Wildlife Sanctuary"
+      ],
+      "nearest_railway": {
+        "name": "Alnavar Junction",
+        "code": "LWR",
+        "distance_km": 45
+      },
+      "major_railway": {
+        "name": "SSS Hubballi Junction",
+        "code": "UBL",
+        "distance_km": 85
+      },
+      "nearest_airport": {
+        "name": "Hubballi",
+        "iata": "HBX",
+        "distance_km": 85
+      },
+      "highway": "Dharwad/Hubballi-Haliyal-Dandeli state highway (from NH 48)",
+      "nearest_town": "Dandeli (about 12-15 km)"
+    },
+    {
+      "name": "Kulgi Nature Camp",
+      "lat": 15.16,
+      "lng": 74.63,
+      "zones": [
+        "Kulgi range"
+      ],
+      "nearest_railway": {
+        "name": "Alnavar Junction",
+        "code": "LWR",
+        "distance_km": 45
+      },
+      "major_railway": {
+        "name": "SSS Hubballi Junction",
+        "code": "UBL",
+        "distance_km": 85
+      },
+      "nearest_airport": {
+        "name": "Hubballi",
+        "iata": "HBX",
+        "distance_km": 85
+      },
+      "highway": "Dandeli-Ambikanagar-Yellapur road",
+      "nearest_town": "Dandeli (11 km)"
+    },
+    {
+      "name": "Castle Rock Adventure Camp",
+      "lat": 15.4,
+      "lng": 74.33,
+      "zones": [
+        "Castle Rock range"
+      ],
+      "nearest_railway": {
+        "name": "Castle Rock",
+        "code": "CLR",
+        "distance_km": 2
+      },
+      "major_railway": {
+        "name": "Londa Junction",
+        "code": "LD",
+        "distance_km": 25
+      },
+      "nearest_airport": {
+        "name": "Goa (Dabolim)",
+        "iata": "GOI",
+        "distance_km": 85
+      },
+      "highway": "Off NH 748 (Belagavi-Goa via Anmod)",
+      "nearest_town": "Londa (about 25 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "walking",
+      "boat"
+    ],
+    "slots": [
+      {
+        "name": "Morning",
+        "time": "06:00–08:00",
+        "months": "Oct–May",
+        "note": "Time as shown on the reserve's site; another guide gives 06:00–09:00. Report at Phansoli 15 minutes early (Karnataka Tourism)."
+      },
+      {
+        "name": "Evening",
+        "time": "16:00–18:00",
+        "months": "Oct–May",
+        "note": "Another guide gives 15:00–18:00."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Jeep safari, per person",
+        "indian_inr": 600,
+        "foreigner_inr": null,
+        "note": "'Starts from ₹600' on the reserve's site. Karnataka Tourism says ₹450 per person; older guides say ₹100 entry + ₹400 safari. No foreigner rate found.",
+        "as_of": "Undated page on kalitigerreserve.org (possibly several years old)"
+      },
+      {
+        "item": "Castle Rock 50 km jungle ride (4 hours), per person",
+        "indian_inr": 750,
+        "foreigner_inr": null,
+        "note": "From the reserve's site",
+        "as_of": "Undated page on kalitigerreserve.org"
+      },
+      {
+        "item": "Canopy walk entry, per person",
+        "indian_inr": 500,
+        "foreigner_inr": null,
+        "note": "From the reserve's site",
+        "as_of": "Undated page on kalitigerreserve.org"
+      }
+    ],
+    "extra_costs": "Guided jungle trek at Anshi about ₹550 per person (06:00–08:00 and 16:00–18:00). White-water rafting on the Kali is sold separately by Jungle Lodges and private operators (JLR lists from ₹1,500).",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://kalitigerreserve.org/",
+      "authority": "Karnataka Forest Department - Kali Tiger Reserve, Dandeli",
+      "note": "This is the reserve's own site (office: Kali Tiger Reserve, near Govt. Timber Depot, Dandeli 581325; phone 08284-231585, also given by Karnataka Tourism) but it is not a .gov.in address and the pages look old - phone the office to confirm. Full payment in advance, photo ID for every guest, limited safaris per day; canter safari needs at least 6 seats. Tickets are also sold on the spot at Kulgi / Phansoli.",
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://kalitigerreserve.org/",
+      "https://kalitigerreserve.org/?p=104",
+      "https://kalitigerreserve.org/contact-us/",
+      "https://kalitigerreserve.org/terms-services/",
+      "https://kalitigerreserve.org/jungle-ride/",
+      "https://kalitigerreserve.org/canopy-walk/",
+      "https://karnatakatourism.org/en/experiences/kali-tiger-reserve",
+      "https://www.trawell.in/karnataka/dandeli/jeep-safari-kulgi"
+    ],
+    "last_verified": null,
+    "collected_on": "2026-12-30"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Hornbill River Resort",
+        "address": "Ambeli Village, near Supa Dam, Ganeshgudi Post, Joida Taluk, Uttara Kannada, Karnataka 581365",
+        "phone": null,
+        "website": null,
+        "note": "Riverside cottages and tree houses on the Kali; phone not found on any page seen."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Kali Adventure Camp (Jungle Lodges & Resorts, Govt. of Karnataka)",
+        "address": "Kogilban, Haliyal Taluk, Dandeli, Uttara Kannada, Karnataka 581325",
+        "phone": "+91 80 4055 4055",
+        "website": "https://www.junglelodges.com/",
+        "note": "Phone is the JLR central booking line. JLR page shows from ₹2,006 per person (twin sharing), undated."
+      },
+      {
+        "name": "Old Magazine House (Jungle Lodges & Resorts)",
+        "address": "Ganeshgudi, Joida Taluk, Londa-Dandeli Road, Uttara Kannada, Karnataka 581365",
+        "phone": "+91 80 4055 4055",
+        "website": "https://www.junglelodges.com/",
+        "note": "Famous bird hide; best October-March. Phone is the JLR central booking line; from about ₹2,307 per person on a JLR page (undated)."
+      },
+      {
+        "name": "Kulgi Nature Camp (Forest Department)",
+        "address": "Kulgi, 11 km from Dandeli on the Ambikanagar road, Uttara Kannada, Karnataka",
+        "phone": "+91 8284 231585",
+        "website": "https://kalitigerreserve.org/kulgi-nature-education-camps/",
+        "note": "Phone is the Kali Tiger Reserve office in Dandeli. Tents about ₹1,400, cottages ₹1,960, dormitory ₹840 per person per day with food on one page; other pages on the same site show different figures."
+      }
+    ],
+    "sources": [
+      "https://www.bharatonline.com/hotels/dandeli/hornbill-river-resort.php",
+      "https://thekarnatakatourism.com/eco-resorts/kali-adventure-camp.php",
+      "https://thekarnatakatourism.com/eco-resorts/old-magazine-house.php",
+      "https://www.junglelodges.com/?p=206",
+      "https://www.junglelodges.com/dasara/",
+      "https://kalitigerreserve.org/kulgi-nature-education-camps/",
+      "https://kalitigerreserve.org/contact-us/"
+    ]
+  },
+  "rules": [
+    "Photo ID needed for every guest when booking",
+    "Report 15 minutes before departure",
+    "No getting down from the vehicle",
+    "No plastic, no loud noise, no feeding animals"
+  ],
+  "confidence_notes": "Species lists, IUCN categories, sighting chances, migrant months/origins, coordinates, rail/air distances and highway names are from general reference knowledge, are approximate, and were not checked against a page. Kali specifics: (1) Safari price conflicts: ₹600 (reserve site) vs ₹450 (Karnataka Tourism) vs ₹100 + ₹400 (trawell) vs older ₹400 + guide ₹500 (Outlook). Timings conflict too (06:00-08:00/16:00-18:00 vs 06:00-09:00/15:00-18:00). No foreigner rate anywhere. (2) kalitigerreserve.org describes itself as the reserve's site and its phone matches the Director's office number quoted elsewhere, but it is not a government domain and some pages are 3+ years old; one search excerpt read it as a booking/tourism site. Its contact page shows '(+91) 82842-95973 | 82842-31585', read here as 08284-295973 / 08284-231585; another number, 9481995607, also appears. (3) Monsoon closure (June-September) is from one travel guide only. (4) Area: 1,345.6 sq km (Wikipedia infobox), 1,300 in its text, 1,425 on the Wildlife Institute page; core 814.88. Renamed Kali Tiger Reserve in December 2015. (5) Bird count 'about 200' is from a travel guide; the checklist is likely longer. Migrants other than Blue-capped Rock Thrush, Rusty-tailed Flycatcher and Blyth's Reed Warbler were not confirmed by a page. (6) Phansoli, Kulgi and Castle Rock coordinates and all distances are approximate; Castle Rock station code and highway numbers are from memory. Belagavi (IXG) and Goa airports are alternatives. (7) No well-rated budget stay could be confirmed, so the list is empty; other old phone numbers seen for JLR properties (94492-44567, 08383-256301) were left out."
+}

@@ -1,0 +1,446 @@
+{
+  "slug": "keibul-lamjao",
+  "name": "Keibul Lamjao National Park",
+  "type": "national_park",
+  "designations": [
+    "Part of Loktak Lake Ramsar Site",
+    "UNESCO World Heritage Tentative List (Keibul Lamjao Conservation Area)"
+  ],
+  "state": "Manipur",
+  "districts": [
+    "Bishnupur"
+  ],
+  "center": {
+    "lat": 24.48,
+    "lng": 93.83
+  },
+  "area_sq_km": 40,
+  "established": 1977,
+  "summary": "The world's only floating national park: a mat of phumdi (floating vegetation) at the south-western end of Loktak Lake. It is the last natural home of the sangai, Manipur's brow-antlered 'dancing' deer, which is watched from hill watchtowers or a canoe at dawn. Sanctuary in 1966, national park on 28 March 1977.",
+  "forest_types": [
+    "wetland",
+    "grassland"
+  ],
+  "forest_notes": "Floating phumdi marsh of reeds and grasses on Loktak Lake, with three small hills (Pabot, Toya, Chingjao).",
+  "flagship_species": [
+    "Sangai (Manipur Brow-antlered Deer)"
+  ],
+  "mammals": [
+    {
+      "name": "Sangai (Manipur Brow-antlered Deer)",
+      "scientific": "Rucervus eldii eldii",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Hog Deer",
+      "scientific": "Axis porcinus",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Eurasian Otter",
+      "scientific": "Lutra lutra",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Large Indian Civet",
+      "scientific": "Viverra zibetha",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Small Indian Civet",
+      "scientific": "Viverricula indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [
+    "Burmese Python",
+    "King Cobra",
+    "Banded Krait"
+  ],
+  "birds": {
+    "species_count": 121,
+    "resident": [
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica"
+      },
+      {
+        "name": "Pheasant-tailed Jacana",
+        "scientific": "Hydrophasianus chirurgus"
+      },
+      {
+        "name": "Bronze-winged Jacana",
+        "scientific": "Metopidius indicus"
+      },
+      {
+        "name": "Grey-headed Swamphen",
+        "scientific": "Porphyrio poliocephalus"
+      },
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Black-necked Stork",
+        "scientific": "Ephippiorhynchus asiaticus"
+      },
+      {
+        "name": "Little Grebe",
+        "scientific": "Tachybaptus ruficollis"
+      },
+      {
+        "name": "Purple Heron",
+        "scientific": "Ardea purpurea"
+      },
+      {
+        "name": "White-breasted Waterhen",
+        "scientific": "Amaurornis phoenicurus"
+      },
+      {
+        "name": "Pied Kingfisher",
+        "scientific": "Ceryle rudis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Ferruginous Duck",
+        "scientific": "Aythya nyroca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia / Tibetan Plateau",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Baer's Pochard",
+        "scientific": "Aythya baeri",
+        "kind": "winter_visitor",
+        "months_present": [
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Russian Far East / north-east China (rare; not seen in the January 2024 count)",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia / northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia / Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia / northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia / northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Tufted Duck",
+        "scientific": "Aythya fuligula",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia / northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Pochard",
+        "scientific": "Aythya ferina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia / Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Coot",
+        "scientific": "Fulica atra",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central and northern Asia (some resident)",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau / Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://bishnupur.nic.in/tourist-place/keibul-lamjao-national-park/",
+      "https://whc.unesco.org/en/tentativelists/6086/",
+      "https://www.thesangaiexpress.com/Encyc/2024/1/26/IMPHAL-Jan-25-DIPR-Ornithologists-conducting-a-head-count-of-migratory-water-birds-at-Manipur-s-Loktak-Lak.html",
+      "https://www.easternmirrornagaland.com/migratory-waterbirds-population-dwindle",
+      "https://nenow.in/north-east-news/manipur/manipur-migratory-birds-china-siberia-loktak-lake.html",
+      "https://en.wikipedia.org/wiki/Keibul_Lamjao_National_Park"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": null,
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://bishnupur.nic.in/tourist-place/keibul-lamjao-national-park/",
+      "https://www.parksandwildlifeindia.com/parks/keibul-lamjao-national-park",
+      "https://en.wikivoyage.org/wiki/Keibul_Lamjao_National_Park"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Keibul Lamjao main entrance (via Moirang)",
+      "lat": 24.479,
+      "lng": 93.816,
+      "zones": [
+        "Watchtowers",
+        "Phumdi canoe channel"
+      ],
+      "nearest_railway": {
+        "name": "Jiribam",
+        "code": "JRBM",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Dimapur",
+        "code": "DMV",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Imphal (Bir Tikendrajit International)",
+        "iata": "IMF",
+        "distance_km": null
+      },
+      "highway": "NH 2 (Imphal–Moirang, Tiddim Road), then local road from Moirang",
+      "nearest_town": "Moirang (10 km); Imphal (53 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "boat",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": null,
+        "months": "All year",
+        "note": "No official hours found; travel sites give 06:00–16:00, 06:30–17:00, 09:00–17:00 and 09:00–18:00. Sangai are best looked for from the watchtowers at first light (about 06:00–10:00) or 15:30–17:00."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Park entry, per person",
+        "indian_inr": 30,
+        "foreigner_inr": 200,
+        "note": "₹30 also applies to South Asian citizens. From Wikivoyage and several travel sites — not confirmed on a Manipur government page; a few sites claim entry is free.",
+        "as_of": "Undated (Wikivoyage; repeated by 2026 travel pages)"
+      },
+      {
+        "item": "Boat / canoe ride",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "No official rate. Quotes range from ₹100 per person and ₹200–300 per boat (4–5 people, negotiable) to ₹2,000 for an hour.",
+        "as_of": null
+      }
+    ],
+    "extra_costs": "Camera fees are charged extra and differ for amateur and professional equipment (amounts not found).",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Manipur Forest Department (Keibul Lamjao National Park)",
+      "note": "No online booking — tickets are bought at the park entrance. Indian visitors who are not Manipur residents need a Manipur Inner Line Permit (temporary permit, applied for at https://manipurilponline.mn.gov.in/ or on arrival at Imphal airport). Foreign nationals may need a Protected Area Permit — its current status was not confirmed, so check before travel. Check the current security situation in Bishnupur district before visiting."
+    },
+    "sources": [
+      "https://en.wikivoyage.org/wiki/Keibul_Lamjao_National_Park",
+      "https://www.gosahin.com/places-to-visit/keibul-lamjao-national-park/",
+      "https://bishnupur.nic.in/tourist-place/keibul-lamjao-national-park/",
+      "https://manipurilponline.mn.gov.in/aboutIlp.aspx",
+      "https://assamtribune.com/north-east/now-get-your-ilp-in-3-minutes-manipur-launches-digital-system-at-imphal-airport-1584028"
+    ],
+    "last_verified": null,
+    "collected_on": "2026-12-30"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Sendra Park & Resort by The Classic",
+        "address": "Sendra island, Loktak Lake, near Moirang (about 30 km from Imphal per the hotel)",
+        "phone": null,
+        "website": "https://www.classicgroupofhotels.com/sendra-resort/",
+        "note": "6 rooms and 4 cottages overlooking the lake; no current phone found (an old guide lists 08974061338)."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Yaiphaba",
+        "address": "Moirang",
+        "phone": null,
+        "website": null,
+        "note": "Mid-range hotel with restaurant, named in travel guides; no contact found."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Forest Rest House, Phubala",
+        "address": "Phubala, beside Loktak Lake",
+        "phone": null,
+        "website": null,
+        "note": "Forest Department rest house; an older guide says to enquire at the tourist office in Imphal."
+      },
+      {
+        "name": "Forest Department rest houses, Keibul Lamjao",
+        "address": "Inside the park",
+        "phone": null,
+        "website": null,
+        "note": "The district site says the Forest Department maintains two rest houses with the watchtowers; booking contact not found."
+      },
+      {
+        "name": "Loktak Aquamarine Floating Homestay",
+        "address": "Thanga village, Loktak Lake",
+        "phone": null,
+        "website": null,
+        "note": "Floating homestay named in a travel guide (about ₹800–1,500 a night); no contact found."
+      }
+    ],
+    "sources": [
+      "https://www.classicgroupofhotels.com/sendra-resort/",
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/loktak-lake-island-sea",
+      "https://bishnupur.nic.in/tourist-place/keibul-lamjao-national-park/",
+      "https://northeastindiaconnect.com/loktak-lake-travel-guide/"
+    ]
+  },
+  "rules": [
+    "Carry the Inner Line Permit and photo ID",
+    "Camera fees are charged separately",
+    "Sangai are viewed from watchtowers or boats — do not walk out onto the phumdi unaccompanied"
+  ],
+  "confidence_notes": "Gate coordinates, railway station names/codes, IATA codes, highway numbers, IUCN statuses and scientific names come from general reference knowledge and are approximate/unverified unless a source is named; distances are given only where a source excerpt stated them (otherwise null). Bird lists are representative species known for the area; the migrant origin/flyway attributions are general ornithological knowledge, not taken line-by-line from a checklist. No phone numbers could be verified for any stay, so all are null. Coordinates: Wikipedia's infobox (24°30′N 93°46′E) is the point for Moirang town, while the Sangai article gives 24°27′–24°31′N, 93°53′–93°55′E; the centre and gate used here are approximate and should be checked on a map. Area: 40 sq km is the usual figure; Wikipedia also notes the reserve area was cut from 4,000 ha to 2,160 ha in 1998. Sanctuary year is 1966 on most pages, 1969 on one. Entry fee (₹30/₹200) is from Wikivoyage and travel sites only; no Manipur Forest Department page with fees, hours or a closure period was found, and opening hours conflict widely. Distance from Imphal: 53 km (Wikivoyage, Incredible India), 50–55 km (Manipur Tourism), 40 km (one guide); airport distance not stated clearly. Railway: sources name Jiribam as the nearest station (distance not given; it is over 200 km by road and the Jiribam–Imphal line was still incomplete when checked) — Dimapur is the usual alternative. Bird total 121 is from an 18-month survey of the lake and park (69 waterbirds); a travel site claims 230+. Winter waterbird counts at Loktak fell sharply by January 2024. A travel guide cites a 2026 census of 172 sangai and 375 hog deer; not verified. The mammal list beyond sangai, hog deer and otter is from general references. Manipur ILP validity conflicts on the official portal itself (30 days vs 15 days in an older PDF); ₹100 fee unconfirmed. Whether the Protected Area Permit for foreigners is currently enforced, and the current law-and-order situation, could not be established."
+}

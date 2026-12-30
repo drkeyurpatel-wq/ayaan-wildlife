@@ -1,0 +1,543 @@
+{
+  "slug": "anamalai",
+  "name": "Anamalai Tiger Reserve (Indira Gandhi Wildlife Sanctuary & National Park, Topslip)",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve",
+    "National Park",
+    "Wildlife Sanctuary",
+    "Anamalai Elephant Reserve",
+    "Western Ghats UNESCO World Heritage Site (Grass Hills and Karian Shola components)"
+  ],
+  "state": "Tamil Nadu",
+  "districts": [
+    "Coimbatore",
+    "Tiruppur"
+  ],
+  "center": {
+    "lat": 10.42,
+    "lng": 77.05
+  },
+  "area_sq_km": 1479.87,
+  "established": 1976,
+  "summary": "Anamalai covers the high Anamalai hills south of Pollachi, from dry scrub at the foothills up through rainforest to shola-grassland above 2,000 m. It is one of the best places to see lion-tailed macaque, Nilgiri tahr, Nilgiri langur and great hornbill, mostly around Valparai and Topslip. Visitor access is limited to Topslip, the Kozhikamuthi elephant camp, the Valparai road and Amaravathi.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen",
+    "moist_deciduous",
+    "dry_deciduous",
+    "thorn_scrub",
+    "shola_grassland"
+  ],
+  "forest_notes": "Thorn scrub and dry deciduous forest on the lower slopes, teak and bamboo moist deciduous forest at Topslip, rainforest around Valparai and shola-grassland on the Grass Hills.",
+  "flagship_species": [
+    "Lion-tailed Macaque",
+    "Nilgiri Tahr",
+    "Asian Elephant",
+    "Great Hornbill",
+    "Bengal Tiger"
+  ],
+  "mammals": [
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Lion-tailed Macaque",
+      "scientific": "Macaca silenus",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgiri Langur",
+      "scientific": "Semnopithecus johnii",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Nilgiri Tahr",
+      "scientific": "Nilgiritragus hylocrius",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Dhole (Asiatic Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Indian Muntjac (Barking Deer)",
+      "scientific": "Muntiacus muntjak",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Nilgiri Marten",
+      "scientific": "Martes gwatkinsii",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile (Amaravathi)",
+    "King Cobra",
+    "Large-scaled Pit Viper",
+    "Anamalai Spiny Lizard",
+    "Indian Rock Python"
+  ],
+  "birds": {
+    "species_count": 250,
+    "resident": [
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "Malabar Parakeet (Blue-winged Parakeet)",
+        "scientific": "Psittacula columboides"
+      },
+      {
+        "name": "White-bellied Treepie",
+        "scientific": "Dendrocitta leucogastra"
+      },
+      {
+        "name": "Nilgiri Wood Pigeon",
+        "scientific": "Columba elphinstonii"
+      },
+      {
+        "name": "Nilgiri Flycatcher",
+        "scientific": "Eumyias albicaudatus"
+      },
+      {
+        "name": "Black-and-orange Flycatcher",
+        "scientific": "Ficedula nigrorufa"
+      },
+      {
+        "name": "White-bellied Blue Flycatcher",
+        "scientific": "Cyornis pallidipes"
+      },
+      {
+        "name": "Crimson-backed Sunbird",
+        "scientific": "Leptocoma minima"
+      },
+      {
+        "name": "Malabar Whistling Thrush",
+        "scientific": "Myophonus horsfieldii"
+      },
+      {
+        "name": "Sri Lanka Frogmouth",
+        "scientific": "Batrachostomus moniliger"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Blue Robin",
+        "scientific": "Larvivora brunnea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayan foothills / central India (within the subcontinent)",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalaya / Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Large-billed Leaf Warbler",
+        "scientific": "Phylloscopus magnirostris",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Tytler's Leaf Warbler",
+        "scientific": "Phylloscopus tytleri",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Western Himalaya (Kashmir)",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blyth's Reed Warbler",
+        "scientific": "Acrocephalus dumetorum",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia / Russia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Rusty-tailed Flycatcher",
+        "scientific": "Ficedula ruficauda",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Western Himalaya / Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalaya / Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ashy Drongo",
+        "scientific": "Dicrurus leucophaeus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://vajiramandravi.com/current-affairs/anamalai-tiger-reserve-in-tamil-nadu/",
+      "https://en.wikipedia.org/wiki/Anamalai_Tiger_Reserve"
+    ]
+  },
+  "season": {
+    "open_months": null,
+    "closed_period": "Not confirmed. One older guide says the sanctuary closes 15 February-15 April (fire season); no current official notice was found.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      5
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://agritech.tnau.ac.in/forestry/forestry_ecotourism_indira.html",
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/indira_gandhi_wildlife_sanctuary/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Sethumadai check post (road to Topslip)",
+      "lat": 10.5,
+      "lng": 76.89,
+      "zones": [
+        "Topslip (Ulandy range)",
+        "Kozhikamuthi Elephant Camp"
+      ],
+      "nearest_railway": {
+        "name": "Pollachi Junction",
+        "code": "POY",
+        "distance_km": 25
+      },
+      "major_railway": {
+        "name": "Coimbatore Junction",
+        "code": "CBE",
+        "distance_km": 70
+      },
+      "nearest_airport": {
+        "name": "Coimbatore International",
+        "iata": "CJB",
+        "distance_km": 80
+      },
+      "highway": "Pollachi-Anaimalai-Sethumadai-Topslip road (off NH 83 at Pollachi)",
+      "nearest_town": "Pollachi (about 25 km); Topslip is a further 12 km uphill"
+    },
+    {
+      "name": "Aliyar check post (Valparai ghat road)",
+      "lat": 10.48,
+      "lng": 76.97,
+      "zones": [
+        "Monkey Falls",
+        "Valparai plateau",
+        "Loam's View (Nilgiri tahr)"
+      ],
+      "nearest_railway": {
+        "name": "Pollachi Junction",
+        "code": "POY",
+        "distance_km": 25
+      },
+      "major_railway": {
+        "name": "Coimbatore Junction",
+        "code": "CBE",
+        "distance_km": 70
+      },
+      "nearest_airport": {
+        "name": "Coimbatore International",
+        "iata": "CJB",
+        "distance_km": 80
+      },
+      "highway": "SH 78 (Pollachi-Valparai road)",
+      "nearest_town": "Pollachi (about 25 km)"
+    },
+    {
+      "name": "Amaravathi (crocodile farm and dam)",
+      "lat": 10.42,
+      "lng": 77.26,
+      "zones": [
+        "Amaravathi range"
+      ],
+      "nearest_railway": {
+        "name": "Udumalaipettai",
+        "code": "UDT",
+        "distance_km": 25
+      },
+      "major_railway": {
+        "name": "Coimbatore Junction",
+        "code": "CBE",
+        "distance_km": 95
+      },
+      "nearest_airport": {
+        "name": "Coimbatore International",
+        "iata": "CJB",
+        "distance_km": 95
+      },
+      "highway": "Udumalpet-Munnar road (off NH 83 at Udumalpet)",
+      "nearest_town": "Udumalaipettai (about 25 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "canter",
+      "jeep",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Check post hours (entry and exit)",
+        "time": "07:00–16:00",
+        "months": null,
+        "note": "Two travel guides agree; seasonal changes possible."
+      },
+      {
+        "name": "Forest Department vehicle safari from Topslip",
+        "time": null,
+        "months": null,
+        "note": "Guides disagree: 06:30-09:30, 07:30-10:00, or 07:00-10:00 and 15:00-17:00. Cancelled in heavy rain."
+      },
+      {
+        "name": "Kozhikamuthi elephant camp",
+        "time": "08:00–09:00 and 16:00–17:00",
+        "months": null,
+        "note": "From one travel guide"
+      }
+    ],
+    "prices": [],
+    "extra_costs": "No official tariff was found. Unverified travel-guide figures: entry about ₹25-80 per person, car ₹75-150, still camera ₹50, shared Forest Department vehicle safari about ₹150-300 per person. Foreigner rates not found.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Tamil Nadu Forest Department - Field Director / Wildlife Warden, Anamalai Tiger Reserve, 178 Meenkarai Road, Pollachi 642001",
+      "note": "No official online booking site for Topslip could be confirmed. Guides say entry permits and Topslip rooms are issued by the Wildlife Warden's office in Pollachi (Mon-Fri, 09:00-17:00) and that safari seats are bought at Topslip; some mention online booking through the Tamil Nadu Forest Department without a working address. Private vehicles are reported not to be allowed beyond Topslip. Phone numbers for the Pollachi office differ between pages, so none is given."
+    },
+    "sources": [
+      "https://www.forests.tn.gov.in/pages/view/TigerReserve",
+      "https://sparsaresorts.com/topslip-safari-booking-timings-fees-complete-guide/",
+      "https://yourlists.in/travel-guide/topslip-travel-guide-entry-fees-bus-timings/",
+      "https://www.trawell.in/tamilnadu/pollachi/topslip",
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/indira_gandhi_wildlife_sanctuary/",
+      "https://agritech.tnau.ac.in/forestry/forestry_ecotourism_indira.html"
+    ],
+    "last_verified": null,
+    "collected_on": "2026-12-30"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Sinna Dorai's Bungalow",
+        "address": "Parry Agro tea estate, about 7 km from Valparai, Coimbatore District, Tamil Nadu",
+        "phone": null,
+        "website": "https://www.sinnadorai.com/",
+        "note": "Colonial planter's bungalow in the Valparai tea country, good for lion-tailed macaque and hornbills. A landline (04253-222362) appears in older magazine listings only."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Topslip Forest Rest Houses (Ambuli Illam and others, Forest Department)",
+        "address": "Topslip, Anamalai Tiger Reserve, Coimbatore District; booked through the Wildlife Warden's office, 178 Meenkarai Road, Pollachi 642001",
+        "phone": null,
+        "website": null,
+        "note": "Ambuli Illam is about 2 km from the reception centre. Tariff and booking method not confirmed (old guides say demand draft to the Pollachi office; one blog quotes ₹1,200 a night)."
+      },
+      {
+        "name": "Banyan Tree Farm (farm stay)",
+        "address": "Top Slip Road, Sethumadai, Pollachi Taluk, Coimbatore District, Tamil Nadu 642133",
+        "phone": null,
+        "website": "https://www.banyantreefarm.com/",
+        "note": "Farm stay near the Sethumadai check post; listings give two different street addresses and no phone."
+      }
+    ],
+    "sources": [
+      "https://www.outlookindia.com/traveller/hotels/sinna-dorais-bungalow/",
+      "https://authenticindiatours.com/?p=17460",
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/indira_gandhi_wildlife_sanctuary/",
+      "https://www.experiencetravelgroup.com/india/hotel/banyan-tree-farm",
+      "https://transindus.co.uk/destinations/india/south-india/hotels/banyan-tree"
+    ]
+  },
+  "rules": [
+    "Entry permit needed at the check post; carry photo ID",
+    "Check posts close at about 16:00",
+    "Private vehicles are reported not to be allowed beyond Topslip",
+    "No plastic, alcohol or loud music",
+    "No feeding monkeys or stopping near elephants on the Valparai road"
+  ],
+  "confidence_notes": "Species lists, IUCN categories, sighting chances, migrant months/origins, coordinates, rail/air distances and highway names are from general reference knowledge, are approximate, and were not checked against a page. Anamalai specifics: this is the weakest record of the five. (1) No official booking URL, tariff, foreigner rate or current timing was found; prices are left empty and the ranges in extra_costs are unverified travel-guide figures that disagree with each other (some guides even quote ₹5,500-7,500 per gypsy). (2) Pollachi office phone numbers conflict: 04259-225356, 04259-222535, 04259-238360, and '04253-245002' for Topslip reception; none is recorded. The Tamil Nadu Forest Department site lists the Field Director's office in Coimbatore, which may mean the Pollachi address is the Deputy Director's office now. (3) Booking window guesses range from 30-60 to 90-120 days. (4) Closure dates not confirmed, so open_months is null. (5) Area: 1,479.87 sq km total (core 958.59 + buffer 521.28). Sanctuary date given as 1974 or 1976; national park 1989; tiger reserve 2007. (6) 'Over 250 bird species' is from a study-guide site. (7) The UNESCO designation detail, gate list, coordinates, distances, SH 78 / NH 83 and station codes are from general knowledge and approximate. (8) The websites given for Sinna Dorai's Bungalow and Banyan Tree Farm were named in search excerpts but not opened. No budget stay could be confirmed. atrpollachi.com exists as a visitor guide but whether it is official is unknown."
+}

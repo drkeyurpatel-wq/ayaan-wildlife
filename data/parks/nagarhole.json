@@ -1,0 +1,615 @@
+{
+  "slug": "nagarhole",
+  "name": "Nagarhole (Nagarahole) National Park & Tiger Reserve, incl. Kabini",
+  "type": "national_park",
+  "designations": [
+    "National Park",
+    "Tiger Reserve",
+    "Nilgiri Biosphere Reserve",
+    "Important Bird Area"
+  ],
+  "state": "Karnataka",
+  "districts": [
+    "Kodagu",
+    "Mysuru"
+  ],
+  "center": {
+    "lat": 12.05,
+    "lng": 76.15
+  },
+  "area_sq_km": 643,
+  "established": 1988,
+  "summary": "Nagarhole is one of South India's best places to see tigers, leopards, elephants and gaur, with the Kabini backwaters on its southern edge drawing big herds of elephants in the dry months. The Kabini side is also known for a melanistic leopard ('black panther'). Safaris are run only by the Karnataka Forest Department and the state-owned Jungle Lodges & Resorts.",
+  "forest_types": [
+    "moist_deciduous",
+    "dry_deciduous",
+    "wetland"
+  ],
+  "forest_notes": "Teak and rosewood moist deciduous forest in the west grading to dry deciduous in the east, with swampy 'hadlu' grass clearings and the Kabini reservoir backwaters.",
+  "flagship_species": [
+    "Bengal Tiger",
+    "Asian Elephant",
+    "Leopard (incl. melanistic 'black panther')",
+    "Gaur",
+    "Dhole"
+  ],
+  "mammals": [
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Dhole (Asiatic Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Indian Muntjac (Barking Deer)",
+      "scientific": "Muntiacus muntjak",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Four-horned Antelope",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Black-footed Gray Langur",
+      "scientific": "Semnopithecus hypoleucos",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile",
+    "Indian Rock Python",
+    "Bengal Monitor",
+    "King Cobra (rare)",
+    "Indian Star Tortoise"
+  ],
+  "birds": {
+    "species_count": 270,
+    "resident": [
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Malabar Parakeet (Blue-winged Parakeet)",
+        "scientific": "Psittacula columboides"
+      },
+      {
+        "name": "White-cheeked Barbet",
+        "scientific": "Psilopogon viridis"
+      },
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "White-bellied Woodpecker",
+        "scientific": "Dryocopus javensis"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Changeable (Crested) Hawk-Eagle",
+        "scientific": "Nisaetus cirrhatus"
+      },
+      {
+        "name": "Grey-headed Fish Eagle",
+        "scientific": "Icthyophaga ichthyaetus"
+      },
+      {
+        "name": "Lesser Adjutant",
+        "scientific": "Leptoptilos javanicus"
+      },
+      {
+        "name": "River Tern",
+        "scientific": "Sterna aurantia"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Tibetan Plateau / Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia / Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Garganey",
+        "scientific": "Spatula querquedula",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Wood Sandpiper",
+        "scientific": "Tringa glareola",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Sandpiper",
+        "scientific": "Actitis hypoleucos",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalaya / Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Western Marsh Harrier",
+        "scientific": "Circus aeruginosus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia / Eastern Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalaya / Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blyth's Reed Warbler",
+        "scientific": "Acrocephalus dumetorum",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia / Russia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayan foothills / central India (within the subcontinent)",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalaya / Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nagarhole_National_Park",
+      "https://www.keybiodiversityareas.org/site/factsheet/18225",
+      "https://datazone.birdlife.org/site/factsheet/nagarhole-national-park-iba-india"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No fixed seasonal closure found. Safaris were suspended from about November 2025 after tiger-attack incidents, restarted in phases from 21 February 2026 and were reported fully reopened in June 2026; check for fresh suspensions.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://newsable.asianetnews.com/karnataka-news/karnataka-full-scale-jungle-safaris-resume-bandipur-nagarahole-tiger-reserves-articleshow-9lvszgl",
+      "https://udayavani.com/karnataka/safari-to-resume-in-nagarahole-and-bandipur-from-february-21-with-conditions-770634?lang=en"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Kakanakote / Dammanakatte (Kabini safari point)",
+      "lat": 11.945,
+      "lng": 76.275,
+      "zones": [
+        "Kabini (Kakanakote)"
+      ],
+      "nearest_railway": {
+        "name": "Mysuru Junction",
+        "code": "MYS",
+        "distance_km": 80
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Mysuru (Mandakalli)",
+        "iata": "MYQ",
+        "distance_km": 75
+      },
+      "highway": "Mysuru-H.D. Kote-Manandavadi road (state highway)",
+      "nearest_town": "H.D. Kote (about 30 km)"
+    },
+    {
+      "name": "Veeranahosahalli Gate",
+      "lat": 12.2,
+      "lng": 76.18,
+      "zones": [
+        "Veeranahosahalli"
+      ],
+      "nearest_railway": {
+        "name": "Mysuru Junction",
+        "code": "MYS",
+        "distance_km": 65
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Mysuru (Mandakalli)",
+        "iata": "MYQ",
+        "distance_km": 75
+      },
+      "highway": "NH 275 to Hunsur, then Hunsur-Nagarahole road",
+      "nearest_town": "Hunsur (about 20 km)"
+    },
+    {
+      "name": "Nanachi Gate (Kutta side)",
+      "lat": 12.0,
+      "lng": 76.07,
+      "zones": [
+        "Nanachi"
+      ],
+      "nearest_railway": {
+        "name": "Mysuru Junction",
+        "code": "MYS",
+        "distance_km": 95
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Kannur International",
+        "iata": "CNN",
+        "distance_km": 95
+      },
+      "highway": "Gonikoppal-Kutta road (state highway)",
+      "nearest_town": "Kutta (about 3 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "canter",
+      "boat"
+    ],
+    "slots": [
+      {
+        "name": "Morning - Nanachi and Veeranahosahalli",
+        "time": "06:00–09:00",
+        "months": "All year",
+        "note": "3-hour trip (official booking portal)"
+      },
+      {
+        "name": "Morning - Kakanakote (Kabini)",
+        "time": "06:30–09:30",
+        "months": "All year",
+        "note": "3-hour trip (official booking portal)"
+      },
+      {
+        "name": "Evening - all three gates",
+        "time": "15:00–18:00",
+        "months": "All year",
+        "note": "3-hour trip (official booking portal)"
+      }
+    ],
+    "prices": [
+      {
+        "item": "Forest Department bus safari, per person above 12 years",
+        "indian_inr": 1000,
+        "foreigner_inr": null,
+        "note": "Child 3-12 years ₹500. Per seat. The portal excerpt shows no separate foreigner rate (not confirmed either way). News reports say 18% GST applies.",
+        "as_of": "Rates in force from 1 September 2026; seen on official portal excerpt December 2026"
+      },
+      {
+        "item": "Forest Department jeep safari, per person above 12 years",
+        "indian_inr": 1500,
+        "foreigner_inr": null,
+        "note": "Child 3-12 years ₹750. Per seat. No separate foreigner rate shown in the excerpt.",
+        "as_of": "Rates in force from 1 September 2026; seen on official portal excerpt December 2026"
+      },
+      {
+        "item": "Camera with lens above 200 mm",
+        "indian_inr": 1770,
+        "foreigner_inr": null,
+        "note": "Includes GST",
+        "as_of": "Official portal excerpt, December 2026"
+      }
+    ],
+    "extra_costs": "Parking and camera charges were also revised in September 2026 (amounts not confirmed). Boat safaris on the Kabini are run for Jungle Lodges guests as part of lodge packages; a separate boat ticket price was not found.",
+    "advance_booking_window": "Opens 15 days ahead and closes 48 hours before the visit (official portal)",
+    "booking": {
+      "official_url": "https://www.nagaraholetigerreserve.com/",
+      "authority": "Karnataka Forest Department - Nagarahole Tiger Reserve (ticketing at https://ticket.nagaraholetigerreserve.com/)",
+      "note": "Online registration is mandatory; non-Indian visitors must give a passport as ID; no cancellation or exchange for no-shows. Mobile phones are prohibited in core safari zones, including for photos. The department has warned about fake booking sites - several look-alike domains (.in, 'nagaraholesafari', 'nationalparkonline') are travel agents, not the official site. A Director's office phone (Hunsur, 08222-252041) appears only on third-party pages and is unverified."
+    },
+    "sources": [
+      "https://ticket.nagaraholetigerreserve.com/home/",
+      "https://ticket.nagaraholetigerreserve.com/public/safari/1/",
+      "https://ticket.nagaraholetigerreserve.com/public/safari/23/",
+      "https://www.nagaraholetigerreserve.com/en/rules-regulations/",
+      "https://daijiworld.com/news/newsDisplay?newsID=1324690",
+      "https://udayavani.com/karnataka/bandipur-nagarhole-entry-and-safari-fees-increased-784129?lang=en",
+      "https://newsable.asianetnews.com/karnataka-news/karnataka-safari-rates-hiked-bandipur-nagarhole-jeep-safari-doubles-check-new-rates-articleshow-5pthgxu",
+      "https://newsfirstprime.com/karnataka/bandipur-nagarahole-safari-now-costlier-as-40-tariff-hike-takes-effect-12483594"
+    ],
+    "last_verified": null,
+    "collected_on": "2026-12-30"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Evolve Back Kabini",
+        "address": "Bheeramballi Village & Post, Kabini, H.D. Kote Taluk, Mysuru District 571116, Karnataka",
+        "phone": "+91 8228 269100",
+        "website": "https://www.evolveback.com/evolve-back-kabini/",
+        "note": "Luxury lodge on the Kabini; direct reservations +91 63669 20434 (official site)."
+      },
+      {
+        "name": "The Serai Kabini",
+        "address": "No. 60/1, Nishana, Karapura, Antarasante, Heggadadevankote, Karnataka 571114",
+        "phone": "+91 80 4889 3964",
+        "website": "https://www.theserai.in/kabini-resort/",
+        "note": "Reservation office number from the official site; resort landline listed as +91 8228 297499. Postcode shown as 571114 or 571116 on different pages."
+      },
+      {
+        "name": "Kaav Safari Lodge",
+        "address": "Malalli Cross, N. Belathur, H.D. Kote Taluk, Mysuru, Karnataka 571114",
+        "phone": null,
+        "website": "https://www.kaav.com/",
+        "note": "Small safari lodge near the Kabini side; phone numbers on listing sites disagree, so none is given."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Jungle Inn",
+        "address": "Veeranahosahalli, Hunsur-Nagarhole Road, Hunsur Taluk, Mysuru District 571105, Karnataka",
+        "phone": null,
+        "website": null,
+        "note": "Cottages and dormitories about 1 km from the Veeranahosahalli gate; rating and current tariff not verified."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Kabini River Lodge (Jungle Lodges & Resorts, Govt. of Karnataka)",
+        "address": "Nissana Beltur Post, Karapura, H.D. Kote Taluk, Mysuru District 571114, Karnataka",
+        "phone": "+91 80 4055 4055",
+        "website": "https://www.junglelodges.com/resort/kabini-river-lodge/",
+        "note": "Phone is the JLR central booking line. Packages from about ₹13,545 per person (twin sharing) including meals, safaris, forest entry and GST; seasonal hikes apply (JLR page, undated)."
+      },
+      {
+        "name": "JLR King's Sanctuary (Jungle Lodges & Resorts)",
+        "address": "Veeranahosahalli, Nagarhole Road, Hunsur Taluk, Mysuru District 571105, Karnataka",
+        "phone": "+91 80 4055 4055",
+        "website": "https://www.junglelodges.com/",
+        "note": "State-run lodge near the Veeranahosahalli gate; phone is the JLR central booking line."
+      },
+      {
+        "name": "Forest Department stays (Gangothri cottages and dormitories)",
+        "address": "Inside Nagarahole Tiger Reserve; exact location not stated in the excerpt",
+        "phone": null,
+        "website": "https://tickets.nagaraholetigerreserve.com/jungle-stays",
+        "note": "Listed on the official portal at about ₹2,200 per night (Gangothri units) and ₹2,400 (12-bed dormitory); same 15-day booking window."
+      }
+    ],
+    "sources": [
+      "https://evolveback.com/evolve-back-kabini/contact/contact.html",
+      "https://www.theserai.in/kabini-resort/contact-us/contact-us.html",
+      "https://www.wildlifeworldwide.com/accommodation/kaav-safari-lodge",
+      "https://www.bharatonline.com/hotels/nagarhole/jungle-inn.php",
+      "https://www.junglelodges.com/resort/kabini-river-lodge/",
+      "https://karnatakatourism.org/accommodation/kabini-river-lodge",
+      "https://thekarnatakatourism.com/eco-resorts/kings-sanctuary-nagarhole.php",
+      "https://tickets.nagaraholetigerreserve.com/jungle-stays"
+    ]
+  },
+  "rules": [
+    "Book safaris only on the official portal; online registration is mandatory",
+    "Carry the ID used for booking (passport for non-Indian visitors)",
+    "Mobile phones are not allowed in core safari zones, even for photos",
+    "No getting down from the vehicle",
+    "No plastic, no feeding animals, no loud noise",
+    "No refund or exchange for no-shows"
+  ],
+  "confidence_notes": "Species lists, IUCN categories, sighting chances, migrant months/origins, coordinates, rail/air distances and highway names are from general reference knowledge, are approximate, and were not checked against a page. Nagarhole specifics: (1) Foreigner safari rates were not found; older agent sites quote separate foreigner rates but the official portal excerpt shows only age-based rates. (2) Old pre-September-2026 fares disagree across news reports (bus ₹600 vs ₹650; jeep ₹750 vs ₹1,000) - only the new fares are recorded. (3) Year of national park status: 1988 on current Wikipedia, 1983 on a mirror; tiger reserve 1999 vs 2003. Area 643 sq km is the park; the tiger reserve is given as 847.98 sq km. (4) The portal appears under both ticket. and tickets. subdomains. (5) Gate coordinates are approximate (about 2 km accuracy) - check on a map before plotting. Mysuru airport has few flights; Bengaluru (BLR, about 220-250 km) is the practical airport. (6) Bar-headed Goose at Kabini was not confirmed by a page. (7) Budget stay rating and all stay tariffs are unverified."
+}

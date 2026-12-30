@@ -1,0 +1,425 @@
+{
+  "slug": "khangchendzonga",
+  "name": "Khangchendzonga National Park",
+  "type": "national_park",
+  "designations": [
+    "UNESCO World Heritage Site (Mixed)",
+    "Core of Khangchendzonga Biosphere Reserve",
+    "Important Bird Area"
+  ],
+  "state": "Sikkim",
+  "districts": [
+    "Mangan (North Sikkim)",
+    "Gyalshing (West Sikkim)"
+  ],
+  "center": {
+    "lat": 27.667,
+    "lng": 88.325
+  },
+  "area_sq_km": 1784,
+  "established": 1977,
+  "summary": "A vast Eastern Himalayan park around Mt Khangchendzonga, the world's third-highest peak, spanning more than 7,000 m of altitude from subtropical forest to glaciers. In 2016 it became India's first 'mixed' World Heritage Site, recognised for both nature and its sacred Sikkimese landscape. Access is on foot only, mainly on the Yuksom–Dzongri–Goechala trek, with permits and a registered guide.",
+  "forest_types": [
+    "montane_temperate",
+    "alpine"
+  ],
+  "forest_notes": "Eastern Himalayan broadleaf (oak, magnolia, maple) and conifer forest with extensive rhododendron, rising to alpine scrub, meadows and permanent ice; subtropical forest in the lowest valleys.",
+  "flagship_species": [
+    "Snow Leopard",
+    "Red Panda",
+    "Blood Pheasant",
+    "Himalayan Tahr"
+  ],
+  "mammals": [
+    {
+      "name": "Snow Leopard",
+      "scientific": "Panthera uncia",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Red Panda",
+      "scientific": "Ailurus fulgens",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Tahr",
+      "scientific": "Hemitragus jemlahicus",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Bharal (Blue Sheep)",
+      "scientific": "Pseudois nayaur",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Mainland Serow",
+      "scientific": "Capricornis sumatraensis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Alpine Musk Deer",
+      "scientific": "Moschus chrysogaster",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Black Musk Deer",
+      "scientific": "Moschus fuscus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Dhole (Asiatic Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Wolf",
+      "scientific": "Canis lupus chanco",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Northern Red Muntjac",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Large Indian Civet",
+      "scientific": "Viverra zibetha",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 550,
+    "resident": [
+      {
+        "name": "Blood Pheasant",
+        "scientific": "Ithaginis cruentus"
+      },
+      {
+        "name": "Satyr Tragopan",
+        "scientific": "Tragopan satyra"
+      },
+      {
+        "name": "Himalayan Monal",
+        "scientific": "Lophophorus impejanus"
+      },
+      {
+        "name": "Tibetan Snowcock",
+        "scientific": "Tetraogallus tibetanus"
+      },
+      {
+        "name": "Snow Pigeon",
+        "scientific": "Columba leuconota"
+      },
+      {
+        "name": "Lammergeier (Bearded Vulture)",
+        "scientific": "Gypaetus barbatus"
+      },
+      {
+        "name": "Himalayan Griffon",
+        "scientific": "Gyps himalayensis"
+      },
+      {
+        "name": "Hoary-throated Barwing",
+        "scientific": "Actinodura nipalensis"
+      },
+      {
+        "name": "White-naped Yuhina",
+        "scientific": "Yuhina bakeri"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Ruddy (Brahminy) Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Breeds on high-altitude lakes; winters on wetlands of the Indian plains",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "passage_migrant",
+        "months_present": [
+          3,
+          4,
+          9,
+          10,
+          11
+        ],
+        "comes_from": "Northern Eurasia, passing to winter quarters in the Indian subcontinent",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Asian Emerald Cuckoo",
+        "scientific": "Chrysococcyx maculatus",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Winters in north-east India and South-east Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Large Hawk-Cuckoo",
+        "scientific": "Hierococcyx sparverioides",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Winters in southern India and South-east Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Rosy Pipit",
+        "scientific": "Anthus roseatus",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Altitudinal migrant: winters in the foothills and plains",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Grandala",
+        "scientific": "Grandala coelicolor",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Altitudinal migrant: descends in flocks from alpine zones above 4,000 m",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Fire-tailed Sunbird",
+        "scientific": "Aethopyga ignicauda",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Altitudinal migrant: winters in lower temperate forest",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blue-fronted Redstart",
+        "scientific": "Phoenicurus frontalis",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "comes_from": "Altitudinal migrant: winters in lower valleys and foothills",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      3,
+      4,
+      5,
+      10,
+      11
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Khangchendzonga_National_Park",
+      "https://datazone.birdlife.org/site/factsheet/khangchendzonga-national-park-and-biosphere-reserve-iba-india",
+      "https://whc.unesco.org/en/list/1513/",
+      "https://whc.unesco.org/document/152841"
+    ]
+  },
+  "season": {
+    "open_months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "closed_period": null,
+    "best_months": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.bikatadventures.com/home/blog/best-time-for-Goecha-la-Trek",
+      "https://www.tourmyindia.com/treks/yuksom-to-dzongri-goecha-la.html",
+      "https://www.incredibleindia.gov.in/en/sikkim/pelling/kanchenjunga-national-park"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Yuksom (KNP check post; start of the Dzongri–Goechala trek)",
+      "lat": 27.373,
+      "lng": 88.222,
+      "zones": [
+        "Yuksom–Tshoka–Dzongri–Goechala (about 45 km, 7 days)"
+      ],
+      "nearest_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": 150
+      },
+      "major_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": 150
+      },
+      "nearest_airport": {
+        "name": "Bagdogra Airport",
+        "iata": "IXB",
+        "distance_km": 155
+      },
+      "highway": "NH 10 from Siliguri to Melli, then the West Sikkim road via Jorethang, Legship and Tashiding to Yuksom",
+      "nearest_town": "Pelling (36–40 km); Gyalshing/Geyzing (about 45 km)"
+    },
+    {
+      "name": "Lachen (North Sikkim; Zemu Glacier / Green Lake side)",
+      "lat": 27.717,
+      "lng": 88.558,
+      "zones": [
+        "Zemu Glacier – Green Lake"
+      ],
+      "nearest_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bagdogra Airport",
+        "iata": "IXB",
+        "distance_km": null
+      },
+      "highway": "North Sikkim Highway from Gangtok via Mangan and Chungthang",
+      "nearest_town": "Mangan"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Multi-day treks",
+        "time": null,
+        "months": "Mar–Jun and Sep–Nov",
+        "note": "No day safaris or timed slots; the standard Goechala trek takes about 7–11 days from Yuksom."
+      }
+    ],
+    "prices": [
+      {
+        "item": "KNP entry fee, per trekker",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "Left blank: no readable official schedule found. The Forest Department revised protected-area entry fees by notification dated 12 September 2024 (text not legible via search). Travel sites disagree: ₹200 Indians / ₹400 foreigners; or ₹300 / ₹560 for the first 7 days plus a per-day charge after that; older schedule ₹180 for 7 days. Tent-pitching, guide/porter and pack-animal fees are charged separately.",
+        "as_of": "Official notification dated 12 Sep 2024 (rates not confirmed)"
+      }
+    ],
+    "extra_costs": "Registered guide (mandatory), porters/yaks, tent and camera charges, and the trekking permit arranged by the agent; amounts not confirmed.",
+    "advance_booking_window": "Allow 1–4 days for the trekking permit / PAP to be issued (per one operator)",
+    "booking": {
+      "official_url": "https://www.sikkimtourism.gov.in/",
+      "authority": "Tourism & Civil Aviation Department, Government of Sikkim (Adventure Cell, Gangtok; District Tourism Office, Pelling) for trekking permits; Forest & Environment Department (KNP) for park entry at the Yuksom check post",
+      "note": "No jeep safari: 'safari' here means trekking. There is no public online booking. Foreigners need a Sikkim Restricted Area/Inner Line Permit plus a Protected Area Permit (trekking permit) for the Dzongri–Goechala route, issued by the Adventure Cell or the Gangtok/Pelling tourism offices only through a government-registered travel agent, in a group of at least two with a certified guide (the department now runs an online PAP platform for registered agents). Indians need the KNP entry permit, a trekking-route permit and registration at Yuksom police station, with a registered guide. The Zemu Glacier / Green Lake route from Lachen needs clearance from the Ministry of Home Affairs, New Delhi. Park entry fees are paid at the Yuksom forest check post."
+    },
+    "sources": [
+      "https://www.sikkim.gov.in/department/departmentmenudetails?url=Menu%3Dtourism-civil-aviation-department%2Fadventure-tourism",
+      "https://www.sikkimtourism.gov.in/",
+      "http://www.sikkimforest.gov.in/docs/Forest%20Royalty%20Rates%20and%20Fees%20Sep%202024.pdf",
+      "http://www.sikkimforest.gov.in/Ecotourism.htm",
+      "https://en.wikivoyage.org/wiki/Sikkim",
+      "https://sikkimadventuretourism.com/khangchendzonga-national-park"
+    ],
+    "last_verified": null,
+    "collected_on": "2026-12-30"
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Tashi Gang",
+        "address": "Yuksom, West Sikkim 737113 (beside Kathok/Karthok lake)",
+        "phone": "(03595) 241202",
+        "website": null,
+        "note": "Traditional-style hotel with valley views; phone from a tour operator's listing (also 241203), not confirmed by the hotel."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://www.windhorsetours.com/hotels/tashi-gang-hotel"
+    ]
+  },
+  "rules": [
+    "Trek only with a registered guide and the required permits",
+    "Foreigners: minimum group of two through a registered Sikkim travel agent",
+    "Register at Yuksom police station before starting the trek",
+    "Camp only at designated sites; no firewood cutting",
+    "Respect sacred lakes, peaks and monasteries – the landscape is a place of worship",
+    "Carry all waste out"
+  ],
+  "confidence_notes": "Coordinates are approximate (not surveyed). Established 1977 and 1,784 sq km are standard figures (area confirmed by Mongabay; the year was not confirmed in the pages seen). Bird count: Wikipedia says about 550 species, but the UNESCO nomination evaluation reports a revised 213 (from 300) – a major disagreement. ENTRY FEES ARE NULL: travel sites conflict and the 12 Sep 2024 Sikkim Forest notification could not be read; a 2001 notification (₹25/₹50 per day) is long superseded. One source says entry permits are also issued at the Ravangla wildlife check post. No official monsoon/winter closure dates were found – open_months lists the months operators run treks (one says the route is walkable all year). Whether Sikkim still issues foreigner permits on arrival is uncertain. Distances: NJP–Yuksom 145–163 km, Bagdogra–Yuksom 155–172 km; Pakyong (PYG) is nearer by air but no distance was found. NH 10 and the North Sikkim Highway are from general knowledge; Lachen gate has no verified distances. Takin and Tibetan wild ass are NOT in the park per the BirdLife profile. Mammal list follows UNESCO/Wikipedia; migrants other than osprey, shelduck and emerald cuckoo are regular Sikkim altitudinal migrants not confirmed at site level. Coordinates approximate. Stays: only one Yuksom hotel had details on a non-booking-site page; Hotel Red Palace, The Yuksum Residency (P.O. Yuksum 737113) and Lovism Homestay appeared only on booking sites and were left out. No premium or government stay verified."
+}

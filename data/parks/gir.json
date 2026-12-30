@@ -1,0 +1,513 @@
+{
+  "slug": "gir",
+  "name": "Gir National Park & Wildlife Sanctuary",
+  "type": "national_park",
+  "designations": [
+    "Wildlife Sanctuary",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Gujarat",
+  "districts": [
+    "Junagadh",
+    "Gir Somnath",
+    "Amreli"
+  ],
+  "center": {
+    "lat": 21.1243,
+    "lng": 70.8242
+  },
+  "area_sq_km": 1412,
+  "established": 1965,
+  "summary": "Gir is the only place in the world where Asiatic lions live in the wild. The 2025 census counted 891 lions in Gujarat, roughly 390 of them inside Gir National Park and Sanctuary and the rest in the surrounding landscape. Open-jeep safaris run from Sasan through dry teak forest that also holds leopards, deer, antelope and about 300 bird species.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub",
+    "grassland"
+  ],
+  "forest_notes": "Dry deciduous teak forest mixed with thorn scrub and patches of savanna grassland; a few perennial rivers and reservoirs such as Kamleshwar Dam.",
+  "flagship_species": [
+    "Asiatic Lion"
+  ],
+  "mammals": [
+    {
+      "name": "Asiatic Lion",
+      "scientific": "Panthera leo persica",
+      "iucn": "EN",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chinkara",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile",
+    "Indian Cobra",
+    "Indian Star Tortoise",
+    "Bengal Monitor"
+  ],
+  "birds": {
+    "species_count": 300,
+    "resident": [
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Bonelli's Eagle",
+        "scientific": "Aquila fasciata"
+      },
+      {
+        "name": "Changeable Hawk-Eagle",
+        "scientific": "Nisaetus cirrhatus"
+      },
+      {
+        "name": "Brown Fish Owl",
+        "scientific": "Ketupa zeylonensis"
+      },
+      {
+        "name": "Indian Eagle-Owl",
+        "scientific": "Bubo bengalensis"
+      },
+      {
+        "name": "Rock Bush Quail",
+        "scientific": "Perdicula argoondah"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Indian Vulture",
+        "scientific": "Gyps indicus"
+      },
+      {
+        "name": "White-rumped Vulture",
+        "scientific": "Gyps bengalensis"
+      },
+      {
+        "name": "Painted Sandgrouse",
+        "scientific": "Pterocles indicus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Southern India and Sri Lanka (winters there, breeds here in the monsoon)",
+        "flyway": "Within the Indian subcontinent (Central Asian Flyway region)"
+      },
+      {
+        "name": "Eurasian Griffon",
+        "scientific": "Gyps fulvus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and the Himalayan region",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Steppe Eagle",
+        "scientific": "Aquila nipalensis",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Steppes of Kazakhstan, Mongolia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Demoiselle Crane",
+        "scientific": "Grus virgo",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia / Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Siberia and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Siberia and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Montagu's Harrier",
+        "scientific": "Circus pygargus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Eastern Europe and Central Asian steppes",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Kestrel",
+        "scientific": "Falco tinnunculus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and the Himalaya",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/gir-national-park-and-wildlife-sanctuary-iba-india",
+      "https://en.wikipedia.org/wiki/Gir_National_Park",
+      "https://www.gujarattourism.com/saurashtra/gir-somnath/gir-national-park1.html"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "16 June – 15 October every year (monsoon); Gir Jungle Trail safaris do not run",
+    "best_months": [
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": "Gir Jungle Trail: none found. Devalia Safari Park is closed every Wednesday.",
+    "sources": [
+      "https://girlion.gujarat.gov.in/GirJungleTrailBooking.aspx",
+      "https://girlion.gujarat.gov.in/GIZDevaliaGypsyBooking.aspx"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Sasan Gir (Sinh Sadan reception centre)",
+      "lat": 21.1697,
+      "lng": 70.5967,
+      "zones": [
+        "Gir Jungle Trail (route is assigned at the reception centre by permit number)"
+      ],
+      "nearest_railway": {
+        "name": "Sasan Gir",
+        "code": "SASG",
+        "distance_km": 1
+      },
+      "major_railway": {
+        "name": "Junagadh Junction",
+        "code": "JND",
+        "distance_km": 52
+      },
+      "nearest_airport": {
+        "name": "Keshod Airport (limited flights)",
+        "iata": "IXK",
+        "distance_km": 70
+      },
+      "highway": "Junagadh–Mendarda–Sasan road; Sasan–Talala–Veraval road (highway numbers not confirmed)",
+      "nearest_town": "Talala; Veraval about 40 km, Somnath about 40 km"
+    },
+    {
+      "name": "Devalia Safari Park (Gir Interpretation Zone)",
+      "lat": 21.127,
+      "lng": 70.51,
+      "zones": [
+        "Devalia fenced safari park (bus and gypsy)"
+      ],
+      "nearest_railway": {
+        "name": "Sasan Gir",
+        "code": "SASG",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Junagadh Junction",
+        "code": "JND",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Keshod Airport (limited flights)",
+        "iata": "IXK",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Sasan"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "canter"
+    ],
+    "slots": [
+      {
+        "name": "Morning (winter)",
+        "time": "06:30–09:30",
+        "months": "16 Oct – end Feb",
+        "note": "Gir Jungle Trail. Third-party sites describe three trips a day (about 6:30, 9:30 and 15:00); confirm the slot list while booking."
+      },
+      {
+        "name": "Evening (winter)",
+        "time": "15:00–18:00",
+        "months": "16 Oct – end Feb",
+        "note": null
+      },
+      {
+        "name": "Morning (summer)",
+        "time": "06:00–09:00",
+        "months": "1 Mar – 15 Jun",
+        "note": null
+      },
+      {
+        "name": "Evening (summer)",
+        "time": "16:00–19:00",
+        "months": "1 Mar – 15 Jun",
+        "note": null
+      },
+      {
+        "name": "Devalia Safari Park",
+        "time": null,
+        "months": "Closed Wednesdays",
+        "note": "Official timetable not retrieved. Travel sites list hourly gypsy slots 07:00–10:55 and 15:00–17:55."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Gir Jungle Trail e-permit, up to 6 people, weekday",
+        "indian_inr": 800,
+        "foreigner_inr": 7360,
+        "note": "Permit only. Guide and gypsy hire are paid separately. Extra child (3–12 yrs): ₹100 Indian / ₹1,840 foreigner.",
+        "as_of": "Official booking page as indexed in Dec 2026; page itself is undated. An older official terms PDF shows foreigner ₹6,400."
+      },
+      {
+        "item": "Gir Jungle Trail e-permit, up to 6 people, Saturday/Sunday/festival days",
+        "indian_inr": 1000,
+        "foreigner_inr": 9200,
+        "note": "Permit only. Extra child (3–12 yrs): ₹125 Indian / ₹2,300 foreigner.",
+        "as_of": "Official booking page as indexed in Dec 2026; page itself is undated. An older official terms PDF shows foreigner ₹8,000."
+      },
+      {
+        "item": "Devalia Safari Park (bus or gypsy)",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "Official fee table could not be read.",
+        "as_of": null
+      }
+    ],
+    "extra_costs": "Eco-guide ₹400 and safari gypsy ₹2,000 per trip, paid at the reception centre and not included in the e-permit (official terms PDF; an older official booklet says gypsy ₹1,700).",
+    "advance_booking_window": "Opens three months before the visit date and closes two hours before the slot",
+    "booking": {
+      "official_url": "https://girlion.gujarat.gov.in/",
+      "authority": "Gujarat Forest Department (Wildlife Division, Sasan-Gir)",
+      "note": "This is the only official site; many agent sites use similar names. One e-permit covers up to 6 adults plus 1 child (3–12). Carry the original photo ID used for booking (foreigners: original passport) and report to the Sinh Sadan reception centre 30 minutes before the slot. One person can hold only one e-permit per slot per day."
+    },
+    "sources": [
+      "https://girlion.gujarat.gov.in/GirJungleTrailBooking.aspx",
+      "https://girlion.gujarat.gov.in/asset/gir-terms.pdf",
+      "https://girlion.gujarat.gov.in/TermsConditions.aspx",
+      "https://girlion.gujarat.gov.in/GIZDevaliaGypsyBooking.aspx",
+      "https://girlion.gujarat.gov.in/Documents/Uploads/NewsUpdates/GirBooklet.pdf"
+    ],
+    "last_verified": null,
+    "collected_on": "2026-12-30"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The Fern Gir Forest Resort",
+        "address": "Sasan Gir, Dist. Junagadh, Gujarat 362135",
+        "phone": "+91 99099 07777",
+        "website": "https://fernhotels.com/the-fern-gir-forest-resort-gir",
+        "note": "Phone from the resort's own site; Gujarat Tourism lists a different number (+91 2877 285999)."
+      },
+      {
+        "name": "Gir Serai – IHCL SeleQtions",
+        "address": "Near Sinh Sadan, Sasan Gir, Junagadh, Gujarat 362135",
+        "phone": "+91 2877 285511",
+        "website": null,
+        "note": "Next to the safari reception centre. Address and phone from travel-trade directories, not the hotel's own site."
+      },
+      {
+        "name": "Woods at Sasan",
+        "address": "Sasan–Talala Road, Sasan Gir, Gir Somnath, Gujarat 362135",
+        "phone": null,
+        "website": null,
+        "note": "Phone not found."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Gir Birding Lodge",
+        "address": "Beside Sukh Sagar Resort, Bhalchhel, Mendarda–Sasan Gir Road, Sasan Gir, Dist. Junagadh, Gujarat 362135",
+        "phone": "+91 97239 71842",
+        "website": null,
+        "note": "Small lodge next to the park boundary; guest score about 9.5/10 on hotel-comparison listings. Mid-priced rather than cheap."
+      },
+      {
+        "name": "Asiatic Lion Lodge",
+        "address": "Sasan Gir–Bhalchhel–Haripur Road, At Haripur (Gir), Dist. Junagadh, Gujarat",
+        "phone": "02877-281101 / +91 90990 77502",
+        "website": null,
+        "note": "Registered with Gujarat Tourism. Rating not checked."
+      },
+      {
+        "name": "Gir Pride Resort",
+        "address": "Parmar Farm House, Sasan–Bhalchhel, Sasan Gir, Gujarat 362150",
+        "phone": "+91 62629 77772",
+        "website": null,
+        "note": "Details from a hotel listing site; rating not checked."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Sinh Sadan Forest Guest House (Forest Department)",
+        "address": "Sinh Sadan, Sasan Road, Sasan Gir 362135",
+        "phone": "+91 2877 285540",
+        "website": null,
+        "note": "Phone is from a third-party listing and the room-booking procedure was not found; confirm with the Sasan forest office."
+      },
+      {
+        "name": "Gir County Home Stay",
+        "address": "Bhojde village, Talala taluka, Sasan Gir 362135",
+        "phone": null,
+        "website": null,
+        "note": "Listed at roughly US$40 a night. Phone not found."
+      }
+    ],
+    "sources": [
+      "https://fernhotels.com/the-fern-gir-forest-resort-gir",
+      "https://gujarattourism.com/accommodation/registered-hotels/the-fern---gir-forest-resort.html",
+      "https://www.gujarattourism.com/accommodation/registered-hotels/asiatic-lion-lodge--junagadh.html",
+      "https://www.travelweekly.com/Hotels/Junagadh-India/Gir-Serai-IHCL-SeleQtions-p57902278",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Junagadh-India/Convention-Hotel/Gir-Serai-IHCL-SeleQtions-p57902092"
+    ]
+  },
+  "rules": [
+    "Carry the original photo ID used for the booking; foreigners must carry their original passport",
+    "Report to the reception centre 30 minutes before the slot",
+    "Do not get down from the vehicle",
+    "Do not litter; carry your trash out",
+    "Only a registered guide and a registered safari gypsy may enter on the Jungle Trail"
+  ],
+  "confidence_notes": "PRICES: the official booking page is quoted as giving foreigner permits of ₹7,360 weekday / ₹9,200 weekend, while an older official terms PDF gives ₹6,400 / ₹8,000 and travel sites quote ₹4,800–5,000; Indian rates (₹800 / ₹1,000) agree everywhere. Check girlion.gujarat.gov.in before you book. SLOTS: official page is quoted as showing two slots per season; travel sites say three trips a day. Devalia fees and timings were not readable (null). AREA: national park 258.71 sq km plus sanctuary 1,151.59 sq km (about 1,410–1,412 total). Sanctuary dates from 1965, national park from 1975. Lion count inside Gir in the 2025 census is reported as 394 by most sources and 384 by Down To Earth. DISTANCES: Junagadh is given as 52 km and 70 km by different sources; Sasan Gir station distance (1 km) and the Rajkot airport distance (about 160 km, probably measured to the old airport, not Hirasar) were not confirmed. Diu airport is about 97 km by road. All coordinates are approximate and were not taken from a page. Station code JND and IATA code IXK are from general reference knowledge. Bird migrant months and origins are standard ornithological knowledge, not from a Gir-specific checklist; no eBird count was found. Budget-stay ratings were verified only for Gir Birding Lodge. Aramness Gir and other lodges were searched but no contact details surfaced."
+}

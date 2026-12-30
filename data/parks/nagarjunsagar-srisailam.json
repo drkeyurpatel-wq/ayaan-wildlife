@@ -1,0 +1,575 @@
+{
+  "slug": "nagarjunsagar-srisailam",
+  "name": "Nagarjunsagar–Srisailam Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve",
+    "Rajiv Gandhi Wildlife Sanctuary",
+    "Gundla Brahmeswaram Wildlife Sanctuary",
+    "Important Bird Area"
+  ],
+  "state": "Andhra Pradesh",
+  "districts": [
+    "Nandyal",
+    "Prakasam",
+    "Palnadu"
+  ],
+  "center": {
+    "lat": 15.9,
+    "lng": 78.95
+  },
+  "area_sq_km": 3728,
+  "established": 1983,
+  "summary": "India's largest tiger reserve, about 3,728 sq km of the Nallamala hills on the south bank of the Krishna river, between the Srisailam and Nagarjunasagar dams. The forest north of the river now lies in Telangana and is managed separately as the Amrabad Tiger Reserve (about 2,611 sq km); together they form one tiger landscape. Visits are by Forest Department jeep safari and jungle camps run with the local Chenchu community at Tummalabailu, Bairluty and Pacherla, and the Srisailam temple town sits inside the reserve.",
+  "forest_types": [
+    "dry_deciduous",
+    "moist_deciduous",
+    "thorn_scrub",
+    "grassland"
+  ],
+  "forest_notes": "Southern tropical dry deciduous forest of the Nallamala hills with moist deciduous valleys, bamboo, scrub and plateau grasslands cut by deep Krishna river gorges.",
+  "flagship_species": [
+    "Bengal Tiger",
+    "Indian Leopard",
+    "Sloth Bear",
+    "Chousingha"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Tufted Grey Langur",
+      "scientific": "Semnopithecus priam",
+      "iucn": "NT",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chousingha (Four-horned Antelope)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Dhole (Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Spotted Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Honey Badger (Ratel)",
+      "scientific": "Mellivora capensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile",
+    "Indian Rock Python",
+    "Bengal Monitor",
+    "Indian Star Tortoise",
+    "Indian Flapshell Turtle",
+    "Nagarjunasagar Skink (Eutropis nagarjunensis)"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Painted Spurfowl",
+        "scientific": "Galloperdix lunulata"
+      },
+      {
+        "name": "Yellow-throated Bulbul",
+        "scientific": "Pycnonotus xantholaemus"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Changeable Hawk-Eagle",
+        "scientific": "Nisaetus cirrhatus"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Blue-faced Malkoha",
+        "scientific": "Phaenicophaeus viridirostris"
+      },
+      {
+        "name": "White-bellied Drongo",
+        "scientific": "Dicrurus caerulescens"
+      },
+      {
+        "name": "Indian Eagle-Owl",
+        "scientific": "Bubo bengalensis"
+      },
+      {
+        "name": "Shaheen Falcon",
+        "scientific": "Falco peregrinus peregrinator"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Tibetan plateau, Mongolia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan plateau and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Siberia and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Garganey",
+        "scientific": "Spatula querquedula",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Western Marsh Harrier",
+        "scientific": "Circus aeruginosus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Sandpiper",
+        "scientific": "Actitis hypoleucos",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blyth's Reed Warbler",
+        "scientific": "Acrocephalus dumetorum",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Brown Shrike",
+        "scientific": "Lanius cristatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and East Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/rajiv-ghandi-wildlife-sanctuary-(nagarjunasagar--srisailam-tiger-reserve)-iba-india",
+      "https://www.keybiodiversityareas.org/site/factsheet/18024"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "July – September (the Bairluty jungle camp closes for the animals' breeding period; other camps are reported to follow the same closure)",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://nstr.co.in/nallamala-jungle-camps-bairluty/",
+      "https://nstr.co.in/bairluty/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Tummalabailu (Nallamala Jungle Safari, Dornala–Srisailam road)",
+      "lat": 16.02,
+      "lng": 78.98,
+      "zones": [
+        "Tummalabailu safari route (8 km)"
+      ],
+      "nearest_railway": {
+        "name": "Markapur Road",
+        "code": "MRK",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Kurnool City",
+        "code": "KRNT",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Rajiv Gandhi International, Hyderabad",
+        "iata": "HYD",
+        "distance_km": null
+      },
+      "highway": "NH 765 (Hyderabad–Srisailam–Dornala)",
+      "nearest_town": "Srisailam / Dornala"
+    },
+    {
+      "name": "Bairluty (Nallamala Jungle Camp)",
+      "lat": 15.87,
+      "lng": 78.68,
+      "zones": [
+        "Bairluty safari route"
+      ],
+      "nearest_railway": {
+        "name": "Kurnool City",
+        "code": "KRNT",
+        "distance_km": 85
+      },
+      "major_railway": {
+        "name": "Kurnool City",
+        "code": "KRNT",
+        "distance_km": 85
+      },
+      "nearest_airport": {
+        "name": "Rajiv Gandhi International, Hyderabad",
+        "iata": "HYD",
+        "distance_km": 300
+      },
+      "highway": "NH 340C (Kurnool–Atmakur–Dornala)",
+      "nearest_town": "Atmakur (15 km)"
+    },
+    {
+      "name": "Pacherla (Nallamala Jungle Camp)",
+      "lat": 15.43,
+      "lng": 78.72,
+      "zones": [
+        "Pacherla safari route"
+      ],
+      "nearest_railway": {
+        "name": "Nandyal Junction",
+        "code": "NDL",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Nandyal Junction",
+        "code": "NDL",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Kurnool (Orvakal)",
+        "iata": "KJB",
+        "distance_km": null
+      },
+      "highway": "Nandyal–Giddalur road",
+      "nearest_town": "Nandyal"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Morning",
+        "time": "06:00–10:00",
+        "months": "Oct–Jun",
+        "note": "Timings listed for the Pacherla and Diguvametta camps; Tummalabailu trip times not found."
+      },
+      {
+        "name": "Evening",
+        "time": "15:00–18:00",
+        "months": "Oct–Jun",
+        "note": null
+      }
+    ],
+    "prices": [
+      {
+        "item": "Tummalabailu jungle safari, per trip (jeep, up to 6 people)",
+        "indian_inr": 3000,
+        "foreigner_inr": null,
+        "note": "8 km forest route. An older page on the same official site says ₹2,400. No separate foreigner rate is stated.",
+        "as_of": "thummalabailu.nstr.co.in product page as indexed Dec 2026"
+      },
+      {
+        "item": "Bairluty jungle camp, cottage or tent, per day for 2 people",
+        "indian_inr": 7000,
+        "foreigner_inr": null,
+        "note": "Includes food and a safari. Tree house ₹10,000; family house ₹20,000 for 8; extra person ₹1,500. Check-in 12:00, check-out 11:00. Card payment adds 1–1.2%.",
+        "as_of": "nstr.co.in / bairluty.nstr.co.in as indexed Dec 2026"
+      },
+      {
+        "item": "Diguvametta camp safari, big vehicle per trip (up to 12 people)",
+        "indian_inr": 3000,
+        "foreigner_inr": null,
+        "note": "No separate foreigner rate is stated.",
+        "as_of": "nstr.co.in as indexed Dec 2026"
+      }
+    ],
+    "extra_costs": "Archery at Tummalabailu ₹100 per person (10 arrows). Pacherla room tariff not found (2 people per room, extra person ₹1,500, meals and one safari included).",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://nstr.co.in/booking/",
+      "authority": "Andhra Pradesh Forest Department (Project Tiger Circle, Srisailam) with community eco-development committees",
+      "note": "Online booking is on the official nstr.co.in site, or in person at the camp/forest office. Camps close July–September. Cancellation: 10% deducted if more than 48 hours ahead, no refund inside 24 hours or for no-show. Camp managers (09:00–18:00): Bairluty +91 7731011410, Pacherla +91 6300518581. The Farahabad/Mannanur safari is on the Telangana side in Amrabad Tiger Reserve and is booked separately."
+    },
+    "sources": [
+      "https://nstr.co.in/booking/",
+      "https://nstr.co.in/nallamala-jungle-safari-thummalabailu/",
+      "https://thummalabailu.nstr.co.in/product/nallamala-jungle-safari-thummalabailu-6-members/",
+      "https://nstr.co.in/nallamala-jungle-camps-bairluty/",
+      "https://nstr.co.in/bairluty/",
+      "https://nstr.co.in/nallamala-jungle-camps-pacherla/",
+      "https://nstr.co.in/nallamala-jungle-camps-diguvametta/"
+    ],
+    "last_verified": null,
+    "collected_on": "2026-12-30"
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel R Residency",
+        "address": "Near Sundipenta, Srisailam, Nandyal district, Andhra Pradesh",
+        "phone": null,
+        "website": null,
+        "note": "Named in one hotel listing; address detail and phone not found."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Nallamala Jungle Camp, Bairluty (Forest Department)",
+        "address": "Bairluty, near Atmakur, Nandyal district, Andhra Pradesh",
+        "phone": "+91 7731011410",
+        "website": "https://nstr.co.in/nallamala-jungle-camps-bairluty/",
+        "note": "Cottages, tents and a tree house; from ₹7,000 a day for two with meals and safari. Closed July–September."
+      },
+      {
+        "name": "Nallamala Jungle Camp, Pacherla (Forest Department)",
+        "address": "Pacherla, Nandyal–Giddalur road, Nandyal district, Andhra Pradesh",
+        "phone": "+91 6300518581",
+        "website": "https://nstr.co.in/nallamala-jungle-camps-pacherla/",
+        "note": "Rooms for two with meals and one safari; tariff not found."
+      },
+      {
+        "name": "Haritha Resorts & Restaurant, Srisailam (APTDC)",
+        "address": "Srisailam, Nandyal district, Andhra Pradesh (about 850 m from the bus stand)",
+        "phone": "+91 9848152921",
+        "website": null,
+        "note": "State tourism hotel; phone from the Nandyal district accommodation page."
+      }
+    ],
+    "sources": [
+      "https://nstr.co.in/nallamala-jungle-camps-bairluty/",
+      "https://nstr.co.in/nallamala-jungle-camps-pacherla/",
+      "https://nandyal.ap.gov.in/accommodation/",
+      "https://www.goindigo.in/hotels/hotels-in-srisailam"
+    ]
+  },
+  "rules": [
+    "Safari only in Forest Department vehicles with a guide",
+    "No getting down from the vehicle",
+    "No plastic, alcohol or smoking",
+    "No night driving through the reserve on the Dornala–Srisailam ghat road (gates close at night)",
+    "Camps closed July–September"
+  ],
+  "confidence_notes": "Coordinates, station/airport codes, highway numbers, IUCN categories and the species lists are from general reference knowledge and were not individually confirmed on a page. NSTR specifics: (1) Tummalabailu safari price conflicts on the official site itself: ₹2,400 (older page) vs ₹3,000 (product page); third-party sites quote ₹800 to ₹8,000. Tummalabailu trip timings, trips per day and its closure months were not found; the 06:00–10:00 / 15:00–18:00 slots are those listed for Pacherla and Diguvametta. (2) Bairluty tariff: official pages say ₹7,000 for two (tree house ₹10,000); a third-party site says ₹4,000–5,000. (3) No foreigner rates are stated anywhere. (4) Area: 3,728 sq km is the common figure (WII: core 2,444 + buffer 1,283); Wikipedia mentions a 1,200 sq km core and an NTCA note gives 5,937 sq km (pre-bifurcation, including what is now Amrabad). 'Established 1983' is Project Tiger; sanctuary notified 1978. Amrabad's 2,611 sq km is from WII. No current tiger count was found (2010 estimate 53–67), so none is given. (5) District names follow the 2022 Andhra Pradesh reorganisation (Nandyal, Prakasam, Palnadu); older sources say Kurnool, Prakasam, Guntur. (6) Access distances are poorly sourced: Bairluty is 15 km from Atmakur, 85 km from Kurnool and about 300 km from Hyderabad by road (Trawell); other pages say Hyderabad airport 190–315 km, Markapur Road 85 km, or Diguvametta station 20 km. Distances for Tummalabailu and Pacherla were not found and are null. Gate coordinates are approximate. The night-closure rule on the ghat road is general knowledge, not confirmed. (7) Bird species count not found; bird lists are typical Nallamala species, not confirmed from a checklist. (8) No premium stays and no verifiable budget hotel contact were found; Srisailam has many temple-trust guesthouses not listed here. (9) Farahabad is in Telangana (Amrabad), although some travel sites place it on the Andhra side."
+}

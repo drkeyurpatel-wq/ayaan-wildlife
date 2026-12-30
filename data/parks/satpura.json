@@ -1,0 +1,608 @@
+{
+  "slug": "satpura",
+  "name": "Satpura National Park & Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": [
+    "National Park",
+    "Tiger Reserve",
+    "Biosphere Reserve"
+  ],
+  "state": "Madhya Pradesh",
+  "districts": [
+    "Narmadapuram"
+  ],
+  "center": {
+    "lat": 22.5,
+    "lng": 78.25
+  },
+  "area_sq_km": 2133.307,
+  "established": 1981,
+  "summary": "Rugged sandstone hills, deep gorges and the Denwa backwaters around Pachmarhi, covering Satpura National Park and the Bori and Pachmarhi sanctuaries. It is the quiet alternative to the busier tiger parks and the one where you can also explore by boat, canoe and on foot. Known for sloth bear, gaur, leopard and Indian giant squirrel more than for easy tiger sightings.",
+  "forest_types": [
+    "moist_deciduous",
+    "dry_deciduous",
+    "grassland",
+    "wetland"
+  ],
+  "forest_notes": "Teak and mixed deciduous forest where sal and teak ranges meet, with bamboo, hill grasslands and the Tawa/Denwa reservoir backwaters.",
+  "flagship_species": [
+    "Sloth Bear",
+    "Indian Giant Squirrel",
+    "Gaur",
+    "Indian Leopard"
+  ],
+  "mammals": [
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Dhole (Indian Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Gaur (Indian Bison)",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Rusty-spotted Cat",
+      "scientific": "Prionailurus rubiginosus",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile",
+    "Indian Rock Python",
+    "Bengal Monitor"
+  ],
+  "birds": {
+    "species_count": 269,
+    "resident": [
+      {
+        "name": "Malabar Pied Hornbill",
+        "scientific": "Anthracoceros coronatus"
+      },
+      {
+        "name": "Malabar Whistling Thrush",
+        "scientific": "Myophonus horsfieldii"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Changeable Hawk-Eagle",
+        "scientific": "Nisaetus cirrhatus"
+      },
+      {
+        "name": "River Tern",
+        "scientific": "Sterna aurantia"
+      },
+      {
+        "name": "Yellow-footed Green Pigeon",
+        "scientific": "Treron phoenicopterus"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "Brown Fish Owl",
+        "scientific": "Ketupa zeylonensis"
+      },
+      {
+        "name": "Woolly-necked Stork",
+        "scientific": "Ciconia episcopus"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau, Mongolia and Central Asia (crosses the Himalaya)",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau, Ladakh and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Wigeon",
+        "scientific": "Mareca penelope",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia / Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Europe, Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern and Central Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Garganey",
+        "scientific": "Spatula querquedula",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          2,
+          3
+        ],
+        "comes_from": "Europe and western Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Montagu's Harrier",
+        "scientific": "Circus pygargus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Eastern Europe and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black Redstart",
+        "scientific": "Phoenicurus ochruros",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya and Central Asian mountains",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalaya, Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Skimmer",
+        "scientific": "Rynchops albicollis",
+        "kind": "summer_visitor",
+        "months_present": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "comes_from": "Large rivers of north and central India (local movement)",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Southern India and Sri Lanka (breeding visitor in the monsoon)",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://www.satpuratigerreserve.org/download/Satpura-Bird-Survey-5th-Edition.pdf",
+      "https://satpuratigerreserve.org/download/Satpura-Bird-Survey-4th-Edition.pdf",
+      "https://www.natureinfocus.in/animals/snapshots-from-satpura-tiger-reserve",
+      "https://tinakhatri.blogspot.com/2022/02/bird-species-and-population-continues.html"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "1 July – 30 September (monsoon) for core zones; the reserve's own site says it is usually open 15 October – 30 June",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weekly_closure": "Wednesday afternoon (half-day closure in all MP tiger reserves)",
+    "sources": [
+      "https://www.satpuratigerreserve.org/best-time-to-visit",
+      "https://www.deccanchronicle.com/nation/madhya-pradesh-to-hike-entry-fees-for-tiger-reserves-and-national-parks-from-october-1-1889258",
+      "https://forest.mponline.gov.in/SingleSeatSearch.aspx?park=3"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Madhai Gate",
+      "lat": 22.58,
+      "lng": 78.1,
+      "zones": [
+        "Madhai (core)",
+        "Mallupura (core)"
+      ],
+      "nearest_railway": {
+        "name": "Sohagpur",
+        "code": "SGP",
+        "distance_km": 18
+      },
+      "major_railway": {
+        "name": "Itarsi Junction",
+        "code": "ET",
+        "distance_km": 56
+      },
+      "nearest_airport": {
+        "name": "Bhopal (Raja Bhoj)",
+        "iata": "BHO",
+        "distance_km": 140
+      },
+      "highway": "Pipariya–Narmadapuram road, then about 19 km to Madhai (near Sarangpur village); the Denwa is crossed by boat to reach the gate",
+      "nearest_town": "Sohagpur (18 km); Pipariya (26 km)"
+    },
+    {
+      "name": "Pachmarhi (Panarpani) Gate",
+      "lat": 22.47,
+      "lng": 78.43,
+      "zones": [
+        "Panarpani (Pachmarhi)"
+      ],
+      "nearest_railway": {
+        "name": "Pipariya",
+        "code": "PPI",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Itarsi Junction",
+        "code": "ET",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bhopal (Raja Bhoj)",
+        "iata": "BHO",
+        "distance_km": null
+      },
+      "highway": "Pipariya–Pachmarhi road",
+      "nearest_town": "Pachmarhi (about 85 km from Madhai gate by road)"
+    },
+    {
+      "name": "Churna (Bheemkund) entry",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Churna / Bheemkund (core)"
+      ],
+      "nearest_railway": {
+        "name": "Itarsi Junction",
+        "code": "ET",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Itarsi Junction",
+        "code": "ET",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bhopal (Raja Bhoj)",
+        "iata": "BHO",
+        "distance_km": null
+      },
+      "highway": "Via Bhoura (about 50 km from Bhoura to Churna rest house)",
+      "nearest_town": "Bhoura"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "boat",
+      "walking",
+      "elephant"
+    ],
+    "slots": [
+      {
+        "name": "Morning",
+        "time": "06:30–10:00 (winter about 06:00–10:00; summer about 05:45–09:30)",
+        "months": "Oct–June",
+        "note": "From the reserve's own best-time page; a travel site lists 06:30–11:00 and a longer 06:30–12:30 round."
+      },
+      {
+        "name": "Evening",
+        "time": "16:00–18:00 (winter about 14:30–17:30; summer about 15:00–18:30)",
+        "months": "Oct–June",
+        "note": "No evening safari on Wednesday."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Core-zone full-vehicle entry permit (up to 6 visitors), Monday–Friday",
+        "indian_inr": 2640,
+        "foreigner_inr": null,
+        "note": "Entry permit only; safari vehicle (gypsy) hire and guide fee are paid separately at the gate. An older Satpura FAQ on the portal says Indian and foreign visitors pay the same here; a news report says foreigners pay double statewide. Not resolved.",
+        "as_of": "2025-26 season (news reports, Sept–Oct 2025)"
+      },
+      {
+        "item": "Core-zone full-vehicle entry permit (up to 6 visitors), Saturday–Sunday / premium days",
+        "indian_inr": 3300,
+        "foreigner_inr": null,
+        "note": "Entry permit only; vehicle and guide extra. Foreigner weekend rate not found in any source read.",
+        "as_of": "2025-26 season (news reports, Sept–Oct 2025)"
+      }
+    ],
+    "extra_costs": "Gypsy hire Rs 2,000–3,500 per round and guide fee extra (2025-26 news reports). Older portal FAQ: boat crossing to Madhai Rs 50 per person, paid at the permit counter. Current boat, canoe, walking-safari and elephant-ride fees not found.",
+    "advance_booking_window": "Online booking reported to open 120 days ahead; confirm on the portal",
+    "booking": {
+      "official_url": "https://forest.mponline.gov.in/",
+      "authority": "Madhya Pradesh Forest Department (permits sold through the MPOnline portal)",
+      "note": "Online booking exists and is the main route; a small quota is sold at park counters. Many look-alike '.com' sites are travel agents, not the forest department. A registered guide is compulsory and guide + vehicle charges are paid at the gate, not online. Portal service charge Rs 50; cancellation portal charge Rs 100. MPOnline customer care 0755-6720266 (per portal page). Core zones: Madhai, Churna (Bheemkund), Mallupura, Panarpani (Pachmarhi). Madhai core is capped at about 24–30 vehicles a day. Reserve office: 07574-254394."
+    },
+    "sources": [
+      "https://www.satpuratigerreserve.org/best-time-to-visit",
+      "https://www.satpuratigerreserve.org/how-to-reach",
+      "https://www.satpuratigerreserve.org/eco-tourism",
+      "https://satpuratigerreserve.org/contact",
+      "https://forest.mponline.gov.in/eBrochure/eBrochureDetailsV2.aspx?parkid=5",
+      "https://forest.mponline.gov.in/Images/FAQ/Satpura%20Tiger%20Reserve%20FAQ.pdf",
+      "https://forest.mponline.gov.in/Search.aspx?park=5",
+      "https://www.deccanchronicle.com/nation/madhya-pradesh-to-hike-entry-fees-for-tiger-reserves-and-national-parks-from-october-1-1889258",
+      "https://www.patrika.com/en/chhindwara-news/mp-tiger-safari-prices-increase-by-up-to-10-19974119",
+      "https://bigcatsindia.com/satpura-safari-timings/"
+    ],
+    "last_verified": null,
+    "collected_on": "2026-12-30"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Forsyth Lodge",
+        "address": "14/1, Village Bijakhori, Sohagpur, District Narmadapuram (Hoshangabad) 461771",
+        "phone": null,
+        "website": null,
+        "note": "Naturalist-led lodge opposite the Madhai entrance; contact details seen only on a third-party listing"
+      },
+      {
+        "name": "Reni Pani Jungle Lodge",
+        "address": null,
+        "phone": null,
+        "website": null,
+        "note": "Well-regarded lodge near Madhai; address and phone not found on its own site"
+      },
+      {
+        "name": "Denwa Backwater Escape (Pugdundee Safaris)",
+        "address": "Sarangpur / Sohagpur, overlooking the Denwa backwaters",
+        "phone": null,
+        "website": null,
+        "note": "Phone seen only on a booking site"
+      }
+    ],
+    "budget": [
+      {
+        "name": "New Cheetal Resort Madhai",
+        "address": "Madhai, Tehsil Sohagpur 461771",
+        "phone": null,
+        "website": null,
+        "note": "Budget resort near the gate; details from a booking listing; rating not verified"
+      },
+      {
+        "name": "Greenscape by Beyond Stay Madhai",
+        "address": "Sohagpur, near Satpura National Park",
+        "phone": null,
+        "website": null,
+        "note": "Details from a booking listing; rating not verified"
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "MPT Bison Resort, Madhai (MP Tourism)",
+        "address": "Near Satpura National Park Gate, Village Sarangpur, Post Kamti, Tehsil Sohagpur 461771",
+        "phone": "+91 9109773108 / +91 9425011294",
+        "website": "https://mpstdc.com/accommodation/Madhai/MPT-Bison-Resort-Madhai",
+        "note": "Government resort at the Madhai gate; email madhai@mpstdc.com"
+      },
+      {
+        "name": "Forest Rest Houses, Satpura Tiger Reserve (Forest Department)",
+        "address": "Madhai, Churna and other ranges",
+        "phone": "+91 94247 92105",
+        "website": "https://www.satpuratigerreserve.org/stay-facility",
+        "note": "Reserve booking office; call on working days 10:00–17:00"
+      }
+    ],
+    "sources": [
+      "https://mpstdc.com/accommodation/Madhai/MPT-Bison-Resort-Madhai",
+      "https://www.satpuratigerreserve.org/stay-facility",
+      "https://www.t2india.com/forsyth-lodge-satpura-pachmarhi-hotel-bookings.aspx",
+      "https://www.easemytrip.com/hotels/mpt-bison-resort-madhai-1579821/",
+      "https://www.audleytravel.com/us/india/accommodation/forsyths-lodge"
+    ]
+  },
+  "rules": [
+    "A registered park guide must be hired for every safari",
+    "Entry on foot and night driving inside the core are prohibited",
+    "Only registered light safari vehicles (6 visitors + guide + driver) are allowed in the core",
+    "Do not get down from the vehicle; no feeding or disturbing animals",
+    "Carry the photo ID used for the booking",
+    "No plastic litter, no loud music"
+  ],
+  "confidence_notes": "Station and airport codes are standard codes, not taken from a source page. Prices: the 2025-26 statewide figures (full-vehicle core permit Rs 2,640 weekday / Rs 3,300 weekend for up to 6 visitors, after a 10% rise from Rs 2,400 / Rs 3,000) come from news reports, not the official portal. No source read confirmed the foreigner weekend rate, and no 2026-27 rate sheet was found, so the current-season price may be higher. Bird lists: species counts come from the cited surveys/factsheets; the individual resident and migrant species, their months and origins are typical for this part of central India and have not been checked against a park checklist. Area 2,133.307 sq km is the tiger reserve (reserve's site); Satpura National Park itself is 524.37 sq km. National park 1981; tiger reserve 1999–2000. District is Narmadapuram (formerly Hoshangabad). Bird count: 269 species in the 2021-22 survey per a news-based source; 246 in the 2021 survey; other figures 254–300. Madhai distances (Sohagpur 18, Pipariya 26, Itarsi 56, Bhopal 140 km) are from the bird-survey report on the reserve's site; the how-to-reach page also says Bhopal 170 km, and 140 km is to Bhopal city, not the airport. Pipariya–Pachmarhi distance and Churna access distances were not found. Whether foreigners pay more at Satpura is unresolved. Madhai daily vehicle cap is 24 in one official document and 30 in another. The reserve's site lists elephant safari, canoeing, boating and walking; current availability and fees were not confirmed. Private-lodge phones are null because they appeared only on third-party listings. Sighting chances are editorial judgements."
+}

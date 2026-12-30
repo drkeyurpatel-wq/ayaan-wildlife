@@ -1,0 +1,521 @@
+{
+  "slug": "eravikulam",
+  "name": "Eravikulam National Park (Rajamalai, Munnar)",
+  "type": "national_park",
+  "designations": [
+    "National Park",
+    "Important Bird Area"
+  ],
+  "state": "Kerala",
+  "districts": [
+    "Idukki",
+    "Ernakulam"
+  ],
+  "center": {
+    "lat": 10.2,
+    "lng": 77.0833
+  },
+  "area_sq_km": 97,
+  "established": 1978,
+  "summary": "A 97 sq km plateau of rolling shola-grassland above Munnar, set up to protect the endangered Nilgiri tahr; it holds the largest surviving population (about 700–800). It includes Anamudi (2,695 m), the highest peak in peninsular India. Visitors are taken by Forest Department bus into the Rajamalai tourism zone and walk a short paved trail where tahr are almost always seen at close range; the Neelakurinji flower blooms here once in 12 years.",
+  "forest_types": [
+    "shola_grassland",
+    "grassland",
+    "montane_temperate"
+  ],
+  "forest_notes": "About 60% high-altitude grassland with shola (stunted montane evergreen) forest in the folds and shrubland on rocky slopes.",
+  "flagship_species": [
+    "Nilgiri Tahr",
+    "Nilgiri Pipit",
+    "Neelakurinji (Strobilanthes kunthiana)"
+  ],
+  "mammals": [
+    {
+      "name": "Nilgiri Tahr",
+      "scientific": "Nilgiritragus hylocrius",
+      "iucn": "EN",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Nilgiri Langur",
+      "scientific": "Semnopithecus johnii",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Muntjac (Barking Deer)",
+      "scientific": "Muntiacus muntjak",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Stripe-necked Mongoose",
+      "scientific": "Urva vitticollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Dhole (Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Nilgiri Marten",
+      "scientific": "Martes gwatkinsii",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Large-scaled Pit Viper",
+    "Horsfield's Spiny Lizard",
+    "Resplendent Shrub Frog (Raorchestes resplendens, found only on Anamudi)",
+    "Red-disc Bushbrown butterfly"
+  ],
+  "birds": {
+    "species_count": 132,
+    "resident": [
+      {
+        "name": "Nilgiri Pipit",
+        "scientific": "Anthus nilghiriensis"
+      },
+      {
+        "name": "White-bellied Sholakili",
+        "scientific": "Sholicola albiventris"
+      },
+      {
+        "name": "Palani Laughingthrush",
+        "scientific": "Montecincla fairbanki"
+      },
+      {
+        "name": "Black-and-orange Flycatcher",
+        "scientific": "Ficedula nigrorufa"
+      },
+      {
+        "name": "Nilgiri Flycatcher",
+        "scientific": "Eumyias albicaudatus"
+      },
+      {
+        "name": "Nilgiri Wood Pigeon",
+        "scientific": "Columba elphinstonii"
+      },
+      {
+        "name": "Malabar Whistling Thrush",
+        "scientific": "Myophonus horsfieldii"
+      },
+      {
+        "name": "Hill Swallow",
+        "scientific": "Hirundo domicola"
+      },
+      {
+        "name": "Painted Bush Quail",
+        "scientific": "Perdicula erythrorhyncha"
+      },
+      {
+        "name": "Black Eagle",
+        "scientific": "Ictinaetus malaiensis"
+      },
+      {
+        "name": "Indian Scimitar Babbler",
+        "scientific": "Pomatorhinus horsfieldii"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Kashmir Flycatcher",
+        "scientific": "Ficedula subrubra",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Kashmir and the north-west Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Tickell's Leaf Warbler",
+        "scientific": "Phylloscopus affinis",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas and Tibetan plateau",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Tytler's Leaf Warbler",
+        "scientific": "Phylloscopus tytleri",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Western Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blyth's Reed Warbler",
+        "scientific": "Acrocephalus dumetorum",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Blue Robin",
+        "scientific": "Larvivora brunnea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Rosefinch",
+        "scientific": "Carpodacus erythrinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Kestrel (migrant birds)",
+        "scientific": "Falco tinnunculus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and the Himalayas",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      4,
+      5
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/eravikulam-national-park-iba-india",
+      "https://www.keybiodiversityareas.org/site/factsheet/18242/assessment",
+      "https://www.onmanorama.com/lifestyle/news/2020/03/02/new-bird-species-butterflies-munnar-fauna-list-wildlife-survey.html",
+      "https://en.wikipedia.org/wiki/Eravikulam_National_Park"
+    ]
+  },
+  "season": {
+    "open_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      1
+    ],
+    "closed_period": "February and March every year for the Nilgiri tahr calving season (2026: 1 February – 31 March / reopened 1 April). 2027 dates not yet announced when checked.",
+    "best_months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      4,
+      5
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://eravikulamnationalpark.in/axTicketRequest.php",
+      "https://www.eravikulamnationalpark.in/landing/axRegister.php",
+      "https://www.outlooktraveller.com/News/keralas-eravikulam-national-park-reopens-after-breeding-season-closure",
+      "https://keralatrekking.in/eravikulam-national-park-closure/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Rajamalai entrance (Fifth Mile / Nayamakkad ticket counter)",
+      "lat": 10.1526,
+      "lng": 77.0376,
+      "zones": [
+        "Rajamalai tourism zone"
+      ],
+      "nearest_railway": {
+        "name": "Aluva",
+        "code": "AWY",
+        "distance_km": 120
+      },
+      "major_railway": {
+        "name": "Ernakulam Junction",
+        "code": "ERS",
+        "distance_km": 140
+      },
+      "nearest_airport": {
+        "name": "Cochin International (Nedumbassery)",
+        "iata": "COK",
+        "distance_km": 143
+      },
+      "highway": "Munnar–Marayur–Udumalpet road (SH 17), 13 km north of Munnar; Munnar is on NH 85 (Kochi–Dhanushkodi)",
+      "nearest_town": "Munnar (13 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "bus",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Entry (all day)",
+        "time": "08:00–14:00",
+        "months": "April–January",
+        "note": "Entry time shown on the official booking site. A Forest Department ecotourism page lists 08:00–16:00, so 14:00 is probably last entry. Private vehicles stop at the gate; a Forest Department mini-bus takes visitors about 4 km up to Rajamalai, followed by a walk of roughly 1 km on a paved path. Allow 2–3 hours."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry ticket, adult (includes park bus)",
+        "indian_inr": 200,
+        "foreigner_inr": 500,
+        "note": "The foreigner ticket page breaks ₹500 into ₹335 entry + ₹165 consolidated fee. Child rate not found.",
+        "as_of": "eravikulamnationalpark.in as indexed Dec 2026"
+      },
+      {
+        "item": "Ordinary (still) camera",
+        "indian_inr": 50,
+        "foreigner_inr": 50,
+        "note": null,
+        "as_of": "eravikulamnationalpark.in as indexed Dec 2026"
+      },
+      {
+        "item": "Video camera",
+        "indian_inr": 350,
+        "foreigner_inr": 350,
+        "note": null,
+        "as_of": "eravikulamnationalpark.in as indexed Dec 2026"
+      },
+      {
+        "item": "Advance reservation fee",
+        "indian_inr": 50,
+        "foreigner_inr": 50,
+        "note": "Charged on reserved tickets; the reservation counter at the Munnar information centre works 09:00–15:00.",
+        "as_of": "eravikulamnationalpark.in as indexed Dec 2026"
+      }
+    ],
+    "extra_costs": "Camera ₹50, video camera ₹350, reservation fee ₹50. Child rate not found on the official site (old blogs quote ₹95).",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://eravikulamnationalpark.in/",
+      "authority": "Munnar Wildlife Division, Kerala Forest and Wildlife Department (Anamudi Forest Development Agency)",
+      "note": "There is no jeep safari: the visit is by Forest Department bus plus a walk. Book online and carry the same photo ID used for booking; queues are long on weekends and holidays. One online payment option accepts only foreign-issued cards. The park is shut every February–March. Beware of look-alike ticket sites that add their own fees. Wildlife Warden's office: Munnar P.O., Idukki 685612, tel +91 4865 231587."
+    },
+    "sources": [
+      "https://eravikulamnationalpark.in/axTicketRequest.php",
+      "https://m.eravikulamnationalpark.in/",
+      "https://www.eravikulamnationalpark.in/landing/axRegister.php",
+      "https://ecotourism.forest.kerala.gov.in/packageslist/11",
+      "https://munnarwildlife.com/",
+      "https://keralatourism.org/munnar/accessibility-eravikulam-national-park.php"
+    ],
+    "last_verified": null,
+    "collected_on": "2026-12-30"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Windermere Estate",
+        "address": "Munnar–Bison Valley Road, Pothamedu, Munnar, Kerala",
+        "phone": null,
+        "website": null,
+        "note": "18-room plantation retreat; two listings give different phone numbers, so none is recorded."
+      },
+      {
+        "name": "Fragrant Nature Munnar",
+        "address": "Bison Valley Road, Pothamedu, Munnar, Kerala",
+        "phone": null,
+        "website": null,
+        "note": "Five-star classified, 41 rooms; listed phone looked unreliable, so not recorded."
+      },
+      {
+        "name": "KTDC Tea County",
+        "address": "Tea County Road, Munnar, Kerala",
+        "phone": null,
+        "website": "https://www.ktdc.com/",
+        "note": "Government (KTDC) resort; phone in the listing was garbled, so not recorded."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Lakkom Log House (Eravikulam National Park)",
+        "address": "Lakkom, on the Munnar–Marayur road, Idukki, Kerala",
+        "phone": "+91 4865 231587",
+        "website": "https://munnarwildlife.com/",
+        "note": "Forest Department log house; tariff not found. Phone is the Wildlife Warden's office, Munnar."
+      },
+      {
+        "name": "Pambadum Shola log houses (Munnar Wildlife Division)",
+        "address": "Pambadum Shola National Park, near Vattavada / Top Station, Idukki, Kerala",
+        "phone": "+91 9447979093",
+        "website": "https://munnarwildlife.com/",
+        "note": "₹3,000 for two with dinner and breakfast per an undated Kerala Tourism page; check-in 15:00, check-out 10:00."
+      },
+      {
+        "name": "Chinnar Wildlife Sanctuary log houses and tree house",
+        "address": "Chinnar Wildlife Sanctuary, Munnar–Udumalpet road, Idukki, Kerala",
+        "phone": "+91 4865 231587",
+        "website": "https://munnarwildlife.com/",
+        "note": "₹4,000 for two, ₹1,000 per extra person, per an undated Kerala Tourism page; reached on foot with a guide."
+      }
+    ],
+    "sources": [
+      "https://www.keralatourism.org/where-to-stay/munnar/202",
+      "https://www.keralatourism.org/resorts/windermere-estate/3654",
+      "https://www.keralatourism.org/ecotourism/trekking-programs/trek-vattavada-pambadum-shola/35",
+      "https://www.keralatourism.org/ecotourism/trekking-programs/thoovanam-marayoor-trek/34",
+      "https://www.keralatourism.org/munnar/reservations-eravikulam-national-park.php"
+    ]
+  },
+  "rules": [
+    "No private vehicles beyond the entrance; use the park bus",
+    "Stay on the paved path; do not touch or feed the tahr",
+    "No plastic, food litter, alcohol or smoking",
+    "Carry the photo ID used for booking",
+    "Park closed February–March for tahr calving"
+  ],
+  "confidence_notes": "Coordinates, station/airport codes, highway numbers, IUCN categories and the species lists are from general reference knowledge and were not individually confirmed on a page. Eravikulam specifics: (1) Fees ₹200/₹500 are from the official booking site excerpt; older third-party pages quote ₹125/₹95/₹420. Child rate not found. (2) Hours conflict: official booking site 08:00–14:00; Forest ecotourism pages 08:00–14:00 and 08:00–16:00; blogs 07:30–16:00 / 08:30–16:00. (3) Closure: 'February and March' on the booking site; one page says 1 Feb–1 Apr; 2027 dates not announced. (4) Tahr population quoted as 750 and 700–800 by different sources. Bird total 132 (Wikipedia) vs 146 (KFRI 1997) vs 104 (2020 survey). (5) Distances: Kerala Tourism measures from the park (Aluva 120 km, Cochin airport 143 km); from Munnar town most sources say about 110 km to both. Ernakulam Junction distance is approximate. (6) No budget hotels with verifiable address and phone were found; premium hotel phones were conflicting and left null. Log-house tariffs come from undated Kerala Tourism pages. (7) No advance-booking window found. The WhatsApp booking number 85476 03222 appears only on aggregator sites and was not recorded as official."
+}

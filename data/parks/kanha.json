@@ -1,0 +1,627 @@
+{
+  "slug": "kanha",
+  "name": "Kanha National Park & Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": [
+    "National Park",
+    "Tiger Reserve",
+    "Important Bird Area"
+  ],
+  "state": "Madhya Pradesh",
+  "districts": [
+    "Mandla",
+    "Balaghat"
+  ],
+  "center": {
+    "lat": 22.334,
+    "lng": 80.611
+  },
+  "area_sq_km": 2051.79,
+  "established": 1955,
+  "summary": "Large sal forest and open meadow country in the Maikal hills, and the last stronghold of the hard-ground barasingha (swamp deer). The national park (about 940 sq km, created 1 June 1955) sits inside a tiger reserve of roughly 2,052 sq km, with four core safari zones — Kanha, Kisli, Mukki and Sarhi — entered through the Khatia, Mukki and Sarhi gates.",
+  "forest_types": [
+    "moist_deciduous",
+    "dry_deciduous",
+    "grassland"
+  ],
+  "forest_notes": "Sal forest with bamboo on the lower slopes, mixed deciduous forest on the plateaux, and large grass meadows (maidans).",
+  "flagship_species": [
+    "Bengal Tiger",
+    "Hard-ground Barasingha"
+  ],
+  "mammals": [
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Hard-ground Barasingha (Swamp Deer)",
+      "scientific": "Rucervus duvaucelii branderi",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Dhole (Indian Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Gaur (Indian Bison)",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Rock Python",
+    "Bengal Monitor",
+    "Indian Cobra",
+    "Common Krait"
+  ],
+  "birds": {
+    "species_count": 323,
+    "resident": [
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Changeable Hawk-Eagle",
+        "scientific": "Nisaetus cirrhatus"
+      },
+      {
+        "name": "Malabar Pied Hornbill",
+        "scientific": "Anthracoceros coronatus"
+      },
+      {
+        "name": "Lesser Adjutant",
+        "scientific": "Leptoptilos javanicus"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Painted Spurfowl",
+        "scientific": "Galloperdix lunulata"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "Jungle Owlet",
+        "scientific": "Glaucidium radiatum"
+      },
+      {
+        "name": "Black-hooded Oriole",
+        "scientific": "Oriolus xanthornus"
+      },
+      {
+        "name": "White-rumped Vulture",
+        "scientific": "Gyps bengalensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Europe, Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ultramarine Flycatcher",
+        "scientific": "Ficedula superciliaris",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayan foothills",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Hume's Warbler",
+        "scientific": "Phylloscopus humei",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya, Tien Shan and Altai",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalaya, Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black Redstart",
+        "scientific": "Phoenicurus ochruros",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya and Central Asian mountains",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalaya and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "White Wagtail",
+        "scientific": "Motacilla alba",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia, Siberia and the Himalaya",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Steppe Eagle",
+        "scientific": "Aquila nipalensis",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Steppes of Kazakhstan, Mongolia and southern Russia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Green Sandpiper",
+        "scientific": "Tringa ochropus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Northern Europe and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Southern India and Sri Lanka (breeding visitor in the monsoon)",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Paradise Flycatcher",
+        "scientific": "Terpsiphone paradisi",
+        "kind": "summer_visitor",
+        "months_present": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Peninsular India (numbers rise in the breeding season; some birds resident)",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://ebird.org/hotspot/L1016606/media",
+      "https://zsi.gov.in/PDFVolumes/occpapers/250/index.pdf",
+      "https://datazone.birdlife.org/site/factsheet/kanha-national-park-iba-india",
+      "https://wildlife-resorts-lodges-india.blogspot.com/2009/12/forest-birds-of-kanha-and-bandhavgarh.html"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "1 July – 30 September (monsoon) for core zones; the reserve's own site says it is usually open 15 October – 30 June",
+    "best_months": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "weekly_closure": "Wednesday afternoon (half-day closure in all MP tiger reserves)",
+    "sources": [
+      "https://www.kanhatigerreserve.org/best-time-to-visit",
+      "https://forest.mponline.gov.in/eBrochure/eBrochureDetailsV2.aspx?parkid=2",
+      "https://www.deccanchronicle.com/nation/madhya-pradesh-to-hike-entry-fees-for-tiger-reserves-and-national-parks-from-october-1-1889258",
+      "https://forest.mponline.gov.in/SingleSeatSearch.aspx?park=3"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Khatia Gate",
+      "lat": 22.3,
+      "lng": 80.53,
+      "zones": [
+        "Kanha (core)",
+        "Kisli (core)",
+        "Khatia (buffer)"
+      ],
+      "nearest_railway": {
+        "name": "Chiraidongri",
+        "code": null,
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Jabalpur Junction",
+        "code": "JBP",
+        "distance_km": 160
+      },
+      "nearest_airport": {
+        "name": "Jabalpur (Dumna)",
+        "iata": "JLR",
+        "distance_km": 160
+      },
+      "highway": "NH 30 Jabalpur–Mandla, then Mandla–Khatia road",
+      "nearest_town": "Mocha / Khatia village (at the gate); Mandla"
+    },
+    {
+      "name": "Mukki Gate",
+      "lat": 22.125,
+      "lng": 80.683,
+      "zones": [
+        "Mukki (core)",
+        "Kanha (core, morning only from this gate)",
+        "Phen sanctuary via Ghurri barrier"
+      ],
+      "nearest_railway": {
+        "name": "Balaghat Junction",
+        "code": "BTC",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Gondia Junction",
+        "code": "G",
+        "distance_km": 140
+      },
+      "nearest_airport": {
+        "name": "Raipur (Swami Vivekananda)",
+        "iata": "RPR",
+        "distance_km": null
+      },
+      "highway": "Baihar–Mukki road (from Balaghat/Gondia or from Raipur via Chilpi)",
+      "nearest_town": "Baihar"
+    },
+    {
+      "name": "Sarhi Gate",
+      "lat": 22.429,
+      "lng": 80.75,
+      "zones": [
+        "Sarhi (core)"
+      ],
+      "nearest_railway": {
+        "name": "Jabalpur Junction",
+        "code": "JBP",
+        "distance_km": 150
+      },
+      "major_railway": {
+        "name": "Jabalpur Junction",
+        "code": "JBP",
+        "distance_km": 150
+      },
+      "nearest_airport": {
+        "name": "Jabalpur (Dumna)",
+        "iata": "JLR",
+        "distance_km": 150
+      },
+      "highway": "NH 30 Jabalpur–Mandla–Bichhia, then Bichhia–Sarhi road",
+      "nearest_town": "Bichhia"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "canter"
+    ],
+    "slots": [
+      {
+        "name": "Morning",
+        "time": "about 06:00–11:00 (06:30–11:30 in December)",
+        "months": "Oct–June",
+        "note": "Sunrise-based; changes by month. Third-party sources."
+      },
+      {
+        "name": "Evening",
+        "time": "about 15:00–18:00 (15:00–17:30 in December)",
+        "months": "Oct–June",
+        "note": "No evening safari on Wednesday. Third-party sources."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Core-zone full-vehicle entry permit (up to 6 visitors), Monday–Friday",
+        "indian_inr": 2640,
+        "foreigner_inr": null,
+        "note": "Entry permit only; safari vehicle (gypsy) hire and guide fee are paid separately at the gate. One news report says foreign tourists pay double; exact Kanha figure not confirmed.",
+        "as_of": "2025-26 season (news reports, Sept–Oct 2025)"
+      },
+      {
+        "item": "Core-zone full-vehicle entry permit (up to 6 visitors), Saturday–Sunday / premium days",
+        "indian_inr": 3300,
+        "foreigner_inr": null,
+        "note": "Entry permit only; vehicle and guide extra. Foreigner weekend rate not found in any source read.",
+        "as_of": "2025-26 season (news reports, Sept–Oct 2025)"
+      }
+    ],
+    "extra_costs": "Gypsy hire Rs 2,000–3,500 per round depending on the park, and guide fee extra (2025-26 news reports); exact Kanha figures not found.",
+    "advance_booking_window": "Online booking reported to open 120 days ahead (the old Kanha FAQ on the portal refers to a '120 Day Portal'); confirm on the portal",
+    "booking": {
+      "official_url": "https://forest.mponline.gov.in/",
+      "authority": "Madhya Pradesh Forest Department (permits sold through the MPOnline portal)",
+      "note": "Online booking exists and is the main route; a small quota is sold at park counters. Many look-alike '.com' sites are travel agents, not the forest department. A registered guide is compulsory and guide + vehicle charges are paid at the gate, not online. Portal service charge Rs 50; cancellation portal charge Rs 100. MPOnline customer care 0755-6720266 (per portal page). Morning Kanha zone: 36 vehicles max; from Mukki gate the Kanha zone can be entered in the morning only. Field Director, Mandla: +91 7642 250760."
+    },
+    "sources": [
+      "https://forest.mponline.gov.in/eBrochure/eBrochureDetailsV2.aspx?parkid=2",
+      "https://www.kanhatigerreserve.org/safari-zones-and-charges",
+      "https://www.kanhatigerreserve.org/contact",
+      "https://www.deccanchronicle.com/nation/madhya-pradesh-to-hike-entry-fees-for-tiger-reserves-and-national-parks-from-october-1-1889258",
+      "https://www.patrika.com/en/chhindwara-news/mp-tiger-safari-prices-increase-by-up-to-10-19974119",
+      "https://bigcatsindia.com/kanha-safari-timings/",
+      "https://www.lonelyplanet.com/points-of-interest/kanha-tiger-reserve/1294450",
+      "https://forest.mponline.gov.in/SingleSeatSearch.aspx?park=3",
+      "https://forest.mponline.gov.in/Images/FAQ_with_Hyperlink_Revised_2015-16_March_2016.pdf"
+    ],
+    "last_verified": null,
+    "collected_on": "2026-12-30"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Banjaar Tola, A Taj Safari",
+        "address": "Village Manjitola, Tehsil Baihar, Kanha 481111",
+        "phone": null,
+        "website": "https://www.tajhotels.com/",
+        "note": "Taj tented luxury camp near Mukki; phone seen only on third-party listings"
+      },
+      {
+        "name": "Kanha Earth Lodge (Pugdundee Safaris)",
+        "address": null,
+        "phone": "+91 11 40146400",
+        "website": "https://www.pugdundeesafaris.com/",
+        "note": "Reservation number as listed in MP Tourism's Kanha accommodation guide; near the Khatia/Kisli side"
+      },
+      {
+        "name": "Kanha Jungle Lodge",
+        "address": "P.O. Mukki, Kanha National Park (about 0.5 km from Mukki gate)",
+        "phone": null,
+        "website": null,
+        "note": "Long-running naturalist-run lodge; phone seen only on a directory listing"
+      }
+    ],
+    "budget": [
+      {
+        "name": "Mogli Resort",
+        "address": "Khatia, Kanha",
+        "phone": null,
+        "website": "http://mogliresorts.com",
+        "note": "Budget/mid-range near Khatia gate; rating not verified"
+      },
+      {
+        "name": "Royal Tiger Resort",
+        "address": "Mukki via Baihar, Kanha 481111",
+        "phone": null,
+        "website": null,
+        "note": "Near Mukki gate; details from a trade listing; rating not verified"
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "MPT Baghira Jungle Resort, Mocha (MP Tourism)",
+        "address": "Mocha, at the Khatia gate of Kanha National Park",
+        "phone": "+91 9424796792 / +91 7880108529",
+        "website": "https://mpstdc.com/",
+        "note": "Government resort; email bjrmocha@mpstdc.com"
+      },
+      {
+        "name": "MPT Safari Lodge, Mukki (MP Tourism)",
+        "address": "Near Mukki Gate, Tehsil Baihar, District Balaghat 481111",
+        "phone": "+91 9630569588 / +91 9329908054",
+        "website": "https://mpstdc.com/accommodation/Kanha/MPT-Safari-Lodge-Mukki-Kanha",
+        "note": "Government lodge about 1–1.5 km from Mukki gate; email ksl@mpstdc.com"
+      },
+      {
+        "name": "Kanha Jungle Camp (Forest Department)",
+        "address": "Near Khatia entrance",
+        "phone": null,
+        "website": "https://www.kanhatigerreserve.org/stay",
+        "note": "Forest department stay and food facility; booking route and phone not found"
+      }
+    ],
+    "sources": [
+      "https://mpstdc.com/accommodation/Kanha/MPT-Safari-Lodge-Mukki-Kanha",
+      "https://www.mptourism.com/kanha-national-park-accommodation-guide.html",
+      "https://www.kanhatigerreserve.org/stay",
+      "https://www.northstarmeetingsgroup.com/Meeting-Event-Venues/Kanha-India/Convention-Hotel/Banjaar-Tola-p52653963",
+      "https://www.adventure-life.com/india/madhya-pradesh/kanha-national-park/hotels/kanha-jungle-lodge",
+      "https://www.travelweekly.com/Hotels/Kanha-India/Royal-Tiger-Resort-p4323638"
+    ]
+  },
+  "rules": [
+    "A registered park guide must be hired for every safari",
+    "Entry on foot and night driving inside the core are prohibited",
+    "Only registered light safari vehicles (6 visitors + guide + driver) are allowed in the core",
+    "Do not get down from the vehicle; no feeding or disturbing animals",
+    "Carry the photo ID used for the booking",
+    "No plastic litter, no loud music"
+  ],
+  "confidence_notes": "Station and airport codes are standard codes, not taken from a source page. Prices: the 2025-26 statewide figures (full-vehicle core permit Rs 2,640 weekday / Rs 3,300 weekend for up to 6 visitors, after a 10% rise from Rs 2,400 / Rs 3,000) come from news reports, not the official portal. No source read confirmed the foreigner weekend rate, and no 2026-27 rate sheet was found, so the current-season price may be higher. Bird lists: species counts come from the cited surveys/factsheets; the individual resident and migrant species, their months and origins are typical for this part of central India and have not been checked against a park checklist. Area: the MP forest e-brochure gives core 917.44 + buffer 1,134.361 = 2,051.791 sq km for the tiger reserve; Wikipedia/WII give 940 sq km for the national park and a 1,067 sq km buffer. Established: 1 June 1955 as national park, tiger reserve 1973 (a Wikipedia snippet also showed 1933/1974). Road distances are from the reserve's site and are to cities, not stations/airports (Jabalpur–Khatia 160, Jabalpur–Mukki 200, Jabalpur–Sarhi 150, Nagpur–Khatia 220, Raipur–Khatia 250 km); third-party figures for Jabalpur range 160–184 km. Gondia–Mukki 140 km is third-party. Chiraidongri is named on the official route as the nearest broad-gauge station for Khatia but no distance or station code was found; Raipur airport distance to Mukki not found. Eight zones exist (4 core, Phen sanctuary, 3 buffer: Khatia, Khapa, Sijhora). Private-lodge phones are null unless given on an official page. Sighting chances are editorial judgements."
+}

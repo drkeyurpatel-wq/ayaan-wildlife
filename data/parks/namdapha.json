@@ -1,0 +1,499 @@
+{
+  "slug": "namdapha",
+  "name": "Namdapha National Park & Tiger Reserve",
+  "type": "national_park",
+  "designations": [
+    "Tiger Reserve"
+  ],
+  "state": "Arunachal Pradesh",
+  "districts": [
+    "Changlang"
+  ],
+  "center": {
+    "lat": 27.483,
+    "lng": 96.383
+  },
+  "area_sq_km": 1985,
+  "established": 1983,
+  "summary": "Vast, roadless rainforest on the Myanmar border that climbs from lowland evergreen forest to alpine heights, and is often cited as the only protected area with tiger, leopard, clouded leopard and snow leopard together. Big cats are almost never seen; visitors come to trek and bird along the Noa-Dihing river from Deban, with hoolock gibbons, hornbills and giant squirrels the usual rewards. Wildlife sanctuary 1972; national park and tiger reserve 1983 (core 1,808 sq km, buffer 177 sq km).",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen",
+    "montane_temperate",
+    "alpine"
+  ],
+  "forest_notes": "Lowland dipterocarp rainforest rising through subtropical and temperate broadleaf forest to alpine meadows.",
+  "flagship_species": [
+    "Hoolock Gibbon",
+    "Clouded Leopard",
+    "Namdapha Flying Squirrel",
+    "White-winged Duck",
+    "White-bellied Heron"
+  ],
+  "mammals": [
+    {
+      "name": "Malayan Giant Squirrel",
+      "scientific": "Ratufa bicolor",
+      "iucn": "NT",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Hoolock Gibbon",
+      "scientific": "Hoolock hoolock",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Capped Langur",
+      "scientific": "Trachypithecus pileatus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Assamese Macaque",
+      "scientific": "Macaca assamensis",
+      "iucn": "NT",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Stump-tailed Macaque",
+      "scientific": "Macaca arctoides",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Red Giant Flying Squirrel",
+      "scientific": "Petaurista petaurista",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Dhole",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Leopard",
+      "scientific": "Panthera pardus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Clouded Leopard",
+      "scientific": "Neofelis nebulosa",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Snow Leopard",
+      "scientific": "Panthera uncia",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Red Panda",
+      "scientific": "Ailurus fulgens",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Namdapha Flying Squirrel",
+      "scientific": "Biswamoyopterus biswasi",
+      "iucn": "CR",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "King Cobra",
+    "Burmese Python"
+  ],
+  "birds": {
+    "species_count": 425,
+    "resident": [
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Wreathed Hornbill",
+        "scientific": "Rhyticeros undulatus"
+      },
+      {
+        "name": "Rufous-necked Hornbill",
+        "scientific": "Aceros nipalensis"
+      },
+      {
+        "name": "Austen's Brown Hornbill",
+        "scientific": "Anorrhinus austeni"
+      },
+      {
+        "name": "White-winged Duck",
+        "scientific": "Asarcornis scutulata"
+      },
+      {
+        "name": "White-bellied Heron",
+        "scientific": "Ardea insignis"
+      },
+      {
+        "name": "Snowy-throated Babbler",
+        "scientific": "Stachyris oglei"
+      },
+      {
+        "name": "Beautiful Nuthatch",
+        "scientific": "Sitta formosa"
+      },
+      {
+        "name": "Blyth's Kingfisher",
+        "scientific": "Alcedo hercules"
+      },
+      {
+        "name": "Grey Peacock-Pheasant",
+        "scientific": "Polyplectron bicalcaratum"
+      },
+      {
+        "name": "Sultan Tit",
+        "scientific": "Melanochlora sultanea"
+      },
+      {
+        "name": "Pied Falconet",
+        "scientific": "Microhierax melanoleucos"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Ibisbill",
+        "scientific": "Ibidorhyncha struthersii",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "High Himalayan and Central Asian river valleys (altitudinal migrant)",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Merganser",
+        "scientific": "Mergus merganser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya / northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Amur Falcon",
+        "scientific": "Falco amurensis",
+        "kind": "passage_migrant",
+        "months_present": [
+          10,
+          11
+        ],
+        "comes_from": "South-east Siberia / northern China, en route to southern Africa",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Eyebrowed Thrush",
+        "scientific": "Turdus obscurus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Little Bunting",
+        "scientific": "Emberiza pusilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasian taiga",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Siberian Rubythroat",
+        "scientific": "Calliope calliope",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Dusky Warbler",
+        "scientific": "Phylloscopus fuscatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia / Mongolia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Yellow-browed Warbler",
+        "scientific": "Phylloscopus inornatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia",
+        "flyway": "East Asian–Australasian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Namdapha_National_Park",
+      "https://www.researchgate.net/publication/287003826_The_birds_of_Namdapha_National_Park_and_surrounding_areas_Recent_significant_records_and_a_checklist_of_the_species",
+      "https://wgbis.ces.iisc.ac.in/envis/doc97html/biodbird1213.html",
+      "https://changlang.nic.in/namdapha-national-park/",
+      "https://bubobirding.com/tour/birds-of-mishmi-hills-namdapha/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "closed_period": "No official closure dates found. The district administration gives October–April as the season, 'till the onset of monsoons'; heavy rain makes the Miao–Deban road and trails unreliable from May to September.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://changlang.nic.in/namdapha-national-park/",
+      "https://changlang.nic.in/how-to-reach-namdapha/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Miao (Field Director's office – park permits)",
+      "lat": 27.49,
+      "lng": 96.21,
+      "zones": [
+        "Entry town",
+        "Miao Museum"
+      ],
+      "nearest_railway": {
+        "name": "Margherita",
+        "code": "MRG",
+        "distance_km": 65
+      },
+      "major_railway": {
+        "name": "Tinsukia / New Tinsukia Junction",
+        "code": "NTSK",
+        "distance_km": 115
+      },
+      "nearest_airport": {
+        "name": "Dibrugarh (Mohanbari)",
+        "iata": "DIB",
+        "distance_km": 156
+      },
+      "highway": "Dibrugarh–Tinsukia–Margherita–Ledo–Jagun–Kharsang–Miao road; from Miao the Miao–Vijoynagar forest road runs 26 km to Deban",
+      "nearest_town": "Miao"
+    },
+    {
+      "name": "Deban (Forest Rest House, inside the park)",
+      "lat": 27.497,
+      "lng": 96.39,
+      "zones": [
+        "Deban",
+        "Noa-Dihing river trails (Haldibari, Hornbill, Firmbase)"
+      ],
+      "nearest_railway": {
+        "name": "Margherita",
+        "code": "MRG",
+        "distance_km": 91
+      },
+      "major_railway": {
+        "name": "Tinsukia / New Tinsukia Junction",
+        "code": "NTSK",
+        "distance_km": 141
+      },
+      "nearest_airport": {
+        "name": "Dibrugarh (Mohanbari)",
+        "iata": "DIB",
+        "distance_km": 182
+      },
+      "highway": "Dibrugarh–Tinsukia–Margherita–Ledo–Jagun–Kharsang–Miao road; from Miao the Miao–Vijoynagar forest road runs 26 km to Deban",
+      "nearest_town": "Miao (26 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [],
+    "prices": [
+      {
+        "item": "Park entry, per person",
+        "indian_inr": 10,
+        "foreigner_inr": 50,
+        "note": "Children and students half rate. Figures are from the Changlang district site and look old — a tour-operator guide says ₹100 per day (Indians) and ₹200 (foreigners), another site ₹50 / ₹350. Confirm with the Field Director.",
+        "as_of": "Undated district-administration page (likely outdated)"
+      },
+      {
+        "item": "Vehicle entry, per vehicle",
+        "indian_inr": 100,
+        "foreigner_inr": 100,
+        "note": "Same source and caveat.",
+        "as_of": "Undated district-administration page (likely outdated)"
+      },
+      {
+        "item": "Camera charge per trip: ordinary ₹75 / still camera with telephoto or zoom lens ₹400 / video ₹750",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "District site figures; an operator guide says ₹500 (small camera) and ₹1,000 (long lens) per day.",
+        "as_of": "Undated district-administration page (likely outdated)"
+      },
+      {
+        "item": "Arunachal tourist e-Inner Line Permit, per person",
+        "indian_inr": 300,
+        "foreigner_inr": null,
+        "note": "₹300 for up to 3 days, ₹500 for more than 3 and up to 14 days (secondary sources). Foreigners need a Protected Area Permit instead.",
+        "as_of": "Reported 2022 onwards"
+      }
+    ],
+    "extra_costs": "Guides, porters and camping gear for treks are arranged locally in Miao; taxis from Miao to Deban are described as very expensive. Deban Forest Rest House tariff on the district site (old): ₹190 double / ₹145 single; tourist hut ₹95 / ₹50; dormitory ₹30 per bed; foreigners pay double.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Field Director, Namdapha Tiger Reserve, Miao – 792 122, Changlang district (Arunachal Pradesh Forest Department)",
+      "note": "No online booking. There are no jeep safaris: the park is explored on foot from Deban. The park entry permit is issued by the Field Director's office in Miao (phone/fax +91-3807-222249). Indian visitors from outside Arunachal Pradesh need an Inner Line Permit (tourist e-ILP at https://eilp.arunachal.gov.in/, valid up to 14 days; NRI/PIO/OCI holders are not eligible); foreign nationals need a Protected Area Permit, usually arranged through a registered tour operator. Rest-house rooms must be booked in advance."
+    },
+    "sources": [
+      "https://changlang.nic.in/how-to-reach-namdapha/",
+      "https://changlang.nic.in/namdapha-national-park/",
+      "https://arunachalforests.gov.in/wildlife_namdapha_nptr.html",
+      "https://arunpol.nic.in/ilp.html",
+      "https://eastmojo.com/arunachal-pradesh/2022/11/17/arunachal-cm-khandu-launches-tourist-e-ilp-portal/",
+      "https://www.tribaldiscoverytour.com/blog/namdapha-national-park-guide",
+      "https://arunachaltourism.com/wp-content/uploads/2021/07/widlife.pdf"
+    ],
+    "last_verified": null,
+    "collected_on": "2026-12-30"
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Namdapha Jungle Camp",
+        "address": "Ghaat Road, Miao (beside the Noa-Dihing river)",
+        "phone": "+91 94362 28763",
+        "website": null,
+        "note": "Eco-camp with six cottages; other listings show different numbers, so call ahead."
+      },
+      {
+        "name": "Dapha Valley Lodge",
+        "address": "Upper Miao",
+        "phone": "7628873299",
+        "website": null,
+        "note": "Tourist lodge with 9 rooms; contact Khuntang Mossang (district site)."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Forest Rest House, Deban",
+        "address": "Deban, Namdapha National Park, Changlang district",
+        "phone": "+91-3807-222245",
+        "website": null,
+        "note": "4 rooms inside the park. District site lists the Additional Deputy Commissioner, Miao, for booking; other sources say the Field Director, Miao (03807-222249)."
+      },
+      {
+        "name": "Circuit House, Miao",
+        "address": "Miao – 792 122, Changlang district",
+        "phone": "+91-3807-222245",
+        "website": null,
+        "note": "4 double rooms; booked through the Additional Deputy Commissioner, Miao."
+      },
+      {
+        "name": "Eco-Tourist Guest House, Miao",
+        "address": "Miao",
+        "phone": null,
+        "website": null,
+        "note": "Run by a local NGO (SEACOW); no phone found."
+      }
+    ],
+    "sources": [
+      "https://changlang.nic.in/where-to-stay/",
+      "https://changlang.nic.in/how-to-reach-namdapha/",
+      "https://changlang.nic.in/accommodation/",
+      "https://www.northeastadvisor.in/post/https---www-northeastadvisor-in-post-namdapha-jungle-camp",
+      "https://wildlifetravellers.wordpress.com/2023/03/05/namdapha-national-park/"
+    ]
+  },
+  "rules": [
+    "Inner Line Permit (Indians) or Protected Area Permit (foreigners) is checked on entering Arunachal Pradesh",
+    "Take the park entry permit from the Field Director's office in Miao before going to Deban",
+    "Book rest-house rooms in advance"
+  ],
+  "confidence_notes": "Gate coordinates, railway station names/codes, IATA codes, highway numbers, IUCN statuses and scientific names come from general reference knowledge and are approximate/unverified unless a source is named; distances are given only where a source excerpt stated them (otherwise null). Bird lists are representative species known for the area; the migrant origin/flyway attributions are general ornithological knowledge, not taken line-by-line from a checklist. No premium accommodation exists near the park. Establishment: Wikipedia's infobox says 1974, but its text and the state forest department say national park and tiger reserve in 1983 (used); sanctuary 1972. Bird total: about 425 (Wikipedia, 1990 checklist) vs 'over 500' on travel sites. Entry and camera fees conflict sharply between the district site (₹10/₹50) and operators (₹100/₹200 per day, or ₹50/₹350); the district page is undated. Deban rest-house booking contact conflicts (ADC Miao vs Field Director). Distances are stated to Deban on the district site (Dibrugarh airport 182 km, Tinsukia 141 km, Margherita 91 km); other pages give Miao–Margherita 45–65 km, Miao–Tinsukia 96–115 km and Miao–Dibrugarh airport 136–156 km. No official closure dates, visiting hours or trek fees were found. Namdapha Jungle Camp numbers differ between listings (also 8974141614, 9863277747, 8415076121). An email fdnamdapha@gmail.com appears on a blog only. The migrant bird list is not verified against the Namdapha checklist. Miao and Deban coordinates are approximate."
+}

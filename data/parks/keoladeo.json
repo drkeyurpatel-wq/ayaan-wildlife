@@ -1,0 +1,419 @@
+{
+  "slug": "keoladeo",
+  "name": "Keoladeo National Park (Bharatpur Bird Sanctuary)",
+  "type": "national_park",
+  "designations": [
+    "National Park",
+    "UNESCO World Heritage Site",
+    "Ramsar Site"
+  ],
+  "state": "Rajasthan",
+  "districts": [
+    "Bharatpur"
+  ],
+  "center": {
+    "lat": 27.159,
+    "lng": 77.523
+  },
+  "area_sq_km": 29,
+  "established": 1982,
+  "summary": "A small man-made wetland just outside Bharatpur that is one of the world's great bird sites, with around 375 species recorded. Winter brings huge gatherings of ducks, geese, pelicans and waders; the monsoon brings a spectacular heronry of painted storks and other waterbirds. No motor vehicles run inside — visitors walk, cycle or take a cycle-rickshaw.",
+  "forest_types": [
+    "wetland",
+    "grassland",
+    "dry_deciduous",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Shallow managed marshes and lakes bordered by grassland, dry woodland and scrub.",
+  "flagship_species": [
+    "Painted Stork",
+    "Sarus Crane"
+  ],
+  "mammals": [
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Fishing Cat",
+      "scientific": "Prionailurus viverrinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Rock Python",
+    "Bengal Monitor"
+  ],
+  "birds": {
+    "species_count": 375,
+    "resident": [
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Sarus Crane",
+        "scientific": "Antigone antigone"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Eurasian Spoonbill",
+        "scientific": "Platalea leucorodia"
+      },
+      {
+        "name": "Purple Heron",
+        "scientific": "Ardea purpurea"
+      },
+      {
+        "name": "Black-necked Stork",
+        "scientific": "Ephippiorhynchus asiaticus"
+      },
+      {
+        "name": "Knob-billed Duck",
+        "scientific": "Sarkidiornis melanotos"
+      },
+      {
+        "name": "Cotton Pygmy Goose (Cotton Teal)",
+        "scientific": "Nettapus coromandelianus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau / Central Asia / Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia / Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia / Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia / Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Tufted Duck",
+        "scientific": "Aythya fuligula",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia / Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruff",
+        "scientific": "Calidris pugnax",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Arctic and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greater Spotted Eagle",
+        "scientific": "Clanga clanga",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Russia / Siberia / Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eastern Imperial Eagle",
+        "scientific": "Aquila heliaca",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia / southern Russia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://whc.unesco.org/en/list/340/",
+      "https://en.wikipedia.org/wiki/Keoladeo_National_Park",
+      "https://datazone.birdlife.org/site/factsheet/keoladeo-national-park-and-ajan-bande-iba-india/text"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": null,
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://obms-tourist.rajasthan.gov.in/place-details/Keoladeo-Ghana-National-Park",
+      "https://www.trawell.in/uttar-pradesh/fatehpur-sikri/keoladeo-national-park-bharatpur-bird-sanctuary",
+      "https://whc.unesco.org/en/list/340/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Main gate, Bharatpur",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Whole park (single entrance)"
+      ],
+      "nearest_railway": {
+        "name": "Bharatpur Junction",
+        "code": "BTE",
+        "distance_km": null
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Agra (Kheria)",
+        "iata": "AGR",
+        "distance_km": 56
+      },
+      "highway": null,
+      "nearest_town": "Bharatpur (park is about 2 km south-east of the city)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking",
+      "bicycle",
+      "cycle_rickshaw",
+      "e_rickshaw",
+      "tonga",
+      "boat"
+    ],
+    "slots": [
+      {
+        "name": "Full day",
+        "time": "06:00–17:00",
+        "months": "All year",
+        "note": "As shown on the state OBMS booking page. Other sites say sunrise to sunset or 06:00–18:00."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Park entry, per person",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "Sources conflict, so no figure is given. The state OBMS page as indexed shows ₹130 Indian / ₹830 foreigner / ₹50 student; travel guides citing ETV Bharat give ₹175 / ₹1,056 / ₹73 from 1 April 2026. Older pages quoting ₹75 / ₹500 are out of date. Tickets are reported as single entry.",
+        "as_of": "Unresolved for 2026-27"
+      },
+      {
+        "item": "Video camera fee",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "OBMS page as indexed shows ₹890 Indian / ₹1,320 foreigner, no still-camera fee; may be out of date like the entry fee.",
+        "as_of": "Unresolved"
+      }
+    ],
+    "extra_costs": "Cycle-rickshaw, guide, bicycle and boat rates could not be confirmed. Unverified figures seen: rickshaw ₹100/hour and guide ₹150/hour (undated); boats ₹370 (4-seat) / ₹735 (6-seat), only when water levels allow.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://obms-tourist.rajasthan.gov.in/place-details/Keoladeo-Ghana-National-Park",
+      "authority": "Rajasthan Forest Department (via the Government of Rajasthan OBMS booking portal)",
+      "note": "Entry tickets can be booked on the government OBMS portal. Motor vehicles stop near the gate; inside you walk, cycle or hire a cycle-rickshaw, e-rickshaw or tonga. Park office number given in an older Outlook Traveller guide: 05644-222777 (not re-confirmed)."
+    },
+    "sources": [
+      "https://obms-tourist.rajasthan.gov.in/place-details/Keoladeo-Ghana-National-Park",
+      "https://theprint.in/india/jungle-safari-in-rajasthan-to-become-costly-from-april-1/2893461",
+      "https://offbeatpeak.com/destination/rajasthan/keoladeo-national-park/",
+      "https://rajasthanonwheeltours.com/bharatpur-bird-sanctuary-keoladeo/"
+    ],
+    "last_verified": null,
+    "collected_on": "2026-12-30"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Laxmi Vilas Palace",
+        "address": "Kakaji-ki-Kothi, old Agra–Jaipur Road, Bharatpur",
+        "phone": null,
+        "website": null,
+        "note": "Heritage hotel on 50 acres run by the Bharatpur royal family. Phone seen only in an older guide (05644-223523), so not given."
+      },
+      {
+        "name": "The Bagh",
+        "address": "Near Circuit House, Bharatpur (from an older guide; verify)",
+        "phone": null,
+        "website": null,
+        "note": "Heritage garden hotel. No current phone found."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Sunbird",
+        "address": "Close to the park gate, Bharatpur (exact address not found)",
+        "phone": null,
+        "website": null,
+        "note": "Described by Outlook Traveller as clean rooms close to the park. Rating and phone not confirmed."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "RTDC Bharatpur Forest Lodge",
+        "address": "Inside Keoladeo National Park, Bharatpur 321001",
+        "phone": "05644-222760",
+        "website": "https://rtdc.tourism.rajasthan.gov.in/Client/HotelDetails.aspx?HotelID=BharatpurBharatpurForestLodge",
+        "note": "Government lodge inside the park (email forestlodge.rtdc@rajasthan.gov.in). Appears to be the property long known as ITDC Hotel Bharatpur Ashok, which listings show with the same number — not confirmed."
+      },
+      {
+        "name": "RTDC Hotel Saras",
+        "address": "Bharatpur (exact address not found)",
+        "phone": null,
+        "website": null,
+        "note": "State tourism hotel near the park. Phone seen only in an older guide."
+      }
+    ],
+    "sources": [
+      "https://rtdc.tourism.rajasthan.gov.in/Client/HotelDetails.aspx?HotelID=BharatpurBharatpurForestLodge",
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/keoladeo-ghana-national-park/"
+    ]
+  },
+  "rules": [
+    "No motor vehicles beyond the gate area",
+    "Entry ticket is reported as single entry — leaving and returning means paying again"
+  ],
+  "confidence_notes": "Area: sources say about 29 sq km (the often-quoted 28.73 was not confirmed). National park from 10 March 1982 (sanctuary 1971); Ramsar October 1981; World Heritage 1985. Bird count: UNESCO about 375, older UNESCO file 364, Wikipedia 'at least 400'. The Siberian Crane no longer winters here (central population extinct). Entry fee and camera fee could not be settled between the OBMS page and 2026 news figures — both null. Rickshaw/guide/boat rates, gate coordinates, the station distance and highway number were not found (the park sits beside the Agra–Jaipur road, but I could not confirm the current NH number). Agra airport distance (56 km) is measured to Bharatpur. Mammal list and sighting chances, and the split of birds into resident/migrant with months and origins, draw on general knowledge plus the species named by Wikipedia/UNESCO (Wikipedia calls knob-billed duck and cotton teal 'wintering' here; they are resident in the region). Stays: most phone numbers appeared only in an older Outlook Traveller guide and were left out; no homestay found; ratings not checked."
+}

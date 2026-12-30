@@ -1,0 +1,619 @@
+{
+  "slug": "panna",
+  "name": "Panna National Park & Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": [
+    "National Park",
+    "Tiger Reserve",
+    "Biosphere Reserve",
+    "Important Bird Area"
+  ],
+  "state": "Madhya Pradesh",
+  "districts": [
+    "Panna",
+    "Chhatarpur"
+  ],
+  "center": {
+    "lat": 24.7304,
+    "lng": 80.0108
+  },
+  "area_sq_km": 542.67,
+  "established": 1981,
+  "summary": "A dry plateau-and-gorge forest cut by the Ken river, 25 km from Khajuraho. Panna lost all its tigers and rebuilt the population with animals brought from Bandhavgarh and Kanha; it is also one of Madhya Pradesh's best places for vultures, with seven species on its cliffs. Jeep safaris run from Madla and Hinauta gates, with boat rides on the Ken and night safaris in the buffer.",
+  "forest_types": [
+    "dry_deciduous",
+    "grassland",
+    "thorn_scrub",
+    "wetland"
+  ],
+  "forest_notes": "Dry deciduous teak and kardhai forest on Vindhyan plateaux, open grassland, rocky gorges and the perennial Ken river.",
+  "flagship_species": [
+    "Bengal Tiger",
+    "Indian Vulture",
+    "Sloth Bear"
+  ],
+  "mammals": [
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Chinkara",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Rusty-spotted Cat",
+      "scientific": "Prionailurus rubiginosus",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile",
+    "Gharial (Ken Gharial Sanctuary nearby)",
+    "Indian Rock Python",
+    "Bengal Monitor"
+  ],
+  "birds": {
+    "species_count": 247,
+    "resident": [
+      {
+        "name": "Indian Vulture",
+        "scientific": "Gyps indicus"
+      },
+      {
+        "name": "White-rumped Vulture",
+        "scientific": "Gyps bengalensis"
+      },
+      {
+        "name": "Red-headed Vulture",
+        "scientific": "Sarcogyps calvus"
+      },
+      {
+        "name": "Egyptian Vulture",
+        "scientific": "Neophron percnopterus"
+      },
+      {
+        "name": "Painted Spurfowl",
+        "scientific": "Galloperdix lunulata"
+      },
+      {
+        "name": "Painted Sandgrouse",
+        "scientific": "Pterocles indicus"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Changeable Hawk-Eagle",
+        "scientific": "Nisaetus cirrhatus"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Brown Fish Owl",
+        "scientific": "Ketupa zeylonensis"
+      },
+      {
+        "name": "Great Thick-knee",
+        "scientific": "Esacus recurvirostris"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Himalayan Griffon",
+        "scientific": "Gyps himalayensis",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya and Tibetan Plateau",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Griffon",
+        "scientific": "Gyps fulvus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central and West Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Cinereous Vulture",
+        "scientific": "Aegypius monachus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black Stork",
+        "scientific": "Ciconia nigra",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Eastern Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau, Mongolia and Central Asia (crosses the Himalaya)",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau, Ladakh and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Europe, Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black Redstart",
+        "scientific": "Phoenicurus ochruros",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya and Central Asian mountains",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Steppe Eagle",
+        "scientific": "Aquila nipalensis",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Steppes of Kazakhstan, Mongolia and southern Russia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Paradise Flycatcher",
+        "scientific": "Terpsiphone paradisi",
+        "kind": "summer_visitor",
+        "months_present": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Peninsular India (numbers rise in the breeding season; some birds resident)",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/panna-national-park-iba-india/text",
+      "https://pannatigerreserve.in/Vulture%20Estimation_Eng.htm",
+      "https://www.outlooktraveller.com/experiences/nature/from-near-extinction-to-12981-a-walk-through-madhya-pradeshs-remarkable-vulture-comeback",
+      "https://www.freepressjournal.in/bhopal/mp-news-migratory-birds-fly-to-pannas-pawai-forests-from-gulf-central-asian-countries-expected-to-stay-for-3-months"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "1 July – 30 September (monsoon); open 1 October – 30 June",
+    "best_months": [
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weekly_closure": "Wednesday afternoon (half-day closure in all MP tiger reserves)",
+    "sources": [
+      "https://www.patrika.com/en/panna-news/panna-tiger-reserve-reopens-to-tourists-from-october-1-19961322",
+      "https://bigcatsindia.com/panna-safari-timings/",
+      "https://forest.mponline.gov.in/SingleSeatSearch.aspx?park=3",
+      "https://www.deccanchronicle.com/nation/madhya-pradesh-to-hike-entry-fees-for-tiger-reserves-and-national-parks-from-october-1-1889258"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Madla Gate",
+      "lat": 24.73,
+      "lng": 80.01,
+      "zones": [
+        "Madla (core)"
+      ],
+      "nearest_railway": {
+        "name": "Khajuraho",
+        "code": "KURJ",
+        "distance_km": 25
+      },
+      "major_railway": {
+        "name": "Satna Junction",
+        "code": "STA",
+        "distance_km": 90
+      },
+      "nearest_airport": {
+        "name": "Khajuraho",
+        "iata": "HJR",
+        "distance_km": 25
+      },
+      "highway": "NH 39 (Jhansi–Chhatarpur–Panna–Satna highway)",
+      "nearest_town": "Madla village (at the gate); Panna (19 km)"
+    },
+    {
+      "name": "Hinauta Gate",
+      "lat": 24.65,
+      "lng": 80.08,
+      "zones": [
+        "Hinauta (core)"
+      ],
+      "nearest_railway": {
+        "name": "Khajuraho",
+        "code": "KURJ",
+        "distance_km": 63
+      },
+      "major_railway": {
+        "name": "Satna Junction",
+        "code": "STA",
+        "distance_km": 90
+      },
+      "nearest_airport": {
+        "name": "Khajuraho",
+        "iata": "HJR",
+        "distance_km": 63
+      },
+      "highway": "NH 39 to Panna, then Panna–Hinauta road",
+      "nearest_town": "Panna (20 km)"
+    },
+    {
+      "name": "Akola Gate (buffer)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Akola (buffer; night safari)"
+      ],
+      "nearest_railway": {
+        "name": "Khajuraho",
+        "code": "KURJ",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Satna Junction",
+        "code": "STA",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Khajuraho",
+        "iata": "HJR",
+        "distance_km": null
+      },
+      "highway": "From Panna town",
+      "nearest_town": "Panna (13 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "boat",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Morning",
+        "time": "Sunrise–11:00",
+        "months": "Oct–June",
+        "note": "Per the reserve's own (older) site."
+      },
+      {
+        "name": "Afternoon",
+        "time": "15:00–sunset (winter, Oct–Feb); 16:00–sunset (summer)",
+        "months": "Oct–June",
+        "note": "No afternoon safari on Wednesday."
+      },
+      {
+        "name": "Night safari (buffer)",
+        "time": "18:00–21:00",
+        "months": "Oct–June",
+        "note": "Buffer area only (e.g. Akola), per the reserve's site."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Core-zone full-vehicle entry permit (up to 6 visitors), Monday–Friday",
+        "indian_inr": 2640,
+        "foreigner_inr": null,
+        "note": "Entry permit only; safari vehicle (gypsy) hire and guide fee are paid separately at the gate. One news report says foreign tourists pay double; exact Panna figure not confirmed.",
+        "as_of": "2025-26 season (news reports, Sept–Oct 2025)"
+      },
+      {
+        "item": "Core-zone full-vehicle entry permit (up to 6 visitors), Saturday–Sunday / premium days",
+        "indian_inr": 3300,
+        "foreigner_inr": null,
+        "note": "Entry permit only; vehicle and guide extra. Foreigner weekend rate not found in any source read.",
+        "as_of": "2025-26 season (news reports, Sept–Oct 2025)"
+      },
+      {
+        "item": "Single-seat core permit, general / premium day",
+        "indian_inr": 400,
+        "foreigner_inr": 800,
+        "note": "Premium day Rs 500 Indian / Rs 1,000 foreigner; buffer Rs 200. From the reserve's own site, which is several years old.",
+        "as_of": "Undated official page, about 2021-22"
+      },
+      {
+        "item": "Pandav Fall entry, per person on foot or bicycle",
+        "indian_inr": 25,
+        "foreigner_inr": null,
+        "note": "Two-wheeler Rs 50, auto-rickshaw Rs 100. Raneh Fall: Rs 50 on foot, Rs 100 two-wheeler, guide Rs 125.",
+        "as_of": "Undated official page, about 2021-22"
+      }
+    ],
+    "extra_costs": "On the reserve's older page: guide Rs 480 per round in the core (Rs 400 buffer) and private gypsy Rs 2,500 including GST. 2025-26 news reports give gypsy hire of Rs 2,000–3,500 statewide. Boat-ride fee on the Ken not found.",
+    "advance_booking_window": "Online booking reported to open 120 days ahead; some quotas (e.g. Akola buffer) open one day before at 14:00, per the portal",
+    "booking": {
+      "official_url": "https://forest.mponline.gov.in/",
+      "authority": "Madhya Pradesh Forest Department (permits sold through the MPOnline portal)",
+      "note": "Online booking exists and is the main route; a small quota is sold at park counters. Many look-alike '.com' sites are travel agents, not the forest department. A registered guide is compulsory and guide + vehicle charges are paid at the gate, not online. Portal service charge Rs 50; cancellation portal charge Rs 100. MPOnline customer care 0755-6720266 (per portal page). Zones: Madla, Hinauta (core) and Akola (buffer). Field Director, Civil Lines, Panna 488001: 07732-252135."
+    },
+    "sources": [
+      "https://www.pannatigerreserve.in/tourism/tourist_info.htm",
+      "https://www.pannatigerreserve.in/How%20to%20visit%20park.htm",
+      "https://www.pannatigerreserve.in/contact.htm",
+      "https://forest.mponline.gov.in/eBrochure/eBrochureDetailsV2.aspx?parkid=3",
+      "https://forest.mponline.gov.in/SingleSeatSearch.aspx?park=3",
+      "https://www.deccanchronicle.com/nation/madhya-pradesh-to-hike-entry-fees-for-tiger-reserves-and-national-parks-from-october-1-1889258",
+      "https://www.patrika.com/en/chhindwara-news/mp-tiger-safari-prices-increase-by-up-to-10-19974119"
+    ],
+    "last_verified": null,
+    "collected_on": "2026-12-30"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Pashan Garh, A Taj Safari",
+        "address": "Amanganj Road, Panna, Madhya Pradesh 488001",
+        "phone": "+91 7732 255001 / 255002",
+        "website": "https://www.tajhotels.com/en-in/hotels/pashan-garh-panna-national-park",
+        "note": "Taj stone-cottage lodge; Taj also lists +91 84619 32700"
+      },
+      {
+        "name": "The Sarai at Toria",
+        "address": "Village Toria, near Madla, District Chhatarpur 471101",
+        "phone": null,
+        "website": "https://saraiattoria.com",
+        "note": "Conservation-minded riverside lodge on the Ken; phone seen only in a magazine listing"
+      },
+      {
+        "name": "Ken River Lodge (Pugdundee Safaris)",
+        "address": "About 2 km from Madla gate, on the Ken river",
+        "phone": null,
+        "website": null,
+        "note": "Long-running riverside lodge; phone seen only in an older magazine guide"
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "MPT Jungle Camp, Madla (MP Tourism)",
+        "address": "Madla, beside the Madla gate on the Khajuraho road, Panna",
+        "phone": "+91 9827749975 / 07732-275275",
+        "website": "https://mpstdc.com/destinations/Panna",
+        "note": "Government camp next to the park gate; email jcmadla@mpstdc.com"
+      },
+      {
+        "name": "Hinouta Jungle Cottages (Forest Department)",
+        "address": "Hinouta, Panna Tiger Reserve",
+        "phone": "07732-252135",
+        "website": "https://www.pannatigerreserve.in/Hinouta.htm",
+        "note": "Tents and cottages for 28 guests, booked via MPOnline or the Field Director's office (number is that office's)"
+      },
+      {
+        "name": "Raneh Fall Eco-complex (Forest Department)",
+        "address": "Raneh Fall, Ken Gharial Sanctuary",
+        "phone": "+91 9424791283",
+        "website": "https://pannatigerreserve.in/Ranehfall.htm",
+        "note": "Forest department stay near the Raneh canyon; older page"
+      }
+    ],
+    "sources": [
+      "https://www.tajhotels.com/en-in/hotels/pashan-garh-panna-national-park",
+      "https://www.mptourism.com/accomodation.php",
+      "https://www.pannatigerreserve.in/Hinouta.htm",
+      "https://pannatigerreserve.in/Ranehfall.htm",
+      "https://www.outlooktraveller.com/experiences/nature/a-peek-into-the-sarai-at-toria-where-conservation-meets-hospitality",
+      "https://www.outlookindia.com/traveller/mp/inspire-me/wildlife/madhya_pradesh_panna_national_park/"
+    ]
+  },
+  "rules": [
+    "A registered park guide must be hired for every safari",
+    "Entry on foot and night driving inside the core are prohibited",
+    "Only registered light safari vehicles (6 visitors + guide + driver) are allowed in the core",
+    "Do not get down from the vehicle; no feeding or disturbing animals",
+    "Carry the photo ID used for the booking",
+    "No plastic litter, no loud music"
+  ],
+  "confidence_notes": "Station and airport codes are standard codes, not taken from a source page. Prices: the 2025-26 statewide figures (full-vehicle core permit Rs 2,640 weekday / Rs 3,300 weekend for up to 6 visitors, after a 10% rise from Rs 2,400 / Rs 3,000) come from news reports, not the official portal. No source read confirmed the foreigner weekend rate, and no 2026-27 rate sheet was found, so the current-season price may be higher. Bird lists: species counts come from the cited surveys/factsheets; the individual resident and migrant species, their months and origins are typical for this part of central India and have not been checked against a park checklist. Area 542.67 sq km is the national park (Wikipedia); the full tiger reserve with buffer is larger and was not confirmed. National park 1981; tiger reserve 1994 rests on one travel site. The UNESCO biosphere listing was mentioned by one source without a date. Centre coordinates differ between sources (Wikipedia 24.73, 80.01; KBA 24.43, 80.08). Bird counts: 247 in a three-day census, about 235 per BirdLife, 150 per a WII profile. Gate distances: Khajuraho–Madla 25 km, Satna–Madla 90 km, Khajuraho–Hinauta 63 km, Satna–Hinauta 90 km are from the MP forest e-brochure and are to towns; Panna town to Madla 19, Hinauta 20, Akola 13 km are from the reserve's site. The highway number NH 39 was not stated in any source read (the reserve's site says 'Jhansi–Satna Highway'). The reserve's own site is old (fees there predate two fee rises), so single-seat, guide and waterfall fees are likely out of date. No budget stay could be verified, so that list is empty. Sarai at Toria's PIN/district comes from a magazine listing. Sighting chances are editorial judgements."
+}

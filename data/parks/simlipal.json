@@ -1,0 +1,533 @@
+{
+  "slug": "simlipal",
+  "name": "Similipal National Park & Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve",
+    "National Park",
+    "UNESCO Biosphere Reserve",
+    "Elephant Reserve",
+    "Important Bird Area"
+  ],
+  "state": "Odisha",
+  "districts": [
+    "Mayurbhanj"
+  ],
+  "center": {
+    "lat": 21.83,
+    "lng": 86.33
+  },
+  "area_sq_km": 2750,
+  "established": 1973,
+  "summary": "A high sal-forested plateau in northern Odisha, known for the Barehipani and Joranda waterfalls and for the world's only wild pseudo-melanistic ('black') tigers. It is also an elephant stronghold. Visits are long day drives through the forest or overnight stays in community-run nature camps rather than short safari rounds, and tiger sightings are uncommon.",
+  "forest_types": [
+    "moist_deciduous",
+    "semi_evergreen",
+    "dry_deciduous",
+    "grassland"
+  ],
+  "forest_notes": "Sal-dominated moist deciduous forest with semi-evergreen patches in the valleys and high-altitude meadows around Chahala and Upper Barakamra.",
+  "flagship_species": [
+    "Bengal Tiger (including pseudo-melanistic tigers)",
+    "Asian Elephant",
+    "Gaur",
+    "Indian Giant Squirrel"
+  ],
+  "mammals": [
+    {
+      "name": "Bengal Tiger (incl. pseudo-melanistic form)",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Northern Plains Grey Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Honey Badger (Ratel)",
+      "scientific": "Mellivora capensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile (Ramatirtha rearing centre and Khairi/Deo rivers)",
+    "King Cobra",
+    "Indian Rock Python",
+    "Bengal Monitor Lizard",
+    "Orchids (the reserve is known for a large number of species)"
+  ],
+  "birds": {
+    "species_count": 304,
+    "resident": [
+      {
+        "name": "Common Hill Myna",
+        "scientific": "Gracula religiosa"
+      },
+      {
+        "name": "Alexandrine Parakeet",
+        "scientific": "Psittacula eupatria"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Malabar Pied Hornbill",
+        "scientific": "Anthracoceros coronatus"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "Asian Emerald Dove",
+        "scientific": "Chalcophaps indica"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asian mountains",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Forest Wagtail",
+        "scientific": "Dendronanthus indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "East Asia (north-east China, Korea, Russian Far East)",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Brown Shrike",
+        "scientific": "Lanius cristatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia / East Asia",
+        "flyway": "Central Asian Flyway / East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas / Central Asia / Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Taiga Flycatcher",
+        "scientific": "Ficedula albicilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberian taiga",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Sandpiper",
+        "scientific": "Actitis hypoleucos",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas / northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Southern India and Sri Lanka (breeds here in the monsoon)",
+        "flyway": "Within the Indian subcontinent (Central Asian Flyway region)"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/simlipal-national-park-iba-india",
+      "https://roundglasssustain.com/photo-stories/birds-similipal-odisha",
+      "https://roundglasssustain.com/travel/guide-similipal-tiger-reserve-odisha"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Day visits closed in the monsoon, roughly mid-June to end of October; the 2026-27 handbook says the reserve opens from 1 November (nature camps stay open in the monsoon)",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://similipal.org/documents/Similipal_Visitor_Handbook_2026-27.pdf",
+      "https://similipal.org/safari/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Pithabata (Baripada side)",
+      "lat": 21.87,
+      "lng": 86.55,
+      "zones": [
+        "Baripada circuit: Lulung, Joranda, Barehipani, Chahala, Gurguria, Ramatirtha"
+      ],
+      "nearest_railway": {
+        "name": "Baripada",
+        "code": "BPO",
+        "distance_km": 22
+      },
+      "major_railway": {
+        "name": "Balasore",
+        "code": "BLS",
+        "distance_km": 82
+      },
+      "nearest_airport": {
+        "name": "Netaji Subhas Chandra Bose International Airport, Kolkata",
+        "iata": "CCU",
+        "distance_km": 217
+      },
+      "highway": "Via Baripada (junction of old NH 5 and NH 6); current highway numbers not confirmed",
+      "nearest_town": "Baripada (22 km)"
+    },
+    {
+      "name": "Kalikaprasad (Jashipur side)",
+      "lat": 21.95,
+      "lng": 86.1,
+      "zones": [
+        "Jashipur circuit: Jamuani, Khairi, Barehipani, Joranda, Chahala, Uski"
+      ],
+      "nearest_railway": {
+        "name": "Baripada",
+        "code": "BPO",
+        "distance_km": 96
+      },
+      "major_railway": {
+        "name": "Balasore",
+        "code": "BLS",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Netaji Subhas Chandra Bose International Airport, Kolkata",
+        "iata": "CCU",
+        "distance_km": 280
+      },
+      "highway": "NH 49 (old NH 6, Kolkata–Mumbai)",
+      "nearest_town": "Jashipur"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep"
+    ],
+    "slots": [
+      {
+        "name": "Day visit entry (own or hired vehicle)",
+        "time": "Entry 06:00–09:00; leave the waterfalls by 16:00 and exit before sunset",
+        "months": "Nov – mid-Jun",
+        "note": "Permit and guide collected at Khairi Nibas, Jashipur (for Kalikaprasad) or at the Pithabata gate counter. Daily cap 60 vehicles (35 Kalikaprasad, 25 Pithabata). EcoTour Odisha's page gives a 18:00 exit limit; another guide says 17:00."
+      },
+      {
+        "name": "Open-jeep safari, morning",
+        "time": "from 05:30, about 3–4 hours",
+        "months": "Nov – mid-Jun",
+        "note": "From the 2026-27 handbook; an older FAQ on the same site says 06:00–10:00."
+      },
+      {
+        "name": "Open-jeep safari, afternoon",
+        "time": "from about 15:00, about 3–4 hours",
+        "months": "Nov – mid-Jun",
+        "note": "Older FAQ says 14:00–18:00."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry fee, per person per day",
+        "indian_inr": 100,
+        "foreigner_inr": 200,
+        "note": "Children under 3 free. Paid along with the booking.",
+        "as_of": "2026-27 Similipal Visitor Handbook"
+      },
+      {
+        "item": "Own-vehicle entry fee, per vehicle per day",
+        "indian_inr": 100,
+        "foreigner_inr": 100,
+        "note": "Vehicle must have at least 180 mm ground clearance; a registered guide is compulsory.",
+        "as_of": "2026-27 Similipal Visitor Handbook"
+      },
+      {
+        "item": "Open-jeep safari, per vehicle",
+        "indian_inr": 4500,
+        "foreigner_inr": null,
+        "note": "'From ₹4,500 per vehicle'. EcoTour Odisha lists a Pithabata jungle safari at ₹5,000 per vehicle. No separate foreigner vehicle rate found.",
+        "as_of": "2026-27 Similipal Visitor Handbook"
+      },
+      {
+        "item": "12-seat AC safari vehicle, day trip",
+        "indian_inr": 6000,
+        "foreigner_inr": null,
+        "note": "₹6,000 day / ₹7,000 night-stay from Jashipur; ₹6,500 day from Baripada.",
+        "as_of": "similipal.org safari page, seen Dec 2026"
+      }
+    ],
+    "extra_costs": "Guide is mandatory for every vehicle (fee not found). Nature camp stays are priced separately and include meals; entry fee ₹100 per person per day is charged on top.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://www.ecotourodisha.com/",
+      "authority": "Odisha Forest, Environment & Climate Change Department (EcoTour Odisha) / Similipal Tiger Reserve",
+      "note": "Safari vehicles and nature camps are booked on ecotourodisha.com. similipal.org presents itself as the reserve's site and links to the same booking; its official status could not be confirmed. Ecotourism Cell, Jashipur (WhatsApp) +91 76828 06145; Nature Camp Marketing Manager +91 70325 37785 (both as listed on similipal.org)."
+    },
+    "sources": [
+      "https://similipal.org/documents/Similipal_Visitor_Handbook_2026-27.pdf",
+      "https://similipal.org/safari/",
+      "https://www.ecotourodisha.com/jungle-safaris",
+      "https://www.ecotourodisha.com/destination/similipal",
+      "https://similipal.org/faq/"
+    ],
+    "last_verified": null,
+    "collected_on": "2026-12-30"
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Lulung Aranya Nivas (Simlipal Forest Resort)",
+        "address": "Lulung, near Pithabata gate, Mayurbhanj",
+        "phone": null,
+        "website": null,
+        "note": "Private resort just outside the Pithabata gate. Only an old blog gives phone numbers, so none is listed; rating not verified."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Barehipani Nature Camp (EcoTour Odisha)",
+        "address": "Barehipani, inside Similipal Tiger Reserve, Mayurbhanj",
+        "phone": "+91 76848 07107",
+        "website": "https://www.ecotourodisha.com/stays-camps/similipal/similipal-nature-camps-barehipani",
+        "note": "Community-run forest department camp near Barehipani waterfall. Phone is the site manager (covers Jamuani, Barehipani, Gurguria, Ramatirtha)."
+      },
+      {
+        "name": "Gurguria Nature Camp (EcoTour Odisha)",
+        "address": "Gurguria, inside Similipal Tiger Reserve, Mayurbhanj",
+        "phone": "+91 76848 07107",
+        "website": "https://ecotourodisha.com/stays-camps/similipal/similipal-nature-camps-gurguria",
+        "note": "Camp beside the Khairi river and orchidarium; tourists must be back in camp/exit by evening."
+      },
+      {
+        "name": "Jamuani Nature Camp (EcoTour Odisha)",
+        "address": "Jamuani, Jashipur side, Similipal Tiger Reserve, Mayurbhanj",
+        "phone": "+91 76848 07107",
+        "website": "https://www.ecotourodisha.com/destination/similipal",
+        "note": "Tree-top houses and tribal-style cottages on the Jashipur side. Other camps: Kumari, Ramatirtha."
+      }
+    ],
+    "sources": [
+      "https://www.ecotourodisha.com/stays-camps/similipal/similipal-nature-camps-barehipani",
+      "https://ecotourodisha.com/stays-camps/similipal/similipal-nature-camps-gurguria",
+      "https://similipal.org/safari/",
+      "https://mytravelframes.com/a-visit-to-simlipal-national-park-in-odisha/"
+    ]
+  },
+  "rules": [
+    "A registered guide is compulsory in every vehicle",
+    "Only light vehicles with at least 180 mm ground clearance are allowed",
+    "Enter between 06:00 and 09:00; leave the waterfalls by 16:00 and exit before sunset",
+    "Book nature camps only through ecotourodisha.com",
+    "No plastic, alcohol, loud music or getting down outside permitted points"
+  ],
+  "confidence_notes": "SEASON: the handbook says 'opens from 1 November' with day circuits closed in the monsoon, while the similipal.org safari page was reported as listing 16 September – 15 June (closure 16 June – 15 September); exact dates for 2026-27 not confirmed. Weekly closure not found. TIMINGS: exit limit differs (sunset / 17:00 / 18:00); jeep safari hours differ between handbook and older FAQ. PRICES: entry ₹100/₹200 is consistent across the handbook and safari page; one third-party site says ₹1,000 for foreigners (ignored). Vehicle prices vary by listing (₹4,500 / ₹5,000 / ₹6,000–7,000). Guide fee, camera fee, nature camp tariffs (agents quote ₹4,500–7,200 per cottage) and advance booking window not found. BOOKING: ecotourodisha.com is the Odisha forest department portal; whether similipal.org is an official site is unverified. GATES: coordinates approximate (from general knowledge); Baripada–Pithabata is 16–22 km and Baripada–Jashipur 94–99 km depending on source; Balasore–Baripada 55–72 km (82 km to Pithabata is my sum of 60+22); Kolkata airport 217 km is my sum of 195 km to Baripada + 22 km; Bhubaneswar airport is given as 191–270 km. Station codes BPO and BLS are from memory. Nearest station for Jashipur side not found (Baripada used). AREA/DATES: 2,750 sq km is the tiger reserve (national park core 845.70 sq km, notified as a national park in 2025); 1973 is the Project Tiger year — commonly cited, not checked against an official page. TIGERS: a 2024 survey reported 27 adult tigers, 14 of them pseudo-melanistic (another report says 13). BIRDS: counts range from 231 to 362 between sources and BirdLife says the avifauna is poorly documented; 304 used. Resident/migrant lists, months and origins are from general knowledge of eastern Indian hill forests, not a park checklist. STAYS: no premium property found; no well-rated budget stay with a confirmed phone found."
+}
