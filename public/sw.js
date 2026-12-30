@@ -1,11 +1,15 @@
 // Keeps the guide usable without signal. Pages are fetched fresh when there is a
 // connection and read from the device when there is not. "Save all" stores every park
 // page together with the styles, scripts and photo it needs.
+// Raise V only when the way things are stored changes. Guides saved by an older version stay
+// readable, and are fetched again before that version's store is deleted (see carryOver).
 const V = "v2";
 const PAGES = `wild-pages-${V}`, STATIC = `wild-static-${V}`, PHOTOS = `wild-photos-${V}`, TILES = `wild-tiles-${V}`;
 const SHELL = ["/", "/animals", "/plan", "/about", "/offline"];
 const EXTRAS = ["/map/india-1.json", "/species.json", "/manifest.webmanifest", "/icon.svg"];
 const LIMIT = { [STATIC]: 300, [TILES]: 400 };
+const DAY = 864e5, PATIENCE = 4000, STALL = 25000;
+let weakUntil = 0; // set when the network has just failed to answer, so nobody waits twice
 
 self.addEventListener("install", (e) => {
   e.waitUntil((async () => {
@@ -15,26 +19,27 @@ self.addEventListener("install", (e) => {
   })());
 });
 self.addEventListener("activate", (e) => {
-  const mine = [PAGES, STATIC, PHOTOS, TILES];
-  e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith("wild-") && !mine.includes(k)).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
+  e.waitUntil(self.clients.claim());
 });
 
 self.addEventListener("message", (e) => {
   const d = e.data || {};
   // Files the page loaded before this worker took over (the map code is one of them).
-  if (d.type === "keep" && Array.isArray(d.urls)) e.waitUntil(Promise.all(d.urls.filter(isStatic).map((u) => saveFile(u, STATIC).catch(() => {}))));
+  if (d.type === "keep" && Array.isArray(d.urls)) e.waitUntil((async () => {
+    await Promise.all(d.urls.filter(isStatic).map((u) => saveFile(u, STATIC).catch(() => {})));
+    if (typeof d.page === "string") await keepPage(d.page);
+    await carryOver();
+  })());
   if (d.type === "save-all" && Array.isArray(d.urls)) {
     e.waitUntil((async () => {
       const todo = [...SHELL, ...d.urls], total = d.urls.length;
       let done = 0, failed = 0;
       const tell = (end) => e.source && e.source.postMessage({ type: "save-progress", done, failed, total, end });
-      await Promise.all([0, 1, 2, 3].map(async () => {
-        while (todo.length) {
-          const u = todo.shift(), park = !SHELL.includes(u);
-          try { await savePage(u); if (park) done++; } catch { if (park) failed++; }
-          if (park) tell(false);
-        }
-      }));
+      await four(todo, async (u) => {
+        const park = !SHELL.includes(u);
+        try { await savePage(u); if (park) done++; } catch { if (park) failed++; }
+        if (park) tell(false);
+      });
       tell(true);
     })());
   }
@@ -46,32 +51,80 @@ self.addEventListener("fetch", (e) => {
   const url = new URL(req.url);
   if (url.hostname === "tile.openstreetmap.org") return e.respondWith(cacheFirst(req, TILES));
   if (url.origin !== location.origin) return;
-  // In-page navigation data. Left alone: when it fails offline the app loads the saved page instead.
-  if (req.headers.get("RSC") || url.searchParams.has("_rsc")) return;
+  if (req.headers.get("RSC") || url.searchParams.has("_rsc")) {
+    // Someone tapped a link. The app asks for the page's data, not the page, so keep the page too.
+    if (req.headers.get("Next-Router-Prefetch") || !isPage(url.pathname)) return;
+    return e.respondWith(tapped(e, url.pathname));
+  }
   if (isStatic(req.url) || url.pathname.startsWith("/map/")) return e.respondWith(cacheFirst(req, STATIC));
   if (url.pathname.startsWith("/photos/")) return e.respondWith(cacheFirst(req, PHOTOS));
   e.respondWith(freshFirst(req, url));
 });
 
+const isPage = (path) => SHELL.includes(path) || /^\/parks\/[\w-]+$/.test(path);
 const isStatic = (u) => { const x = new URL(u, location.origin); return x.origin === location.origin && x.pathname.startsWith("/_next/static/"); };
 
 async function cacheFirst(req, name) {
-  const c = await caches.open(name), hit = await c.match(req, { ignoreVary: true });
+  const c = await caches.open(name), hit = (await c.match(req, { ignoreVary: true })) || (await older(req));
   if (hit) return hit;
   const res = await fetch(req);
   if (res.ok) { await c.put(req, res.clone()).catch(() => {}); trim(name); }
   return res;
 }
 
-/** Fresh page if it answers; the saved one when offline, or after 5 seconds of weak signal. */
+/** Fresh data if it answers. If this page is saved and nothing comes back, fail quickly: the app
+    then loads the page by its address, and gets the saved copy at once. */
+async function tapped(e, path) {
+  const saved = await savedPage(path);
+  const net = fetch(e.request);
+  e.waitUntil(net.then((res) => { if (res.ok) return keepPage(path); }).catch(() => {}));
+  if (!saved) return net;
+  if (Date.now() < weakUntil) { net.catch(() => {}); return Response.error(); }
+  return Promise.race([net, new Promise((r) => setTimeout(() => { weakUntil = Date.now() + 30000; r(Response.error()); }, PATIENCE))]);
+}
+
+/** Store a page someone has opened, unless today's copy is already here. */
+async function keepPage(path) {
+  if (!isPage(path)) return;
+  const have = await (await caches.open(PAGES)).match(path, { ignoreVary: true });
+  if (have && Date.now() - Date.parse(have.headers.get("date") || 0) < DAY) return;
+  await savePage(path).catch(() => {});
+}
+const savedPage = async (path) => (await (await caches.open(PAGES)).match(path, { ignoreVary: true })) || older(path);
+
+/** Look in stores left by an earlier version. */
+const oldStores = async () => (await caches.keys()).filter((k) => k.startsWith("wild-") && ![PAGES, STATIC, PHOTOS, TILES].includes(k));
+async function older(what) {
+  for (const k of await oldStores()) { const hit = await (await caches.open(k)).match(what, { ignoreVary: true }); if (hit) return hit; }
+}
+/** Bring guides saved by an earlier version up to date, then delete the old store. */
+let carrying = false;
+async function carryOver() {
+  if (carrying) return;
+  carrying = true;
+  try {
+    for (const k of await oldStores()) {
+      const old = await caches.open(k), now = await caches.open(PAGES);
+      const todo = [...new Set((await old.keys()).map((r) => new URL(r.url).pathname).filter((x) => x.startsWith("/parks/") && isPage(x)))];
+      let lost = 0;
+      await four(todo, async (u) => { if (!(await now.match(u, { ignoreVary: true }))) await savePage(u).catch((x) => { if (x.message !== "404") lost++; }); });
+      if (!lost) await caches.delete(k);
+    }
+  } finally { carrying = false; }
+}
+async function four(todo, work) { await Promise.all([0, 1, 2, 3].map(async () => { while (todo.length) await work(todo.shift()); })); }
+
+/** Fresh page if it answers; the saved one when offline, when the site is down, or after a few seconds of weak signal. */
 async function freshFirst(req, url) {
   const c = await caches.open(PAGES), key = url.pathname;
   const net = fetch(req).then((res) => { if (res.ok && !res.redirected) c.put(key, res.clone()).catch(() => {}); return res; });
-  const saved = await c.match(key, { ignoreVary: true });
+  const saved = await savedPage(key);
   try {
     if (!saved) return await net;
     net.catch(() => {});
-    return await Promise.race([net, new Promise((r) => setTimeout(() => r(saved), 5000))]);
+    if (Date.now() < weakUntil) return saved;
+    const res = await Promise.race([net, new Promise((r) => setTimeout(() => { weakUntil = Date.now() + 30000; r(saved); }, PATIENCE))]);
+    return res.status >= 500 ? saved : res;
   } catch {
     if (saved) return saved;
     return (req.mode === "navigate" && (await c.match("/offline", { ignoreVary: true }))) || Response.error();
@@ -81,14 +134,14 @@ async function freshFirst(req, url) {
 async function saveFile(u, name) {
   const c = await caches.open(name);
   if (name !== PAGES && (await c.match(u, { ignoreVary: true }))) return;
-  const res = await fetch(u);
-  if (!res.ok) throw new Error(u);
+  const res = await fetch(u, { signal: AbortSignal.timeout(STALL) });
+  if (!res.ok) throw new Error(String(res.status));
   await c.put(u, res);
 }
 
 async function savePage(u) {
-  const res = await fetch(u, { cache: "no-cache" });
-  if (!res.ok) throw new Error(u);
+  const res = await fetch(u, { cache: "no-cache", signal: AbortSignal.timeout(STALL) });
+  if (!res.ok) throw new Error(String(res.status));
   const html = await res.clone().text();
   const files = new Set(html.match(/\/_next\/static\/[^"'\\\s<>)]+/g) || []);
   const photos = new Set(html.match(/\/photos\/[\w-]+\.webp/g) || []);

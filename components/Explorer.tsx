@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link, { useLinkStatus } from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import ParkMap, { type Pin } from "./ParkMap";
 import Track from "./Track";
@@ -7,7 +7,7 @@ import YearStrip from "./YearStrip";
 import SaveOffline from "./SaveOffline";
 import { ANIMALS, CHANCE, CHANCE_RANK, FOREST, MONTHS, MONTHS_LONG, TYPE } from "@/lib/labels";
 import { FLYWAYS } from "@/lib/flyways";
-import { STATUS_LABEL, STATUS_RANK, status } from "@/lib/season";
+import { STATUS_LABEL, STATUS_RANK, keyFor, status } from "@/lib/season";
 import type { ParkIndex } from "@/lib/types";
 
 interface Filters { q: string; animal: string; state: string; forest: string; type: string }
@@ -19,6 +19,7 @@ export default function Explorer({ parks }: { parks: ParkIndex[] }) {
   const [f, setF] = useState<Filters>(NONE);
   const [month, setMonth] = useState(0);
   const [flyways, setFlyways] = useState(false);
+  const [keyOpen, setKeyOpen] = useState(true);
   const [active, setActive] = useState<string | null>(null);
   const [hover, setHover] = useState<string | null>(null);
   const [species, setSpecies] = useState<Record<string, string> | null>(null);
@@ -31,7 +32,8 @@ export default function Explorer({ parks }: { parks: ParkIndex[] }) {
   useEffect(() => {
     const p = new URLSearchParams(window.location.search);
     const next = { ...NONE };
-    for (const k of KEYS) next[k] = p.get(k) ?? "";
+    // On a slow phone people type or choose before this code is running. Keep what they entered.
+    for (const k of KEYS) next[k] = panel.current?.querySelector<HTMLInputElement | HTMLSelectElement>(`[name="${k}"]`)?.value || p.get(k) || "";
     if (!ANIMALS.some((a) => a.key === next.animal)) next.animal = "";
     if (!FOREST[next.forest]) next.forest = "";
     if (!TYPE[next.type]) next.type = "";
@@ -127,7 +129,21 @@ export default function Explorer({ parks }: { parks: ParkIndex[] }) {
       <section className="stage" aria-label="Map and month">
         <div className="canvas">
           <ParkMap pins={pins} month={month} flyways={flyways} active={active} hover={hover} focusKey={[f.animal, f.state, f.forest, f.type].join("")} onPick={pick} onHover={setHover} />
-          {flyways && !card && (
+          {card && (
+            <aside className="card" aria-label={`${card.short} at a glance`}>
+              {card.photo && <img src={`/photos/${card.photo}-s.webp`} alt="" width={480} height={320} />}
+              <div className="card-body">
+                <h2>{card.short}</h2>
+                <p>{card.state}. {card.flagship.join(", ")}</p>
+                <YearStrip park={card} month={month} />
+                {month > 0 && <p className={`say t-${status(card, month)}`}>{MONTHS_LONG[month - 1]}: {STATUS_LABEL[status(card, month)].toLowerCase()}</p>}
+                <Link className="btn" href={`/parks/${card.slug}`} prefetch={false} onClick={remember}>Open the guide<Opening /></Link>
+              </div>
+              <button className="close" onClick={() => setActive(null)} aria-label="Close">×</button>
+            </aside>
+          )}
+        </div>
+          {flyways && keyOpen && (
             <aside className="flykey" aria-label="Migration routes">
               <h2>Migration routes{month ? ` in ${MONTHS_LONG[month - 1]}` : ""}</h2>
               <ul>
@@ -137,27 +153,12 @@ export default function Explorer({ parks }: { parks: ParkIndex[] }) {
                 })}
               </ul>
               <p className="fine">Routes show the general direction only.</p>
+              <button className="close" onClick={() => setKeyOpen(false)} aria-label="Close the list of routes">×</button>
             </aside>
           )}
-          {card && (
-            <aside className="card" aria-label={`${card.short} at a glance`}>
-              {card.photo && <img src={`/photos/${card.photo}-s.webp`} alt="" width={480} height={320} />}
-              <div className="card-body">
-                <h2>{card.short}</h2>
-                <p>{card.state}. {card.flagship.join(", ")}</p>
-                <YearStrip park={card} month={month} />
-                {month > 0 && <p className={`say t-${status(card, month)}`}>{MONTHS_LONG[month - 1]}: {STATUS_LABEL[status(card, month)].toLowerCase()}</p>}
-                <Link className="btn" href={`/parks/${card.slug}`} prefetch={false} onClick={remember}>Open the guide</Link>
-              </div>
-              <button className="close" onClick={() => setActive(null)} aria-label="Close">×</button>
-            </aside>
-          )}
-        </div>
         <div className="legend">
-          {month > 0 ? (<>
-            <span><i className="dot s-best" />Best time</span><span><i className="dot s-open" />Open</span><span><i className="dot s-closed" />Closed</span>
-          </>) : <span>Pick a month to see which parks are open.</span>}
-          <label className="toggle"><input type="checkbox" checked={flyways} onChange={(e) => { setFlyways(e.target.checked); setActive(null); }} />Bird routes</label>
+          {month > 0 ? keyFor(pins.map((p) => p.status)).map(([s, l]) => <span key={s}><i className={`dot s-${s}`} />{l}</span>) : <span>Pick a month to see which parks are open.</span>}
+          <label className="toggle"><input type="checkbox" checked={flyways} onChange={(e) => { setFlyways(e.target.checked); setKeyOpen(true); setActive(null); }} />Bird routes</label>
         </div>
         <div className="months" role="group" aria-label="Month of your visit" ref={months}>
           <button aria-pressed={loaded && month === 0} onClick={() => setMonth(0)}>Any time</button>
@@ -168,13 +169,13 @@ export default function Explorer({ parks }: { parks: ParkIndex[] }) {
       <section className="panel" aria-label="Find a park" ref={panel}>
         <h1>{title}</h1>
         <label className="search"><span className="sr">Search a park, state, animal or bird</span>
-          <input type="search" value={f.q} onChange={(e) => set("q", e.target.value)} placeholder="Search a park, state, animal or bird" enterKeyHint="search" autoComplete="off" />
+          <input type="search" name="q" value={f.q} onChange={(e) => set("q", e.target.value)} placeholder="Search a park, state, animal or bird" enterKeyHint="search" autoComplete="off" />
         </label>
         <div className="filters">
-          <Pick label="Animal" any="Any animal" value={f.animal} onChange={(v) => set("animal", v)} options={animals.map((a) => [a.key, a.label])} />
-          <Pick label="State" any="All of India" value={f.state} onChange={(v) => set("state", v)} options={states.map((s) => [s, s])} />
-          <Pick label="Landscape" any="Any landscape" value={f.forest} onChange={(v) => set("forest", v)} options={forests.map((k) => [k, FOREST[k]])} />
-          <Pick label="Kind of park" any="Any kind of park" value={f.type} onChange={(v) => set("type", v)} options={types.map((k) => [k, TYPE[k]])} />
+          <Pick name="animal" label="Animal" any="Any animal" value={f.animal} onChange={(v) => set("animal", v)} options={animals.map((a) => [a.key, a.label])} />
+          <Pick name="state" label="State" any="All of India" value={f.state} onChange={(v) => set("state", v)} options={states.map((s) => [s, s])} />
+          <Pick name="forest" label="Landscape" any="Any landscape" value={f.forest} onChange={(v) => set("forest", v)} options={forests.map((k) => [k, FOREST[k]])} />
+          <Pick name="type" label="Kind of park" any="Any kind of park" value={f.type} onChange={(v) => set("type", v)} options={types.map((k) => [k, TYPE[k]])} />
         </div>
         <p className="count" role="status">
           <span><strong>{shown.length}</strong> {shown.length === 1 ? "park" : "parks"}{month ? `, best in ${MONTHS_LONG[month - 1]} first` : ""}</span>
@@ -191,7 +192,7 @@ export default function Explorer({ parks }: { parks: ParkIndex[] }) {
                   <Link href={`/parks/${p.slug}`} prefetch={false} onClick={remember} onFocus={() => setHover(p.slug)} onBlur={() => setHover(null)}>
                     <span className={`badge s-${st}`}><Track kind={p.track} /></span>
                     <span className="r-main">
-                      <span className="r-name">{p.short}</span>
+                      <span className="r-name">{p.short}<Opening /></span>
                       <span className="r-sub">{p.state}. {p.flagship.slice(0, 2).join(", ")}</span>
                       {(animal || st !== "any") && <span className={`r-tag t-${st}`}>{[animal ? CHANCE[p.animals[animal.key]] : "", STATUS_LABEL[st]].filter(Boolean).join(". ")}</span>}
                       <YearStrip park={p} month={month} />
@@ -208,16 +209,19 @@ export default function Explorer({ parks }: { parks: ParkIndex[] }) {
   );
 }
 
-function Pick({ label, any, value, options, onChange }: { label: string; any: string; value: string; options: string[][]; onChange: (v: string) => void }) {
+function Pick({ name, label, any, value, options, onChange }: { name: keyof Filters; label: string; any: string; value: string; options: string[][]; onChange: (v: string) => void }) {
   return (
     <label className={value ? "pick set" : "pick"}><span className="sr">{label}</span>
-      <select value={value} onChange={(e) => onChange(e.target.value)}>
+      <select name={name} value={value} onChange={(e) => onChange(e.target.value)}>
         <option value="">{any}</option>
         {options.map(([k, l]) => <option key={k} value={k}>{l}</option>)}
       </select>
     </label>
   );
 }
+
+/** Shown inside a link while its page is on the way, so a tap on weak signal does not look ignored. */
+function Opening() { return useLinkStatus().pending ? <span className="opening" role="status"> Opening…</span> : null; }
 
 /** So that "Jammu & Kashmir" finds "Jammu and Kashmir", and accents or hyphens do not matter. */
 const plain = (s: string) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/&/g, " and ").replace(/[-–']/g, " ");

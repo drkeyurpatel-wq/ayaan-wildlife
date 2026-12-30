@@ -29,7 +29,9 @@ export default function ParkMap({ pins, month, flyways, active, hover, focusKey,
   const pinLayer = useRef<Leaflet.LayerGroup | null>(null);
   const flyLayer = useRef<Leaflet.LayerGroup | null>(null);
   const markers = useRef<Record<string, Leaflet.Marker>>({});
-  const moved = useRef(false);
+  const moved = useRef(false); // the visitor has dragged or zoomed, so leave the view alone
+  const labels = useRef<Label[]>([]);
+  const lifted = useRef(0); // how far the map was slid to keep a pin clear of its card
   const pick = useRef(onPick);
   pick.current = onPick;
   const over = useRef(onHover);
@@ -60,14 +62,29 @@ export default function ParkMap({ pins, month, flyways, active, hover, focusKey,
         const near = (at: Leaflet.Point) => {
           let best: string | null = null, far = REACH;
           for (const p of latest.current) { const d = at.distanceTo(m.latLngToContainerPoint([p.lat, p.lng])); if (d < far) { far = d; best = p.slug; } }
-          return best;
+          // Names are drawn beside the pins and look like links, so they work like them too.
+          return best ?? labels.current.find(({ box }) => at.x >= box[0] && at.x <= box[2] && at.y >= box[1] - 4 && at.y <= box[3] + 4)?.slug ?? null;
         };
         let last: string | null = null;
         m.on("click", (e) => pick.current(near(e.containerPoint)));
         m.on("mousemove", (e) => { const n = near(e.containerPoint); if (n !== last) { last = n; over.current(n); m.getContainer().style.cursor = n ? "pointer" : ""; } });
         m.on("mouseout", () => { last = null; over.current(null); });
-        m.on("dragstart", () => { moved.current = true; });
-        m.on("zoomend resize", () => placeLabels(m, markers.current, latest.current));
+        const mine = () => { moved.current = true; lifted.current = 0; };
+        m.on("dragstart", mine);
+        const box = m.getContainer();
+        // Leaflet focuses the map on every tap. Show the ring only to someone who came by keyboard.
+        box.addEventListener("keyup", (e) => { if (e.key === "Tab") box.classList.toggle("by-key", document.activeElement === box); });
+        for (const k of ["blur", "pointerdown"]) box.addEventListener(k, () => box.classList.remove("by-key"));
+        box.addEventListener("wheel", mine, { capture: true, passive: true });
+        box.addEventListener("dblclick", mine, true);
+        box.addEventListener("touchstart", (e) => { if (e.touches.length > 1) mine(); }, { capture: true, passive: true });
+        box.addEventListener("click", (e) => { if ((e.target as Element).closest?.(".leaflet-control-zoom")) mine(); }, true);
+        box.addEventListener("keydown", (e) => { if (/^(Arrow|[+=_-]$)/.test(e.key)) mine(); }, true);
+        const name = () => { named = Date.now(); labels.current = placeLabels(m, markers.current, latest.current); };
+        let named = 0;
+        m.on("moveend resize", name);
+        // Names keep up while the map is being dragged or is gliding to a stop.
+        m.on("move", () => { if (Date.now() - named > 150) name(); });
         watch = new ResizeObserver(() => {
           m.invalidateSize({ pan: false });
           if (!moved.current) m.fitBounds(INDIA, { padding: [14, 14], animate: false });
@@ -76,7 +93,7 @@ export default function ParkMap({ pins, month, flyways, active, hover, focusKey,
         setReady(true);
       })
       .catch(() => { if (!dead) setFailed(true); });
-    return () => { dead = true; watch?.disconnect(); map.current?.remove(); map.current = null; };
+    return () => { dead = true; watch?.disconnect(); quit(map.current); map.current = null; };
   }, []);
 
   // Pins
@@ -87,15 +104,30 @@ export default function ParkMap({ pins, month, flyways, active, hover, focusKey,
     markers.current = {};
     for (const p of pins) {
       const mk = lf.marker([p.lat, p.lng], {
-        icon: lf.divIcon({ className: "mark", html: `<span class="pin s-${p.status}"><svg viewBox="0 0 24 24">${TRACK_SVG[p.track]}</svg></span><b>${esc(p.short)}</b>`, iconSize: [0, 0] }),
+        icon: lf.divIcon({ className: "mark", html: `<span class="pin s-${p.status}" aria-hidden="true"><svg viewBox="0 0 24 24">${TRACK_SVG[p.track]}</svg></span><b aria-hidden="true">${esc(p.short)}</b>`, iconSize: [0, 0] }),
         // The list beside the map offers the same parks to keyboard and screen-reader users.
         interactive: false, keyboard: false, zIndexOffset: STATUS_RANK[p.status] * 200,
       });
       mk.addTo(pinLayer.current);
       markers.current[p.slug] = mk;
     }
-    placeLabels(m, markers.current, pins);
+    labels.current = placeLabels(m, markers.current, pins);
   }, [ready, pins]);
+
+  // Slide the map if the card that has just opened covers its own pin, and back when it closes.
+  useEffect(() => {
+    const m = map.current, p = active ? latest.current.find((x) => x.slug === active) : null;
+    if (!ready || !m) return;
+    const animate = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!p) { if (lifted.current) m.panBy([0, -lifted.current], { animate }); lifted.current = 0; return; }
+    const card = m.getContainer().parentElement?.querySelector<HTMLElement>(".card");
+    if (!card || card.offsetTop < 90) return;
+    const at = m.latLngToContainerPoint([p.lat, p.lng]), gap = 26;
+    if (at.y < card.offsetTop - gap || at.x < card.offsetLeft - gap || at.x > card.offsetLeft + card.offsetWidth + gap) return;
+    const by = Math.round(at.y - card.offsetTop * 0.6);
+    lifted.current += by;
+    m.panBy([0, by], { animate });
+  }, [ready, active]);
 
   // Highlight
   useEffect(() => {
@@ -132,6 +164,7 @@ export default function ParkMap({ pins, month, flyways, active, hover, focusKey,
     const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const target = flyways ? lf.latLngBounds(ASIA) : focusKey && latest.current.length ? lf.latLngBounds(latest.current.map((p) => [p.lat, p.lng] as [number, number])).pad(0.35) : lf.latLngBounds(INDIA);
     moved.current = flyways || !!focusKey;
+    lifted.current = 0;
     m.fitBounds(target, { paddingTopLeft: [flyways && m.getSize().x > 700 ? 350 : 14, 14], paddingBottomRight: [14, 14], maxZoom: 6.5, animate: !calm, duration: 0.6 });
   }, [ready, flyways, focusKey]);
 
@@ -143,25 +176,40 @@ export default function ParkMap({ pins, month, flyways, active, hover, focusKey,
   );
 }
 
+/** Leaflet finishes a running zoom after the map has gone, and throws. Stop it first. */
+function quit(m: Leaflet.Map | null) {
+  if (!m) return;
+  m.stop();
+  (m as unknown as { _animatingZoom: boolean })._animatingZoom = false;
+  m.remove();
+}
+
 const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c] as string));
 
-/** Show a name beside a pin only where it does not cover another pin or name. */
-function placeLabels(m: Leaflet.Map, marks: Record<string, Leaflet.Marker>, pins: Pin[]) {
-  type Box = [number, number, number, number];
+type Box = [number, number, number, number];
+interface Label { slug: string; box: Box }
+
+/** Show a name beside a pin only where it does not cover another pin or name. Returns the names shown. */
+function placeLabels(m: Leaflet.Map, marks: Record<string, Leaflet.Marker>, pins: Pin[]): Label[] {
+  const shown: Label[] = [];
   const PIN = pinSize(m.getZoom()), size = m.getSize();
   m.getContainer().style.setProperty("--pin", `${PIN}px`);
   const hit = (a: Box, b: Box) => a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1];
   const at = pins.map((p) => ({ p, c: m.latLngToContainerPoint([p.lat, p.lng]) }));
   const taken: { slug: string; box: Box }[] = at.map(({ p, c }) => ({ slug: p.slug, box: [c.x - PIN / 2, c.y - PIN / 2, c.x + PIN / 2, c.y + PIN / 2] }));
+  // The list of bird routes lies over the map on wide screens. Keep names out from under it.
+  const list = m.getContainer().closest(".stage")?.querySelector(".flykey")?.getBoundingClientRect(), me = m.getContainer().getBoundingClientRect();
+  if (list) taken.push({ slug: "", box: [list.left - me.left, list.top - me.top, list.right - me.left, list.bottom - me.top] });
   for (const { p, c } of [...at].sort((a, b) => STATUS_RANK[b.p.status] - STATUS_RANK[a.p.status] || a.p.short.length - b.p.short.length)) {
     const w = p.short.length * 7 + 6, g = PIN / 2 + 3;
     const right: Box = [c.x + g, c.y - 9, c.x + g + w, c.y + 9], left: Box = [c.x - g - w, c.y - 9, c.x - g, c.y + 9];
     const free = (b: Box) => b[0] > 2 && b[2] < size.x - 2 && !taken.some((t) => t.slug !== p.slug && hit(b, t.box));
     const side = free(right) ? "r" : free(left) ? "l" : "";
-    if (side) taken.push({ slug: p.slug + "#", box: side === "r" ? right : left });
+    if (side) { const box = side === "r" ? right : left; taken.push({ slug: p.slug + "#", box }); shown.push({ slug: p.slug, box }); }
     const node = marks[p.slug]?.getElement();
     if (node) { node.classList.toggle("lab-r", side === "r"); node.classList.toggle("lab-l", side === "l"); }
   }
+  return shown;
 }
 
 /** Round the corners of a hand-drawn route (Chaikin's method, two passes). */

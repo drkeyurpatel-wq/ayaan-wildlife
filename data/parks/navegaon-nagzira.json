@@ -473,37 +473,67 @@
         "name": "Morning",
         "time": "06:00–10:00",
         "months": "Oct, Feb–Apr",
-        "note": null
+        "note": null,
+        "in_months": [
+          2,
+          3,
+          4,
+          10
+        ]
       },
       {
         "name": "Evening",
         "time": "14:30–18:30",
         "months": "Oct, Feb–Apr",
-        "note": null
+        "note": null,
+        "in_months": [
+          2,
+          3,
+          4,
+          10
+        ]
       },
       {
         "name": "Morning",
         "time": "06:30–10:30",
         "months": "Nov–Jan",
-        "note": null
+        "note": null,
+        "in_months": [
+          1,
+          11,
+          12
+        ]
       },
       {
         "name": "Evening",
         "time": "14:00–18:00",
         "months": "Nov–Jan",
-        "note": null
+        "note": null,
+        "in_months": [
+          1,
+          11,
+          12
+        ]
       },
       {
         "name": "Morning",
         "time": "05:30–09:30",
         "months": "May–Jun",
-        "note": null
+        "note": null,
+        "in_months": [
+          5,
+          6
+        ]
       },
       {
         "name": "Evening",
         "time": "15:00–19:00",
         "months": "May–Jun",
-        "note": null
+        "note": null,
+        "in_months": [
+          5,
+          6
+        ]
       }
     ],
     "prices": [

@@ -5,7 +5,7 @@ import "leaflet/dist/leaflet.css";
 /** Names come from researched data, so they go in as text and never as markup. */
 const text = (s: string) => { const el = document.createElement("span"); el.textContent = s; return el; };
 
-export default function GateMap({ center, gates }: { center: [number, number]; gates: { name: string; lat: number; lng: number }[] }) {
+export default function GateMap({ center, gates }: { center: [number, number]; gates: { n: number; name: string; lat: number; lng: number }[] }) {
   const el = useRef<HTMLDivElement>(null);
   useEffect(() => {
     let map: import("leaflet").Map | undefined, dead = false;
@@ -17,13 +17,14 @@ export default function GateMap({ center, gates }: { center: [number, number]; g
       map.attributionControl.setPrefix(false);
       L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors', crossOrigin: true, maxZoom: 18 }).addTo(map);
       const pts: [number, number][] = [center];
-      L.marker(center, { icon: L.divIcon({ className: "", html: '<span class="spot"></span>', iconSize: [16, 16] }), title: "Park centre" }).addTo(map);
+      L.marker(center, { icon: L.divIcon({ className: "", html: '<span class="spot"></span>', iconSize: [16, 16] }), interactive: false, keyboard: false }).addTo(map);
       for (const g of gates) {
         pts.push([g.lat, g.lng]);
-        L.marker([g.lat, g.lng], { icon: L.divIcon({ className: "", html: '<span class="spot gate"></span>', iconSize: [18, 18] }), title: g.name })
-          .bindTooltip(text(g.name), { permanent: gates.length <= 6, direction: "top", offset: [0, -8], className: "gate-tip" }).addTo(map);
+        L.marker([g.lat, g.lng], { icon: L.divIcon({ className: "", html: `<span class="spot gate">${g.n}</span>`, iconSize: [28, 28] }), title: `Gate ${g.n}: ${g.name}`, alt: `Gate ${g.n}: ${g.name}`, riseOnHover: true })
+          .bindTooltip(text(g.name), { direction: "top", offset: [0, -12], className: "gate-tip" })
+          .on("click", () => document.getElementById(`gate-${g.n}`)?.scrollIntoView({ block: "center", behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" })).addTo(map);
       }
-      if (pts.length > 1) map.fitBounds(L.latLngBounds(pts).pad(0.1), { maxZoom: 11, paddingTopLeft: [70, 60], paddingBottomRight: [70, 24] });
+      if (pts.length > 1) map.fitBounds(L.latLngBounds(pts).pad(0.1), { maxZoom: 11, padding: [28, 28] });
     });
     return () => { dead = true; map?.remove(); };
     // The lists come fresh on every render but never change for a park.

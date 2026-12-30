@@ -6,9 +6,9 @@ import { status } from "@/lib/season";
 import type { Gate, Slot } from "@/lib/types";
 
 interface P {
-  slug: string; name: string; short: string; state: string; lat: number; forest_types: string[]; open_months: number[]; best_months: number[];
+  slug: string; name: string; short: string; state: string; lat: number; lng: number; forest_types: string[]; open_months: number[]; best_months: number[]; no_official_closure?: boolean;
   closed_period: string | null; weekly_closure: string | null; birding_months: number[]; types: string[]; slots: Slot[];
-  window: string | null; booking_url: string | null; booking_note: string | null; gate: Gate | null; flagship: string[];
+  window: string | null; booking_kind: "none" | "doubt" | "info" | "book"; booking_url: string | null; booking_note: string | null; gate: Gate | null; flagship: string[];
 }
 const KEY = "wild-india-plan";
 
@@ -39,6 +39,8 @@ export default function Planner({ parks }: { parks: P[] }) {
   const park = parks.find((p) => p.slug === slug);
   const list = useMemo(() => (park ? packing(park, month, focus) : []), [park, month, focus]);
   const st = park ? status(park, month) : null;
+  // Some parks change their hours with the season. Show only the ones that apply.
+  const seasonal = !!park?.slots.some((s) => s.in_months), slots = park?.slots.filter((s) => !s.in_months || s.in_months.includes(month)) ?? [];
   const done = list.filter((i) => packed[i]).length;
 
   return (
@@ -65,20 +67,23 @@ export default function Planner({ parks }: { parks: P[] }) {
       {!park ? <p className="empty">Choose a park to start your plan.</p> : (
         <div className="plan">
           <section className={`verdict s-${st}`}>
-            <h2>{st === "best" ? `${MONTHS_LONG[month - 1]} is one of the best months for ${park.short}.` : st === "open" ? `${park.short} is open in ${MONTHS_LONG[month - 1]}, though it is not the peak season.` : st === "closed" ? `${park.short} is closed in ${MONTHS_LONG[month - 1]}.` : `We do not have season dates for ${park.short} yet.`}</h2>
-            <p>Best months: {monthList(park.best_months)}. Open: {monthList(park.open_months)}.{park.closed_period ? ` Closed: ${stop(park.closed_period)}` : ""}{park.weekly_closure ? ` Weekly closure: ${stop(park.weekly_closure)}` : ""}</p>
+            <h2>{st === "best" ? `${MONTHS_LONG[month - 1]} is one of the best months for ${park.short}.` : st === "open" ? `${park.short} is open in ${MONTHS_LONG[month - 1]}, though it is not the peak season.` : st === "closed" ? `${park.short} is closed in ${MONTHS_LONG[month - 1]}.` : st === "off" ? `${MONTHS_LONG[month - 1]} is off season at ${park.short}. We found no official closing date, so ask before you go.` : `We do not have season dates for ${park.short} yet.`}</h2>
+            <p>Best months: {monthList(park.best_months)}. {park.no_official_closure ? "Main season" : "Open"}: {monthList(park.open_months)}.{park.closed_period ? ` ${park.no_official_closure ? "Off season" : "Closed"}: ${stop(park.closed_period)}` : ""}{park.weekly_closure ? ` Weekly closure: ${stop(park.weekly_closure)}` : ""}</p>
             {focus === "birding" && park.birding_months.length > 0 && <p>{park.birding_months.includes(month) ? `${MONTHS_LONG[month - 1]} is a good month for birds here.` : `For birds, come in ${monthList(park.birding_months)}.`}</p>}
           </section>
 
           <section>
             <h2>What to do, in order</h2>
             <ol className="steps">
-              <li><strong>Book the safari first.</strong> {park.window ? `${stop(park.window)} ` : "Popular zones sell out weeks ahead. "}{park.booking_url ? <a href={park.booking_url} target="_blank" rel="noopener">Open the booking site</a> : "This park has no online booking that we could find; see the park guide for how to arrange entry."}{park.booking_note ? ` ${park.booking_note}` : ""}</li>
+              <li><strong>{firstStep(park)}</strong> {park.window ? `${stop(park.window)} ` : ""}{park.booking_kind === "book" ? <><a href={park.booking_url!} target="_blank" rel="noopener">Open the booking site</a>. </> : park.booking_kind === "info" ? <><a href={park.booking_url!} target="_blank" rel="noopener">Visit the official site</a>. </> : park.booking_kind === "doubt" ? <><Link href={`/parks/${park.slug}#safari`} prefetch={false}>Read how to book safely</Link>. </> : ""}{park.booking_note || (park.booking_kind === "none" ? "We found no online booking; see the park guide for how to arrange entry." : "")}</li>
               <li><strong>Then book travel.</strong> {park.gate ? <>For {park.gate.name}: {park.gate.nearest_railway?.name ? `train to ${park.gate.nearest_railway.name}${km(park.gate.nearest_railway.distance_km)}` : "no railway station found"}; {park.gate.nearest_airport?.name ? `fly to ${park.gate.nearest_airport.name}${km(park.gate.nearest_airport.distance_km)}` : "no airport found"}.</> : "See the park guide for stations and airports."}</li>
-              <li><strong>Then a place to stay</strong> near the gate your safari leaves from. <Link href={`/parks/${park.slug}#stay`} prefetch={false}>See places to stay</Link></li>
-              <li><strong>Carry the same photo ID</strong> you used for the booking. It is checked at the gate.</li>
+              <li><strong>Then a place to stay</strong> near the gate you will use. <Link href={`/parks/${park.slug}#stay`} prefetch={false}>See places to stay</Link></li>
+              <li><strong>Carry photo ID</strong>, the same one if you booked ahead. It is checked at the gate.</li>
             </ol>
-            {park.slots.length > 0 && <p className="note">Safari slots: {park.slots.map((s) => `${s.name ?? ""} ${s.time ?? ""}`.trim()).join("; ")}.</p>}
+            {slots.length > 0 && st !== "closed" && (<>
+              <h3>Timings {seasonal ? `in ${MONTHS_LONG[month - 1]}` : ""}</h3>
+              <ul className="lines">{slots.map((s, i) => <li key={i}><strong>{s.time || "Time not known"}</strong><span>{[s.name, s.months].filter(Boolean).join(", ")}</span></li>)}</ul>
+            </>)}
           </section>
 
           <section>
@@ -99,17 +104,29 @@ export default function Planner({ parks }: { parks: P[] }) {
 
 /** Ends a sentence once, whether or not the data already did. */
 const stop = (t: string) => t.trim().replace(/[.\s]*$/, ".");
+/** Not every park has a jeep safari: some are walked, and some are seen from a boat. */
+function firstStep(p: P) {
+  const how = (...t: string[]) => t.some((x) => p.types.includes(x));
+  if (how("jeep", "canter", "bus", "elephant")) return p.booking_kind === "book" ? "Book the safari first." : "Arrange the safari first.";
+  if (how("boat")) return "Arrange entry and the boat first.";
+  return "Arrange entry first.";
+}
 const km = (d?: number | null) => (typeof d === "number" ? ` (${d} km)` : "");
 
 function packing(p: P, month: number, focus: string): string[] {
   const f = new Set(p.forest_types);
-  const cold = f.has("alpine") || f.has("montane_temperate");
-  const hot = p.lat < 14 || f.has("coastal_marine"), dry = f.has("desert") || f.has("salt_marsh") || f.has("thorn_scrub");
+  // Namdapha has snow peaks, but visitors stay in the warm valley. Dachigam's usual walk is in the valley too.
+  const cold = p.lat > 20 && p.slug !== "namdapha" && (f.has("alpine") || f.has("montane_temperate")), high = cold && f.has("alpine") && p.slug !== "dachigam";
+  // Winters are mild in the south, on the coast, and on the west coast up to Mumbai.
+  const mild = p.lat < 18 || (p.lat < 20 && p.lng < 73.5) || f.has("coastal_marine"), hills = f.has("shola_grassland") && !cold;
+  const jeep = p.types.includes("jeep") || p.types.includes("canter"), dry = f.has("desert") || f.has("salt_marsh") || f.has("thorn_scrub");
   const winter = [11, 12, 1, 2].includes(month), summer = [4, 5, 6].includes(month), rains = [6, 7, 8, 9].includes(month);
-  const out = ["Photo ID used for the booking, and a printout of the permit", "Clothes in dull colours: olive, khaki, brown or grey", "Refillable water bottle", "Cap or hat, and sunglasses", "Basic medicines and a small first-aid kit", "Cash: many park gates and guides do not take cards", "Power bank"];
-  if (cold) out.push("Layers: thermal base, fleece and a windproof jacket", "Sturdy walking boots, already broken in", "Sunscreen and lip balm for high altitude", "Ask a doctor about altitude sickness tablets");
-  else if (winter && !hot) out.push("Warm jacket, gloves and a woollen cap: it is very cold at dawn, above all in an open jeep");
-  else if (winter && !f.has("coastal_marine")) out.push("Light jacket for early mornings");
+  const out = [p.booking_kind === "book" ? "Photo ID used for the booking, and a printout of the permit" : "Photo ID", "Clothes in dull colours: olive, khaki, brown or grey", "Refillable water bottle", "Cap or hat, and sunglasses", "Basic medicines and a small first-aid kit", "Cash: many park gates and guides do not take cards", "Power bank"];
+  if (cold) out.push("Layers: thermal base, fleece and a windproof jacket", "Sturdy walking boots, already broken in");
+  else if (winter && hills) out.push("Warm jacket: hill mornings are cold");
+  else if (winter && !mild) out.push(`Warm jacket, gloves and a woollen cap: it is very cold at dawn${jeep ? ", above all in an open jeep" : ""}`);
+  else if (winter && !(f.has("coastal_marine") && p.lat < 14)) out.push("Light jacket for early mornings");
+  if (high) out.push("Sunscreen and lip balm for high altitude", "Ask a doctor about altitude sickness tablets");
   if (summer && !cold) out.push("Light cotton full sleeves, a scarf for dust, and oral rehydration salts");
   if (rains || f.has("tropical_wet_evergreen") || f.has("shola_grassland")) out.push("Rain jacket and a dry bag for electronics");
   if (rains && (f.has("tropical_wet_evergreen") || f.has("semi_evergreen") || f.has("shola_grassland") || f.has("moist_deciduous")) && !f.has("coastal_marine")) out.push("Leech socks");
@@ -117,7 +134,7 @@ function packing(p: P, month: number, focus: string): string[] {
   if (dry) out.push("Scarf or buff against dust and sun", "Extra water: there is little shade");
   if (f.has("coastal_marine")) out.push("Swimwear and reef-safe sunscreen");
   if (p.types.includes("walking")) out.push("Day pack and comfortable walking shoes");
-  if (focus === "photography") out.push("Long lens (400 mm or more) and a second body if you have one", "Bean bag: tripods rarely fit in a jeep", "Dust cover for the camera, blower and lens cloth", "Spare batteries and memory cards");
+  if (focus === "photography") out.push("Long lens (400 mm or more) and a second body if you have one", jeep ? "Bean bag: tripods rarely fit in a jeep" : "Light tripod or monopod", "Dust cover for the camera, blower and lens cloth", "Spare batteries and memory cards");
   if (focus === "birding") out.push("Binoculars (8x42 is a good all-round choice)", "A field guide or the Merlin bird app with the India pack downloaded", "Notebook for your checklist");
   if (focus === "sightseeing") out.push("Binoculars: even a small pair changes the trip");
   return out;

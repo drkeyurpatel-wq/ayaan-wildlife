@@ -38,9 +38,9 @@ export function LookSwitch() {
     setNight(!night);
   };
   return (
-    <button className="look" onClick={flip} aria-pressed={night}>
+    <button className="look" onClick={flip} aria-label={night ? "Day colours: switch to them" : "Night colours: switch to them"}>
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d={night ? "M12 16.500a4.500 4.500 0 1 0 0-9 4.500 4.500 0 0 0 0 9zM12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M18.700 5.300l-1.400 1.400M6.700 17.300l-1.400 1.400" : "M20 14.500A8.500 8.500 0 0 1 9.500 4 8.500 8.500 0 1 0 20 14.500z"} /></svg>
-      {night ? "Day" : "Night"}<span className="sr"> colours</span>
+      {night ? "Day" : "Night"}
     </button>
   );
 }

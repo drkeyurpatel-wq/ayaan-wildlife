@@ -18,6 +18,14 @@ for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".json"))) {
   for (const m of [...(p.season?.open_months ?? []), ...(p.season?.best_months ?? [])]) if (!Number.isInteger(m) || m < 1 || m > 12) say(`"${m}" is not a month number`);
   for (const t of p.forest_types ?? []) if (!FOREST.includes(t)) say(`unknown forest type "${t}"`);
   for (const g of p.gates ?? []) if (g.lat != null && (Math.abs(g.lat - c.lat) > 1.5 || Math.abs(g.lng - c.lng) > 1.5)) say(`gate "${g.name}" is far from the park centre`);
+  for (const s of p.safari?.slots ?? []) {
+    if (s.months != null && typeof s.months !== "string") say(`months for the slot "${s.name}" must be words, like "Oct–May"`);
+    if (s.in_months && !s.in_months.every((m) => Number.isInteger(m) && m >= 1 && m <= 12)) say(`in_months for the slot "${s.name}" must be month numbers`);
+    if (/night (safari|drive)/i.test(s.name ?? "") && (p.type === "tiger_reserve" || p.designations?.some((d) => /tiger reserve/i.test(d)))) say("lists a night safari, but these ended in tiger reserves in November 2025");
+  }
+  const names = (p.safari?.slots ?? []).filter((s) => !s.in_months).map((s) => s.name);
+  if (new Set(names).size < names.length) say("two slots share a name; add in_months so the planner can tell them apart");
+  if (![undefined, true, false].includes(p.safari?.booking?.online)) say("booking.online must be true or false");
   const u = p.safari?.booking?.official_url;
   let site = null;
   try { if (u) site = new URL(u); } catch {}

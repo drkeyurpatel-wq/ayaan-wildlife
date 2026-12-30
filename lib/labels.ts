@@ -32,8 +32,8 @@ export const TYPE: Record<string, string> = {
   biosphere_reserve: "Biosphere reserve",
 };
 
-export const CHANCE: Record<Chance, string> = { high: "Seen most days", medium: "Seen often", low: "Needs luck", rare: "Rarely seen", recorded: "Lives here" };
-export const CHANCE_RANK: Record<Chance, number> = { high: 4, medium: 3, low: 2, rare: 1, recorded: 0 };
+export const CHANCE: Record<Chance, string> = { high: "Seen most days", medium: "Seen often", low: "Needs luck", rare: "Rarely seen", known: "Known for it", recorded: "Lives here" };
+export const CHANCE_RANK: Record<Chance, number> = { high: 6, medium: 5, known: 4, low: 3, recorded: 2, rare: 1 };
 
 /** Animals people travel to see. `match` is tested against the species names in a park record. */
 export const ANIMALS: { key: string; label: string; match: RegExp; not?: RegExp }[] = [

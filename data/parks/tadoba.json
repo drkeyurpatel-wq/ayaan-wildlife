@@ -521,37 +521,79 @@
         "name": "Morning (core)",
         "time": "06:00–10:00",
         "months": "1–31 Oct",
-        "note": "Entry time 06:00, exit 10:00. Field Director may change timings; no relaxation on exit time."
+        "note": "Entry time 06:00, exit 10:00. Field Director may change timings; no relaxation on exit time.",
+        "in_months": [
+          10
+        ]
       },
       {
         "name": "Morning (core)",
         "time": "06:30–10:30",
         "months": "1 Nov – 28/29 Feb",
-        "note": "The official entry time is 06:30. The 10:30 exit is our estimate from the 4-hour safari length."
+        "note": "The official entry time is 06:30. The 10:30 exit is our estimate from the 4-hour safari length.",
+        "in_months": [
+          1,
+          2,
+          11,
+          12
+        ]
       },
       {
         "name": "Morning (core)",
         "time": "06:00–10:00",
         "months": "1 Mar – 30 Apr",
-        "note": "The official entry time is 06:00. The exit time is our estimate from the 4-hour safari length."
+        "note": "The official entry time is 06:00. The exit time is our estimate from the 4-hour safari length.",
+        "in_months": [
+          3,
+          4
+        ]
       },
       {
         "name": "Morning (core)",
         "time": "05:30–09:30",
         "months": "1 May – 30 Jun",
-        "note": null
+        "note": null,
+        "in_months": [
+          5,
+          6
+        ]
       },
       {
         "name": "Afternoon (core)",
         "time": "Entry between 14:00 and 15:00 depending on month; about 4 hours",
         "months": "Oct–Jun",
-        "note": "Exact times for each month are not confirmed. One travel guide gives 14:30–18:30 in October and 14:00–18:00 from November to February."
+        "note": "Exact times for each month are not confirmed. One travel guide gives 14:30–18:30 in October and 14:00–18:00 from November to February.",
+        "in_months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          10,
+          11,
+          12
+        ]
       },
       {
         "name": "Buffer gates",
         "time": "Morning and evening slots similar to core (evening entry 14:00–15:00, exit 18:00–19:00); some buffer gates also have a noon slot",
         "months": "All year (buffer closed Wednesdays)",
-        "note": "Half-day buffer safaris were reported replaced by full-day rides in a 2025 news report; check the portal."
+        "note": "Half-day buffer safaris were reported replaced by full-day rides in a 2025 news report; check the portal.",
+        "in_months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
       }
     ],
     "prices": [

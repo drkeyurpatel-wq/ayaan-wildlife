@@ -450,25 +450,49 @@
         "name": "Morning",
         "time": "about 07:00–10:00",
         "months": "Winter (mid-Nov – Feb)",
-        "note": "From official UP ecotourism pages. Private operators quote 06:30–09:30 or 06:00–10:00."
+        "note": "From official UP ecotourism pages. Private operators quote 06:30–09:30 or 06:00–10:00.",
+        "in_months": [
+          1,
+          2,
+          11,
+          12
+        ]
       },
       {
         "name": "Evening",
         "time": "15:00 until before sunset",
         "months": "Winter (mid-Nov – Feb)",
-        "note": "Maximum entry time for the evening shift is 16:00."
+        "note": "Maximum entry time for the evening shift is 16:00.",
+        "in_months": [
+          1,
+          2,
+          11,
+          12
+        ]
       },
       {
         "name": "Morning",
         "time": "about 06:00–09:00",
         "months": "Summer (Mar – 15 Jun)",
-        "note": null
+        "note": null,
+        "in_months": [
+          3,
+          4,
+          5,
+          6
+        ]
       },
       {
         "name": "Evening",
         "time": "from 16:30 until before sunset",
         "months": "Summer (Mar – 15 Jun)",
-        "note": null
+        "note": null,
+        "in_months": [
+          3,
+          4,
+          5,
+          6
+        ]
       }
     ],
     "prices": [

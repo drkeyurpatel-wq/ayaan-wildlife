@@ -371,43 +371,73 @@
         "name": "Morning",
         "time": "06:00–11:30",
         "months": "Oct–Nov",
-        "note": null
+        "note": null,
+        "in_months": [
+          10,
+          11
+        ]
       },
       {
         "name": "Afternoon",
         "time": "15:00–18:00",
         "months": "Oct–Nov",
-        "note": null
+        "note": null,
+        "in_months": [
+          10,
+          11
+        ]
       },
       {
         "name": "Morning",
         "time": "06:20–11:30",
         "months": "Dec–Jan",
-        "note": null
+        "note": null,
+        "in_months": [
+          1,
+          12
+        ]
       },
       {
         "name": "Afternoon",
         "time": "15:00–18:00",
         "months": "Dec–Jan",
-        "note": null
+        "note": null,
+        "in_months": [
+          1,
+          12
+        ]
       },
       {
         "name": "Morning",
         "time": "Entry from 06:10",
         "months": "Feb–Mar",
-        "note": "Exit time not confirmed; check your permit."
+        "note": "Exit time not confirmed; check your permit.",
+        "in_months": [
+          2,
+          3
+        ]
       },
       {
         "name": "Morning",
         "time": "05:30–11:00",
         "months": "Apr–Jun",
-        "note": null
+        "note": null,
+        "in_months": [
+          4,
+          5,
+          6
+        ]
       },
       {
         "name": "Afternoon",
         "time": "15:30–19:00",
         "months": "Apr–Jun",
-        "note": null
+        "note": null,
+        "in_months": [
+          4,
+          5,
+          6
+        ]
       }
     ],
     "prices": [

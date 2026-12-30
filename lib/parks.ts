@@ -43,12 +43,15 @@ export function animalsIn(p: Park): Record<string, Chance> {
   const note = (name: string, chance: Chance) => {
     for (const a of ANIMALS) {
       if (!a.match.test(name) || a.not?.test(name)) continue;
-      if (!out[a.key] || CHANCE_RANK[chance] > CHANCE_RANK[out[a.key]]) out[a.key] = chance;
+      const had = out[a.key];
+      // A real sighting chance beats "it lives here".
+      if (!had || had === "recorded" || (chance !== "recorded" && CHANCE_RANK[chance] > CHANCE_RANK[had])) out[a.key] = chance;
     }
   };
   p.mammals.forEach((m) => note(m.name, m.sighting_chance ?? "recorded"));
   p.reptiles_and_others.forEach((n) => note(n, "recorded"));
   [...p.birds.resident, ...p.birds.migratory].forEach((b) => note(b.name, "recorded"));
+  for (const a of ANIMALS) if (out[a.key] === "recorded" && p.flagship_species.some((f) => a.match.test(f) && !a.not?.test(f))) out[a.key] = "known";
   return out;
 }
 
@@ -79,7 +82,7 @@ export function parkIndex(): ParkIndex[] {
   return allParks().map((p) => ({
     slug: p.slug, name: p.name, short: shortOf(p), state: p.state, type: p.type, lat: p.center.lat, lng: p.center.lng,
     track: trackFor(p.flagship_species), forest_types: p.forest_types, flagship: p.flagship_species.slice(0, 3).map((s) => s.replace(/\s*\([^)]*\)/g, "")),
-    animals: animalsIn(p), open_months: p.season.open_months, best_months: p.season.best_months, photo: photoOf(p.slug)?.file ?? null,
+    animals: animalsIn(p), open_months: p.season.open_months, best_months: p.season.best_months, ...(p.season.no_official_closure && { no_official_closure: true }), photo: photoOf(p.slug)?.file ?? null,
   }));
 }
 

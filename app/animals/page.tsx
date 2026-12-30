@@ -20,7 +20,7 @@ export default function Animals() {
   return (
     <main className="page">
       <h1>Which animal do you want to see?</h1>
-      <p className="lede">Each one lists the parks where it lives, most reliable sightings first.</p>
+      <p className="lede">Each one lists the parks where it lives, best chances first. “Lives here” means we found nothing on how often it is seen.</p>
       <nav className="prints" aria-label="Animals">{rows.map((a) => <a key={a.key} href={`#${a.key}`}><Track kind={a.track} />{a.label}</a>)}</nav>
       <div className="animal-list">
         {rows.map((a) => (

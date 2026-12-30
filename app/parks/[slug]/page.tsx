@@ -6,10 +6,11 @@ import ThisMonth from "@/components/ThisMonth";
 import Track from "@/components/Track";
 import { CHANCE, FOREST, MONTHS, TYPE, monthList, rupees } from "@/lib/labels";
 import { allParks, getPark, photoOf, shortOf } from "@/lib/parks";
-import { status } from "@/lib/season";
+import { bookingKind, isGov, isWeb } from "@/lib/booking";
+import { STATUS_LABEL, keyFor, status } from "@/lib/season";
 import { SITE } from "@/lib/site";
 import { trackFor } from "@/lib/tracks";
-import type { Animal, Gate, Migrant, Station, Stay } from "@/lib/types";
+import type { Animal, Gate, Migrant, Park, Station, Stay } from "@/lib/types";
 
 export const dynamicParams = false;
 export function generateStaticParams() { return allParks().map((p) => ({ slug: p.slug })); }
@@ -27,11 +28,13 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
   const p = getPark((await params).slug);
   if (!p) notFound();
   const short = shortOf(p), track = trackFor(p.flagship_species), photo = photoOf(p.slug);
-  const gates = p.gates.filter((g) => typeof g.lat === "number" && typeof g.lng === "number") as (Gate & { lat: number; lng: number })[];
+  const gates = p.gates.map((g, i) => ({ ...g, n: i + 1 })).filter((g) => typeof g.lat === "number" && typeof g.lng === "number") as (Gate & { n: number; lat: number; lng: number })[];
+  const seasons = MONTHS.map((_, i) => status(p.season, i + 1));
+  const rules = tigerReserve(p) && !p.rules.some((r) => /\bphones?\b/i.test(r)) ? [...p.rules, PHONES] : p.rules;
   const sources = [...new Set([...p.safari.sources, ...p.season.sources, ...p.birds.sources, ...p.stays.sources])].filter(isWeb);
-  const book = p.safari.booking, bookUrl = isWeb(book.official_url) ? book.official_url! : null;
+  const book = p.safari.booking, bookUrl = isWeb(book.official_url) ? book.official_url! : null, kind = bookingKind(book);
   const g0 = p.gates[0];
-  const stays = p.stays.premium.length + p.stays.budget.length + p.stays.homestay_or_government.length;
+  const allStays = [...p.stays.premium, ...p.stays.budget, ...p.stays.homestay_or_government], stays = allStays.length;
   const about = { "@context": "https://schema.org", "@type": "TouristAttraction", name: p.name, description: p.summary, url: `${SITE}/parks/${p.slug}`, geo: { "@type": "GeoCoordinates", latitude: p.center.lat, longitude: p.center.lng }, address: { "@type": "PostalAddress", addressRegion: p.state, addressCountry: "IN" } };
 
   return (
@@ -53,13 +56,13 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
       </header>
 
       <dl className="quick">
-        <div><dt>Right now</dt><dd><ThisMonth open_months={p.season.open_months} best_months={p.season.best_months} /></dd></div>
+        <div><dt>Right now</dt><dd><ThisMonth season={{ open_months: p.season.open_months, best_months: p.season.best_months, no_official_closure: p.season.no_official_closure }} /></dd></div>
         <div><dt>Known for</dt><dd>{p.flagship_species.slice(0, 3).map((s) => s.replace(/\s*\([^)]*\)/g, "")).join(", ") || "Not recorded"}</dd></div>
         <div><dt>Nearest station</dt><dd>{station(g0?.nearest_railway)}</dd></div>
         <div><dt>Nearest airport</dt><dd>{station(g0?.nearest_airport)}</dd></div>
       </dl>
       <p className="row actions">
-        {bookUrl ? <a className="btn" href={bookUrl} rel="noopener" target="_blank">{isGov(bookUrl) ? "Book on the government site" : "Open the booking site"}</a> : <a className="btn" href="#safari">See how to arrange entry</a>}
+        {kind === "book" ? <a className="btn" href={bookUrl!} rel="noopener" target="_blank">{isGov(bookUrl!) ? "Book on the government site" : "Open the booking site"}</a> : <a className="btn" href="#safari">{kind === "doubt" ? "See how to book" : "See how to arrange entry"}</a>}
         <Link className="btn quiet" href={`/plan?park=${p.slug}`}>Plan a trip here</Link>
       </p>
 
@@ -70,12 +73,12 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
       <section id="when">
         <h2>When to go</h2>
         <ol className="year">
-          {MONTHS.map((m, i) => { const st = status(p.season, i + 1); return <li key={m} className={`s-${st}`}>{m}<span className="sr">: {st === "unknown" ? "not confirmed" : st}</span></li>; })}
+          {MONTHS.map((m, i) => <li key={m} className={`s-${seasons[i]}`}>{m}<span className="sr">: {STATUS_LABEL[seasons[i]].toLowerCase()}</span></li>)}
         </ol>
-        <p className="key" aria-hidden="true"><span><i className="dot s-best" />Best months</span><span><i className="dot s-open" />Open</span><span><i className="dot s-closed" />Closed</span></p>
+        <p className="key" aria-hidden="true">{keyFor(seasons).map(([s, l]) => <span key={s}><i className={`dot s-${s}`} />{l}</span>)}</p>
         <dl className="rows">
-          <div><dt>Open</dt><dd>{monthList(p.season.open_months)}</dd></div>
-          {p.season.closed_period && <div><dt>Closed</dt><dd>{p.season.closed_period}</dd></div>}
+          <div><dt>{p.season.no_official_closure ? "Main season" : "Open"}</dt><dd>{monthList(p.season.open_months)}</dd></div>
+          {p.season.closed_period && <div><dt>{p.season.no_official_closure ? "Off season" : "Closed"}</dt><dd>{p.season.closed_period}</dd></div>}
           {p.season.weekly_closure && <div><dt>Weekly closure</dt><dd>{p.season.weekly_closure}</dd></div>}
         </dl>
       </section>
@@ -84,17 +87,18 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
         <h2>Safari and booking</h2>
         <p className="check">{p.safari.last_verified ? `Checked against the official page on ${fmt(p.safari.last_verified)}. ` : `Collected from web searches${p.safari.collected_on ? ` on ${fmt(p.safari.collected_on)}` : ""} and not yet checked against the official page. `}Confirm timings, prices and phone numbers before you travel or pay.</p>
         <dl className="rows">
-          <div><dt>Where to book</dt><dd>
-            {bookUrl ? <><a href={bookUrl} rel="noopener" target="_blank">{host(bookUrl)}</a>{book.authority ? `, run by ${book.authority}` : ""}{!isGov(bookUrl) && <small>This is not a .gov.in address. {book.confirmed_official ? "We believe the park or its forest department runs it" : "We could not confirm who runs it"}, so call the park office before you pay.</small>}</> : "No official online booking found."}
+          <div><dt>{kind === "info" ? "Official site" : "Where to book"}</dt><dd>
+            {bookUrl ? <><a href={bookUrl} rel="noopener" target="_blank">{host(bookUrl)}</a>{book.authority && kind !== "doubt" ? `, run by ${book.authority}` : ""}{!isGov(bookUrl) && <small>This is not a .gov.in address. {book.confirmed_official ? "We believe the park or its forest department runs it" : "We could not confirm who runs it"}, so call the park office before you pay.</small>}</> : "No official online booking found."}
             {book.note && <small>{book.note}</small>}
           </dd></div>
+          {book.authority && (kind === "doubt" || kind === "none") && <div><dt>Park authority</dt><dd>{book.authority}</dd></div>}
           {p.safari.advance_booking_window && <div><dt>How far ahead</dt><dd>{p.safari.advance_booking_window}</dd></div>}
           {p.safari.types.length > 0 && <div><dt>Ways to go in</dt><dd>{p.safari.types.join(", ")}</dd></div>}
           {p.safari.extra_costs && <div><dt>Extra costs</dt><dd>{p.safari.extra_costs}</dd></div>}
         </dl>
         <div className="two">
           {p.safari.slots.length > 0 && <div><h3>Timings</h3><ul className="lines">{p.safari.slots.map((s, i) => <li key={i}><strong>{s.time || "Time not known"}</strong><span>{[s.name, s.months].filter(Boolean).join(", ")}{s.note ? <small>{s.note}</small> : null}</span></li>)}</ul></div>}
-          {p.rules.length > 0 && <div><h3>Park rules</h3><ul className="rules">{p.rules.map((r) => <li key={r}>{r}</li>)}</ul></div>}
+          {rules.length > 0 && <div><h3>Park rules</h3><ul className="rules">{rules.map((r) => <li key={r}>{r}</li>)}</ul></div>}
         </div>
         {p.safari.prices.length > 0 && (<>
           <h3>Prices</h3>
@@ -105,11 +109,12 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
 
       <section id="reach">
         <h2>Getting there</h2>
-        {gates.length > 0 && <GateMap center={[p.center.lat, p.center.lng]} gates={gates.map((g) => ({ name: g.name, lat: g.lat, lng: g.lng }))} />}
+        {gates.length > 0 && <GateMap center={[p.center.lat, p.center.lng]} gates={gates.map((g) => ({ n: g.n, name: g.name, lat: g.lat, lng: g.lng }))} />}
+        {gates.length > 0 && <p className="note">The numbers match the gates below. The dark dot is the middle of the park.</p>}
         {p.gates.length ? (
-          <div className="gates">{p.gates.map((g) => (
-            <article key={g.name}>
-              <h3>{g.name}</h3>
+          <div className="gates">{p.gates.map((g, i) => (
+            <article key={g.name} id={`gate-${i + 1}`}>
+              <h3>{typeof g.lat === "number" && typeof g.lng === "number" && <span className="spot gate" aria-hidden="true">{i + 1}</span>}{g.name}</h3>
               {g.zones?.length ? <p className="note">For {g.zones.join(", ")}</p> : null}
               <dl className="rows tight">
                 <div><dt>Train</dt><dd>{station(g.nearest_railway)}{g.major_railway?.name ? <small>Bigger station: {station(g.major_railway)}</small> : null}</dd></div>
@@ -156,7 +161,7 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
       {stays > 0 && (
         <section id="stay">
           <h2>Where to stay</h2>
-          <p className="note">Call the property to reserve. This guide takes no commission and has no booking links.</p>
+          <p className="note">{allStays.every(noPhone) ? "We could not find phone numbers for these, so look the property up by name and address." : allStays.some(noPhone) ? "Call the property to reserve. We could not find a number for every one." : "Call the property to reserve."} This guide takes no commission and has no booking links.</p>
           <div className="stays">
             <StayGroup title="Top-end lodges" list={p.stays.premium} />
             <StayGroup title="Good value" list={p.stays.budget} />
@@ -211,14 +216,15 @@ function StayGroup({ title, list }: { title: string; list: Stay[] }) {
         <li key={s.name}><strong>{s.name}</strong>
           {s.note && <span>{s.note}</span>}
           {s.address && <span>{s.address}</span>}
-          {s.phone && <a href={`tel:${s.phone.split(/[,/;]/)[0].replace(/[^+\d]/g, "")}`}>{s.phone}</a>}
+          {s.phone ? <a href={`tel:${s.phone.split(/[,/;]/)[0].replace(/[^+\d]/g, "")}`}>{s.phone}</a> : !/phone/i.test(s.note ?? "") && <span>No phone number found.</span>}
         </li>))}</ul>
     </div>
   );
 }
 
-const isWeb = (u?: string | null): boolean => { try { return !!u && /^https?:$/.test(new URL(u).protocol); } catch { return false; } };
-const isGov = (u: string) => /\.(gov|nic)\.in$/.test(new URL(u).hostname);
+const tigerReserve = (p: Park) => p.type === "tiger_reserve" || p.designations.some((d) => /tiger reserve/i.test(d) && !/proposed|managed with/i.test(d));
+const PHONES = "Mobile phones are barred in the core tourism areas of tiger reserves by a November 2025 Supreme Court order. Ask at the gate before you carry one in";
+const noPhone = (s: Stay) => !s.phone;
 const host = (u: string) => new URL(u).hostname.replace(/^www\./, "");
 const station = (s?: Station | null) => !s?.name ? "Not found" : `${s.name}${s.code || s.iata ? ` (${s.code || s.iata})` : ""}${typeof s.distance_km === "number" ? `, ${s.distance_km} km` : ""}`;
 const IUCN: Record<string, string> = { CR: "Critically endangered", EN: "Endangered", VU: "Vulnerable", NT: "Near threatened", LC: "Least concern", DD: "Data deficient" };

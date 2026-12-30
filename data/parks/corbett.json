@@ -436,31 +436,77 @@
         "name": "Morning",
         "time": "07:00–10:00",
         "months": "Winter (15 Nov–15 Feb)",
-        "note": "Bijrani, Durgadevi and Jhirna, per the official zone pages; subject to change by season."
+        "note": "Bijrani, Durgadevi and Jhirna, per the official zone pages; subject to change by season.",
+        "in_months": [
+          1,
+          2,
+          11,
+          12
+        ]
       },
       {
         "name": "Evening",
         "time": "14:00–17:30",
         "months": "Winter (15 Nov–15 Feb)",
-        "note": null
+        "note": null,
+        "in_months": [
+          1,
+          2,
+          11,
+          12
+        ]
       },
       {
         "name": "Morning",
         "time": "06:00–09:30",
         "months": "Summer",
-        "note": "Official pages; exact changeover dates between winter and summer timings were not found."
+        "note": "Official pages; exact changeover dates between winter and summer timings were not found.",
+        "in_months": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
       },
       {
         "name": "Evening",
         "time": "15:00–18:30",
         "months": "Summer",
-        "note": null
+        "note": null,
+        "in_months": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
       },
       {
         "name": "Dhikala entry at Dhangarhi Gate",
         "time": "10:00–16:00",
         "months": "15 Nov–15 Jun",
-        "note": "Gate entry window from the official FAQ. Day visits to Dhikala are only by the department's conducted bus (canter) tour."
+        "note": "Gate entry window from the official FAQ. Day visits to Dhikala are only by the department's conducted bus (canter) tour.",
+        "in_months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          11,
+          12
+        ]
       }
     ],
     "prices": [

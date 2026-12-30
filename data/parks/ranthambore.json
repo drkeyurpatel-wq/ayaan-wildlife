@@ -372,43 +372,76 @@
         "name": "Morning",
         "time": "06:30–10:00",
         "months": "1–31 Oct and 1 Feb–31 Mar",
-        "note": "As listed on the Taj Sawai hotel page; not confirmed on a forest department page."
+        "note": "As listed on the Taj Sawai hotel page; not confirmed on a forest department page.",
+        "in_months": [
+          2,
+          3,
+          10
+        ]
       },
       {
         "name": "Afternoon",
         "time": "14:30–18:00",
         "months": "1–31 Oct and 1 Feb–31 Mar",
-        "note": "Another travel site gives 07:00–10:30 for October mornings."
+        "note": "Another travel site gives 07:00–10:30 for October mornings.",
+        "in_months": [
+          2,
+          3,
+          10
+        ]
       },
       {
         "name": "Morning",
         "time": "07:00–10:30",
         "months": "1 Nov–31 Jan",
-        "note": null
+        "note": null,
+        "in_months": [
+          1,
+          11,
+          12
+        ]
       },
       {
         "name": "Afternoon",
         "time": "14:00–17:30",
         "months": "1 Nov–31 Jan",
-        "note": null
+        "note": null,
+        "in_months": [
+          1,
+          11,
+          12
+        ]
       },
       {
         "name": "Morning",
         "time": "06:00–09:30",
         "months": "1 Apr–30 Jun",
-        "note": null
+        "note": null,
+        "in_months": [
+          4,
+          5,
+          6
+        ]
       },
       {
         "name": "Afternoon",
         "time": "15:00–18:30",
         "months": "1 Apr–16 May",
-        "note": null
+        "note": null,
+        "in_months": [
+          4,
+          5
+        ]
       },
       {
         "name": "Afternoon",
         "time": "15:30–19:00",
         "months": "17 May–30 Jun",
-        "note": null
+        "note": null,
+        "in_months": [
+          5,
+          6
+        ]
       }
     ],
     "prices": [

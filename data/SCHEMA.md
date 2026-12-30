@@ -116,6 +116,11 @@ If a fact could not be found on the web, the value is `null` — never a guess.
 - `collected_on` is the day the details were gathered, from any source.
 - `last_verified` stays `null` until someone has opened the official page itself and
   compared timings and prices with it. A search-result excerpt does not count.
+- `booking.online` is `false` when the linked site is official but visits cannot be booked on it.
+- `season.no_official_closure` is `true` when people seldom go outside `open_months` but no official
+  closing date was found. Those months read "Off season", not "Closed".
+- `slots[].in_months` lists month numbers for parks whose times change with the season. Give it to every
+  slot when two share a name. `months` stays the wording visitors read.
 - `confirmed_official` is `true` only when a government or park source names that booking
   site. If unsure, use `false`; if it looks like a travel agent, use `null` for the link.
 - `confidence_notes` and every `note` are shown to visitors. Write them for a visitor

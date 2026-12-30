@@ -292,7 +292,7 @@
       10,
       11
     ],
-    "closed_period": null,
+    "closed_period": "No official closing dates found. The months shown as open are when operators run treks, so check your dates with one.",
     "best_months": [
       4,
       5,
@@ -304,7 +304,8 @@
       "https://www.bikatadventures.com/home/blog/best-time-for-Goecha-la-Trek",
       "https://www.tourmyindia.com/treks/yuksom-to-dzongri-goecha-la.html",
       "https://www.incredibleindia.gov.in/en/sikkim/pelling/kanchenjunga-national-park"
-    ]
+    ],
+    "no_official_closure": true
   },
   "gates": [
     {
@@ -384,7 +385,8 @@
     "booking": {
       "official_url": "https://www.sikkimtourism.gov.in/",
       "authority": "Tourism & Civil Aviation Department, Government of Sikkim (Adventure Cell, Gangtok; District Tourism Office, Pelling) for trekking permits; Forest & Environment Department (KNP) for park entry at the Yuksom check post",
-      "note": "You trek here, and there is no public online booking. For Dzongri–Goechala, foreigners need Restricted Area/Inner Line and Protected Area Permits through a registered agent, a certified guide and at least two people. Indians need park and trekking permits, a registered guide and Yuksom police registration. Pay entry at Yuksom check post. Zemu Glacier/Green Lake needs Home Ministry clearance."
+      "note": "You trek here, and there is no public online booking. For Dzongri–Goechala, foreigners need Restricted Area/Inner Line and Protected Area Permits through a registered agent, a certified guide and at least two people. Indians need park and trekking permits, a registered guide and Yuksom police registration. Pay entry at Yuksom check post. Zemu Glacier/Green Lake needs Home Ministry clearance.",
+      "online": false
     },
     "sources": [
       "https://www.sikkim.gov.in/department/departmentmenudetails?url=Menu%3Dtourism-civil-aviation-department%2Fadventure-tourism",

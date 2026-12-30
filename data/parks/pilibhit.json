@@ -365,25 +365,49 @@
         "name": "Morning",
         "time": "07:00–10:00",
         "months": "Nov–Mar",
-        "note": null
+        "note": null,
+        "in_months": [
+          1,
+          2,
+          3,
+          11,
+          12
+        ]
       },
       {
         "name": "Afternoon",
         "time": "14:00–17:00",
         "months": "Nov–Mar",
-        "note": "From November 2026 news; the state booking site still says 15:00 to sunset."
+        "note": "From November 2026 news; the state booking site still says 15:00 to sunset.",
+        "in_months": [
+          1,
+          2,
+          3,
+          11,
+          12
+        ]
       },
       {
         "name": "Morning",
         "time": "06:00–09:00",
         "months": "Apr–Jun",
-        "note": "State tourism site; confirm nearer the date."
+        "note": "State tourism site; confirm nearer the date.",
+        "in_months": [
+          4,
+          5,
+          6
+        ]
       },
       {
         "name": "Afternoon",
         "time": "16:30 to sunset",
         "months": "Apr–Jun",
-        "note": "State tourism site; the district website says from 15:30."
+        "note": "State tourism site; the district website says from 15:30.",
+        "in_months": [
+          4,
+          5,
+          6
+        ]
       }
     ],
     "prices": [

@@ -16,7 +16,7 @@ export default function About() {
       <h2>Booking links</h2>
       <p>We link only to sites we believe the park or its forest department runs, and we say so when the address is not a .gov.in one. Many travel agents run sites that look official; if a site asks for a service fee on top of the permit price, it is probably one of them.</p>
       <h2>Places to stay</h2>
-      <p>Stays are listed with a name, address and phone number so you can book directly. This guide earns nothing from them.</p>
+      <p>Stays are listed with a name and address, and a phone number where we found one, so you can book directly. This guide earns nothing from them.</p>
       {allParks().some((p) => photoOf(p.slug)) && (<>
       <h2>Photos</h2>
       <p>Each photo names the person who took it and its licence. Photos of threatened animals are shown without the exact place they were taken.</p>

@@ -1,7 +1,8 @@
 import type { Track } from "./tracks";
 
-/** "recorded" means the animal lives there but nobody has given us a chance of seeing it. */
-export type Chance = "high" | "medium" | "low" | "rare" | "recorded";
+/** "recorded" means the animal lives there but nobody has given us a chance of seeing it.
+    "known" is the same, for a park that is famous for that animal. */
+export type Chance = "high" | "medium" | "low" | "rare" | "known" | "recorded";
 
 export interface Animal { name: string; scientific?: string | null; iucn?: string | null; sighting_chance?: Chance | null }
 export interface Bird { name: string; scientific?: string | null }
@@ -14,7 +15,12 @@ export interface Gate {
   nearest_railway?: Station | null; major_railway?: Station | null; nearest_airport?: Station | null;
   highway?: string | null; nearest_town?: string | null;
 }
-export interface Slot { name?: string | null; time?: string | null; months?: string | null; note?: string | null }
+export interface Slot {
+  name?: string | null; time?: string | null; months?: string | null; note?: string | null;
+  /** Month numbers, for parks whose times change with the season. */
+  in_months?: number[];
+}
+export interface Booking { official_url?: string | null; authority?: string | null; note?: string | null; confirmed_official?: boolean; /** false when visits cannot be booked on that site */ online?: boolean }
 export interface Price { item?: string | null; indian_inr?: number | string | null; foreigner_inr?: number | string | null; note?: string | null; as_of?: string | null }
 export interface Stay { name: string; address?: string | null; phone?: string | null; website?: string | null; note?: string | null }
 
@@ -24,11 +30,11 @@ export interface Park {
   forest_types: string[]; forest_notes?: string | null;
   flagship_species: string[]; mammals: Animal[]; reptiles_and_others: string[];
   birds: { species_count?: number | null; resident: Bird[]; migratory: Migrant[]; best_birding_months: number[]; sources: string[] };
-  season: { open_months: number[]; closed_period?: string | null; best_months: number[]; weekly_closure?: string | null; sources: string[] };
+  season: { open_months: number[]; closed_period?: string | null; best_months: number[]; no_official_closure?: boolean; weekly_closure?: string | null; sources: string[] };
   gates: Gate[];
   safari: {
     types: string[]; slots: Slot[]; prices: Price[]; extra_costs?: string | null; advance_booking_window?: string | null;
-    booking: { official_url?: string | null; authority?: string | null; note?: string | null; confirmed_official?: boolean };
+    booking: Booking;
     sources: string[]; last_verified?: string | null; collected_on?: string | null;
   };
   stays: { premium: Stay[]; budget: Stay[]; homestay_or_government: Stay[]; sources: string[] };
@@ -46,5 +52,5 @@ export interface Photo {
 export interface ParkIndex {
   slug: string; name: string; short: string; state: string; type: string; lat: number; lng: number; track: Track;
   forest_types: string[]; flagship: string[]; animals: Record<string, Chance>;
-  open_months: number[]; best_months: number[]; photo: string | null;
+  open_months: number[]; best_months: number[]; no_official_closure?: boolean; photo: string | null;
 }
