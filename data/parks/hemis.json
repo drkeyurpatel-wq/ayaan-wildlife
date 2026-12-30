@@ -1,0 +1,495 @@
+{
+  "slug": "hemis",
+  "name": "Hemis National Park",
+  "type": "national_park",
+  "designations": [
+    "High-altitude national park",
+    "Important Bird Area / Key Biodiversity Area"
+  ],
+  "state": "Ladakh",
+  "districts": [
+    "Leh"
+  ],
+  "center": {
+    "lat": 33.99,
+    "lng": 77.43
+  },
+  "area_sq_km": 4400,
+  "established": 1981,
+  "summary": "India's largest national park, a cold-desert trekking park south of Leh covering the Rumbak and Markha catchments. It is the best-known place in India to look for snow leopards, especially around Rumbak in winter, and the only refuge in India of the Ladakh urial (shapu). There are no jeep safaris: visitors walk in from trailheads such as Zingchen and stay in village homestays.",
+  "forest_types": [
+    "alpine",
+    "desert"
+  ],
+  "forest_notes": "Trans-Himalayan cold desert: dry alpine steppe and scrub, with willow/poplar riparian strips along the Rumbak and Markha streams; no closed forest.",
+  "flagship_species": [
+    "Snow Leopard",
+    "Ladakh Urial (Shapu)",
+    "Bharal (Blue Sheep)"
+  ],
+  "mammals": [
+    {
+      "name": "Snow Leopard",
+      "scientific": "Panthera uncia",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Bharal (Blue Sheep)",
+      "scientific": "Pseudois nayaur",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Ladakh Urial (Shapu)",
+      "scientific": "Ovis vignei vignei",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Tibetan Argali",
+      "scientific": "Ovis ammon hodgsoni",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic (Siberian) Ibex",
+      "scientific": "Capra sibirica",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Tibetan Wolf",
+      "scientific": "Canis lupus chanco",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Red Fox",
+      "scientific": "Vulpes vulpes",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Eurasian Brown Bear",
+      "scientific": "Ursus arctos",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Marmot",
+      "scientific": "Marmota himalayana",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Mountain Weasel",
+      "scientific": "Mustela altaica",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Himalayan Mouse-hare (Royle's Pika)",
+      "scientific": "Ochotona roylei",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 73,
+    "resident": [
+      {
+        "name": "Golden Eagle",
+        "scientific": "Aquila chrysaetos"
+      },
+      {
+        "name": "Lammergeier (Bearded Vulture)",
+        "scientific": "Gypaetus barbatus"
+      },
+      {
+        "name": "Himalayan Griffon",
+        "scientific": "Gyps himalayensis"
+      },
+      {
+        "name": "Himalayan Snowcock",
+        "scientific": "Tetraogallus himalayensis"
+      },
+      {
+        "name": "Chukar Partridge",
+        "scientific": "Alectoris chukar"
+      },
+      {
+        "name": "Red-billed Chough",
+        "scientific": "Pyrrhocorax pyrrhocorax"
+      },
+      {
+        "name": "Robin Accentor",
+        "scientific": "Prunella rubeculoides"
+      },
+      {
+        "name": "Brown Accentor",
+        "scientific": "Prunella fulvescens"
+      },
+      {
+        "name": "Streaked Rosefinch",
+        "scientific": "Carpodacus rubicilloides"
+      },
+      {
+        "name": "Black-winged Snowfinch",
+        "scientific": "Montifringilla adamsi"
+      },
+      {
+        "name": "Fire-fronted Serin",
+        "scientific": "Serinus pusillus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Tickell's Leaf Warbler",
+        "scientific": "Phylloscopus affinis",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Winters in the Himalayan foothills and peninsular India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blyth's Swift (Fork-tailed Swift group)",
+        "scientific": "Apus leuconyx",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Winters in the Indian subcontinent south of the Himalaya",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black Redstart",
+        "scientific": "Phoenicurus ochruros",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in the plains of the Indian subcontinent",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Hoopoe",
+        "scientific": "Upupa epops",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in the plains of the Indian subcontinent",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Citrine Wagtail",
+        "scientific": "Motacilla citreola",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Winters on wetlands of the Indian plains",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Rosefinch",
+        "scientific": "Carpodacus erythrinus",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Winters in peninsular India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Mountain Chiffchaff",
+        "scientific": "Phylloscopus sindianus",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Winters in the north-west Indian and Pakistan plains",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Güldenstädt's (White-winged) Redstart",
+        "scientific": "Phoenicurus erythrogastrus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Altitudinal migrant: breeds on the highest slopes, descends to valley sea-buckthorn in winter",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hemis_National_Park",
+      "https://www.keybiodiversityareas.org/site/factsheet/18186",
+      "https://www.orientalbirdclub.org/ladakh",
+      "https://en.wikipedia.org/wiki/Wildlife_of_Ladakh"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": null,
+    "best_months": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/hemis-high-altitude-national-park/",
+      "https://natureinfocus.in/guide/hemis-national-park-shikha/",
+      "https://www.lehladakhindia.com/hemis-national-park/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Zingchen (Zingchan) – trailhead for Rumbak",
+      "lat": 34.07,
+      "lng": 77.44,
+      "zones": [
+        "Rumbak valley",
+        "Spituk–Rumbak–Stok trek",
+        "Markha valley via Ganda La"
+      ],
+      "nearest_railway": {
+        "name": null,
+        "code": null,
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Jammu Tawi",
+        "code": "JAT",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Kushok Bakula Rimpochee Airport, Leh",
+        "iata": "IXL",
+        "distance_km": null
+      },
+      "highway": "NH 1 (Srinagar–Leh) to Spituk, then the unmetalled Zingchen road along the Indus",
+      "nearest_town": "Leh (about 25 km)"
+    },
+    {
+      "name": "Stok",
+      "lat": 34.07,
+      "lng": 77.55,
+      "zones": [
+        "Stok La",
+        "Rumbak"
+      ],
+      "nearest_railway": {
+        "name": null,
+        "code": null,
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Jammu Tawi",
+        "code": "JAT",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Kushok Bakula Rimpochee Airport, Leh",
+        "iata": "IXL",
+        "distance_km": null
+      },
+      "highway": "Leh–Choglamsar–Stok road off NH 3",
+      "nearest_town": "Leh"
+    },
+    {
+      "name": "Chilling",
+      "lat": 34.04,
+      "lng": 77.21,
+      "zones": [
+        "Markha valley trek (west end)"
+      ],
+      "nearest_railway": {
+        "name": null,
+        "code": null,
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Jammu Tawi",
+        "code": "JAT",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Kushok Bakula Rimpochee Airport, Leh",
+        "iata": "IXL",
+        "distance_km": null
+      },
+      "highway": "NH 1 to Nimmu, then the Zanskar-river road to Chilling",
+      "nearest_town": "Leh"
+    },
+    {
+      "name": "Martselang (Hemis / Shang Sumdo side)",
+      "lat": 33.9,
+      "lng": 77.73,
+      "zones": [
+        "Markha valley trek (east end, Kongmaru La)",
+        "Hemis Monastery"
+      ],
+      "nearest_railway": {
+        "name": null,
+        "code": null,
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Jammu Tawi",
+        "code": "JAT",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Kushok Bakula Rimpochee Airport, Leh",
+        "iata": "IXL",
+        "distance_km": null
+      },
+      "highway": "NH 3 (Leh–Manali) to Karu, then the Hemis/Martselang road",
+      "nearest_town": "Leh"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Day walks and multi-day treks",
+        "time": null,
+        "months": "Treks mainly May–Sep; snow-leopard tracking in winter",
+        "note": "No fixed safari slots. Some travel sites quote visiting hours of 09:00–17:00, but there is no gate-timed entry on the trekking routes."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Park entry fee, per person",
+        "indian_inr": 20,
+        "foreigner_inr": null,
+        "note": "₹20 for Indians is consistent across travel sites. Foreigner rate conflicts: most say ₹100, others ₹200, ₹300 or ₹500. Lonely Planet mentions a one-off ₹1,500 fee for winter snow-leopard watchers. No official fee schedule is published online.",
+        "as_of": "Travel-site figures seen December 2026; year not stated by sources"
+      },
+      {
+        "item": "Ladakh Environment/Green fee (one-time, all tourists)",
+        "indian_inr": 400,
+        "foreigner_inr": 400,
+        "note": "Plus ₹20 per person per day wildlife fee and an optional ₹50 Red Cross contribution; paid online on the LAHDC Leh permit portal. A 7-day total is about ₹590.",
+        "as_of": "2026, per travel blogs describing the LAHDC Leh portal"
+      }
+    ],
+    "extra_costs": "Guide, pony/porter, homestay or lodge charges are separate and not officially published. Rumbak homestay rates are not posted online (winter rate is higher because of heating).",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://www.lahdclehpermit.in/",
+      "authority": "Department of Wildlife Protection, UT of Ladakh (Wildlife Warden, Leh); environment/wildlife fee via LAHDC Leh",
+      "note": "No jeep safari and no online booking for the park itself: this is a trekking park, so 'safari' here means walking. Entry permit/fee is obtained from the Wildlife Department office in Leh, at check posts, or through a registered travel agent (tour operators usually arrange it). The URL given is the LAHDC Leh portal for the Ladakh environment + wildlife fee (and Protected Area Permits for foreigners in restricted border zones); Indians no longer need an Inner Line Permit for ordinary sightseeing. Whether foreigners need a PAP for the Markha/Rumbak routes is disputed between sources – check in Leh. Homestays are booked by email through the Snow Leopard Conservancy India Trust or Leh agencies."
+    },
+    "sources": [
+      "https://www.lehladakhindia.com/hemis-national-park/",
+      "https://www.lonelyplanet.com/points-of-interest/hemis-national-park/1497701",
+      "https://wanderon.in/blogs/hemis-national-park-in-ladakh",
+      "https://jtreks.co/ladakh/articles/ladakh-permits-guide",
+      "https://discoverwithdheeraj.com/how-to-get-ladakh-inner-line-permits-online/",
+      "https://snowleopardindia.org/how-to-book.php"
+    ],
+    "last_verified": "2026-12-30"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The House of Rumbak Wildlife Lodge",
+        "address": "Rumbak valley, edge of Hemis National Park, Leh district, Ladakh (exact postal address not found)",
+        "phone": null,
+        "website": null,
+        "note": "Small wildlife lodge at about 12,800 ft used for snow-leopard trips; sold through tour operators."
+      },
+      {
+        "name": "The Grand Dragon Ladakh",
+        "address": "P. Namgyal Road (Old Road), Sheynam, Leh, Ladakh 194101",
+        "phone": null,
+        "website": "https://www.thegranddragonladakh.com/",
+        "note": "Leh town base hotel. Phone left blank: listings give two different numbers."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Rumbak village homestays (Himalayan Homestays programme)",
+        "address": "Rumbak village (nine houses), inside Hemis National Park, Nimoo block, Leh district",
+        "phone": null,
+        "website": "https://snowleopardindia.org/how-to-book.php",
+        "note": "Book ahead by email via Snow Leopard Conservancy India Trust or a Leh agency; payment goes directly to the host family."
+      }
+    ],
+    "sources": [
+      "https://nathab.com/accommodations/house-of-rumbak-wildlife-lodge",
+      "https://www.travelweekly-asia.com/Hotels/Leh-India/The-Grand-Dragon-p8583439",
+      "https://snowleopardindia.org/how-to-book.php",
+      "https://www.rural.tourism.gov.in/rumbak-destination.html"
+    ]
+  },
+  "rules": [
+    "Carry the wildlife permit/fee receipt while trekking",
+    "No metalled roads inside the park – entry on foot (or with pack animals) only",
+    "Carry all litter out; no plastic left on trails",
+    "Do not approach or bait wildlife; keep distance from snow leopard kills",
+    "Stay in village homestays or designated campsites",
+    "Acclimatise in Leh before trekking (trailheads are above 3,300 m)"
+  ],
+  "confidence_notes": "Research method: full page reading was not available in this session (Firecrawl out of credits; direct fetch blocked by the network allowlist), so every fact comes from web-search result extracts of the listed source pages, not from reading the whole page. Treat prices, phones and timings as needing a re-check. Coordinates are approximate (from general knowledge, not a read page). Bird count: Wikipedia says 73 species, the KBA factsheet 80 (about 50 breeding). Resident birds and mammals follow the Wikipedia/KBA lists; the eight migrants are regular Ladakh summer visitors/altitudinal migrants per the Oriental Bird Club seasonal pattern (arrive Apr–May, leave by end Aug) but were NOT confirmed at site level for Hemis. Foreigner entry fee is null because sources give ₹100/200/300/500. Railway: Ladakh has no railway; one site's 'Jammu 252 km' is clearly wrong, so distances are null (Jammu Tawi is several hundred km by road; the new Srinagar line may now be closer – not verified). Airport-to-gate distances not found (one source says 5 km, another 45 km); Zingchen is about 25 km from Leh per Outlook. Snow-leopard season is widely described as winter but no page read gave exact months. Opening hours 09:00–17:00 quoted by travel sites are unverified. Rules list is general guidance, not an official published list. No budget hotel could be verified with address/phone. lahdclehpermit.in was named by several blogs as the official LAHDC portal but was not opened directly."
+}

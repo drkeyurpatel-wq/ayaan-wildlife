@@ -1,0 +1,486 @@
+{
+  "slug": "great-himalayan",
+  "name": "Great Himalayan National Park",
+  "type": "national_park",
+  "designations": [
+    "UNESCO World Heritage Site",
+    "Important Bird Area"
+  ],
+  "state": "Himachal Pradesh",
+  "districts": [
+    "Kullu"
+  ],
+  "center": {
+    "lat": 31.73,
+    "lng": 77.55
+  },
+  "area_sq_km": 754.4,
+  "established": 1984,
+  "summary": "A roadless Western Himalayan park in Kullu district covering the upper Tirthan, Sainj, Jiwa Nal and Parvati catchments; with the Sainj and Tirthan sanctuaries it forms the 1,171 sq km Great Himalayan National Park Conservation Area, a World Heritage Site since 2014. It is the most important site in India for the western tragopan and holds Himalayan tahr, blue sheep, musk deer and snow leopard. All visits are on foot with a permit and, for multi-day treks, registered guides and porters.",
+  "forest_types": [
+    "montane_temperate",
+    "alpine",
+    "grassland"
+  ],
+  "forest_notes": "Western Himalayan temperate broadleaf and conifer forest (oak, fir, spruce, with ringal bamboo understorey) rising through birch-rhododendron to alpine meadows and glaciers.",
+  "flagship_species": [
+    "Western Tragopan",
+    "Himalayan Tahr",
+    "Snow Leopard",
+    "Himalayan Musk Deer"
+  ],
+  "mammals": [
+    {
+      "name": "Himalayan Tahr",
+      "scientific": "Hemitragus jemlahicus",
+      "iucn": "NT",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Bharal (Blue Sheep)",
+      "scientific": "Pseudois nayaur",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Himalayan Serow",
+      "scientific": "Capricornis sumatraensis thar",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Musk Deer",
+      "scientific": "Moschus leucogaster",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Brown Bear",
+      "scientific": "Ursus arctos isabellinus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Snow Leopard",
+      "scientific": "Panthera uncia",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Leopard",
+      "scientific": "Panthera pardus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Gray Langur",
+      "scientific": "Semnopithecus schistaceus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Yellow-throated Marten",
+      "scientific": "Martes flavigula",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 209,
+    "resident": [
+      {
+        "name": "Western Tragopan",
+        "scientific": "Tragopan melanocephalus"
+      },
+      {
+        "name": "Himalayan Monal",
+        "scientific": "Lophophorus impejanus"
+      },
+      {
+        "name": "Koklass Pheasant",
+        "scientific": "Pucrasia macrolopha"
+      },
+      {
+        "name": "Cheer Pheasant",
+        "scientific": "Catreus wallichii"
+      },
+      {
+        "name": "Kalij Pheasant (White-crested)",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Lammergeier (Bearded Vulture)",
+        "scientific": "Gypaetus barbatus"
+      },
+      {
+        "name": "Himalayan Griffon",
+        "scientific": "Gyps himalayensis"
+      },
+      {
+        "name": "Golden Eagle",
+        "scientific": "Aquila chrysaetos"
+      },
+      {
+        "name": "Himalayan Snowcock",
+        "scientific": "Tetraogallus himalayensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Western Crowned Warbler",
+        "scientific": "Phylloscopus occipitalis",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in peninsular India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ultramarine Flycatcher",
+        "scientific": "Ficedula superciliaris",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in central and southern India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in the foothills and peninsular India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in the Western Ghats and southern India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Blue Robin",
+        "scientific": "Larvivora brunnea",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in the Western Ghats and Sri Lanka",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Cuckoo",
+        "scientific": "Cuculus canorus",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Winters in Africa and southern India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Wallcreeper",
+        "scientific": "Tichodroma muraria",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Altitudinal migrant from high cliffs above the tree line",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black-throated Thrush",
+        "scientific": "Turdus atrogularis",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia / Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      4,
+      5,
+      6,
+      10,
+      11
+    ],
+    "sources": [
+      "https://whc.unesco.org/en/list/1406/",
+      "https://greathimalayannationalpark.org/biodiveristy/birds/pheasants-of-great-himalayan-national-park/",
+      "https://www.keybiodiversityareas.org/en/site/factsheet/18152",
+      "https://datazone.birdlife.org/site/factsheet/great-himalayan-national-park-iba-india",
+      "https://whc.unesco.org/archive/2013/whc13-37com-8B2inf-en.pdf"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": null,
+    "best_months": [
+      4,
+      5,
+      6,
+      10,
+      11
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.himalayanecotourism.com/best-time-to-visit-great-himalayan-national-park/",
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/great-himalayan-national-park",
+      "https://www.incredibleindia.gov.in/en/himachal-pradesh/kullu/great-himalayan-national-park"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Gushaini (Tirthan valley) – permits at Shai Ropa range office, about 5 km before Gushaini",
+      "lat": 31.636,
+      "lng": 77.435,
+      "zones": [
+        "Tirthan valley",
+        "Rolla",
+        "Shilt",
+        "Tirath"
+      ],
+      "nearest_railway": {
+        "name": "Joginder Nagar (narrow gauge)",
+        "code": "JDNX",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Chandigarh Junction",
+        "code": "CDG",
+        "distance_km": 279
+      },
+      "nearest_airport": {
+        "name": "Kullu–Manali Airport, Bhuntar",
+        "iata": "KUU",
+        "distance_km": 54
+      },
+      "highway": "NH 3 (old NH 21) to Aut, turn off just before the Aut tunnel onto NH 305 to Banjar (24 km), then the Tirthan valley road to Gushaini",
+      "nearest_town": "Banjar"
+    },
+    {
+      "name": "Neuli (Sainj valley) – permits at Ropa range office",
+      "lat": 31.77,
+      "lng": 77.37,
+      "zones": [
+        "Sainj valley",
+        "Shakti",
+        "Maror"
+      ],
+      "nearest_railway": {
+        "name": "Joginder Nagar (narrow gauge)",
+        "code": "JDNX",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Chandigarh Junction",
+        "code": "CDG",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Kullu–Manali Airport, Bhuntar",
+        "iata": "KUU",
+        "distance_km": null
+      },
+      "highway": "NH 3 to Aut, then the Larji–Sainj valley road to Neuli",
+      "nearest_town": "Sainj"
+    },
+    {
+      "name": "Barshaini (Parvati valley)",
+      "lat": 32.0,
+      "lng": 77.44,
+      "zones": [
+        "Parvati valley"
+      ],
+      "nearest_railway": {
+        "name": "Joginder Nagar (narrow gauge)",
+        "code": "JDNX",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Chandigarh Junction",
+        "code": "CDG",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Kullu–Manali Airport, Bhuntar",
+        "iata": "KUU",
+        "distance_km": null
+      },
+      "highway": "NH 3 (old NH 21) to Bhuntar, then the Manikaran link road to Barshaini",
+      "nearest_town": "Manikaran"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Day walks in the ecozone and multi-day treks",
+        "time": null,
+        "months": "Best Apr–Jun and Oct–Nov",
+        "note": "No timed slots. Treks into the park need at least two days and one night of camping; routes must be approved by the range officer."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Park entry permit, per person per day",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "Official figures conflict, so left blank. A September 2020 notice on the official site (poorly scanned) appears to revise fees to ₹200 for Indians (₹100 students) and ₹800 for foreigners (₹500 students) from ₹100/₹400; another official page still says ₹100 per Indian and ₹400 per foreigner per day. Travel sites quote ₹50–200 and ₹200–800. Still/video cameras and tents are charged extra. Confirm with the Shamshi office.",
+        "as_of": "Official notice dated September 2020; current rate not published"
+      }
+    ],
+    "extra_costs": "Camera fees and per-tent camping charges are extra (amounts not confirmed); registered guides and porters are mandatory for multi-day treks and paid separately. Official forest accommodation: Forest Complex Shai Ropa about ₹2,000 per room per night for Indian guests and ₹2,500 for foreigners (the same page also shows ₹1,500/₹2,000); Forest Rest House Ropa (Sainj) from ₹200 per night.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://greathimalayannationalpark.org/plan-your-trip/fees-rules-and-guidelines/",
+      "authority": "Director, Great Himalayan National Park, Shamshi, Kullu (Himachal Pradesh Forest Department – Wildlife Wing)",
+      "note": "No jeep safari: the park has no roads, so 'safari' here means trekking. There is no online permit; permits for the core zone are issued in person at the head office in Shamshi (Kullu 175126; Director's office +91-1902-265320, dirghnp@gmail.com) and at the range offices at Shai Ropa (Tirthan) and Ropa (Sainj); Larji (Jiwa Nal) is also named by one source. Forest rest houses can be requested through the official website's booking pages. The park says it authorises no private agency to collect fees on its behalf."
+    },
+    "sources": [
+      "https://greathimalayannationalpark.org/plan-your-trip/fees-rules-and-guidelines/",
+      "https://www.greathimalayannationalpark.org/ghnp-media/2020/09/Adobe-Scan-18-Sep-2020-1.pdf",
+      "https://greathimalayannationalpark.org/contact/contact-ghnp/",
+      "https://greathimalayannationalpark.org/service/shai-ropa-information-complex/",
+      "https://greathimalayannationalpark.org/plan-your-trip/accessing-the-great-himalayan-national-park/"
+    ],
+    "last_verified": "2026-12-30"
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Raju Bharti's Guest House",
+        "address": "Gushaini, Tirthan valley, Kullu district (across the Tirthan river, reached by a pulley bridge)",
+        "phone": null,
+        "website": null,
+        "note": "Long-running family guesthouse; usually booked out well ahead."
+      },
+      {
+        "name": "Tirthan Anglers' Retreat",
+        "address": "Near Gushaini, Banjar, Kullu district",
+        "phone": null,
+        "website": null,
+        "note": "Riverside stay in the Tirthan valley; contact details not found."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Forest Complex, Shai Ropa (GHNP information complex)",
+        "address": "Shai Ropa (Sairopa), Tirthan valley, about 5 km before Gushaini, Kullu district",
+        "phone": "+91-1902-265320",
+        "website": "https://greathimalayannationalpark.org/service/shai-ropa-information-complex/",
+        "note": "Park-run rooms and dormitory; maximum two rooms or 10 dormitory beds per booking; phone is the Director's office at Shamshi."
+      },
+      {
+        "name": "Forest Rest House, Ropa (Sainj valley)",
+        "address": "Ropa, Sainj valley, Kullu district",
+        "phone": "+91-1902-265320",
+        "website": "https://greathimalayannationalpark.org/location/sainj-valley/",
+        "note": "Five deluxe rooms and two 10-bed dormitories, listed from ₹200 per night; phone is the Director's office at Shamshi."
+      },
+      {
+        "name": "Community Training & Tourist Centre, Sairopa",
+        "address": "Sairopa, Tirthan valley, Kullu district",
+        "phone": null,
+        "website": null,
+        "note": "40-bed dormitory listed on an older official page; confirm it still operates."
+      }
+    ],
+    "sources": [
+      "https://greathimalayannationalpark.org/service/shai-ropa-information-complex/",
+      "https://greathimalayannationalpark.org/location/sainj-valley/",
+      "https://greathimalayannationalpark.com/accommodation/",
+      "https://greathimalayannationalpark.org/contact/contact-ghnp/",
+      "https://www.tripoto.com/trip/raju-bhartis-guest-house-tirthan-valley-guide-and-itinerary"
+    ]
+  },
+  "rules": [
+    "Entry by permit only; trekking routes must be approved by a GHNP range officer",
+    "Registered guides and porters are required for multi-day treks",
+    "Pay fees only at park offices – no private agency is authorised to collect them",
+    "Still and video cameras are charged; commercial photography needs a separate permit",
+    "Travel insurance with evacuation cover is strongly advised for stays over one day"
+  ],
+  "confidence_notes": "Research method: full page reading was not available in this session (Firecrawl out of credits; direct fetch blocked by the network allowlist), so every fact comes from web-search result extracts of the listed source pages, not from reading the whole page. Treat prices, phones and timings as needing a re-check. Coordinates are approximate (from general knowledge, not a read page). Area: 754.4 sq km is the national park (BirdLife gives 754.00); the World Heritage conservation area with Sainj and Tirthan sanctuaries is 1,171 sq km. Established 1984, formally notified as a national park in 1999. Bird count: UNESCO 209, Wikipedia 181, a 2021 press article 203. ENTRY FEE IS NULL because the park's own pages disagree (₹100/₹400 vs a 2020 revision that appears to read ₹200/₹800) and the scanned notice is garbled. Whether a guide is compulsory for day walks is disputed. Distances: Aut–Gushaini is given as 30–34 km or 52 km; Aut–Neuli 40–46 km; Bhuntar airport 50–70 km (54 km / 2 hrs used for Gushaini, single source); Chandigarh 250–279 km. Incredible India names Joginder Nagar as nearest station but prints code 'JGNX' – JDNX is used here from general knowledge; distance not found. A fourth entry, Siund (Jiwa Nal valley), is named by sources but omitted for lack of data. Black bear, leopard, langur, macaque and marten are well-known park species but were not confirmed in the pages seen; migrants are regular Western Himalayan species (IUCN says about 50 species are summer migrants to the park) not confirmed at site level. Gate coordinates approximate. No premium stay verified; the two guesthouses have no verified phone or rating. Sai Ropa room rates appear twice with different figures on the official page."
+}

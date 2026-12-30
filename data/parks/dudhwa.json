@@ -1,0 +1,175 @@
+{
+  "slug": "dudhwa",
+  "name": "Dudhwa National Park & Tiger Reserve",
+  "type": "national_park",
+  "designations": ["National Park", "Tiger Reserve", "Important Bird Area"],
+  "state": "Uttar Pradesh",
+  "districts": ["Lakhimpur Kheri", "Bahraich"],
+  "center": { "lat": 28.50, "lng": 80.65 },
+  "area_sq_km": 490,
+  "established": 1977,
+  "summary": "A Terai park on the Nepal border, with tall sal forest, wet grasslands and oxbow lakes (tals). It holds India's main herd of swamp deer (barasingha), a reintroduced population of one-horned rhinos, and rare grassland birds such as the Bengal Florican. The tiger reserve also takes in Kishanpur and Katarniaghat sanctuaries, each visited on a separate ticket.",
+
+  "forest_types": ["terai_sal", "grassland", "wetland", "moist_deciduous"],
+  "forest_notes": "North Indian moist deciduous sal forest mixed with tall Terai grassland (phanta) and marshy lakes such as Banke Tal.",
+
+  "flagship_species": ["Swamp Deer (Barasingha)", "Bengal Tiger", "Greater One-horned Rhinoceros", "Bengal Florican"],
+  "mammals": [
+    { "name": "Swamp Deer (Barasingha)", "scientific": "Rucervus duvaucelii", "iucn": "VU", "sighting_chance": "high" },
+    { "name": "Bengal Tiger", "scientific": "Panthera tigris tigris", "iucn": "EN", "sighting_chance": "low" },
+    { "name": "Greater One-horned Rhinoceros", "scientific": "Rhinoceros unicornis", "iucn": "VU", "sighting_chance": "medium" },
+    { "name": "Asian Elephant", "scientific": "Elephas maximus", "iucn": "EN", "sighting_chance": "medium" },
+    { "name": "Chital (Spotted Deer)", "scientific": "Axis axis", "iucn": "LC", "sighting_chance": "high" },
+    { "name": "Hog Deer", "scientific": "Axis porcinus", "iucn": "EN", "sighting_chance": "medium" },
+    { "name": "Sambar", "scientific": "Rusa unicolor", "iucn": "VU", "sighting_chance": "low" },
+    { "name": "Northern Red Muntjac (Barking Deer)", "scientific": "Muntiacus vaginalis", "iucn": "LC", "sighting_chance": "medium" },
+    { "name": "Wild Boar", "scientific": "Sus scrofa", "iucn": "LC", "sighting_chance": "high" },
+    { "name": "Indian Leopard", "scientific": "Panthera pardus fusca", "iucn": "VU", "sighting_chance": "rare" },
+    { "name": "Sloth Bear", "scientific": "Melursus ursinus", "iucn": "VU", "sighting_chance": "low" },
+    { "name": "Smooth-coated Otter", "scientific": "Lutrogale perspicillata", "iucn": "VU", "sighting_chance": "low" },
+    { "name": "Fishing Cat", "scientific": "Prionailurus viverrinus", "iucn": "VU", "sighting_chance": "rare" },
+    { "name": "Hispid Hare", "scientific": "Caprolagus hispidus", "iucn": "EN", "sighting_chance": "rare" },
+    { "name": "Ganges River Dolphin (Katarniaghat, Girwa river)", "scientific": "Platanista gangetica", "iucn": "EN", "sighting_chance": "medium" }
+  ],
+  "reptiles_and_others": ["Mugger Crocodile", "Gharial (Katarniaghat)", "Indian Rock Python", "Bengal Monitor Lizard", "King Cobra (rare)"],
+
+  "birds": {
+    "species_count": 330,
+    "resident": [
+      { "name": "Bengal Florican", "scientific": "Houbaropsis bengalensis" },
+      { "name": "Swamp Francolin", "scientific": "Ortygornis gularis" },
+      { "name": "Sarus Crane", "scientific": "Antigone antigone" },
+      { "name": "Lesser Adjutant", "scientific": "Leptoptilos javanicus" },
+      { "name": "Black-necked Stork", "scientific": "Ephippiorhynchus asiaticus" },
+      { "name": "Great Slaty Woodpecker", "scientific": "Mulleripicus pulverulentus" },
+      { "name": "Grey-headed Fish Eagle", "scientific": "Haliaeetus ichthyaetus" },
+      { "name": "Crested Serpent Eagle", "scientific": "Spilornis cheela" },
+      { "name": "Red Junglefowl", "scientific": "Gallus gallus" },
+      { "name": "Oriental Pied Hornbill", "scientific": "Anthracoceros albirostris" },
+      { "name": "White-rumped Vulture", "scientific": "Gyps bengalensis" }
+    ],
+    "migratory": [
+      { "name": "Bar-headed Goose", "scientific": "Anser indicus", "kind": "winter_visitor", "months_present": [11, 12, 1, 2, 3], "comes_from": "Tibetan Plateau / Mongolia", "flyway": "Central Asian Flyway" },
+      { "name": "Greylag Goose", "scientific": "Anser anser", "kind": "winter_visitor", "months_present": [11, 12, 1, 2, 3], "comes_from": "Central Asia / Siberia", "flyway": "Central Asian Flyway" },
+      { "name": "Ruddy Shelduck", "scientific": "Tadorna ferruginea", "kind": "winter_visitor", "months_present": [10, 11, 12, 1, 2, 3], "comes_from": "Tibetan Plateau / Central Asia", "flyway": "Central Asian Flyway" },
+      { "name": "Northern Pintail", "scientific": "Anas acuta", "kind": "winter_visitor", "months_present": [11, 12, 1, 2, 3], "comes_from": "Siberia / northern Eurasia", "flyway": "Central Asian Flyway" },
+      { "name": "Common Teal", "scientific": "Anas crecca", "kind": "winter_visitor", "months_present": [10, 11, 12, 1, 2, 3], "comes_from": "Northern Eurasia", "flyway": "Central Asian Flyway" },
+      { "name": "Red-crested Pochard", "scientific": "Netta rufina", "kind": "winter_visitor", "months_present": [11, 12, 1, 2, 3], "comes_from": "Central Asia", "flyway": "Central Asian Flyway" },
+      { "name": "Common Pochard", "scientific": "Aythya ferina", "kind": "winter_visitor", "months_present": [11, 12, 1, 2, 3], "comes_from": "Central Asia / Siberia", "flyway": "Central Asian Flyway" },
+      { "name": "Ferruginous Duck", "scientific": "Aythya nyroca", "kind": "winter_visitor", "months_present": [11, 12, 1, 2, 3], "comes_from": "Central Asia / Tibetan Plateau", "flyway": "Central Asian Flyway" },
+      { "name": "Eurasian Wigeon", "scientific": "Mareca penelope", "kind": "winter_visitor", "months_present": [11, 12, 1, 2, 3], "comes_from": "Northern Eurasia", "flyway": "Central Asian Flyway" },
+      { "name": "Black Stork", "scientific": "Ciconia nigra", "kind": "winter_visitor", "months_present": [11, 12, 1, 2, 3], "comes_from": "Central Asia / temperate Eurasia", "flyway": "Central Asian Flyway" }
+    ],
+    "best_birding_months": [11, 12, 1, 2, 3],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/dudhwa-national-park-iba-india",
+      "https://threatenedtaxa.org/index.php/JoTT/article/view/7699",
+      "https://www.outlooktraveller.com/explore/nature/5-birds-cant-miss-dudhwa-national-park"
+    ]
+  },
+
+  "season": {
+    "open_months": [11, 12, 1, 2, 3, 4, 5, 6],
+    "closed_period": "16 June – 14 November (monsoon); season runs 15 November to 15 June",
+    "best_months": [12, 1, 2, 3, 4],
+    "weekly_closure": null,
+    "sources": [
+      "http://www.upforest.gov.in/StaticPages/kishanpurwildlife_Faq.aspx",
+      "https://www.outlooktraveller.com/News/dudhwa-national-park-all-set-to-reopen-on-november-15"
+    ]
+  },
+
+  "gates": [
+    {
+      "name": "Dudhwa Tourist Complex (main entry)",
+      "lat": 28.49, "lng": 80.65,
+      "zones": ["Dudhwa", "Sonaripur (rhino area)", "Banke Tal"],
+      "nearest_railway": { "name": "Dudhwa", "code": "DDW", "distance_km": 4 },
+      "major_railway": { "name": "Shahjahanpur", "code": "SPN", "distance_km": 110 },
+      "nearest_airport": { "name": "Chaudhary Charan Singh International Airport, Lucknow", "iata": "LKO", "distance_km": 230 },
+      "highway": null,
+      "nearest_town": "Palia Kalan (10 km)"
+    },
+    {
+      "name": "Kishanpur Wildlife Sanctuary",
+      "lat": 28.40, "lng": 80.42,
+      "zones": ["Kishanpur (Jhadi Tal)"],
+      "nearest_railway": { "name": "Mailani Junction", "code": "MLN", "distance_km": null },
+      "major_railway": { "name": "Shahjahanpur", "code": "SPN", "distance_km": null },
+      "nearest_airport": { "name": "Chaudhary Charan Singh International Airport, Lucknow", "iata": "LKO", "distance_km": null },
+      "highway": null,
+      "nearest_town": "Bhira"
+    },
+    {
+      "name": "Katarniaghat Wildlife Sanctuary",
+      "lat": 28.33, "lng": 81.13,
+      "zones": ["Katarniaghat (Girwa river)"],
+      "nearest_railway": { "name": "Bichia", "code": null, "distance_km": null },
+      "major_railway": { "name": "Bahraich", "code": "BRK", "distance_km": null },
+      "nearest_airport": { "name": "Chaudhary Charan Singh International Airport, Lucknow", "iata": "LKO", "distance_km": null },
+      "highway": null,
+      "nearest_town": "Bichia / Mihinpurwa"
+    }
+  ],
+
+  "safari": {
+    "types": ["jeep", "boat"],
+    "slots": [
+      { "name": "Morning", "time": "about 07:00–10:00", "months": "Winter (mid-Nov – Feb)", "note": "From official UP ecotourism pages. Private operators quote 06:30–09:30 or 06:00–10:00." },
+      { "name": "Evening", "time": "15:00 until before sunset", "months": "Winter (mid-Nov – Feb)", "note": "Maximum entry time for the evening shift is 16:00." },
+      { "name": "Morning", "time": "about 06:00–09:00", "months": "Summer (Mar – 15 Jun)", "note": null },
+      { "name": "Evening", "time": "from 16:30 until before sunset", "months": "Summer (Mar – 15 Jun)", "note": null }
+    ],
+    "prices": [
+      { "item": "Jeep safari, per vehicle (up to 7 people), starting from the national park", "indian_inr": 4000, "foreigner_inr": null, "note": "Guide fee and road fee included; park entry fee charged separately (amount not found). An older version of the official page shows ₹3,600.", "as_of": "Year not stated on the page; newest-looking government tariff page, seen Dec 2026" },
+      { "item": "Jeep safari, per vehicle (up to 7 people), starting from Dudhwa Tourism Premises", "indian_inr": 5000, "foreigner_inr": null, "note": "Guide and road fee included; entry fee separate. Older page shows ₹4,500.", "as_of": "Year not stated on the page" },
+      { "item": "Jeep safari, per person, offline booking (from the park / from Dudhwa Tourism Premises)", "indian_inr": 800, "foreigner_inr": null, "note": "₹800 per person from the park, ₹1,000 per person from Dudhwa Tourism Premises.", "as_of": "Year not stated on the page" },
+      { "item": "Forest cottage at Dudhwa, per night (single / double occupancy)", "indian_inr": 4500, "foreigner_inr": 12600, "note": "Double occupancy ₹4,900 (Indian) / ₹14,400 (foreigner). Taxes extra. Check-in 13:00, check-out 11:00.", "as_of": "Year not stated on the page" }
+    ],
+    "extra_costs": "Park entry fee is charged on top of the safari booking fee; the amount (and any foreigner rate) was not found. Dudhwa National Park and Kishanpur sanctuary need separate tickets; tickets cannot be cancelled once sold.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://upecotourism.in/OnlySafariBooking.aspx",
+      "authority": "Uttar Pradesh Eco-Tourism / UP Forest Corporation (Government of Uttar Pradesh)",
+      "note": "Choose the location (Dudhwa, Kishanpur or Katarniaghat), date, number of vehicles and shift. A second government site, ecotourism.up.gov.in, also carries the tariff. Sites such as dudhwanationalpark.net, dudhwatourism.com and dudhwaecotourism.com are private operators."
+    },
+    "sources": [
+      "https://upecotourism.in/DudhwaTariff.aspx",
+      "https://ecotourism.up.gov.in/Zoo/DudhwaNationalParktarrif",
+      "https://upecotourism.in/OnlySafariBooking.aspx",
+      "https://www.upecotourism.in/DudhwaNationalPark.aspx",
+      "http://www.upforest.gov.in/StaticPages/kishanpurwildlife_Faq.aspx"
+    ],
+    "last_verified": "2026-12-30"
+  },
+
+  "stays": {
+    "premium": [
+      { "name": "Jaagir Manor, Dudhwa – IHCL SeleQtions (formerly Jaagir Lodge)", "address": "Bikram Ban Farms, Palia Kalan, Lakhimpur Kheri, Uttar Pradesh", "phone": "+91 9871555141", "website": "https://www.seleqtionshotels.com/en-in/hotels/jaagir-manor-dudhwa", "note": "Restored 1940s manor on a farm near the park; the top-end option." },
+      { "name": "Clarks Inn Dudhwa", "address": null, "phone": null, "website": "https://www.theclarkshotels.com/clarks-inn-dudhwa", "note": "Chain hotel near Palia; address and phone not retrieved." }
+    ],
+    "budget": [
+      { "name": "Dudhwa Tigerhino Resort", "address": "Outskirts of Dudhwa Tiger Reserve, Palia Kalan", "phone": null, "website": null, "note": "Small resort near Palia; phone and rating not found." },
+      { "name": "Dudhwa Palm Resort", "address": "Palia Kalan, Uttar Pradesh", "phone": null, "website": null, "note": "Lower-priced property per hotel listings; phone and rating not found." }
+    ],
+    "homestay_or_government": [
+      { "name": "Dudhwa Forest Rest House / forest cottages (Dudhwa Tourist Complex)", "address": "Dudhwa Tourist Complex, Dudhwa National Park, Lakhimpur Kheri", "phone": null, "website": "https://upecotourism.in/DudhwaTariffAcc.aspx", "note": "Government cottages: ₹4,500 single / ₹4,900 double per night for Indians, ₹12,600 / ₹14,400 for foreigners; 10-bed dormitory ₹10,000. Basic rooms, booked through UP Eco-Tourism." },
+      { "name": "Earth Home (Dudhwa)", "address": null, "phone": null, "website": null, "note": "Homestay-style cottage listed at ₹4,500 per night plus tax by one operator; no address or phone found." }
+    ],
+    "sources": [
+      "https://www.seleqtionshotels.com/en-in/hotels/jaagir-manor-dudhwa",
+      "https://ecotourism.up.gov.in/Zoo/DudhwaNationalParktarrif",
+      "https://upecotourism.in/DudhwaTariffAcc.aspx",
+      "https://www.stayeatsee.com/stay/india/uttar-pradesh/palia/dudhwa-tigerhino-resort",
+      "https://www.dudhwaroyalsafari.com/hotel-resort"
+    ]
+  },
+
+  "rules": [
+    "Dudhwa and Kishanpur need separate tickets; tickets are not refundable",
+    "Evening shift entry closes at 16:00",
+    "Do not get down from the vehicle; keep to the marked routes",
+    "No plastic, no loud noise, no feeding animals"
+  ],
+  "confidence_notes": "Research limits: page-reading tools could not open sites in this session, so volatile facts come from web-search extracts of the cited pages, not a full read. PRICES: three versions of the official tariff were seen (₹3,600/₹4,500, ₹4,000/₹800 per person, and ₹4,000/₹5,000 per vehicle); the newest-looking one is used but no page states the season/year. Park entry fee, camera fee and any separate foreigner safari rate were NOT found (the availability page has an Indian/Foreigner column, text cut off). Private sites quote ₹5,000–28,300 and are not used. SEASON: official forest department page says 15 Nov – 15 Jun; no source supports 1 November; in some years the opening date has been moved, so check. Weekly closure not found. TIMINGS: official pages give approximate winter/summer times; operators differ (06:30–09:30, 06:00–10:00). Booking office phone and advance booking window not found. GATES: coordinates are approximate (from general knowledge, not a read page); the UP Forest FAQ names entry points as 'Dudhwa Tourism, Belrayan Range Gate and Kataiya Gate' — these were not separately mapped. Station codes DDW, MLN, SPN, BRK are from memory and unverified; Bichia's code, all Kishanpur/Katarniaghat distances and highway numbers were not found. The line through Dudhwa station has very few trains, so Shahjahanpur or Lucknow is the practical railhead. Lucknow airport distance varies 228–250 km between sources. AREA: 490 sq km is the national park alone (commonly cited; tiger reserve with Kishanpur and Katarniaghat is far larger); established 1977 as national park, tiger reserve 1987 — not re-read on a page this session. Boat safari applies to Katarniaghat (Girwa river) and is from general knowledge. BIRDS: 330 species and the florican/francolin facts are from BirdLife; other sources say 350+ (park) or 550 (whole reserve). Migrant species list, months and origins are from general knowledge of Terai wetlands, not a park checklist. STAYS: only Jaagir Manor has a confirmed address and phone; ratings for budget stays could not be verified; no Palia Kalan homestay with contact details was found."
+}

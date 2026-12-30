@@ -1,0 +1,437 @@
+{
+  "slug": "jawai",
+  "name": "Jawai Bandh Leopard Conservation Reserve",
+  "type": "conservation_reserve",
+  "designations": [
+    "Conservation Reserve",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Rajasthan",
+  "districts": [
+    "Pali"
+  ],
+  "center": {
+    "lat": 25.09,
+    "lng": 73.15
+  },
+  "area_sq_km": 19.79,
+  "established": 2013,
+  "summary": "Granite hills around the Jawai dam where leopards live in caves beside villages and temples, and where the Rabari herders have long tolerated them. Leopards are seen in the open on bare rock, which makes sightings far easier than in forest parks. The reservoir, the largest in western Rajasthan, draws flamingos, cranes and other waterbirds in winter and holds mugger crocodiles.",
+  "forest_types": [
+    "thorn_scrub",
+    "wetland",
+    "grassland"
+  ],
+  "forest_notes": "Bare granite hills and boulders with thorn scrub, farmland and the Jawai reservoir and river.",
+  "flagship_species": [
+    "Indian Leopard"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chinkara",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Desert Cat (Asiatic Wildcat)",
+      "scientific": "Felis lybica ornata",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Rusty-spotted Cat",
+      "scientific": "Prionailurus rubiginosus",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Caracal",
+      "scientific": "Caracal caracal",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Sarus Crane",
+        "scientific": "Antigone antigone"
+      },
+      {
+        "name": "Indian Eagle-Owl",
+        "scientific": "Bubo bengalensis"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      },
+      {
+        "name": "River Tern",
+        "scientific": "Sterna aurantia"
+      },
+      {
+        "name": "Indian Thick-knee",
+        "scientific": "Burhinus indicus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Greater Flamingo",
+        "scientific": "Phoenicopterus roseus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Breeding colonies in the Rann of Kutch and west Asia (regional movement)",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Demoiselle Crane",
+        "scientific": "Grus virgo",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia / Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Crane",
+        "scientific": "Grus grus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia / Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Tibetan Plateau, Mongolia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greylag Goose",
+        "scientific": "Anser anser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and the Tibetan Plateau",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Siberia and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Great White Pelican",
+        "scientific": "Pelecanus onocrotalus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and eastern Europe",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/jawai-dam-leopard-conservation-reserve-iba-india/details",
+      "https://www.outlooktraveller.com/experiences/nature/a-guide-to-jawai-in-rajasthan-for-nature-lovers-and-wildlife-seekers",
+      "https://www.thournatureresorts.com/blog/?p=1278"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No official closure: it is not a gated park. Many camps shut in the monsoon; one guide gives the working season as early September to mid-May, and SUJÁN Jawai opens 20 September – 30 April.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.indiaworldwidetravel.com/jawai-leopard-safari",
+      "https://www.lonelyplanet.com/articles/guide-to-jawai-rajasthan-india",
+      "https://www.thournatureresorts.com/blog/best-time-to-visit-jawai-bandh/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Bera village (main safari base; there is no formal entry gate)",
+      "lat": 25.06,
+      "lng": 73.19,
+      "zones": [
+        "Granite hills around Bera, Kothar and Varawal; Jawai dam backwaters"
+      ],
+      "nearest_railway": {
+        "name": "Mori Bera",
+        "code": "MOI",
+        "distance_km": 4
+      },
+      "major_railway": {
+        "name": "Falna",
+        "code": "FA",
+        "distance_km": 35
+      },
+      "nearest_airport": {
+        "name": "Maharana Pratap Airport, Udaipur",
+        "iata": "UDR",
+        "distance_km": 150
+      },
+      "highway": "NH 62 from Jodhpur (about 157 km); NH 27 from Udaipur via Gogunda, Pindwara and Nana",
+      "nearest_town": "Sumerpur; Jawai Bandh station (JWB) is 14–15 km away"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep"
+    ],
+    "slots": [
+      {
+        "name": "Morning (winter)",
+        "time": "06:00–09:00",
+        "months": "Oct–Feb",
+        "note": "Operator timings, not government slots; they shift with sunrise."
+      },
+      {
+        "name": "Morning (summer)",
+        "time": "05:00–08:00",
+        "months": "Mar–Jun",
+        "note": "Operator timings."
+      },
+      {
+        "name": "Evening (winter)",
+        "time": "15:30–18:30",
+        "months": "Oct–Feb",
+        "note": "Operator timings; they shift with sunset."
+      },
+      {
+        "name": "Evening (summer)",
+        "time": "17:00–20:00",
+        "months": "Mar–Jun",
+        "note": "Operator timings."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Private jeep safari, sunrise or sunset, whole vehicle (up to 6 people)",
+        "indian_inr": 4000,
+        "foreigner_inr": null,
+        "note": "Private operator price, not a government fee; quotes range from ₹3,000 to ₹5,000 by operator and season. No separate foreigner rate is published. Covers jeep, driver and tracker.",
+        "as_of": "Operator websites, 2026"
+      }
+    ],
+    "extra_costs": "Combination and full-day safaris cost more (one operator lists about ₹7,499 and ₹14,999). Luxury camps include safaris in the room rate.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Rajasthan Forest Department manages the reserve, but it sells no safari permits",
+      "note": "There is no government booking site, gate, zone quota or official safari timing. Safaris are run by camps and local jeep operators in Bera and nearby villages; sites named like 'jawaisafari' are private operators, not official portals. Book through your stay."
+    },
+    "sources": [
+      "https://www.indiaworldwidetravel.com/jawai-leopard-safari",
+      "https://jawaisafari.org/jawai-safari-booking/",
+      "https://jawaileopardsafaris.com/services/jawai-leopard-safari/",
+      "https://eaglesafaris.in/safari/jawai-safari-booking/",
+      "https://jawaisafari.org/products/sunset-leopard-safari/"
+    ],
+    "last_verified": "2026-12-30"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "SUJÁN Jawai",
+        "address": "Jawai Bandh, Bisalpur, District Pali-Marwar, Rajasthan 306401",
+        "phone": "+91 11 4617 2700",
+        "website": null,
+        "note": "Relais & Châteaux tented camp; open 20 September – 30 April. Phone is the reservations line listed by Relais & Châteaux."
+      },
+      {
+        "name": "Thour Nature Resorts",
+        "address": "Varaval to Kothar Road, Varaval Village, Post Bera, near Toll Plaza, Jawai Bandh, Pali, Rajasthan 306126",
+        "phone": "+91 97845 59999",
+        "website": "https://www.thournatureresorts.com/",
+        "note": "Address and phone from the resort's own contact page."
+      },
+      {
+        "name": "Bera Safari Lodge",
+        "address": "Leopard Safari Road, next to Liloda Temple, Kothar Village, Bera, Rajasthan 306126",
+        "phone": null,
+        "website": null,
+        "note": "Phone not found."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Castle Bera",
+        "address": "Via Jawai Bandh, Bera, District Pali, Rajasthan 306126",
+        "phone": null,
+        "website": null,
+        "note": "Family-run heritage homestay in Bera village; guests praise the host's hospitality. Phone not found."
+      },
+      {
+        "name": "Jawai Mahal Homestay",
+        "address": null,
+        "phone": null,
+        "website": null,
+        "note": "Rated 4.88/5 on a home-rental platform; no address or phone found."
+      }
+    ],
+    "sources": [
+      "https://www.relaischateaux.com/hotel/sujan-jawai",
+      "https://www.thournatureresorts.com/contact-us",
+      "https://www.travelrajputana.com/?p=5031",
+      "https://www.experiencetravelgroup.com/india/hotel/castle-bera"
+    ]
+  },
+  "rules": [
+    "Go only with a local driver and tracker; private vehicles should not drive up to the leopard hills",
+    "Keep your distance from leopards and stay in the vehicle",
+    "Stay quiet near temples and villages; this is community land, not a fenced park",
+    "No littering"
+  ],
+  "confidence_notes": "Web pages could not be opened directly in this session (network blocked), so facts come from search-engine extracts of the cited pages. NOTIFICATION YEAR: Wikipedia's list of conservation reserves gives 2013 (19.79 sq km); tourism sites say 23 February 2010. No Rajasthan Forest Department page was found. SAFARI: there is no official booking, price or timing; the price and slots are private-operator figures from sales pages and vary. No Indian/foreigner price difference is published. DISTANCES: rail distances agree across sources (Mori Bera 4 km, Jawai Bandh 14–15 km, Falna 34–35 km). Udaipur airport is quoted anywhere from 130 to 180 km and Jodhpur airport from 150 to 180 km. Coordinates are approximate and not from a page; IATA code UDR is from general reference knowledge. LEOPARD NUMBERS: 50–60 or 50–70 depending on the source. BIRDS: one resort claims 245+ species and a travel article says 100+; neither is authoritative, so species_count is null. The BirdLife factsheet exists but its species list was not readable. Flamingos, cranes and sarus are reported by travel sources; the other waterfowl listed (bar-headed goose, greylag, ruddy shelduck, pintail, pelican) are typical winter visitors to Rajasthan reservoirs and were not confirmed for Jawai by a page. Migrant months and origins are standard ornithological knowledge. Sloth bear, wolf and caracal appear on resort checklists; treat as very unlikely sightings. STAYS: no well-rated budget hotel with a verifiable address and phone was found; Castle Bera's and Bera Safari Lodge's phone numbers were not found."
+}

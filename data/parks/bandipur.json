@@ -1,0 +1,551 @@
+{
+  "slug": "bandipur",
+  "name": "Bandipur National Park & Tiger Reserve",
+  "type": "national_park",
+  "designations": [
+    "National Park",
+    "Tiger Reserve",
+    "Nilgiri Biosphere Reserve",
+    "Important Bird Area"
+  ],
+  "state": "Karnataka",
+  "districts": [
+    "Chamarajanagar",
+    "Mysuru"
+  ],
+  "center": {
+    "lat": 11.66,
+    "lng": 76.63
+  },
+  "area_sq_km": 868.63,
+  "established": 1974,
+  "summary": "Bandipur was one of India's first Project Tiger reserves (1973) and sits where Karnataka, Tamil Nadu and Kerala meet, joined to Nagarhole, Mudumalai and Wayanad. Its open dry deciduous forest makes elephants, gaur, deer and, with luck, tigers and leopards easy to see. All safaris start from one Forest Department counter at Melukamanahalli on the Mysuru-Ooty road.",
+  "forest_types": [
+    "dry_deciduous",
+    "moist_deciduous",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Mostly dry deciduous forest with teak and sandalwood; stunted scrub with grassy patches in the east and moister forest towards the west.",
+  "flagship_species": [
+    "Bengal Tiger",
+    "Asian Elephant",
+    "Gaur",
+    "Dhole",
+    "Leopard"
+  ],
+  "mammals": [
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Dhole (Asiatic Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Four-horned Antelope",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Tufted Gray Langur",
+      "scientific": "Semnopithecus priam",
+      "iucn": "NT",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Stripe-necked Mongoose",
+      "scientific": "Urva vitticollis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Rock Python",
+    "Mugger Crocodile",
+    "Bengal Monitor",
+    "Indian Chameleon",
+    "Indian Star Tortoise"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Malabar Parakeet (Blue-winged Parakeet)",
+        "scientific": "Psittacula columboides"
+      },
+      {
+        "name": "White-cheeked Barbet",
+        "scientific": "Psilopogon viridis"
+      },
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Changeable (Crested) Hawk-Eagle",
+        "scientific": "Nisaetus cirrhatus"
+      },
+      {
+        "name": "White-rumped Vulture",
+        "scientific": "Gyps bengalensis"
+      },
+      {
+        "name": "Red-headed Vulture",
+        "scientific": "Sarcogyps calvus"
+      },
+      {
+        "name": "Brown Fish Owl",
+        "scientific": "Ketupa zeylonensis"
+      },
+      {
+        "name": "Streak-throated Woodpecker",
+        "scientific": "Picus xanthopygaeus"
+      },
+      {
+        "name": "Yellow-footed Green Pigeon",
+        "scientific": "Treron phoenicopterus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayan foothills / central India (within the subcontinent)",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalaya / Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blyth's Reed Warbler",
+        "scientific": "Acrocephalus dumetorum",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia / Russia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Brown Shrike",
+        "scientific": "Lanius cristatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia / East Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Rosy Starling",
+        "scientific": "Pastor roseus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia / Eastern Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalaya / Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ashy Drongo",
+        "scientific": "Dicrurus leucophaeus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Booted Eagle",
+        "scientific": "Hieraaetus pennatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia / Southern Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Pied Cuckoo",
+        "scientific": "Clamator jacobinus",
+        "kind": "summer_visitor",
+        "months_present": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Africa / southern India (arrives with the monsoon)",
+        "flyway": "African-Eurasian / within-India monsoon movement"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bandipur_National_Park",
+      "https://datazone.birdlife.org/site/factsheet/bandipur-national-park-iba-india/details"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No fixed seasonal closure found. Safaris were suspended from about November 2025 after tiger-attack incidents, restarted in phases in February 2026 and were reported fully reopened in June 2026; check for fresh suspensions.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://bandipurtr.in/",
+      "https://newsable.asianetnews.com/karnataka-news/karnataka-full-scale-jungle-safaris-resume-bandipur-nagarahole-tiger-reserves-articleshow-9lvszgl",
+      "https://www.deccanherald.com/india/karnataka/mysuru/safari-resumes-at-bandipur-tiger-reserve-after-three-months-3908019"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Melukamanahalli safari counter (Bandipur reception)",
+      "lat": 11.71,
+      "lng": 76.63,
+      "zones": [
+        "Bandipur tourism zone"
+      ],
+      "nearest_railway": {
+        "name": "Nanjangud Town",
+        "code": "NTW",
+        "distance_km": 55
+      },
+      "major_railway": {
+        "name": "Mysuru Junction",
+        "code": "MYS",
+        "distance_km": 75
+      },
+      "nearest_airport": {
+        "name": "Mysuru (Mandakalli)",
+        "iata": "MYQ",
+        "distance_km": 70
+      },
+      "highway": "NH 181 (Mysuru-Gundlupet-Ooty road)",
+      "nearest_town": "Gundlupet (about 17 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "canter"
+    ],
+    "slots": [
+      {
+        "name": "Morning",
+        "time": "06:30–09:00",
+        "months": "All year",
+        "note": "Report 30 minutes early with an online ticket; about 1 hour early for counter tickets (official site)"
+      },
+      {
+        "name": "Evening",
+        "time": "15:30–18:00",
+        "months": "All year",
+        "note": "Late arrivals are not taken and not refunded (official site)"
+      }
+    ],
+    "prices": [
+      {
+        "item": "Forest Department bus safari, per adult",
+        "indian_inr": 1000,
+        "foreigner_inr": null,
+        "note": "Child ₹500. Per seat; 18% GST reported as extra. Figure is from news reports of the September 2026 revision, not from the official tariff page. No foreigner rate found.",
+        "as_of": "In force from 1 September 2026 (news reports)"
+      },
+      {
+        "item": "Forest Department jeep safari, per adult",
+        "indian_inr": 1500,
+        "foreigner_inr": null,
+        "note": "Child ₹750. Per seat; 18% GST reported as extra. From news reports, not the official tariff page. No foreigner rate found.",
+        "as_of": "In force from 1 September 2026 (news reports)"
+      }
+    ],
+    "extra_costs": "Camera and parking charges were revised in September 2026 (amounts not confirmed). Resort packages usually add their own transfer charge.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://bandipurtr.in/",
+      "authority": "Karnataka Forest Department - Bandipur Tiger Reserve (Bandipur Tiger Conservation Foundation)",
+      "note": "The department says to book only on the official site and takes no responsibility for agent or look-alike sites (several exist, e.g. 'bandipursafari.in', 'bandipurnationalpark.*'). Counter tickets at Melukamanahalli are subject to availability and not guaranteed on weekends and holidays. Carry government photo ID. Field Director's office, Gundlupet: 08229-236043 (Karnataka Forest Department website)."
+    },
+    "sources": [
+      "https://bandipurtr.in/",
+      "https://bandipurtr.in/rules-and-regulations",
+      "https://bandipurtr.in/refund-policy",
+      "https://aranya.gov.in/aranyacms/English/FieldDivision.aspx?u15HOwzBSyvjqM6114DzSA=%3D",
+      "https://daijiworld.com/news/newsDisplay?newsID=1324690",
+      "https://udayavani.com/karnataka/bandipur-nagarhole-entry-and-safari-fees-increased-784129?lang=en",
+      "https://newsable.asianetnews.com/karnataka-news/karnataka-safari-rates-hiked-bandipur-nagarhole-jeep-safari-doubles-check-new-rates-articleshow-5pthgxu",
+      "https://newsfirstprime.com/karnataka/bandipur-nagarahole-safari-now-costlier-as-40-tariff-hike-takes-effect-12483594"
+    ],
+    "last_verified": "2026-12-30"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The Serai Bandipur",
+        "address": "Kaniyanpura Village, Mangala Post, Gundlupet Taluk, Karnataka 571126",
+        "phone": "+91 80 4889 3964",
+        "website": "https://www.theserai.in/bandipur-resort/",
+        "note": "Reservation office number from the official site."
+      },
+      {
+        "name": "Dhole's Den",
+        "address": "Kaniyanapura Village, Gundlupet Taluk, Bandipur, Karnataka 571126",
+        "phone": null,
+        "website": null,
+        "note": "Small eco-lodge on the park edge; no official contact page found."
+      },
+      {
+        "name": "The Windflower Resort & Spa (Tusker Trails), Bandipur",
+        "address": "Mangala Village, Gundlupet Taluk, Chamarajanagar District, Karnataka 571126",
+        "phone": null,
+        "website": null,
+        "note": "Phone not found on any page seen."
+      }
+    ],
+    "budget": [
+      {
+        "name": "MC Resort",
+        "address": "Melukamanahally, near Bandipur National Park, Bangalore-Ooty Road, Gundlupet Taluk, Chamarajanagar 571126",
+        "phone": null,
+        "website": null,
+        "note": "Close to the safari counter; rating and tariff not verified."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Bandipur Safari Lodge (Jungle Lodges & Resorts, Govt. of Karnataka)",
+        "address": "Melukamanahalli, Angala Post, Gundlupet Taluk, Chamarajanagar District, Mysuru-Ooty Road, Karnataka 571126",
+        "phone": "+91 80 4055 4055",
+        "website": "https://www.junglelodges.com/",
+        "note": "Phone is the JLR central booking line. JLR page shows a starting tariff of ₹4,214 per person (twin sharing); pages disagree on whether that includes safaris."
+      },
+      {
+        "name": "Forest Department cottages, Bandipur campus",
+        "address": "Bandipur Tiger Reserve, Forest Campus, Bandipur, Chamarajanagar District, Karnataka 571126",
+        "phone": null,
+        "website": "https://bandipurtr.in/",
+        "note": "Booked on the official site; check-in from 14:00, check-out by 11:00. Current tariff not found (Karnataka Tourism lists about ₹2,016-4,470 per night, undated)."
+      }
+    ],
+    "sources": [
+      "https://www.theserai.in/bandipur-resort/contact-us/contact-us.html",
+      "https://www.nativeplanet.com/bandipur/hotels/dholes-den-533-bandipur-1",
+      "https://tourmyindia.com/jungleresorts/windflower-resort-and-spa.html",
+      "https://cvent.com/venues/chamarajnagar/resort/mc-resort/venue-39f0c538-7b21-476f-83f1-1da656b44529",
+      "https://thekarnatakatourism.com/eco-resorts/bandipur-safari-lodge.php",
+      "https://www.junglelodges.com/?p=126",
+      "https://bandipurtr.in/terms-and-conditions",
+      "https://karnatakatourism.org/accommodation/forest-department-cottages"
+    ]
+  },
+  "rules": [
+    "Book only through the official site or the Melukamanahalli counter",
+    "Carry valid government photo ID",
+    "Report 30 minutes before departure; no refund for late arrival",
+    "No stopping or getting out on the highway through the park; NH 181 and NH 766 are closed to traffic at night",
+    "No plastic, no feeding animals"
+  ],
+  "confidence_notes": "METHOD LIMIT: in this research session no web page could be opened (the session network blocked every site and the scraping tool had no credits). Every web fact here comes from search-engine excerpts of the cited pages, not from a full read of the page, so re-check timings, prices and phone numbers on the official site before publishing. Species lists, IUCN categories, sighting chances, migrant months/origins, coordinates, rail/air distances and highway names are from general reference knowledge, are approximate, and were not checked against a page. Bandipur specifics: (1) Safari prices are from news reports of the 1 September 2026 revision; the official tariff page could not be seen, and no foreigner rate was found. (2) The older Karnataka Forest Department (aranya.gov.in) pages still show different, older timings (07:00-09:00 / 16:00-18:00, and 06:15 starts) and old fares (jeep ₹600, bus ₹250) - the bandipurtr.in timings are used. (3) Booking window not confirmed: one guide says about 10 days ahead, another 30-60 days. (4) A guide says bandipurtr.in replaced the older bandipurtigerreserve.org; a 2021 article gives bandipurtigerreserve.co.in. (5) Area: 868.63 sq km on current Wikipedia, about 874 elsewhere, 870.36 in a 2001 notification. (6) Bird species count not confirmed (about 200 is often quoted) so left null. (7) Gate coordinates approximate; night traffic ban and highway numbers are from general knowledge. Bengaluru (BLR, about 250 km) is the practical airport. (8) Dhole's Den phone +91 94444 68376 appears on two hotel-aggregator listings only, so it was left out. (9) Stay ratings and tariffs unverified."
+}

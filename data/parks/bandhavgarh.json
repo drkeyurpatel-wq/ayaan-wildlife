@@ -1,0 +1,615 @@
+{
+  "slug": "bandhavgarh",
+  "name": "Bandhavgarh National Park & Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": [
+    "National Park",
+    "Tiger Reserve",
+    "Important Bird Area"
+  ],
+  "state": "Madhya Pradesh",
+  "districts": [
+    "Umaria"
+  ],
+  "center": {
+    "lat": 23.6994,
+    "lng": 80.9619
+  },
+  "area_sq_km": 1536,
+  "established": 1968,
+  "summary": "A compact sal-and-bamboo reserve around the ancient Bandhavgarh fort hill, known for one of the best chances of seeing a wild tiger in India. Safaris run in three core zones (Tala, Magadhi, Khitauli) and three buffer zones from Tala village in Umaria district. Declared a national park in 1968 and a tiger reserve in 1993.",
+  "forest_types": [
+    "moist_deciduous",
+    "dry_deciduous",
+    "grassland"
+  ],
+  "forest_notes": "Sal forest with bamboo in the valleys, mixed deciduous forest on the hills and marshy grass meadows.",
+  "flagship_species": [
+    "Bengal Tiger"
+  ],
+  "mammals": [
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Dhole (Indian Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur (Indian Bison)",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Rock Python",
+    "Bengal Monitor",
+    "Indian Cobra",
+    "Russell's Viper"
+  ],
+  "birds": {
+    "species_count": 248,
+    "resident": [
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Changeable Hawk-Eagle",
+        "scientific": "Nisaetus cirrhatus"
+      },
+      {
+        "name": "Malabar Pied Hornbill",
+        "scientific": "Anthracoceros coronatus"
+      },
+      {
+        "name": "Lesser Adjutant",
+        "scientific": "Leptoptilos javanicus"
+      },
+      {
+        "name": "Sarus Crane",
+        "scientific": "Antigone antigone"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Painted Spurfowl",
+        "scientific": "Galloperdix lunulata"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "Brown Fish Owl",
+        "scientific": "Ketupa zeylonensis"
+      },
+      {
+        "name": "Indian Vulture",
+        "scientific": "Gyps indicus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Steppe Eagle",
+        "scientific": "Aquila nipalensis",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Steppes of Kazakhstan, Mongolia and southern Russia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black Redstart",
+        "scientific": "Phoenicurus ochruros",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya and Central Asian mountains",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalaya, Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Hume's Warbler",
+        "scientific": "Phylloscopus humei",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya, Tien Shan and Altai",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Taiga / Red-breasted Flycatcher",
+        "scientific": "Ficedula albicilla / parva",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Eastern Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalaya and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "White Wagtail",
+        "scientific": "Motacilla alba",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia, Siberia and the Himalaya",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Europe, Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Green Sandpiper",
+        "scientific": "Tringa ochropus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Northern Europe and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Southern India and Sri Lanka (breeding visitor in the monsoon)",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Paradise Flycatcher",
+        "scientific": "Terpsiphone paradisi",
+        "kind": "summer_visitor",
+        "months_present": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Peninsular India (numbers rise in the breeding season; some birds resident)",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/bandhavgarh-national-park-iba-india",
+      "https://business-standard.com/amp/india-news/wildlife-body-concludes-two-day-bird-survey-at-bandhavgarh-tiger-reserve-124010800750_1.html",
+      "https://bandhavgarhtigerreserve.org/bio/avifauna"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "1 July – 30 September (monsoon) for core zones; the reserve's own site says it is usually open 15 October – 30 June, so early-October opening should be confirmed",
+    "best_months": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "weekly_closure": "Wednesday afternoon (half-day closure in all MP tiger reserves)",
+    "sources": [
+      "https://www.bandhavgarhtigerreserve.org/tourist/best-time-to-visit",
+      "https://www.deccanchronicle.com/nation/madhya-pradesh-to-hike-entry-fees-for-tiger-reserves-and-national-parks-from-october-1-1889258",
+      "https://forest.mponline.gov.in/SingleSeatSearch.aspx?park=3"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Tala Gate",
+      "lat": 23.722,
+      "lng": 81.025,
+      "zones": [
+        "Tala (core)"
+      ],
+      "nearest_railway": {
+        "name": "Umaria",
+        "code": "UMR",
+        "distance_km": 32
+      },
+      "major_railway": {
+        "name": "Katni Junction",
+        "code": "KTE",
+        "distance_km": 97
+      },
+      "nearest_airport": {
+        "name": "Jabalpur (Dumna)",
+        "iata": "JLR",
+        "distance_km": 170
+      },
+      "highway": "NH 43 to Umaria, then the Umaria–Tala road",
+      "nearest_town": "Tala village (at the gate); Umaria (32 km)"
+    },
+    {
+      "name": "Magadhi Gate",
+      "lat": 23.679,
+      "lng": 80.993,
+      "zones": [
+        "Magadhi (core)"
+      ],
+      "nearest_railway": {
+        "name": "Umaria",
+        "code": "UMR",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Katni Junction",
+        "code": "KTE",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Jabalpur (Dumna)",
+        "iata": "JLR",
+        "distance_km": null
+      },
+      "highway": "Umaria–Tala road",
+      "nearest_town": "Tala village (roughly 7 km, per one travel guide)"
+    },
+    {
+      "name": "Khitauli Gate",
+      "lat": 23.732,
+      "lng": 80.996,
+      "zones": [
+        "Khitauli (core)"
+      ],
+      "nearest_railway": {
+        "name": "Umaria",
+        "code": "UMR",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Katni Junction",
+        "code": "KTE",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Jabalpur (Dumna)",
+        "iata": "JLR",
+        "distance_km": null
+      },
+      "highway": "Umaria–Tala road",
+      "nearest_town": "Tala village (roughly 9 km, per one travel guide)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "canter"
+    ],
+    "slots": [
+      {
+        "name": "Morning",
+        "time": "about 06:00–11:30 (Oct), 06:30–11:30 (Dec), 05:30–11:30 (June)",
+        "months": "Oct–June",
+        "note": "Set by sunrise; changes month to month and can be changed without notice. Third-party source."
+      },
+      {
+        "name": "Evening",
+        "time": "about 15:00–18:00 (Oct), 15:00–17:30 (Dec), 16:00–19:00 (June)",
+        "months": "Oct–June",
+        "note": "No evening safari on Wednesday. Third-party source."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Core-zone full-vehicle entry permit (up to 6 visitors), Monday–Friday",
+        "indian_inr": 2640,
+        "foreigner_inr": null,
+        "note": "Entry permit only; safari vehicle (gypsy) hire and guide fee are paid separately at the gate. One news report says foreign tourists pay double; exact figure for Bandhavgarh not confirmed.",
+        "as_of": "2025-26 season (news reports, Sept–Oct 2025)"
+      },
+      {
+        "item": "Core-zone full-vehicle entry permit (up to 6 visitors), Saturday–Sunday / premium days",
+        "indian_inr": 3300,
+        "foreigner_inr": null,
+        "note": "Entry permit only; vehicle and guide extra. Foreigner weekend rate not found in any source read.",
+        "as_of": "2025-26 season (news reports, Sept–Oct 2025)"
+      },
+      {
+        "item": "Single-seat entry permit, non-premium / premium day",
+        "indian_inr": 400,
+        "foreigner_inr": null,
+        "note": "Rs 400 non-premium, Rs 500 premium; children 5–12 half, under 5 free. Outdated official table (full vehicle then Rs 2,400 / Rs 3,000).",
+        "as_of": "2021-22 tourism year (official reserve site)"
+      }
+    ],
+    "extra_costs": "Gypsy hire Rs 2,000–3,500 per round depending on the park and guide fee extra (2025-26 news reports); exact Bandhavgarh figures not confirmed. For single-seat bookings the guide and vehicle hire is split among the passengers.",
+    "advance_booking_window": "Online booking reported to open 120 days ahead (stated on the portal for another MP reserve and by travel guides); not confirmed specifically for Bandhavgarh",
+    "booking": {
+      "official_url": "https://forest.mponline.gov.in/",
+      "authority": "Madhya Pradesh Forest Department (permits sold through the MPOnline portal)",
+      "note": "Online booking exists and is the main route; a small quota is sold at park counters. Many look-alike '.com' sites are travel agents, not the forest department. A registered guide is compulsory and guide + vehicle charges are paid at the gate, not online. Portal service charge Rs 50; cancellation portal charge Rs 100. MPOnline customer care 0755-6720266 (per portal page). Vehicles per round: Tala 28, Magadhi 26, Khitauli 21 (morning). Field Director, Umaria: 07653-222214 / 222724."
+    },
+    "sources": [
+      "https://www.bandhavgarhtigerreserve.org/tourist/excursion-and-charges",
+      "https://www.bandhavgarhtigerreserve.org/tourist/safari-zones",
+      "https://www.deccanchronicle.com/nation/madhya-pradesh-to-hike-entry-fees-for-tiger-reserves-and-national-parks-from-october-1-1889258",
+      "https://www.patrika.com/en/chhindwara-news/mp-tiger-safari-prices-increase-by-up-to-10-19974119",
+      "https://www.madhya-pradesh-tourism.com/page/Safari-timings-76",
+      "https://forest.mponline.gov.in/SingleSeatSearch.aspx?park=3",
+      "https://forest.mponline.gov.in/Search.aspx?park=STR"
+    ],
+    "last_verified": "2026-12-30"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Mahua Kothi, A Taj Safari",
+        "address": "Village Tala, District Umaria, Bandhavgarh 484661",
+        "phone": null,
+        "website": "https://www.tajhotels.com/en-in/taj/mahua-kothi-bandhavgarh-national-park",
+        "note": "Taj luxury safari lodge; phone seen only on third-party listings, so left blank"
+      },
+      {
+        "name": "Samode Safari Lodge",
+        "address": null,
+        "phone": null,
+        "website": "https://samode.com/safarilodge",
+        "note": "Luxury lodge a short drive from a park entrance; address and phone not found on its own site"
+      },
+      {
+        "name": "Kings Lodge (Pugdundee Safaris)",
+        "address": null,
+        "phone": null,
+        "website": null,
+        "note": "Well-known upmarket lodge; no contact details found in this session"
+      }
+    ],
+    "budget": [
+      {
+        "name": "Nature Heritage Resort",
+        "address": "Tala, Bandhavgarh 484660",
+        "phone": null,
+        "website": "http://www.natureheritageresort.com",
+        "note": "Mid-range, 25 rooms per a directory listing; rating not verified"
+      },
+      {
+        "name": "Wild Haven Resort",
+        "address": "Ranchha Road, adjacent to Taj Mahua Kothi, Tala 484664",
+        "phone": null,
+        "website": null,
+        "note": "Small budget resort; details from a third-party listing; rating not verified"
+      },
+      {
+        "name": "Tiger's Den Resort",
+        "address": "Tala, Bandhavgarh National Park 484661",
+        "phone": null,
+        "website": null,
+        "note": "Address from a tour operator page; rating not verified"
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "MPT White Tiger Forest Lodge (MP Tourism)",
+        "address": "Village Tala, District Umaria, Bandhavgarh",
+        "phone": "+91 8719963342 / +91 7880108526",
+        "website": "https://mpstdc.com/accommodation/Bandhavgarh/MPT-White-Tiger-Forest-Lodge-Bandhavgarh",
+        "note": "Government lodge very close to Tala gate; MP Tourism's other page lists (07627) 265406; email wtfl@mpstdc.com"
+      }
+    ],
+    "sources": [
+      "https://mpstdc.com/accommodation/Bandhavgarh/MPT-White-Tiger-Forest-Lodge-Bandhavgarh",
+      "https://www.mptourism.com/accomodation.php",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Bandhavgarh-India/Convention-Hotel/Mahua-Kothi-Lodge-p4390257",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Tala-India/Convention-Hotel/Nature-Heritage-Resort-p55171994",
+      "https://www.distantjourneys.co.uk/hotel/tigers-den-resort-bandhavgarh"
+    ]
+  },
+  "rules": [
+    "A registered park guide must be hired for every safari",
+    "Entry on foot and night driving inside the core are prohibited",
+    "Only registered light safari vehicles (6 visitors + guide + driver) are allowed in the core",
+    "Do not get down from the vehicle; no feeding or disturbing animals",
+    "Carry the photo ID used for the booking",
+    "No plastic litter, no loud music"
+  ],
+  "confidence_notes": "ACCESS LIMIT: on 2026-12-30 this session could not open web pages directly (page fetching was blocked by the session's network settings and the scraping tool was out of credits). Everything here was taken from web-search result excerpts of the pages listed in the 'sources' arrays, not from reading each page in full; the official booking portal's live fee table could not be read at all. Treat prices, timings and phone numbers as needing one more check against the source page before publishing. Coordinates are approximate (from general map knowledge, good to a few km at best) and were NOT taken from a page read in this session; gates with lat/lng null could not be placed confidently. Station and airport codes are standard codes, not taken from a source page. Prices: the 2025-26 statewide figures (full-vehicle core permit Rs 2,640 weekday / Rs 3,300 weekend for up to 6 visitors, after a 10% rise from Rs 2,400 / Rs 3,000) come from news reports, not the official portal. No source read confirmed the foreigner weekend rate, and no 2026-27 rate sheet was found, so the current-season price may be higher. Bird lists: species counts come from the cited surveys/factsheets; the individual resident and migrant species, their months and origins are typical for this part of central India and were not each confirmed against a park checklist read in this session. Area: 1,536 sq km (716 core + 820 buffer) is the Wikipedia figure; the reserve's own site gives core 694.689 and buffer 437 sq km. Distances for Tala are from the reserve's site (Umaria 32, Katni 97, Jabalpur 170 km; Khajuraho is given as both 226 and 240 km); Magadhi and Khitauli gate distances were not found and are null — both are a few km from Tala. The reserve buffer may extend into neighbouring districts; only Umaria was confirmed. Morning-start timings differ between travel sites (06:00 vs 06:30 in winter). Private-lodge phone numbers appeared only on third-party listings and are left null. Budget stays were not checked for ratings. Sighting chances are editorial judgements."
+}

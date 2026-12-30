@@ -1,0 +1,621 @@
+{
+  "slug": "pench",
+  "name": "Pench National Park & Tiger Reserve (Madhya Pradesh)",
+  "type": "tiger_reserve",
+  "designations": [
+    "National Park",
+    "Tiger Reserve",
+    "Important Bird Area"
+  ],
+  "state": "Madhya Pradesh",
+  "districts": [
+    "Seoni",
+    "Chhindwara"
+  ],
+  "center": {
+    "lat": 21.72,
+    "lng": 79.3
+  },
+  "area_sq_km": 1179.63,
+  "established": 1983,
+  "summary": "Teak forest along the Pench river on the Madhya Pradesh–Maharashtra border, widely described as the landscape behind Kipling's Jungle Book. The Madhya Pradesh reserve (411 sq km core, 768 sq km buffer) is entered mainly from Turia gate off the Nagpur–Jabalpur highway. Across the state line, Maharashtra runs a separate Pench Tiger Reserve (about 741 sq km in Nagpur district, with gates such as Sillari) that has its own booking system and fees.",
+  "forest_types": [
+    "dry_deciduous",
+    "moist_deciduous",
+    "grassland",
+    "wetland"
+  ],
+  "forest_notes": "Southern tropical dry deciduous teak and mixed forest, with open grassy patches and the Pench (Totladoh) reservoir.",
+  "flagship_species": [
+    "Bengal Tiger",
+    "Indian Leopard",
+    "Dhole"
+  ],
+  "mammals": [
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Dhole (Indian Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur (Indian Bison)",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Rock Python",
+    "Mugger Crocodile",
+    "Bengal Monitor",
+    "Indian Cobra"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Malabar Pied Hornbill",
+        "scientific": "Anthracoceros coronatus"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Changeable Hawk-Eagle",
+        "scientific": "Nisaetus cirrhatus"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "White-rumped Vulture",
+        "scientific": "Gyps bengalensis"
+      },
+      {
+        "name": "Indian Vulture",
+        "scientific": "Gyps indicus"
+      },
+      {
+        "name": "Brown Fish Owl",
+        "scientific": "Ketupa zeylonensis"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Greater Spotted Eagle",
+        "scientific": "Clanga clanga",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Russia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau, Mongolia and Central Asia (crosses the Himalaya)",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau, Ladakh and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Europe, Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black Redstart",
+        "scientific": "Phoenicurus ochruros",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya and Central Asian mountains",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalaya, Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalaya and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Green Sandpiper",
+        "scientific": "Tringa ochropus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Northern Europe and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Southern India and Sri Lanka (breeding visitor in the monsoon)",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Paradise Flycatcher",
+        "scientific": "Terpsiphone paradisi",
+        "kind": "summer_visitor",
+        "months_present": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Peninsular India (numbers rise in the breeding season; some birds resident)",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/pench-tiger-reserve-iba-india",
+      "https://www.freepressjournal.in/mumbai/nagpur-226-species-of-birds-found-during-survey-in-pench-tiger-reserve",
+      "https://www.thehitavada.com/Encyc/2023/1/17/226-species-found-at-PTR-in-maiden-bird-survey-in-State.html"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "1 July – 30 September (monsoon). The 2026-27 season reopened on 1 October 2026; an older portal FAQ gives the season as 1 October – 15 June",
+    "best_months": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "weekly_closure": "Wednesday afternoon (half-day closure in all MP tiger reserves)",
+    "sources": [
+      "https://forest.mponline.gov.in/Images/PenchFAQ.pdf",
+      "https://www.outlooktraveller.com/stay/3-best-lodges-in-pench-for-the-2026-27-safari-season",
+      "https://www.deccanchronicle.com/nation/madhya-pradesh-to-hike-entry-fees-for-tiger-reserves-and-national-parks-from-october-1-1889258",
+      "https://forest.mponline.gov.in/SingleSeatSearch.aspx?park=3"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Turia Gate",
+      "lat": 21.729,
+      "lng": 79.342,
+      "zones": [
+        "Touria (core)",
+        "Teliya / Khawasa buffer nearby"
+      ],
+      "nearest_railway": {
+        "name": "Seoni",
+        "code": "SEY",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Nagpur Junction",
+        "code": "NGP",
+        "distance_km": 85
+      },
+      "nearest_airport": {
+        "name": "Nagpur (Dr. Babasaheb Ambedkar International)",
+        "iata": "NAG",
+        "distance_km": 100
+      },
+      "highway": "NH 44 (Nagpur–Jabalpur) to Khawasa, then Khawasa–Turia road",
+      "nearest_town": "Khawasa (about 14 km)"
+    },
+    {
+      "name": "Karmajhiri Gate",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Karmajhiri (core)"
+      ],
+      "nearest_railway": {
+        "name": "Seoni",
+        "code": "SEY",
+        "distance_km": 50
+      },
+      "major_railway": {
+        "name": "Nagpur Junction",
+        "code": "NGP",
+        "distance_km": 135
+      },
+      "nearest_airport": {
+        "name": "Nagpur (Dr. Babasaheb Ambedkar International)",
+        "iata": "NAG",
+        "distance_km": null
+      },
+      "highway": "NH 44 to Suktara, then Suktara–Karmajhiri road",
+      "nearest_town": "Seoni (50 km)"
+    },
+    {
+      "name": "Jamtara Gate",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Jhamtara (core)"
+      ],
+      "nearest_railway": {
+        "name": "Chhindwara Junction",
+        "code": "CWA",
+        "distance_km": 59
+      },
+      "major_railway": {
+        "name": "Nagpur Junction",
+        "code": "NGP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Nagpur (Dr. Babasaheb Ambedkar International)",
+        "iata": "NAG",
+        "distance_km": null
+      },
+      "highway": "Chhindwara–Chand–Thotamal–Jamtara road",
+      "nearest_town": "Chhindwara (59 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep"
+    ],
+    "slots": [
+      {
+        "name": "Morning",
+        "time": "about 06:00–11:00",
+        "months": "Oct–June",
+        "note": "Sources conflict (another gives 05:30–10:30); sunrise-based and revised by the park. Buffer zones are morning-only."
+      },
+      {
+        "name": "Evening",
+        "time": "about 15:00–18:00",
+        "months": "Oct–June",
+        "note": "Sources conflict (another gives 14:30–18:30). No evening safari on Wednesday."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Core-zone full-vehicle entry permit (up to 6 visitors), Monday–Friday",
+        "indian_inr": 2640,
+        "foreigner_inr": 5280,
+        "note": "Entry permit only; safari vehicle (gypsy) hire and guide fee are paid separately at the gate. Foreigner figure reported for the Pench core area (up from Rs 4,800).",
+        "as_of": "2025-26 season (news reports, Sept–Oct 2025)"
+      },
+      {
+        "item": "Core-zone full-vehicle entry permit (up to 6 visitors), Saturday–Sunday / premium days",
+        "indian_inr": 3300,
+        "foreigner_inr": null,
+        "note": "Entry permit only; vehicle and guide extra. Foreigner weekend rate not found in any source read.",
+        "as_of": "2025-26 season (news reports, Sept–Oct 2025)"
+      }
+    ],
+    "extra_costs": "Guide fee Rs 800 per safari (up from Rs 480) and gypsy hire Rs 3,500 per round (up from Rs 3,000), per a 2025-26 news report on Pench; paid at the gate.",
+    "advance_booking_window": "For 2026-27, October safaris opened for booking on 1 August and November onwards on 1 September (Outlook Traveller); other guides say 120 days ahead",
+    "booking": {
+      "official_url": "https://forest.mponline.gov.in/",
+      "authority": "Madhya Pradesh Forest Department (permits sold through the MPOnline portal)",
+      "note": "Online booking exists and is the main route; a small quota is sold at park counters. Many look-alike '.com' sites are travel agents, not the forest department. A registered guide is compulsory and guide + vehicle charges are paid at the gate, not online. Portal service charge Rs 50; cancellation portal charge Rs 100. MPOnline customer care 0755-6720266 (per portal page). Core gates: Turia, Karmajhiri, Jamtara. Field Director, Pench Tiger Reserve, Seoni: 07692-223794. The Maharashtra side of Pench is booked separately through the Maharashtra forest department, not this portal."
+    },
+    "sources": [
+      "https://forest.mponline.gov.in/eBrochure/eBrochureDetailsV2.aspx?parkid=4",
+      "https://forest.mponline.gov.in/Search.aspx?park=4",
+      "https://www.patrika.com/en/chhindwara-news/mp-tiger-safari-prices-increase-by-up-to-10-19974119",
+      "https://www.deccanchronicle.com/nation/madhya-pradesh-to-hike-entry-fees-for-tiger-reserves-and-national-parks-from-october-1-1889258",
+      "https://forest.mponline.gov.in/Images/PenchFAQ.pdf",
+      "https://www.outlooktraveller.com/stay/3-best-lodges-in-pench-for-the-2026-27-safari-season",
+      "https://tripoto.com/nagpur/places-to-visit/pench-national-park",
+      "https://seoni.nic.in/en/accommodation/forest-rest-house/"
+    ],
+    "last_verified": "2026-12-30"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Baghvan, A Taj Safari",
+        "address": "Village Awargani, Pench National Park, Madhya Pradesh 480881",
+        "phone": "+91 97704 29399",
+        "website": "https://www.tajhotels.com/en-in/hotels/baghvan-pench-national-park",
+        "note": "Taj luxury lodge near Turia; Nagpur airport about 100 km"
+      },
+      {
+        "name": "Pench Tree Lodge (Pugdundee Safaris)",
+        "address": "Village Sarahiri, Tehsil Kurai, District Seoni, Madhya Pradesh 480661",
+        "phone": "+91 11 40146400",
+        "website": "https://www.pugdundeesafaris.com/",
+        "note": "Tree houses and cottages; contact as printed by Outlook Traveller"
+      },
+      {
+        "name": "Jamtara Wilderness Camp",
+        "address": "Village Jamtara, near Pench National Park, Madhya Pradesh 480110",
+        "phone": null,
+        "website": "https://jamtarawilderness.com",
+        "note": "Tented camp at the quiet Jamtara gate; phone not found"
+      }
+    ],
+    "budget": [
+      {
+        "name": "Mowgli's Den (Treebo Premium)",
+        "address": "Turia, Pench",
+        "phone": null,
+        "website": null,
+        "note": "Basic clean rooms per reviews; phone seen only on a booking site"
+      },
+      {
+        "name": "Pench Jungle Camp",
+        "address": "Village Avarghani, Pench National Park 480881",
+        "phone": null,
+        "website": "http://www.penchjunglecamp.com",
+        "note": "Mid-range tents and cottages near Turia; rating not verified"
+      },
+      {
+        "name": "Tiger N Woods Resort",
+        "address": "Village Avargani, Pench Tiger Reserve 480880",
+        "phone": null,
+        "website": null,
+        "note": "Details from a trade listing; rating not verified"
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "MPT Kipling's Court (MP Tourism)",
+        "address": "About 1 km from Turia gate, Pench National Park, District Seoni",
+        "phone": "(07695) 232830 / 232850, +91 9300327575",
+        "website": "https://mpstdc.com/accommodation/Pench/MPT-Kiplings-Court-Pench",
+        "note": "Government resort; the MPSTDC page also shows mobiles 7987519955 and 6265360976; email kcpench@mpstdc.com"
+      },
+      {
+        "name": "Forest Rest House, Karmajhiri (Forest Department)",
+        "address": "Karmajhiri, Pench Tiger Reserve, Seoni",
+        "phone": "07692-223794",
+        "website": "https://www.penchtiger.co.in/accommodation.html",
+        "note": "Booked through the Field Director's office, Seoni (number is that office's)"
+      }
+    ],
+    "sources": [
+      "https://www.tajhotels.com/en-in/hotels/baghvan-pench-national-park",
+      "https://www.outlooktraveller.com/stay/3-best-lodges-in-pench-for-the-2026-27-safari-season",
+      "https://mpstdc.com/accommodation/Pench/MPT-Kiplings-Court-Pench",
+      "https://www.mptourism.com/accomodation.php",
+      "https://seoni.nic.in/en/accommodation/forest-rest-house/",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Pench-National-Park-India/Convention-Hotel/Pench-Jungle-Camp-p9210022",
+      "https://www.travelweekly.com/Hotels/Pench-National-Park-India/Tiger-N-Woods-Resort-p59978871"
+    ]
+  },
+  "rules": [
+    "A registered park guide must be hired for every safari",
+    "Entry on foot and night driving inside the core are prohibited",
+    "Only registered light safari vehicles (6 visitors + guide + driver) are allowed in the core",
+    "Do not get down from the vehicle; no feeding or disturbing animals",
+    "Carry the photo ID used for the booking",
+    "No plastic litter, no loud music"
+  ],
+  "confidence_notes": "ACCESS LIMIT: on 2026-12-30 this session could not open web pages directly (page fetching was blocked by the session's network settings and the scraping tool was out of credits). Everything here was taken from web-search result excerpts of the pages listed in the 'sources' arrays, not from reading each page in full; the official booking portal's live fee table could not be read at all. Treat prices, timings and phone numbers as needing one more check against the source page before publishing. Coordinates are approximate (from general map knowledge, good to a few km at best) and were NOT taken from a page read in this session; gates with lat/lng null could not be placed confidently. Station and airport codes are standard codes, not taken from a source page. Prices: the 2025-26 statewide figures (full-vehicle core permit Rs 2,640 weekday / Rs 3,300 weekend for up to 6 visitors, after a 10% rise from Rs 2,400 / Rs 3,000) come from news reports, not the official portal. No source read confirmed the foreigner weekend rate, and no 2026-27 rate sheet was found, so the current-season price may be higher. Bird lists: species counts come from the cited surveys/factsheets; the individual resident and migrant species, their months and origins are typical for this part of central India and were not each confirmed against a park checklist read in this session. Dates: national park 1983 (wildlife sanctuary 1977), tiger reserve 1992; Wikipedia's infobox shows 1977. Areas are for the MP side only (core 411.33 + buffer 768.3 sq km, NTCA/Wikipedia). Bird species count is null: the survey totals found (226 in Jan 2023; a 310-species baseline) are for the Maharashtra-side Pench reserve. Gate distances come from the MP forest e-brochure (Nagpur–Khawasa–Turia 85 km; Seoni–Suktara–Karmajhiri 50 km; Nagpur–Suktara–Karmajhiri 135 km; Chhindwara–Jamtara 59 km) and are to towns, not stations; Seoni station to Turia distance not found; Nagpur airport to Turia is given as about 100–130 km by different sources. Karmajhiri and Jamtara gate coordinates are null. Foreigner fee: one report says Rs 5,280 for Pench core, another says foreigners pay double (the same thing on weekdays). Safari timings conflict between travel sites; the portal noted a change to morning entry times in February 2025 without giving the times in the text retrieved. The Maharashtra side's booking site and fees were not researched. Kipling's Court phone numbers differ between two official MP Tourism pages. Sighting chances are editorial judgements."
+}

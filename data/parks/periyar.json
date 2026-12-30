@@ -1,0 +1,651 @@
+{
+  "slug": "periyar",
+  "name": "Periyar National Park & Tiger Reserve (Thekkady)",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve",
+    "National Park",
+    "Wildlife Sanctuary",
+    "Elephant Reserve",
+    "Important Bird Area"
+  ],
+  "state": "Kerala",
+  "districts": [
+    "Idukki",
+    "Pathanamthitta"
+  ],
+  "center": {
+    "lat": 9.4667,
+    "lng": 77.2333
+  },
+  "area_sq_km": 925,
+  "established": 1950,
+  "summary": "A 925 sq km tiger reserve in the Cardamom Hills built around the Periyar lake, a reservoir made by the Mullaperiyar dam in 1895. Wildlife is watched mostly from boats on the lake and on guided walks and bamboo rafts run by the Forest Department with local tribal guides, not from jeeps. It is one of the best places in South India to see wild elephants, gaur and sambar at the water's edge, and it holds many Western Ghats endemic birds.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen",
+    "moist_deciduous",
+    "grassland",
+    "wetland"
+  ],
+  "forest_notes": "Tropical evergreen and semi-evergreen forest with moist deciduous patches, hill grasslands and the 26 sq km Periyar reservoir.",
+  "flagship_species": [
+    "Asian Elephant",
+    "Bengal Tiger",
+    "Gaur",
+    "Nilgiri Langur",
+    "Great Hornbill"
+  ],
+  "mammals": [
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Nilgiri Langur",
+      "scientific": "Semnopithecus johnii",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Dhole (Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Lion-tailed Macaque",
+      "scientific": "Macaca silenus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Nilgiri Tahr",
+      "scientific": "Nilgiritragus hylocrius",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Travancore Flying Squirrel",
+      "scientific": "Petinomys fuscocapillus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "King Cobra",
+    "Indian Rock Python",
+    "Bengal Monitor",
+    "Travancore Tortoise",
+    "Malabar Pit Viper",
+    "Mahseer (fish)"
+  ],
+  "birds": {
+    "species_count": 265,
+    "resident": [
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Nilgiri Wood Pigeon",
+        "scientific": "Columba elphinstonii"
+      },
+      {
+        "name": "Malabar Parakeet",
+        "scientific": "Psittacula columboides"
+      },
+      {
+        "name": "Nilgiri Flycatcher",
+        "scientific": "Eumyias albicaudatus"
+      },
+      {
+        "name": "White-bellied Blue Flycatcher",
+        "scientific": "Cyornis pallidipes"
+      },
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "Sri Lanka Frogmouth",
+        "scientific": "Batrachostomus moniliger"
+      },
+      {
+        "name": "White-bellied Treepie",
+        "scientific": "Dendrocitta leucogastra"
+      },
+      {
+        "name": "Wynaad Laughingthrush",
+        "scientific": "Pterorhinus delesserti"
+      },
+      {
+        "name": "Crimson-backed Sunbird",
+        "scientific": "Leptocoma minima"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayan foothills and central India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Blue Robin",
+        "scientific": "Larvivora brunnea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Rusty-tailed Flycatcher",
+        "scientific": "Ficedula ruficauda",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Western Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Brown-breasted Flycatcher",
+        "scientific": "Muscicapa muttui",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "North-east India and southern China",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Large-billed Leaf Warbler",
+        "scientific": "Phylloscopus magnirostris",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blyth's Reed Warbler",
+        "scientific": "Acrocephalus dumetorum",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Forest Wagtail",
+        "scientific": "Dendronanthus indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "East Asia (north-east China, Russian Far East)",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Brown Shrike",
+        "scientific": "Lanius cristatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and East Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ashy Drongo",
+        "scientific": "Dicrurus leucophaeus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://keralatourism.org/periyar/birds-periyar-tiger-reserve.php",
+      "https://datazone.birdlife.org/site/factsheet/periyar-wildlife-sanctuary-iba-india",
+      "https://indianforester.co.in/index.php/indianforester/article/view/8250"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": null,
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.periyartigerreserve.org/program/boating"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Thekkady entrance (Kumily check post, Anavachal parking and boat landing)",
+      "lat": 9.6031,
+      "lng": 77.169,
+      "zones": [
+        "Thekkady tourism zone / Periyar lake"
+      ],
+      "nearest_railway": {
+        "name": "Theni",
+        "code": "TENI",
+        "distance_km": 60
+      },
+      "major_railway": {
+        "name": "Kottayam",
+        "code": "KTYM",
+        "distance_km": 114
+      },
+      "nearest_airport": {
+        "name": "Madurai International",
+        "iata": "IXM",
+        "distance_km": 136
+      },
+      "highway": "NH 183 (Kollam–Kottayam–Kumily–Theni, formerly NH 220); NH 185 from Adimali/Idukki",
+      "nearest_town": "Kumily (4 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "boat",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Boat trip 1",
+        "time": "07:30",
+        "months": "All year",
+        "note": "About 1.5 hours on Periyar lake. Report at the Anavachal parking ticket counter 1 hour before and at the boat landing 30 minutes before departure."
+      },
+      {
+        "name": "Boat trip 2",
+        "time": "09:30",
+        "months": "All year",
+        "note": null
+      },
+      {
+        "name": "Boat trip 3",
+        "time": "11:15",
+        "months": "All year",
+        "note": null
+      },
+      {
+        "name": "Boat trip 4",
+        "time": "13:45",
+        "months": "All year",
+        "note": null
+      },
+      {
+        "name": "Boat trip 5",
+        "time": "15:30",
+        "months": "All year",
+        "note": null
+      }
+    ],
+    "prices": [
+      {
+        "item": "Forest Department boat, adult",
+        "indian_inr": 255,
+        "foreigner_inr": 255,
+        "note": "Child ₹85 (Indian and foreign). Same rate weekdays and holidays. Park entry and bus charges are extra.",
+        "as_of": "periyartigerreserve.org boating page as indexed Dec 2026"
+      },
+      {
+        "item": "KTDC boat, per head",
+        "indian_inr": 450,
+        "foreigner_inr": 450,
+        "note": "Includes 18% GST; forest entry ticket bought separately. KTDC runs its own boats on the same lake.",
+        "as_of": "ktdcboating.com as indexed Dec 2026"
+      },
+      {
+        "item": "Park entrance fee",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "Official rate not found. Third-party sites disagree (₹25/₹300 on some, ₹50/₹500 on another).",
+        "as_of": null
+      },
+      {
+        "item": "Nature walk (Green Walk), per person",
+        "indian_inr": 350,
+        "foreigner_inr": null,
+        "note": "Guided 2.5–3 hour walk, groups of 4–6; entrance fee extra. Source gives one rate and does not state a foreigner rate. Page may be dated.",
+        "as_of": "Kerala Tourism ecotourism page, undated"
+      },
+      {
+        "item": "Bamboo rafting, full day, per person",
+        "indian_inr": 2400,
+        "foreigner_inr": null,
+        "note": "Half day ₹1,800. Groups of 4–6. Page may be dated.",
+        "as_of": "Kerala Tourism ecotourism page, undated"
+      },
+      {
+        "item": "Border hiking, per person",
+        "indian_inr": 1800,
+        "foreigner_inr": null,
+        "note": "Full-day guided hike, group of six. Page may be dated.",
+        "as_of": "Kerala Tourism ecotourism page, undated"
+      },
+      {
+        "item": "Jungle Scout (night patrol walk), per person",
+        "indian_inr": 1500,
+        "foreigner_inr": null,
+        "note": "Listed as 'from ₹1,500' on the Forest Department ecotourism portal; an older Kerala Tourism page says ₹1,200.",
+        "as_of": "keralaforestecotourism.com as indexed Dec 2026"
+      },
+      {
+        "item": "Periyar Tiger Trail, 1 night",
+        "indian_inr": 7200,
+        "foreigner_inr": null,
+        "note": "Listed as 'from ₹7,200'; 2-night trail 'from ₹10,000 per person'. Guided trek and camping led by former poachers; max 6 people; prior booking needed.",
+        "as_of": "keralaforestecotourism.com / ecotourism.forest.kerala.gov.in as indexed Dec 2026"
+      }
+    ],
+    "extra_costs": "Entrance ticket and shuttle bus from the Anavachal parking area to the boat landing are charged separately (rates not found; the eco-tourism portal mentions an optional bus at ₹20 per head).",
+    "advance_booking_window": "A third-party guide says about half the boat seats open online 30 days ahead and the rest are sold at the counter; not confirmed on the official site.",
+    "booking": {
+      "official_url": "https://www.periyartigerreserve.org/",
+      "authority": "Periyar Tiger Conservation Foundation, Kerala Forest and Wildlife Department",
+      "note": "No jeep safari inside the park: visits are by boat on the lake or on guided walks/rafts. Carry the photo ID used for booking. KTDC boat seats are sold separately at https://www.ktdcboating.com/. Eco Tourism Information Centre phone 8547603066 (boating and booking queries, 06:30–21:00), email periyaronline@gmail.com. Private 'jeep safaris' sold in Kumily go to plantations and areas outside the park."
+    },
+    "sources": [
+      "https://www.periyartigerreserve.org/program/boating",
+      "https://periyartigerreserve.org/contactUs",
+      "https://www.ktdcboating.com/",
+      "https://keralaforestecotourism.com/periyar",
+      "https://keralaforestecotourism.com/app/booking/686/Boating-.html",
+      "https://www.keralatourism.org/ecotourism/trekking-programs/periyar-programme/30"
+    ],
+    "last_verified": "2026-12-30"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "KTDC Lake Palace",
+        "address": "On an island inside Periyar Tiger Reserve, Thekkady, Idukki, Kerala",
+        "phone": null,
+        "website": "https://www.ktdc.com/lake_palace/",
+        "note": "Government-run heritage lodge reached by boat; KTDC central reservations toll-free 1800 425 0123 (from a directory listing)."
+      },
+      {
+        "name": "Spice Village (CGH Earth)",
+        "address": "Thekkady–Kumily Road, Thekkady 685509, Kerala",
+        "phone": "+91 4869 302555",
+        "website": "https://www.cghearth.com/spice-village",
+        "note": "Thatched cottages in a spice garden; phone from a venue-directory listing, verify."
+      },
+      {
+        "name": "The Elephant Court",
+        "address": "Thekkady–Kumily Road (another listing says Thamarakandam Road), Thekkady 685509, Kerala",
+        "phone": "+91 4869 224696",
+        "website": null,
+        "note": "Phone from a directory listing, verify."
+      }
+    ],
+    "budget": [
+      {
+        "name": "KTDC Periyar House",
+        "address": "Thekkady, Idukki, Kerala 685536",
+        "phone": "+91 9400008597",
+        "website": "https://www.ktdc.com/periyar-house",
+        "note": "Government budget hotel inside the reserve near the boat landing; landline +91 4869 222026 also listed by Kerala Tourism."
+      },
+      {
+        "name": "El Paradiso Home Stay",
+        "address": "By Pass Road, near Bus Stand, Kumily, Kerala",
+        "phone": "+91 4869 222350",
+        "website": null,
+        "note": "15 rooms; details from an aggregator listing, verify."
+      },
+      {
+        "name": "Wanderlust Residence Homestay",
+        "address": "Kumily / Thekkady, Kerala",
+        "phone": "+91 8848955869",
+        "website": null,
+        "note": "7 rooms, guest rating 8.6/10 on one listing site; verify phone."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Bamboo Grove (Periyar Tiger Reserve eco-lodge)",
+        "address": "Periyar Tiger Reserve, near Kumily, Thekkady, Kerala",
+        "phone": "+91 8547603073",
+        "website": "https://www.periyartigerreserve.org/",
+        "note": "Forest Department bamboo huts; phone from the reserve's contact page."
+      },
+      {
+        "name": "Jungle Camp (Periyar Tiger Reserve)",
+        "address": "Periyar Tiger Reserve, Thekkady, Kerala",
+        "phone": "+91 8547603080",
+        "website": "https://www.periyartigerreserve.org/",
+        "note": "Forest Department tented camp; phone from the reserve's contact page."
+      },
+      {
+        "name": "Chithrasala Homestay",
+        "address": "Thekkady, Kumily, Kerala",
+        "phone": "+91 9447916949",
+        "website": null,
+        "note": "3 rooms; from an aggregator listing, verify."
+      }
+    ],
+    "sources": [
+      "https://periyartigerreserve.org/contactUs",
+      "https://www.ktdc.com/lake_palace/",
+      "https://www.keralatourism.org/accredited-centres/view_details/MzI3MQ==",
+      "https://www.cghearth.com/spice-village/Factsheet",
+      "https://www.mapsofindia.com/hotels-india/kerala/thekkady.html",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Thekkady-India/Convention-Hotel/Spice-Village-p9712843"
+    ]
+  },
+  "rules": [
+    "Carry the photo ID used for booking",
+    "Report at the Anavachal ticket counter 1 hour before the boat and at the landing 30 minutes before",
+    "Keep the entry ticket until the end of the programme",
+    "No plastic or littering",
+    "Walks, rafting and treks only with Forest Department guides",
+    "No feeding or teasing animals"
+  ],
+  "confidence_notes": "RESEARCH METHOD CAVEAT: page-reading tools were unavailable in this session (Firecrawl out of credits; direct fetch blocked by the network allowlist), so every figure here comes from web-search result excerpts that quote the listed source pages, not from a full read of those pages. Re-verify prices, timings and phone numbers on the official pages before publishing. Coordinates, station/airport codes, highway numbers, IUCN categories and the species lists are from general reference knowledge and were not individually confirmed on a page. Periyar specifics: (1) Official park entrance fee and shuttle-bus fare NOT found; third-party sites conflict (₹25/₹300 vs ₹50/₹500). (2) Boat fare differs by operator: Forest Dept ₹255 vs KTDC ₹450; an older Outlook guide says ₹150 and another site ₹225. (3) Programme rates other than boating come from a Kerala Tourism page that looks dated; foreigner rates not stated. (4) 'Open all year, no weekly closure' was not confirmed on an official page. (5) Bird count: Kerala Tourism says about 265, BirdLife cites 315 (1992), a 1993 Indian Forester checklist 249. (6) Core/national park area is given as 305 or 350 sq km by different sources; NTCA gives 881 sq km core + 44 buffer. 'Established 1950' is the wildlife sanctuary; Project Tiger 1978; national park 1982. (7) Distances: Kottayam 100–120 km, Madurai airport 120–140 km, Cochin airport 145–190 km depending on source; Theni (60 km) is from Wikipedia's Kumily article and has few trains. (8) Hotel phones are from directory/aggregator listings."
+}

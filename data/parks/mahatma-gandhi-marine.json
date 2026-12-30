@@ -1,0 +1,506 @@
+{
+  "slug": "mahatma-gandhi-marine",
+  "name": "Mahatma Gandhi Marine National Park (Wandoor)",
+  "type": "marine_national_park",
+  "designations": [
+    "Marine National Park",
+    "Important Bird Area"
+  ],
+  "state": "Andaman and Nicobar Islands",
+  "districts": [
+    "South Andaman"
+  ],
+  "center": {
+    "lat": 11.5333,
+    "lng": 92.6
+  },
+  "area_sq_km": 281.5,
+  "established": 1983,
+  "summary": "A 281.5 sq km marine park of about 15 forested islands (the Labyrinth and Twin groups) and the sea between them off the south-west coast of South Andaman, notified on 24 May 1983 to protect coral reefs and nesting sea turtles. Visitors go by permitted boat from Wandoor jetty to one island at a time, Jolly Buoy or Red Skin, for glass-bottom boat rides and snorkelling over fringing reefs. Mangrove creeks, seagrass beds and evergreen island forest complete the picture.",
+  "forest_types": [
+    "coastal_marine",
+    "mangrove",
+    "tropical_wet_evergreen"
+  ],
+  "forest_notes": "Fringing coral reefs, seagrass meadows and mangrove creeks around islands covered in Andaman tropical evergreen and littoral forest.",
+  "flagship_species": [
+    "Coral reefs",
+    "Green Turtle",
+    "Hawksbill Turtle",
+    "White-bellied Sea Eagle"
+  ],
+  "mammals": [
+    {
+      "name": "Reef fishes (parrotfish, butterflyfish, angelfish, surgeonfish)",
+      "scientific": "Scaridae, Chaetodontidae and others",
+      "iucn": "NE",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Clownfish (anemonefish)",
+      "scientific": "Amphiprion spp.",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Hard corals (staghorn, brain, table corals)",
+      "scientific": "Acropora, Porites and others",
+      "iucn": "NE",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sea cucumbers",
+      "scientific": "Holothuria spp.",
+      "iucn": "NE",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Giant clam",
+      "scientific": "Tridacna spp.",
+      "iucn": "NE",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Starfish and feather stars",
+      "scientific": "Asteroidea, Crinoidea",
+      "iucn": "NE",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Green Turtle",
+      "scientific": "Chelonia mydas",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Hawksbill Turtle",
+      "scientific": "Eretmochelys imbricata",
+      "iucn": "CR",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Blacktip Reef Shark",
+      "scientific": "Carcharhinus melanopterus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indo-Pacific Bottlenose Dolphin",
+      "scientific": "Tursiops aduncus",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Saltwater Crocodile",
+      "scientific": "Crocodylus porosus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Olive Ridley Turtle",
+      "scientific": "Lepidochelys olivacea",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Leatherback Turtle",
+      "scientific": "Dermochelys coriacea",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Dugong",
+      "scientific": "Dugong dugon",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Water Monitor",
+    "Banded Sea Krait",
+    "Andaman Wild Pig (on islands)",
+    "Fruit bats",
+    "Mangrove crabs and mudskippers"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "White-bellied Sea Eagle",
+        "scientific": "Icthyophaga leucogaster"
+      },
+      {
+        "name": "Andaman Serpent Eagle",
+        "scientific": "Spilornis elgini"
+      },
+      {
+        "name": "Andaman Woodpecker",
+        "scientific": "Dryocopus hodgei"
+      },
+      {
+        "name": "Andaman Teal",
+        "scientific": "Anas albogularis"
+      },
+      {
+        "name": "Andaman Drongo",
+        "scientific": "Dicrurus andamanensis"
+      },
+      {
+        "name": "Andaman Treepie",
+        "scientific": "Dendrocitta bayleii"
+      },
+      {
+        "name": "Andaman Coucal",
+        "scientific": "Centropus andamanensis"
+      },
+      {
+        "name": "Andaman Bulbul",
+        "scientific": "Brachypodius fuscoflavescens"
+      },
+      {
+        "name": "Collared Kingfisher",
+        "scientific": "Todiramphus chloris"
+      },
+      {
+        "name": "Pacific Reef Heron",
+        "scientific": "Egretta sacra"
+      },
+      {
+        "name": "Long-tailed Parakeet",
+        "scientific": "Psittacula longicauda"
+      },
+      {
+        "name": "Andaman Green Pigeon",
+        "scientific": "Treron chloropterus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Whimbrel",
+        "scientific": "Numenius phaeopus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Eurasian Curlew",
+        "scientific": "Numenius arquata",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Pacific Golden Plover",
+        "scientific": "Pluvialis fulva",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberian tundra",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Grey Plover",
+        "scientific": "Pluvialis squatarola",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Arctic Siberia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Greater Sand Plover",
+        "scientific": "Anarhynchus leschenaultii",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia and Mongolia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Tibetan Sand Plover (Lesser Sand Plover)",
+        "scientific": "Anarhynchus atrifrons",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Tibetan plateau and Himalayas",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Common Sandpiper",
+        "scientific": "Actitis hypoleucos",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Northern Asia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Terek Sandpiper",
+        "scientific": "Xenus cinereus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Ruddy Turnstone",
+        "scientific": "Arenaria interpres",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Arctic Siberia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Common Redshank",
+        "scientific": "Tringa totanus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central and northern Asia",
+        "flyway": "East Asian–Australasian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/mahatma-gandhi-marine-national-park-(wandoor-national-park)-iba-india",
+      "https://www.keybiodiversityareas.org/site/factsheet/18010"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "Only one island is open at a time: generally Jolly Buoy from December to May and Red Skin from May to November. Boats are cancelled in rough weather.",
+    "best_months": [
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weekly_closure": "Monday",
+    "sources": [
+      "https://www.andamantourism.gov.in/capital.php",
+      "https://southandaman.nic.in/tourist-place/wandoor/",
+      "https://www.trawell.in/andaman-nicobar/andaman-islands/mahatma-gandhi-marine-national-park"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Wandoor Jetty (boats to Jolly Buoy and Red Skin)",
+      "lat": 11.5947,
+      "lng": 92.6105,
+      "zones": [
+        "Jolly Buoy Island",
+        "Red Skin Island"
+      ],
+      "nearest_railway": null,
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Veer Savarkar International, Port Blair",
+        "iata": "IXZ",
+        "distance_km": 25
+      },
+      "highway": "Port Blair–Wandoor road (branches off the Andaman Trunk Road, NH 4)",
+      "nearest_town": "Sri Vijaya Puram (Port Blair), about 29 km east. There is no railway in the Andamans: arrive by air at Port Blair, or by passenger ship to Haddo Wharf, Port Blair, from Chennai, Kolkata or Visakhapatnam."
+    }
+  ],
+  "safari": {
+    "types": [
+      "boat"
+    ],
+    "slots": [
+      {
+        "name": "Day trip by boat from Wandoor",
+        "time": "Boats leave about 08:30–10:30 and return by mid-afternoon",
+        "months": "Jolly Buoy about Dec–May; Red Skin about May–Nov",
+        "note": "No jeep safari. The trip lasts about 4.5 hours in all, with a boat ride of around 45–60 minutes each way, a glass-bottom boat ride and snorkelling at the island. Not run on Mondays. Departure times are from third-party guides."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Boat trip Wandoor to Jolly Buoy or Red Skin, per adult (boat fare ₹850 + entry ₹75 for Indians)",
+        "indian_inr": 925,
+        "foreigner_inr": 1000,
+        "note": "From the Andaman tourism tariff chart: boat fare ₹850 plus ₹75 entry; foreigners listed at ₹1,000 adult and ₹500 child. It is not clear whether the foreigner figure includes the boat fare. Chart is undated.",
+        "as_of": "Andaman & Nicobar Tourism tariff chart, undated"
+      },
+      {
+        "item": "Forest Department park entry fee, per person per day",
+        "indian_inr": 50,
+        "foreigner_inr": null,
+        "note": "Indian child (5–12 years) ₹25. From Forest Department guidelines hosted on the tourism site; conflicts with the ₹75 in the tariff chart. Foreigner entry fee is given as ₹500 or ₹1,000 by different travel sites.",
+        "as_of": "A&N Forest Department guidelines PDF, undated"
+      }
+    ],
+    "extra_costs": "Glass-bottom boat ride and snorkelling at the island are usually charged separately by the operators (rates not found). Scuba diving inside the park: ₹500 per Indian and ₹1,000 per foreigner per day per the same guidelines. Road transfer from Port Blair to Wandoor is extra.",
+    "advance_booking_window": "Permits are usually collected one to three days before the trip (sources differ); seats sell out in peak season.",
+    "booking": {
+      "official_url": null,
+      "authority": "Department of Environment and Forests, Andaman and Nicobar Administration (permit) with the Directorate of Tourism single-window counter (permit and boat ticket)",
+      "note": "No official online booking was found. The Forest Department permit and the boat ticket are issued together at the single-window reception counter of the Directorate of Tourism in Port Blair before you go to Wandoor (some guides also mention a counter at Wandoor). Carry photo ID. Plastic is not allowed on the islands. Closed on Mondays. Tourism department information: https://www.andamantourism.gov.in/."
+    },
+    "sources": [
+      "https://www.andamantourism.gov.in/capital.php",
+      "https://www.andaman.gov.in/tourism/capital",
+      "https://www.andamantourism.gov.in/admin-pannel/whatsnew/1-58-TARIFF%20CHART%20FOR%20WATER%20SPORTS%20ACTIVITIES.pdf",
+      "https://www.andamantourism.gov.in/Brochures/Annexure%20-%20III%20Scuba%20Diving%20Guidelines.pdf",
+      "https://southandaman.nic.in/tourist-place/wandoor/",
+      "https://go2andaman.com/visit/jolly-buoy-island/"
+    ],
+    "last_verified": "2026-12-30"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Silver Sand Sea Princess Beach Resort",
+        "address": "Near Wandoor Beach, Port Blair, South Andaman 744103",
+        "phone": "+91 3192 214387",
+        "website": "https://www.silversandhotels.com/",
+        "note": "The closest resort to the jetty; phone from a venue-directory listing, verify."
+      },
+      {
+        "name": "Sinclairs Bayview",
+        "address": "South Point, Port Blair, South Andaman 744106",
+        "phone": "+91 3192 227824",
+        "website": null,
+        "note": "Sea-facing hotel in Port Blair, about an hour from Wandoor; second line 227937."
+      },
+      {
+        "name": "Peerless Sarovar Portico",
+        "address": "Corbyn's Cove, Port Blair, South Andaman 744101",
+        "phone": null,
+        "website": null,
+        "note": "Beach hotel at Corbyn's Cove; phone not found."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Anugama Resort",
+        "address": "Wandoor area, about 20 km from Veer Savarkar airport, South Andaman",
+        "phone": null,
+        "website": null,
+        "note": "Small resort near Wandoor; street address and phone not found."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Port-Blair-India/Convention-Hotel/Sea-Princess-Beach-Resort-p51026234",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Port-Blair-India/Convention-Hotel/Sinclairs-Bay-View-p2539085",
+      "https://www.fodors.com/world/asia/india/port-blair/hotels",
+      "https://www.makemytrip.com/hotels/anugama_resort-details-port_blair.html"
+    ]
+  },
+  "rules": [
+    "Forest Department permit and photo ID compulsory",
+    "No plastic bottles or bags on the islands",
+    "Do not touch, stand on or collect coral and shells",
+    "No overnight stay on the islands",
+    "Closed on Mondays",
+    "Follow boat crew instructions; trips are cancelled in rough weather"
+  ],
+  "confidence_notes": "RESEARCH METHOD CAVEAT: page-reading tools were unavailable in this session (Firecrawl out of credits; direct fetch blocked by the network allowlist), so every figure here comes from web-search result excerpts that quote the listed source pages, not from a full read of those pages. Re-verify prices, timings and phone numbers on the official pages before publishing. Coordinates, station/airport codes, highway numbers, IUCN categories and the species lists are from general reference knowledge and were not individually confirmed on a page. Marine park specifics: (1) Fees conflict even between two government documents (₹50 Forest entry vs ₹75 in the tourism tariff chart); both are undated, and travel sites quote foreigner fees of ₹500 or ₹1,000 and boat fares from ₹850 to ₹1,800+. Treat all prices as indicative. (2) No official online permit portal was found; official_url is null. (3) Island rotation: tourism pages say Jolly Buoy Dec–May and Red Skin May–Nov; other guides say mid-Nov to mid-May. Monday closure and boat departure times come from third-party guides, not an official notice. (4) Wandoor is 19–30 km from Port Blair depending on source (district site: about 29 km); airport distance 25 km is from one travel guide. Ship services to Haddo Wharf are general knowledge, not checked. (5) The 'mammals' list holds marine life as asked; species are those typical of South Andaman fringing reefs and were NOT confirmed species-by-species for this park in the search results. IUCN 'NE' marks groups rather than single assessed species. (6) Bird species count not found (a tourism-site figure of 271 is unsourced); the resident and migrant lists are general South Andaman coastal birds. (7) Island count is 15 (BirdLife, Incredible India) or about 20 (Wikipedia); coral types quoted as 50 or about 120. (8) No verifiable budget hotel, homestay or government rest house with address and phone was found near Wandoor."
+}

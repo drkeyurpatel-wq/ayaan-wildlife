@@ -1,0 +1,522 @@
+{
+  "slug": "jaldapara",
+  "name": "Jaldapara National Park",
+  "type": "national_park",
+  "designations": [],
+  "state": "West Bengal",
+  "districts": [
+    "Alipurduar"
+  ],
+  "center": {
+    "lat": 26.691,
+    "lng": 89.276
+  },
+  "area_sq_km": 216.51,
+  "established": 2014,
+  "summary": "Tall-grass and riverine forest along the Torsa river in the Dooars, below the Bhutan hills, holding India's second-largest population of greater one-horned rhinos after Kaziranga. Rhino, elephant and gaur are the main sightings on elephant-back and jeep safaris from Madarihat. A wildlife sanctuary since 1941, upgraded to national park in May 2014.",
+  "forest_types": [
+    "grassland",
+    "moist_deciduous"
+  ],
+  "forest_notes": "Savannah of tall elephant grass with riverine and moist deciduous forest on the Torsa floodplain.",
+  "flagship_species": [
+    "Greater One-horned Rhinoceros",
+    "Asian Elephant",
+    "Gaur",
+    "Bengal Florican"
+  ],
+  "mammals": [
+    {
+      "name": "Greater One-horned Rhinoceros",
+      "scientific": "Rhinoceros unicornis",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Spotted Deer (Chital)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Hog Deer",
+      "scientific": "Axis porcinus",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Leopard",
+      "scientific": "Panthera pardus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Hispid Hare",
+      "scientific": "Caprolagus hispidus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Hog Badger",
+      "scientific": "Arctonyx collaris",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Rock Python",
+    "Bengal Monitor",
+    "King Cobra",
+    "Common Krait"
+  ],
+  "birds": {
+    "species_count": 240,
+    "resident": [
+      {
+        "name": "Bengal Florican",
+        "scientific": "Houbaropsis bengalensis"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Changeable Hawk-Eagle",
+        "scientific": "Nisaetus cirrhatus"
+      },
+      {
+        "name": "Shikra",
+        "scientific": "Accipiter badius"
+      },
+      {
+        "name": "Finn's Weaver",
+        "scientific": "Ploceus megarhynchus"
+      },
+      {
+        "name": "Black Francolin",
+        "scientific": "Francolinus francolinus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau / Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia / northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia / Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Merganser",
+        "scientific": "Mergus merganser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya / northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black Stork",
+        "scientific": "Ciconia nigra",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia / Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Pied Harrier",
+        "scientific": "Circus melanoleucos",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Eastern Siberia / north-east China",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Citrine Wagtail",
+        "scientific": "Motacilla citreola",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia / Tibetan Plateau",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Bluethroat",
+        "scientific": "Luscinia svecica",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia / Siberia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jaldapara_National_Park",
+      "https://www.wildenthusiast.com/national-parks-in-india/jaldapara-national-park/",
+      "https://northbengaltourism.com/jaldapara-wildlife-sanctuary/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "16 June – 15 September (monsoon); reopened 16 September 2026",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weekly_closure": "Thursday (no jeep or elephant safaris) — widely reported, but no official 2026 notice was found",
+    "sources": [
+      "https://offbeatpeak.com/destination/dooars-safari-booking-guide/",
+      "https://offbeatpeak.com/destination/dooars-in-monsoon-what-stays-open/",
+      "https://www.darjeeling-tourism.com/darj_00020d.htm"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Madarihat (main gate and Eco-Tourism Range safari counter)",
+      "lat": 26.699,
+      "lng": 89.283,
+      "zones": [
+        "Madarihat / Jaldapara car safari",
+        "Hollong elephant-ride point"
+      ],
+      "nearest_railway": {
+        "name": "Madarihat",
+        "code": "MDT",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": 125
+      },
+      "nearest_airport": {
+        "name": "Bagdogra (Siliguri)",
+        "iata": "IXB",
+        "distance_km": null
+      },
+      "highway": "NH 317 (Birpara–Madarihat–Hasimara; older pages call it NH 31/31C)",
+      "nearest_town": "Madarihat (gate is on the highway)"
+    },
+    {
+      "name": "Kodalbasti / Chilapata",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Chilapata car safari",
+        "NEC watchtower (Kodalbasti)",
+        "Mendabari"
+      ],
+      "nearest_railway": {
+        "name": "Hasimara",
+        "code": "HSA",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "New Alipurduar",
+        "code": "NOQ",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bagdogra (Siliguri)",
+        "iata": "IXB",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Hasimara (distance not found)"
+    },
+    {
+      "name": "Salkumar",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Salkumar car safari"
+      ],
+      "nearest_railway": {
+        "name": "Falakata",
+        "code": "FLK",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bagdogra (Siliguri)",
+        "iata": "IXB",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Falakata (distance not found)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "elephant"
+    ],
+    "slots": [
+      {
+        "name": "Elephant ride – three morning shifts",
+        "time": "05:30–06:30, 06:30–07:30, 07:30–08:30",
+        "months": "16 Sep–15 Jun",
+        "note": "Starts from Hollong, about 20 minutes' drive inside from the Madarihat gate. Timings are from a page last updated in 2022; the forest department sets separate summer and winter timings."
+      },
+      {
+        "name": "Car (jeep) safari – morning",
+        "time": "05:30–07:00 and 07:00–08:30 (first trip about 06:00–07:30 in Nov–Mar)",
+        "months": "16 Sep–15 Jun",
+        "note": "Report at the Eco-Tourism Range office, Madarihat, 30 minutes before. 2022-era timings."
+      },
+      {
+        "name": "Car (jeep) safari – afternoon",
+        "time": "15:30–17:00",
+        "months": "16 Sep–15 Jun",
+        "note": "A later review says the last jeep leaves the Madarihat gate at 16:00."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry fee, per person",
+        "indian_inr": 200,
+        "foreigner_inr": null,
+        "note": "Plus ₹480 per vehicle. Reported as restored from 18 September 2026 after being withdrawn in 2025; a separate foreigner rate was not stated.",
+        "as_of": "From 18 September 2026 (travel guide citing press reports)"
+      },
+      {
+        "item": "Elephant ride, per person",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "No current official rate found. Seen: ₹1,020 (March 2022), ₹500 / ₹750 and ₹800 / ₹1,000 (Indian / foreigner, undated).",
+        "as_of": null
+      },
+      {
+        "item": "Car (jeep) safari, vehicle hire per trip",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "No current official rate found. Seen: ₹1,200–1,500 per vehicle (2022); agents resell at ₹2,500–4,000.",
+        "as_of": null
+      }
+    ],
+    "extra_costs": "Guide fee and vehicle entry are paid at the gate, in cash at the counters. Car pick-up/drop to Hollong for the elephant ride was ₹500 in 2022.",
+    "advance_booking_window": "The WBSFDA portal says up to 90 days ahead; a 2026 guide says one month. Elephant rides usually need 2–3 days' notice on the spot.",
+    "booking": {
+      "official_url": "https://wbsfda.wb.gov.in/",
+      "authority": "West Bengal State Forest Development Agency (WBSFDA), West Bengal Forest Department",
+      "note": "Use only the wb.gov.in address; the older wbsfda.org address is reported by one guide to be unreliable. In autumn 2026 reports disagreed on whether car safaris and entry could be booked online (one says only elephant rides were online, with car-safari tickets sold for cash at the Madarihat counter; another says online car-safari booking resumed on 14 October 2026 across the Salkumar, Madarihat, Lankapara, Chilapata and Kodalbasti routes). Carry the original photo ID used for booking. WBSFDA lists Jaldapara contact numbers +91 7872099006 / +91 8637004536. No entry permit beyond the park ticket is needed."
+    },
+    "sources": [
+      "https://wbsfda.wb.gov.in/",
+      "https://wbsfda.org/Safari",
+      "https://www.wbsfda.org/Home/whatsnew",
+      "https://offbeatpeak.com/destination/dooars-safari-booking-guide/",
+      "https://offbeatpeak.com/destination/jaldapara-national-park-guide/",
+      "https://www.darjeeling-tourism.com/darj_00020d.htm",
+      "https://darjeelinghimalayas.com/hills/dooars/jaldapara/jaldapara-elephant-safari/",
+      "https://arshiahomestay.in/jaldapara-safari-booking-guide/"
+    ],
+    "last_verified": "2026-12-30"
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Jaldapara Jungle Camp",
+        "address": "Madarihat",
+        "phone": "+91 97330 00440",
+        "website": null,
+        "note": "Private camp at Madarihat; rating not checked."
+      },
+      {
+        "name": "Arshia's Whispering Oaks (B&B) Homestay",
+        "address": null,
+        "phone": null,
+        "website": "https://arshiahomestay.in/",
+        "note": "Homestay near Jaldapara that publishes safari guides; address and phone not seen."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Jaldapara Tourist Lodge (WBTDCL)",
+        "address": "Madarihat, Dist. Alipurduar, PIN 735220, West Bengal",
+        "phone": "+91 9733008795",
+        "website": "https://wbtdcl.wbtourismgov.in/",
+        "note": "State tourism lodge beside the main gate; helps arrange safaris. About ₹3,000–4,200 a room. Do not confuse with the private 'Jaldapara Forest Tourist Lodge'."
+      },
+      {
+        "name": "Malangi Lodge (WBFDC)",
+        "address": "Barodabri, near Hasimara, beside Kodalbasti forest",
+        "phone": "+91 7604044479",
+        "website": "https://wbfdc.net/",
+        "note": "Forest Development Corporation lodge; the number is WBFDC's central booking line (Kolkata, 10:30–17:00 working days)."
+      },
+      {
+        "name": "Mendabari Jungle Lodge (WBFDC)",
+        "address": "Dakshin Barajhar Forest, West Bengal 735214",
+        "phone": "+91 7604044479",
+        "website": "https://wbfdc.net/",
+        "note": "Forest lodge on the Chilapata side; same WBFDC booking line."
+      }
+    ],
+    "sources": [
+      "https://wbtdcl.wbtourismgov.in/",
+      "https://wbfdc.net/destinationDetails?did=2",
+      "https://www.darjeeling-tourism.com/darj_000209.htm",
+      "https://en.wikivoyage.org/wiki/Jaldapara",
+      "https://arshiahomestay.in/jaldapara-safari-booking-guide/"
+    ]
+  },
+  "rules": [
+    "Carry original photo ID for every visitor",
+    "No safaris on Thursdays (as commonly reported)",
+    "At most four people per car-safari vehicle 'until further order' on the WBSFDA page; one child under 5 rides free with parents",
+    "Pay only on the official portal or at the forest counter"
+  ],
+  "confidence_notes": "METHOD LIMIT: in this session pages could not be opened directly (page-reading tools were unavailable); every fact was taken from web-search result excerpts of the listed source pages, not from a full read. Treat all timings, prices and phone numbers as needing one more check against the source before publishing. Gate coordinates, railway station names/codes, IATA codes, highway numbers, IUCN statuses and scientific names come from general reference knowledge and are approximate/unverified unless a source is named; distances are given only where a source excerpt stated them (otherwise null). Bird lists are representative species known for the area; the migrant origin/flyway attributions are general ornithological knowledge, not taken line-by-line from a checklist. 'established' is the national-park year (May 2014); the sanctuary dates from 1941. No premium stay could be verified. Hollong Tourist Lodge, the famous forest bungalow inside the park, burned down on 18 June 2024 and no source confirmed a rebuild, so it is not listed. Booking portal: two 2026 guides and the portal's own text give wbsfda.wb.gov.in; search still shows safari pages on wbsfda.org, which one guide warns against. Online-booking status for car safaris in the 2026-27 season is disputed. No official 2026 rate card was found — elephant-ride and jeep prices are null, and the ₹200 + ₹480 entry fee comes from a travel guide citing press reports, with no foreigner rate. Timings are from a 2022-era page; WBSFDA's only timing notice seen dates from 2023. Thursday closure is reported by travel sites only (others say open daily). Rhino numbers conflict (about 160 on old pages, 250–280 on newer ones). Bird total: about 240 on most pages, 350 on one. Distance to New Jalpaiguri is given as 125–148 km (125 entered); Bagdogra airport and other distances were not found. Coordinates for Kodalbasti/Chilapata and Salkumar gates were not found; Madarihat's are approximate. Jaldapara Tourist Lodge landline differs across listings (03463-231200 vs 03263-262230), so only the mobile on its official property page is given. The migrant bird list is not verified against a Jaldapara checklist; some pages list six tigers, which is doubtful and not included."
+}

@@ -1,0 +1,506 @@
+{
+  "slug": "silent-valley",
+  "name": "Silent Valley National Park",
+  "type": "national_park",
+  "designations": [
+    "National Park",
+    "Core of Nilgiri Biosphere Reserve",
+    "Important Bird Area"
+  ],
+  "state": "Kerala",
+  "districts": [
+    "Palakkad"
+  ],
+  "center": {
+    "lat": 11.1333,
+    "lng": 76.4667
+  },
+  "area_sq_km": 89.52,
+  "established": 1984,
+  "summary": "One of the last undisturbed tracts of tropical rainforest in the Western Ghats, saved from a hydro-electric dam by a famous public campaign and declared a national park in 1984. It holds the largest population of the endangered lion-tailed macaque along the Kunthipuzha river. Entry is only on a Forest Department guided safari (jeep or bus) from Mukkali, 23 km through the buffer forest to Sairandhri, followed by a short walk to the watch tower and the river.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen",
+    "shola_grassland",
+    "grassland"
+  ],
+  "forest_notes": "West-coast tropical wet evergreen rainforest in the valley, with sub-tropical hill forest, sholas and grasslands on the higher ridges.",
+  "flagship_species": [
+    "Lion-tailed Macaque",
+    "Nilgiri Langur",
+    "Great Hornbill",
+    "Malabar Giant Squirrel"
+  ],
+  "mammals": [
+    {
+      "name": "Lion-tailed Macaque",
+      "scientific": "Macaca silenus",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgiri Langur",
+      "scientific": "Semnopithecus johnii",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Muntjac (Barking Deer)",
+      "scientific": "Muntiacus muntjak",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Dhole (Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Nilgiri Marten",
+      "scientific": "Martes gwatkinsii",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Nilgiri Tahr",
+      "scientific": "Nilgiritragus hylocrius",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "King Cobra",
+    "Malabar Pit Viper",
+    "Travancore Tortoise",
+    "Malabar Gliding Frog",
+    "Purple Frog",
+    "Many endemic butterflies (e.g. Malabar Banded Peacock)"
+  ],
+  "birds": {
+    "species_count": 192,
+    "resident": [
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Sri Lanka Frogmouth",
+        "scientific": "Batrachostomus moniliger"
+      },
+      {
+        "name": "Nilgiri Wood Pigeon",
+        "scientific": "Columba elphinstonii"
+      },
+      {
+        "name": "Malabar Parakeet",
+        "scientific": "Psittacula columboides"
+      },
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "White-bellied Treepie",
+        "scientific": "Dendrocitta leucogastra"
+      },
+      {
+        "name": "Crimson-backed Sunbird",
+        "scientific": "Leptocoma minima"
+      },
+      {
+        "name": "Yellow-browed Bulbul",
+        "scientific": "Acritillas indica"
+      },
+      {
+        "name": "Nilgiri Flycatcher",
+        "scientific": "Eumyias albicaudatus"
+      },
+      {
+        "name": "Malabar Whistling Thrush",
+        "scientific": "Myophonus horsfieldii"
+      },
+      {
+        "name": "Malabar Woodshrike",
+        "scientific": "Tephrodornis sylvicola"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayan foothills and central India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Blue Robin",
+        "scientific": "Larvivora brunnea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Rusty-tailed Flycatcher",
+        "scientific": "Ficedula ruficauda",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Western Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Brown-breasted Flycatcher",
+        "scientific": "Muscicapa muttui",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "North-east India and southern China",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Large-billed Leaf Warbler",
+        "scientific": "Phylloscopus magnirostris",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Western Crowned Warbler",
+        "scientific": "Phylloscopus occipitalis",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Western Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ashy Drongo",
+        "scientific": "Dicrurus leucophaeus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/silent-valley-national-park-iba-india",
+      "https://www.onmanorama.com/news/kerala/2026/03/09/silent-valley-bird-survey-endemic-species.html",
+      "https://currentaffairs.adda247.com/silent-valley-welcomes-175-species-and-17-new-species-of-birds/"
+    ]
+  },
+  "season": {
+    "open_months": null,
+    "closed_period": null,
+    "best_months": [
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://ecotourism.forest.kerala.gov.in/packageslist/3",
+      "http://www.silentvalley.gov.in/Home/sairandhri"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Mukkali (Forest Information Centre and safari start)",
+      "lat": 11.0597,
+      "lng": 76.5381,
+      "zones": [
+        "Mukkali–Sairandhri safari route (23 km)",
+        "Sairandhri watch tower and Kunthipuzha"
+      ],
+      "nearest_railway": {
+        "name": "Palakkad Junction",
+        "code": "PGT",
+        "distance_km": 52
+      },
+      "major_railway": {
+        "name": "Palakkad Junction",
+        "code": "PGT",
+        "distance_km": 52
+      },
+      "nearest_airport": {
+        "name": "Coimbatore International",
+        "iata": "CJB",
+        "distance_km": 77
+      },
+      "highway": "Mannarkkad–Anakkatti road; Mannarkkad is on NH 966 (Palakkad–Kozhikode)",
+      "nearest_town": "Mannarkkad (about 20 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "bus",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Sairandhri safari",
+        "time": "08:00–13:00 (entry window)",
+        "months": "When the park is open",
+        "note": "Vehicles enter from Mukkali only in the morning; the round trip takes about 5 hours and a Forest Department guide is compulsory. Private vehicles are not allowed beyond Mukkali."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Sairandhri jeep safari, 5-seat jeep (per vehicle)",
+        "indian_inr": 3175,
+        "foreigner_inr": 3275,
+        "note": "The portal page is titled '(5 students)' and another listing says 'from ₹3,175', so treat this as the starting rate and confirm what it covers.",
+        "as_of": "keralaforestecotourism.com as indexed Dec 2026"
+      },
+      {
+        "item": "Sairandhri safari, 15-seat bus (per vehicle)",
+        "indian_inr": 9750,
+        "foreigner_inr": 11025,
+        "note": "Whole-vehicle rate with guide.",
+        "as_of": "keralaforestecotourism.com as indexed Dec 2026"
+      },
+      {
+        "item": "Keeripara trekking package (4 hours)",
+        "indian_inr": 2000,
+        "foreigner_inr": null,
+        "note": "Foreigner rate not stated.",
+        "as_of": "keralaforestecotourism.com as indexed Dec 2026"
+      }
+    ],
+    "extra_costs": "Older Kerala Tourism brochures show a different structure (₹400 safari charge per person plus vehicle hire: jeep ₹2,000, 15-seat bus ₹6,000, 25-seat bus ₹10,000); these look outdated. Keerippara camping lists an additional ₹1,500 per person.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://keralaforestecotourism.com/silentvalley",
+      "authority": "Silent Valley Division, Kerala Forest and Wildlife Department",
+      "note": "No self-drive: all visits are by Forest Department jeep/bus with a guide from Mukkali, and seats are limited, so book ahead online or by phone (+91 8589895652, 9645586629; office hours Mon–Sat 10:00–17:00; mail@silentvalley.gov.in). Park office: Mukkali P.O., Mannarkkad, Palakkad 678582. Park information site: http://www.silentvalley.gov.in/."
+    },
+    "sources": [
+      "https://keralaforestecotourism.com/silentvalley",
+      "https://keralaforestecotourism.com/app/booking/607/Sairandhri-jeep-safari-(5-students).html",
+      "https://keralaforestecotourism.com/app/booking/608/Sairandhri-safari--(15-seat-bus).html",
+      "http://www.silentvalley.gov.in/Home/contactus1",
+      "https://ecotourism.forest.kerala.gov.in/packageslist/3",
+      "https://www.keralatourism.org/ecotourism/trekking-programs/trek-silent-valley/1"
+    ],
+    "last_verified": "2026-12-30"
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Tree Top Lodge",
+        "address": "Mukkali, Palakkad district, Kerala",
+        "phone": null,
+        "website": null,
+        "note": "Named in 2015-era guides only; a phone number exists in those listings but is too old to trust."
+      },
+      {
+        "name": "Vision Nature Resorts",
+        "address": "Varagampadi village, Sholayoor, Attappadi Hills, Palakkad, Kerala",
+        "phone": null,
+        "website": null,
+        "note": "From a 2015 listing; current status and phone not verified."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Forest Department rest house and dormitory, Mukkali",
+        "address": "Mukkali P.O., Mannarkkad, Palakkad 678582, Kerala",
+        "phone": "+91 8589895652",
+        "website": "http://www.silentvalley.gov.in/",
+        "note": "Rooms and dormitory at the park's base; book through the park office. Tariff not found."
+      },
+      {
+        "name": "River Hut package (Bhavani river), Mukkali",
+        "address": "Mukkali, Palakkad 678582, Kerala",
+        "phone": "+91 8589895652",
+        "website": "http://silentvalley.gov.in/eco-tourism-river-hut.html",
+        "note": "Forest Department overnight stay on the bank of the Bhavani; tariff not found."
+      },
+      {
+        "name": "Keerippara camping / Bommiyampadi stay",
+        "address": "Silent Valley buffer zone, reached from Mukkali, Palakkad, Kerala",
+        "phone": "+91 8589895652",
+        "website": "https://keralaforestecotourism.com/silentvalley",
+        "note": "Guided trek-and-stay packages with meals; Keerippara runs 15:00–09:00 and not on Mondays. Current tariffs not confirmed."
+      }
+    ],
+    "sources": [
+      "http://www.silentvalley.gov.in/Home/contactus1",
+      "http://silentvalley.gov.in/eco-tourism-river-hut.html",
+      "https://keralaforestecotourism.com/app/booking/262/Keerippara-camping.html",
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/99"
+    ]
+  },
+  "rules": [
+    "Entry only with a Forest Department guide and vehicle",
+    "No private vehicles beyond Mukkali",
+    "No plastic, alcohol or smoking",
+    "Keep silence; no music",
+    "Do not leave the marked trail at Sairandhri",
+    "Leech socks advisable in wet months"
+  ],
+  "confidence_notes": "RESEARCH METHOD CAVEAT: page-reading tools were unavailable in this session (Firecrawl out of credits; direct fetch blocked by the network allowlist), so every figure here comes from web-search result excerpts that quote the listed source pages, not from a full read of those pages. Re-verify prices, timings and phone numbers on the official pages before publishing. Coordinates, station/airport codes, highway numbers, IUCN categories and the species lists are from general reference knowledge and were not individually confirmed on a page. Silent Valley specifics: (1) Open months, monsoon/fire-season closures and weekly closure were NOT found on an official page (one blog says closed Tuesdays; the Keerippara camp does not run on Mondays) — left null. (2) Safari window: official listings say 08:00–13:00; one ecotourism page 08:00–14:00; an older Kerala Tourism page 07:30–13:00. (3) Prices: the booking portal shows ₹3,175/₹3,275 on a jeep page labelled '5 students' and ₹9,750/₹11,025 for the 15-seat bus; another portal page shows a flat ₹2,500; old brochures show ₹400 per person plus vehicle hire. What each rate covers (per vehicle vs per person, entry fee, guide) should be confirmed by phone. (4) Area: 89.52 sq km is the core; buffer 148 sq km (total about 237.5). (5) Bird count 192 is the March 2026 survey total (175 in the Dec 2022 survey; an IISc poster lists only 97), not a full checklist. (6) Distances vary widely: Palakkad Junction 38–69 km (district site 52–55), Coimbatore airport 67–120 km (district site 77), Mannarkkad 12–20 km. (7) No premium stays exist near the park; private lodge contacts found were from 2015 and left null."
+}

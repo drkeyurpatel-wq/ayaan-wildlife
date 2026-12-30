@@ -1,0 +1,213 @@
+{
+  "slug": "tadoba",
+  "name": "Tadoba-Andhari Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": ["Tiger Reserve", "National Park (Tadoba)", "Wildlife Sanctuary (Andhari)", "Important Bird Area"],
+  "state": "Maharashtra",
+  "districts": ["Chandrapur"],
+  "center": { "lat": 20.26, "lng": 79.38 },
+  "area_sq_km": 1727,
+  "established": 1955,
+  "summary": "Maharashtra's oldest national park and its best-known tiger reserve, made up of Tadoba National Park and Andhari Wildlife Sanctuary. Dry teak and bamboo forest around Tadoba, Kolsa and Telia lakes gives some of the most reliable tiger sightings in India, and the buffer gates stay open through the monsoon when the core is shut.",
+
+  "forest_types": ["dry_deciduous", "grassland", "wetland"],
+  "forest_notes": "Southern tropical dry deciduous forest dominated by teak and bamboo, with meadows and perennial lakes (Tadoba, Kolsa, Telia, Irai reservoir).",
+
+  "flagship_species": ["Bengal Tiger", "Leopard", "Sloth Bear", "Dhole", "Gaur"],
+  "mammals": [
+    { "name": "Bengal Tiger", "scientific": "Panthera tigris tigris", "iucn": "EN", "sighting_chance": "high" },
+    { "name": "Indian Leopard", "scientific": "Panthera pardus fusca", "iucn": "VU", "sighting_chance": "medium" },
+    { "name": "Sloth Bear", "scientific": "Melursus ursinus", "iucn": "VU", "sighting_chance": "medium" },
+    { "name": "Dhole (Indian Wild Dog)", "scientific": "Cuon alpinus", "iucn": "EN", "sighting_chance": "medium" },
+    { "name": "Gaur", "scientific": "Bos gaurus", "iucn": "VU", "sighting_chance": "high" },
+    { "name": "Sambar", "scientific": "Rusa unicolor", "iucn": "VU", "sighting_chance": "high" },
+    { "name": "Chital (Spotted Deer)", "scientific": "Axis axis", "iucn": "LC", "sighting_chance": "high" },
+    { "name": "Nilgai", "scientific": "Boselaphus tragocamelus", "iucn": "LC", "sighting_chance": "medium" },
+    { "name": "Northern Red Muntjac (Barking Deer)", "scientific": "Muntiacus vaginalis", "iucn": "LC", "sighting_chance": "medium" },
+    { "name": "Four-horned Antelope (Chousingha)", "scientific": "Tetracerus quadricornis", "iucn": "VU", "sighting_chance": "low" },
+    { "name": "Wild Boar", "scientific": "Sus scrofa", "iucn": "LC", "sighting_chance": "high" },
+    { "name": "Northern Plains Grey Langur", "scientific": "Semnopithecus entellus", "iucn": "LC", "sighting_chance": "high" },
+    { "name": "Jungle Cat", "scientific": "Felis chaus", "iucn": "LC", "sighting_chance": "low" },
+    { "name": "Honey Badger (Ratel)", "scientific": "Mellivora capensis", "iucn": "LC", "sighting_chance": "rare" },
+    { "name": "Rusty-spotted Cat", "scientific": "Prionailurus rubiginosus", "iucn": "NT", "sighting_chance": "rare" }
+  ],
+  "reptiles_and_others": ["Mugger Crocodile", "Indian Rock Python", "Bengal Monitor Lizard", "Indian Star Tortoise", "Indian Cobra", "Russell's Viper"],
+
+  "birds": {
+    "species_count": 302,
+    "resident": [
+      { "name": "Crested Serpent Eagle", "scientific": "Spilornis cheela" },
+      { "name": "Changeable Hawk-Eagle", "scientific": "Nisaetus cirrhatus" },
+      { "name": "Grey-headed Fish Eagle", "scientific": "Haliaeetus ichthyaetus" },
+      { "name": "White-eyed Buzzard", "scientific": "Butastur teesa" },
+      { "name": "Indian Peafowl", "scientific": "Pavo cristatus" },
+      { "name": "Grey Junglefowl", "scientific": "Gallus sonneratii" },
+      { "name": "Mottled Wood Owl", "scientific": "Strix ocellata" },
+      { "name": "Indian Roller", "scientific": "Coracias benghalensis" },
+      { "name": "Lesser Whistling Duck", "scientific": "Dendrocygna javanica" },
+      { "name": "Oriental Darter", "scientific": "Anhinga melanogaster" },
+      { "name": "Orange-headed Thrush", "scientific": "Geokichla citrina" },
+      { "name": "Black-hooded Oriole", "scientific": "Oriolus xanthornus" }
+    ],
+    "migratory": [
+      { "name": "Red-crested Pochard", "scientific": "Netta rufina", "kind": "winter_visitor", "months_present": [11, 12, 1, 2, 3], "comes_from": "Central Asia", "flyway": "Central Asian Flyway" },
+      { "name": "Northern Pintail", "scientific": "Anas acuta", "kind": "winter_visitor", "months_present": [11, 12, 1, 2, 3], "comes_from": "Siberia / northern Eurasia", "flyway": "Central Asian Flyway" },
+      { "name": "Common Teal", "scientific": "Anas crecca", "kind": "winter_visitor", "months_present": [10, 11, 12, 1, 2, 3], "comes_from": "Northern Eurasia", "flyway": "Central Asian Flyway" },
+      { "name": "Gadwall", "scientific": "Mareca strepera", "kind": "winter_visitor", "months_present": [11, 12, 1, 2, 3], "comes_from": "Central Asia / southern Siberia", "flyway": "Central Asian Flyway" },
+      { "name": "Northern Shoveler", "scientific": "Spatula clypeata", "kind": "winter_visitor", "months_present": [11, 12, 1, 2, 3], "comes_from": "Northern Eurasia", "flyway": "Central Asian Flyway" },
+      { "name": "Garganey", "scientific": "Spatula querquedula", "kind": "winter_visitor", "months_present": [10, 11, 12, 1, 2, 3], "comes_from": "Central Asia / Russia", "flyway": "Central Asian Flyway" },
+      { "name": "Wood Sandpiper", "scientific": "Tringa glareola", "kind": "winter_visitor", "months_present": [9, 10, 11, 12, 1, 2, 3, 4], "comes_from": "Northern Eurasia (taiga)", "flyway": "Central Asian Flyway" },
+      { "name": "Western Marsh Harrier", "scientific": "Circus aeruginosus", "kind": "winter_visitor", "months_present": [10, 11, 12, 1, 2, 3], "comes_from": "Central Asia / eastern Europe", "flyway": "Central Asian Flyway" },
+      { "name": "Sand Martin (Bank Swallow)", "scientific": "Riparia riparia", "kind": "winter_visitor", "months_present": [11, 12, 1, 2], "comes_from": "Northern Eurasia", "flyway": "Central Asian Flyway" },
+      { "name": "Indian Pitta", "scientific": "Pitta brachyura", "kind": "summer_visitor", "months_present": [5, 6, 7, 8, 9], "comes_from": "Southern India and Sri Lanka (breeds here in the monsoon)", "flyway": "Within the Indian subcontinent (Central Asian Flyway region)" }
+    ],
+    "best_birding_months": [11, 12, 1, 2],
+    "sources": [
+      "https://mytadoba.mahaforest.gov.in/frontend/assets/img/pdf/Report/Final-Report-rapid-birds-280825.pdf",
+      "https://mytadoba.mahaforest.gov.in/frontend/assets/img/pdf/Report/Waterbird census report.pdf",
+      "https://datazone.birdlife.org/site/factsheet/tadoba-national-park-and-andhari-tiger-reserve-iba-india"
+    ]
+  },
+
+  "season": {
+    "open_months": [10, 11, 12, 1, 2, 3, 4, 5, 6],
+    "closed_period": "Core gates closed 1 July – 30 September (monsoon); buffer gates stay open",
+    "best_months": [2, 3, 4, 5],
+    "weekly_closure": "Core closed every Tuesday; buffer closed every Wednesday",
+    "sources": [
+      "https://mytadoba.mahaforest.gov.in/touristhub-wildlifesafaris",
+      "https://mytadoba.mahaforest.gov.in/wheretostay"
+    ]
+  },
+
+  "gates": [
+    {
+      "name": "Moharli (core)",
+      "lat": 20.19, "lng": 79.34,
+      "zones": ["Moharli / Tadoba core"],
+      "nearest_railway": { "name": "Chandrapur", "code": "CD", "distance_km": 35 },
+      "major_railway": { "name": "Nagpur Junction", "code": "NGP", "distance_km": null },
+      "nearest_airport": { "name": "Dr. Babasaheb Ambedkar International Airport, Nagpur", "iata": "NAG", "distance_km": 140 },
+      "highway": null,
+      "nearest_town": "Chandrapur (about 35 km)"
+    },
+    {
+      "name": "Kolara (core)",
+      "lat": 20.45, "lng": 79.40,
+      "zones": ["Tadoba core (north)"],
+      "nearest_railway": { "name": "Nagpur Junction", "code": "NGP", "distance_km": 110 },
+      "major_railway": null,
+      "nearest_airport": { "name": "Dr. Babasaheb Ambedkar International Airport, Nagpur", "iata": "NAG", "distance_km": 130 },
+      "highway": null,
+      "nearest_town": "Chimur (about 20 km)"
+    },
+    {
+      "name": "Navegaon (core)",
+      "lat": 20.40, "lng": 79.27,
+      "zones": ["Tadoba core (north-west)"],
+      "nearest_railway": { "name": "Nagpur Junction", "code": "NGP", "distance_km": 130 },
+      "major_railway": null,
+      "nearest_airport": { "name": "Dr. Babasaheb Ambedkar International Airport, Nagpur", "iata": "NAG", "distance_km": 130 },
+      "highway": null,
+      "nearest_town": "Chimur (about 20 km)"
+    },
+    {
+      "name": "Khutwanda (core)",
+      "lat": 20.26, "lng": 79.27,
+      "zones": ["Tadoba core (west)"],
+      "nearest_railway": { "name": "Chandrapur", "code": "CD", "distance_km": 43 },
+      "major_railway": { "name": "Nagpur Junction", "code": "NGP", "distance_km": null },
+      "nearest_airport": { "name": "Dr. Babasaheb Ambedkar International Airport, Nagpur", "iata": "NAG", "distance_km": null },
+      "highway": null,
+      "nearest_town": null
+    },
+    {
+      "name": "Zari (core)",
+      "lat": 20.10, "lng": 79.47,
+      "zones": ["Kolsa"],
+      "nearest_railway": { "name": "Chandrapur", "code": "CD", "distance_km": 50 },
+      "major_railway": { "name": "Nagpur Junction", "code": "NGP", "distance_km": null },
+      "nearest_airport": { "name": "Dr. Babasaheb Ambedkar International Airport, Nagpur", "iata": "NAG", "distance_km": null },
+      "highway": null,
+      "nearest_town": "Chandrapur (about 50 km)"
+    },
+    {
+      "name": "Pangdi (core)",
+      "lat": 20.17, "lng": 79.60,
+      "zones": ["Kolsa"],
+      "nearest_railway": { "name": "Chandrapur", "code": "CD", "distance_km": 95 },
+      "major_railway": { "name": "Nagpur Junction", "code": "NGP", "distance_km": 165 },
+      "nearest_airport": { "name": "Dr. Babasaheb Ambedkar International Airport, Nagpur", "iata": "NAG", "distance_km": null },
+      "highway": null,
+      "nearest_town": null
+    }
+  ],
+
+  "safari": {
+    "types": ["jeep"],
+    "slots": [
+      { "name": "Morning (core)", "time": "06:00–10:00", "months": "1–31 Oct", "note": "Entry time 06:00, exit 10:00. Field Director may change timings; no relaxation on exit time." },
+      { "name": "Morning (core)", "time": "06:30–10:30", "months": "1 Nov – 28/29 Feb", "note": "Entry 06:30 is from the official page; the 10:30 exit is inferred from the 4-hour safari length." },
+      { "name": "Morning (core)", "time": "06:00–10:00", "months": "1 Mar – 30 Apr", "note": "Entry 06:00 is from the official page; exit inferred from the 4-hour safari length." },
+      { "name": "Morning (core)", "time": "05:30–09:30", "months": "1 May – 30 Jun", "note": null },
+      { "name": "Afternoon (core)", "time": "Entry between 14:00 and 15:00 depending on month; about 4 hours", "months": "Oct–Jun", "note": "Exact month-by-month afternoon times were not retrieved; one travel guide gives 14:30–18:30 in Oct and 14:00–18:00 Nov–Feb." },
+      { "name": "Buffer gates", "time": "Morning and evening slots similar to core (evening entry 14:00–15:00, exit 18:00–19:00); some buffer gates also have a noon slot", "months": "All year (buffer closed Wednesdays)", "note": "Half-day buffer safaris were reported replaced by full-day rides in a 2025 news report; check the portal." }
+    ],
+    "prices": [
+      { "item": "Core safari, whole gypsy (up to 6 people), Mon–Fri, booked 1–59 days ahead", "indian_inr": 5800, "foreigner_inr": null, "note": "Entry ₹1,800 + guide ₹700 + gypsy ₹3,300. The official table shows one per-gypsy rate; no separate foreigner rate is listed for regular safaris.", "as_of": "Rates effective 1 Oct 2025 (2025-26 season), as shown on the official booking page" },
+      { "item": "Core safari, whole gypsy, Sat–Sun, booked 1–59 days ahead", "indian_inr": 6800, "foreigner_inr": null, "note": "Entry ₹2,800 + guide ₹700 + gypsy ₹3,300.", "as_of": "Rates effective 1 Oct 2025 (2025-26 season)" },
+      { "item": "Core safari, whole gypsy, Mon–Fri, booked 60–120 days ahead", "indian_inr": 8800, "foreigner_inr": null, "note": "Entry ₹4,800 + guide ₹700 + gypsy ₹3,300.", "as_of": "Rates effective 1 Oct 2025 (2025-26 season)" },
+      { "item": "Core safari, whole gypsy, Sat–Sun, booked 60–120 days ahead", "indian_inr": 12800, "foreigner_inr": null, "note": "Entry ₹8,800 + guide ₹700 + gypsy ₹3,300.", "as_of": "Rates effective 1 Oct 2025 (2025-26 season)" },
+      { "item": "Full-day safari, whole gypsy (as listed on the official booking page)", "indian_inr": 50000, "foreigner_inr": 70000, "note": "Entry fee ₹38,900 (Indian) / ₹58,900 (foreigner) plus guide and gypsy. The official 'Where to Stay' page shows a different, older-looking core full-day figure (₹37,200 / ₹52,200); no refund on full-day safaris.", "as_of": "2025-26 season" }
+    ],
+    "extra_costs": "Guide fee is paid at the gate on the day of safari. Camera charge ₹250 paid on the spot (as listed on the official 'Where to Stay' page, which may be older than the booking page).",
+    "advance_booking_window": "Up to 120 days ahead; tatkal quota for core gates opens 3 days before (per travel guides)",
+    "booking": {
+      "official_url": "https://mytadoba.mahaforest.gov.in/",
+      "authority": "Tadoba-Andhari Tiger Reserve, Maharashtra Forest Department",
+      "note": "The site states it is the only government-authorised gypsy safari booking website; many look-alike sites (mytadoba.org, tadobanationalpark.in and similar) are agents. If rates are revised after booking, the difference is collected at the gate. Booking helpline 95791 60778 (Mon–Fri, 11:00–17:00) is listed on the official site."
+    },
+    "sources": [
+      "https://mytadoba.mahaforest.gov.in/touristhub-wildlifesafaris",
+      "https://mytadoba.mahaforest.gov.in/wheretostay",
+      "https://www.nagpurtoday.in/tadoba-tiger-safari-rates-hiked-from-oct-1-tourists-face-steep-costs/09250840",
+      "https://thelivenagpur.com/2025/09/26/tadoba-tiger-safari-becomes-costlier-%E2%82%B912800-on-weekends-%E2%82%B98800-on-weekdays/",
+      "https://www.lokmattimes.com/nagpur/tadoba-andhari-tiger-reserve-scraps-half-day-buffer-safaris-introduces-costlier-full-day-rides-at-rs-50000-a517"
+    ],
+    "last_verified": "2026-12-30"
+  },
+
+  "stays": {
+    "premium": [
+      { "name": "Taj Tadoba Resort & Spa", "address": "Khasra No. 20/2, 20/3, 20/4, Tekadi Subhan Rith, Chimur, Chandrapur 442903", "phone": "+91 71702 90100", "website": "https://www.tajhotels.com/en-in/hotels/taj-tadoba-nagpur", "note": "Luxury resort on the Kolara/Chimur side. Source spelt the locality 'Chirmur'; Chimur assumed." },
+      { "name": "WelcomHeritage Tadoba Vanya Villas", "address": "Khasra No 41 Gate, Tukum, Chaiti, Kolara, Maharashtra 442903", "phone": "+91 7291018088", "website": "https://www.welcomheritagehotels.in/welcomheritage-tadoba-vanya-villas-resort/chandrapur-resorts/contact-us", "note": "Villa resort near Kolara gate; other listed numbers 080-45771900, +91 9225222137." },
+      { "name": "Svasara Jungle Lodge", "address": "Near Kolara Gate (about 300 yards from the gate), Tadoba-Andhari Tiger Reserve", "phone": "+91 93700 08008", "website": null, "note": "Long-running lodge at Kolara. Phone comes from an older Outlook Traveller article; confirm before use." }
+    ],
+    "budget": [
+      { "name": "Indian Adventures Tadoba Tiger King Resort", "address": "Kolara Gate, Tadoba National Park", "phone": "+91 9769149583", "website": "https://www.tadobatigerkingresort.com/contact.php", "note": "Mid/budget resort at Kolara; rating not verified." },
+      { "name": "Tathastu Tadoba – The Tiger Village Resort", "address": "Near Moharli gate (Bhamdeli/Moharli area)", "phone": "+91 8976828631", "website": null, "note": "Guest rating 8.0/10 from 12 reviews on one listing; phone from a third-party listing." }
+    ],
+    "homestay_or_government": [
+      { "name": "MTDC Resort, Moharli (Maharashtra Tourism)", "address": "MTDC Road, Moharli, Chandrapur District, Maharashtra 442401", "phone": null, "website": null, "note": "State tourism resort at Moharli gate. Several unofficial sites list different phone numbers for it, so none is given here; book through Maharashtra Tourism (MTDC)." },
+      { "name": "Tadoba Homestay Cottage", "address": "Bhamdeli Raiyyatwari, near Moharli Gate (about 6 minutes' walk)", "phone": null, "website": null, "note": "Reviewers call it clean and family friendly; no breakfast on one listing. No phone found." },
+      { "name": "Sandeep's Homestay", "address": "Bhamdeli Raiyyatwari, about 5 minutes' walk from Moharli Gate", "phone": null, "website": null, "note": "Listed on travel sites without rating or contact details." }
+    ],
+    "sources": [
+      "https://www.tajhotels.com/en-in/hotels/taj-tadoba-nagpur",
+      "https://www.welcomheritagehotels.in/welcomheritage-tadoba-vanya-villas-resort/chandrapur-resorts/contact-us",
+      "https://outlooktraveller.com/explore/travel-updates/bamboo-forest-safari-lodge",
+      "https://www.tadobatigerkingresort.com/contact.php",
+      "https://mytadoba.mahaforest.gov.in/wheretostay",
+      "https://traveldhamaka.com/hotel/hotel/tathastu-tadoba-hotel"
+    ]
+  },
+
+  "rules": [
+    "Carry the same photo ID used for booking; it is checked at the gate",
+    "Do not get down from the vehicle inside the reserve",
+    "Mobile phone use on safari is restricted in the reserve; follow the guide's instructions",
+    "Exit time is strictly enforced",
+    "No plastic or littering, no loud noise, no feeding animals"
+  ],
+  "confidence_notes": "Research limits: page-reading tools could not open sites in this session (Firecrawl out of credits; direct fetch blocked), so every volatile fact here comes from web-search extracts of the cited pages, not a full read. Treat prices, timings and phones as needing one confirmation on the official portal. PRICES: the official booking page table (₹5,800/6,800/8,800/12,800) matches the Oct 2025 hike in news reports; the official 'Where to Stay' page still shows an older table about ₹1,000 lower (and a 4–59 day window plus tatkal ₹7,800), and The Live Nagpur quoted ₹8,800/₹12,800 as plain weekday/weekend rates. No 2026-27 tariff was found. No separate foreigner rate for regular safaris was found. Buffer rates conflict (₹5,000–7,300) and are left out. TIMINGS: afternoon exits and some morning exits are inferred, not quoted. GATES: coordinates are approximate (2 decimals, from general knowledge, not from a read page) and must be checked on a map; highway numbers not found; distances vary widely between sources (Chandrapur–Moharli 29–45 km; Nagpur airport–park 130–190 km); Warora station distances not found. Only the six core gates are listed; the ~15 buffer gates (Agarzari, Devada, Junona, Kolara buffer, Madnapur, Alizanza, etc.) are not. AREA: 1,727 sq km is the commonly cited total (core ~625 sq km) and 1955 the national park year (tiger reserve 1995); neither was re-read on a page in this session. BIRDS: 302 species is from the forest department's 2025 rapid survey; Red-crested Pochard, Lesser Whistling Duck, Oriental Darter and Bank Swallow are named in the reserve's reports, the other species and all months/origins are from general knowledge of central Indian birds. Bar-headed Goose and Ruddy Shelduck could not be confirmed and are omitted. STAYS: ratings were not verifiable; Bamboo Forest Safari Lodge (phone 9168666222 per Outlook Traveller) and Tiger Trails Jungle Lodge could not be confirmed with addresses; FDCM accommodation contact not found."
+}

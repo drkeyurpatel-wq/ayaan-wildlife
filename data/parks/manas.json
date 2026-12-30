@@ -1,0 +1,585 @@
+{
+  "slug": "manas",
+  "name": "Manas National Park & Tiger Reserve",
+  "type": "national_park",
+  "designations": [
+    "UNESCO World Heritage Site",
+    "Tiger Reserve",
+    "Elephant Reserve",
+    "Biosphere Reserve",
+    "Important Bird Area"
+  ],
+  "state": "Assam",
+  "districts": [
+    "Baksa",
+    "Chirang"
+  ],
+  "center": {
+    "lat": 26.717,
+    "lng": 90.933
+  },
+  "area_sq_km": 850,
+  "established": 1990,
+  "summary": "Himalayan-foothill park on the Bhutan border where the Manas river spills onto grassland and forest, contiguous with Bhutan's Royal Manas. It is the best place for rarities such as pygmy hog, hispid hare, golden langur and Bengal florican, alongside elephant, wild buffalo, gaur and rhino. A tiger reserve since 1973 and a national park since 1990.",
+  "forest_types": [
+    "grassland",
+    "semi_evergreen",
+    "moist_deciduous"
+  ],
+  "forest_notes": "Terai–bhabar alluvial grasslands with semi-evergreen and moist deciduous forest along the foothills and the Manas–Beki river.",
+  "flagship_species": [
+    "Pygmy Hog",
+    "Golden Langur",
+    "Bengal Florican",
+    "Asian Elephant",
+    "Wild Water Buffalo"
+  ],
+  "mammals": [
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Wild Water Buffalo",
+      "scientific": "Bubalus arnee",
+      "iucn": "EN",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Capped Langur",
+      "scientific": "Trachypithecus pileatus",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Hog Deer",
+      "scientific": "Axis porcinus",
+      "iucn": "EN",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Greater One-horned Rhinoceros",
+      "scientific": "Rhinoceros unicornis",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Malayan Giant Squirrel",
+      "scientific": "Ratufa bicolor",
+      "iucn": "NT",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Golden Langur",
+      "scientific": "Trachypithecus geei",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Leopard",
+      "scientific": "Panthera pardus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Clouded Leopard",
+      "scientific": "Neofelis nebulosa",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Pygmy Hog",
+      "scientific": "Porcula salvania",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Hispid Hare",
+      "scientific": "Caprolagus hispidus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Assam Roofed Turtle",
+    "King Cobra",
+    "Burmese Python",
+    "Bengal Monitor"
+  ],
+  "birds": {
+    "species_count": 450,
+    "resident": [
+      {
+        "name": "Bengal Florican",
+        "scientific": "Houbaropsis bengalensis"
+      },
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Wreathed Hornbill",
+        "scientific": "Rhyticeros undulatus"
+      },
+      {
+        "name": "Rufous-necked Hornbill",
+        "scientific": "Aceros nipalensis"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Swamp Francolin",
+        "scientific": "Ortygornis gularis"
+      },
+      {
+        "name": "Lesser Adjutant",
+        "scientific": "Leptoptilos javanicus"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau / Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ibisbill",
+        "scientific": "Ibidorhyncha struthersii",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "High Himalayan and Central Asian river valleys (altitudinal migrant)",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Merganser",
+        "scientific": "Mergus merganser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya / northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black Stork",
+        "scientific": "Ciconia nigra",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia / Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Hen Harrier",
+        "scientific": "Circus cyaneus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Pied Harrier",
+        "scientific": "Circus melanoleucos",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Eastern Siberia / north-east China (a few breed in Assam)",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Amur Falcon",
+        "scientific": "Falco amurensis",
+        "kind": "passage_migrant",
+        "months_present": [
+          10,
+          11
+        ],
+        "comes_from": "South-east Siberia / northern China, en route to southern Africa",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Siberian Rubythroat",
+        "scientific": "Calliope calliope",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Bluethroat",
+        "scientific": "Luscinia svecica",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia / Siberia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "sources": [
+      "http://www.sahapedia.org/birds-of-manas-national-park",
+      "https://www.wildenthusiast.com/national-parks-in-india/manas-national-park/",
+      "https://en.wikipedia.org/wiki/Bengal_florican",
+      "https://www.birdsofindia.net/locations/manas/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "Monsoon, about June–September. For 2026 the park closed in June (reports give 5 June and 25 June) and reopened on 2 October 2026. The forest department's own page still says 'open all year'.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weekly_closure": "Bansbari Range closed every Tuesday; Bhuyanpara Range reported closed every Thursday",
+    "sources": [
+      "https://www.sentinelassam.com/breakingnews/manas-national-park-to-reopen-for-tourists-on-2nd-october",
+      "https://www.sentinelassam.com/north-east-india-news/assam-news/manas-national-park-sees-tourist-arrivals-rise-in-202627-season",
+      "https://forest.assam.gov.in/how-to/reach-manas-national-park",
+      "https://eaglenestecoretreat.com/safari",
+      "https://www.nativeplanet.com/travel-guide/manas-national-park-reopens-2026-safari-timings-entry-gates-travel-guide-011-24711.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Bansbari (Central Range)",
+      "lat": 26.657,
+      "lng": 90.953,
+      "zones": [
+        "Bansbari Range",
+        "Mathanguri"
+      ],
+      "nearest_railway": {
+        "name": "Barpeta Road",
+        "code": "BPRD",
+        "distance_km": 20
+      },
+      "major_railway": {
+        "name": "Guwahati",
+        "code": "GHY",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Guwahati (Lokpriya Gopinath Bordoloi International)",
+        "iata": "GAU",
+        "distance_km": 137
+      },
+      "highway": "NH 27 to Barpeta Road, then about 22 km north on the Barpeta Road–Bansbari road",
+      "nearest_town": "Barpeta Road (20–22 km)"
+    },
+    {
+      "name": "Bhuyanpara (Eastern Range)",
+      "lat": 26.71,
+      "lng": 91.23,
+      "zones": [
+        "Bhuyanpara Range",
+        "Kokilabari grassland"
+      ],
+      "nearest_railway": {
+        "name": "Pathsala",
+        "code": "PBL",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Guwahati",
+        "code": "GHY",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Guwahati (Lokpriya Gopinath Bordoloi International)",
+        "iata": "GAU",
+        "distance_km": null
+      },
+      "highway": "NH 27 to Pathsala, then north by local road",
+      "nearest_town": "Pathsala (distance not found)"
+    },
+    {
+      "name": "Panbari (Western Range)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Panbari Range",
+        "Kuklung (First Addition)"
+      ],
+      "nearest_railway": {
+        "name": "Bijni",
+        "code": "BJF",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "New Bongaigaon Junction",
+        "code": "NBQ",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Guwahati (Lokpriya Gopinath Bordoloi International)",
+        "iata": "GAU",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": null
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "elephant",
+      "boat"
+    ],
+    "slots": [
+      {
+        "name": "Jeep – early morning",
+        "time": "06:00/06:30–09:00/09:30",
+        "months": "Oct–May",
+        "note": "Three slots of about 3 hours each; start times differ by 30 minutes between sources."
+      },
+      {
+        "name": "Jeep – late morning",
+        "time": "10:00–13:00",
+        "months": "Oct–May",
+        "note": null
+      },
+      {
+        "name": "Jeep – afternoon",
+        "time": "14:00–17:00",
+        "months": "Oct–May",
+        "note": "One lodge site instead says afternoon entry 14:00–15:00."
+      },
+      {
+        "name": "Elephant – morning",
+        "time": "06:00 and 07:00 (about 1 hour each)",
+        "months": "Nov–Apr",
+        "note": "Bansbari only, subject to availability; not on Tuesdays."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Elephant safari, per seat",
+        "indian_inr": 1200,
+        "foreigner_inr": 2000,
+        "note": "Indian adult ₹1,200 reported for Manas (₹600 for eligible students); foreigner figure is from the state-wide Assam revision reported for all national parks and sanctuaries.",
+        "as_of": "State-wide revision effective 1 November 2025; reported for 2026-27"
+      },
+      {
+        "item": "Park entry fee, per person",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "Not found on an official page. Travel sites disagree: ₹20 / ₹250 (older), or ₹50–200 Indians and ₹500–2,000 foreigners (half/full day).",
+        "as_of": null
+      },
+      {
+        "item": "Jeep safari, per vehicle",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "No official rate found. Private operators quote all-in ₹4,250–5,200 (Indians) and ₹8,500–8,900 (foreigners) per jeep at Bansbari, more at Bhuyanpara.",
+        "as_of": null
+      }
+    ],
+    "extra_costs": "Operator sites mention a jeep toll of about ₹400 and an optional forest guard at ₹400–500, paid separately; camera fees not found.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://manasnptr.in/",
+      "authority": "Field Director, Manas Tiger Reserve, Barpeta Road (Assam Forest Department)",
+      "note": "manasnptr.in is the reserve's own site (named in a UNESCO state-of-conservation report as having online ticketing), but the copy seen was old, so the online booking may not be live — permits are issued at the range gates with photo ID and payment at the counter, and jeeps are allotted through the Manas Jeep Safari Association (Assam Tourism lists its manager at +91 93657 34157). Field Director's office: +91 3666-261413 / 260288. Look-alike agent sites: manasnationalparkonline.in, manasnationalparksafari.com, manaswildlifesafaris.online. No special entry permit is needed for Assam."
+    },
+    "sources": [
+      "https://manasnptr.in/",
+      "https://whc.unesco.org/document/197290",
+      "https://forest.assam.gov.in/how-to/reach-manas-national-park",
+      "https://assamtourism.gov.in/Manas-National-Park1.php",
+      "https://www.sentinelassam.com/north-east-india-news/assam-news/manas-national-park-sees-tourist-arrivals-rise-in-202627-season",
+      "https://www.sentinelassam.com/topheadlines/assam-elephant-safari-fees-hiked-across-all-national-parks-and-sanctuaries-in-state",
+      "https://www.nativeplanet.com/travel-guide/manas-national-park-reopens-2026-safari-timings-entry-gates-travel-guide-011-24711.html",
+      "https://www.musa.co.in/manas-jeep-safari",
+      "https://eaglenestecoretreat.com/safari"
+    ],
+    "last_verified": "2026-12-30"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Musa Jungle Retreat",
+        "address": null,
+        "phone": "+91 78964 71992",
+        "website": "https://www.musa.co.in/",
+        "note": "Resort near Bansbari; number from its own site (the forest department page lists +91 8811832288)."
+      },
+      {
+        "name": "The Bansbari Lodge",
+        "address": "Opposite the park entry point, Bansbari",
+        "phone": "+91 9435551297",
+        "website": null,
+        "note": "Long-established lodge at the Bansbari gate."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Birina Lodge",
+        "address": null,
+        "phone": "+91 9613049142",
+        "website": null,
+        "note": "Listed by the Assam Forest Department; alternate number 9435120051."
+      },
+      {
+        "name": "Smiling Tusker Elephant Camp",
+        "address": null,
+        "phone": "+91 9435206296",
+        "website": null,
+        "note": "Listed by the Assam Forest Department."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Mathanguri Forest Lodge (Forest Department)",
+        "address": "Mathanguri, inside the park on the Manas river",
+        "phone": "03666-261413",
+        "website": null,
+        "note": "Booked through the Field Director, Manas Tiger Reserve, Barpeta Road 781315."
+      },
+      {
+        "name": "Florican Cottage",
+        "address": null,
+        "phone": "+91 8812844156",
+        "website": null,
+        "note": "Community-run (MEWS society) cottages on the eastern side; alternate number 7896648940."
+      },
+      {
+        "name": "Orchid Homestay Manas",
+        "address": null,
+        "phone": null,
+        "website": "https://www.manasorchidhomestay.com/",
+        "note": "Homestay near the park; no phone or address seen."
+      }
+    ],
+    "sources": [
+      "https://forest.assam.gov.in/portlets/national-park",
+      "https://www.musa.co.in/",
+      "https://assaminfo.com/general-knowledge-assam/633/how-to-book-mathanguri-forest-lodge-at-manas-national-park.htm",
+      "https://www.manasorchidhomestay.com/"
+    ]
+  },
+  "rules": [
+    "Carry government photo ID; permits are issued at the range gate",
+    "Bansbari is closed on Tuesdays (Bhuyanpara reported closed on Thursdays)",
+    "Safari booking amounts are non-refundable (operator sites)"
+  ],
+  "confidence_notes": "METHOD LIMIT: in this session pages could not be opened directly (page-reading tools were unavailable); every fact was taken from web-search result excerpts of the listed source pages, not from a full read. Treat all timings, prices and phone numbers as needing one more check against the source before publishing. Gate coordinates, railway station names/codes, IATA codes, highway numbers, IUCN statuses and scientific names come from general reference knowledge and are approximate/unverified unless a source is named; distances are given only where a source excerpt stated them (otherwise null). Bird lists are representative species known for the area; the migrant origin/flyway attributions are general ornithological knowledge, not taken line-by-line from a checklist. Area: Wikipedia's infobox says 850 sq km (used), its text 950, and older figures 500 sq km for the original park. Bird total ranges from about 380 to 'over 450'. Nearest railhead: Barpeta Road 20 km (forest department and reserve site); Incredible India instead names Basugaon and Bijni. Guwahati airport: 137 km (reserve site) vs 145 km (forest department). No official entry-fee or jeep tariff was found — all jeep prices seen were from private sellers and disagree, so they are null. Jeep slot times differ by source (06:00 vs 06:30 start; older reports 09:00–12:00 and 14:00–17:00). 2026 monsoon closure start date conflicted (5 vs 25 June). Musa Jungle Retreat phone differs between its own site and the forest department page. Street addresses were not found for most stays; Panbari gate coordinates, highway and Bhuyanpara distances not found. Weekly closure days for Panbari/Kuklung not stated. The reserve contact +91-7099709955 / fd.manastr@gmail.com came from a cached copy several years old."
+}

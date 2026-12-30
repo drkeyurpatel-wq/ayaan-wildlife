@@ -1,0 +1,149 @@
+{
+  "slug": "desert-national-park",
+  "name": "Desert National Park",
+  "type": "national_park",
+  "designations": ["Important Bird Area (BirdLife)", "UNESCO World Heritage tentative list"],
+  "state": "Rajasthan",
+  "districts": ["Jaisalmer", "Barmer"],
+  "center": { "lat": 26.5, "lng": 70.6 },
+  "area_sq_km": 3162,
+  "established": 1980,
+  "summary": "A huge stretch of the Thar Desert near Jaisalmer, with sand dunes, gravel plains and dry grassland. It is the most important remaining home of the critically endangered great Indian bustard, best looked for around the Sudasari enclosures, and a top winter site for desert birds, eagles and vultures. Chinkara and desert foxes are seen on most drives.",
+
+  "forest_types": ["desert", "grassland", "thorn_scrub"],
+  "forest_notes": "Sand dunes, gravel plains and sewan grassland with scattered khejri and thorn scrub.",
+
+  "flagship_species": ["Great Indian Bustard", "Chinkara", "Desert Fox"],
+  "mammals": [
+    { "name": "Chinkara", "scientific": "Gazella bennettii", "iucn": "LC", "sighting_chance": "high" },
+    { "name": "Indian Desert Jird", "scientific": "Meriones hurrianae", "iucn": "LC", "sighting_chance": "high" },
+    { "name": "Desert Fox (White-footed Fox)", "scientific": "Vulpes vulpes pusilla", "iucn": "LC", "sighting_chance": "medium" },
+    { "name": "Indian Fox", "scientific": "Vulpes bengalensis", "iucn": "LC", "sighting_chance": "medium" },
+    { "name": "Indian Hare", "scientific": "Lepus nigricollis", "iucn": "LC", "sighting_chance": "medium" },
+    { "name": "Nilgai", "scientific": "Boselaphus tragocamelus", "iucn": "LC", "sighting_chance": "medium" },
+    { "name": "Desert Cat (Asiatic Wildcat)", "scientific": "Felis lybica ornata", "iucn": "LC", "sighting_chance": "low" },
+    { "name": "Indian Long-eared Hedgehog", "scientific": "Hemiechinus collaris", "iucn": "LC", "sighting_chance": "low" },
+    { "name": "Indian Wolf", "scientific": "Canis lupus pallipes", "iucn": "LC", "sighting_chance": "rare" },
+    { "name": "Caracal", "scientific": "Caracal caracal", "iucn": "LC", "sighting_chance": "rare" }
+  ],
+  "reptiles_and_others": ["Spiny-tailed Lizard", "Desert Monitor", "Saw-scaled Viper", "Toad-headed Agama"],
+
+  "birds": {
+    "species_count": 253,
+    "resident": [
+      { "name": "Great Indian Bustard", "scientific": "Ardeotis nigriceps" },
+      { "name": "Cream-coloured Courser", "scientific": "Cursorius cursor" },
+      { "name": "Laggar Falcon", "scientific": "Falco jugger" },
+      { "name": "Tawny Eagle", "scientific": "Aquila rapax" },
+      { "name": "Chestnut-bellied Sandgrouse", "scientific": "Pterocles exustus" },
+      { "name": "Greater Hoopoe-Lark", "scientific": "Alaemon alaudipes" },
+      { "name": "Red-headed Vulture", "scientific": "Sarcogyps calvus" },
+      { "name": "Black-crowned Sparrow-Lark", "scientific": "Eremopterix nigriceps" },
+      { "name": "Great Grey Shrike", "scientific": "Lanius excubitor lahtora" }
+    ],
+    "migratory": [
+      { "name": "Macqueen's Bustard", "scientific": "Chlamydotis macqueenii", "kind": "winter_visitor", "months_present": [11, 12, 1, 2], "comes_from": "Central Asia (Kazakhstan, Uzbekistan, Mongolia)", "flyway": "Central Asian Flyway" },
+      { "name": "Steppe Eagle", "scientific": "Aquila nipalensis", "kind": "winter_visitor", "months_present": [10, 11, 12, 1, 2, 3], "comes_from": "Steppes of Kazakhstan and Mongolia", "flyway": "Central Asian Flyway" },
+      { "name": "Eurasian Griffon", "scientific": "Gyps fulvus", "kind": "winter_visitor", "months_present": [11, 12, 1, 2], "comes_from": "Central and western Asia", "flyway": "Central Asian Flyway" },
+      { "name": "Cinereous Vulture", "scientific": "Aegypius monachus", "kind": "winter_visitor", "months_present": [11, 12, 1, 2], "comes_from": "Central Asia and Mongolia", "flyway": "Central Asian Flyway" },
+      { "name": "Asian Desert Warbler", "scientific": "Curruca nana", "kind": "winter_visitor", "months_present": [10, 11, 12, 1, 2, 3], "comes_from": "Deserts of Central Asia", "flyway": "Central Asian Flyway" },
+      { "name": "Demoiselle Crane", "scientific": "Grus virgo", "kind": "winter_visitor", "months_present": [10, 11, 12, 1, 2, 3], "comes_from": "Central Asia / Mongolia", "flyway": "Central Asian Flyway" },
+      { "name": "Black-bellied Sandgrouse", "scientific": "Pterocles orientalis", "kind": "winter_visitor", "months_present": [11, 12, 1, 2], "comes_from": "Central and western Asia", "flyway": "Central Asian Flyway" },
+      { "name": "Desert Wheatear", "scientific": "Oenanthe deserti", "kind": "winter_visitor", "months_present": [10, 11, 12, 1, 2, 3], "comes_from": "Central Asia", "flyway": "Central Asian Flyway" },
+      { "name": "Long-legged Buzzard", "scientific": "Buteo rufinus", "kind": "winter_visitor", "months_present": [10, 11, 12, 1, 2, 3], "comes_from": "Central Asia", "flyway": "Central Asian Flyway" }
+    ],
+    "best_birding_months": [11, 12, 1, 2],
+    "sources": [
+      "https://bubobirding.com/desert-national-park/",
+      "https://www.keybiodiversityareas.org/site/factsheet/18347",
+      "https://natureinfocus.in/guide/desert-national-park/",
+      "https://newsable.asianetnews.com/amp/india/jaisalmers-desert-national-park-sees-surge-in-steppe-eagle-numbers-articleshow-b9brylf"
+    ]
+  },
+
+  "season": {
+    "open_months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "closed_period": "No closed season found; summer (April–June) is extremely hot",
+    "best_months": [10, 11, 12, 1, 2],
+    "weekly_closure": null,
+    "sources": [
+      "https://natureinfocus.in/guide/desert-national-park/",
+      "https://bubobirding.com/desert-national-park/"
+    ]
+  },
+
+  "gates": [
+    {
+      "name": "Sudasari (Sudashri) forest checkpost",
+      "lat": 26.72, "lng": 70.61,
+      "zones": ["Sudasari great Indian bustard enclosures and safari trail"],
+      "nearest_railway": { "name": "Jaisalmer", "code": "JSM", "distance_km": 55 },
+      "major_railway": { "name": "Jaisalmer", "code": "JSM", "distance_km": 55 },
+      "nearest_airport": { "name": "Jaisalmer Airport", "iata": "JSA", "distance_km": null },
+      "highway": "Jaisalmer–Sam road, then about 10 km south-east from Sam; or via the Jaisalmer–Khuri road (both routes are about the same length)",
+      "nearest_town": "Sam (about 10 km); Khuri (about 8 km)"
+    }
+  ],
+
+  "safari": {
+    "types": ["jeep"],
+    "slots": [
+      { "name": "Daytime entry", "time": null, "months": "All year", "note": "No official timetable found. Sources quote 06:00–18:00, 07:00–17:00 and 10:00–17:00. Early morning and late afternoon are best." }
+    ],
+    "prices": [
+      {
+        "item": "Forest Department entry fee, per person",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "No official fee list was found and travel sites conflict: Indians ₹20, ₹50 or ₹100; foreigners ₹160, ₹200, ₹300 or ₹400. Vehicle fee is quoted anywhere from ₹100 to ₹800 and camera ₹200. Check at the Deputy Director's office or the Sudasari checkpost.",
+        "as_of": null
+      },
+      {
+        "item": "Private jeep hire from Jaisalmer / Sam / Khuri, per vehicle",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "Travel sites quote roughly ₹2,000–5,000 per vehicle; often excludes the forest entry fee.",
+        "as_of": null
+      }
+    ],
+    "extra_costs": "Guide about ₹200 and vehicle fee about ₹200 according to an older Outlook Traveller guide (unverified).",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Rajasthan Forest Department – Deputy Director, Desert National Park, Jaisalmer",
+      "note": "No online booking was found. A permit is taken from the office of the Deputy Director, Desert National Park, Khuri Road, Jaisalmer (Tel 02992-252489, per Outlook Traveller; another site gives the address as Myajlar Road, Police Line) or at the Sudasari checkpost. Sites such as desertnationalpark.com are private, not official."
+    },
+    "sources": [
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/desert-national-park/",
+      "https://jaisalmertourism.co.in/desert-national-park-jaisalmer",
+      "https://www.tusktravel.com/blog/desert-national-park-jaisalmer/",
+      "https://www.windsdesertcamp.com/desert-national-park-jaisalmer-a-complete-travel-guide/",
+      "https://www.trawell.in/rajasthan/jaisalmer/desert-national-park"
+    ],
+    "last_verified": "2026-12-30"
+  },
+
+  "stays": {
+    "premium": [
+      { "name": "Suryagarh Jaisalmer", "address": "Kahala Phata, Sam Road, Jaisalmer, Rajasthan 345001", "phone": "+91 2992 269269", "website": null, "note": "Fort-style luxury hotel on the road towards Sam. Phone from a hotel-comparison listing; confirm before use." }
+    ],
+    "budget": [
+      { "name": "The Mamas Resort and Camp, Khuri", "address": "Khuri village, Jaisalmer district (full address not found)", "phone": null, "website": null, "note": "Named in travel listings near the park; address, phone and rating not verified." },
+      { "name": "Oasis Camp, Sam", "address": "Sam, Jaisalmer district (full address not found)", "phone": null, "website": null, "note": "Named in travel listings near the park; address, phone and rating not verified." }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://slh.com/hotels/suryagarh-jaisalmer/",
+      "https://natureinfocus.in/guide/desert-national-park/",
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/desert-national-park/"
+    ]
+  },
+
+  "rules": [
+    "Take a Forest Department permit before entering",
+    "Do not enter the fenced bustard enclosures or approach bustards on foot",
+    "Stay on existing tracks; no off-road driving on grassland",
+    "No littering"
+  ],
+  "confidence_notes": "Web pages could not be opened directly in this session (network blocked), so facts come from search-engine extracts of the cited pages. No official Rajasthan Forest Department page for the park was found. FEES AND TIMINGS: every source disagrees, so entry fees, jeep prices and timings are null with the quoted ranges in the notes. PERMIT OFFICE: phone 02992-252489 appears in Outlook Traveller and two travel sites but with two different addresses (Khuri Road vs Myajlar Road, Police Line); not confirmed officially. ESTABLISHED: notified 1980 (UNESCO tentative-list entry); the Wikipedia infobox says 1981. Area: 1,900 sq km in Jaisalmer and 1,262 sq km in Barmer. DISTANCES: Sudasari is put at 41, 50 and 60 km from Jaisalmer by different sources; 55 km is entered as a middle value. Airport distance not found (null). Coordinates are approximate and not from a page; station code JSM and IATA JSA are from general reference knowledge. BIRDS: 253 species is from a birding tour site (310 for the whole district). Great Indian bustard, cream-coloured courser, laggar, tawny eagle, steppe eagle, Macqueen's bustard, Eurasian griffon and Asian desert warbler are confirmed for the park by the cited pages; cinereous vulture, demoiselle crane, black-bellied sandgrouse, desert wheatear and long-legged buzzard are regular Thar winter birds not confirmed for the park by a page. Migrant months and origins are standard ornithological knowledge. Mammal sighting chances are a judgement, not from a source. STAYS: very little verifiable detail; RTDC and Khuri homestay contacts were searched but not found, and most visitors base themselves in Jaisalmer city."
+}
