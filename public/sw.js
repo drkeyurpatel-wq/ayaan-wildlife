@@ -66,11 +66,15 @@ self.addEventListener("fetch", (e) => {
 const isPage = (path) => SHELL.includes(path) || /^\/parks\/[\w-]+$/.test(path);
 const isStatic = (u) => { const x = new URL(u, location.origin); return x.origin === location.origin && x.pathname.startsWith("/_next/static/"); };
 
+/** The host adds "?dpl=…" to every file and changes it with each update. File names already change with their
+    contents, so ignore the tag: after an update only the files that really changed are downloaded. */
+const plain = (u) => (isStatic(u) ? new URL(u, location.origin).pathname : u);
+
 async function cacheFirst(req, name) {
-  const c = await caches.open(name), hit = (await c.match(req, { ignoreVary: true })) || (await older(req));
+  const key = plain(req.url), c = await caches.open(name), hit = (await c.match(key, { ignoreVary: true })) || (await older(req));
   if (hit) return hit;
   const res = await fetch(req);
-  if (res.ok) { await c.put(req, res.clone()).catch(() => {}); trim(name); }
+  if (res.ok) { await c.put(key, res.clone()).catch(() => {}); trim(name); }
   return res;
 }
 
@@ -147,10 +151,10 @@ async function freshFirst(e, url) {
 
 async function saveFile(u, name) {
   const c = await caches.open(name);
-  if (name !== PAGES && (await c.match(u, { ignoreVary: true }))) return;
+  if (name !== PAGES && (await c.match(plain(u), { ignoreVary: true }))) return;
   const res = await fetch(u, { signal: AbortSignal.timeout(STALL) });
   if (!res.ok) throw new Error(String(res.status));
-  await c.put(u, res);
+  await c.put(plain(u), res);
 }
 
 async function savePage(u) {
@@ -167,7 +171,7 @@ async function storePage(u, res) {
   await Promise.all([...files].map(async (f) => {
     await saveFile(f, STATIC);
     if (!f.includes(".css")) return;
-    const css = await (await caches.open(STATIC)).match(f, { ignoreVary: true });
+    const css = await (await caches.open(STATIC)).match(plain(f), { ignoreVary: true });
     const fonts = ((css && (await css.text())) || "").match(/\/_next\/static\/media\/[^"')\s]+/g) || [];
     await Promise.all(fonts.map((x) => saveFile(x, STATIC)));
   }));

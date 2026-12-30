@@ -58,6 +58,12 @@ test("after a site update, a half-loaded guide does not replace the saved one", 
   ok(swapped, "the update was never fetched"); ok(await styled(), "shown without its styles");
   await c.setOffline(true); await p.goto(`${S}/parks/gir`); ok(await styled(), "the saved copy lost its styles");
 }));
+test("after a site update, files that did not change are not downloaded again", async (p) => middleman(async (S, mode) => {
+  await p.goto(`${S}/parks/gir`); await worker(p); await kept(p, "/parks/gir");
+  let swapped = false; mode.swap = (h) => { swapped = true; return h.replace(/(\/_next\/static\/[^"'\\\s<>)?]+\.(?:js|css))/g, "$1?dpl=next"); }; mode.only = "/_next/static/"; mode.now = "hang"; const from = Date.now();
+  await p.goto(`${S}/parks/gir`, { timeout: 9000 }); ok(swapped && /dpl=next/.test(await p.content()), "the update was not shown"); ok(Date.now() - from < 3500, "waited for files that were already here");
+  ok(await p.evaluate(() => getComputedStyle(document.querySelector(".bar")).backgroundColor === "rgb(43, 29, 18)"), "shown without its styles");
+}));
 test("the map opens offline after a first visit to a page without one", async (p, c) => {
   await p.goto(`${U}/parks/ranthambore`); await worker(p); await p.waitForTimeout(6000); await c.setOffline(true); await p.goto(`${U}/`); await ready(p);
 });
