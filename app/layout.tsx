@@ -1,36 +1,44 @@
 import type { Metadata, Viewport } from "next";
-import { Bricolage_Grotesque, Instrument_Sans } from "next/font/google";
+import { Anek_Latin } from "next/font/google";
 import Link from "next/link";
+import { LookSwitch, Nav } from "@/components/Nav";
 import SwRegister from "@/components/SwRegister";
+import { SITE } from "@/lib/site";
 import "./globals.css";
 
-const display = Bricolage_Grotesque({ subsets: ["latin"], variable: "--font-display", display: "swap" });
-const body = Instrument_Sans({ subsets: ["latin"], variable: "--font-body", display: "swap" });
+// One family with a width axis: narrow for names, normal for reading. Made in Mumbai by
+// Ek Type, with matching Gujarati and Devanagari for when the guide is translated.
+const anek = Anek_Latin({ subsets: ["latin"], axes: ["wdth"], variable: "--font", display: "swap" });
 
+const title = "Wild India: when and where to see India's wildlife";
+const description = "A map of India's national parks and sanctuaries. See which are open and at their best this month, what lives there, and how to book, get there and stay.";
 export const metadata: Metadata = {
-  title: { default: "Wild India — a map of India's parks and sanctuaries", template: "%s — Wild India" },
-  description: "Find India's national parks and wildlife sanctuaries by state, forest, animal and season, with safari timings, prices, booking links and how to get there.",
-  manifest: "/manifest.webmanifest",
+  metadataBase: new URL(SITE),
+  title: { default: title, template: "%s | Wild India" },
+  description, manifest: "/manifest.webmanifest",
+  icons: { icon: [{ url: "/icon.svg", type: "image/svg+xml" }, { url: "/icon-192.png", sizes: "192x192" }], apple: "/apple-touch-icon.png" },
+  appleWebApp: { capable: true, title: "Wild India", statusBarStyle: "black" },
+  openGraph: { type: "website", siteName: "Wild India", title, description, images: [{ url: "/og.png", width: 1200, height: 630, alt: "Map of India marked with animal tracks" }] },
+  twitter: { card: "summary_large_image" },
 };
-export const viewport: Viewport = { themeColor: "#1f4a3a", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { themeColor: "#2b1d12", width: "device-width", initialScale: 1, viewportFit: "cover" };
+
+// Runs before the page is drawn so the night colours never flash.
+const look = `try{if(localStorage.getItem("wild-look")==="night"){document.documentElement.dataset.theme="night"}}catch(e){}`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${display.variable} ${body.variable}`}>
+    <html lang="en" className={anek.variable} suppressHydrationWarning>
+      <head><script dangerouslySetInnerHTML={{ __html: look }} /></head>
       <body>
-        <header className="top">
-          <Link href="/" className="brand">
-            <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path d="M16 2c5 6 9 10 9 16a9 9 0 0 1-18 0c0-6 4-10 9-16z" fill="#e9a23b"/><path d="M16 12v14M16 18l-4-3M16 21l4-3" stroke="#14261f" strokeWidth="1.6" fill="none" strokeLinecap="round"/></svg>
-            <span>Wild India</span>
-          </Link>
-          <nav aria-label="Main">
-            <Link href="/">Map</Link>
-            <Link href="/animals">Find an animal</Link>
-            <Link href="/plan">Plan a trip</Link>
-            <Link href="/about">About the data</Link>
-          </nav>
+        <a className="skip" href="#content">Skip to content</a>
+        <header className="bar">
+          <Link href="/" className="brand">Wild India</Link>
+          <Nav place="top" />
+          <LookSwitch />
         </header>
-        {children}
+        <div id="content" tabIndex={-1}>{children}</div>
+        <Nav place="tabs" />
         <SwRegister />
       </body>
     </html>

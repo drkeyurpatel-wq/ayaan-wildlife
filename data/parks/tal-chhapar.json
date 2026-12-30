@@ -1,0 +1,373 @@
+{
+  "slug": "tal-chhapar",
+  "name": "Tal Chhapar Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Rajasthan",
+  "districts": [
+    "Churu"
+  ],
+  "center": {
+    "lat": 27.8,
+    "lng": 74.43
+  },
+  "area_sq_km": 7.19,
+  "established": 1966,
+  "summary": "A small, flat, golden grassland on the edge of the Thar desert, packed with thousands of blackbuck that are easy to see and photograph. From September to March it is also one of India's best places to watch harriers, eagles and falcons hunting over open ground. You drive slowly around the grassland tracks in your own car or a hired jeep.",
+  "forest_types": [
+    "grassland",
+    "thorn_scrub",
+    "desert"
+  ],
+  "forest_notes": "Flat saline basin ('tal') covered in short grasses such as mothiya, with scattered khejri, acacia and Prosopis trees.",
+  "flagship_species": [
+    "Blackbuck",
+    "Montagu's Harrier",
+    "Demoiselle Crane"
+  ],
+  "mammals": [
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chinkara (Indian Gazelle)",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [
+    "Spiny-tailed Lizard"
+  ],
+  "birds": {
+    "species_count": 300,
+    "resident": [
+      {
+        "name": "Indian Spotted Creeper",
+        "scientific": "Salpornis spilonota"
+      },
+      {
+        "name": "Crested Lark",
+        "scientific": "Galerida cristata"
+      },
+      {
+        "name": "Eurasian Collared Dove",
+        "scientific": "Streptopelia decaocto"
+      },
+      {
+        "name": "Laughing Dove",
+        "scientific": "Spilopelia senegalensis"
+      },
+      {
+        "name": "Asian Green Bee-eater",
+        "scientific": "Merops orientalis"
+      },
+      {
+        "name": "Great Grey Shrike",
+        "scientific": "Lanius excubitor"
+      },
+      {
+        "name": "Red-naped Ibis",
+        "scientific": "Pseudibis papillosa"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Montagu's Harrier",
+        "scientific": "Circus pygargus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Eastern Europe and the Central Asian steppes",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Pallid Harrier",
+        "scientific": "Circus macrourus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Steppes of Kazakhstan and southern Russia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Western Marsh Harrier",
+        "scientific": "Circus aeruginosus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and western Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Hen Harrier",
+        "scientific": "Circus cyaneus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eastern Imperial Eagle",
+        "scientific": "Aquila heliaca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and southern Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Demoiselle Crane",
+        "scientific": "Grus virgo",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Mongolia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://www.keybiodiversityareas.org/en/site/factsheet/18366",
+      "https://datazone.birdlife.org/site/factsheet/tal-chhapar-wildlife-sanctuary-iba-india/details",
+      "https://en.wikipedia.org/wiki/Tal_Chhapar_Sanctuary",
+      "https://roundglasssustain.com/habitats/tal-chhapar",
+      "https://roundglasssustain.com/species/spotted-creeper"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": null,
+    "best_months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.rajasthantourtrip.com/best-wildlife-sanctuaries-and-national-parks-of-rajasthan/tal-chhapar-sanctuary-churu.html",
+      "https://natureexplorers.in/destinations/tal-chhapar-sanctuary/",
+      "https://obms-tourist.rajasthan.gov.in/place-details/Tal-Chhapar-Sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Tal Chhapar main gate (Chhapar)",
+      "lat": 27.8,
+      "lng": 74.44,
+      "zones": [
+        "Grassland drive tracks"
+      ],
+      "nearest_railway": {
+        "name": "Tal Chhapar",
+        "code": "TLC",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Ratangarh Junction",
+        "code": "RTGH",
+        "distance_km": 37
+      },
+      "nearest_airport": {
+        "name": "Jaipur International",
+        "iata": "JAI",
+        "distance_km": 208
+      },
+      "highway": "Nokha–Sujangarh State Highway",
+      "nearest_town": "Chhapar; Sujangarh"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep"
+    ],
+    "slots": [
+      {
+        "name": "Morning",
+        "time": "From about sunrise",
+        "months": "All year",
+        "note": "Best for raptors and soft light. Published hours differ: 05:30–18:00, 08:00–17:00 or sunrise to sunset."
+      },
+      {
+        "name": "Afternoon",
+        "time": "Until about sunset",
+        "months": "All year",
+        "note": "Plan to be out by 17:00 unless the gate tells you otherwise."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": 165,
+        "foreigner_inr": null,
+        "note": "Statewide rate for parks and sanctuaries other than Ranthambore and Keoladeo. Many guides still show older fees of ₹20 to ₹60. Foreigners: reported as ₹1,010 for other parks, but one guide gives ₹610 for ordinary sanctuaries, so confirm at the gate. Students ₹65.",
+        "as_of": "From 1 April 2026, for two years"
+      },
+      {
+        "item": "Jeep safari, whole vehicle",
+        "indian_inr": 3500,
+        "foreigner_inr": null,
+        "note": "Quoted by several travel guides; ask what it includes.",
+        "as_of": "Travel guides, 2026; not an official list"
+      }
+    ],
+    "extra_costs": "Private cars are allowed in with a vehicle ticket; the last figures reported by visitors were around ₹200 to ₹220, before the 2026 increase. Guide and camera are charged separately.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://obms-tourist.rajasthan.gov.in/place-details/Tal-Chhapar-Sanctuary",
+      "authority": "Rajasthan Forest Department",
+      "note": "This is the Rajasthan government's booking portal. It says safari routes here have been bookable online since May 2023. Local taxis are few, so arrange your car before you arrive.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://obms-tourist.rajasthan.gov.in/place-details/Tal-Chhapar-Sanctuary",
+      "https://theprint.in/india/jungle-safari-in-rajasthan-to-become-costly-from-april-1/2893461/",
+      "https://www.indianholiday.com/rajasthan/udaipur/forts/",
+      "https://offbeatpeak.com/destination/rajasthan/tal-chhapar-sanctuary/",
+      "https://www.natureinfocus.in/guide/tal-chhapar/",
+      "https://www.wildtales.in/tal-chhapar/",
+      "https://natureexplorers.in/destinations/tal-chhapar-sanctuary/",
+      "https://www.tourism-rajasthan.com/tal-chhapar-wildlife-sanctuary-churu.html",
+      "https://tripoto.com/rajasthan/trips/tal-chappar-wildlife-sanctuary-5f06ca5615013"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Laggar Nest Guest House",
+        "address": "Chhapar, District Churu",
+        "phone": null,
+        "website": null,
+        "note": "Simple guest house with vegetarian meals, recommended by a visiting birder. Contact details not found."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Raptors Inn",
+        "address": "Opposite Tal Chhapar Sanctuary, Chhapar, District Churu 331502",
+        "phone": "+91 88269 07085",
+        "website": "https://raptorsinn.com/",
+        "note": "Birders' guest house across the road from the gate; meals and safaris can be arranged."
+      },
+      {
+        "name": "Tal Chhapar Forest Rest House (Forest Department)",
+        "address": "At the sanctuary, Chhapar, District Churu",
+        "phone": null,
+        "website": null,
+        "note": "Basic rooms beside the grassland. No confirmed phone number; ask the Churu forest office."
+      }
+    ],
+    "sources": [
+      "https://raptorsinn.com/",
+      "https://www.facebook.com/Raptorsinn",
+      "https://www.google.com.pk/travel/hotels/entity/CgoI7JSX6vicluJsEAE",
+      "https://www.tripadvisor.in/Hotel_Review-g4915192-d8407800-Reviews-Tal_Chhapar_Forest_Resthouse-Sujangarh_Churu_District_Rajasthan.html",
+      "https://offbeatpeak.com/destination/rajasthan/tal-chhapar-sanctuary/"
+    ]
+  },
+  "rules": [
+    "Keep to the tracks – driving on the grass destroys habitat",
+    "Stay in or beside the vehicle and do not chase blackbuck or birds",
+    "Drive slowly and switch off the engine when watching animals",
+    "No littering"
+  ],
+  "confidence_notes": "₹165 is the statewide entry rate from 1 April 2026, but we found no price list that names Tal Chhapar. The foreigner rate is given as ₹610 or ₹1,010, so confirm the fee at the gate. Guides disagree on opening hours, so ask your guest house the evening before. We found no official closure, but check first if you are coming between July and September.",
+  "research_notes": "PRICES: ₹165 is the statewide entry rate reported when Rajasthan's fees rose on 1 April 2026; no list naming Tal Chhapar was found. The foreigner rate is unclear (₹610 or ₹1,010). TIMES: No official hours were found and guides disagree, so ask your guest house the evening before. SEASON: A travel guide says the sanctuary is open every day of the year, and no official closure was found; check first if you are coming between July and September. BLACKBUCK: Recent reports give 4,000 to over 5,000 animals in this small area. In 2026 some were being moved to nearby Jaswantgarh. YEAR: Sources give 1966 or 1971 for its creation. TRAINS: Tal Chhapar has its own small station with limited services; the state portal names Ratangarh, 37 km away. STAYS: Rooms are few and fill up in winter, so book early; no upmarket hotel was found nearby. Some mammals and birds listed are typical of this habitat and may not be seen on a short visit. Map positions are approximate."
+}

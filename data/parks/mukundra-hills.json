@@ -1,0 +1,422 @@
+{
+  "slug": "mukundra-hills",
+  "name": "Mukundra Hills Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve",
+    "National Park (core)"
+  ],
+  "state": "Rajasthan",
+  "districts": [
+    "Kota",
+    "Bundi",
+    "Chittorgarh",
+    "Jhalawar"
+  ],
+  "center": {
+    "lat": 24.87,
+    "lng": 75.86
+  },
+  "area_sq_km": 1135.79,
+  "established": 2013,
+  "summary": "Two long, parallel ridges south of Kota with forested valleys between them and the Chambal river cutting through. Tigers were brought back from 2018 and there are still only a handful, so come for quiet forest, leopards, sloth bears and river scenery rather than a sure tiger. Online safari booking on the state portal opened on 22 December 2026.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub",
+    "grassland"
+  ],
+  "forest_notes": "Dry deciduous forest dominated by dhok, with khair, tendu and palash, rocky scrub, grassy valleys and riverside forest.",
+  "flagship_species": [
+    "Bengal Tiger",
+    "Indian Leopard",
+    "Sloth Bear"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chinkara (Indian Gazelle)",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Caracal",
+      "scientific": "Caracal caracal",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile (Chambal river)",
+    "Gharial (Chambal river)"
+  ],
+  "birds": {
+    "species_count": 225,
+    "resident": [
+      {
+        "name": "Indian Vulture",
+        "scientific": "Gyps indicus"
+      },
+      {
+        "name": "White-rumped Vulture",
+        "scientific": "Gyps bengalensis"
+      },
+      {
+        "name": "Red-headed Vulture",
+        "scientific": "Sarcogyps calvus"
+      },
+      {
+        "name": "Sarus Crane",
+        "scientific": "Antigone antigone"
+      },
+      {
+        "name": "Painted Sandgrouse",
+        "scientific": "Pterocles indicus"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Alexandrine Parakeet",
+        "scientific": "Palaeornis eupatria"
+      },
+      {
+        "name": "Yellow-footed Green Pigeon",
+        "scientific": "Treron phoenicopterus"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and the Tibetan Plateau",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Southern India and Sri Lanka (arrives with the monsoon to breed)",
+        "flyway": null
+      },
+      {
+        "name": "Indian Paradise Flycatcher",
+        "scientific": "Terpsiphone paradisi",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Southern India",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mukundara_Hills_Tiger_Reserve",
+      "https://mukundaranationalpark.com/research/",
+      "https://en.wikipedia.org/wiki/Mukundara_Hills_National_Park"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "1 July – 30 September (monsoon). The core reopened on 1 October for the 2026–27 season.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://explorekota.com/kota-timings-and-ticket-prices",
+      "https://wildlifenavigator.com/mukundra-hills-tiger-reserve/",
+      "https://www.incredibleindia.gov.in/en/rajasthan/kota/mukundara-tiger-reserve"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Darrah / Moru Kalan side",
+      "lat": 24.8,
+      "lng": 75.99,
+      "zones": [
+        "Route 1: Moru Kalan – Kala Leva – Kanwas"
+      ],
+      "nearest_railway": {
+        "name": "Dara",
+        "code": "DARA",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Kota Junction",
+        "code": "KOTA",
+        "distance_km": 50
+      },
+      "nearest_airport": {
+        "name": "Jaipur International",
+        "iata": "JAI",
+        "distance_km": 250
+      },
+      "highway": "NH 52 (Kota–Jhalawar)",
+      "nearest_town": "Kota"
+    },
+    {
+      "name": "Nolav side (towards Gagron)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Route 2: Nolav – Gidh Karai – Haripura"
+      ],
+      "nearest_railway": {
+        "name": "Jhalawar City",
+        "code": "JLWC",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Kota Junction",
+        "code": "KOTA",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Jaipur International",
+        "iata": "JAI",
+        "distance_km": null
+      },
+      "highway": "Reached from NH 52 near Jhalawar",
+      "nearest_town": "Jhalawar"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "canter",
+      "boat"
+    ],
+    "slots": [
+      {
+        "name": "Morning",
+        "time": "About 06:00–10:00",
+        "months": "October – June",
+        "note": "From a private booking site; another gives 06:30–09:30. Follow the time printed on your permit."
+      },
+      {
+        "name": "Evening",
+        "time": "About 14:30–18:00",
+        "months": "October – June",
+        "note": "From a private booking site; another gives 15:00–18:00. Follow the time printed on your permit."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": 165,
+        "foreigner_inr": 1010,
+        "note": "Statewide rate for parks other than Ranthambore and Keoladeo. Students ₹65. Vehicle and guide are extra.",
+        "as_of": "From 1 April 2026, for two years"
+      }
+    ],
+    "extra_costs": "The official price with vehicle was not found. Private sites quote about ₹1,013 a seat (₹6,076 for a six-seat gypsy) or ₹830 in a 20-seat canter, and at least one adds a fee. Compare with the state portal first. For private Chambal boat trips from Kota, one operator charges ₹2,200 a person.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://obms-tourist.rajasthan.gov.in/place-details/Mukandara_Hills_Tiger_Reserve",
+      "authority": "Rajasthan Forest Department",
+      "note": "The Rajasthan government portal has taken safari bookings for this reserve since 22 December 2026. A gypsy seats 6 and a Trax Cruiser 9. Many private sites look official and may add charges. Carry the photo ID used for booking.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://obms-tourist.rajasthan.gov.in/place-details/Mukandara_Hills_Tiger_Reserve",
+      "https://theprint.in/india/jungle-safari-in-rajasthan-to-become-costly-from-april-1/2893461/",
+      "https://forest.rajasthan.gov.in/content/dam/raj/forest/rajasthan-wild-life/pdf/Wildlife%20Acts%20&%20Rules/Orders%20&%20Circulars/113597_sanctuary_rate_revised__Notification_03.03.15_0.pdf",
+      "https://mukundrasafari.org/",
+      "https://mukundratigerreserve.in/price-list/",
+      "https://chambalsafarikota.com/"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Brijraj Bhawan Palace Hotel",
+        "address": "Civil Lines, Nayapura, Kota 324001",
+        "phone": "+91 744 245 0529",
+        "website": null,
+        "note": "Heritage hotel in part of the Kota royal family's riverside home."
+      },
+      {
+        "name": "Country Inn & Suites by Radisson, Kota",
+        "address": "Plot 4 & 5, Rajeev Gandhi Nagar, Jhalawar Road, Kota 324005",
+        "phone": "+91 744 266 6777",
+        "website": "https://www.radissonhotels.com/en-us/hotels/country-inn-kota",
+        "note": "Business hotel on the road towards the reserve."
+      },
+      {
+        "name": "Clarks Premier, Kota",
+        "address": "22 Kunadi, Electricity Board Area, Kota 324008",
+        "phone": "+91 83060 12373",
+        "website": "https://www.theclarkshotels.com/the-clarks-hotels-and-resorts/clarks-premier-kota/hotel-contact",
+        "note": "City hotel across the Chambal."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Surya Royal",
+        "address": "11 Jhalawar Road, Kota",
+        "phone": "+91 744 239 0092",
+        "website": "https://www.thesuryahotels.com/",
+        "note": "City hotel on the Jhalawar road."
+      },
+      {
+        "name": "Hotel Swagat",
+        "address": "9C Nursery, Swami Dayanand Saraswati Road, Talwandi, Kota 324005",
+        "phone": "0744-2407020",
+        "website": null,
+        "note": "Simple city hotel; details are from a business directory."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "RTDC Hotel Chambal (state tourism hotel)",
+        "address": "Nayapura, near Chhatra Vilas Park, Kota",
+        "phone": "0744-2326527",
+        "website": "https://rtdc.tourism.rajasthan.gov.in/Client/HotelDetails.aspx?HotelID=KotaChambal",
+        "note": "Run by the Rajasthan Tourism Development Corporation; mobile 75683 90341."
+      }
+    ],
+    "sources": [
+      "https://www.facebook.com/BrijrajBhawan/",
+      "https://www.radissonhotels.com/en-us/hotels/country-inn-kota",
+      "https://www.theclarkshotels.com/the-clarks-hotels-and-resorts/clarks-premier-kota/hotel-contact",
+      "https://www.thesuryahotels.com/contact-us.php",
+      "https://www.bharatibiz.com/en/hotel-swagat-kota-0744-240-7020",
+      "https://rtdc.tourism.rajasthan.gov.in/Client/HotelDetails.aspx?HotelID=KotaChambal"
+    ]
+  },
+  "rules": [
+    "Stay in the vehicle at all times inside the reserve",
+    "Travel only with an authorised vehicle and guide",
+    "No plastic, smoking or loud noise",
+    "Keep hands and feet inside the boat – there are crocodiles in the Chambal"
+  ],
+  "confidence_notes": "The state portal opened for this reserve only on 22 December 2026, so routes, seats and rules may still change. We could not confirm the full safari fare or the shift times, so follow the time on your permit. A further gate on the Gagron side was still being worked on in December 2026, so check that it is open before driving there. Kota airport has limited connections, and Jaipur, about 250 km away, is the safer choice.",
+  "research_notes": "TIGERS: The most recent count found, from mid-2026, is seven, spread over a very large area. Most visitors will not see one; do not believe websites that promise dozens of tigers. BOOKING: The state portal opened for this reserve only on 22 December 2026, so routes, seats and rules may still be settling. Fares and shift times shown on it could not be confirmed, and times differ between private websites. ENTRY FEE: ₹165 for Indians and ₹1,010 for foreigners is the statewide rate reported from 1 April 2026; an earlier state notification puts Mukundra in this fee group. ROUTES: Work to open a further gate on the Gagron side was reported in December 2026, so check that it is running before driving there. AIRPORT: Kota has a small airport with limited connections; Jaipur, about 250 km away, is the safer choice. Jhalawar City as the nearest station for the second route is a best estimate. STAYS: All places listed are in Kota, about an hour or more from the forest; no lodge at the edge of the reserve was confirmed. Map positions are approximate."
+}

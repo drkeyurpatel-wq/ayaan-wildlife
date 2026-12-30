@@ -1,0 +1,498 @@
+{
+  "slug": "umred-karhandla",
+  "name": "Umred Pauni Karhandla Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife sanctuary managed with Pench Tiger Reserve (Maharashtra)"
+  ],
+  "state": "Maharashtra",
+  "districts": [
+    "Nagpur",
+    "Bhandara"
+  ],
+  "center": {
+    "lat": 20.84,
+    "lng": 79.51
+  },
+  "area_sq_km": 189,
+  "established": 2012,
+  "summary": "A small tiger forest about an hour and a half from Nagpur, on the wildlife route between Tadoba and Nagzira. Open jeep safaris run from three gates, and it is an easy day trip from the city. It became famous for a big male tiger named Jai; tigers still live here, but recent visitors report fewer sightings than in those years.",
+  "forest_types": [
+    "dry_deciduous"
+  ],
+  "forest_notes": "Dry deciduous forest of teak, bamboo, tendu and mahua with grassy openings, bordered by the Wainganga river and the Gosikhurd reservoir.",
+  "flagship_species": [
+    "Bengal Tiger"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Gaur (Indian Bison)",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Dhole (Indian Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Bengal Monitor",
+    "Indian Rock Python"
+  ],
+  "birds": {
+    "species_count": 90,
+    "resident": [
+      {
+        "name": "White-eyed Buzzard",
+        "scientific": "Butastur teesa"
+      },
+      {
+        "name": "Oriental Honey Buzzard",
+        "scientific": "Pernis ptilorhynchus"
+      },
+      {
+        "name": "Mottled Wood Owl",
+        "scientific": "Strix ocellata"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Plum-headed Parakeet",
+        "scientific": "Psittacula cyanocephala"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Red-breasted Flycatcher",
+        "scientific": "Ficedula parva",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Eastern Europe and western Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia, Siberia and the Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Tree Pipit",
+        "scientific": "Anthus trivialis",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Booted Eagle",
+        "scientific": "Hieraaetus pennatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and southern Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Southern India and Sri Lanka (arrives around the monsoon)",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Umred_Karhandla_Wildlife_Sanctuary",
+      "https://bigcatsindia.com/umred-karhandla-wildlife-sanctuary/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Closed for the monsoon from mid-June (15 or 16 June in 2026) to 30 September. Opening can slip to mid-October if the roads are wet.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weekly_closure": "Karhandla and Gothangaon gates: Monday. Pauni gate: Tuesday.",
+    "sources": [
+      "https://www.nagpurtoday.in/monsoon-to-pause-thrilling-jungle-safaris-in-vidarbha/",
+      "https://thelivenagpur.com/2026/10/02/jungle-safari-reopens-tourists-excited-over-wildlife-encounters/",
+      "https://thelivenagpur.com/2025/10/14/pench-bor-tiger-reserves-and-umred-paoni-karhandla-sanctuaries-reopen-for-safari-after-monsoon-break/",
+      "https://bigcatsindia.com/umred-karhandla-safari-timings/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Karhandla",
+      "lat": 20.8,
+      "lng": 79.42,
+      "zones": [
+        "Karhandla"
+      ],
+      "nearest_railway": {
+        "name": "Nagpur Junction",
+        "code": "NGP",
+        "distance_km": 57
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Dr. Babasaheb Ambedkar International Airport, Nagpur",
+        "iata": "NAG",
+        "distance_km": 57
+      },
+      "highway": "Nagpur–Umred–Bhiwapur road (NH 353D)",
+      "nearest_town": "Umred"
+    },
+    {
+      "name": "Gothangaon",
+      "lat": 20.88,
+      "lng": 79.5,
+      "zones": [
+        "Gothangaon (Kuhi side)"
+      ],
+      "nearest_railway": {
+        "name": "Nagpur Junction",
+        "code": "NGP",
+        "distance_km": null
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Dr. Babasaheb Ambedkar International Airport, Nagpur",
+        "iata": "NAG",
+        "distance_km": null
+      },
+      "highway": "Nagpur–Kuhi road",
+      "nearest_town": "Kuhi"
+    },
+    {
+      "name": "Pauni (Paoni)",
+      "lat": 20.8,
+      "lng": 79.6,
+      "zones": [
+        "Pauni"
+      ],
+      "nearest_railway": {
+        "name": "Nagpur Junction",
+        "code": "NGP",
+        "distance_km": 100
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Dr. Babasaheb Ambedkar International Airport, Nagpur",
+        "iata": "NAG",
+        "distance_km": 100
+      },
+      "highway": "Nagpur–Umred–Bhiwapur road (NH 353D), then the Pauni road",
+      "nearest_town": "Pauni"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep"
+    ],
+    "slots": [
+      {
+        "name": "Morning",
+        "time": "06:00–10:00",
+        "months": "Oct, Feb–Apr",
+        "note": null
+      },
+      {
+        "name": "Evening",
+        "time": "14:30–18:30",
+        "months": "Oct, Feb–Apr",
+        "note": null
+      },
+      {
+        "name": "Morning",
+        "time": "06:30–10:30",
+        "months": "Nov–Jan",
+        "note": null
+      },
+      {
+        "name": "Evening",
+        "time": "14:00–18:00",
+        "months": "Nov–Jan",
+        "note": null
+      },
+      {
+        "name": "Morning",
+        "time": "05:30–09:30",
+        "months": "May–Jun",
+        "note": null
+      },
+      {
+        "name": "Evening",
+        "time": "15:00–19:00",
+        "months": "May–Jun",
+        "note": null
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry permit, whole jeep, weekday",
+        "indian_inr": 1500,
+        "foreigner_inr": null,
+        "note": "₹2,000 at weekends. No separate rate for foreign visitors was found; ask before you pay.",
+        "as_of": "Travel sites, date not shown; seen December 2026"
+      },
+      {
+        "item": "Jeep (gypsy) hire, up to 6 people",
+        "indian_inr": 2500,
+        "foreigner_inr": null,
+        "note": null,
+        "as_of": "Travel sites, date not shown; seen December 2026"
+      },
+      {
+        "item": "Guide, per jeep",
+        "indian_inr": 425,
+        "foreigner_inr": null,
+        "note": null,
+        "as_of": "Travel sites, date not shown; seen December 2026"
+      },
+      {
+        "item": "Camera fee",
+        "indian_inr": 200,
+        "foreigner_inr": null,
+        "note": null,
+        "as_of": "Travel site, date not shown; seen December 2026"
+      }
+    ],
+    "extra_costs": "These add up to about ₹4,425 a jeep on weekdays and ₹4,925 at weekends, before the camera fee. Private operators quote about ₹5,500 and ₹6,000 for the same trip with booking help.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://safaribooking.mahaforest.gov.in/",
+      "authority": "Maharashtra Forest Department, Pench Tiger Reserve office, Nagpur",
+      "note": "News reports and travel guides say Umred-Karhandla gates are booked on this state forest department portal. Register and finish the ID check first. If you do not see your gate, ask the Pench Tiger Reserve office in Nagpur. Some sites that offer safaris here are private operators, not the government.",
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://umredjungle.com/Safari-Booking-Guide.aspx",
+      "https://www.nagpurtoday.in/jungle-safaris-at-pench-tadoba-reopen-from-oct-1-after-monsoon-break/09301653",
+      "https://www.waytoindia.com/permits/maharashtra-safari-portal",
+      "https://bigcatsindia.com/umred-karhandla-safari-timings/",
+      "https://nagpurtourism.co.in/umred-karhandla-wildlife-sanctuary-nagpur",
+      "https://umredjungle.com/Karhandla-Gate.aspx",
+      "https://upkwsjunglesafari.com/upkws-safari-bookings"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Royal Karhandla Resort",
+        "address": "Karhandla Wildlife Sanctuary Road, village Karhandla, Umred, Nagpur district 441203",
+        "phone": "+91 85270 56669",
+        "website": null,
+        "note": "Listed as about 500 m from Karhandla gate. Phone is from a hotel listing."
+      },
+      {
+        "name": "Karhandla Farm and Resort",
+        "address": "Navegaon Deshmukh, Bhiwapur tehsil, Nagpur district 441210",
+        "phone": null,
+        "website": "https://www.karhandlafarm.com/",
+        "note": "Farm-style resort near the forest."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Green Heaven Resort",
+        "address": "Karhandla, Umred, Nagpur district 441203",
+        "phone": null,
+        "website": "https://www.thegreenheavenresort.com/",
+        "note": "Near Karhandla village. Phone not confirmed."
+      },
+      {
+        "name": "Karhandla Tigers Farm and Resort",
+        "address": "Umred, Nagpur district 441203",
+        "phone": null,
+        "website": null,
+        "note": "Phone not confirmed."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://www.hotelscombined.in/Hotel/Royal_Karhandla_Resort.htm",
+      "https://www.karhandlafarm.com/",
+      "https://www.thegreenheavenresort.com/"
+    ]
+  },
+  "rules": [
+    "A forest guide is compulsory in every jeep",
+    "Never block or surround an animal: after vehicles boxed in a tigress and her cubs here in December 2024, drivers and guides were suspended and fined",
+    "Stay in the vehicle and on the forest road",
+    "Keep phones silent; phone use may be restricted, so ask at the gate",
+    "No plastic litter, loud music or feeding of animals"
+  ],
+  "confidence_notes": "Prices come from undated travel sites, not an official list, so carry extra cash. We found no separate rate for foreign visitors, so ask before you pay. News reports and guides say these gates are booked on the government portal, but we could not confirm it, so ask the Pench Tiger Reserve office in Nagpur if your gate is missing. Older pages also mention a Pullar gate, for which we found no timings.",
+  "research_notes": "PRICES: these come from travel sites without a date, not from an official rate sheet, so carry extra cash. FOREIGN VISITORS: no separate rate was found. GATES: Karhandla, Gothangaon and Pauni are the gates with published timings; older pages also mention a Pullar gate. BOOKING: use the government portal and do not pay a private site for a \"permit\" unless you want its service. YEAR: sources give 2012 or 2013 for the founding. TIGERS: sightings go up and down from month to month; treat a sighting as good luck. BIRDS: the list of about 90 kinds is short because few surveys have been done. Resident birds, migrant months and origins, conservation status and sighting chances follow standard field knowledge for this region rather than an official park checklist. Gate coordinates and distances are approximate."
+}

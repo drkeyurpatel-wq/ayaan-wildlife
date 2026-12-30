@@ -1,33 +1,89 @@
 "use client";
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import ParkMap, { type Pin } from "./ParkMap";
+import Track from "./Track";
+import YearStrip from "./YearStrip";
+import SaveOffline from "./SaveOffline";
 import { ANIMALS, CHANCE, CHANCE_RANK, FOREST, MONTHS, MONTHS_LONG, TYPE } from "@/lib/labels";
 import { FLYWAYS } from "@/lib/flyways";
+import { STATUS_LABEL, STATUS_RANK, status } from "@/lib/season";
 import type { ParkIndex } from "@/lib/types";
 
+interface Filters { q: string; animal: string; state: string; forest: string; type: string }
+const NONE: Filters = { q: "", animal: "", state: "", forest: "", type: "" };
+const KEYS = Object.keys(NONE) as (keyof Filters)[];
+const SCROLL = "wild-india-scroll";
+
 export default function Explorer({ parks }: { parks: ParkIndex[] }) {
-  const [q, setQ] = useState("");
-  const [state, setState] = useState("");
-  const [forest, setForest] = useState("");
-  const [animal, setAnimal] = useState("");
-  const [type, setType] = useState("");
+  const [f, setF] = useState<Filters>(NONE);
   const [month, setMonth] = useState(0);
   const [flyways, setFlyways] = useState(false);
   const [active, setActive] = useState<string | null>(null);
-  const [saved, setSaved] = useState("");
+  const [hover, setHover] = useState<string | null>(null);
+  const [species, setSpecies] = useState<Record<string, string> | null>(null);
+  const [loaded, setLoaded] = useState(false);
+  const panel = useRef<HTMLElement>(null);
+  const months = useRef<HTMLDivElement>(null);
+  const set = (k: keyof Filters, v: string) => { setF((old) => ({ ...old, [k]: v })); setActive(null); };
 
+  // Filters live in the address, so Back returns to the same list and a link can be shared.
   useEffect(() => {
     const p = new URLSearchParams(window.location.search);
-    if (p.get("animal")) setAnimal(p.get("animal")!);
-    if (p.get("birds")) setFlyways(true);
-  }, []);
+    const next = { ...NONE };
+    for (const k of KEYS) next[k] = p.get(k) ?? "";
+    if (!ANIMALS.some((a) => a.key === next.animal)) next.animal = "";
+    if (!FOREST[next.forest]) next.forest = "";
+    if (!TYPE[next.type]) next.type = "";
+    if (!parks.some((x) => x.state === next.state)) next.state = "";
+    setF(next);
+    const m = p.get("month");
+    setMonth(m === "any" ? 0 : Number(m) >= 1 && Number(m) <= 12 ? Math.floor(Number(m)) : new Date().getMonth() + 1);
+    setFlyways(p.get("birds") === "1");
+    setLoaded(true);
+  }, [parks]);
   useEffect(() => {
-    if (!("serviceWorker" in navigator)) return;
-    const on = (e: MessageEvent) => { if (e.data?.type === "saved-all") setSaved(`Saved ${e.data.done} of ${e.data.total} park guides on this device.`); };
-    navigator.serviceWorker.addEventListener("message", on);
-    return () => navigator.serviceWorker.removeEventListener("message", on);
+    if (!loaded) return;
+    const p = new URLSearchParams();
+    for (const k of KEYS) if (f[k]) p.set(k, f[k]);
+    if (month !== new Date().getMonth() + 1) p.set("month", month ? String(month) : "any");
+    if (flyways) p.set("birds", "1");
+    const url = p.size ? `/?${p}` : "/";
+    if (url !== window.location.pathname + window.location.search) window.history.replaceState(null, "", url);
+  }, [loaded, f, month, flyways]);
+
+  // Tapping "Map" while already here starts again.
+  useEffect(() => {
+    const reset = () => { setF(NONE); setMonth(new Date().getMonth() + 1); setFlyways(false); setActive(null); };
+    window.addEventListener("wild-reset", reset);
+    return () => window.removeEventListener("wild-reset", reset);
   }, []);
+
+  // Put the list back where it was after returning from a park page.
+  useEffect(() => {
+    if (!loaded) return;
+    try {
+      const s = JSON.parse(sessionStorage.getItem(SCROLL) || "null");
+      sessionStorage.removeItem(SCROLL);
+      if (s && s.at === window.location.search) requestAnimationFrame(() => { if (panel.current) panel.current.scrollTop = s.panel; });
+    } catch {}
+  }, [loaded]);
+  const remember = () => { try { sessionStorage.setItem(SCROLL, JSON.stringify({ at: window.location.search, panel: panel.current?.scrollTop ?? 0 })); } catch {} };
+
+  // Keep the chosen month in view on narrow screens, without moving the page.
+  useEffect(() => {
+    const box = months.current, on = box?.querySelector<HTMLElement>("[aria-pressed=true]");
+    if (box && on) box.scrollLeft = on.offsetLeft - box.clientWidth / 2 + on.clientWidth / 2;
+  }, [month, loaded]);
+
+  // Species names are a separate file, fetched the first time someone searches.
+  const needle = plain(f.q).trim();
+  useEffect(() => {
+    if (!needle || species) return;
+    let dead = false;
+    fetch("/species.json").then((r) => (r.ok ? r.json() : {})).then((d) => { if (!dead) setSpecies(d); }).catch(() => {});
+    return () => { dead = true; };
+  }, [needle, species]);
 
   const states = useMemo(() => [...new Set(parks.map((p) => p.state))].sort(), [parks]);
   const forests = useMemo(() => Object.keys(FOREST).filter((k) => parks.some((p) => p.forest_types.includes(k))), [parks]);
@@ -35,84 +91,110 @@ export default function Explorer({ parks }: { parks: ParkIndex[] }) {
   const animals = useMemo(() => ANIMALS.filter((a) => parks.some((p) => p.animals[a.key])), [parks]);
 
   const shown = useMemo(() => {
-    const needle = q.trim().toLowerCase();
+    const words = needle.split(/\s+/).filter(Boolean);
+    const text = (p: ParkIndex) => plain(`${p.name} ${p.short} ${p.state} ${p.flagship.join(" ")} ${species?.[p.slug] ?? ""}`);
     return parks
       .filter((p) =>
-        (!state || p.state === state) && (!forest || p.forest_types.includes(forest)) && (!type || p.type === type) &&
-        (!animal || p.animals[animal]) &&
-        (!needle || p.name.toLowerCase().includes(needle) || p.state.toLowerCase().includes(needle) || p.species.some((s) => s.toLowerCase().includes(needle))))
-      .sort((a, b) => (animal ? CHANCE_RANK[b.animals[animal]] - CHANCE_RANK[a.animals[animal]] : 0) || rank(b, month) - rank(a, month) || a.name.localeCompare(b.name));
-  }, [parks, q, state, forest, animal, type, month]);
+        (!f.state || p.state === f.state) && (!f.forest || p.forest_types.includes(f.forest)) && (!f.type || p.type === f.type) &&
+        (!f.animal || p.animals[f.animal]) && (!words.length || words.every((w) => text(p).includes(w))))
+      .sort((a, b) => STATUS_RANK[status(b, month)] - STATUS_RANK[status(a, month)] || (f.animal ? CHANCE_RANK[b.animals[f.animal]] - CHANCE_RANK[a.animals[f.animal]] : 0) || a.short.localeCompare(b.short));
+  }, [parks, needle, species, f, month]);
 
-  const pins: Pin[] = useMemo(() => shown.map((p) => ({
-    slug: p.slug, name: p.name, lat: p.lat, lng: p.lng, status: status(p, month),
-    sub: `${p.state}. ${p.flagship.join(", ")}`,
-  })), [shown, month]);
+  const pins: Pin[] = useMemo(() => shown.map((p) => ({ slug: p.slug, name: p.name, short: p.short, lat: p.lat, lng: p.lng, status: status(p, month), track: p.track })), [shown, month]);
+  const best = shown.filter((p) => status(p, month) === "best").length;
+  const filtered = KEYS.some((k) => f[k]);
+  const animal = ANIMALS.find((a) => a.key === f.animal);
+  const card = active ? parks.find((p) => p.slug === active) : null;
+  const pick = useCallback((slug: string | null) => {
+    setActive(slug);
+    // Bring the matching row into view, inside the list only (on phones the list is below the map).
+    const box = panel.current, row = slug ? box?.querySelector<HTMLElement>(`[data-slug="${slug}"]`) : null;
+    if (box && row && box.scrollHeight > box.clientHeight + 4) box.scrollTop = row.offsetTop - box.offsetTop - box.clientHeight / 3;
+  }, []);
+  useEffect(() => {
+    if (!active) return;
+    const esc = (e: KeyboardEvent) => { if (e.key === "Escape") setActive(null); };
+    window.addEventListener("keydown", esc);
+    return () => window.removeEventListener("keydown", esc);
+  }, [active]);
 
-  const filtered = q || state || forest || animal || type;
-  const clear = () => { setQ(""); setState(""); setForest(""); setAnimal(""); setType(""); };
-  const saveAll = () => {
-    if (!navigator.serviceWorker?.controller) { setSaved("Offline saving starts after the page has loaded once. Reload and try again."); return; }
-    setSaved("Saving park guides…");
-    navigator.serviceWorker.controller.postMessage({ type: "save-all", urls: parks.map((p) => `/parks/${p.slug}`) });
-  };
+  const title = !loaded || !month ? (animal ? `Where to see ${phrase(animal.label)}` : "Where to go to see wild India")
+    : best === 0 ? `No park here is at its best in ${MONTHS_LONG[month - 1]}`
+    : `${MONTHS_LONG[month - 1]}: ${best}\u00a0${best === 1 ? "park" : "parks"} at ${best === 1 ? "its" : "their"} best${animal ? ` for ${phrase(animal.label)}` : ""}`;
 
   return (
     <main className="explorer">
-      <section className="panel" aria-label="Find a park">
-        <h1>Where do you want to go?</h1>
-        <label className="field search">
-          <span>Search a park, state, animal or bird</span>
-          <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Try “hornbill” or “Assam”" />
+      <section className="stage" aria-label="Map and month">
+        <div className="canvas">
+          <ParkMap pins={pins} month={month} flyways={flyways} active={active} hover={hover} focusKey={[f.animal, f.state, f.forest, f.type].join("")} onPick={pick} onHover={setHover} />
+          {flyways && !card && (
+            <aside className="flykey" aria-label="Migration routes">
+              <h2>Migration routes{month ? ` in ${MONTHS_LONG[month - 1]}` : ""}</h2>
+              <ul>
+                {FLYWAYS.map((w) => {
+                  const on = month === 0 || w.months.includes(month);
+                  return <li key={w.key} className={on ? "" : "off"}><i style={{ background: w.colour }} /><div><strong>{w.name}</strong><p>{on ? w.about : "Not on the move this month."}</p></div></li>;
+                })}
+              </ul>
+              <p className="fine">Routes show the general direction only.</p>
+            </aside>
+          )}
+          {card && (
+            <aside className="card" aria-label={`${card.short} at a glance`}>
+              {card.photo && <img src={`/photos/${card.photo}-s.webp`} alt="" width={480} height={320} />}
+              <div className="card-body">
+                <h2>{card.short}</h2>
+                <p>{card.state}. {card.flagship.join(", ")}</p>
+                <YearStrip park={card} month={month} />
+                {month > 0 && <p className={`say t-${status(card, month)}`}>{MONTHS_LONG[month - 1]}: {STATUS_LABEL[status(card, month)].toLowerCase()}</p>}
+                <Link className="btn" href={`/parks/${card.slug}`} prefetch={false} onClick={remember}>Open the guide</Link>
+              </div>
+              <button className="close" onClick={() => setActive(null)} aria-label="Close">×</button>
+            </aside>
+          )}
+        </div>
+        <div className="legend">
+          {month > 0 ? (<>
+            <span><i className="dot s-best" />Best time</span><span><i className="dot s-open" />Open</span><span><i className="dot s-closed" />Closed</span>
+          </>) : <span>Pick a month to see which parks are open.</span>}
+          <label className="toggle"><input type="checkbox" checked={flyways} onChange={(e) => { setFlyways(e.target.checked); setActive(null); }} />Bird routes</label>
+        </div>
+        <div className="months" role="group" aria-label="Month of your visit" ref={months}>
+          <button aria-pressed={loaded && month === 0} onClick={() => setMonth(0)}>Any time</button>
+          {MONTHS.map((m, i) => <button key={m} aria-pressed={month === i + 1} aria-label={MONTHS_LONG[i]} onClick={() => setMonth(i + 1)}>{m}</button>)}
+        </div>
+      </section>
+
+      <section className="panel" aria-label="Find a park" ref={panel}>
+        <h1>{title}</h1>
+        <label className="search"><span className="sr">Search a park, state, animal or bird</span>
+          <input type="search" value={f.q} onChange={(e) => set("q", e.target.value)} placeholder="Search a park, state, animal or bird" enterKeyHint="search" autoComplete="off" />
         </label>
-        <div className="grid2">
-          <label className="field"><span>I want to see</span>
-            <select value={animal} onChange={(e) => setAnimal(e.target.value)}>
-              <option value="">Any animal</option>
-              {animals.map((a) => <option key={a.key} value={a.key}>{a.label}</option>)}
-            </select>
-          </label>
-          <label className="field"><span>State</span>
-            <select value={state} onChange={(e) => setState(e.target.value)}>
-              <option value="">All of India</option>
-              {states.map((s) => <option key={s}>{s}</option>)}
-            </select>
-          </label>
-          <label className="field"><span>Kind of forest</span>
-            <select value={forest} onChange={(e) => setForest(e.target.value)}>
-              <option value="">Any landscape</option>
-              {forests.map((f) => <option key={f} value={f}>{FOREST[f]}</option>)}
-            </select>
-          </label>
-          <label className="field"><span>Kind of park</span>
-            <select value={type} onChange={(e) => setType(e.target.value)}>
-              <option value="">Any</option>
-              {types.map((t) => <option key={t} value={t}>{TYPE[t]}</option>)}
-            </select>
-          </label>
+        <div className="filters">
+          <Pick label="Animal" any="Any animal" value={f.animal} onChange={(v) => set("animal", v)} options={animals.map((a) => [a.key, a.label])} />
+          <Pick label="State" any="All of India" value={f.state} onChange={(v) => set("state", v)} options={states.map((s) => [s, s])} />
+          <Pick label="Landscape" any="Any landscape" value={f.forest} onChange={(v) => set("forest", v)} options={forests.map((k) => [k, FOREST[k]])} />
+          <Pick label="Kind of park" any="Any kind of park" value={f.type} onChange={(v) => set("type", v)} options={types.map((k) => [k, TYPE[k]])} />
         </div>
-
-        <div className="count" aria-live="polite">
-          <strong>{shown.length}</strong> {shown.length === 1 ? "park" : "parks"}
-          {animal ? `, best chances first` : month ? `, best in ${MONTHS_LONG[month - 1]} first` : ""}
-          {filtered ? <button className="link" onClick={clear}>Clear filters</button> : null}
-        </div>
-
+        <p className="count" role="status">
+          <span><strong>{shown.length}</strong> {shown.length === 1 ? "park" : "parks"}{month ? `, best in ${MONTHS_LONG[month - 1]} first` : ""}</span>
+          {filtered && <button className="link" onClick={() => { setF(NONE); setActive(null); }}>Clear filters</button>}
+        </p>
         {shown.length === 0 ? (
-          <p className="empty">No park matches all of those. Remove a filter, or search a different name.</p>
+          <p className="empty">No park matches all of those. Remove a filter, or try another name.</p>
         ) : (
           <ul className="results">
             {shown.map((p) => {
               const st = status(p, month);
               return (
-                <li key={p.slug} className={active === p.slug ? "on" : ""} onMouseEnter={() => setActive(p.slug)}>
-                  <Link href={`/parks/${p.slug}`}>
-                    <span className={`dot pin-${st}`} aria-hidden="true" />
+                <li key={p.slug} data-slug={p.slug} className={active === p.slug ? "on" : ""} onPointerEnter={(e) => { if (e.pointerType === "mouse") setHover(p.slug); }} onPointerLeave={() => setHover(null)}>
+                  <Link href={`/parks/${p.slug}`} prefetch={false} onClick={remember} onFocus={() => setHover(p.slug)} onBlur={() => setHover(null)}>
+                    <span className={`badge s-${st}`}><Track kind={p.track} /></span>
                     <span className="r-main">
-                      <span className="r-name">{p.name}</span>
-                      <span className="r-sub">{p.state}{p.flagship.length ? `, known for ${p.flagship.slice(0, 3).join(", ").toLowerCase()}` : ""}</span>
-                      {animal && <span className="r-tag">{CHANCE[p.animals[animal]]}</span>}
-                      {!animal && month > 0 && <span className={`r-tag t-${st}`}>{st === "best" ? `Best time to go` : st === "open" ? "Open" : `Closed in ${MONTHS[month - 1]}`}</span>}
+                      <span className="r-name">{p.short}</span>
+                      <span className="r-sub">{p.state}. {p.flagship.slice(0, 2).join(", ")}</span>
+                      {(animal || st !== "any") && <span className={`r-tag t-${st}`}>{[animal ? CHANCE[p.animals[animal.key]] : "", STATUS_LABEL[st]].filter(Boolean).join(". ")}</span>}
+                      <YearStrip park={p} month={month} />
                     </span>
                   </Link>
                 </li>
@@ -120,49 +202,25 @@ export default function Explorer({ parks }: { parks: ParkIndex[] }) {
             })}
           </ul>
         )}
-        <div className="offline">
-          <button className="btn ghost" onClick={saveAll}>Save all park guides for offline use</button>
-          {saved && <p aria-live="polite">{saved}</p>}
-        </div>
-      </section>
-
-      <section className="stage" aria-label="Map">
-        <ParkMap pins={pins} month={month} flyways={flyways} active={active} onPick={setActive} />
-        <div className="ribbon">
-          <div className="months" role="group" aria-label="Month of your visit">
-            <button className={month === 0 ? "on" : ""} onClick={() => setMonth(0)}>Any time</button>
-            {MONTHS.map((m, i) => (
-              <button key={m} className={month === i + 1 ? "on" : ""} aria-pressed={month === i + 1} onClick={() => setMonth(i + 1)}>{m}</button>
-            ))}
-          </div>
-          <div className="legend">
-            {month > 0 ? (<>
-              <span><i className="dot pin-best" />Best time</span><span><i className="dot pin-open" />Open</span><span><i className="dot pin-closed" />Closed</span>
-            </>) : <span>Pick a month to see which parks are open and at their best.</span>}
-            <label className="toggle"><input type="checkbox" checked={flyways} onChange={(e) => setFlyways(e.target.checked)} />Bird migration routes</label>
-          </div>
-        </div>
-        {flyways && (
-          <aside className="flykey" aria-label="Migration routes">
-            <h2>Migration routes{month ? ` in ${MONTHS_LONG[month - 1]}` : ""}</h2>
-            <ul>
-              {FLYWAYS.map((f) => {
-                const on = month === 0 || f.months.includes(month);
-                return <li key={f.key} className={on ? "" : "off"}><i style={{ background: f.colour }} /><div><strong>{f.name}</strong><p>{on ? f.about : "Not on the move this month."}</p></div></li>;
-              })}
-            </ul>
-            <p className="fine">Routes are indicative, drawn from published flyway descriptions.</p>
-          </aside>
-        )}
+        <SaveOffline slugs={parks.map((p) => p.slug)} />
       </section>
     </main>
   );
 }
 
-function status(p: ParkIndex, month: number): Pin["status"] {
-  if (!month) return "any";
-  if (p.best_months.includes(month)) return "best";
-  if (p.open_months.length === 0 || p.open_months.includes(month)) return "open";
-  return "closed";
+function Pick({ label, any, value, options, onChange }: { label: string; any: string; value: string; options: string[][]; onChange: (v: string) => void }) {
+  return (
+    <label className={value ? "pick set" : "pick"}><span className="sr">{label}</span>
+      <select value={value} onChange={(e) => onChange(e.target.value)}>
+        <option value="">{any}</option>
+        {options.map(([k, l]) => <option key={k} value={k}>{l}</option>)}
+      </select>
+    </label>
+  );
 }
-const rank = (p: ParkIndex, month: number) => ({ best: 2, open: 1, any: 0, closed: -1 }[status(p, month)]);
+
+/** So that "Jammu & Kashmir" finds "Jammu and Kashmir", and accents or hyphens do not matter. */
+const plain = (s: string) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/&/g, " and ").replace(/[-–']/g, " ");
+
+/** "Tiger" reads as "tiger" inside a sentence; names like "Asiatic lion" keep their capital. */
+const phrase = (label: string) => (/^(Asian|Asiatic|Himalayan|Great|Nilgiri|Hoolock|Hangul|Sangai)/.test(label) ? label : label.charAt(0).toLowerCase() + label.slice(1));

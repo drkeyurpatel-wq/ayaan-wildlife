@@ -1,0 +1,402 @@
+{
+  "slug": "pobitora",
+  "name": "Pobitora Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Assam",
+  "districts": [
+    "Morigaon"
+  ],
+  "center": {
+    "lat": 26.24,
+    "lng": 92.06
+  },
+  "area_sq_km": 38.85,
+  "established": 1987,
+  "summary": "A small floodplain sanctuary about an hour or two from Guwahati, with one of the densest populations of one-horned rhinoceros anywhere: 107 were counted in 2022. A single short jeep ride usually finds rhinos. In winter its lakes fill with thousands of migratory waterbirds.",
+  "forest_types": [
+    "grassland",
+    "wetland",
+    "moist_deciduous"
+  ],
+  "forest_notes": "Brahmaputra floodplain grassland and shallow lakes (beels), with wooded low hills on the edge.",
+  "flagship_species": [
+    "Greater One-horned Rhinoceros"
+  ],
+  "mammals": [
+    {
+      "name": "Greater One-horned Rhinoceros",
+      "scientific": "Rhinoceros unicornis",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Leopard",
+      "scientific": "Panthera pardus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Feral water buffalo",
+    "Monitor lizards",
+    "Freshwater turtles",
+    "Pythons"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Greater Adjutant",
+        "scientific": "Leptoptilos dubius"
+      },
+      {
+        "name": "Lesser Adjutant",
+        "scientific": "Leptoptilos javanicus"
+      },
+      {
+        "name": "Spot-billed Pelican",
+        "scientific": "Pelecanus philippensis"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Black-necked Stork",
+        "scientific": "Ephippiorhynchus asiaticus"
+      },
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica"
+      },
+      {
+        "name": "Purple Heron",
+        "scientific": "Ardea purpurea"
+      },
+      {
+        "name": "Pheasant-tailed Jacana",
+        "scientific": "Hydrophasianus chirurgus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Tibet and Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greylag Goose",
+        "scientific": "Anser anser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pobitora_Wildlife_Sanctuary",
+      "https://assamtribune.com/assam/two-day-asian-water-bird-census-2026-conducted-at-pobitora-by-12-enumeration-teams-1605373",
+      "https://guwahatiplus.com/assam/asian-waterbird-census-in-assams-pobitora-shows-rise-in-number-mix-of-species",
+      "https://datazone.birdlife.org/species/factsheet/spot-billed-pelican-pelecanus-philippensis"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "closed_period": "Monsoon. Jeep safaris reopened on 13 October 2026, and elephant rides were due back in the first half of November. The previous season began on 23 October 2025. The closing date for 2027 has not been confirmed",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.indiatodayne.in/assam/story/assams-pobitora-wildlife-sanctuary-reopens-for-2026-27-tourism-season-1462359-2026-10-13",
+      "https://assamtribune.com/assam/pobitora-reopens-ahead-of-durga-puja-as-locals-seek-festive-season-earnings-1620119",
+      "https://assamtribune.com/assam/after-monsoon-break-pobitora-to-reopen-on-oct-23-with-safaris-restored-facilities-1595164"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Pobitora Range Office, Raja Mayong",
+      "lat": 26.25,
+      "lng": 92.03,
+      "zones": [
+        "Jeep safari circuit",
+        "Elephant ride area"
+      ],
+      "nearest_railway": {
+        "name": "Jagiroad",
+        "code": "JID",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Guwahati",
+        "code": "GHY",
+        "distance_km": 35
+      },
+      "nearest_airport": {
+        "name": "Guwahati (Lokpriya Gopinath Bordoloi International)",
+        "iata": "GAU",
+        "distance_km": null
+      },
+      "highway": "NH 27 to Sonapur, then a local road; or the Guwahati–Chandrapur road",
+      "nearest_town": "Guwahati (35 km via Chandrapur, 52 km via Sonapur)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "elephant"
+    ],
+    "slots": [
+      {
+        "name": "Elephant – first ride",
+        "time": "06:30",
+        "months": "Nov onwards",
+        "note": "One ride of about an hour at first light."
+      },
+      {
+        "name": "Elephant – second ride",
+        "time": "07:30",
+        "months": "Nov onwards",
+        "note": null
+      },
+      {
+        "name": "Jeep",
+        "time": "07:00–15:00 (start times)",
+        "months": "Mid-Oct onwards",
+        "note": "Sources agree on roughly these hours but not on fixed slots. One booking site lists a 15:30 jeep slot."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Elephant ride, per seat",
+        "indian_inr": 1200,
+        "foreigner_inr": 2000,
+        "note": "State-wide rate in force since 1 November 2025. Older pages still show ₹450 and ₹1,000.",
+        "as_of": "From 1 November 2025 (state notification)"
+      },
+      {
+        "item": "Sanctuary entry, per person",
+        "indian_inr": 50,
+        "foreigner_inr": 500,
+        "note": "A full-day visit until sunset is listed at ₹200 and ₹2,000.",
+        "as_of": "Undated booking-site list, matched by travel guides"
+      },
+      {
+        "item": "Road toll, per vehicle trip per day",
+        "indian_inr": 300,
+        "foreigner_inr": 300,
+        "note": null,
+        "as_of": "Undated booking-site list"
+      },
+      {
+        "item": "Jeep safari, per jeep (up to 6 people)",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "No official rate confirmed. Travel guides quote about ₹2,000 a jeep; private agents ask ₹3,400 for Indians and ₹6,800 for foreigners.",
+        "as_of": "Undated travel guides"
+      }
+    ],
+    "extra_costs": "One guide lists a guide fee of ₹300. Camera charges are extra; ask at the range office.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Assam Forest Department (Guwahati Wildlife Division; Pobitora Range Office, Mayong)",
+      "note": "The government has not confirmed any online booking site. Some private sites look official, and one adds a convenience fee. It is simplest to book at the range office on the day (03678-248157), or call the Pobitora Jeep Safari Association listed by Assam Tourism: +91 98546 12196 or +91 84869 00448. Go early on winter weekends.",
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://assamtourism.gov.in/Safari-packages.php",
+      "https://forest.assam.gov.in/portlets/wildlife-sanctuary",
+      "https://www.sentinelassam.com/topheadlines/assam-elephant-safari-fees-hiked-across-all-national-parks-and-sanctuaries-in-state",
+      "https://www.pobitorasafari.in/faq",
+      "https://www.trawell.in/assam/guwahati/pobitora-wildlife-sanctuary",
+      "https://www.pobitorawildlifesanctuary.in/online-pobitora-safari-booking.php"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Zizina Otis Resort",
+        "address": "Near the Forest Range Office, Pobitora Road, Raja Mayong, Assam 782411",
+        "phone": "+91 98540 30506",
+        "website": "https://www.zizinaresorts.com/contact",
+        "note": "Cottages close to the range office."
+      },
+      {
+        "name": "Pobitora Village Eco Camp",
+        "address": "Pobitora Road, Kalshilapar, Assam 782411",
+        "phone": "+91 84020 93040",
+        "website": "https://pobitoravillageecocamp.in/",
+        "note": "Eco-camp near the sanctuary."
+      },
+      {
+        "name": "Arya Eco Resort",
+        "address": "Pobitora Forest Range Office Road, Raja Mayong, Assam 782411",
+        "phone": null,
+        "website": null,
+        "note": "Close to the entry gate; no reliable phone number confirmed."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Prashanti Tourist Lodge, Pobitora",
+        "address": "Pobitora, Mayong, Morigaon, Assam",
+        "phone": "+91 80117 44553",
+        "website": null,
+        "note": "State tourism lodge with 12 rooms and a dormitory."
+      },
+      {
+        "name": "Maibong Eco Resort",
+        "address": "Near Pobitora Wildlife Sanctuary, Mayong, Assam",
+        "phone": null,
+        "website": "https://maibongecoresort.in/gallery-cottage-best-homestay-in-pobitora/",
+        "note": "Bamboo cottages run in homestay style."
+      }
+    ],
+    "sources": [
+      "https://tourism.assam.gov.in/portlet-innerpage/atdc-properties-infrastructure",
+      "https://www.zizinaresorts.com/contact",
+      "https://pobitoravillageecocamp.in/",
+      "https://www.google.com/travel/hotels/entity/CgsIhp73roXAqcPPARAB",
+      "https://arya-eco-resort-pobitora.wheree.com/",
+      "https://maibongecoresort.in/gallery-cottage-best-homestay-in-pobitora/"
+    ]
+  },
+  "rules": [
+    "Stay in the jeep at all times",
+    "Do not ask the driver to go close to a rhino",
+    "No littering or loud music",
+    "Do not feed animals"
+  ],
+  "confidence_notes": "No official online booking is confirmed, so be careful about paying any website in advance. Only the elephant rate is official, so agree the full jeep price, including entry, toll and guide, before you set off. Elephant rides were due to resume in early November 2026, so call to check. The 2027 closing date is not confirmed, so check before planning a visit late in the season.",
+  "research_notes": "BOOKING: there is no confirmed official online booking, so be careful about paying any website in advance. FEES: only the elephant rate comes from a state notification. Entry and toll figures come from an undated list, and jeep prices vary widely, so agree the full price, including entry, toll and guide, before you set off. ELEPHANT RIDES were due to resume in early November 2026; call to check. DISTANCES: a government page gives 190 km from Guwahati airport, which looks wrong because the sanctuary is 35–52 km from the city, so no airport distance is shown. The number of bird species is not confirmed. Map positions are approximate. Bird months and origins are typical for the region, not taken from a park calendar."
+}

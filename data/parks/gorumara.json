@@ -1,0 +1,438 @@
+{
+  "slug": "gorumara",
+  "name": "Gorumara National Park",
+  "type": "national_park",
+  "designations": [
+    "National Park (1992)",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "West Bengal",
+  "districts": [
+    "Jalpaiguri"
+  ],
+  "center": {
+    "lat": 26.7,
+    "lng": 88.8
+  },
+  "area_sq_km": 79.99,
+  "established": 1992,
+  "summary": "A small park in the Dooars plains below the eastern Himalaya, known for one-horned rhinos, gaur and elephants. Most visits are short jeep trips from Lataguri to a watchtower overlooking a river or salt lick, where the animals come to you. Elephant rides are also offered.",
+  "forest_types": [
+    "moist_deciduous",
+    "grassland",
+    "terai_sal"
+  ],
+  "forest_notes": "Sal and teak forest with rain trees, bamboo and tall riverside grassland along the Murti and Jaldhaka rivers.",
+  "flagship_species": [
+    "Indian Rhinoceros",
+    "Gaur",
+    "Asian Elephant"
+  ],
+  "mammals": [
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Indian Rhinoceros",
+      "scientific": "Rhinoceros unicornis",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Malayan Giant Squirrel",
+      "scientific": "Ratufa bicolor",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Leopard",
+      "scientific": "Panthera pardus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Rock Python",
+    "King Cobra",
+    "Indian freshwater turtles"
+  ],
+  "birds": {
+    "species_count": 194,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Scarlet Minivet",
+        "scientific": "Pericrocotus speciosus"
+      },
+      {
+        "name": "Hair-crested (Spangled) Drongo",
+        "scientific": "Dicrurus hottentottus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Merganser",
+        "scientific": "Mergus merganser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Himalaya and Tibetan Plateau",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Lapwing",
+        "scientific": "Vanellus vanellus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Tufted Duck",
+        "scientific": "Aythya fuligula",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Paradise Flycatcher",
+        "scientific": "Terpsiphone paradisi",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Peninsular India",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gorumara_National_Park",
+      "https://datazone.birdlife.org/site/factsheet/gorumara-national-park-iba-india/text",
+      "https://natureinfocus.in/guide/gajoldoba/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "16 June – 15 September (monsoon); reopened 16 September 2026",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weekly_closure": "Thursday. The forest department has opened on some holiday Thursdays, so check around festivals.",
+    "sources": [
+      "https://wbtourism.gov.in/Adventure/details?template_id=1&id=63d7fc45e4bbd858c206339f",
+      "https://offbeatpeak.com/destination/dooars-safari-booking-guide/",
+      "https://www.millenniumpost.in/bengal/safaris-to-remain-open-on-christmas-and-new-years-day-forest-department-640707"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Lataguri counter (Nature Interpretation Centre)",
+      "lat": 26.71,
+      "lng": 88.77,
+      "zones": [
+        "Jatraprasad watchtower",
+        "Rhino Point",
+        "Chandrachur watchtower",
+        "Medla watchtower",
+        "Chukchuki watchtower"
+      ],
+      "nearest_railway": {
+        "name": "New Mal Junction",
+        "code": "NMZ",
+        "distance_km": 18
+      },
+      "major_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bagdogra (Siliguri)",
+        "iata": "IXB",
+        "distance_km": 80
+      },
+      "highway": "NH 717",
+      "nearest_town": "Lataguri; Siliguri is the nearest large city"
+    },
+    {
+      "name": "Ramsai (Medla side)",
+      "lat": 26.72,
+      "lng": 88.85,
+      "zones": [
+        "Medla watchtower"
+      ],
+      "nearest_railway": {
+        "name": "New Maynaguri",
+        "code": "NMX",
+        "distance_km": 18
+      },
+      "major_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bagdogra (Siliguri)",
+        "iata": "IXB",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Maynaguri"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "elephant"
+    ],
+    "slots": [
+      {
+        "name": "Winter jeep trips",
+        "time": "06:30–08:00, 09:00–10:30, 13:00–14:30, 15:30–17:00",
+        "months": "Oct–Feb",
+        "note": "Permits are handed out shortly before each trip and jeep numbers are limited. Not on Thursdays. From a travel guide, so confirm at the counter."
+      },
+      {
+        "name": "Summer jeep trips",
+        "time": "06:00–07:30, a second morning trip from 08:30, 14:00–15:30, 16:30–18:00",
+        "months": "Mar – 15 Jun",
+        "note": "Not on Thursdays. From a travel guide, so confirm at the counter."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry fee, per person",
+        "indian_inr": 200,
+        "foreigner_inr": null,
+        "note": "Back from 18 September 2026 after being waived since January 2025. An older list shows ₹500 for foreign visitors; ask for the current rate.",
+        "as_of": "September 2026 (travel guide quoting press reports)"
+      },
+      {
+        "item": "Vehicle entry fee, per vehicle",
+        "indian_inr": 480,
+        "foreigner_inr": null,
+        "note": "Paid on top of jeep hire. No separate foreigner rate was found.",
+        "as_of": "September 2026 (travel guide quoting press reports)"
+      },
+      {
+        "item": "Jeep hire, whole vehicle (about 6 people)",
+        "indian_inr": 1500,
+        "foreigner_inr": null,
+        "note": "Reported as ₹1,350–1,500. Touts ask ₹4,000 or more; buy only at the counter.",
+        "as_of": "September 2026 (travel guide quoting press reports)"
+      },
+      {
+        "item": "Elephant ride, per person",
+        "indian_inr": 1200,
+        "foreigner_inr": null,
+        "note": "Raised from ₹1,020 to ₹1,200. The booking page shows the final amount for your date.",
+        "as_of": "News report from about 2023; may have risen"
+      }
+    ],
+    "extra_costs": "Guide ₹300 per trip. The Medla visit includes a bullock-cart ride, about ₹40–100 a person in one guide.",
+    "advance_booking_window": "Up to 90 days ahead on the official website",
+    "booking": {
+      "official_url": "https://wbsfda.wb.gov.in/",
+      "authority": "West Bengal State Forest Development Agency, West Bengal Forest Department",
+      "note": "Use only this wb.gov.in address; the older .org one was reported to show a gambling page in October 2026. Elephant rides are booked online. Jeep trips were still sold for cash at the Lataguri counter in autumn 2026, with online booking promised, so check the website first. Carry original photo ID. Gorumara contact: +91 99327 86001.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://wbsfda.wb.gov.in/",
+      "https://offbeatpeak.com/destination/dooars-safari-booking-guide/",
+      "https://offbeatpeak.com/destination/lataguri-guide/",
+      "https://www.darjeeling-tourism.com/darj_00020b.htm",
+      "https://wbtourism.gov.in/Adventure/details?template_id=1&id=63d7fc45e4bbd858c206339f",
+      "https://www.millenniumpost.in/bengal/online-jeep-safari-booking-to-return-in-bengal-forests-674201",
+      "https://www.millenniumpost.in/bengal/hike-in-rates-jungle-trips-to-cost-more-from-now-532779",
+      "https://darjeelinghimalayas.com/hills/dooars/gorumara/"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Sinclairs Retreat Dooars",
+        "address": "Chalsa Hill Top, Chalsa, Jalpaiguri district 735206",
+        "phone": "+91 3562 260282",
+        "website": "https://www.sinclairshotels.com/",
+        "note": "Hill-top resort at Chalsa, on the northern side of the park."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Panchavati Forest Resort",
+        "address": "Opposite the Nature Interpretation Centre, Lataguri",
+        "phone": null,
+        "website": null,
+        "note": "Small resort beside the safari counter."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Tilottama Tourism Property (earlier Tilabari Tourist Complex, WBTDCL)",
+        "address": "NH 717, Tilabari, P.O. Batabari, Jalpaiguri district 735206",
+        "phone": "+91 86979 84959",
+        "website": "https://wbtdcl.wbtourismgov.in/",
+        "note": "State tourism property near the park, about ₹2,700–3,200 a room."
+      },
+      {
+        "name": "Gorumara Elephant Camp, Dhupjhora (WBFDC)",
+        "address": "Dhupjhora, near Gorumara National Park",
+        "phone": "+91 76040 44479",
+        "website": "https://wbfdc.net/",
+        "note": "Forest corporation camp; elephant rides start nearby. The number is the central booking line in Kolkata."
+      },
+      {
+        "name": "Murti Eco Cottage / Banani (WBFDC)",
+        "address": "Murti, Jalpaiguri district",
+        "phone": "+91 76040 44479",
+        "website": "https://wbfdc.net/",
+        "note": "Forest corporation cottages by the Murti river. The number is the central booking line in Kolkata."
+      }
+    ],
+    "sources": [
+      "https://www.windhorsetours.com/hotels/hotel-sinclairs-retreat-dooars",
+      "https://sinclairshotels.com/contacts",
+      "https://east-himalaya.com/panchavati-forest-resort.php",
+      "https://www.indiacustomercare.com/west-bengal-tourism-devt-corp-ltd-contact-no-033-2358-5189",
+      "https://wbtdcl.wbtourismgov.in/home#viewdiv",
+      "https://wbfdc.net/destinationDetails?did=3"
+    ]
+  },
+  "rules": [
+    "Take an authorised guide to the watchtowers",
+    "Stay in the vehicle except at the watchtower",
+    "Keep silent at the watchtower",
+    "No plastic or smoking",
+    "Carry original photo ID"
+  ],
+  "confidence_notes": "Two watchtowers, reported to be Chukchuki and Chandrachur, had not reopened in September 2026 because of repairs, so ask at the counter which are open. Prices and trip times come from travel guides, not a government list. Six people together pay roughly ₹3,300 to ₹3,500 for one trip with entry, vehicle fee, jeep and guide. We found no 2026 notice about the Thursday closing day, so check if your dates include one.",
+  "research_notes": "WATCHTOWERS: two well-known towers, reported to be Chukchuki and Chandrachur, had not reopened with the rest of the park in September because of pending repairs. Ask at the counter which are open; Jatraprasad is the favourite and fills first. PRICES: the 2026 figures come from travel guides quoting newspapers, not a published government list. With entry, vehicle fee, jeep and guide, six people together pay roughly ₹3,300–3,500 for one trip. TICKETS: queues at the counter were long after reopening, so arrive early or ask your lodge for help, and do not pay touts. TIMINGS: slots come from a travel guide and other sites differ. THURSDAY: treated by the forest department as the routine closing day, though no 2026 notice was available. BIRDS: the ducks, merganser and lapwing are best seen at Gajoldoba, a wetland by the Teesta barrage outside the park. Map points are approximate; use the place name when navigating."
+}

@@ -439,7 +439,7 @@
     "booking": {
       "official_url": "https://forest.rajasthan.gov.in/content/raj/forest/en/citizen-services/safari-zoo-ticket-booking.html",
       "authority": "Rajasthan Forest Department",
-      "note": "This is the Forest Department's own 'Online Safari/Zoo Ticket Booking' page, which links to the live booking system. The system itself has changed: the older FMDSS site (fmdss.forest.rajasthan.gov.in, login through Rajasthan SSO) and the newer state OBMS portal (obms-tourist.rajasthan.gov.in) are both government sites, and a Sept 2026 news report says police named booking.forestrajasthan.com as the authorised Ranthambore site — I could not confirm which one takes Ranthambore advance bookings today. Many look-alike agent sites exist (names such as ranthamborenationalpark.com/.org/.info). Photo ID is needed for every visitor and must be carried on safari; vehicle, guide and zone driver are allotted by the department; confirmed bookings are reported as non-refundable. Wildlife office phone shown on the FMDSS page: 07462-220105 (dated listing)."
+      "note": "Start from this Forest Department page. Booking may run on fmdss.forest.rajasthan.gov.in (Rajasthan SSO login), obms-tourist.rajasthan.gov.in or booking.forestrajasthan.com, which a September 2026 news report says police named as authorised. We could not confirm which is current. Some private sites look official. Every visitor must carry photo ID. Bookings are reported as non-refundable. Wildlife office: 07462-220105 (may be out of date)."
     },
     "sources": [
       "https://www.patrika.com/en/sawai-madhopur-news/ranthambore-tiger-safari-gets-costlier-with-10-fee-hike-20465999",
@@ -466,17 +466,17 @@
       },
       {
         "name": "SUJÁN Sher Bagh",
-        "address": "Sherpur–Khiljipur, Sawai Madhopur 322001 (from a hotel listing; verify)",
+        "address": "Sherpur–Khiljipur, Sawai Madhopur 322001 (confirm when you call)",
         "phone": null,
         "website": null,
-        "note": "Luxury tented camp on the park edge. No phone found on a page I could trust."
+        "note": "Luxury tented camp on the park edge. We could not confirm a phone number."
       },
       {
         "name": "Khem Villas",
         "address": "VPO Sherpur–Khiljipur, Dist. Sawai Madhopur 322001",
         "phone": null,
         "website": null,
-        "note": "Eco-lodge on reclaimed land at the park edge. Third-party sites list different phone numbers, so none is given."
+        "note": "Eco-lodge on reclaimed land at the park edge. Published phone numbers disagree, so none is given."
       }
     ],
     "budget": [
@@ -508,14 +508,14 @@
         "address": "Ranthambhore Road, Sawai Madhopur",
         "phone": null,
         "website": null,
-        "note": "State tourism (RTDC) hotel in a former hunting lodge. Phone found only in a third-party directory, so left out."
+        "note": "State tourism (RTDC) hotel in a former hunting lodge. We could not confirm a phone number."
       },
       {
         "name": "RTDC Hotel Vinayak",
         "address": "Ranthambhore Road, Sawai Madhopur",
         "phone": null,
         "website": null,
-        "note": "State tourism (RTDC) hotel. Phone found only in a third-party directory, so left out."
+        "note": "State tourism (RTDC) hotel. We could not confirm a phone number."
       }
     ],
     "sources": [
@@ -532,5 +532,6 @@
     "Reach the boarding/permit point well before entry time (the Taj page advises 45 minutes)",
     "Confirmed bookings are reported as non-refundable"
   ],
-  "confidence_notes": "Area: Wikipedia gives 1,334 sq km for the reserve including Kailadevi and Sawai Man Singh sanctuaries (core about 275 sq km); an NTCA report gives 1,473 sq km (1,113 core + 360 buffer); the national park proper is about 274.5 sq km. Tiger reserve year is 1973 in most sources, 1974 on Wikipedia. Weekly closure: one travel site says the park is closed every Wednesday; not confirmed, so left null. Safari timings come from a hotel page, not the department. Gate names, gate coordinates, the Jaipur airport distance and the highway were not found on any page — left null (centre point is approximate). Advance-booking window conflicts (90 vs 365 days). Official booking system is uncertain between FMDSS, OBMS and booking.forestrajasthan.com — see booking.note. Mammal list and sighting chances, and all migrant birds except Black Stork (BirdLife: 30–40 winter here) and Sarus Crane (BirdLife: resident), are from general knowledge of the region rather than a park list; check against the eBird hotspot list. Bird count: eBird hotspot 342, BirdLife 272 (older). Budget hotels were not checked for ratings; no homestay with a verifiable address was found."
+  "confidence_notes": "We could not confirm which government site takes Ranthambore bookings today, so start from the Forest Department page or phone the wildlife office. Some guides say booking opens 90 days ahead and others say up to 365 days, so check early. Safari timings come from a hotel's page, so follow the time on your ticket. One travel site says the park closes every Wednesday, so check before booking that day.",
+  "research_notes": "Area: Wikipedia gives 1,334 sq km for the reserve including Kailadevi and Sawai Man Singh sanctuaries (core about 275 sq km); an NTCA report gives 1,473 sq km (1,113 core + 360 buffer); the national park proper is about 274.5 sq km. Tiger reserve year is 1973 in most sources, 1974 on Wikipedia. Weekly closure: one travel site says the park is closed every Wednesday; not confirmed, so left null. Safari timings come from a hotel page, not the department. Gate names, gate coordinates, the Jaipur airport distance and the highway were not found on any page — left null (centre point is approximate). Advance-booking window conflicts (90 vs 365 days). Official booking system is uncertain between FMDSS, OBMS and booking.forestrajasthan.com — see booking.note. Mammal list and sighting chances, and all migrant birds except Black Stork (BirdLife: 30–40 winter here) and Sarus Crane (BirdLife: resident), are from general knowledge of the region rather than a park list; check against the eBird hotspot list. Bird count: eBird hotspot 342, BirdLife 272 (older). Budget hotels were not checked for ratings; no homestay with a verifiable address was found."
 }

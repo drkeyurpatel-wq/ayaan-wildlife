@@ -1,0 +1,475 @@
+{
+  "slug": "chinnar",
+  "name": "Chinnar Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Part of the Anamalai Hills landscape, Western Ghats"
+  ],
+  "state": "Kerala",
+  "districts": [
+    "Idukki"
+  ],
+  "center": {
+    "lat": 10.3,
+    "lng": 77.18
+  },
+  "area_sq_km": 90.44,
+  "established": 1984,
+  "summary": "A dry, rocky sanctuary in the rain shadow of the Western Ghats, below Munnar on the road to Udumalpet. It is the best-known place in Kerala for the grizzled giant squirrel and is home to star tortoises and the yellow-throated bulbul. There is no jeep safari inside: you explore on guided walks, or stay the night in a forest log house.",
+  "forest_types": [
+    "thorn_scrub",
+    "dry_deciduous",
+    "moist_deciduous",
+    "shola_grassland"
+  ],
+  "forest_notes": "Thorn scrub and dry deciduous forest in the low east, riverside forest along the Pambar and Chinnar, and shola and grassland on the high western slopes.",
+  "flagship_species": [
+    "Grizzled Giant Squirrel",
+    "Indian Star Tortoise",
+    "Yellow-throated Bulbul"
+  ],
+  "mammals": [
+    {
+      "name": "Grizzled Giant Squirrel",
+      "scientific": "Ratufa macroura",
+      "iucn": "NT",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Tufted Gray Langur",
+      "scientific": "Semnopithecus priam",
+      "iucn": "NT",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgiri Tahr",
+      "scientific": "Nilgiritragus hylocrius",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Rusty-spotted Cat",
+      "scientific": "Prionailurus rubiginosus",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Star Tortoise",
+    "Mugger Crocodile",
+    "Indian Cobra",
+    "Russell's Viper"
+  ],
+  "birds": {
+    "species_count": 225,
+    "resident": [
+      {
+        "name": "Yellow-throated Bulbul",
+        "scientific": "Pycnonotus xantholaemus"
+      },
+      {
+        "name": "White-browed Bulbul",
+        "scientific": "Pycnonotus luteolus"
+      },
+      {
+        "name": "Yellow-browed Bulbul",
+        "scientific": "Acritillas indica"
+      },
+      {
+        "name": "Red-whiskered Bulbul",
+        "scientific": "Pycnonotus jocosus"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "Blue-faced Malkoha",
+        "scientific": "Phaenicophaeus viridirostris"
+      },
+      {
+        "name": "White-bellied Drongo",
+        "scientific": "Dicrurus caerulescens"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayan foothills and central India",
+        "flyway": null
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalaya and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blyth's Reed Warbler",
+        "scientific": "Acrocephalus dumetorum",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia and western Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Booted Eagle",
+        "scientific": "Hieraaetus pennatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and the Himalaya",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chinnar_Wildlife_Sanctuary",
+      "https://www.exoticbirding.com/india/chinnar-wildlife-sanctuary/checklist.html",
+      "http://danbranchbirding.blogspot.com/2025/02/india-western-ghats-day-6-chinnar.html"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "The Kerala Forest Department lists it as open all year. Eravikulam National Park nearby closes in February–March, but we found no such closure here. An older guide says Chinnar shuts from January to March, so phone if you are going then.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://old.forest.kerala.gov.in/index.php?Itemid=282&id=97&option=com_content&task=view",
+      "https://www.keralatourism.org/destination/chinnar-wildlife-sanctuary-idukki/218/",
+      "https://site.outlookindia.com/traveller/ot-getaway-guides/chinnar-wildlife-sanctuary/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Chinnar check post (state border)",
+      "lat": 10.35,
+      "lng": 77.22,
+      "zones": [
+        "Chinnar watch tower",
+        "Riverside walks"
+      ],
+      "nearest_railway": {
+        "name": "Udumalaipettai",
+        "code": "UDT",
+        "distance_km": 40
+      },
+      "major_railway": {
+        "name": "Coimbatore Junction",
+        "code": "CBE",
+        "distance_km": 110
+      },
+      "nearest_airport": {
+        "name": "Coimbatore International",
+        "iata": "CJB",
+        "distance_km": 115
+      },
+      "highway": "SH 17 (Munnar–Udumalpet road)",
+      "nearest_town": "Marayoor (about 20 km)"
+    },
+    {
+      "name": "Alampetty (start of the Thoovanam trek)",
+      "lat": 10.32,
+      "lng": 77.19,
+      "zones": [
+        "Thoovanam waterfall trail"
+      ],
+      "nearest_railway": {
+        "name": "Udumalaipettai",
+        "code": "UDT",
+        "distance_km": 46
+      },
+      "major_railway": {
+        "name": "Coimbatore Junction",
+        "code": "CBE",
+        "distance_km": 116
+      },
+      "nearest_airport": {
+        "name": "Coimbatore International",
+        "iata": "CJB",
+        "distance_km": 121
+      },
+      "highway": "SH 17 (Munnar–Udumalpet road)",
+      "nearest_town": "Marayoor (about 14 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Sanctuary visiting hours",
+        "time": "07:00–18:00",
+        "months": null,
+        "note": "Times given by Kerala Tourism."
+      },
+      {
+        "name": "Thoovanam waterfall trek",
+        "time": "08:00–14:00",
+        "months": null,
+        "note": "About 4 km and three hours, guided, starting at Alampetty check post."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Thoovanam waterfall trek (3 hours), per person",
+        "indian_inr": 300,
+        "foreigner_inr": 700,
+        "note": "Guide included. Kerala Tourism still shows an older rate of ₹250 and ₹600.",
+        "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
+      },
+      {
+        "item": "Vasyappara trek, per person",
+        "indian_inr": 700,
+        "foreigner_inr": 1500,
+        "note": null,
+        "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
+      },
+      {
+        "item": "Guided trek, 1 hour (starting price)",
+        "indian_inr": 200,
+        "foreigner_inr": null,
+        "note": "Foreigner rate not found.",
+        "as_of": "keralaforestecotourism.com, December 2026 (page undated)"
+      },
+      {
+        "item": "Chinnar watch tower (starting price)",
+        "indian_inr": 150,
+        "foreigner_inr": null,
+        "note": "Foreigner rate not found.",
+        "as_of": "keralaforestecotourism.com, December 2026 (page undated)"
+      }
+    ],
+    "extra_costs": "Log-house rates do not include park fees. Jeep trips sold in Marayoor run outside the sanctuary's own programme; Kerala Tourism quotes ₹3,000 for three hours, undated.",
+    "advance_booking_window": "Online bookings on the Kerala Forest Ecotourism site open 45 days ahead, and walk-in packages close at 13:00",
+    "booking": {
+      "official_url": "https://ecotourism.forest.kerala.gov.in/",
+      "authority": "Munnar Wildlife Division, Kerala Forest and Wildlife Department",
+      "note": "Book a trek or log house on the state ecotourism site, or ask at the Chinnar check post. You must walk with a Forest Department guide. The main road through the sanctuary is public, but parking and walking off it are not allowed without a ticket. Wildlife Warden's office, Munnar: +91 4865 231587.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/355",
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/358",
+      "https://ecotourism.forest.kerala.gov.in/refund",
+      "https://keralaforestecotourism.com/chinnar",
+      "https://keralaforestecotourism.com/app/booking/721/Thoovanam-trekking--3-hr-.html",
+      "https://www.keralatourism.org/ecotourism/trekking-programs/thoovanam-marayoor-trek/34",
+      "https://www.keralatourism.org/munnar/factfile-chinnar-sanctuary.php",
+      "https://www.keralatourism.org/munnar/trekking-chinnar-sanctuary.php",
+      "https://www.keralatourism.org/munnar/accessibility-chinnar-sanctuary.php"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Misty Range Resorts",
+        "address": "SH 17, Karimutty, Marayoor, Idukki, Kerala 685620",
+        "phone": "+91 8848906036",
+        "website": "https://www.mistyrangeresorts.com/",
+        "note": "About 6 km from the sanctuary; landline +91 4865 200333."
+      },
+      {
+        "name": "Vrindhavan Mist City",
+        "address": "Kanthalloor, Idukki, Kerala 685620",
+        "phone": "+91 9496526872",
+        "website": null,
+        "note": "Hill resort in the cooler fruit-farm village above Marayoor; listed by Kerala Tourism."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Elim Homestay",
+        "address": "9/405, Maasi, Marayoor, Idukki, Kerala 685620",
+        "phone": "+91 9443943885",
+        "website": null,
+        "note": "Listed by Kerala Tourism. Room rate not confirmed."
+      },
+      {
+        "name": "Marayoor Woods Homestay",
+        "address": "Anakkalpetty, Marayoor, Idukki, Kerala 685620",
+        "phone": "+91 9446714190",
+        "website": null,
+        "note": "Approved homestay listed by Kerala Tourism. Room rate not confirmed."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Chinnar log houses and tree house (Forest Department)",
+        "address": "Inside Chinnar Wildlife Sanctuary, Idukki, Kerala",
+        "phone": "+91 8547603199",
+        "website": "https://ecotourism.forest.kerala.gov.in/",
+        "note": "Jellimala, Koottar, Churulipetty and others: ₹3,500 for Indians, ₹4,500 for foreigners, extra person ₹1,000. Check-in 14:00, check-out 10:00. Reached on foot; little or no phone signal."
+      },
+      {
+        "name": "Surya Homestay",
+        "address": "Chanalmedu, Annakalpetty, Marayoor, Idukki, Kerala 685620",
+        "phone": "+91 9495890377",
+        "website": null,
+        "note": "Silver-class homestay listed by Kerala Tourism; second number +91 9400264400."
+      },
+      {
+        "name": "Nestoria Homestay",
+        "address": "4/73, Cheruvallil House, Marayoor–Kanthalloor Road, Idukki, Kerala 685620",
+        "phone": "+91 9946612802",
+        "website": null,
+        "note": "Silver-class homestay near the Marayoor dolmens; families only."
+      }
+    ],
+    "sources": [
+      "https://www.mistyrangeresorts.com/contact-us",
+      "https://www.keralatourism.org/resorts/vrindhavan-mist-city/3673",
+      "https://www.keralatourism.org/homestays/elim-homestay/6690",
+      "https://www.keralatourism.org/homestays/marayoor-woods-homestay/8617",
+      "https://www.keralatourism.org/homestays/surya-homestay-marayoor/8058",
+      "https://www.keralatourism.org/homestays/nestoria-homestay/8181",
+      "https://keralaforestecotourism.com/app/booking/700/Churulipetty-log-house.html",
+      "https://booking.munnarwildlife.com/booking/accommodation/view/c2-jellimala-log-house-chinnar-wildlife-sanctuary",
+      "https://booking.munnarwildlife.com/booking/accommodation/view/c4-chinnar-log-house-koottar-chinnar-wildlife-sanctuary"
+    ]
+  },
+  "rules": [
+    "Walk only with a Forest Department guide",
+    "No plastic or littering",
+    "Do not stop, park or feed animals on the main road",
+    "Give elephants the road: wait at a distance until they have gone",
+    "Never buy or handle star tortoises"
+  ],
+  "confidence_notes": "An older guide says Chinnar shuts from January to March, though the Forest Department lists it as open all year, so phone first if you are going then. Pages differ on whether the log-house rate covers two people or up to five, so ask before paying. We could not confirm an entry fee for visitors who do not take a trek. One guide says two-wheelers are not let through after 18:00.",
+  "research_notes": "SAFETY: elephants often cross the Munnar–Udumalpet road here, and a motorcyclist narrowly escaped one at the S-bend near Chinnar in 2026. Drive in daylight; one guide says two-wheelers are not let through after 18:00. LOG-HOUSE PRICES: pages differ on whether the rate covers two or up to five people, so ask before paying; the booking page may also be out of date. TREK HOURS: travel sites list other times (06:00–11:00 and 15:00–18:00); the times shown here are the government ones. Entry fees for visitors who do not take a trek were not confirmed. BIRDS: 225 species is the common figure; one guide says 245. DISTANCES: from the sanctuary, Udumalpet station is given as anything up to 60 km; from the border check post it is nearer 40 km. Coordinates, station and airport codes, some road distances, IUCN categories and migrant months are general reference details and approximate."
+}

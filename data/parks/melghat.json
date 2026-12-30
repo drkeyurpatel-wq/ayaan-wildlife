@@ -1,0 +1,546 @@
+{
+  "slug": "melghat",
+  "name": "Melghat Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Maharashtra",
+  "districts": [
+    "Amravati",
+    "Akola",
+    "Buldhana"
+  ],
+  "center": {
+    "lat": 21.45,
+    "lng": 77.2
+  },
+  "area_sq_km": 2768,
+  "established": 1973,
+  "summary": "A big, hilly teak forest in the Satpura range, and one of India's first nine tiger reserves. It is quieter than Tadoba and tigers are hard to see, so come for the scenery, gaur, sloth bear and birds. It is one of the best places in the world for the endangered forest owlet.",
+  "forest_types": [
+    "dry_deciduous"
+  ],
+  "forest_notes": "Teak-dominated dry deciduous forest with bamboo on steep Satpura hills, cut by the Khapra, Khandu, Sipna, Gadga and Dolar rivers.",
+  "flagship_species": [
+    "Bengal Tiger",
+    "Forest Owlet",
+    "Gaur"
+  ],
+  "mammals": [
+    {
+      "name": "Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Gaur (Indian Bison)",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Dhole (Indian Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Rock Python",
+    "Bengal Monitor",
+    "Mugger Crocodile"
+  ],
+  "birds": {
+    "species_count": 270,
+    "resident": [
+      {
+        "name": "Forest Owlet",
+        "scientific": "Athene blewitti"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Changeable Hawk-Eagle",
+        "scientific": "Nisaetus cirrhatus"
+      },
+      {
+        "name": "White-bellied (Great Black) Woodpecker",
+        "scientific": "Dryocopus javensis"
+      },
+      {
+        "name": "Stork-billed Kingfisher",
+        "scientific": "Pelargopsis capensis"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "Plum-headed Parakeet",
+        "scientific": "Psittacula cyanocephala"
+      },
+      {
+        "name": "Brown Fish Owl",
+        "scientific": "Ketupa zeylonensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Red-breasted Flycatcher",
+        "scientific": "Ficedula parva",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Eastern Europe and western Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia, Siberia and the Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Tree Pipit",
+        "scientific": "Anthus trivialis",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Booted Eagle",
+        "scientific": "Hieraaetus pennatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and southern Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Southern India and Sri Lanka (arrives around the monsoon)",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/melghat-tiger-reserve-iba-india/text",
+      "https://birdforum.net/opus/Melghat_Tiger_Reserve",
+      "https://datazone.birdlife.org/species/factsheet/forest-owlet-athene-blewitti/text"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Core areas closed in the monsoon. In 2026 this was 15 June to 30 September for tiger reserve core areas across Maharashtra; buffer areas stayed open. Other pages give 1 July as the start.",
+    "best_months": [
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weekly_closure": "Tuesday, according to one travel site only. Check for your gate before you travel.",
+    "sources": [
+      "https://thelivenagpur.com/2026/05/24/wildlife-sanctuaries-to-stay-open-for-tourists-during-monsoon/",
+      "https://thelivenagpur.com/2026/09/27/tiger-reserves-reopen-in-october-as-monsoon-safari-break-ends/",
+      "https://www.marathi.hindusthanpost.com/social/melghat-jungle-safari-melghat-jungle-safari-closed-from-june-15-to-september-30-what-is-the-exact-reason/",
+      "https://bigcatsindia.com/melghat-tiger-reserve/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Semadoh",
+      "lat": 21.5,
+      "lng": 77.32,
+      "zones": [
+        "Semadoh",
+        "Kolkas (14 km further, elephant rides and river views)"
+      ],
+      "nearest_railway": {
+        "name": "Badnera Junction",
+        "code": "BD",
+        "distance_km": 110
+      },
+      "major_railway": {
+        "name": "Nagpur Junction",
+        "code": "NGP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Dr. Babasaheb Ambedkar International Airport, Nagpur",
+        "iata": "NAG",
+        "distance_km": 255
+      },
+      "highway": "Paratwada–Semadoh–Harisal–Dharni state highway",
+      "nearest_town": "Paratwada"
+    },
+    {
+      "name": "Chikhaldara (Vairat gate)",
+      "lat": 21.4,
+      "lng": 77.33,
+      "zones": [
+        "Vairat"
+      ],
+      "nearest_railway": {
+        "name": "Badnera Junction",
+        "code": "BD",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Nagpur Junction",
+        "code": "NGP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Amravati Airport (Belora)",
+        "iata": "AVR",
+        "distance_km": null
+      },
+      "highway": "Paratwada–Chikhaldara ghat road",
+      "nearest_town": "Chikhaldara"
+    },
+    {
+      "name": "Harisal",
+      "lat": 21.54,
+      "lng": 77.12,
+      "zones": [
+        "Harisal"
+      ],
+      "nearest_railway": {
+        "name": "Badnera Junction",
+        "code": "BD",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Nagpur Junction",
+        "code": "NGP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Amravati Airport (Belora)",
+        "iata": "AVR",
+        "distance_km": null
+      },
+      "highway": "Paratwada–Semadoh–Harisal–Dharni state highway",
+      "nearest_town": "Dharni; Semadoh is about 25 km away"
+    },
+    {
+      "name": "Shahanur (Narnala side)",
+      "lat": 21.23,
+      "lng": 77.03,
+      "zones": [
+        "Narnala Fort",
+        "Dhargad"
+      ],
+      "nearest_railway": {
+        "name": "Akot",
+        "code": "AKOT",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Akola Junction",
+        "code": "AK",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Amravati Airport (Belora)",
+        "iata": "AVR",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Akot"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "elephant"
+    ],
+    "slots": [
+      {
+        "name": "Morning",
+        "time": "06:00–11:00",
+        "months": "Oct–Jun",
+        "note": "From the national tourism site. Travel sites give 06:00–10:00; expect a later start in deep winter."
+      },
+      {
+        "name": "Evening",
+        "time": "15:00–18:00",
+        "months": "Oct–Jun",
+        "note": "Travel sites give 15:30–18:30."
+      },
+      {
+        "name": "Full-day safari",
+        "time": "By booking",
+        "months": "Oct–Jun",
+        "note": "Offered on the state booking site; up to 6 people plus the driver, with a guide."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Full jeep (up to 6 people): vehicle, entry and guide",
+        "indian_inr": 3800,
+        "foreigner_inr": null,
+        "note": "Reported as roughly ₹3,800 to ₹4,200 a round, so allow for the higher figure. The reserve does not publish an easy-to-find rate list, and older pages show much less.",
+        "as_of": "2026 travel guide"
+      },
+      {
+        "item": "Entry, adult",
+        "indian_inr": 40,
+        "foreigner_inr": null,
+        "note": "Children ₹15; vehicle entry ₹100; safari and guide fee ₹300. A foreign visitor rate was not found.",
+        "as_of": "Undated gate table on travel sites; may be old"
+      }
+    ],
+    "extra_costs": "Private vehicles are allowed only if they are SUVs, and a guide is compulsory. The Forest Department does not run its own jeeps, so most visitors hire one locally. Elephant rides are offered in the season; ask the price at Kolkas or Semadoh.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://safaribooking.mahaforest.gov.in/",
+      "authority": "Maharashtra Forest Department, Melghat Tiger Reserve, Amravati",
+      "note": "The reserve's own site, magicalmelghat.in, sends visitors to this state portal. Register and finish the ID check first, or the safari option will not open. Chikhaldara safaris can also be booked at the Nature Interpretation Centre in town. Reserve office: 0721-2662792 or +91 89565 63016. Some other sites look official but are not confirmed.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://www.magicalmelghat.in/",
+      "https://www.magicalmelghat.in/administration",
+      "https://www.magicalmelghat.in/read-more/place-to-go",
+      "https://amravati.gov.in/en/tourism-melghat/",
+      "https://www.incredibleindia.gov.in/en/maharashtra/amravati/melghat-tiger-reserve",
+      "https://www.waytoindia.com/travel-guide/maharashtra/chikhaldara",
+      "https://bigcatsindia.com/melghat-tiger-reserve/",
+      "https://gotirupati.com/melghat-tiger-safari/",
+      "https://www.esakal.com/tourism/elephant-safari-in-melghat-christmas-new-year-festive-season-vidarbha-tourism-aht00"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "VRK Resort, Mozari Point",
+        "address": "Plot 1/1, Mozari Point Road, Chikhaldara, Maharashtra 444807",
+        "phone": "+91 77690 40700",
+        "website": null,
+        "note": "Hill-station resort. The phone number comes from another website, not the resort itself."
+      },
+      {
+        "name": "Satpura Retreat",
+        "address": "Circuit House Road, Chikhaldara, Maharashtra 444807",
+        "phone": null,
+        "website": null,
+        "note": "Rooms and cottages in Chikhaldara. Phone not found."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Utkarsha",
+        "address": "Main Road, Chikhaldara, Maharashtra 444807",
+        "phone": null,
+        "website": null,
+        "note": "Simple town hotel; rating and phone not confirmed."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "MTDC Resort, Chikhaldara (Maharashtra Tourism)",
+        "address": "Goraghat Point Road, Chikhaldara, Maharashtra 444807",
+        "phone": "+91 84228 22094",
+        "website": "https://mtdc.co/en/stays/mtdc-chikhaldara",
+        "note": "State tourism resort. Several other numbers are printed for it online; confirm on the MTDC page."
+      },
+      {
+        "name": "Semadoh and Kolkas forest complexes (Forest Department)",
+        "address": "Semadoh and Kolkas, on the Paratwada–Dharni road, Amravati district",
+        "phone": "07223-220214",
+        "website": "https://www.magicalmelghat.in/",
+        "note": "Cottages, rest-house rooms and dormitories inside the forest. The number is the wildlife division office at Paratwada."
+      },
+      {
+        "name": "Harisal, Dhakna and Tarubanda forest rest houses (Forest Department)",
+        "address": "Booked through Gugamal Wildlife Division, Paratwada, Amravati district",
+        "phone": "07223-222643",
+        "website": "https://www.magicalmelghat.in/",
+        "note": "Very basic rooms in remote places. The office number is from an older official page."
+      }
+    ],
+    "sources": [
+      "https://amravati.gov.in/accommodation/",
+      "https://melghattiger.gov.in/html_docs/telephone.html",
+      "https://mtdc.co/en/stays/mtdc-chikhaldara",
+      "https://yappe.in/maharashtra/chikhaldara/mtdc-holiday-resort-chikhaldara-convention-complex/1845771",
+      "https://vrk-resortmtdc-mozari-point-chikhldara.wheree.com/",
+      "https://www.justdial.com/Chikhaldara/Resorts/nct-10406930",
+      "https://site.outlookindia.com/traveller/?p=54413"
+    ]
+  },
+  "rules": [
+    "A guide is compulsory in every vehicle",
+    "Up to 6 visitors plus the driver in one vehicle; only SUVs if you bring your own",
+    "Do not get down in the forest or leave the road",
+    "Mobile phones are barred in the core tourism areas of tiger reserves by a November 2025 Supreme Court order",
+    "No plastic, loud music or feeding of animals"
+  ],
+  "confidence_notes": "Current prices come only from travel sites and differ a lot, so ask the reserve office for the rate at your gate. Only one source names a weekly closed day (Tuesday), and safari times change with the season, so check both before you go. Older pages still advertise a night safari, but the Supreme Court ordered an end to night tourism in tiger reserves in November 2025. Reports of regular flights to Amravati conflict, so Nagpur is the safer choice.",
+  "research_notes": "PRICES: only travel sites publish current figures and they differ a lot, so ask the reserve office for the rate at your gate. TIMINGS: the slots shown are from the national tourism site and change with the season. WEEKLY CLOSURE: only one listing names a closed day (Tuesday). NIGHT SAFARI: older pages still advertise one, but the Supreme Court ordered an end to night tourism in tiger reserves in November 2025, so do not plan on it. FLIGHTS: reports about regular flights at Amravati airport conflict; Nagpur is the safe choice. BIRDS: published totals run from 252 to more than 270. Tigers are present but seen far less often than at Tadoba or Pench. Resident birds, migrant months and origins, conservation status and sighting chances follow standard field knowledge for this region rather than an official park checklist. Coordinates and most distances are approximate."
+}

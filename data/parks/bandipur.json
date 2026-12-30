@@ -466,7 +466,8 @@
     "booking": {
       "official_url": "https://bandipurtr.in/",
       "authority": "Karnataka Forest Department - Bandipur Tiger Reserve (Bandipur Tiger Conservation Foundation)",
-      "note": "The department says to book only on the official site and takes no responsibility for agent or look-alike sites (several exist, e.g. 'bandipursafari.in', 'bandipurnationalpark.*'). Counter tickets at Melukamanahalli are subject to availability and not guaranteed on weekends and holidays. Carry government photo ID. Field Director's office, Gundlupet: 08229-236043 (Karnataka Forest Department website)."
+      "note": "This site says it is the only official one and replaced bandipurtigerreserve.org, but government pages still name only the older address. If in doubt, phone the Field Director's office, Gundlupet (08229-236043), before you pay. Some private sites look official. Counter tickets at Melukamanahalli are subject to availability and not guaranteed on weekends and holidays. Carry government photo ID.",
+      "confirmed_official": false
     },
     "sources": [
       "https://bandipurtr.in/",
@@ -502,7 +503,7 @@
         "address": "Mangala Village, Gundlupet Taluk, Chamarajanagar District, Karnataka 571126",
         "phone": null,
         "website": null,
-        "note": "Phone not found on any page seen."
+        "note": "Phone number not found."
       }
     ],
     "budget": [
@@ -548,5 +549,6 @@
     "No stopping or getting out on the highway through the park; NH 181 and NH 766 are closed to traffic at night",
     "No plastic, no feeding animals"
   ],
-  "confidence_notes": "Species lists, IUCN categories, sighting chances, migrant months/origins, coordinates, rail/air distances and highway names are from general reference knowledge, are approximate, and were not checked against a page. Bandipur specifics: (1) Safari prices are from news reports of the 1 September 2026 revision; the official tariff page could not be seen, and no foreigner rate was found. (2) The older Karnataka Forest Department (aranya.gov.in) pages still show different, older timings (07:00-09:00 / 16:00-18:00, and 06:15 starts) and old fares (jeep ₹600, bus ₹250) - the bandipurtr.in timings are used. (3) Booking window not confirmed: one guide says about 10 days ahead, another 30-60 days. (4) A guide says bandipurtr.in replaced the older bandipurtigerreserve.org; a 2021 article gives bandipurtigerreserve.co.in. (5) Area: 868.63 sq km on current Wikipedia, about 874 elsewhere, 870.36 in a 2001 notification. (6) Bird species count not confirmed (about 200 is often quoted) so left null. (7) Gate coordinates approximate; night traffic ban and highway numbers are from general knowledge. Bengaluru (BLR, about 250 km) is the practical airport. (8) Dhole's Den phone +91 94444 68376 appears on two hotel-aggregator listings only, so it was left out. (9) Stay ratings and tariffs unverified."
+  "confidence_notes": "Safari prices are from news reports of the change on 1 September 2026, because we could not see the official price list. We found no rate for foreign visitors. Older government pages show other safari times (07:00 to 09:00 and 16:00 to 18:00), so check your time when you book. Guides disagree on how far ahead you can book, from about 10 days to 60 days.",
+  "research_notes": "Species lists, IUCN categories, sighting chances, migrant months/origins, coordinates, rail/air distances and highway names are from general reference knowledge, are approximate, and were not checked against a page. Bandipur specifics: (1) Safari prices are from news reports of the 1 September 2026 revision; the official tariff page could not be seen, and no foreigner rate was found. (2) The older Karnataka Forest Department (aranya.gov.in) pages still show different, older timings (07:00-09:00 / 16:00-18:00, and 06:15 starts) and old fares (jeep ₹600, bus ₹250) - the bandipurtr.in timings are used. (3) Booking window not confirmed: one guide says about 10 days ahead, another 30-60 days. (4) A guide says bandipurtr.in replaced the older bandipurtigerreserve.org; a 2021 article gives bandipurtigerreserve.co.in. (5) Area: 868.63 sq km on current Wikipedia, about 874 elsewhere, 870.36 in a 2001 notification. (6) Bird species count not confirmed (about 200 is often quoted) so left null. (7) Gate coordinates approximate; night traffic ban and highway numbers are from general knowledge. Bengaluru (BLR, about 250 km) is the practical airport. (8) Dhole's Den phone +91 94444 68376 appears on two hotel-aggregator listings only, so it was left out. (9) Stay ratings and tariffs unverified."
 }

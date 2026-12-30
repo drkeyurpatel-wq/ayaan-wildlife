@@ -1,0 +1,424 @@
+{
+  "slug": "gulf-of-kutch-marine",
+  "name": "Marine National Park, Gulf of Kutch",
+  "type": "marine_national_park",
+  "designations": [
+    "Marine Sanctuary",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Gujarat",
+  "districts": [
+    "Jamnagar",
+    "Devbhumi Dwarka"
+  ],
+  "center": {
+    "lat": 22.47,
+    "lng": 69.62
+  },
+  "area_sq_km": 162.89,
+  "established": 1982,
+  "summary": "India's first marine national park protects coral reefs, mangroves and mudflats around 42 islands off Jamnagar. There is no jeep safari or diving trip: you walk out over the exposed reef at Narara with a guide at low tide and look for octopus, crabs, puffer fish and starfish in the pools. In winter the mudflats draw crab-plovers, flamingos and thousands of other shorebirds.",
+  "forest_types": [
+    "coastal_marine",
+    "mangrove",
+    "salt_marsh"
+  ],
+  "forest_notes": "Fringing coral reefs, mangroves (mainly Avicennia, Rhizophora and Ceriops), seagrass, mudflats and sandy islands.",
+  "flagship_species": [
+    "Coral reefs",
+    "Crab-plover",
+    "Dugong"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Ocean Humpback Dolphin",
+      "scientific": "Sousa plumbea",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indo-Pacific Bottlenose Dolphin",
+      "scientific": "Tursiops aduncus",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indo-Pacific Finless Porpoise",
+      "scientific": "Neophocaena phocaenoides",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Dugong",
+      "scientific": "Dugong dugon",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [
+    "Octopus",
+    "Puffer fish",
+    "Mudskippers",
+    "Sea anemones",
+    "Starfish and brittle stars",
+    "Sea cucumbers",
+    "Sea slugs",
+    "Crabs",
+    "Green Sea Turtle",
+    "Olive Ridley Turtle",
+    "Sea snakes",
+    "Whale Shark (offshore, very rarely seen)"
+  ],
+  "birds": {
+    "species_count": 200,
+    "resident": [
+      {
+        "name": "Western Reef Heron",
+        "scientific": "Egretta gularis"
+      },
+      {
+        "name": "Greater Flamingo",
+        "scientific": "Phoenicopterus roseus"
+      },
+      {
+        "name": "Lesser Flamingo",
+        "scientific": "Phoeniconaias minor"
+      },
+      {
+        "name": "Great Egret",
+        "scientific": "Ardea alba"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Black-necked Stork",
+        "scientific": "Ephippiorhynchus asiaticus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Crab-plover",
+        "scientific": "Dromas ardeola",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Coasts of the Arabian Sea and the Persian Gulf",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Oystercatcher",
+        "scientific": "Haematopus ostralegus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and western Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black-tailed Godwit",
+        "scientific": "Limosa limosa",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Greenshank",
+        "scientific": "Tringa nebularia",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Redshank",
+        "scientific": "Tringa totanus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Dunlin",
+        "scientific": "Calidris alpina",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Arctic Russia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruff",
+        "scientific": "Calidris pugnax",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Russia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Terek Sandpiper",
+        "scientific": "Xenus cinereus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Russia and Siberia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marine_National_Park,_Gulf_of_Kutch",
+      "https://www.incredibleindia.gov.in/en/gujarat/jamnagar/marine-national-park",
+      "https://bubobirding.com/tour/jamnagar-gujarat/",
+      "https://gujarattourism.com/saurashtra/jamnagar/marine-national-park.html"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Usually 16 June – 15 October (monsoon). In 2026 Gujarat's national parks reopened early, on 9 October. Each day's visit is possible only around low tide.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://deshgujarat.com/2026/10/07/all-wildlife-sanctuaries-and-national-parks-in-gujarat-to-reopen-for-tourists-on-october-9/",
+      "https://deshgujarat.com/2025/06/12/all-sanctuaries-national-parks-in-gujarat-to-remain-shut-for-tourists-during-monsoon/",
+      "https://www.incredibleindia.gov.in/en/gujarat/jamnagar/marine-national-park"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Narara reef (near Vadinar)",
+      "lat": 22.46,
+      "lng": 69.72,
+      "zones": [
+        "Guided low-tide reef walk"
+      ],
+      "nearest_railway": {
+        "name": "Khambhaliya",
+        "code": "KMBL",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Jamnagar",
+        "code": "JAM",
+        "distance_km": 50
+      },
+      "nearest_airport": {
+        "name": "Jamnagar Airport",
+        "iata": "JGA",
+        "distance_km": null
+      },
+      "highway": "NH 947 (Jamnagar–Khambhaliya–Dwarka), then the Vadinar road",
+      "nearest_town": "Vadinar; Jamnagar (40–50 km)"
+    },
+    {
+      "name": "Bedi Port, Jamnagar (boats to Pirotan Island, when permitted)",
+      "lat": 22.55,
+      "lng": 70.04,
+      "zones": [
+        "Pirotan Island – reported closed to visitors; check before planning"
+      ],
+      "nearest_railway": {
+        "name": "Jamnagar",
+        "code": "JAM",
+        "distance_km": 10
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Jamnagar Airport",
+        "iata": "JGA",
+        "distance_km": null
+      },
+      "highway": "Jamnagar–Bedi road",
+      "nearest_town": "Jamnagar"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Narara reef walk",
+        "time": "Depends on the tide; start around low tide",
+        "months": "October – mid-June",
+        "note": "The usable time shifts every day. Ask the forest office or your guide for that day's low tide before leaving Jamnagar."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Narara entry, per person, weekday",
+        "indian_inr": 40,
+        "foreigner_inr": null,
+        "note": "25% more on Saturdays, Sundays and holidays. Travel sites give ₹40 to ₹100. Foreigners are quoted ₹650 or US$10 by different guides, so confirm.",
+        "as_of": "Visitor reports and travel guides, 2025–26; not an official list"
+      },
+      {
+        "item": "Guide at Narara, per group",
+        "indian_inr": 300,
+        "foreigner_inr": null,
+        "note": "Take a guide: the reef is slippery and the tide returns quickly.",
+        "as_of": "Travel guides, 2026"
+      },
+      {
+        "item": "Camera",
+        "indian_inr": 200,
+        "foreigner_inr": null,
+        "note": "Phone cameras are reported to be free. One guide quotes US$20 for foreigners.",
+        "as_of": "Travel guides, 2026"
+      }
+    ],
+    "extra_costs": "Taxi from Jamnagar to Narara and back. Bring old closed shoes that can get wet, drinking water and a dry change of clothes; there are few facilities at the reef.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Gujarat Forest Department – Marine National Park, Jamnagar",
+      "note": "We found no official online booking. Get permission from the Marine National Park office (Van Sankul, Ganjiwada, Nagnath Gate, Jamnagar, 0288-2679355 or 0288-2679357). Visitors report that permits are also issued at Narara. One guide says the Jamnagar office stops issuing permits at 14:00. Carry original photo ID. Foreign visitors should carry a passport and ask whether police clearance is needed.",
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://www.trawell.in/gujarat/jamnagar/narara-marine-national-park",
+      "https://www.vitshotels.com/blogs/narara-marine-life-sanctuary.html",
+      "https://seekatour.com/marine-national-park-jamnagar/",
+      "https://www.tripadvisor.in/Attraction_Review-g12385472-d2008384-Reviews-or20-Narara_Marine_National_Park-Devbhumi_Dwarka_District_Gujarat.html",
+      "https://gujarattourism.com/saurashtra/jamnagar/isla-pirotan-e-isla-narala.html",
+      "https://forests.gujarat.gov.in/marine-nat-park.htm",
+      "https://devbhumidwarka.nic.in/tourist-place/narara-island/",
+      "https://jamnagar.nic.in/tourist-place/marine-national-park-pirotan/",
+      "https://www.jamnagar.org/mnp.htm",
+      "https://travelsetu.com/guide/pirotan-island-tourism"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Hotel Aram",
+        "address": "Opposite DKV College, P N Marg, Jamnagar 361008",
+        "phone": "+91 288 255 1702",
+        "website": "https://hotelaram.in/",
+        "note": "Heritage hotel in Jamnagar city with vegetarian restaurants."
+      },
+      {
+        "name": "The Fern Residency, Jamnagar",
+        "address": "Survey No. 612, Theba Cross, Dwarka Road, Jamnagar",
+        "phone": null,
+        "website": null,
+        "note": "Modern chain hotel on the edge of the city. Phone number not found."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel President",
+        "address": "Teen Batti, Jamnagar 361001",
+        "phone": "0288-2557491",
+        "website": null,
+        "note": "Long-running city hotel. The number is from an older directory, so check it before you rely on it."
+      },
+      {
+        "name": "Hotel Keshwara's Residency",
+        "address": "After Samarpan Hospital, Jamnagar–Reliance Road, Jamnagar 361006",
+        "phone": "+91 288 272 0888",
+        "website": null,
+        "note": "Listed by Gujarat Tourism as a registered hotel."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://hotelaram.in/",
+      "https://www.agoda.com/hotels-near-khijadiya-bird-sanctuary/attractions/jamnagar-in.html",
+      "https://www.mapsofindia.com/hotels-india/gujarat/jamnagar.html",
+      "https://gujarattourism.com/accommodation/registered-hotels/hotel-keshwara-s-residency--jamnagar.html"
+    ]
+  },
+  "rules": [
+    "Never step on or touch live coral",
+    "Do not pick up, handle or take away any animal, shell or coral",
+    "Walk only with a guide and turn back when told – the tide comes in fast",
+    "Wear closed shoes with grip",
+    "No plastic or litter",
+    "Entry only with a Forest Department permit"
+  ],
+  "confidence_notes": "Several local guides say visits to Pirotan Island have stopped and none gives a reopening date, while older pages still show it as open. Treat it as closed unless the Jamnagar office tells you otherwise, and plan for Narara instead. We found no official fee list and guides disagree, so carry spare cash. A few guides give a longer monsoon closure, from mid-May, so call the office before a trip in late May or June.",
+  "research_notes": "PIROTAN ISLAND: Several local guides say the Forest Department has stopped visits to Pirotan to protect the reef, and none gives a reopening date. Older pages, including some tourism pages, still describe it as open. No official order was found either way. Treat it as closed unless the Jamnagar office tells you otherwise; when it was open, visitors also needed Customs and Port permission, and foreigners needed police permission. NARARA is the practical choice. FEES: No official fee list was found and guides disagree, so take spare cash. TIMES: Tourism pages show 06:00–20:00, but in practice only low tide matters. A few guides give a longer monsoon closure, from mid-May. WILDLIFE: Dolphins, turtles, dugongs and whale sharks live in the Gulf, but you should not expect to see them on a reef walk. Bird counts range from about 80 species on the islands to over 200. AREA: 162.89 sq km is the national park; the surrounding marine sanctuary adds about 295 sq km. Map positions are approximate, and all stays listed are in or near Jamnagar city."
+}

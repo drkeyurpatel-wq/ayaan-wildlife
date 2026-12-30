@@ -1,0 +1,349 @@
+{
+  "slug": "pin-valley",
+  "name": "Pin Valley National Park",
+  "type": "national_park",
+  "designations": [
+    "Part of the Cold Desert Biosphere Reserve",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Himachal Pradesh",
+  "districts": [
+    "Lahaul and Spiti"
+  ],
+  "center": {
+    "lat": 32,
+    "lng": 77.88
+  },
+  "area_sq_km": 675,
+  "established": 1987,
+  "summary": "A stark cold-desert park in Spiti, from about 3,500 m to over 6,000 m, known for Himalayan ibex and snow leopard. There is no safari: you drive from Kaza to Mudh, the last village, and walk from there. Longer treks cross the Pin–Parvati and Pin–Bhaba passes.",
+  "forest_types": [
+    "desert",
+    "alpine"
+  ],
+  "forest_notes": "Dry, sparse alpine steppe with juniper, willow, birch and sea-buckthorn along the streams.",
+  "flagship_species": [
+    "Snow Leopard",
+    "Himalayan Ibex"
+  ],
+  "mammals": [
+    {
+      "name": "Himalayan (Siberian) Ibex",
+      "scientific": "Capra sibirica",
+      "iucn": "NT",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Bharal (Blue Sheep)",
+      "scientific": "Pseudois nayaur",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Red Fox",
+      "scientific": "Vulpes vulpes",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Pika",
+      "scientific": "Ochotona sp.",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Stone Marten",
+      "scientific": "Martes foina",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Weasel",
+      "scientific": "Mustela sp.",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Snow Leopard",
+      "scientific": "Panthera uncia",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Himalayan Snowcock",
+        "scientific": "Tetraogallus himalayensis"
+      },
+      {
+        "name": "Chukar Partridge",
+        "scientific": "Alectoris chukar"
+      },
+      {
+        "name": "Snow Partridge",
+        "scientific": "Lerwa lerwa"
+      },
+      {
+        "name": "Bearded Vulture",
+        "scientific": "Gypaetus barbatus"
+      },
+      {
+        "name": "Himalayan Griffon",
+        "scientific": "Gyps himalayensis"
+      },
+      {
+        "name": "Golden Eagle",
+        "scientific": "Aquila chrysaetos"
+      },
+      {
+        "name": "Yellow-billed Chough",
+        "scientific": "Pyrrhocorax graculus"
+      },
+      {
+        "name": "Northern Raven",
+        "scientific": "Corvus corax"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Common Rosefinch",
+        "scientific": "Carpodacus erythrinus",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters across the Indian plains",
+        "flyway": null
+      },
+      {
+        "name": "Citrine Wagtail",
+        "scientific": "Motacilla citreola",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Winters in the wetlands of the plains",
+        "flyway": null
+      },
+      {
+        "name": "Bluethroat",
+        "scientific": "Luscinia svecica",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Winters in the plains of India",
+        "flyway": null
+      },
+      {
+        "name": "Common Hoopoe",
+        "scientific": "Upupa epops",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in the plains of India",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      5,
+      6,
+      7,
+      9
+    ],
+    "sources": [
+      "https://hplahaulspiti.nic.in/pin-valley-national-park/",
+      "https://en.wikipedia.org/wiki/Pin_Valley_National_Park",
+      "https://datazone.birdlife.org/site/factsheet/pin-valley-national-park-iba-india"
+    ]
+  },
+  "season": {
+    "open_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "closed_period": "No formal closing dates, but the official advice is that reaching the park from December to March is very difficult and dangerous. Winter snow-leopard trips do run, mainly January to March, with experienced local guides.",
+    "best_months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://hplahaulspiti.nic.in/pin-valley-national-park/",
+      "https://himachaltourism.gov.in/destination/spiti-valley/",
+      "https://spitiwildlifedivision.in/protected-areas/pin-valley-national-park/",
+      "https://wildvoyager.com/journey/spiti-snow-leopard-expedition/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Mudh (Mud) village, end of the road",
+      "lat": 31.96,
+      "lng": 78.03,
+      "zones": [
+        "Day walks up the Pin river",
+        "Pin–Parvati Pass trek",
+        "Pin–Bhaba Pass trek"
+      ],
+      "nearest_railway": {
+        "name": "Shimla",
+        "code": "SML",
+        "distance_km": 437
+      },
+      "major_railway": {
+        "name": "Chandigarh Junction",
+        "code": "CDG",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Kullu–Manali Airport, Bhuntar",
+        "iata": "KUU",
+        "distance_km": null
+      },
+      "highway": "NH 505 to Attargo bridge, then the Pin valley road",
+      "nearest_town": "Kaza (about 50 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Day walks and treks from Mudh",
+        "time": null,
+        "months": "May–Oct; guided snow-leopard tracking Jan–Mar",
+        "note": "No gate or fixed slots. Some websites quote 06:00–18:00. Allow two days in Kaza first to get used to the altitude."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Park entry, per person per day (first 3 days)",
+        "indian_inr": 300,
+        "foreigner_inr": 600,
+        "note": "State-wide rate for Himachal's national parks and sanctuaries, raised in June 2026. Not confirmed for Pin Valley by name. The earlier rate for Spiti, from June 2025, was ₹150 for Indians and ₹500 for foreigners.",
+        "as_of": "June 2026 press reports"
+      },
+      {
+        "item": "Park entry, per person per day (after 3 days)",
+        "indian_inr": 500,
+        "foreigner_inr": 1000,
+        "note": "Reported for the same June 2026 rates.",
+        "as_of": "June 2026 press report"
+      }
+    ],
+    "extra_costs": "Tent pitching in Spiti's protected areas was set at ₹200–500 a day in June 2025. Vehicle and camera charges are also reported under the 2026 rates. Guides, porters and transport are extra.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Spiti Wildlife Division, Kaza (Himachal Pradesh Forest Department)",
+      "note": "No online booking was found. You need permits for trekking, camping and photography. Arrange them in Kaza before driving to Mudh. Indian visitors need only photo ID on the Spiti road. Foreign visitors need a protected-area permit for the Kinnaur–Spiti border route, issued in person at offices such as Reckong Peo. Ask there or in Kaza if you need one.",
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://ianslive.in/himachal-congress-govts-decision-to-double-wildlife-parks-fee-sparks-political-storm--20260614160004",
+      "https://curlytales.com/india/trending/himachal-hikes-entry-fee-by-x-for-indians-at-national-parks-photography-also-gets-costlier/",
+      "https://www.tribuneindia.com/news/himachal/forest-dept-imposes-entry-activity-fee-in-spitis-eco-sensitive-zones",
+      "https://spitiwildlifedivision.in/mountain-manners/",
+      "https://wanderon.in/blogs/spiti-valley-travel-permit-guide",
+      "https://discoverwithdheeraj.com/inner-line-permits-for-kinnaur-lahaul-spiti-valley"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Hotel Deyzor, Kaza",
+        "address": "Behind BSNL Office, New Kaza, Spiti, Himachal Pradesh",
+        "phone": null,
+        "website": "https://hoteldeyzor.com/contact",
+        "note": "Small, well-known hotel in Kaza rather than a luxury property. Contact it through its own website."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Tara Guest House, Mudh",
+        "address": "Mudh village, Pin valley, Spiti, Himachal Pradesh",
+        "phone": null,
+        "website": null,
+        "note": "One of the oldest guest houses in the village. Published phone numbers disagree, so ask in Kaza."
+      },
+      {
+        "name": "Pin Parvati Guest House, Mudh",
+        "address": "Mudh village, Pin valley, Spiti, Himachal Pradesh",
+        "phone": "9418571167",
+        "website": null,
+        "note": "Simple rooms at the trailhead. The number is from travel guides and phone signal in Mudh is poor."
+      },
+      {
+        "name": "Snow Valley Guest House, Mudh",
+        "address": "Mudh village, Pin valley, Spiti, Himachal Pradesh",
+        "phone": "9418985242",
+        "website": null,
+        "note": "Simple rooms at the trailhead. The number is from travel guides; confirm before relying on it."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "HPTDC The Spiti, Kaza",
+        "address": "Kaza, Spiti, Himachal Pradesh 172114",
+        "phone": "85807-44251",
+        "website": "https://hptdc.in/index.php/the-spiti-kaza/",
+        "note": "State tourism hotel, listed as open May to October."
+      },
+      {
+        "name": "PWD Rest Houses, Spiti (Kaza, Sagnam and others)",
+        "address": "Booked through the Public Works Department, Kaza, Spiti",
+        "phone": "01906-222572",
+        "website": "https://hplahaulspiti.nic.in/accommodation/",
+        "note": "Basic government rooms. The Sagnam house is inside the Pin valley; officials have priority."
+      }
+    ],
+    "sources": [
+      "https://hoteldeyzor.com/contact",
+      "https://vargiskhan.com/log/best-homestays-in-spiti-valley/",
+      "https://discoverwithdheeraj.com/spiti-valley-homestays/",
+      "https://hptdc.in/index.php/the-spiti-kaza/",
+      "https://hplahaulspiti.nic.in/accommodation/"
+    ]
+  },
+  "rules": [
+    "Get permits in Kaza before trekking, camping or filming",
+    "Camp only at approved sites",
+    "Keep well back from ibex and blue sheep, especially in winter",
+    "Carry out all litter",
+    "Do not walk alone at this altitude"
+  ],
+  "confidence_notes": "The June 2026 fee rise was reported for the whole state, but some guides still give lower fees or free entry, so carry cash and ask in Kaza or at the Mudh forest post. Sources disagree on permits for foreign visitors, and one old page says they are barred from the park, so settle this in Reckong Peo or Kaza first. Buses do not run into the valley in winter and the road can close with no notice.",
+  "research_notes": "FEES: the June 2026 increase was reported for the whole state and was politically disputed; there is no sign it was withdrawn, but some guides still say ₹50 to ₹200 or free entry. Carry cash and ask in Kaza or at the Mudh forest post. FOREIGN VISITORS: sources disagree on which Spiti villages need a permit, and one old page says foreigners are barred from the park. Settle this in Reckong Peo or Kaza first. WINTER: buses do not run into the Pin valley in winter and the road can close with no notice. The road from Shimla usually stays open longer than the one from Manali over Kunzum Pass. SIZE: 675 sq km is the core; a further 1,150 sq km is buffer. RAIL AND AIR: Shimla and Bhuntar are the nearest on the district website, but both are a long mountain drive away. BIRDS: no reliable total exists. The residents are on official or general lists for the park; the four summer visitors are typical of Spiti but not confirmed for the park. Sighting chances are our estimate: snow leopards are present, but most visitors do not see one outside a dedicated winter trip. Map points are approximate."
+}

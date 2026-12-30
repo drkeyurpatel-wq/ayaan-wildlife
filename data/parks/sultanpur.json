@@ -1,0 +1,399 @@
+{
+  "slug": "sultanpur",
+  "name": "Sultanpur National Park",
+  "type": "national_park",
+  "designations": [
+    "Ramsar Site",
+    "Key Biodiversity Area"
+  ],
+  "state": "Haryana",
+  "districts": [
+    "Gurugram"
+  ],
+  "center": {
+    "lat": 28.46,
+    "lng": 76.89
+  },
+  "area_sq_km": 1.43,
+  "established": 1991,
+  "summary": "A small wetland park about an hour from Delhi and one of the easiest places in India to start birdwatching. A flat path circles the lake, with watchtowers on the way, so half a day on foot is enough. Winter brings geese, ducks and waders.",
+  "forest_types": [
+    "wetland",
+    "grassland",
+    "thorn_scrub"
+  ],
+  "forest_notes": "A shallow seasonal lake with reed beds, grassland and planted acacia (babul) and neem.",
+  "flagship_species": [
+    "Painted Stork",
+    "Bar-headed Goose",
+    "Nilgai"
+  ],
+  "mammals": [
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 320,
+    "resident": [
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Black-necked Stork",
+        "scientific": "Ephippiorhynchus asiaticus"
+      },
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Black Francolin",
+        "scientific": "Francolinus francolinus"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "Spotted Owlet",
+        "scientific": "Athene brama"
+      },
+      {
+        "name": "Common Hoopoe",
+        "scientific": "Upupa epops"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Tibetan Plateau, Ladakh and Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greylag Goose",
+        "scientific": "Anser anser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruff",
+        "scientific": "Calidris pugnax",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and northern Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Greenshank",
+        "scientific": "Tringa nebularia",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and northern Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "White Wagtail",
+        "scientific": "Motacilla alba",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya, Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Great White Pelican",
+        "scientific": "Pelecanus onocrotalus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://www.keybiodiversityareas.org/en/site/factsheet/18175",
+      "https://en.wikipedia.org/wiki/Sultanpur_National_Park",
+      "https://wildlife.haryanaforest.gov.in/places-centres/sultanpur-national-park/",
+      "https://dailypioneer.com/2024/state-editions/about-12-000-migratory-birds-sighted-at-sultanpur-national-park-this-winter-season.html"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "Summer and monsoon until 30 September; the park reopened on 1 October 2026. Sources differ on whether the closure starts on 1 June or 1 July, so check before a June visit.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": "Tuesday",
+    "sources": [
+      "https://curlytales.com/india/trending/sultanpur-national-park-to-reopen-on-oct-after-month-closure-entry-free-for-days/amp/",
+      "https://touristinindia.com/sultanpur-national-park-visit-guide/",
+      "https://www.arukikata.co.jp/tokuhain/398281/",
+      "https://wildlife.haryanaforest.gov.in/places-centres/sultanpur-national-park/",
+      "https://traveltriangle.com/blog/sultanpur-bird-sanctuary/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Main entrance, Gurugram–Farrukhnagar road",
+      "lat": 28.46,
+      "lng": 76.89,
+      "zones": [
+        "Lake path",
+        "Watchtowers"
+      ],
+      "nearest_railway": {
+        "name": "Garhi Harsaru Junction",
+        "code": "GHH",
+        "distance_km": 5
+      },
+      "major_railway": {
+        "name": "Gurgaon",
+        "code": "GGN",
+        "distance_km": 15
+      },
+      "nearest_airport": {
+        "name": "Indira Gandhi International Airport, Delhi",
+        "iata": "DEL",
+        "distance_km": 34
+      },
+      "highway": "Gurugram–Farrukhnagar road",
+      "nearest_town": "Gurugram (about 15 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Park visit on foot",
+        "time": "07:00–16:30",
+        "months": "Oct–May",
+        "note": "Closed on Tuesdays. No jeep or boat safari. Most guides give these hours; a few say 06:00 or 06:30 opening, or 16:00 closing."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": 50,
+        "foreigner_inr": 300,
+        "note": "From a visitor report of February 2026, updated in October 2026. Many websites still show an old rate of ₹5 for Indians and ₹40 for foreigners.",
+        "as_of": "February 2026"
+      },
+      {
+        "item": "Still camera",
+        "indian_inr": 100,
+        "foreigner_inr": 100,
+        "note": "From the same visitor report.",
+        "as_of": "February 2026"
+      }
+    ],
+    "extra_costs": "Parking is charged separately (older guides say ₹10). Binoculars and a bird guide are extra.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Haryana Forest Department, Wildlife Wing",
+      "note": "No official online ticketing was found; buy tickets at the entrance. Carry photo ID.",
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://www.arukikata.co.jp/tokuhain/398281/",
+      "https://wildtrails.in/sultanpur-national-park-bird-sanctuary/",
+      "https://touristinindia.com/sultanpur-national-park-visit-guide/",
+      "https://traveltriangle.com/blog/sultanpur-bird-sanctuary/",
+      "https://haryanaforest.gov.in/document/entry-fees-for-national-park-zoo/"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Heritage Village Resort & Spa, Manesar",
+        "address": "NH-8, Manesar, Gurugram, Haryana 122050",
+        "phone": "0124 611 1234",
+        "website": "https://www.heritagevillageresorts.com/contact-us/contact-heritage-village-resorts-spa.html",
+        "note": "Large resort on the Delhi–Jaipur highway; a drive away from the park."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Sultanpur Resorts",
+        "address": "Gurgaon–Farrukhnagar Road, Sultanpur, Gurugram, Haryana 122506",
+        "phone": null,
+        "website": null,
+        "note": "Resort on the same road as the park. Phone not confirmed."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Bird Sanctuary Tourist Resort, Sultanpur (Rosy Pelican)",
+        "address": "Beside Sultanpur Bird Sanctuary, Gurugram, Haryana 122505",
+        "phone": "0172-2702956",
+        "website": "https://booking.haryanatourism.gov.in/",
+        "note": "Haryana Tourism rooms next to the park (14 rooms on the state list). The number is the Haryana Tourism head office in Chandigarh."
+      }
+    ],
+    "sources": [
+      "https://www.heritagevillageresorts.com/contact-us/contact-heritage-village-resorts-spa.html",
+      "https://haryanatourism.gov.in/contact-us/",
+      "https://haryanatourism.gov.in/wp-content/uploads/2024/09/Resorts_number_rooms.pdf",
+      "https://booking.haryanatourism.gov.in/"
+    ]
+  },
+  "rules": [
+    "Stay on the path and use the watchtowers",
+    "Keep noise down near the lake",
+    "Do not feed the birds or animals",
+    "No littering",
+    "Carry photo ID"
+  ],
+  "confidence_notes": "The ₹50 and ₹300 entry fees come from one visitor report and the Forest Department's current rates are not clear, so carry extra cash. Sources disagree on whether the summer closure starts on 1 June or 1 July, so check before a June visit. The lake is seasonal, so bird numbers change a lot from year to year. Gurugram station is given as 14 to 20 km away and Delhi airport as 31 to 50 km.",
+  "research_notes": "FEES: the Haryana Forest Department publishes an entry-fee notice, but its current rates are not clear. The ₹50 and ₹300 rates come from one visitor report, so carry some extra cash. CLOSURE: Tuesday closing and the 1 October 2026 reopening are widely reported; the start date of the summer closure is not agreed. WATER: the lake is seasonal and is topped up from a canal, so bird numbers change a lot from year to year. Counts have ranged from about 2,600 birds of 48 species to a claimed 50,000 of 82 species. BIRDS: more than 320 species have been recorded over the years; the Forest Department says over 250 and the Ramsar listing 103. Siberian cranes are still named on some websites but no longer come to India. MAMMALS: nilgai are easy to see; blackbuck and fox are on older lists but should not be expected. Sighting chances are our estimate. DISTANCES: Gurugram station is given as 14 to 20 km and Delhi airport as 31 to 50 km. ESTABLISHED: bird sanctuary from the early 1970s, national park since July 1991. Map points are approximate."
+}

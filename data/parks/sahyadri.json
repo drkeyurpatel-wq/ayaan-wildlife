@@ -1,0 +1,520 @@
+{
+  "slug": "sahyadri",
+  "name": "Sahyadri Tiger Reserve (Koyna and Chandoli)",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve",
+    "Koyna Wildlife Sanctuary and Chandoli National Park are part of the Western Ghats UNESCO World Heritage Site",
+    "Important Bird Areas (BirdLife): Koyna and Chandoli"
+  ],
+  "state": "Maharashtra",
+  "districts": [
+    "Satara",
+    "Sangli",
+    "Kolhapur",
+    "Ratnagiri"
+  ],
+  "center": {
+    "lat": 17.49,
+    "lng": 73.81
+  },
+  "area_sq_km": 1165.57,
+  "established": 2010,
+  "summary": "Steep, wet Western Ghats forest around the Koyna and Chandoli reservoirs, with plateaus, cliffs and hill forts. It is not a classic tiger safari: visitors take a forest vehicle ride at Chandoli, or cross the lake by boat from Bamnoli and climb Vasota Fort. Tigers are being brought back, including animals moved here from Tadoba and Pench, but you are very unlikely to see one.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen",
+    "moist_deciduous",
+    "grassland"
+  ],
+  "forest_notes": "Evergreen and semi-evergreen forest in the valleys, moist deciduous forest on lower slopes, and open rocky plateaus that flower after the rains.",
+  "flagship_species": [
+    "Bengal Tiger",
+    "Gaur",
+    "Indian Giant Squirrel"
+  ],
+  "mammals": [
+    {
+      "name": "Gaur (Indian Bison)",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Black-footed Gray Langur",
+      "scientific": "Semnopithecus hypoleucos",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Dhole (Indian Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Leopard Cat",
+      "scientific": "Prionailurus bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Rock Python",
+    "Spectacled Cobra",
+    "Koyna Toad (found only in this part of the Western Ghats)"
+  ],
+  "birds": {
+    "species_count": 244,
+    "resident": [
+      {
+        "name": "Malabar Pied Hornbill",
+        "scientific": "Anthracoceros coronatus"
+      },
+      {
+        "name": "Asian Fairy-bluebird",
+        "scientific": "Irena puella"
+      },
+      {
+        "name": "Heart-spotted Woodpecker",
+        "scientific": "Hemicircus canente"
+      },
+      {
+        "name": "Rufous Woodpecker",
+        "scientific": "Micropternus brachyurus"
+      },
+      {
+        "name": "Brown-capped Pygmy Woodpecker",
+        "scientific": "Yungipicus nanus"
+      },
+      {
+        "name": "Crested Goshawk",
+        "scientific": "Accipiter trivirgatus"
+      },
+      {
+        "name": "Large-tailed Nightjar",
+        "scientific": "Caprimulgus macrurus"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "Malabar Whistling Thrush",
+        "scientific": "Myophonus horsfieldii"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Blue Robin",
+        "scientific": "Larvivora brunnea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia, Siberia and the Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Booted Eagle",
+        "scientific": "Hieraaetus pennatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and southern Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Oriental Dwarf Kingfisher",
+        "scientific": "Ceyx erithaca",
+        "kind": "summer_visitor",
+        "months_present": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Farther south along the Western Ghats (arrives with the monsoon)",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://www.sahyadritigers.org/aboutstr.php",
+      "https://en.wikipedia.org/wiki/Koyna_Wildlife_Sanctuary",
+      "https://datazone.birdlife.org/site/factsheet/koyna-wildlife-sanctuary-iba-india",
+      "https://datazone.birdlife.org/site/factsheet/chandoli-national-park-iba-india/details",
+      "https://www.keybiodiversityareas.org/en/site/factsheet/18269/site"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Closed in the monsoon, from about 15 June. Reopening is in October; Chandoli has opened as late as 15 October.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://sahyadritr.org/",
+      "https://www.lokmat.com/kolhapur/chandoli-national-park-open-for-tourists-forest-department-bus-facility-for-jungle-safari-a746/",
+      "https://thelivenagpur.com/2026/05/24/wildlife-sanctuaries-to-stay-open-for-tourists-during-monsoon/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Chandoli (Manadur ticket counter)",
+      "lat": 17.14,
+      "lng": 73.87,
+      "zones": [
+        "Chandoli: vehicle rides to the Zolambi plateau side"
+      ],
+      "nearest_railway": {
+        "name": "Karad",
+        "code": "KRD",
+        "distance_km": 50
+      },
+      "major_railway": {
+        "name": "Chhatrapati Shahu Maharaj Terminus, Kolhapur",
+        "code": "KOP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Kolhapur Airport",
+        "iata": "KLH",
+        "distance_km": null
+      },
+      "highway": "NH 48 to Karad or Peth Naka, then state roads by Shirala",
+      "nearest_town": "Shirala"
+    },
+    {
+      "name": "Bamnoli–Munavale (boats and Vasota Fort)",
+      "lat": 17.73,
+      "lng": 73.76,
+      "zones": [
+        "Vasota Fort trek",
+        "Shivsagar lake boats"
+      ],
+      "nearest_railway": {
+        "name": "Satara",
+        "code": "STR",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Pune Junction",
+        "code": "PUNE",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Pune Airport",
+        "iata": "PNQ",
+        "distance_km": null
+      },
+      "highway": "NH 48 to Satara, then the Kas–Bamnoli road",
+      "nearest_town": "Satara"
+    },
+    {
+      "name": "Koyna–Helwak (Rasati)",
+      "lat": 17.4,
+      "lng": 73.74,
+      "zones": [
+        "Koyna–Helwak"
+      ],
+      "nearest_railway": {
+        "name": "Chiplun",
+        "code": "CHI",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Karad",
+        "code": "KRD",
+        "distance_km": 60
+      },
+      "nearest_airport": {
+        "name": "Kolhapur Airport",
+        "iata": "KLH",
+        "distance_km": null
+      },
+      "highway": "NH 166E (Karad–Koynanagar–Chiplun)",
+      "nearest_town": "Koynanagar"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "bus",
+      "boat",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Chandoli vehicle ride, morning",
+        "time": "07:00–10:00",
+        "months": "Oct–Jun",
+        "note": "About 3 hours."
+      },
+      {
+        "name": "Chandoli vehicle ride, evening",
+        "time": "15:00–18:00",
+        "months": "Oct–Jun",
+        "note": "Listed by travel guides; the national tourism site lists the morning slot."
+      },
+      {
+        "name": "Vasota Fort boat and trek",
+        "time": "Entry 07:30–13:30",
+        "months": "Oct–May",
+        "note": "Boat from Bamnoli or Munavale, forest check, then a steep climb with a return the same day."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Chandoli forest vehicle ride, per adult",
+        "indian_inr": 250,
+        "foreigner_inr": null,
+        "note": "About ₹200 for children; includes entry and guide. Needs a minimum group for the larger vehicle.",
+        "as_of": "Older news reports, repeated on a local operator's page; year not confirmed"
+      },
+      {
+        "item": "Chandoli private open jeep, 1–6 people",
+        "indian_inr": 3500,
+        "foreigner_inr": null,
+        "note": "Extra: permit ₹250 a person, guide ₹300, road tax ₹500.",
+        "as_of": "Local operator's page, date not shown; seen December 2026"
+      },
+      {
+        "item": "Vasota forest entry, per person",
+        "indian_inr": 100,
+        "foreigner_inr": null,
+        "note": "Camera ₹50.",
+        "as_of": "Visitor report, February 2026"
+      }
+    ],
+    "extra_costs": "Boats to the Vasota trail are hired whole, at roughly ₹1,500–3,000 a boat depending on size. The Kandat zone was listed with no entry fee.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://www.sahyadritigers.org/booking.php",
+      "authority": "Maharashtra Forest Department, Sahyadri Tiger Reserve, Kolhapur",
+      "note": "The national tiger authority lists this as the reserve's site. It gives a phone line for bookings: +91 77589 25301. Field Director's office, Kolhapur: 0231-2542766. Many visitors buy tickets at the zone counter. Bring government photo ID, which is needed for the Vasota permit.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://ntca.gov.in/tiger-reserves/",
+      "https://www.sahyadritigers.org/booking.php",
+      "https://sahyadritr.org/",
+      "https://sahyadritr.org/chandoli/",
+      "https://sahyadritr.org/bamnoli-munavale/",
+      "https://sahyadritr.org/kandat/",
+      "https://www.incredibleindia.gov.in/en/maharashtra/kolhapur/chandoli-national-park",
+      "https://durgbharari.in/vasota/",
+      "https://mumbaitreks.com/vasota-fort-trek-guide/",
+      "https://www.tripadvisor.com/Attraction_Review-g1162199-d6974710-Reviews-or10-Vasota_Fort-Satara_Satara_District_Maharashtra.html",
+      "https://www.chandolibirdwingecotourism.com/safari-booking/zolambi-gate",
+      "https://www.esakal.com/tourism/chandoli-sanctuary-open-for-tourists-from-today-forest-department-sangli-bam92"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Chandoli Resort",
+        "address": "Mandur-Jadhavwadi, Shirala, Sangli district 415415",
+        "phone": "094033 31644",
+        "website": "https://chandoliresort.com/contact-us/",
+        "note": "Close to the Chandoli ticket counter. Second number: 094034 41644."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Jungle Mist Resort",
+        "address": "Chandoli Phata, near Mandur, Shirala, Sangli district",
+        "phone": "+91 91252 68989",
+        "website": null,
+        "note": "Phone is from a directory, so it may not be current."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "MTDC Koyna Lake (Maharashtra Tourism)",
+        "address": "Mauje Humbarli, Koynanagar, Patan, Satara district 415207",
+        "phone": "90826 83329",
+        "website": "https://www.mtdc.co/en/stays/mtdc-koyna-lake",
+        "note": "State tourism resort above Koyna lake. Second number: 93243 17616."
+      },
+      {
+        "name": "Village homestays and tents, Koyna backwaters",
+        "address": "Shindi and Arav villages, Satara district",
+        "phone": null,
+        "website": "https://www.sahyadritigers.org/accommodation.php",
+        "note": "Simple stays with local families, listed by the reserve. Arrange them through the reserve office."
+      }
+    ],
+    "sources": [
+      "https://chandoliresort.com/contact-us/",
+      "https://yappe.in/maharashtra/chandoli/jungle-mist-resort/944509",
+      "https://www.mtdc.co/en/stays/mtdc-koyna-lake",
+      "https://www.sahyadritigers.org/accommodation.php"
+    ]
+  },
+  "rules": [
+    "Carry government photo ID and register at the forest check post",
+    "Take a guide; paths are steep and phone signal is poor",
+    "No overnight camping in the forest or on Vasota Fort",
+    "Wear a life jacket on the boats and start back in time for the last boat",
+    "Mobile phones are barred in the core tourism areas of tiger reserves by a November 2025 Supreme Court order",
+    "Carry all plastic back with you"
+  ],
+  "confidence_notes": "We could not confirm a current official price list. Some Chandoli rates are several years old and the Vasota fee comes from a visitor, so ask before you go. No separate rate for foreign visitors was found. A second website also presents itself as the reserve and says bookings are open for October 2026 to March 2027, so if the two disagree, phone the Kolhapur office.",
+  "research_notes": "WHAT TO EXPECT: this is a landscape and trekking trip, not a tiger safari. Local news in 2026 put the number of tigers at about ten in the whole reserve. PRICES: no current official rate card could be confirmed; Chandoli figures are partly several years old and the Vasota fee is from a visitor. No separate foreign visitor rate was found. TWO SITES: sahyadritigers.org is the one named by the national tiger authority; sahyadritr.org also presents itself as the reserve and says bookings are open for October 2026 to March 2027. If they disagree, phone the Kolhapur office. ZONES: the reserve also lists Kandat, Paneri–Bhosgaon, Kusawade–Karvat and Amba, where there may be no vehicle or guide on the spot. AREA: about 600 sq km is core and 565 sq km buffer. NIGHT SAFARI: not available; the Supreme Court ordered an end to night tourism in tiger reserves in November 2025. Resident birds, migrant months and origins, conservation status and sighting chances follow standard field knowledge for this region rather than an official park checklist. Coordinates and distances are approximate."
+}

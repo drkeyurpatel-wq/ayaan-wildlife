@@ -1,99 +1,105 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import GateMap from "@/components/GateMap";
+import ThisMonth from "@/components/ThisMonth";
+import Track from "@/components/Track";
 import { CHANCE, FOREST, MONTHS, TYPE, monthList, rupees } from "@/lib/labels";
-import { allParks, getPark } from "@/lib/parks";
-import type { Gate, Station, Stay } from "@/lib/types";
+import { allParks, getPark, photoOf, shortOf } from "@/lib/parks";
+import { status } from "@/lib/season";
+import { SITE } from "@/lib/site";
+import { trackFor } from "@/lib/tracks";
+import type { Animal, Gate, Migrant, Station, Stay } from "@/lib/types";
 
+export const dynamicParams = false;
 export function generateStaticParams() { return allParks().map((p) => ({ slug: p.slug })); }
-export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const p = getPark((await params).slug);
-  return p ? { title: p.name, description: p.summary } : {};
+  if (!p) return {};
+  const photo = photoOf(p.slug), title = `${shortOf(p)}, ${p.state}: when to go and how to book`;
+  return {
+    title, description: p.summary, alternates: { canonical: `/parks/${p.slug}` },
+    openGraph: { title, description: p.summary, images: photo ? [{ url: `/photos/${photo.file}.webp`, width: photo.width, height: photo.height, alt: photo.alt }] : [{ url: "/og.png", width: 1200, height: 630 }] },
+  };
 }
 
 export default async function ParkPage({ params }: { params: Promise<{ slug: string }> }) {
   const p = getPark((await params).slug);
   if (!p) notFound();
+  const short = shortOf(p), track = trackFor(p.flagship_species), photo = photoOf(p.slug);
   const gates = p.gates.filter((g) => typeof g.lat === "number" && typeof g.lng === "number") as (Gate & { lat: number; lng: number })[];
-  const sources = [...new Set([...p.safari.sources, ...p.season.sources, ...p.birds.sources, ...p.stays.sources])];
-  const book = p.safari.booking;
+  const sources = [...new Set([...p.safari.sources, ...p.season.sources, ...p.birds.sources, ...p.stays.sources])].filter(isWeb);
+  const book = p.safari.booking, bookUrl = isWeb(book.official_url) ? book.official_url! : null;
+  const g0 = p.gates[0];
+  const stays = p.stays.premium.length + p.stays.budget.length + p.stays.homestay_or_government.length;
+  const about = { "@context": "https://schema.org", "@type": "TouristAttraction", name: p.name, description: p.summary, url: `${SITE}/parks/${p.slug}`, geo: { "@type": "GeoCoordinates", latitude: p.center.lat, longitude: p.center.lng }, address: { "@type": "PostalAddress", addressRegion: p.state, addressCountry: "IN" } };
 
   return (
     <main className="park">
-      <header className="park-head">
-        <p className="crumbs"><Link href="/">Map</Link> / {p.state}</p>
-        <h1>{p.name}</h1>
-        <p className="lede">{p.summary}</p>
-        <dl className="facts">
-          <div><dt>Kind</dt><dd>{TYPE[p.type] ?? p.type}</dd></div>
-          <div><dt>State</dt><dd>{p.state}{p.districts.length ? ` (${p.districts.join(", ")})` : ""}</dd></div>
-          {p.area_sq_km ? <div><dt>Area</dt><dd>{p.area_sq_km.toLocaleString("en-IN")} sq km</dd></div> : null}
-          {p.established ? <div><dt>Protected since</dt><dd>{p.established}</dd></div> : null}
-          <div><dt>Landscape</dt><dd>{p.forest_types.map((f) => FOREST[f] ?? f).join(", ") || "Not recorded"}</dd></div>
-        </dl>
-        {p.designations.length > 0 && <ul className="tags">{p.designations.map((d) => <li key={d}>{d}</li>)}</ul>}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(about).replace(/</g, "\\u003c") }} />
+      <header className={photo ? "hero has-photo" : "hero"}>
+        <div className="hero-text">
+          <p className="crumbs"><Link href={`/?state=${encodeURIComponent(p.state)}`}>{p.state}</Link></p>
+          <h1>{short}</h1>
+          {p.name !== short && <p className="full">{p.name}</p>}
+          <p className="lede">{p.summary}</p>
+        </div>
+        {photo ? (
+          <figure>
+            <img src={`/photos/${photo.file}.webp`} srcSet={`/photos/${photo.file}-s.webp 480w, /photos/${photo.file}.webp ${photo.width}w`} sizes="(max-width: 860px) 100vw, 50vw" width={photo.width} height={photo.height} alt={photo.alt} fetchPriority="high" />
+            <figcaption>{photo.source ? <a href={photo.source} rel="noopener" target="_blank">Photo: {photo.credit}</a> : <>Photo: {photo.credit}</>}{photo.license && <>, {photo.license_url ? <a href={photo.license_url} rel="noopener license" target="_blank">{photo.license}</a> : photo.license}</>}</figcaption>
+          </figure>
+        ) : <div className="trail" aria-hidden="true">{[0, 1, 2, 3, 4, 5, 6].map((i) => <Track key={i} kind={track} />)}</div>}
       </header>
 
+      <dl className="quick">
+        <div><dt>Right now</dt><dd><ThisMonth open_months={p.season.open_months} best_months={p.season.best_months} /></dd></div>
+        <div><dt>Known for</dt><dd>{p.flagship_species.slice(0, 3).map((s) => s.replace(/\s*\([^)]*\)/g, "")).join(", ") || "Not recorded"}</dd></div>
+        <div><dt>Nearest station</dt><dd>{station(g0?.nearest_railway)}</dd></div>
+        <div><dt>Nearest airport</dt><dd>{station(g0?.nearest_airport)}</dd></div>
+      </dl>
+      <p className="row actions">
+        {bookUrl ? <a className="btn" href={bookUrl} rel="noopener" target="_blank">{isGov(bookUrl) ? "Book on the government site" : "Open the booking site"}</a> : <a className="btn" href="#safari">See how to arrange entry</a>}
+        <Link className="btn quiet" href={`/plan?park=${p.slug}`}>Plan a trip here</Link>
+      </p>
+
       <nav className="jump" aria-label="On this page">
-        <a href="#when">When to go</a><a href="#animals">Animals</a><a href="#birds">Birds</a><a href="#reach">Getting there</a><a href="#safari">Safari and booking</a><a href="#stay">Where to stay</a>
+        <a href="#when">When</a><a href="#safari">Safari</a><a href="#reach">Getting there</a><a href="#animals">Animals</a><a href="#birds">Birds</a>{stays > 0 && <a href="#stay">Stays</a>}
       </nav>
 
       <section id="when">
         <h2>When to go</h2>
-        <div className="year" role="img" aria-label={`Open ${monthList(p.season.open_months)}. Best ${monthList(p.season.best_months)}.`}>
-          {MONTHS.map((m, i) => {
-            const n = i + 1;
-            const st = p.season.best_months.includes(n) ? "best" : p.season.open_months.includes(n) ? "open" : p.season.open_months.length ? "closed" : "unknown";
-            return <div key={m} className={`m m-${st}`}><span>{m}</span></div>;
-          })}
-        </div>
-        <p className="key"><span><i className="sw m-best" />Best months</span><span><i className="sw m-open" />Open</span><span><i className="sw m-closed" />Closed</span></p>
+        <ol className="year">
+          {MONTHS.map((m, i) => { const st = status(p.season, i + 1); return <li key={m} className={`s-${st}`}>{m}<span className="sr">: {st === "unknown" ? "not confirmed" : st}</span></li>; })}
+        </ol>
+        <p className="key" aria-hidden="true"><span><i className="dot s-best" />Best months</span><span><i className="dot s-open" />Open</span><span><i className="dot s-closed" />Closed</span></p>
         <dl className="rows">
-          <div><dt>Best months</dt><dd>{monthList(p.season.best_months)}</dd></div>
           <div><dt>Open</dt><dd>{monthList(p.season.open_months)}</dd></div>
           {p.season.closed_period && <div><dt>Closed</dt><dd>{p.season.closed_period}</dd></div>}
           {p.season.weekly_closure && <div><dt>Weekly closure</dt><dd>{p.season.weekly_closure}</dd></div>}
         </dl>
-        <p><Link className="btn ghost" href={`/plan?park=${p.slug}`}>Plan a trip here</Link></p>
       </section>
 
-      <section id="animals">
-        <h2>Animals</h2>
-        {p.forest_notes && <p className="note">{p.forest_notes}</p>}
-        {p.mammals.length ? (
-          <table className="tbl">
-            <thead><tr><th>Animal</th><th>Chance of seeing it</th><th>Status</th></tr></thead>
-            <tbody>{p.mammals.map((m) => (
-              <tr key={m.name}><td>{m.name}{m.scientific && <em>{m.scientific}</em>}</td>
-                <td>{m.sighting_chance ? <span className={`chance c-${m.sighting_chance}`}>{CHANCE[m.sighting_chance]}</span> : "—"}</td>
-                <td>{iucn(m.iucn)}</td></tr>))}</tbody>
-          </table>
-        ) : <p className="note">No animal list yet for this park.</p>}
-        {p.reptiles_and_others.length > 0 && <p><strong>Also here:</strong> {p.reptiles_and_others.join(", ")}.</p>}
-      </section>
-
-      <section id="birds">
-        <h2>Birds</h2>
+      <section id="safari">
+        <h2>Safari and booking</h2>
+        <p className="check">{p.safari.last_verified ? `Checked against the official page on ${fmt(p.safari.last_verified)}. ` : `Collected from web searches${p.safari.collected_on ? ` on ${fmt(p.safari.collected_on)}` : ""} and not yet checked against the official page. `}Confirm timings, prices and phone numbers before you travel or pay.</p>
         <dl className="rows">
-          {p.birds.species_count ? <div><dt>Species recorded</dt><dd>About {p.birds.species_count}</dd></div> : null}
-          <div><dt>Best birding</dt><dd>{monthList(p.birds.best_birding_months)}</dd></div>
+          <div><dt>Where to book</dt><dd>
+            {bookUrl ? <><a href={bookUrl} rel="noopener" target="_blank">{host(bookUrl)}</a>{book.authority ? `, run by ${book.authority}` : ""}{!isGov(bookUrl) && <small>This is not a .gov.in address. {book.confirmed_official ? "We believe the park or its forest department runs it" : "We could not confirm who runs it"}, so call the park office before you pay.</small>}</> : "No official online booking found."}
+            {book.note && <small>{book.note}</small>}
+          </dd></div>
+          {p.safari.advance_booking_window && <div><dt>How far ahead</dt><dd>{p.safari.advance_booking_window}</dd></div>}
+          {p.safari.types.length > 0 && <div><dt>Ways to go in</dt><dd>{p.safari.types.join(", ")}</dd></div>}
+          {p.safari.extra_costs && <div><dt>Extra costs</dt><dd>{p.safari.extra_costs}</dd></div>}
         </dl>
-        {p.birds.migratory.length > 0 && (<>
-          <h3>Visitors, and the months they are here</h3>
-          <div className="scroll">
-            <table className="cal">
-              <thead><tr><th>Bird</th>{MONTHS.map((m) => <th key={m} title={m}>{m[0]}</th>)}<th>Comes from</th></tr></thead>
-              <tbody>{p.birds.migratory.map((b) => (
-                <tr key={b.name}><td>{b.name}{b.scientific && <em>{b.scientific}</em>}</td>
-                  {MONTHS.map((_, i) => <td key={i} className={b.months_present?.includes(i + 1) ? "here" : ""} aria-label={b.months_present?.includes(i + 1) ? `Here in ${MONTHS[i]}` : undefined} />)}
-                  <td className="from">{b.comes_from || "—"}{b.flyway ? <small>{b.flyway}</small> : null}</td></tr>))}</tbody>
-            </table>
-          </div>
-          <p><Link href="/?birds=1">See the migration routes on the map</Link></p>
-        </>)}
-        {p.birds.resident.length > 0 && (<>
-          <h3>Here all year</h3>
-          <ul className="cols">{p.birds.resident.map((b) => <li key={b.name}>{b.name}{b.scientific && <em>{b.scientific}</em>}</li>)}</ul>
+        <div className="two">
+          {p.safari.slots.length > 0 && <div><h3>Timings</h3><ul className="lines">{p.safari.slots.map((s, i) => <li key={i}><strong>{s.time || "Time not known"}</strong><span>{[s.name, s.months].filter(Boolean).join(", ")}{s.note ? <small>{s.note}</small> : null}</span></li>)}</ul></div>}
+          {p.rules.length > 0 && <div><h3>Park rules</h3><ul className="rules">{p.rules.map((r) => <li key={r}>{r}</li>)}</ul></div>}
+        </div>
+        {p.safari.prices.length > 0 && (<>
+          <h3>Prices</h3>
+          <div className="scroll" tabIndex={0} role="group" aria-label="Prices table"><table><thead><tr><th scope="col">What</th><th scope="col">Indian visitors</th><th scope="col">Foreign visitors</th></tr></thead>
+            <tbody>{p.safari.prices.map((s, i) => <tr key={i}><th scope="row">{s.item || "Not named"}{s.note ? <small>{s.note}</small> : null}{s.as_of ? <small>As of {s.as_of}</small> : null}</th><td>{rupees(s.indian_inr)}</td><td>{rupees(s.foreigner_inr)}</td></tr>)}</tbody></table></div>
         </>)}
       </section>
 
@@ -104,82 +110,117 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
           <div className="gates">{p.gates.map((g) => (
             <article key={g.name}>
               <h3>{g.name}</h3>
-              {g.zones?.length ? <p className="note">Zones: {g.zones.join(", ")}</p> : null}
-              <dl className="rows">
-                <div><dt>Railway station</dt><dd>{station(g.nearest_railway)}{g.major_railway?.name ? <><br />Bigger station: {station(g.major_railway)}</> : null}</dd></div>
-                <div><dt>Airport</dt><dd>{station(g.nearest_airport)}</dd></div>
-                <div><dt>Highway</dt><dd>{g.highway || "Not found"}</dd></div>
-                {g.nearest_town && <div><dt>Nearest town</dt><dd>{g.nearest_town}</dd></div>}
+              {g.zones?.length ? <p className="note">For {g.zones.join(", ")}</p> : null}
+              <dl className="rows tight">
+                <div><dt>Train</dt><dd>{station(g.nearest_railway)}{g.major_railway?.name ? <small>Bigger station: {station(g.major_railway)}</small> : null}</dd></div>
+                <div><dt>Flight</dt><dd>{station(g.nearest_airport)}</dd></div>
+                <div><dt>Road</dt><dd>{g.highway || "Not found"}</dd></div>
+                {g.nearest_town && <div><dt>Town</dt><dd>{g.nearest_town}</dd></div>}
               </dl>
-              {typeof g.lat === "number" && typeof g.lng === "number" && <a href={`https://www.google.com/maps/dir/?api=1&destination=${g.lat},${g.lng}`} rel="noopener" target="_blank">Directions to this gate</a>}
+              {typeof g.lat === "number" && typeof g.lng === "number" && <a className="go" href={`https://www.google.com/maps/dir/?api=1&destination=${g.lat},${g.lng}`} rel="noopener" target="_blank">Directions to this gate</a>}
             </article>))}</div>
         ) : <p className="note">Gate details not found yet.</p>}
       </section>
 
-      <section id="safari">
-        <h2>Safari and booking</h2>
-        <div className="book">
-          {book.official_url ? (<>
-            <a className="btn" href={book.official_url} rel="noopener" target="_blank">{isGov(book.official_url) ? "Book on the government site" : "Open the booking site"}</a>
-            <p>{book.authority ? `Run by ${book.authority}. ` : ""}<span className="url">{host(book.official_url)}</span></p>
-            {!isGov(book.official_url) && <p className="note">This is not a .gov.in address. We believe the park or forest department runs it, but call the park office before you pay.</p>}
-          </>) : <p><strong>No official online booking found.</strong></p>}
-          {book.note && <p>{book.note}</p>}
-          {p.safari.advance_booking_window && <p><strong>How far ahead:</strong> {p.safari.advance_booking_window}</p>}
-        </div>
-        {p.safari.types.length > 0 && <p><strong>Ways to go in:</strong> {p.safari.types.join(", ")}</p>}
-        {p.safari.slots.length > 0 && (<>
-          <h3>Timings</h3>
-          <table className="tbl"><thead><tr><th>Slot</th><th>Time</th><th>When</th></tr></thead>
-            <tbody>{p.safari.slots.map((s, i) => <tr key={i}><td>{s.name || "—"}</td><td>{s.time || "—"}</td><td>{s.months || ""}{s.note ? <small>{s.note}</small> : null}</td></tr>)}</tbody></table>
-        </>)}
-        {p.safari.prices.length > 0 && (<>
-          <h3>Prices</h3>
-          <div className="scroll"><table className="tbl"><thead><tr><th>What</th><th>Indian visitors</th><th>Foreign visitors</th></tr></thead>
-            <tbody>{p.safari.prices.map((s, i) => <tr key={i}><td>{s.item || "—"}{s.note ? <small>{s.note}</small> : null}{s.as_of ? <small>As of {s.as_of}</small> : null}</td><td>{rupees(s.indian_inr)}</td><td>{rupees(s.foreigner_inr)}</td></tr>)}</tbody></table></div>
-        </>)}
-        {p.safari.extra_costs && <p><strong>Extra costs:</strong> {p.safari.extra_costs}</p>}
-        <p className="verified">Timings and prices change every season. {p.safari.last_verified ? `Checked against the official page on ${fmt(p.safari.last_verified)}. ` : `Collected from web searches${p.safari.collected_on ? ` on ${fmt(p.safari.collected_on)}` : ""} and not yet checked against the official page. `}Confirm timings, prices and phone numbers before you travel or pay.</p>
-        {p.rules.length > 0 && (<><h3>Park rules</h3><ul className="rules">{p.rules.map((r) => <li key={r}>{r}</li>)}</ul></>)}
+      <section id="animals">
+        <h2>Animals</h2>
+        <p className="note">{p.forest_types.map((f) => FOREST[f] ?? f).join(", ")}.{p.forest_notes ? ` ${p.forest_notes}` : ""}</p>
+        {p.mammals.length ? (
+<>
+          <Beasts list={p.mammals.slice(0, 8)} />
+          {p.mammals.length > 8 && <details><summary>{p.mammals.length - 8} more {p.mammals.length === 9 ? "animal" : "animals"}</summary><Beasts list={p.mammals.slice(8)} /></details>}
+          </>
+        ) : <p className="note">No animal list yet for this park.</p>}
+        {p.reptiles_and_others.length > 0 && <p><strong>Also here:</strong> {p.reptiles_and_others.join(", ")}.</p>}
       </section>
 
-      <section id="stay">
-        <h2>Where to stay</h2>
-        <p className="note">Call the property to reserve. This guide takes no commission and has no booking links.</p>
-        <div className="stays">
-          <StayGroup title="Top-end lodges" list={p.stays.premium} />
-          <StayGroup title="Good value" list={p.stays.budget} />
-          <StayGroup title="Homestays and government rest houses" list={p.stays.homestay_or_government} />
-        </div>
+      <section id="birds">
+        <h2>Birds</h2>
+        <p className="note">{p.birds.species_count ? `About ${p.birds.species_count} species recorded. ` : ""}Best birding: {monthList(p.birds.best_birding_months)}.</p>
+        {p.birds.migratory.length > 0 && (<>
+          <h3>Visitors, and the months they are here</h3>
+          <div className="visitors">
+            <p className="vhead" aria-hidden="true"><span className="strip12">{MONTHS.map((m) => <i key={m}>{m[0]}</i>)}</span></p>
+            <Visitors list={p.birds.migratory.slice(0, 6)} />
+            {p.birds.migratory.length > 6 && <details><summary>{p.birds.migratory.length - 6} more visiting {p.birds.migratory.length === 7 ? "bird" : "birds"}</summary><Visitors list={p.birds.migratory.slice(6)} /></details>}
+          </div>
+          <p><Link href="/?birds=1">See the migration routes on the map</Link></p>
+        </>)}
+        {p.birds.resident.length > 0 && (
+          <details><summary>{p.birds.resident.length} birds that live here all year</summary>
+            <ul className="cols">{p.birds.resident.map((b) => <li key={b.name}>{b.name}{b.scientific && <em>{b.scientific}</em>}</li>)}</ul>
+          </details>
+        )}
       </section>
+
+      {stays > 0 && (
+        <section id="stay">
+          <h2>Where to stay</h2>
+          <p className="note">Call the property to reserve. This guide takes no commission and has no booking links.</p>
+          <div className="stays">
+            <StayGroup title="Top-end lodges" list={p.stays.premium} />
+            <StayGroup title="Good value" list={p.stays.budget} />
+            <StayGroup title="Homestays and government rest houses" list={p.stays.homestay_or_government} />
+          </div>
+        </section>
+      )}
 
       <section className="small">
-        {p.confidence_notes && (<><h2>What we could not confirm</h2><p>{p.confidence_notes}</p></>)}
-        {sources.length > 0 && (<><h2>Sources</h2><ul className="sources">{sources.map((s) => <li key={s}><a href={s} rel="noopener nofollow" target="_blank">{host(s)}</a></li>)}</ul></>)}
+        <h2>About this park</h2>
+        <dl className="rows">
+          <div><dt>Kind</dt><dd>{[TYPE[p.type] ?? p.type, ...p.designations].join(", ")}</dd></div>
+          {p.districts.length > 0 && <div><dt>Districts</dt><dd>{p.districts.join(", ")}</dd></div>}
+          {p.area_sq_km ? <div><dt>Area</dt><dd>{p.area_sq_km.toLocaleString("en-IN")} sq km</dd></div> : null}
+          {p.established ? <div><dt>Protected since</dt><dd>{p.established}</dd></div> : null}
+        </dl>
+        {p.confidence_notes && <details><summary>What we could not confirm</summary><p>{p.confidence_notes}</p></details>}
+        {sources.length > 0 && <details><summary>{sources.length} sources</summary><p className="note">Some of these are private travel sites. Book only through the link under Safari and booking.</p><ul className="sources">{sources.map((s) => <li key={s}><a href={s} rel="noopener nofollow" target="_blank">{host(s)}</a></li>)}</ul></details>}
       </section>
     </main>
   );
 }
 
-const isGov = (u: string) => /\.(gov|nic)\.in$/.test(new URL(u).hostname);
+function Beasts({ list }: { list: Animal[] }) {
+  return (
+    <table className="beasts">
+      <thead><tr><th scope="col">Animal</th><th scope="col">Chance of seeing it</th><th scope="col">Status</th></tr></thead>
+      <tbody>{list.map((m) => (
+        <tr key={m.name}><th scope="row">{m.name}{m.scientific && <em>{m.scientific}</em>}</th>
+          <td>{m.sighting_chance ? <span className={`chance c-${m.sighting_chance}`}>{CHANCE[m.sighting_chance]}</span> : "Not known"}</td>
+          <td>{iucn(m.iucn)}</td></tr>))}</tbody>
+    </table>
+  );
+}
+
+function Visitors({ list }: { list: Migrant[] }) {
+  return (
+    <ul>{list.map((b) => (
+      <li key={b.name}>
+        <span><strong>{b.name}</strong>{b.scientific && <em>{b.scientific}</em>}{b.comes_from && <small>From {b.comes_from}{b.flyway ? ` (${b.flyway})` : ""}</small>}</span>
+        <span className="strip12 bars" role="img" aria-label={`Here ${monthList(b.months_present ?? [])}`}>{MONTHS.map((m, i) => <i key={m} className={b.months_present?.includes(i + 1) ? "here" : ""} />)}</span>
+      </li>))}</ul>
+  );
+}
 
 function StayGroup({ title, list }: { title: string; list: Stay[] }) {
+  if (!list.length) return null;
   return (
     <div>
       <h3>{title}</h3>
-      {list.length === 0 ? <p className="note">None found yet.</p> : (
-        <ul>{list.map((s) => (
-          <li key={s.name}><strong>{s.name}</strong>
-            {s.note && <span>{s.note}</span>}
-            {s.address && <span>{s.address}</span>}
-            {s.phone && <a href={`tel:${s.phone.split(/[,/]/)[0].replace(/[^+\d]/g, "")}`}>{s.phone}</a>}
-          </li>))}</ul>)}
+      <ul>{list.map((s) => (
+        <li key={s.name}><strong>{s.name}</strong>
+          {s.note && <span>{s.note}</span>}
+          {s.address && <span>{s.address}</span>}
+          {s.phone && <a href={`tel:${s.phone.split(/[,/;]/)[0].replace(/[^+\d]/g, "")}`}>{s.phone}</a>}
+        </li>))}</ul>
     </div>
   );
 }
 
+const isWeb = (u?: string | null): boolean => { try { return !!u && /^https?:$/.test(new URL(u).protocol); } catch { return false; } };
+const isGov = (u: string) => /\.(gov|nic)\.in$/.test(new URL(u).hostname);
+const host = (u: string) => new URL(u).hostname.replace(/^www\./, "");
 const station = (s?: Station | null) => !s?.name ? "Not found" : `${s.name}${s.code || s.iata ? ` (${s.code || s.iata})` : ""}${typeof s.distance_km === "number" ? `, ${s.distance_km} km` : ""}`;
 const IUCN: Record<string, string> = { CR: "Critically endangered", EN: "Endangered", VU: "Vulnerable", NT: "Near threatened", LC: "Least concern", DD: "Data deficient" };
-const iucn = (c?: string | null) => (c ? IUCN[c] ?? c : "—");
-const host = (u: string) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return u; } };
+const iucn = (c?: string | null) => (c ? IUCN[c] ?? c : "Not listed");
 const fmt = (d: string) => { const t = new Date(d); return isNaN(+t) ? d : t.toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" }); };

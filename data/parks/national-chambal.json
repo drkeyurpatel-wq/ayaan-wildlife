@@ -1,0 +1,440 @@
+{
+  "slug": "national-chambal",
+  "name": "National Chambal Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Madhya Pradesh",
+  "districts": [
+    "Morena",
+    "Bhind",
+    "Sheopur",
+    "Agra (Uttar Pradesh)",
+    "Etawah (Uttar Pradesh)",
+    "Dholpur (Rajasthan)",
+    "Sawai Madhopur (Rajasthan)"
+  ],
+  "center": {
+    "lat": 26.77,
+    "lng": 78.64
+  },
+  "area_sq_km": 5400,
+  "established": 1979,
+  "summary": "A long, clean stretch of the Chambal River shared by Madhya Pradesh, Rajasthan and Uttar Pradesh, and the world's most important home of the gharial. There is no jeep safari here: you go out by motor boat, past sandbanks with basking gharials, mugger crocodiles, turtles and flocks of river birds. Gangetic river dolphins also live here, though a glimpse takes luck.",
+  "forest_types": [
+    "wetland",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Open river with sandbanks, bordered by deep ravines and thorn scrub of khair, palash and ber.",
+  "flagship_species": [
+    "Gharial",
+    "Gangetic River Dolphin",
+    "Indian Skimmer"
+  ],
+  "mammals": [
+    {
+      "name": "Gangetic River Dolphin",
+      "scientific": "Platanista gangetica",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    }
+  ],
+  "reptiles_and_others": [
+    "Gharial (Critically Endangered; seen on most boat trips)",
+    "Mugger Crocodile",
+    "Red-crowned Roof Turtle (Critically Endangered)",
+    "Indian Flapshell Turtle",
+    "Indian Tent Turtle",
+    "Monitor Lizard"
+  ],
+  "birds": {
+    "species_count": 320,
+    "resident": [
+      {
+        "name": "Indian Skimmer",
+        "scientific": "Rynchops albicollis"
+      },
+      {
+        "name": "Black-bellied Tern",
+        "scientific": "Sterna acuticauda"
+      },
+      {
+        "name": "River Tern",
+        "scientific": "Sterna aurantia"
+      },
+      {
+        "name": "Sarus Crane",
+        "scientific": "Antigone antigone"
+      },
+      {
+        "name": "Great Thick-knee",
+        "scientific": "Esacus recurvirostris"
+      },
+      {
+        "name": "River Lapwing",
+        "scientific": "Vanellus duvaucelii"
+      },
+      {
+        "name": "Black-necked Stork",
+        "scientific": "Ephippiorhynchus asiaticus"
+      },
+      {
+        "name": "Pied Kingfisher",
+        "scientific": "Ceryle rudis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Ladakh, Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Crane",
+        "scientific": "Grus grus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Pallid Harrier",
+        "scientific": "Circus macrourus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Steppes of Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black-headed Gull",
+        "scientific": "Chroicocephalus ridibundus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/National_Chambal_Sanctuary",
+      "https://datazone.birdlife.org/site/factsheet/national-chambal-wildlife-sanctuary-(agra-etawah)-iba-india/text",
+      "https://datazone.birdlife.org/site/factsheet/national-chambal-wildlife-sanctuary-(bundi-kota)-iba-india/text",
+      "https://www.downtoearth.org.in/wildlife-biodiversity/chambals-avian-paradise-a-haven-for-rare-and-migratory-birds"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Boats stop for the monsoon: about 16 June – 14 October at Morena, and July – September at Palighat",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.patrika.com/morena-news/now-the-ravines-of-chambal-are-appealing-to-foreign-guests-20418975",
+      "https://ranthamboretiger.com/chambal-safari/",
+      "https://www.toftigers.org/park/national-chambal-sanctuary/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Morena – Rajghat boat point (Madhya Pradesh)",
+      "lat": 26.66,
+      "lng": 77.9,
+      "zones": [
+        "Motor-boat trips of 1, 2 or 4 hours",
+        "Deori gharial centre nearby, open all year"
+      ],
+      "nearest_railway": {
+        "name": "Morena",
+        "code": "MRA",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Gwalior Junction",
+        "code": "GWL",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Gwalior",
+        "iata": "GWL",
+        "distance_km": null
+      },
+      "highway": "NH 44 (Agra–Dholpur–Morena–Gwalior)",
+      "nearest_town": "Morena"
+    },
+    {
+      "name": "Palighat (Rajasthan, Sawai Madhopur district)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Boat rides of about one hour; easy to combine with Ranthambore"
+      ],
+      "nearest_railway": {
+        "name": "Sawai Madhopur Junction",
+        "code": "SWM",
+        "distance_km": null
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Jaipur International",
+        "iata": "JAI",
+        "distance_km": null
+      },
+      "highway": "Sawai Madhopur–Sheopur road",
+      "nearest_town": "Khandar / Sawai Madhopur"
+    },
+    {
+      "name": "Nandgaon Ghat and Pinahat (Uttar Pradesh, Agra side)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Boat trips arranged mainly through lodges near Bah and Jarar"
+      ],
+      "nearest_railway": null,
+      "major_railway": {
+        "name": "Agra Cantt",
+        "code": "AGC",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Agra",
+        "iata": "AGR",
+        "distance_km": null
+      },
+      "highway": "Agra–Fatehabad–Bah road",
+      "nearest_town": "Bah; Jarar village is about 70 km from Agra"
+    }
+  ],
+  "safari": {
+    "types": [
+      "boat"
+    ],
+    "slots": [
+      {
+        "name": "Palighat boat rides (Rajasthan)",
+        "time": "06:00–19:00",
+        "months": "Oct–Jun",
+        "note": "Opening hours on the Rajasthan government booking site; private operators say rides leave between 08:00 and 17:00."
+      },
+      {
+        "name": "Morena boat rides (Madhya Pradesh)",
+        "time": null,
+        "months": "15 Oct – 15 Jun",
+        "note": "Sold by length of trip (1, 2 or 4 hours). Start times are not published; ask when booking."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Morena motor boat with bird watching, 1 hour, per boat",
+        "indian_inr": 1770,
+        "foreigner_inr": null,
+        "note": "Portal charge and GST extra. No separate rate for foreigners is shown.",
+        "as_of": "MP Ecotourism booking portal, page undated, seen December 2026"
+      },
+      {
+        "item": "Morena motor boat, 2 hours, per boat",
+        "indian_inr": 2950,
+        "foreigner_inr": null,
+        "note": "Portal charge and GST extra.",
+        "as_of": "MP Ecotourism booking portal, page undated, seen December 2026"
+      },
+      {
+        "item": "Morena motor boat, 4 hours, per boat",
+        "indian_inr": 5310,
+        "foreigner_inr": null,
+        "note": "Portal charge and GST extra.",
+        "as_of": "MP Ecotourism booking portal, page undated, seen December 2026"
+      }
+    ],
+    "extra_costs": "Private sites quote ₹750 to ₹4,000 per Indian visitor for similar Palighat rides. The government fare was not confirmed, so check the Rajasthan booking site before paying an agent. On the Agra side the lodges set their own package prices.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://ecotourism.mponline.gov.in/destinations/explore/chambal",
+      "authority": "Madhya Pradesh Ecotourism Development Board (Morena boats)",
+      "note": "This link is for Morena only. For Palighat use the Rajasthan government site, obms-tourist.rajasthan.gov.in. For the Uttar Pradesh side, contact a lodge near Bah or the forest office. State ecotourism contact for Morena: 98938 50963.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://ecotourism.mponline.gov.in/destinations/explore/chambal",
+      "https://ecotourism.mponline.gov.in/destinations/explore/deori",
+      "https://obms-tourist.rajasthan.gov.in/place-details/National-Chambal-Gharial-Sanctuary-Palighat",
+      "https://ranthamboretiger.com/chambal-safari/",
+      "https://airial.travel/attractions/india/pali/palighat-chambal-safari-qOYkA-xe",
+      "https://ranthamborenationalpark-india.com/palighat-chambal-safari/",
+      "https://www.patrika.com/dholpur-news/dholpur-chambal-safari-not-started-yet-prt-21147565"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Mela Kothi – The Chambal Safari Lodge",
+        "address": "Village Jarar, Tehsil Bah, District Agra, Uttar Pradesh 283104",
+        "phone": "+91 99970 66002",
+        "website": "https://www.chambalsafari.com/",
+        "note": "Heritage lodge that arranges boat trips on the Uttar Pradesh side. Second number: +91 98374 15512."
+      },
+      {
+        "name": "Bhadrawati Safari Lodge",
+        "address": "Village Sewati Khurd, P.O. Daulatpura, Tehsil Khandar, District Sawai Madhopur, Rajasthan 322001",
+        "phone": null,
+        "website": null,
+        "note": "Twelve tents beside the Chambal, about an hour from Sawai Madhopur station. Phone not confirmed."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Chambal Wildlife Safari Lodge – Mela Camp",
+        "address": "Near Jarar, Bah, District Agra, Uttar Pradesh",
+        "phone": "+91 86309 75721",
+        "website": "https://chambalwildlifesafari.com/",
+        "note": "Small lodge with six cottages; separate from Mela Kothi."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Eco Jungle Camp, Deori (MP Ecotourism)",
+        "address": "Deori gharial centre, Morena, Madhya Pradesh",
+        "phone": "+91 98938 50963",
+        "website": "https://ecotourism.mponline.gov.in/destinations/explore/deori",
+        "note": "Government camp; A/C room for two listed at ₹2,000 plus portal charge and GST."
+      }
+    ],
+    "sources": [
+      "https://www.facebook.com/ChambalSafarilodgeJarar/",
+      "https://www.chambalsafari.com/",
+      "https://chambalwildlifesafari.com/",
+      "https://www.facebook.com/chambalwildlifesafarilodge/",
+      "https://www.hostelscentral.com/en/hostels/india/rajasthan/bhadrawati-safari-lodge",
+      "https://ecotourism.mponline.gov.in/destinations/explore/deori"
+    ]
+  },
+  "rules": [
+    "Wear the life jacket for the whole trip",
+    "Do not land on sandbanks where birds, turtles or gharials rest",
+    "Keep your hands out of the water",
+    "No litter in or beside the river"
+  ],
+  "confidence_notes": "News reports in November and December 2026 said the boat ride on the Dholpur bank had not started, so plan on Morena, Palighat or Bah instead. The Morena rates are undated and no start times are published, so ask when you book. Palighat prices vary widely between private sites, so check the Rajasthan government site first. Any entry fee for foreign visitors is not confirmed, so ask before you travel.",
+  "research_notes": "WHERE TO GO: the sanctuary covers hundreds of kilometres of river in three states, each with its own boats and booking. Pick one base: Morena (with Gwalior), Palighat (with Ranthambore) or Bah (with Agra). CLOSED IN DHOLPUR: news reports in November and December 2026 said the municipal boat ride on the Dholpur bank had not started because of licence and insurance delays; this is separate from the Morena boats. PRICES: Morena rates are from the state's booking portal, which gives no date. Palighat prices differ widely between private sites, so none is listed as a fare. Any entry fee for foreign visitors was not confirmed. TIMES: no start times were confirmed for Morena. DOLPHINS: a 2026 study reported by the press found sightings in the sanctuary had fallen by about 41% since 2022, so treat a dolphin as a bonus. MAP: the Morena point marks the river crossing on NH 44 and is approximate; the other boat points are not mapped. Migrant months are typical for north India."
+}

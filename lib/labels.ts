@@ -32,14 +32,15 @@ export const TYPE: Record<string, string> = {
   biosphere_reserve: "Biosphere reserve",
 };
 
-export const CHANCE: Record<Chance, string> = { high: "Seen most days", medium: "Seen often", low: "Needs luck", rare: "Rarely seen" };
-export const CHANCE_RANK: Record<Chance, number> = { high: 4, medium: 3, low: 2, rare: 1 };
+export const CHANCE: Record<Chance, string> = { high: "Seen most days", medium: "Seen often", low: "Needs luck", rare: "Rarely seen", recorded: "Lives here" };
+export const CHANCE_RANK: Record<Chance, number> = { high: 4, medium: 3, low: 2, rare: 1, recorded: 0 };
 
 /** Animals people travel to see. `match` is tested against the species names in a park record. */
 export const ANIMALS: { key: string; label: string; match: RegExp; not?: RegExp }[] = [
   { key: "tiger", label: "Tiger", match: /\btiger\b/i },
   { key: "lion", label: "Asiatic lion", match: /\blion\b/i, not: /lion-tailed|sea lion/i },
   { key: "leopard", label: "Leopard", match: /\bleopard\b/i, not: /snow leopard|clouded leopard|leopard cat/i },
+  { key: "cheetah", label: "Cheetah", match: /\bcheetah\b/i },
   { key: "snow-leopard", label: "Snow leopard", match: /snow leopard/i },
   { key: "clouded-leopard", label: "Clouded leopard", match: /clouded leopard/i },
   { key: "elephant", label: "Asian elephant", match: /\belephant\b/i },

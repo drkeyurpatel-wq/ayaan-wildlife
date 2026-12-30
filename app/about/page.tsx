@@ -1,6 +1,6 @@
-import { allParks } from "@/lib/parks";
+import { allParks, photoOf } from "@/lib/parks";
 
-export const metadata = { title: "About the data" };
+export const metadata = { title: "About the data", description: "Where the park details come from, how far to trust them, and how to use the guide without signal.", alternates: { canonical: "/about" } };
 
 export default function About() {
   const n = allParks().length;
@@ -17,12 +17,16 @@ export default function About() {
       <p>We link only to sites we believe the park or its forest department runs, and we say so when the address is not a .gov.in one. Many travel agents run sites that look official; if a site asks for a service fee on top of the permit price, it is probably one of them.</p>
       <h2>Places to stay</h2>
       <p>Stays are listed with a name, address and phone number so you can book directly. This guide earns nothing from them.</p>
+      {allParks().some((p) => photoOf(p.slug)) && (<>
+      <h2>Photos</h2>
+      <p>Each photo names the person who took it and its licence. Photos of threatened animals are shown without the exact place they were taken.</p>
+      </>)}
       <h2>Bird migration routes</h2>
       <p>The routes on the map show the general direction birds travel. They are drawn from published flyway descriptions and are not tracking data.</p>
       <h2>Using it without signal</h2>
-      <p>Add the site to your phone&apos;s home screen and press “Save all park guides for offline use” on the map page while you still have a connection. The guides will then open inside the park, where there is usually no signal. Map tiles are kept only for areas you have already looked at.</p>
+      <p>Add the site to your phone&apos;s home screen and press “Save all guides” below the list of parks while you still have a connection. The guides and the India map will then open inside the park, where there is usually no signal. Close-up gate maps are kept only for parks you have already looked at.</p>
       <h2>The map</h2>
-      <p>The base map comes from OpenStreetMap contributors. Boundaries shown on it are drawn by that project and are not an official statement of any border.</p>
+      <p>The India map is drawn from Natural Earth outlines, using the version that follows the Indian view of the country’s borders. It is a picture for finding parks, not a legal boundary map. The close-up maps of park gates come from OpenStreetMap contributors, who draw their own boundaries.</p>
     </main>
   );
 }

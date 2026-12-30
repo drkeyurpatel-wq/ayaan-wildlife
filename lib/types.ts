@@ -1,4 +1,7 @@
-export type Chance = "high" | "medium" | "low" | "rare";
+import type { Track } from "./tracks";
+
+/** "recorded" means the animal lives there but nobody has given us a chance of seeing it. */
+export type Chance = "high" | "medium" | "low" | "rare" | "recorded";
 
 export interface Animal { name: string; scientific?: string | null; iucn?: string | null; sighting_chance?: Chance | null }
 export interface Bird { name: string; scientific?: string | null }
@@ -32,10 +35,16 @@ export interface Park {
   rules: string[]; confidence_notes?: string | null;
 }
 
-/** The slim record the map and filters use. */
+export interface Photo {
+  /** File name in public/photos, without the size or extension. */
+  file: string; alt: string; credit: string; width: number; height: number;
+  /** Missing for photos taken by the family; required for anyone else's. */
+  license?: string; license_url?: string; source?: string;
+}
+
+/** The slim record the map and filters use. Kept small: it is sent with the home page. */
 export interface ParkIndex {
-  slug: string; name: string; state: string; type: string; lat: number; lng: number;
+  slug: string; name: string; short: string; state: string; type: string; lat: number; lng: number; track: Track;
   forest_types: string[]; flagship: string[]; animals: Record<string, Chance>;
-  species: string[]; open_months: number[]; best_months: number[]; birding_months: number[];
-  migrants: number; bird_count: number | null; summary: string;
+  open_months: number[]; best_months: number[]; photo: string | null;
 }

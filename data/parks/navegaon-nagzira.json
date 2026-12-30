@@ -1,0 +1,625 @@
+{
+  "slug": "navegaon-nagzira",
+  "name": "Navegaon-Nagzira Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve",
+    "Important Bird Areas (BirdLife): Nagzira and Navegaon"
+  ],
+  "state": "Maharashtra",
+  "districts": [
+    "Gondia",
+    "Bhandara"
+  ],
+  "center": {
+    "lat": 21.24,
+    "lng": 80.0
+  },
+  "area_sq_km": 1894.94,
+  "established": 2013,
+  "summary": "A quiet group of forests in the far east of Maharashtra, joining Nagzira, New Nagzira and Koka sanctuaries with Navegaon National Park and its big old lake. Tigers live here but are seen less often than at Tadoba, so it suits visitors who enjoy gaur, wild dogs, birds and calm forest drives. You can stay in simple government lodges, one of them inside the forest.",
+  "forest_types": [
+    "dry_deciduous",
+    "wetland"
+  ],
+  "forest_notes": "Southern tropical dry deciduous forest with teak, bamboo and mixed trees, plus Nagzira lake and the large Navegaon Bandh reservoir.",
+  "flagship_species": [
+    "Bengal Tiger",
+    "Gaur",
+    "Dhole"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Gaur (Indian Bison)",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Dhole (Indian Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Rock Python",
+    "Bengal Monitor",
+    "Indian Cobra"
+  ],
+  "birds": {
+    "species_count": 217,
+    "resident": [
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "Indian Paradise Flycatcher",
+        "scientific": "Terpsiphone paradisi"
+      },
+      {
+        "name": "Crested Treeswift",
+        "scientific": "Hemiprocne coronata"
+      },
+      {
+        "name": "Green Munia",
+        "scientific": "Amandava formosa"
+      },
+      {
+        "name": "Mottled Wood Owl",
+        "scientific": "Strix ocellata"
+      },
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Forest Wagtail",
+        "scientific": "Dendronanthus indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Eastern Asia",
+        "flyway": null
+      },
+      {
+        "name": "Red-breasted Flycatcher",
+        "scientific": "Ficedula parva",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Eastern Europe and western Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia, Siberia and the Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Southern India and Sri Lanka (arrives around the monsoon)",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://www.nawegaonnagzira.com/whats-new/1st-bird-survey-2023",
+      "https://www.keybiodiversityareas.org/en/site/factsheet/18272",
+      "https://www.keybiodiversityareas.org/en/site/factsheet/18274",
+      "https://datazone.birdlife.org/site/factsheet/navegaon-national-park-iba-india",
+      "https://en.wikipedia.org/wiki/Navegaon_National_Park"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Closed for the monsoon from about 1 July to 30 September. The main gates reopen on 1 October. A 2026 state notice closed core areas on 15 June, so check before booking the second half of June. The Madhavzhari route was announced in 2026 as open all year.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weekly_closure": "Thursday",
+    "sources": [
+      "https://www.nawegaonnagzira.com/whats-new",
+      "https://navbharatlive.com/maharashtra/gondia/navegaon-nagzira-tiger-reserve-closed-monsoon-tourism-2026-1829359.html",
+      "https://thelivenagpur.com/2026/05/24/wildlife-sanctuaries-to-stay-open-for-tourists-during-monsoon/",
+      "https://navbharatlive.com/maharashtra/gondia/navegaon-nagzira-tiger-reserve-madhavzhari-safari-tourism-maharashtra-2026-1781849.html",
+      "https://yappe.in/maharashtra/sakoli/pitezari-gate/113879"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Pitezari",
+      "lat": 21.2,
+      "lng": 79.98,
+      "zones": [
+        "Nagzira"
+      ],
+      "nearest_railway": {
+        "name": "Gondia Junction",
+        "code": "G",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Nagpur Junction",
+        "code": "NGP",
+        "distance_km": 120
+      },
+      "nearest_airport": {
+        "name": "Dr. Babasaheb Ambedkar International Airport, Nagpur",
+        "iata": "NAG",
+        "distance_km": 122
+      },
+      "highway": "NH 53 (Nagpur–Bhandara–Sakoli)",
+      "nearest_town": "Sakoli, about 10 km"
+    },
+    {
+      "name": "Chorkhamara",
+      "lat": 21.32,
+      "lng": 80.01,
+      "zones": [
+        "Nagzira"
+      ],
+      "nearest_railway": {
+        "name": "Gondia Junction",
+        "code": "G",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Nagpur Junction",
+        "code": "NGP",
+        "distance_km": 120
+      },
+      "nearest_airport": {
+        "name": "Dr. Babasaheb Ambedkar International Airport, Nagpur",
+        "iata": "NAG",
+        "distance_km": 122
+      },
+      "highway": "NH 53 (Nagpur–Bhandara–Sakoli)",
+      "nearest_town": "Tirora"
+    },
+    {
+      "name": "Mangezari",
+      "lat": 21.29,
+      "lng": 80.07,
+      "zones": [
+        "Nagzira"
+      ],
+      "nearest_railway": {
+        "name": "Gondia Junction",
+        "code": "G",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Nagpur Junction",
+        "code": "NGP",
+        "distance_km": 120
+      },
+      "nearest_airport": {
+        "name": "Dr. Babasaheb Ambedkar International Airport, Nagpur",
+        "iata": "NAG",
+        "distance_km": 122
+      },
+      "highway": "NH 53 (Nagpur–Bhandara–Sakoli)",
+      "nearest_town": "Gondia"
+    },
+    {
+      "name": "Umarzari",
+      "lat": 21.17,
+      "lng": 80.03,
+      "zones": [
+        "New Nagzira"
+      ],
+      "nearest_railway": {
+        "name": "Gondia Junction",
+        "code": "G",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Nagpur Junction",
+        "code": "NGP",
+        "distance_km": 120
+      },
+      "nearest_airport": {
+        "name": "Dr. Babasaheb Ambedkar International Airport, Nagpur",
+        "iata": "NAG",
+        "distance_km": 122
+      },
+      "highway": "NH 53 (Nagpur–Bhandara–Sakoli)",
+      "nearest_town": "Sakoli"
+    },
+    {
+      "name": "Jambhali and Navegaon side",
+      "lat": 20.93,
+      "lng": 80.13,
+      "zones": [
+        "Navegaon National Park and lake"
+      ],
+      "nearest_railway": {
+        "name": "Gondia Junction",
+        "code": "G",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Nagpur Junction",
+        "code": "NGP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Dr. Babasaheb Ambedkar International Airport, Nagpur",
+        "iata": "NAG",
+        "distance_km": null
+      },
+      "highway": "NH 53 to Sakoli or Deori, then local roads",
+      "nearest_town": "Navegaon Bandh"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep"
+    ],
+    "slots": [
+      {
+        "name": "Morning",
+        "time": "06:00–10:00",
+        "months": "Oct, Feb–Apr",
+        "note": null
+      },
+      {
+        "name": "Evening",
+        "time": "14:30–18:30",
+        "months": "Oct, Feb–Apr",
+        "note": null
+      },
+      {
+        "name": "Morning",
+        "time": "06:30–10:30",
+        "months": "Nov–Jan",
+        "note": null
+      },
+      {
+        "name": "Evening",
+        "time": "14:00–18:00",
+        "months": "Nov–Jan",
+        "note": null
+      },
+      {
+        "name": "Morning",
+        "time": "05:30–09:30",
+        "months": "May–Jun",
+        "note": null
+      },
+      {
+        "name": "Evening",
+        "time": "15:00–19:00",
+        "months": "May–Jun",
+        "note": null
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry permit, whole jeep (up to 6 people)",
+        "indian_inr": 1200,
+        "foreigner_inr": 5200,
+        "note": "Rounded figures from a travel site, which says to check them at booking.",
+        "as_of": "Travel site, date not shown; seen December 2026"
+      },
+      {
+        "item": "Jeep hire, whole vehicle",
+        "indian_inr": 2400,
+        "foreigner_inr": null,
+        "note": "Paid at the gate.",
+        "as_of": "Travel site, date not shown; seen December 2026"
+      },
+      {
+        "item": "Guide, per trip",
+        "indian_inr": 500,
+        "foreigner_inr": null,
+        "note": "Paid at the gate. Another page says ₹300.",
+        "as_of": "Travel site, date not shown; seen December 2026"
+      }
+    ],
+    "extra_costs": "The three items add up to about ₹4,100 a jeep for Indian visitors. Safari operators quote about ₹5,200 on weekdays and ₹5,700 on weekends for the same trip with booking help included.",
+    "advance_booking_window": "Travel sites say booking opens about 60 days ahead; confirm on the portal",
+    "booking": {
+      "official_url": "https://safaribooking.mahaforest.gov.in/",
+      "authority": "Maharashtra Forest Department, Navegaon-Nagzira Tiger Reserve, Gondia",
+      "note": "The reserve's own site, nawegaonnagzira.com, sends visitors to this state portal. Register and finish the ID check well before you book. If online places are not available, the gates sell places first come, first served. Reserve office in Gondia: 07182-250122.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://www.nawegaonnagzira.com/",
+      "https://www.nawegaonnagzira.com/tourism/wildlife-safari",
+      "https://www.nawegaonnagzira.com/tourism/how-to-reach",
+      "https://bigcatsindia.com/nagzira-safari-timings/",
+      "https://www.parksandwildlifeindia.com/parks/nawegaon-nagzira-tiger-reserve",
+      "https://jungleyatra.com/nagzira-safari/",
+      "https://ntca.gov.in/tiger-reserves/"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The Woods Nagzira",
+        "address": "Near Pitezari Gate, village Pitezari, Sakoli tehsil, Bhandara district, Maharashtra 441801",
+        "phone": null,
+        "website": null,
+        "note": "Resort close to the busiest gate. Phone not confirmed."
+      },
+      {
+        "name": "Nagzira Tiger Resort",
+        "address": "Chorkhamara Gate, Gondia district, Maharashtra 441801",
+        "phone": "+91 96733 87561",
+        "website": "http://nagziratigerresort.org/contact.php",
+        "note": "Resort near Chorkhamara Gate."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Nagzira Nature Camp",
+        "address": "Chorkhamara, Tirora, Maharashtra 441911",
+        "phone": "+91 83294 56337",
+        "website": null,
+        "note": "Camp near Chorkhamara Gate. The phone number comes from another website, not the camp itself."
+      },
+      {
+        "name": "Tuli Suites",
+        "address": "Gadhkumbli Road, Sakoli, Maharashtra 441802",
+        "phone": null,
+        "website": null,
+        "note": "Town hotel at Sakoli. Phone not confirmed."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Nagzira Eco Tourism Complex (FDCM, state forest corporation)",
+        "address": "Inside Nagzira; enter by Pitezari Gate from Sakoli",
+        "phone": "89999 67662",
+        "website": "https://www.fdcm.nic.in/Nagzira-Resort.aspx",
+        "note": "Simple rooms inside the forest. Division office: 07184-252406. 2024 rates began at about ₹1,500 plus tax."
+      },
+      {
+        "name": "Pitezari Eco Tourism Complex (FDCM)",
+        "address": "Pitezari Gate, near Sakoli, Bhandara district",
+        "phone": "95617 93260",
+        "website": "https://www.fdcm.nic.in/Pitezari-Resort.aspx",
+        "note": "AC suite listed at ₹2,000 plus tax in 2024."
+      },
+      {
+        "name": "Navegaon Resort (FDCM)",
+        "address": "Navegaon Bandh, Gondia district",
+        "phone": "+91 73507 69874",
+        "website": "http://www.fdcm.nic.in/Navegaon-Resort.aspx",
+        "note": "AC rooms and dormitory near Navegaon lake."
+      }
+    ],
+    "sources": [
+      "https://www.nawegaonnagzira.com/tourism/plan-your-stay",
+      "https://www.fdcm.nic.in/Nagzira-Resort.aspx",
+      "https://www.fdcm.nic.in/Pitezari-Resort.aspx",
+      "http://www.fdcm.nic.in/Navegaon-Resort.aspx",
+      "http://nagziratigerresort.org/contact.php"
+    ]
+  },
+  "rules": [
+    "A forest guide is compulsory in every jeep",
+    "Carry the same photo ID used for booking",
+    "Stay in the vehicle and on the forest road",
+    "Mobile phones are barred in the core tourism areas of tiger reserves by a November 2025 Supreme Court order",
+    "No plastic litter, loud music or feeding of animals"
+  ],
+  "confidence_notes": "Prices come from a travel site and may be out of date, so check them when you book. Sources give either 15 June or 30 June as the closing date, so check before booking late June. In 2025 some gates opened as late as 3 November after rain damage, so call the office if you travel in October. Four new gates (Pangdi, Jambhdi, Murdoli and Gadegaon Depot) were due to open from May 2026, so ask if they are running.",
+  "research_notes": "PRICES: no official rate sheet could be confirmed; the figures come from a travel site and may be out of date. CLOSING DATE: local news and the reserve point to 30 June, while a 2026 state notice for core areas said 15 June. GATES: four more gates (Pangdi, Jambhdi, Murdoli and Gadegaon Depot) were due to open from May 2026; ask whether they are running. In 2025 some gates opened as late as 3 November after rain damage, so call the office if you travel in October. BIRDS: the January 2023 survey found 217 kinds; older lists give 166 for Nagzira and 209 for Navegaon. NIGHT SAFARI: the Supreme Court ordered an end to night tourism in tiger reserves in November 2025. Resident birds, migrant months and origins, conservation status and sighting chances follow standard field knowledge for this region rather than an official park checklist. Gate coordinates and distances are approximate."
+}

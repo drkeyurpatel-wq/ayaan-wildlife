@@ -359,7 +359,7 @@
         "name": "Day visit on foot",
         "time": null,
         "months": "All year except Tuesdays",
-        "note": "Timings conflict between sources (07:00/08:00/09:00/10:00 to 16:00/17:00); early morning is best for hangul. Lower Dachigam takes 4–5 hours on foot; Upper Dachigam is a full-day trek."
+        "note": "Sources disagree on opening (07:00/08:00/09:00/10:00) and closing (16:00/17:00). Early morning is best for hangul. Lower Dachigam takes 4–5 hours on foot; Upper Dachigam is a full-day trek."
       }
     ],
     "prices": [
@@ -368,22 +368,23 @@
         "indian_inr": 25,
         "foreigner_inr": 50,
         "note": "Children under 10 free. Maximum 15 people per booking, one booking per applicant per day (schools up to 80 students). Indians and foreigners must be booked separately. No refund or date change.",
-        "as_of": "As shown on the official Dachigam booking portal (seen via search, December 2026; portal does not state a season)"
+        "as_of": "The official Dachigam booking portal, December 2026; no season stated"
       },
       {
         "item": "Still camera permit, per camera",
         "indian_inr": 100,
         "foreigner_inr": 200,
         "note": "Charged in addition to entry.",
-        "as_of": "As shown on the official Dachigam booking portal (seen via search, December 2026)"
+        "as_of": "The official Dachigam booking portal, December 2026"
       }
     ],
     "extra_costs": "Guide charges (compulsory for Upper Dachigam) and any vehicle charges are not published on the portal; one blog quotes vehicle charges of ₹200–500.",
     "advance_booking_window": null,
     "booking": {
-      "official_url": "http://dachigambooking-front.jkwildlife.com/dachigam/portal/login_front/main.asp?client=dachigam",
+      "official_url": "https://eunnat.jk.gov.in/pages/Home.aspx",
       "authority": "Department of Wildlife Protection, UT of Jammu & Kashmir",
-      "note": "No jeep safari – visits are on foot, so 'safari' here means walking. Entry permission must be booked online on the Wildlife Protection Department portal (also linked from jkwildlife.com and the J&K e-UNNAT services portal); upload a photo ID of one group member (passport for foreigners). The portal is an http-only address. Upper Dachigam needs a separate special permit and a guide. Closed every Tuesday."
+      "note": "There is no jeep safari; visits are on foot. You must book entry online: on this government services page, find the Department of Wildlife Protection and choose 'Dachigam Booking', which opens its booking site on jkwildlife.com. Upload photo ID for one group member (passport for foreigners). Upper Dachigam needs a separate special permit and a guide. Closed every Tuesday.",
+      "confirmed_official": true
     },
     "sources": [
       "http://dachigambooking-front.jkwildlife.com/dachigam/portal/login_front/main.asp?client=dachigam",
@@ -427,5 +428,6 @@
     "Filming and trekking need separate permission",
     "No refund or date change once paid"
   ],
-  "confidence_notes": "Coordinates are approximate (not surveyed). Area: Wikipedia 141 sq km, BirdLife IBA 171.25 sq km. Entry fees are from the official portal (₹25/₹50; camera ₹100/₹200); travel blogs quote higher figures (Indians ₹50–100, foreigners ₹100–500) and one names jkforest.gov.in with a 120-day window – not confirmed, so advance_booking_window is null. Opening hours conflict (start 07:00–10:00, end 16:00–17:00) so slot time is null; one site says closed Fridays, but the official portal says Tuesdays. Hangul numbers: ~237 in a 2019 count per press. Wikipedia also lists snow leopard for the park – not included as it is unconfirmed elsewhere. Bird count 201 is the eBird hotspot total; a 2018 study recorded 134 and tourism pages say 150+. Only golden eagle, lammergeier, monal, koklass, orange bullfinch, Kashmir flycatcher and Tytler's leaf warbler were confirmed for the site in the pages seen; the other residents/migrants are regular Kashmir-valley species not confirmed at site level. Station and airport distances (22 km / 25 km) come from a single travel site; Jammu Tawi distance not found. Gate coordinates approximate. No budget stay, JKTDC or forest rest house accommodation could be verified (a JKTDC Dachigam page exists but its content was not seen)."
+  "confidence_notes": "Opening hours differ between sources, with starts from 07:00 to 10:00 and closing at 16:00 or 17:00, so check when you book. One site says the park closes on Fridays, but the official booking site says Tuesdays. Travel blogs quote higher entry fees than the official ones shown here. We could not confirm how far ahead you can book, or any budget or government place to stay.",
+  "research_notes": "Coordinates are approximate (not surveyed). Area: Wikipedia 141 sq km, BirdLife IBA 171.25 sq km. Entry fees are from the official portal (₹25/₹50; camera ₹100/₹200); travel blogs quote higher figures (Indians ₹50–100, foreigners ₹100–500) and one names jkforest.gov.in with a 120-day window – not confirmed, so advance_booking_window is null. Opening hours conflict (start 07:00–10:00, end 16:00–17:00) so slot time is null; one site says closed Fridays, but the official portal says Tuesdays. Hangul numbers: ~237 in a 2019 count per press. Wikipedia also lists snow leopard for the park – not included as it is unconfirmed elsewhere. Bird count 201 is the eBird hotspot total; a 2018 study recorded 134 and tourism pages say 150+. Only golden eagle, lammergeier, monal, koklass, orange bullfinch, Kashmir flycatcher and Tytler's leaf warbler were confirmed for the site in the pages seen; the other residents/migrants are regular Kashmir-valley species not confirmed at site level. Station and airport distances (22 km / 25 km) come from a single travel site; Jammu Tawi distance not found. Gate coordinates approximate. No budget stay, JKTDC or forest rest house accommodation could be verified (a JKTDC Dachigam page exists but its content was not seen)."
 }

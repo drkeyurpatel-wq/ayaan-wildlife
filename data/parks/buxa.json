@@ -1,0 +1,422 @@
+{
+  "slug": "buxa",
+  "name": "Buxa Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve (1983)",
+    "National Park",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "West Bengal",
+  "districts": [
+    "Alipurduar"
+  ],
+  "center": {
+    "lat": 26.65,
+    "lng": 89.58
+  },
+  "area_sq_km": 760,
+  "established": 1983,
+  "summary": "Forest that climbs from the Dooars plains to the Bhutan hills, with superb birdlife, elephants and the old Buxa Fort. A tigress from Bihar was released here on 2 October 2026 to bring tigers back, and visitor rules have changed several times since. Visitors take a jeep trip with a guide from Rajabhatkhawa or Jayanti, watch birds, or walk where it is allowed.",
+  "forest_types": [
+    "terai_sal",
+    "moist_deciduous",
+    "semi_evergreen",
+    "grassland"
+  ],
+  "forest_notes": "Sal forest and riverside grassland on the plains, rising through mixed deciduous to moist hill forest at about 1,750 m.",
+  "flagship_species": [
+    "Bengal Tiger",
+    "Asian Elephant",
+    "Great Hornbill"
+  ],
+  "mammals": [
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Malayan Giant Squirrel",
+      "scientific": "Ratufa bicolor",
+      "iucn": "NT",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Leopard",
+      "scientific": "Panthera pardus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Clouded Leopard",
+      "scientific": "Neofelis nebulosa",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "King Cobra",
+    "Indian Rock Python",
+    "Many butterfly species"
+  ],
+  "birds": {
+    "species_count": 284,
+    "resident": [
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Rufous-necked Hornbill",
+        "scientific": "Aceros nipalensis"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Scarlet Minivet",
+        "scientific": "Pericrocotus speciosus"
+      },
+      {
+        "name": "Red-headed Trogon",
+        "scientific": "Harpactes erythrocephalus"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Black Stork",
+        "scientific": "Ciconia nigra",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Amur Falcon",
+        "scientific": "Falco amurensis",
+        "kind": "passage_migrant",
+        "months_present": [
+          10,
+          11
+        ],
+        "comes_from": "Eastern Siberia and northern China, on the way to Africa",
+        "flyway": "Asian–East African Flyway"
+      },
+      {
+        "name": "Ibisbill",
+        "scientific": "Ibidorhyncha struthersii",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Higher Himalayan rivers",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "White-capped Redstart",
+        "scientific": "Phoenicurus leucocephalus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Higher Himalayan streams",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Plumbeous Water Redstart",
+        "scientific": "Phoenicurus fuliginosus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Higher Himalayan streams",
+        "flyway": "Himalayan altitudinal"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Buxa_Tiger_Reserve",
+      "https://www.millenniumpost.in/bengal/with-8-new-additions-buxa-bird-festival-records-251-species-643423",
+      "https://datazone.birdlife.org/site/factsheet/buxa-tiger-reserve-(national-park)-iba-india/details"
+    ]
+  },
+  "season": {
+    "open_months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "16 June – 15 September every year (monsoon). Also closed from 30 September to 9 October 2026 for a tiger release; more releases are planned, and short-notice closures are possible.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": "Thursday is the routine closing day in North Bengal forests, but it is not confirmed for Buxa this season. Ask first.",
+    "sources": [
+      "https://curlytales.com/india/trending/buxa-tiger-reserve-closed-till-september-new-travel-restrictions-explained/",
+      "https://siliguri.org/buxa-tiger-reserve-tourism-closed-october-9-37b22a1ef1f6/",
+      "https://www.millenniumpost.in/bengal/buxa-villagers-call-off-27-day-sit-in-after-talks-with-dist-admin-681792",
+      "https://www.millenniumpost.in/bengal/safaris-to-remain-open-on-christmas-and-new-years-day-forest-department-640707"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Rajabhatkhawa checkpost",
+      "lat": 26.62,
+      "lng": 89.53,
+      "zones": [
+        "Entry tickets",
+        "Bird walks and museum area"
+      ],
+      "nearest_railway": {
+        "name": "Rajabhatkhawa",
+        "code": "RVK",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Alipurduar Junction",
+        "code": "APDJ",
+        "distance_km": 15
+      },
+      "nearest_airport": {
+        "name": "Bagdogra (Siliguri)",
+        "iata": "IXB",
+        "distance_km": null
+      },
+      "highway": "NH 317 (older maps show NH 31C)",
+      "nearest_town": "Alipurduar (about 15 km)"
+    },
+    {
+      "name": "Jayanti range office",
+      "lat": 26.71,
+      "lng": 89.61,
+      "zones": [
+        "Jayanti jeep safari",
+        "Chunia and Bhutia Basti watchtowers"
+      ],
+      "nearest_railway": {
+        "name": "Rajabhatkhawa",
+        "code": "RVK",
+        "distance_km": 15
+      },
+      "major_railway": {
+        "name": "Alipurduar Junction",
+        "code": "APDJ",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bagdogra (Siliguri)",
+        "iata": "IXB",
+        "distance_km": null
+      },
+      "highway": "Forest road from Rajabhatkhawa",
+      "nearest_town": "Rajabhatkhawa (about 15 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Morning jeep safari",
+        "time": "From 06:00",
+        "months": "16 Sep – 15 Jun",
+        "note": "Finish time was not stated. Check on the day that safaris are running."
+      },
+      {
+        "name": "Afternoon jeep safari",
+        "time": "From 15:00",
+        "months": "16 Sep – 15 Jun",
+        "note": "Older guides say from 14:00."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry fee, per person",
+        "indian_inr": 200,
+        "foreigner_inr": null,
+        "note": "Restored in North Bengal forests on 18 September 2026. In early November the forest minister said the Rajabhatkhawa fee would be reduced, so you may pay less. Before fees were stopped in 2025, Buxa charged ₹160.",
+        "as_of": "September 2026 (travel guide quoting press reports)"
+      },
+      {
+        "item": "Vehicle entry fee, per vehicle",
+        "indian_inr": 480,
+        "foreigner_inr": null,
+        "note": "Same source and same possible reduction. The earlier charge was ₹450.",
+        "as_of": "September 2026 (travel guide quoting press reports)"
+      },
+      {
+        "item": "Core-area jeep safari, whole jeep",
+        "indian_inr": 1500,
+        "foreigner_inr": null,
+        "note": "Another guide says ₹2,500–3,500 for a six-seat jeep from Jayanti. Ask for the printed rate.",
+        "as_of": "June 2026 travel report"
+      },
+      {
+        "item": "Chunia and Bhutia Basti watchtower safari, whole jeep",
+        "indian_inr": 1200,
+        "foreigner_inr": null,
+        "note": "Ask for the printed rate before you go.",
+        "as_of": "June 2026 travel report"
+      }
+    ],
+    "extra_costs": "A guide is compulsory on safari; no current official fee is published. You hire the whole jeep, not a seat.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Buxa Tiger Reserve, West Bengal Forest Department",
+      "note": "There is no online safari booking for Buxa. Buy entry tickets at the Rajabhatkhawa checkpost, then get the jeep permit and guide at the Jayanti range office. Every visitor needs Aadhaar or another government photo ID; foreign visitors should carry a passport. Websites selling Buxa permits online are private agents.",
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://offbeatpeak.com/destination/dooars-safari-booking-guide/",
+      "https://offbeatpeak.com/destination/sikiajhora-guide/",
+      "https://curlytales.com/india/trending/buxa-tiger-reserve-closed-till-september-new-travel-restrictions-explained/",
+      "https://www.etvbharat.com/en/state/north-bengal-villagers-temporarily-call-off-protest-for-removal-of-rajabhatkhawa-checkpost-enn26110203755",
+      "https://www.millenniumpost.in/bengal/buxa-villagers-call-off-27-day-sit-in-after-talks-with-dist-admin-681792",
+      "https://alipurduar.gov.in/tourist-place/rajabhatkhawa/",
+      "https://darjeelinghimalayas.com/hills/dooars/jayanti/",
+      "https://www.darjeeling-tourism.com/darj_00020f.htm",
+      "https://www.millenniumpost.in/nation/maintaining-records-identity-verification-now-mandatory-for-buxa-tiger-reserve-safari-604492"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Banante Resort",
+        "address": "Near Jayanti Tea Garden, Buxa, Alipurduar district",
+        "phone": null,
+        "website": null,
+        "note": "Private resort near the reserve. Confirm the exact location before you book."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Jayanti Tourist Lodge (WBTDCL)",
+        "address": "Jayanti, Alipurduar district",
+        "phone": null,
+        "website": "https://wbtdcl.wbtourismgov.in/",
+        "note": "Nine-room state tourism lodge. Confirm that it is taking guests before you travel."
+      },
+      {
+        "name": "Humro Home Buxa",
+        "address": "Buxa hills, Alipurduar district",
+        "phone": null,
+        "website": null,
+        "note": "Locally run eco-stay. Confirm the current overnight rules first."
+      }
+    ],
+    "sources": [
+      "https://nz.trip.com/hotels/alipurduar-hotel-detail-22786020/banante-resort",
+      "https://northbengaltourism.com/hotel-booking/jayanti-tourist-lodge/0/",
+      "https://north-bengal.com/buxa-national-park-dooars.php"
+    ]
+  },
+  "rules": [
+    "Carry government photo ID",
+    "Enter only with a ticket, permit and guide",
+    "Do not walk into the forest on your own; elephants are common and a tiger has been released",
+    "Do not enter closed or core areas even if a driver offers",
+    "No plastic"
+  ],
+  "confidence_notes": "Jeep safaris and night stays stopped after a tigress was released on 2 October 2026. In early November officials agreed that Jayanti safaris would resume and did not object to homestays, but we found no later confirmation, so ask your lodge and the Rajabhatkhawa checkpost first. The forest corporation lists its Rajabhatkhawa resort as closed, so staying in Alipurduar and visiting by day is safer. Prices are not from a government list, and the entry fee may have been cut.",
+  "research_notes": "CHECK BEFORE YOU TRAVEL: rules here are unsettled. After the tigress was released on 2 October 2026, jeep safaris and night stays were stopped, and villagers protested for 27 days. In early November officials agreed that Jayanti jeep safaris would resume and said they had no objection to tourists staying in homestays. No later confirmation was available, and three more tigers are planned, so call your lodge and ask the Rajabhatkhawa checkpost before setting out. PRICES: none come from a published government list and the entry fee may have been cut. STAYS: the forest corporation's own site lists its Rajabhatkhawa resort as closed under a National Green Tribunal order. Staying in Alipurduar town and visiting by day is the safer plan. No confirmed phone numbers were available for the stays listed. TIMINGS: sources differ on the afternoon start. BIRDS: 284 species is from a 2000–2001 survey; the January 2026 Buxa Bird Festival alone recorded 251. Tiger sightings are extremely unlikely. Map points are approximate; use the place name when navigating."
+}

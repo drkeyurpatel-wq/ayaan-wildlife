@@ -1,0 +1,465 @@
+{
+  "slug": "wayanad",
+  "name": "Wayanad Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Part of the Nilgiri Biosphere Reserve",
+    "Project Elephant landscape",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Kerala",
+  "districts": [
+    "Wayanad"
+  ],
+  "center": {
+    "lat": 11.65,
+    "lng": 76.36
+  },
+  "area_sq_km": 344.44,
+  "established": 1973,
+  "summary": "Moist teak and bamboo forest on Kerala's border with Karnataka and Tamil Nadu, joined to Bandipur, Nagarhole and Mudumalai. It is in two separate parts, each with its own safari: Muthanga in the south and Tholpetty in the north, about 70 km apart. Elephants, chital and gaur are the usual sightings; tigers live here but are seldom seen.",
+  "forest_types": [
+    "moist_deciduous",
+    "dry_deciduous",
+    "semi_evergreen"
+  ],
+  "forest_notes": "South Indian moist deciduous forest with teak plantations and bamboo, patches of semi-evergreen forest, and swampy grassland clearings (vayals).",
+  "flagship_species": [
+    "Asian Elephant",
+    "Bengal Tiger",
+    "Gaur"
+  ],
+  "mammals": [
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Dhole (Asiatic Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Bengal Monitor",
+    "Indian Rock Python",
+    "King Cobra",
+    "Indian Cobra"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Malabar Parakeet",
+        "scientific": "Psittacula columboides"
+      },
+      {
+        "name": "Nilgiri Wood Pigeon",
+        "scientific": "Columba elphinstonii"
+      },
+      {
+        "name": "Rufous Babbler",
+        "scientific": "Argya subrufa"
+      },
+      {
+        "name": "Crimson-backed Sunbird",
+        "scientific": "Leptocoma minima"
+      },
+      {
+        "name": "Broad-tailed Grassbird",
+        "scientific": "Schoenicola platyurus"
+      },
+      {
+        "name": "White-rumped Vulture",
+        "scientific": "Gyps bengalensis"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayan foothills and central India",
+        "flyway": null
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalaya and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blyth's Reed Warbler",
+        "scientific": "Acrocephalus dumetorum",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia and western Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Booted Eagle",
+        "scientific": "Hieraaetus pennatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and the Himalaya",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/18261-wynaad-wildlife-sanctuary",
+      "https://en.wikipedia.org/wiki/Wayanad_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": "No fixed yearly dates are published. Safaris are often stopped in peak summer because of fire risk (one guide says mid-March to mid-April) and on heavy-rain days between June and September. Phone the safari centre before you travel.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.keralatourism.org/ecotourism/trekking-programs/muthanga-jeep-safari/28",
+      "https://www.keralatourism.org/destination/tholpetty-wildlife-sanctuary/381/",
+      "https://www.lonelyplanet.com/points-of-interest/wayanad-wildlife-sanctuary/1307482",
+      "https://www.onmanorama.com/travel/travel-news/2024/07/28/wayanad-eco-tourism-forest-department-kuruva-tholpetty-brahmagiri.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Muthanga Eco-Tourism Centre",
+      "lat": 11.67,
+      "lng": 76.37,
+      "zones": [
+        "Muthanga range (southern part)"
+      ],
+      "nearest_railway": {
+        "name": "Kozhikode",
+        "code": "CLT",
+        "distance_km": 111
+      },
+      "major_railway": {
+        "name": "Mysuru Junction",
+        "code": "MYS",
+        "distance_km": 100
+      },
+      "nearest_airport": {
+        "name": "Calicut International (Karipur)",
+        "iata": "CCJ",
+        "distance_km": 110
+      },
+      "highway": "NH 766 (Kozhikode–Mysuru road)",
+      "nearest_town": "Sulthan Bathery (about 15 km)"
+    },
+    {
+      "name": "Tholpetty Eco-Tourism Centre",
+      "lat": 11.95,
+      "lng": 76.07,
+      "zones": [
+        "Tholpetty range (northern part)"
+      ],
+      "nearest_railway": {
+        "name": "Thalassery",
+        "code": "TLY",
+        "distance_km": 100
+      },
+      "major_railway": {
+        "name": "Kozhikode",
+        "code": "CLT",
+        "distance_km": 125
+      },
+      "nearest_airport": {
+        "name": "Kannur International",
+        "iata": "CNN",
+        "distance_km": 90
+      },
+      "highway": "Mananthavady–Kutta road",
+      "nearest_town": "Mananthavady (about 25 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "bus"
+    ],
+    "slots": [
+      {
+        "name": "Morning (Muthanga and Tholpetty)",
+        "time": "06:00–10:00",
+        "months": null,
+        "note": "One-hour trips leave through this window. Tickets stop once the day's vehicles are full. Older official pages say 07:00–10:00."
+      },
+      {
+        "name": "Afternoon (Muthanga and Tholpetty)",
+        "time": "15:00–18:00",
+        "months": null,
+        "note": "Older official pages say 15:00–17:00. Arrive 20 minutes early for a jeep, 30 minutes early for the bus."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Tholpetty one-hour jeep safari, whole jeep (up to 6 people)",
+        "indian_inr": 2850,
+        "foreigner_inr": 4800,
+        "note": "Charged per group, not per person.",
+        "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
+      },
+      {
+        "item": "Jeep safari, whole jeep with 4 people (Muthanga or Tholpetty)",
+        "indian_inr": 2100,
+        "foreigner_inr": 4200,
+        "note": "District tourism council rate.",
+        "as_of": "DTPC Wayanad site, December 2026 (page undated)"
+      },
+      {
+        "item": "Jeep safari, whole jeep with 5 people (Muthanga or Tholpetty)",
+        "indian_inr": 2410,
+        "foreigner_inr": 4500,
+        "note": "District tourism council rate. The same page gives ₹2,725 for 6 Indian visitors.",
+        "as_of": "DTPC Wayanad site, December 2026 (page undated)"
+      },
+      {
+        "item": "Muthanga one-hour bus safari, per adult",
+        "indian_inr": 400,
+        "foreigner_inr": 800,
+        "note": "Indian child under 15: ₹225. Online booking of this bus was shown as switched off; ask at the centre.",
+        "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
+      }
+    ],
+    "extra_costs": "The district tourism council lists a camera fee of ₹700 and a video camera fee of ₹255, so confirm at the counter. An older official page describes a per-person ticket plus ₹900 to the jeep driver, so ask if your price includes the jeep.",
+    "advance_booking_window": "Online bookings on the Kerala Forest Ecotourism site open 45 days ahead, and walk-in packages close at 13:00",
+    "booking": {
+      "official_url": "https://ecotourism.forest.kerala.gov.in/",
+      "authority": "Wayanad Wildlife Division, Kerala Forest and Wildlife Department",
+      "note": "Choose the Muthanga or Tholpetty safari on the state ecotourism site, or buy at the centre early in the morning. You can enter only on a Forest Department safari, not in your own car. Muthanga: +91 9947271015. Tholpetty: +91 7907543321.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://ecotourism.forest.kerala.gov.in/searchlistpage/66",
+      "https://ecotourism.forest.kerala.gov.in/searchlistpage/67",
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/48",
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/292",
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/224",
+      "https://ecotourism.forest.kerala.gov.in/refund",
+      "https://www.dtpcwayanad.com/destination/muthanga-wildlife-sanctuary-wayanad",
+      "https://www.dtpcwayanad.com/destination/tholpetty-wildlife-sanctuary-wayanad",
+      "https://keralaforestecotourism.com/app/booking/185/One-hour--jeep-safari--morning-schedule-(7am-to-10-am).html",
+      "https://www.onmanorama.com/news/kerala/2026/03/04/wayanad-safari-bus-seizure-court.html"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The Woods Resorts",
+        "address": "Chethalayam, Sulthan Bathery, Wayanad, Kerala 673592",
+        "phone": "+91 8593859362",
+        "website": "https://thewoodsresorts.com/",
+        "note": "Forest-edge resort on the Muthanga side."
+      },
+      {
+        "name": "Emarald Wild West",
+        "address": "Kalankandy, Muthanga, Sulthan Bathery, Wayanad, Kerala 673592",
+        "phone": "+91 4936 270541",
+        "website": null,
+        "note": "One of the closest hotels to the Muthanga gate; mobile +91 9605000018."
+      },
+      {
+        "name": "Raindrops Resorts Wayanad",
+        "address": "Nambikolli, Sulthan Bathery Road, Wayanad, Kerala 673595",
+        "phone": null,
+        "website": null,
+        "note": "Boutique resort near Muthanga, listed by Kerala Tourism. Phone not found."
+      }
+    ],
+    "budget": [
+      {
+        "name": "KTDC Pepper Grove",
+        "address": "Poomala P.O., Sulthan Bathery, Wayanad, Kerala 673592",
+        "phone": "+91 4936 221900",
+        "website": "https://www.ktdc.com/pepper-grove",
+        "note": "State-run hotel; mobile +91 9400008664. Kerala Tourism gives the post office as Manichira."
+      },
+      {
+        "name": "Wild Life Resort Tholpetty",
+        "address": "Near the petrol pump, Tholpetty, Wayanad, Kerala",
+        "phone": "+91 9744770500",
+        "website": null,
+        "note": "Simple hotel for the Tholpetty safari. Phone is from a hotel listing; confirm before paying."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Midnight Oasis Homestay",
+        "address": "Chirakkarakuzhiyil House, Pazhupathoor P.O., Arivayal, Sulthan Bathery, Wayanad 673592",
+        "phone": "+91 6282857652",
+        "website": null,
+        "note": "Gold-class homestay listed by Kerala Tourism; second number +91 9446640408."
+      },
+      {
+        "name": "Torch Ginger",
+        "address": "Sulthan Bathery, Wayanad, Kerala 673592",
+        "phone": "+91 9895400933",
+        "website": null,
+        "note": "Homestay listed by Kerala Tourism."
+      }
+    ],
+    "sources": [
+      "https://thewoodsresorts.com/resort-in-sulthan-bathery",
+      "https://www.keralatourism.org/hotels/emarald-wild-west-wayanad/3887",
+      "https://www.keralatourism.org/resorts/raindrops-resorts-wayanad/4136",
+      "https://www.ktdc.com/pepper-grove",
+      "https://www.keralatourism.org/hotels/hotel-pepper-grove-ktdc/3276",
+      "https://www.google.ca/travel/hotels/entity/ChkIm_nH8oH98f9sGg0vZy8xMWI2Z2hjbnlsEAE",
+      "https://www.keralatourism.org/homestays/midnight-oasis-homestay/8059",
+      "https://www.keralatourism.org/homestays/torch-ginger/5711"
+    ]
+  },
+  "rules": [
+    "Enter only on a Forest Department safari with the staff guide",
+    "Stay inside the vehicle and keep quiet",
+    "Do not feed animals",
+    "No plastic or littering",
+    "Do not stop or get out on the forest stretch of the Kozhikode–Mysuru road"
+  ],
+  "confidence_notes": "The Muthanga bus safari may not be running after a court ordered safari buses seized in March 2026, so phone Muthanga first. Sources disagree on summer and monsoon closures, and the centres may close at short notice, so check before you travel. A jeep for six is ₹2,850 on one official site and ₹2,725 on another, and some pages allow only five people. Kerala Tourism still shows old rates of ₹110 and ₹300, so do not budget on those.",
+  "research_notes": "CHECK BEFORE YOU GO: the Muthanga bus safari was shown online as not bookable (\"slot maintenance\"), and in March 2026 a court ordered the seizure of safari buses over an unpaid compensation case. It is not clear whether the buses are running now, so phone Muthanga first; jeep safaris were still listed. Both centres were shut for about seven months in 2024 after fatal elephant attacks, so closures at short notice are possible. PRICES: the Forest Department site and the district tourism council differ slightly for six people (₹2,850 and ₹2,725). Kerala Tourism still shows old rates of ₹110 for Indians and ₹300 for foreigners, plus jeep hire; do not budget on those. JEEP SIZE: some pages allow 5 people, others 6 or 7. SEASON: sources disagree on summer and monsoon closures, so no open months are given. Coordinates, station and airport codes, some road distances, IUCN categories and migrant months are general reference details and approximate."
+}

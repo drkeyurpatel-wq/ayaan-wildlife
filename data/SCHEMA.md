@@ -83,10 +83,12 @@ If a fact could not be found on the web, the value is `null` — never a guess.
     "booking": {
       "official_url": "https://girlion.gujarat.gov.in/",
       "authority": "Gujarat Forest Department",
-      "note": "Any catch a visitor should know, e.g. ID needed at the gate."
+      "note": "Any catch a visitor should know, e.g. ID needed at the gate.",
+      "confirmed_official": true
     },
     "sources": ["https://..."],
-    "last_verified": "2026-12-30"
+    "collected_on": "2026-12-30",
+    "last_verified": null
   },
 
   "stays": {
@@ -99,7 +101,8 @@ If a fact could not be found on the web, the value is `null` — never a guess.
   },
 
   "rules": ["No plastic", "No getting down from the vehicle"],
-  "confidence_notes": "Anything unsure, conflicting between sources, or not found."
+  "confidence_notes": "Shown to visitors. At most 80 words: only doubts that change their plans, and what to do about them.",
+  "research_notes": "Not shown. Everything unsure, conflicting between sources, or not found, for whoever checks this record next."
 }
 ```
 
@@ -107,3 +110,17 @@ If a fact could not be found on the web, the value is `null` — never a guess.
 `moist_deciduous`, `dry_deciduous`, `thorn_scrub`, `grassland`, `terai_sal`,
 `mangrove`, `wetland`, `desert`, `montane_temperate`, `alpine`, `shola_grassland`,
 `subtropical_pine`, `coastal_marine`, `salt_marsh`.
+
+## Dates and trust
+
+- `collected_on` is the day the details were gathered, from any source.
+- `last_verified` stays `null` until someone has opened the official page itself and
+  compared timings and prices with it. A search-result excerpt does not count.
+- `confirmed_official` is `true` only when a government or park source names that booking
+  site. If unsure, use `false`; if it looks like a travel agent, use `null` for the link.
+- `confidence_notes` and every `note` are shown to visitors. Write them for a visitor
+  planning a trip: what is uncertain and what to do about it. Never mention tools,
+  sessions, searches, extracts or how the research was done.
+- Never give nest, den, roost or breeding-site locations for threatened species.
+- `flyway` is one of: `Central Asian Flyway`, `East Asian–Australasian Flyway`,
+  `Asian–East African Flyway`, `Himalayan altitudinal`, or `null`.

@@ -11,11 +11,20 @@ for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".json"))) {
   if (p.slug + ".json" !== f) say("slug does not match file name");
   for (const k of ["name", "state", "type", "summary"]) if (!p[k]) say(`missing ${k}`);
   const c = p.center;
-  if (!c || c.lat < 6 || c.lat > 37 || c.lng < 68 || c.lng > 98) say("centre is missing or outside India");
+  const at = (v) => typeof v === "number" && Number.isFinite(v);
+  if (!at(c?.lat) || !at(c?.lng) || c.lat < 6 || c.lat > 37 || c.lng < 68 || c.lng > 98) { say("centre is missing, not a number, or outside India"); continue; }
+  for (const list of [p.mammals, p.birds?.resident, p.birds?.migratory, p.gates]) for (const x of list ?? []) if (typeof x?.name !== "string" || !x.name.trim()) say("an animal, bird or gate has no name");
+  for (const m of p.mammals ?? []) if (m?.sighting_chance != null && !["high", "medium", "low", "rare"].includes(m.sighting_chance)) say(`unknown sighting chance "${m.sighting_chance}" for ${m.name}`);
+  for (const m of [...(p.season?.open_months ?? []), ...(p.season?.best_months ?? [])]) if (!Number.isInteger(m) || m < 1 || m > 12) say(`"${m}" is not a month number`);
   for (const t of p.forest_types ?? []) if (!FOREST.includes(t)) say(`unknown forest type "${t}"`);
   for (const g of p.gates ?? []) if (g.lat != null && (Math.abs(g.lat - c.lat) > 1.5 || Math.abs(g.lng - c.lng) > 1.5)) say(`gate "${g.name}" is far from the park centre`);
   const u = p.safari?.booking?.official_url;
-  if (u && !/^https?:\/\//.test(u)) say("booking link is not a web address");
+  let site = null;
+  try { if (u) site = new URL(u); } catch {}
+  if (u && (!site || !/^https?:$/.test(site.protocol) || /\s/.test(u))) say("booking link is not a web address");
+  else if (site && !/\.(gov|nic)\.in$/.test(site.hostname) && p.safari.booking.confirmed_official === undefined) say("booking site is not on a government address and confirmed_official is not set");
+  if (/this session|firecrawl|search[- ]engine|web[- ]search|search results?|\bextracts?\b|before publishing/i.test(JSON.stringify({ ...p, research_notes: "" }))) say("text mentions how the research was done");
+  if (!p.safari?.last_verified && !p.safari?.collected_on) say("no collected_on date");
   const miss = [];
   if (!u) miss.push("booking link");
   if (!p.safari?.prices?.length) miss.push("prices");

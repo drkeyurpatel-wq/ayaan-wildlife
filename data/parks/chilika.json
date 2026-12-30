@@ -1,0 +1,520 @@
+{
+  "slug": "chilika",
+  "name": "Chilika Lake and Nalabana Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Ramsar Site (1981)",
+    "Important Bird Area (BirdLife)",
+    "UNESCO World Heritage tentative list"
+  ],
+  "state": "Odisha",
+  "districts": [
+    "Puri",
+    "Khordha",
+    "Ganjam"
+  ],
+  "center": {
+    "lat": 19.72,
+    "lng": 85.32
+  },
+  "area_sq_km": 1165,
+  "established": null,
+  "summary": "A vast brackish lagoon on the Odisha coast and the largest wintering ground for waterbirds in India: the January 2026 count recorded about 11.3 lakh birds of 196 species. It is also India's best place to see the endangered Irrawaddy dolphin, with 159 counted in 2026. There is no jeep safari here; you explore by boat from Satapada, Barkul, Rambha or Mangalajodi.",
+  "forest_types": [
+    "wetland",
+    "coastal_marine",
+    "salt_marsh"
+  ],
+  "forest_notes": "Shallow brackish lagoon with reed beds, mudflats, sandbars and rocky islands. Nalabana, about 15 sq km, is the protected bird island at its heart and lies partly under water in the monsoon.",
+  "flagship_species": [
+    "Irrawaddy Dolphin",
+    "Greater Flamingo",
+    "Bar-headed Goose"
+  ],
+  "mammals": [
+    {
+      "name": "Irrawaddy Dolphin",
+      "scientific": "Orcaella brevirostris",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Fishing Cat",
+      "scientific": "Prionailurus viverrinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [
+    "Olive Ridley Turtle (seaward coast)",
+    "Mud crab",
+    "Dog-faced Water Snake"
+  ],
+  "birds": {
+    "species_count": 225,
+    "resident": [
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica"
+      },
+      {
+        "name": "Grey-headed Swamphen",
+        "scientific": "Porphyrio poliocephalus"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Purple Heron",
+        "scientific": "Ardea purpurea"
+      },
+      {
+        "name": "Pheasant-tailed Jacana",
+        "scientific": "Hydrophasianus chirurgus"
+      },
+      {
+        "name": "Bronze-winged Jacana",
+        "scientific": "Metopidius indicus"
+      },
+      {
+        "name": "Brahminy Kite",
+        "scientific": "Haliastur indus"
+      },
+      {
+        "name": "White-bellied Sea Eagle",
+        "scientific": "Icthyophaga leucogaster"
+      },
+      {
+        "name": "Pied Kingfisher",
+        "scientific": "Ceryle rudis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Wigeon",
+        "scientific": "Mareca penelope",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Tibetan Plateau and Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greater Flamingo",
+        "scientific": "Phoenicopterus roseus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Western India and beyond; movements vary each year",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black-tailed Godwit",
+        "scientific": "Limosa limosa",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://www.orissapost.com/over-11-32-lakh-birds-of-196-species-counted-at-chilika-lake/",
+      "https://en.wikipedia.org/wiki/Chilika_Lake",
+      "https://datazone.birdlife.org/site/factsheet/nalabana-bird-sanctuary-(chilika-lake)-iba-india"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "The lake has no announced closed season. Nalabana's official birding boat runs only from 5 December 2026 to 31 March 2027. Boats may stop for a few days in January for dolphin and bird counts, and on foggy mornings.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": "Official Nalabana boat runs Friday, Saturday and Sunday only",
+    "sources": [
+      "https://wildlife.odisha.gov.in/odishabihangaustav",
+      "https://odishatourism.gov.in/en/places/satapada-chilika",
+      "https://odishatourism.gov.in/en/places/chilika-lake",
+      "https://odishabytes.com/boat-services-banned-in-odishas-chilika-lake-for-3-day-dolphin-census-from-tomorrow/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Satapada jetty",
+      "lat": 19.67,
+      "lng": 85.44,
+      "zones": [
+        "Dolphin trips",
+        "Rajhans sandbar and sea mouth"
+      ],
+      "nearest_railway": {
+        "name": "Puri",
+        "code": "PURI",
+        "distance_km": 50
+      },
+      "major_railway": {
+        "name": "Bhubaneswar",
+        "code": "BBS",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Biju Patnaik International, Bhubaneswar",
+        "iata": "BBI",
+        "distance_km": 100
+      },
+      "highway": "Puri–Brahmagiri–Satapada road",
+      "nearest_town": "Puri (about 50 km)"
+    },
+    {
+      "name": "Barkul jetty and Wetland Research Centre",
+      "lat": 19.72,
+      "lng": 85.19,
+      "zones": [
+        "Official Nalabana birding boat",
+        "Kalijai island"
+      ],
+      "nearest_railway": {
+        "name": "Balugaon",
+        "code": "BALU",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Khurda Road Junction",
+        "code": "KUR",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Biju Patnaik International, Bhubaneswar",
+        "iata": "BBI",
+        "distance_km": null
+      },
+      "highway": "NH 16",
+      "nearest_town": "Balugaon"
+    },
+    {
+      "name": "Mangalajodi",
+      "lat": 19.9,
+      "lng": 85.44,
+      "zones": [
+        "Marsh bird walks and punted country boats"
+      ],
+      "nearest_railway": {
+        "name": "Kalupara Ghat",
+        "code": "KAPG",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Khurda Road Junction",
+        "code": "KUR",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Biju Patnaik International, Bhubaneswar",
+        "iata": "BBI",
+        "distance_km": 70
+      },
+      "highway": "Off NH 16 at Tangi",
+      "nearest_town": "Tangi (about 4 km)"
+    },
+    {
+      "name": "Rambha jetty",
+      "lat": 19.52,
+      "lng": 85.1,
+      "zones": [
+        "Southern lake islands"
+      ],
+      "nearest_railway": {
+        "name": "Rambha",
+        "code": "RBA",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Brahmapur",
+        "code": "BAM",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Biju Patnaik International, Bhubaneswar",
+        "iata": "BBI",
+        "distance_km": null
+      },
+      "highway": "NH 16",
+      "nearest_town": "Rambha"
+    }
+  ],
+  "safari": {
+    "types": [
+      "boat",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Official Nalabana birding boat from Barkul",
+        "time": "09:00–13:30",
+        "months": "5 Dec 2026 – 31 Mar 2027",
+        "note": "Fridays, Saturdays and Sundays. Report at 08:30 at the Wetland Research Centre, Barkul. The boat views birds from the permitted area; you do not land on the island."
+      },
+      {
+        "name": "Barkul boating",
+        "time": "06:00–18:00",
+        "months": "All year",
+        "note": "General visiting hours given by Odisha Tourism. Fog can delay morning boats in winter."
+      },
+      {
+        "name": "Mangalajodi country boat",
+        "time": "From sunrise; allow 90–120 minutes",
+        "months": "Nov–Feb",
+        "note": "One visitor account says the last boat leaves about 14:30. Confirm with the boatmen the day before."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Official Nalabana birding boat from Barkul, per seat",
+        "indian_inr": 2000,
+        "foreigner_inr": null,
+        "note": "EcoTour Odisha shows ₹1,500 beside ₹2,000 for the same ride, so check the amount before paying. No separate foreigner fare is stated.",
+        "as_of": "2026-27 season (Odisha Forest Department)"
+      },
+      {
+        "item": "Satapada dolphin trip, whole boat, about 1.5 hours",
+        "indian_inr": 1500,
+        "foreigner_inr": null,
+        "note": "Starting fare of the local boat association for up to 6 adults and 2 children; other guides say up to ₹1,800. Longer trips to Rajhans and the sea mouth are about ₹2,500–3,500. Not a government rate.",
+        "as_of": "2026 travel guide"
+      },
+      {
+        "item": "Mangalajodi country boat with boatman and guide, whole boat",
+        "indian_inr": 1200,
+        "foreigner_inr": null,
+        "note": "For 90–120 minutes, about four people. Another guide says ₹1,200–1,800. Not a government rate.",
+        "as_of": "Outlook Traveller; year not stated"
+      }
+    ],
+    "extra_costs": "Odisha Tourism lists ₹15 per person entry at the Chilika nature camps and no entry fee at Barkul. Parking and small local charges may apply at Mangalajodi.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://www.ecotourodisha.com/cruise-boating",
+      "authority": "Odisha Forest, Environment and Climate Change Department (EcoTour Odisha); Chilika Development Authority",
+      "note": "Use this for the official Nalabana boat and the nature camps. Dolphin boats at Satapada and country boats at Mangalajodi are hired on the spot: read the rate board, agree the route and time first, and insist on a life jacket.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://wildlife.odisha.gov.in/odishabihangaustav",
+      "https://www.ecotourodisha.com/cruise-boating",
+      "https://www.chilika.com/nalabana-island.php",
+      "https://odishatourism.gov.in/en/places/chilika-lake",
+      "https://incredibleodisha.in/satapada-lake-chilika-puri/",
+      "https://www.outlooktraveller.com/destinations/india/why-mangalajodi-in-odisha-should-be-on-every-birdwatchers-travel-list",
+      "https://odishatourism.gov.in/content/tourism/en/discover/attractions/lakes-waterfalls/chilika-nature-camps.html"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Swosti Chilika Resort",
+        "address": "Odia Alapur, near Gorapali, Ganjam district, Odisha 761029",
+        "phone": "+91 93380 15588",
+        "website": "https://swostihotels.com/swosti-chilika-resort",
+        "note": "Large villa resort on the southern side of the lake. The phone number is from a hotel listing site, so confirm it first."
+      },
+      {
+        "name": "Rambha Palace",
+        "address": "Rambha, Ganjam district, Odisha 761028",
+        "phone": null,
+        "website": null,
+        "note": "Heritage property near the lake at Rambha."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Ashoka",
+        "address": "Main Road, Balugaon, Khordha district",
+        "phone": "(06756) 250409 / 95561 54841",
+        "website": null,
+        "note": "In Balugaon town, handy for Barkul. Listed by the district administration."
+      },
+      {
+        "name": "Digantika Hotel",
+        "address": "Main Road, Balugaon, Khordha district 752030",
+        "phone": "(06756) 250514 / 99382 57124",
+        "website": null,
+        "note": "In Balugaon town. Listed by the district administration."
+      },
+      {
+        "name": "Better Royal",
+        "address": "Near Panthanivas, Barkul, Balugaon, Khordha district 752030",
+        "phone": "(06756) 257295 / 94371 26295",
+        "website": null,
+        "note": "Close to the Barkul jetty. Listed by the district administration."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Panthanivas Barkul (OTDC)",
+        "address": "Barkul, Balugaon, Khordha district 752030",
+        "phone": "06756-257488 / 257388",
+        "website": "https://www.otdc.in/chilika.html",
+        "note": "State tourism hotel beside the Barkul jetty."
+      },
+      {
+        "name": "Yatrinivas Satapada (OTDC)",
+        "address": "Satapada, via Brahmagiri, Puri district",
+        "phone": "06752-262077",
+        "website": "https://www.otdc.in/satapada.htm",
+        "note": "State tourism lodge close to the dolphin boats."
+      },
+      {
+        "name": "Mangalajodi Nature Camp (EcoTour Odisha)",
+        "address": "Mangalajodi hill, near Tangi, Khordha district",
+        "phone": null,
+        "website": "https://www.ecotourodisha.com/destination/mangalajodi",
+        "note": "Twelve air-conditioned cottages overlooking the marsh; shown from about ₹6,000 a night."
+      }
+    ],
+    "sources": [
+      "https://khordha.odisha.gov.in/tourism/accommodation",
+      "https://www.otdc.in/chilika.html",
+      "https://www.otdc.in/satapada.htm",
+      "https://www.ecotourodisha.com/destination/mangalajodi",
+      "https://www.swostihotels.com/swosti-chilika-resort/faqs.html",
+      "https://ph.trip.com/hotels/ganjam-hotel-detail-12031528/swosti-chilika-resort",
+      "https://destinia.com/en/hotels/asia/india/odisha/rambha/rambha-palace/ho-5345200"
+    ]
+  },
+  "rules": [
+    "Do not land on Nalabana island; entry needs forest department permission and is for research or official work",
+    "Wear a life jacket for the whole boat ride",
+    "Ask the boatman to switch off or slow the engine near dolphins, and never chase them",
+    "Keep your distance from resting flocks and do not make them fly",
+    "Take all plastic back with you"
+  ],
+  "confidence_notes": "Dolphin and Mangalajodi boat fares come from travel guides, not a government list, and vary by boat and season, so agree the price before you board. Fares for foreign visitors are not published. In January 2026 boats were stopped until 11 am each day because of thick fog, so expect similar limits on foggy mornings and keep spare time. Hotel phone numbers can change, so call before you travel.",
+  "research_notes": "NALABANA: ordinary visitors watch from a boat outside the marked sanctuary boundary and do not walk on the island. The Forest Department's boat (₹2,000 a seat, Friday to Sunday) is the clearest legal way to see it. FOG AND SAFETY: in January 2026 boats and ferries were stopped until 11 am each day because of thick fog after a passenger's death near Satapada, and life jackets were made compulsory in Puri district. Expect similar limits on foggy mornings and keep spare time. FARES: dolphin and Mangalajodi boat rates come from travel guides, not a government list, and vary by boat and season. Foreigner fares are not published. DOLPHINS: sightings are common from Satapada but never guaranteed. SIZE: the lake grows from about 900 sq km in summer to about 1,165 sq km in the monsoon. BIRDS: about 225 species is the general total; 196 were seen in the January 2026 count. Hotel phone numbers can change, so call before travelling. Map points are approximate; use the place name when navigating."
+}

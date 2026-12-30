@@ -304,7 +304,7 @@
       11,
       12
     ],
-    "closed_period": "The reserve as a whole is open 15 November – 15 June. Dhikala: 15 Nov – 15 Jun. Bijrani: closed for day visits 30 June – 14 October. Durgadevi: closed in the monsoon (official pages give both 15 Oct and 15 Nov as the opening date). Jhirna (and, per the official tariff notes, Dhela) stays open for day safaris all year when roads and weather are safe.",
+    "closed_period": "The reserve as a whole, and Dhikala, are open 15 November – 15 June. Bijrani is closed for day visits 30 June – 14 October. Durgadevi is closed in the monsoon and reopens on 15 Oct or 15 Nov (official pages give both). Jhirna stays open for day safaris all year when roads and weather are safe, and so does Dhela, according to the official tariff notes.",
     "best_months": [
       11,
       12,
@@ -500,12 +500,12 @@
         "as_of": "Official tariff page, undated"
       }
     ],
-    "extra_costs": "Jeep (gypsy) hire and the guide fee are paid separately — the guide is paid directly at the end of the visit. The official page gives no amounts that we could find; an unofficial site quotes about ₹3,000 for the vehicle and ₹900 for the guide. Children up to 5 are exempt from entry fee.",
-    "advance_booking_window": "Forest rest house stays: up to 45 days ahead for Indians and 90 days for foreign nationals (official FAQ; the Dhikala page says 46/91). Day-visit booking opens by a schedule announced on the portal at 10 AM; one travel guide says 45 days ahead. No advance booking for Jhirna in the monsoon — permits are issued on the day.",
+    "extra_costs": "Jeep (gypsy) hire and the guide are extra; pay the guide directly at the end. We found no official amounts. An unofficial site quotes about ₹3,000 for the vehicle and ₹900 for the guide. Children up to 5 pay no entry fee.",
+    "advance_booking_window": "Forest rest houses: up to 45 days ahead for Indians and 90 days for foreign nationals (the Dhikala page says 46/91). Day visits open at 10 AM on dates announced on the booking site; one travel guide says 45 days ahead. Jhirna has no advance booking in the monsoon, when permits are issued on the day.",
     "booking": {
       "official_url": "https://corbettonline.uk.gov.in/",
       "authority": "Corbett Tiger Reserve, Uttarakhand Forest Department (Ramnagar)",
-      "note": "The official portal ends in .uk.gov.in. Look-alike agent sites include corbettonline.in, corbettnationalpark.org and corbettbookings.com; one travel guide wrongly calls corbettgov.org official. Permits are for one named zone only. Private vehicles are not allowed in with tourists — a registered jeep is hired at the gate/Ramnagar (it cannot be booked on the portal) and a registered guide is compulsory. Sonanadi day permits are issued at the Kotdwar reception centre or the Ramnagar office, not online."
+      "note": "The official site ends in .uk.gov.in. Some private sites look official. A permit covers one named zone only. Private vehicles cannot go in with tourists: hire a registered jeep at the gate or in Ramnagar, not on this site. A registered guide is compulsory. Sonanadi day permits come from the Kotdwar reception centre or the Ramnagar office, not online."
     },
     "sources": [
       "https://corbettonline.uk.gov.in/crbt_Tariff.aspx",
@@ -530,10 +530,10 @@
       },
       {
         "name": "Jim's Jungle Retreat",
-        "address": "Village & PO Dhela, Ramnagar, Uttarakhand (most listings; verify)",
+        "address": "Village & PO Dhela, Ramnagar, Uttarakhand (confirm when you call)",
         "phone": null,
         "website": null,
-        "note": "Well-known jungle lodge on the Dhela/Jhirna side. Listings give several different phone numbers and addresses, so no phone is given."
+        "note": "Well-known jungle lodge on the Dhela/Jhirna side. We found several different phone numbers and addresses, so no phone is given."
       }
     ],
     "budget": [
@@ -575,5 +575,6 @@
     "The permit is valid only for the zone booked",
     "Day visits to Dhikala are only by the department's conducted bus tour"
   ],
-  "confidence_notes": "Bird count: Wikipedia says 580 in one place and 'more than 586' in another. The official tariff page is undated and its fees look low next to what agents quote (one unofficial mirror lists a ₹3,380 Indian / ₹6,680 foreigner permit for Jhirna/Dhela) — the official figures may be per-person components only, or out of date; check with the park. Safari timings differ slightly between sources (a tourism portal gives 06:00–09:30 and 14:30–18:00). Durgadevi opening date conflicts on official pages (15 Oct vs 15 Nov). Amdanda gate distance from Ramnagar varies from 1–2 km to 6 km, so left null. Pantnagar airport: 77–82 km (Wikipedia) or 80–90 km (park site). Gate coordinates, a 'major' railway station, highway numbers for the Dhela and Durgadevi roads, and any official phone number for the Ramnagar office were not found. Mammal list, sighting chances, reptiles and all named birds (residents and migrants, with months and origins) are general knowledge of the park, not taken from a park list. Stays: KMVN Ramnagar rest house and homestays could not be verified; ratings not checked."
+  "confidence_notes": "The official fees are undated and look low next to one unofficial site, which shows ₹3,380 for Indians and ₹6,680 for foreigners at Jhirna and Dhela, so check the full cost with the park. Official pages give both 15 October and 15 November as the Durgadevi opening date. Safari times differ slightly between sources, so confirm yours when you book. We found no official phone number for the Ramnagar office.",
+  "research_notes": "Bird count: Wikipedia says 580 in one place and 'more than 586' in another. The official tariff page is undated and its fees look low next to what agents quote (one unofficial mirror lists a ₹3,380 Indian / ₹6,680 foreigner permit for Jhirna/Dhela) — the official figures may be per-person components only, or out of date; check with the park. Safari timings differ slightly between sources (a tourism portal gives 06:00–09:30 and 14:30–18:00). Durgadevi opening date conflicts on official pages (15 Oct vs 15 Nov). Amdanda gate distance from Ramnagar varies from 1–2 km to 6 km, so left null. Pantnagar airport: 77–82 km (Wikipedia) or 80–90 km (park site). Gate coordinates, a 'major' railway station, highway numbers for the Dhela and Durgadevi roads, and any official phone number for the Ramnagar office were not found. Mammal list, sighting chances, reptiles and all named birds (residents and migrants, with months and origins) are general knowledge of the park, not taken from a park list. Stays: KMVN Ramnagar rest house and homestays could not be verified; ratings not checked."
 }

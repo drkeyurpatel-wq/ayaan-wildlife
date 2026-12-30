@@ -1,0 +1,424 @@
+{
+  "slug": "kawal",
+  "name": "Kawal Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve (2012)",
+    "Wildlife Sanctuary"
+  ],
+  "state": "Telangana",
+  "districts": [
+    "Mancherial",
+    "Nirmal",
+    "Adilabad",
+    "Komaram Bheem Asifabad"
+  ],
+  "center": {
+    "lat": 19.12,
+    "lng": 79.0
+  },
+  "area_sq_km": 2015.44,
+  "established": 1965,
+  "summary": "A large teak and bamboo forest in northern Telangana, with gaur, nilgai, deer, sloth bear and leopard, and lakes that fill with ducks in winter. Forest Department jeeps run from Jannaram. Come for the forest and the birds rather than for tigers: the 2026 national count found none living here.",
+  "forest_types": [
+    "dry_deciduous",
+    "grassland",
+    "wetland"
+  ],
+  "forest_notes": "Southern dry deciduous forest of teak with bamboo, Terminalia and Anogeissus, with grassy clearings, streams and tanks.",
+  "flagship_species": [
+    "Gaur",
+    "Indian Leopard",
+    "Nilgai"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Dhole (Asiatic Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger (Marsh Crocodile)",
+    "Bengal Monitor",
+    "Indian Rock Python"
+  ],
+  "birds": {
+    "species_count": 310,
+    "resident": [
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Red-naped Ibis",
+        "scientific": "Pseudibis papillosa"
+      },
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      },
+      {
+        "name": "Cotton Pygmy Goose",
+        "scientific": "Nettapus coromandelianus"
+      },
+      {
+        "name": "White-breasted Waterhen",
+        "scientific": "Amaurornis phoenicurus"
+      },
+      {
+        "name": "Coppersmith Barbet",
+        "scientific": "Psilopogon haemacephalus"
+      },
+      {
+        "name": "Tickell's Blue Flycatcher",
+        "scientific": "Cyornis tickelliae"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Black-bellied Tern",
+        "scientific": "Sterna acuticauda"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Red-crested Pochard",
+        "scientific": "Netta rufina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian (Common) Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Redshank",
+        "scientific": "Tringa totanus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Tibet",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Temminck's Stint",
+        "scientific": "Calidris temminckii",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Arctic Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Red-breasted Flycatcher",
+        "scientific": "Ficedula parva",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Eastern Europe and western Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Peregrine Falcon",
+        "scientific": "Falco peregrinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://telanganatoday.com/asian-waterbird-census-2026-records-over-70-bird-species-in-kawal-tiger-reserve",
+      "https://telanganatoday.com/over-80-bird-species-sighted-in-kawal-bird-walks-third-edition-in-mancherial",
+      "https://kawaltiger.com/",
+      "https://ntca.gov.in/assets/uploads/briefnote/kawal.pdf"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "1 July – 30 September every year (monsoon). In one past year wet tracks kept it shut until 31 October.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://kawaltiger.com/tour-booking/",
+      "https://telanganatoday.com/jungle-safari-suspended-in-kawal-tiger-reserve-till-september-30",
+      "https://telanganatoday.com/safari-ride-resumed-at-kawal-tiger-reserve-of-mancherial"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Jannaram (Gonduguda Gate No. 1)",
+      "lat": 19.12,
+      "lng": 79.0,
+      "zones": [
+        "Jannaram safari routes"
+      ],
+      "nearest_railway": {
+        "name": "Mancherial",
+        "code": "MCI",
+        "distance_km": 50
+      },
+      "major_railway": {
+        "name": "Mancherial",
+        "code": "MCI",
+        "distance_km": 50
+      },
+      "nearest_airport": {
+        "name": "Rajiv Gandhi International Airport, Hyderabad",
+        "iata": "HYD",
+        "distance_km": 300
+      },
+      "highway": "NH 44 from Hyderabad towards Nirmal, then the state road to Jannaram; NH 63 passes through Mancherial",
+      "nearest_town": "Jannaram (at the gate); Mancherial (about 50 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Morning",
+        "time": "06:30–08:30",
+        "months": "Oct–Jun",
+        "note": null
+      },
+      {
+        "name": "Late morning",
+        "time": "09:30–11:30",
+        "months": "Oct–Jun",
+        "note": "Quieter for wildlife; the first and last trips are better."
+      },
+      {
+        "name": "Afternoon",
+        "time": "15:30–17:30",
+        "months": "Oct–Jun",
+        "note": null
+      }
+    ],
+    "prices": [
+      {
+        "item": "Safari vehicle, Monday to Thursday, up to 6 people",
+        "indian_inr": 3500,
+        "foreigner_inr": null,
+        "note": "₹500 for each extra person, maximum 8. No separate foreigner rate is shown.",
+        "as_of": "Reserve website, undated, seen December 2026; matches a 2025 news report"
+      },
+      {
+        "item": "Safari vehicle, Friday to Sunday, up to 6 people",
+        "indian_inr": 4000,
+        "foreigner_inr": null,
+        "note": "₹500 for each extra person, maximum 8. No separate foreigner rate is shown.",
+        "as_of": "Reserve website, undated, seen December 2026; matches a 2025 news report"
+      }
+    ],
+    "extra_costs": "Ask when booking whether a guide and camera are included. Guided bird walks are held on some winter weekends and are announced separately.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://kawaltiger.com/tour-booking/",
+      "authority": "Telangana Forest Department, Kawal Tiger Reserve",
+      "note": "The National Tiger Conservation Authority lists kawaltiger.com as the reserve's website. Its online booking looks unfinished, so phone first: +91 94403 37315 (Jannaram). You can also book at the counter at Gonduguda Gate No. 1, on the edge of Jannaram. The site gives 96183 57086 for enquiries about the Indanpalli side.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://kawaltiger.com/tour-booking/",
+      "https://kawaltiger.com/contact-us/",
+      "https://kawaltiger.com/",
+      "https://kawaltiger.com/how-to-reach-ktr/",
+      "https://ntca.gov.in/tiger-reserves/",
+      "https://telanganatoday.com/telangana-jungle-safari-resumes-in-kawal-tiger-reserve-with-new-features",
+      "https://www.deccanchronicle.com/southern-states/telangana/kawal-a-blackhole-for-tigers-no-big-cats-for-13th-year-in-a-row-1967434",
+      "https://telanganatoday.com/tigress-sparks-hope-as-it-moves-between-kawal-core-and-luxettipet-range"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Maruthi Inn, Nirmal",
+        "address": "5-180/1/A, opposite Vijaya High School, Manjulapur, Nirmal, Telangana 504106",
+        "phone": null,
+        "website": null,
+        "note": "Simple town hotel on the way from Hyderabad; some guests say rooms need updating. It is a long drive from Jannaram."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Haritha Hotel, Jannaram (Telangana Tourism)",
+        "address": "Beside the Forest Guest House, Jannaram, Mancherial district, Telangana 504205",
+        "phone": "+91 91330 51007",
+        "website": "https://tgtdc.in/hotellist?cityCode=97&unitCode=11003",
+        "note": "Closest stay to the safari gate. Listed rates: air-conditioned room ₹1,450 on weekdays, ₹1,600 at weekends."
+      },
+      {
+        "name": "Haritha Resort, Kaddam (Telangana Tourism)",
+        "address": "Dam Road, Kadam Project, Nirmal district, Telangana 504202",
+        "phone": "+91 91330 53007",
+        "website": "https://kawaltiger.com/resorts-hotels-nearby/",
+        "note": "Beside the Kaddam reservoir. Listed rates: air-conditioned room ₹1,500 on weekdays, ₹1,650 at weekends."
+      }
+    ],
+    "sources": [
+      "https://tgtdc.in/hotellist?cityCode=97&unitCode=11003",
+      "https://kawaltiger.com/resorts-hotels-nearby/",
+      "https://www.justdial.com/Adilabad/Haritha-Hotel-Beside-Forest-Gurest-House-Jannaram/9999P8736-8736-170227113820-K1A4_BZDET",
+      "https://www.booking.com/hotel/in/maruthi-inn.en-gb.html"
+    ]
+  },
+  "rules": [
+    "Stay in the vehicle except at marked stops",
+    "Keep quiet near waterholes",
+    "No plastic, alcohol or fires",
+    "Do not drive forest roads on your own after dark",
+    "Carry photo ID"
+  ],
+  "confidence_notes": "We found no announcement confirming the October 2026 reopening, so phone +91 94403 37315 before you travel. The reserve's vehicle prices (₹3,500 and ₹4,000) match a 2025 news report, but older articles show less, so confirm when you book. The 2026 tiger count reportedly found no tigers in Kawal, though some pass through at times, so do not trust sites that promise sightings. We could not confirm a premium lodge or homestay nearby, or the Nirmal hotel's phone number.",
+  "research_notes": "TIGERS: the 2026 national tiger count, as reported by the Deccan Chronicle, found no tigers in Kawal; wandering tigers do pass through at times. Do not trust sites that promise sightings. PRICES: the reserve's site and a 2025 news report agree on ₹3,500 and ₹4,000 per vehicle; older articles show ₹2,000–3,000. THIS SEASON: no announcement was found confirming the October 2026 reopening, so phone before you travel. AREA: about 2,015 sq km is the core (892 sq km) and buffer together. BIRDS: the reserve's site says 310 species; other sources say 260 to 340. AIRPORTS: Nagpur is about 280 km away and Hyderabad about 300 km, by the reserve's own figures. STAYS: no premium lodge or homestay near the reserve could be confirmed, and no phone number was found for the Nirmal hotel. Sighting chances, conservation categories, migrant months and origins, and map positions are general guidance and approximate."
+}

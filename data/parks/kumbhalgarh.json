@@ -1,0 +1,340 @@
+{
+  "slug": "kumbhalgarh",
+  "name": "Kumbhalgarh Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Proposed tiger reserve (not yet notified)"
+  ],
+  "state": "Rajasthan",
+  "districts": [
+    "Rajsamand",
+    "Udaipur",
+    "Pali"
+  ],
+  "center": {
+    "lat": 25.13,
+    "lng": 73.56
+  },
+  "area_sq_km": 610.53,
+  "established": 1971,
+  "summary": "Forested Aravalli hills wrapped around the great walls of Kumbhalgarh Fort, between Udaipur and Ranakpur. Leopards, sloth bears, wolves and hyenas live here, but the forest is thick and sightings are a matter of luck. Come for a hill drive or a guided forest walk along with the fort and the Ranakpur temples.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Dry deciduous forest on the Aravalli slopes, with thorn scrub on the lower, drier Pali side.",
+  "flagship_species": [
+    "Indian Leopard",
+    "Indian Wolf",
+    "Four-horned Antelope"
+  ],
+  "mammals": [
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chinkara (Indian Gazelle)",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Four-horned Antelope (Chausingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 250,
+    "resident": [
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "Red Spurfowl",
+        "scientific": "Galloperdix spadicea"
+      },
+      {
+        "name": "Indian Eagle-Owl",
+        "scientific": "Bubo bengalensis"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Indian Golden Oriole",
+        "scientific": "Oriolus kundoo"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Laughing Dove",
+        "scientific": "Spilopelia senegalensis"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kumbhalgarh_Wildlife_Sanctuary",
+      "https://www.incredibleindia.gov.in/en/rajasthan/udaipur/kumbhalgarh-wildlife-sanctuary",
+      "https://www.feeltheudaipur.com/blog/kumbhalgarh-wildlife-sanctuary/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "July – September (monsoon), according to travel guides; the official page does not mention it",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.feeltheudaipur.com/blog/kumbhalgarh-wildlife-sanctuary/",
+      "https://offbeatpeak.com/destination/rajasthan/todgarh-raoli-wildlife-sanctuary/",
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/kumbhalgarh_wildlife_sanctuary/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Kumbhalgarh Fort side (Kelwara)",
+      "lat": 25.15,
+      "lng": 73.58,
+      "zones": [
+        "Fort to Thandi Beri forest track, about 15 km"
+      ],
+      "nearest_railway": {
+        "name": "Falna",
+        "code": "FA",
+        "distance_km": 80
+      },
+      "major_railway": {
+        "name": "Udaipur City",
+        "code": "UDZ",
+        "distance_km": 85
+      },
+      "nearest_airport": {
+        "name": "Maharana Pratap Airport, Udaipur",
+        "iata": "UDR",
+        "distance_km": null
+      },
+      "highway": "Udaipur–Pali–Jodhpur road, then the Kelwara–Fort road",
+      "nearest_town": "Kelwara"
+    },
+    {
+      "name": "Ranakpur / Sadri side",
+      "lat": 25.12,
+      "lng": 73.47,
+      "zones": [
+        "Western slopes towards Ranakpur and Ghanerao"
+      ],
+      "nearest_railway": {
+        "name": "Falna",
+        "code": "FA",
+        "distance_km": null
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Maharana Pratap Airport, Udaipur",
+        "iata": "UDR",
+        "distance_km": null
+      },
+      "highway": "Ranakpur–Sadri road",
+      "nearest_town": "Sadri"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Morning entry",
+        "time": "06:00–08:30",
+        "months": "October – June",
+        "note": "This is the entry window on the state booking portal; a drive then lasts about 2.5 to 3 hours."
+      },
+      {
+        "name": "Evening entry",
+        "time": "15:00–16:30",
+        "months": "October – June",
+        "note": "Entry window on the state booking portal. Operators may start earlier in midwinter."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": 165,
+        "foreigner_inr": null,
+        "note": "Statewide rate for parks and sanctuaries other than Ranthambore and Keoladeo. Foreigners: reported as ₹1,010 for other parks, but one travel guide gives ₹610 for ordinary sanctuaries, so confirm at the gate. Students ₹65.",
+        "as_of": "From 1 April 2026, for two years"
+      },
+      {
+        "item": "Private jeep, whole vehicle (about 2.5–3 hours)",
+        "indian_inr": 5000,
+        "foreigner_inr": null,
+        "note": "Operators quote about ₹5,000 to ₹6,100. One visitor paid ₹2,000 through a hotel in October 2026, so compare. Ask whether entry is included.",
+        "as_of": "2026"
+      }
+    ],
+    "extra_costs": "The Forest Department does not run its own jeeps here, so you hire one in Kumbhalgarh or Kelwara or through your hotel. Vehicle entry, camera and guide are charged separately. Kumbhalgarh Fort has its own ticket.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://obms-tourist.rajasthan.gov.in/place-details/Kumbhalgarh-Wildlife-Sanctuary",
+      "authority": "Rajasthan Forest Department",
+      "note": "This is the Rajasthan government's booking portal. It covers the entry permit, not the jeep. Portal helpdesk: 0141-2923486. Some private sites look official, but they belong to private operators. Carry photo ID for everyone.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://obms-tourist.rajasthan.gov.in/place-details/Kumbhalgarh-Wildlife-Sanctuary",
+      "https://theprint.in/india/jungle-safari-in-rajasthan-to-become-costly-from-april-1/2893461/",
+      "https://www.indianholiday.com/rajasthan/udaipur/forts/",
+      "https://offbeatpeak.com/destination/rajasthan/kumbhalgarh-wildlife-sanctuary/",
+      "https://placestovisitinrajasthan.com/guide/udaipur/kumbhalgarh-fort/",
+      "https://www.trawell.in/rajasthan/kumbhalgarh/kumbhalgarh-wildlife-sanctuary"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The Aodhi (HRH Group of Hotels)",
+        "address": "Kumbhalgarh, P.O. Kelwara 313325, District Rajsamand",
+        "phone": "+91 80037 22333",
+        "website": "https://hrhhotels.com/",
+        "note": "Heritage-style hotel close to the fort. Also lists +91 74259 62111."
+      },
+      {
+        "name": "Club Mahindra Fort Kumbhalgarh",
+        "address": "Maharana Pratap Marg, Kumbhalgarh, District Rajsamand 313325",
+        "phone": "+91 96727 23444",
+        "website": null,
+        "note": "Large holiday resort. Websites show more than one phone number, so confirm on the company's own site."
+      },
+      {
+        "name": "Mana Hotels, Ranakpur",
+        "address": "Plot 4677, Ranakpur Road, Sadri, District Pali 306702",
+        "phone": "+91 81078 88800",
+        "website": "https://www.manahotels.in/",
+        "note": "Design hotel on the Ranakpur side of the sanctuary."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Kumbhalgarh Forest Retreat",
+        "address": "Kumbhalgarh, District Rajsamand",
+        "phone": "+91 98290 24798",
+        "website": null,
+        "note": "Listed as about ten minutes' drive from the sanctuary. Rates not confirmed."
+      },
+      {
+        "name": "Kumbhalgarh Safari Camp",
+        "address": "Kelwara, Kumbhalgarh 313325",
+        "phone": null,
+        "website": null,
+        "note": "Tented camp. Websites show several different phone numbers, so none is given here."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://hrhhotels.com/hotels/the_aodhi_hotel/hotelfactsheet.php",
+      "https://www.travelweekly.com/Hotels/Rajsamand-India/Club-Mahindra-Fort-Kumbhalgarh-p4284018",
+      "https://www.manahotels.in/ranakpur/ranakpur-forest",
+      "https://ranakpurevents.in/ranakpur-hotels.html",
+      "https://www.travelweekly.com/Hotels/Kumbhalgarh-India/Kumbhalgarh-Safari-Camp-p54470907"
+    ]
+  },
+  "rules": [
+    "Stay in the vehicle unless you are on a permitted guided walk",
+    "Do not walk in the forest without a forest guard or guide",
+    "No littering, smoking or fires",
+    "No loud music, and keep clear of wildlife"
+  ],
+  "confidence_notes": "The ₹165 entry fee is a statewide rate, and foreigners are quoted ₹610 or ₹1,010, so confirm at the gate. The July to September closure comes from travel guides, so check with the portal helpdesk (0141-2923486) before a monsoon trip. Falna station is given as 42 to 84 km from Kumbhalgarh, so allow about two hours by road. Ask your hotel which gate your permit is for, and ignore adverts that promise tigers, because there are no wild tigers here.",
+  "research_notes": "TIGERS: There are no wild tigers here. A tiger reserve was approved in principle in 2023, but no final notification was found, so ignore adverts that promise tigers. PRICES: The ₹165 entry is the statewide rate reported when fees rose by 10% on 1 April 2026; no list naming Kumbhalgarh was found, and many websites still show old fees from ₹20 to ₹100. The foreigner rate is unclear (₹610 or ₹1,010). TIMES: Entry windows are from the state portal, which gives no seasonal changes; private operators publish different times. SEASON: The July–September closure is from travel guides, so check with the portal helpdesk if you plan a monsoon trip. ACCESS: Falna station is given as anything from 42 to 84 km from Kumbhalgarh; allow about two hours by road. The Ranakpur-side entry point and both map positions are approximate, so ask your hotel which gate your permit is for. BIRDS: Over 250 species are claimed, but no checked list of winter visitors was found, so none is shown."
+}

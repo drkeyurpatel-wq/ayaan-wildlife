@@ -1,0 +1,439 @@
+{
+  "slug": "nalsarovar",
+  "name": "Nal Sarovar Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Ramsar Site",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Gujarat",
+  "districts": [
+    "Ahmedabad",
+    "Surendranagar"
+  ],
+  "center": {
+    "lat": 22.77,
+    "lng": 72.03
+  },
+  "area_sq_km": 120.82,
+  "established": 1969,
+  "summary": "A wide, shallow lake and marsh about 64 km west of Ahmedabad that fills with ducks, coots, pelicans and flamingos every winter. You visit by boat, not jeep: a local boatman takes you out among the reeds and small islands. Boating restarted in late November 2026 after a stop of about two and a half years.",
+  "forest_types": [
+    "wetland",
+    "thorn_scrub",
+    "grassland"
+  ],
+  "forest_notes": "Shallow open lake with reed beds, marsh and small islands, ringed by scrub, grassland and farmland.",
+  "flagship_species": [
+    "Greater Flamingo",
+    "Great White Pelican",
+    "Sarus Crane"
+  ],
+  "mammals": [
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Wild Ass",
+      "scientific": "Equus hemionus khur",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 250,
+    "resident": [
+      {
+        "name": "Sarus Crane",
+        "scientific": "Antigone antigone"
+      },
+      {
+        "name": "Grey-headed Swamphen",
+        "scientific": "Porphyrio poliocephalus"
+      },
+      {
+        "name": "Spot-billed Pelican",
+        "scientific": "Pelecanus philippensis"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Greater Flamingo",
+        "scientific": "Phoenicopterus roseus"
+      },
+      {
+        "name": "Lesser Flamingo",
+        "scientific": "Phoeniconaias minor"
+      },
+      {
+        "name": "Grey Heron",
+        "scientific": "Ardea cinerea"
+      },
+      {
+        "name": "Great Egret",
+        "scientific": "Ardea alba"
+      },
+      {
+        "name": "Pheasant-tailed Jacana",
+        "scientific": "Hydrophasianus chirurgus"
+      },
+      {
+        "name": "Little Grebe",
+        "scientific": "Tachybaptus ruficollis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Great White Pelican",
+        "scientific": "Pelecanus onocrotalus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and south-eastern Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Dalmatian Pelican",
+        "scientific": "Pelecanus crispus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common (Eurasian) Coot",
+        "scientific": "Fulica atra",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central and northern Asia; some stay all year",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Wigeon",
+        "scientific": "Mareca penelope",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and the Tibetan Plateau",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Pochard",
+        "scientific": "Aythya ferina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia and Siberia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://www.keybiodiversityareas.org/en/site/factsheet/18137",
+      "https://rsis.ramsar.org/ris/2078?language=en",
+      "https://forests.gujarat.gov.in/nal-sarovar-sanctuary.htm",
+      "https://en.wikipedia.org/wiki/Nal_Sarovar_Bird_Sanctuary",
+      "https://www.incredibleindia.gov.in/en/gujarat/ahmedabad/an-avian-affair-at-nal-sarovar"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Usually 16 June – 15 October (monsoon). In 2026 all Gujarat sanctuaries reopened early, on 9 October.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://deshgujarat.com/2026/10/07/all-wildlife-sanctuaries-and-national-parks-in-gujarat-to-reopen-for-tourists-on-october-9/",
+      "https://deshgujarat.com/2025/06/12/all-sanctuaries-national-parks-in-gujarat-to-remain-shut-for-tourists-during-monsoon/",
+      "https://www.gujaratsamachar.com/news/ahmedabad/nal-sarovar-bird-sanctuary-reopens-tourists-online-booking-started-26-crore-development-21832237204",
+      "https://www.incredibleindia.gov.in/en/gujarat/ahmedabad/an-avian-affair-at-nal-sarovar"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Nal Sarovar visitor entrance and jetties (Vekariya)",
+      "lat": 22.81,
+      "lng": 72.05,
+      "zones": [
+        "Boat rides on the lake",
+        "Lakeside walks and cycling"
+      ],
+      "nearest_railway": {
+        "name": "Viramgam Junction",
+        "code": "VG",
+        "distance_km": 40
+      },
+      "major_railway": {
+        "name": "Ahmedabad Junction",
+        "code": "ADI",
+        "distance_km": 65
+      },
+      "nearest_airport": {
+        "name": "Sardar Vallabhbhai Patel International, Ahmedabad",
+        "iata": "AMD",
+        "distance_km": 65
+      },
+      "highway": "Sanand–Nalsarovar road from Ahmedabad",
+      "nearest_town": "Sanand; Viramgam"
+    }
+  ],
+  "safari": {
+    "types": [
+      "boat",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Morning boat slot",
+        "time": "06:00–09:00",
+        "months": "When the sanctuary is open",
+        "note": "Best light and most birds. Arrive early; boats have been oversubscribed at busy times."
+      },
+      {
+        "name": "Late-morning boat slot",
+        "time": "09:00–12:00",
+        "months": "When the sanctuary is open",
+        "note": null
+      },
+      {
+        "name": "Afternoon boat slot",
+        "time": "15:00–18:00",
+        "months": "When the sanctuary is open",
+        "note": "The last entry permits are for 17:30, so do not arrive late."
+      },
+      {
+        "name": "Sanctuary entry",
+        "time": "06:00–17:30",
+        "months": "When the sanctuary is open",
+        "note": null
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry permit, per person, full day",
+        "indian_inr": 40,
+        "foreigner_inr": null,
+        "note": "A separate rate for foreign visitors is not shown on the fee table; ask before travelling.",
+        "as_of": "Forest Department eco-tourism fee table, undated, seen December 2026"
+      },
+      {
+        "item": "Boat ride, per person (6 passengers to a boat)",
+        "indian_inr": 500,
+        "foreigner_inr": null,
+        "note": "New fixed fare. No separate foreigner fare has been reported.",
+        "as_of": "November 2026"
+      },
+      {
+        "item": "Vehicle parking with entry permit, four-wheeler",
+        "indian_inr": 400,
+        "foreigner_inr": null,
+        "note": "Two-wheeler ₹40, bus ₹3,500.",
+        "as_of": "Forest Department eco-tourism fee table, undated, seen December 2026"
+      },
+      {
+        "item": "Camera fee",
+        "indian_inr": 200,
+        "foreigner_inr": null,
+        "note": null,
+        "as_of": "Forest Department eco-tourism fee table, undated, seen December 2026"
+      },
+      {
+        "item": "Bicycle, per person",
+        "indian_inr": 30,
+        "foreigner_inr": null,
+        "note": null,
+        "as_of": "November 2026"
+      }
+    ],
+    "extra_costs": "Older guides quote ₹220 for a shared boat seat and ₹1,320 for a private boat; those fares were replaced in November 2026. Do not pay boatmen extra on top of the official fare.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://ecotourismforest.gujarat.gov.in/",
+      "authority": "Gujarat Forest Department (Nalsarovar range)",
+      "note": "This is the Forest Department's own eco-tourism site, with a permit booking link for Nal Sarovar since October 2026. Carry the e-permit and photo ID to the gate. Range office at Vekariya, Viramgam taluka: 92279 78202, nalsarovar-ecots@gujarat.gov.in.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://ecotourismforest.gujarat.gov.in/",
+      "https://ecotourismforest.gujarat.gov.in/Home/Abouts?strsiteid=gNVAKVwUpvRJBksRfMGS7Q%3D%3D",
+      "https://www.gujaratsamachar.com/news/ahmedabad/nal-sarovar-bird-sanctuary-reopens-tourists-online-booking-started-26-crore-development-21832237204",
+      "https://www.gujaratsamachar.com/news/ahmedabad/good-news-for-tourists-boating-has-started-in-nal-sarovar-know-how-many-people-can-fit-in-a-boat-and-what-is-the-fee-88914083515",
+      "https://www.gstv.in/news/gujarat/ahmedabad/good-news-for-tourists-boating-resumes-in-nal-sarovar-after-two-and-a-half-years-know-the-new-rules-before-visiting",
+      "https://deshgujarat.com/2026/12/20/all-100-boats-launched-at-nalsarovar-after-tourist-protest/",
+      "https://english.gujaratsamachar.com/news/ahmedabad/nalsarovar-boating-chaos-sparks-tourist-outrage-over-overbooking-and-vip-bias-37165821235",
+      "https://www.incredibleindia.gov.in/en/gujarat/ahmedabad/an-avian-affair-at-nal-sarovar"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Nal Safari Resort",
+        "address": "Near Kundal village, Sanand–Nalsarovar Road, about 20 km from Sanand, Ahmedabad 382110",
+        "phone": "+91 98250 39864",
+        "website": "https://nalsafari.com/",
+        "note": "Cottage and room resort on the road to the lake. The resort also lists +91 98250 39863 and 079 4900 3900."
+      },
+      {
+        "name": "Om Sanctuary Resort",
+        "address": "Aniyari village, Sanand–Nalsarovar Road, Ahmedabad",
+        "phone": "+91 63529 47771",
+        "website": "https://omsanctuarypalace.com/",
+        "note": "Said to be about 3.4 km from the sanctuary. Another website shows a different number, so confirm before paying."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Nal Village Resort",
+        "address": "Aniyari village, Sanand, Ahmedabad 382110",
+        "phone": "+91 70432 60106",
+        "website": "https://nalvillageresortahmedabad.com/",
+        "note": "Resort near the lake. Rates were not found; ask when you call."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://nalsafari.com/contact-us.php",
+      "https://omsanctuarypalace.com/hotel-rooms/",
+      "https://mindtrip.ai/hotel/nalsarovar-gujarat/om-sanctuary-resort-pinks-hospitality/ho-QA0TuVNm",
+      "https://nalvillageresortahmedabad.com/contact-us/"
+    ]
+  },
+  "rules": [
+    "Life jackets are compulsory in the boat",
+    "Do not feed the birds or carry food on the boat",
+    "No plastic, smoking or alcohol",
+    "Do not ask the boatman to chase or flush birds",
+    "Keep to the permitted route and time"
+  ],
+  "confidence_notes": "Boat rides here have stopped and restarted before, and visitors protested about overcrowding on 13 December 2026, so ring the range office before a long drive and go on a weekday if you can. The entry, car and camera charges come from an undated Forest Department table, and older guides give other amounts. Foreign visitors should ask for their rate first.",
+  "research_notes": "BOATING: Boats restarted in late November 2026 with 56 boats. On 13 December visitors protested about overcrowding and overselling of tickets, and on 20 December all 100 available boats were put on the water. Boating here has stopped and restarted before, so ring the range office before a long drive, and go on a weekday if you can. FEES: The ₹40 entry, ₹400 car and ₹200 camera charges are from the Forest Department's own fee table, which has no date. Older travel sites give other amounts (₹60 to ₹85 entry, and US$10 to US$12.50 for foreigners). Foreign visitors should ask for their rate first. TIMES: Entry permits run 06:00–17:30, but one boat slot is reported to end at 18:00. DISTANCES: Viramgam station is given as 36 to 40 km away and Ahmedabad as 60 to 65 km. Bird counts range from about 160 to 250 species by source. The gate position on the map is approximate."
+}

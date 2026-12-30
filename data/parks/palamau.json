@@ -1,0 +1,396 @@
+{
+  "slug": "palamau",
+  "name": "Palamau Tiger Reserve (Betla)",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve (1973, one of the first nine)",
+    "Betla National Park",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Jharkhand",
+  "districts": [
+    "Latehar",
+    "Palamu",
+    "Garhwa"
+  ],
+  "center": {
+    "lat": 23.87,
+    "lng": 84.19
+  },
+  "area_sq_km": 1129.93,
+  "established": 1973,
+  "summary": "Jharkhand's only tiger reserve, visited mainly through Betla National Park. Deer, langurs, elephants and gaur live in sal and bamboo forest around the ruined Palamu Fort. Tigers are very few, so come for the forest, the fort and the birds of Kamaldah lake.",
+  "forest_types": [
+    "dry_deciduous",
+    "moist_deciduous"
+  ],
+  "forest_notes": "Sal forest, dry and moist, mixed with bamboo and patches of savannah, along the Koel and Auranga rivers.",
+  "flagship_species": [
+    "Asian Elephant",
+    "Gaur",
+    "Bengal Tiger"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Northern Plains Grey Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Leopard",
+      "scientific": "Panthera pardus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Dhole (Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Rock Python",
+    "Bengal Monitor",
+    "Mugger Crocodile"
+  ],
+  "birds": {
+    "species_count": 174,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Red-naped Ibis",
+        "scientific": "Pseudibis papillosa"
+      },
+      {
+        "name": "Common Hawk-Cuckoo",
+        "scientific": "Hierococcyx varius"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Tibetan Plateau and Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Pochard",
+        "scientific": "Aythya ferina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Siberia and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Palamau_Tiger_Reserve",
+      "https://lagatar24.com/migratory-birds-arrive-at-kamaldah-jheel-in-palamu-tiger-reserve",
+      "https://www.gktoday.in/migratory-birds-arrive-at-palamus-water-bodies-for-winter/",
+      "https://datazone.birdlife.org/site/factsheet/palamau-tiger-reserve-iba-india/text"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "1 July – 30 September every year (monsoon); reopened in October 2026",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": "Tuesday, for park maintenance",
+    "sources": [
+      "https://forest.jharkhand.gov.in/wings_wildlife_protectedarea_betla.aspx",
+      "https://azadsipahi.in/betla-national-park-opened-for-tourists-mp-kalicharan-singh-inauguration/10/2026/",
+      "https://palamautigerreserve.in/room_booking.php?roomid=96679"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Betla gate",
+      "lat": 23.87,
+      "lng": 84.19,
+      "zones": [
+        "Betla park circuit",
+        "Palamu Fort and Kamaldah lake circuit"
+      ],
+      "nearest_railway": {
+        "name": "Barwadih Junction",
+        "code": "BRWD",
+        "distance_km": 15
+      },
+      "major_railway": {
+        "name": "Daltonganj (Medininagar)",
+        "code": "DTO",
+        "distance_km": 25
+      },
+      "nearest_airport": {
+        "name": "Birsa Munda, Ranchi",
+        "iata": "IXR",
+        "distance_km": 170
+      },
+      "highway": "Off NH 39 (Ranchi–Medininagar, formerly NH 75)",
+      "nearest_town": "Medininagar / Daltonganj (about 25 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep"
+    ],
+    "slots": [
+      {
+        "name": "Morning",
+        "time": "06:00–10:00",
+        "months": "Oct–Jun",
+        "note": "Not on Tuesdays. Each trip lasts about 90 minutes inside this window."
+      },
+      {
+        "name": "Afternoon",
+        "time": "14:00–17:00",
+        "months": "Oct–Jun",
+        "note": "Not on Tuesdays."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Fort circuit in an open safari vehicle (Palamu Fort, Kamaldah lake), per vehicle",
+        "indian_inr": 1950,
+        "foreigner_inr": null,
+        "note": "Ask whether the ₹300 guide fee is included.",
+        "as_of": "October 2026 news reports"
+      },
+      {
+        "item": "Betla park circuit in an open safari vehicle, per vehicle",
+        "indian_inr": 2450,
+        "foreigner_inr": null,
+        "note": "In the 2025 break-up this total already included entry, vehicle, guide and upkeep.",
+        "as_of": "October 2026 news reports"
+      },
+      {
+        "item": "Both circuits together, per vehicle",
+        "indian_inr": 4400,
+        "foreigner_inr": null,
+        "note": "Combined package.",
+        "as_of": "Prabhat Khabar report on the new circuits"
+      }
+    ],
+    "extra_costs": "Guide ₹300 per circuit. No separate foreigner rate or current camera fee has been published.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://www.palamautigerreserve.in/",
+      "authority": "Palamau Tiger Reserve, Jharkhand Forest Department",
+      "note": "The Jharkhand Forest Department names this website for rest-house booking. You can also call the Betla booking line, +91 89877 95991, or the Field Director’s office in Daltonganj, +91 89877 96001 (weekdays 09:00–17:00). Book ahead for weekends and holidays.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://www.palamautigerreserve.in/",
+      "https://www.palamautigerreserve.in/blog/how-to-plan-a-3-day-safari-in-palamau",
+      "https://forest.jharkhand.gov.in/wings_wildlife_protectedarea_betla.aspx",
+      "https://azadsipahi.in/betla-national-park-opened-for-tourists-mp-kalicharan-singh-inauguration/10/2026/",
+      "https://www.joharlive.com/news/jharkhand-betla-national-park-reopens-jeep-safari-after-three-months/",
+      "https://www.prabhatkhabar.com/state/jharkhand/latehar/betla-national-park-palamu-fort-tour-package-tigers",
+      "https://www.prabhatkhabar.com/state/jharkhand/latehar/betla-national-park-palamu-fort-safari-roadmap-2026-10-03"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Van Vihar (Jharkhand Tourism)",
+        "address": "Near Betla National Park, Betla, Jharkhand 822111",
+        "phone": "91024 03882",
+        "website": "https://tourism.jharkhand.gov.in/hotelBookingDetails/3",
+        "note": "State tourism hotel within walking distance of the park gate. A 2024 guide gave about ₹1,600 a night."
+      },
+      {
+        "name": "New Tourist Complex, Betla",
+        "address": "Betla, Latehar district",
+        "phone": "+91 89877 95991",
+        "website": "https://www.palamautigerreserve.in/stays",
+        "note": "Forest department rooms, about ₹1,700 a night. Phone is the reserve’s Betla booking line."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "New Tree House, Betla",
+        "address": "Betla forest, Latehar district",
+        "phone": "+91 89877 95991",
+        "website": "https://www.palamautigerreserve.in/stays/new-tree-house",
+        "note": "Forest department tree house, about ₹2,500 a night. Shared booking line."
+      },
+      {
+        "name": "Kechki Eco Retreat",
+        "address": "Kechki, near Betla",
+        "phone": "+91 89877 95991",
+        "website": "https://www.palamautigerreserve.in/stays",
+        "note": "Forest department stay near the river meeting point, about ₹2,000 a night. Shared booking line."
+      },
+      {
+        "name": "Maromar Tree House",
+        "address": "Maromar, southern part of the reserve",
+        "phone": "+91 89877 95991",
+        "website": "https://www.palamautigerreserve.in/stays",
+        "note": "Quiet forest stay on the Netarhat side, about ₹2,000 a night. Shared booking line."
+      }
+    ],
+    "sources": [
+      "https://www.palamautigerreserve.in/stays",
+      "https://www.palamautigerreserve.in/stays/new-tree-house",
+      "https://tourism.jharkhand.gov.in/hotelBookingDetails/3",
+      "https://www.indiacustomercare.com/jharkhand-tourism-contact-no",
+      "https://www.thetoptours.com/?p=28414"
+    ]
+  },
+  "rules": [
+    "Private vehicles are not allowed inside the forest; use an authorised open safari vehicle",
+    "Take a guide",
+    "Two-wheelers are not allowed on the fort road",
+    "Plastic is banned",
+    "Do not get down from the vehicle except at permitted stops",
+    "Stay on the Betla visitor routes and travel by day"
+  ],
+  "confidence_notes": "Reports say that since October 2026 visitors must use a safari vehicle even for Palamu Fort, but one says a private car may go with a fee and guide, so ask at the gate. Prices come from newspapers, not a government list, so confirm them when you book. The Tuesday closure is on the reserve's booking page, but confirm it if you have only one day. Ranchi airport is given as 140–180 km away, so allow extra time.",
+  "research_notes": "NEW RULES: from October 2026 the park runs two paid circuits. Reports say tourists must use a safari vehicle even for Palamu Fort, which could earlier be visited freely; one report says a private four-wheeler could go with a fee and guide. Local people objected, so the fort rule may change: ask at the gate. PRICES: these come from Jharkhand newspapers and not a published government list. Older sites show ₹50 to ₹1,500 per person and are out of date. TIGERS: one was recorded in the 2022 count and six were reported in January 2025, so a sighting is very unlikely. WEEKLY CLOSING: the Tuesday closure is on the reserve's booking page; confirm it if you have only one day. SAFETY: parts of the core forest are remote; stay on the Betla visitor routes and travel by day. DISTANCES: Barwadih is given as 12–15 km and Ranchi airport as 140–180 km. Map points are approximate; use the place name when navigating."
+}

@@ -1,0 +1,405 @@
+{
+  "slug": "eaglenest",
+  "name": "Eaglenest Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Arunachal Pradesh",
+  "districts": [
+    "West Kameng"
+  ],
+  "center": {
+    "lat": 27.1,
+    "lng": 92.4
+  },
+  "area_sq_km": 218,
+  "established": 1989,
+  "summary": "One of Asia's great birding roads: a single unpaved track runs from foothill forest at 500 m to a pass at 2,800 m, taking in more than 450 bird species. The Bugun liocichla was discovered here. There is no safari. Visitors stay in simple tented camps for several days and walk the road with a local guide and a 4x4.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen",
+    "montane_temperate"
+  ],
+  "forest_notes": "Unbroken forest from lowland tropical, through subtropical broadleaved, to temperate broadleaved and conifer forest near the ridge.",
+  "flagship_species": [
+    "Bugun Liocichla",
+    "Ward's Trogon",
+    "Asian Elephant"
+  ],
+  "mammals": [
+    {
+      "name": "Orange-bellied Himalayan Squirrel",
+      "scientific": "Dremomys lokriah",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Arunachal Macaque",
+      "scientific": "Macaca munzala",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Capped Langur",
+      "scientific": "Trachypithecus pileatus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Yellow-throated Marten",
+      "scientific": "Martes flavigula",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Red Panda",
+      "scientific": "Ailurus fulgens",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Clouded Leopard",
+      "scientific": "Neofelis nebulosa",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Marbled Cat",
+      "scientific": "Pardofelis marmorata",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mountain pit vipers",
+    "Forest butterflies and moths (many species)"
+  ],
+  "birds": {
+    "species_count": 454,
+    "resident": [
+      {
+        "name": "Bugun Liocichla",
+        "scientific": "Liocichla bugunorum"
+      },
+      {
+        "name": "Blyth's Tragopan",
+        "scientific": "Tragopan blythii"
+      },
+      {
+        "name": "Temminck's Tragopan",
+        "scientific": "Tragopan temminckii"
+      },
+      {
+        "name": "Ward's Trogon",
+        "scientific": "Harpactes wardi"
+      },
+      {
+        "name": "Beautiful Nuthatch",
+        "scientific": "Sitta formosa"
+      },
+      {
+        "name": "Rufous-necked Hornbill",
+        "scientific": "Aceros nipalensis"
+      },
+      {
+        "name": "Fire-tailed Myzornis",
+        "scientific": "Myzornis pyrrhoura"
+      },
+      {
+        "name": "Long-tailed Broadbill",
+        "scientific": "Psarisomus dalhousiae"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Himalayan Cuckoo",
+        "scientific": "Cuculus saturatus",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "South-east Asia",
+        "flyway": null
+      },
+      {
+        "name": "Large Hawk-Cuckoo",
+        "scientific": "Hierococcyx sparverioides",
+        "kind": "summer_visitor",
+        "months_present": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Lower Himalaya, peninsular India and South-east Asia",
+        "flyway": null
+      },
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "summer_visitor",
+        "months_present": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Plains and foothills",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Ashy Drongo",
+        "scientific": "Dicrurus leucophaeus",
+        "kind": "summer_visitor",
+        "months_present": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Plains of India and South-east Asia",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Rufous-gorgeted Flycatcher",
+        "scientific": "Ficedula strophiata",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Higher Himalayan forest",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "White-capped Redstart",
+        "scientific": "Phoenicurus leucocephalus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Higher Himalayan streams",
+        "flyway": "Himalayan altitudinal"
+      }
+    ],
+    "best_birding_months": [
+      3,
+      4,
+      5,
+      11,
+      12
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eaglenest_Wildlife_Sanctuary",
+      "https://www.natureinfocus.in/travel/guide/eaglenest-wildlife-sanctuary",
+      "https://www.exoticbirding.com/india/eaglenest-sanctuary/checklist.html",
+      "https://arunachalforests.gov.in/wildlife_eaglenest_ws.html"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "Monsoon, about June to October. One guide says vehicles are banned in those months, and landslides and mud make the road unreliable. No official dates confirmed",
+    "best_months": [
+      3,
+      4,
+      5,
+      11
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.natureinfocus.in/travel/guide/eaglenest-wildlife-sanctuary",
+      "https://www.goingwild.in/post/bird-watching-information-on-eaglenest-wildlife-sanctuary-arunachal-india",
+      "https://northeastindiaconnect.com/eaglenest-wildlife-sanctuary-guide/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Ramalingam forest check post (via Tenga and Singchung)",
+      "lat": 27.15,
+      "lng": 92.45,
+      "zones": [
+        "Lama Camp",
+        "Eaglenest Pass",
+        "Sunderview",
+        "Bompu Camp",
+        "Sessni"
+      ],
+      "nearest_railway": {
+        "name": "Bhalukpong",
+        "code": "BHNG",
+        "distance_km": 94
+      },
+      "major_railway": {
+        "name": "Guwahati",
+        "code": "GHY",
+        "distance_km": 335
+      },
+      "nearest_airport": {
+        "name": "Tezpur (Salonibari)",
+        "iata": "TEZ",
+        "distance_km": 150
+      },
+      "highway": "NH 13 (Bhalukpong–Tenga–Bomdila road) to Tenga, then an unpaved track that needs a 4x4",
+      "nearest_town": "Tenga (last fuel, cash machine and shops)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Guided birding on foot along the road",
+        "time": null,
+        "months": "Nov–mid-May",
+        "note": "No fixed slots. Birders start before sunrise and work the road through the day. Reach your camp before dark."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Sanctuary entry, per person per day",
+        "indian_inr": 100,
+        "foreigner_inr": 500,
+        "note": "Matches several independent guides. One visitor report also mentions ₹1,000 per vehicle per day.",
+        "as_of": "Arunachal Tourism brochure, several years old"
+      },
+      {
+        "item": "Camera",
+        "indian_inr": 300,
+        "foreigner_inr": null,
+        "note": "Foreigner rate not clear.",
+        "as_of": "Nature inFocus guide, undated"
+      },
+      {
+        "item": "Local bird guide, per day",
+        "indian_inr": 2500,
+        "foreigner_inr": 2500,
+        "note": "Can be shared by a small group.",
+        "as_of": "Nature inFocus guide, undated"
+      }
+    ],
+    "extra_costs": "Camp stays with meals were ₹2,500–2,800 per person a night in one guide, and ₹3,500 (Lama) to ₹4,500 (Bompu) for a single person in a later visitor report. A 4x4 with driver is extra.",
+    "advance_booking_window": "No formal window. Camps fill up for March and April, so arrange them months ahead.",
+    "booking": {
+      "official_url": null,
+      "authority": "Shergaon Forest Division, Arunachal Pradesh Forest Department (range office at Singchung)",
+      "note": "No online booking. The Bugun community's camps normally arrange permits, guide and vehicle. Entry is paid at the forest check post. Indians from outside Arunachal Pradesh need an Inner Line Permit: https://eilp.arunachal.gov.in/ (check for the new March 2026 guidelines). Foreign nationals need a Protected Area Permit (or Restricted Area Permit), normally through a registered tour operator, so start early.",
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://arunachaltourism.com/wp-content/uploads/2021/07/widlife.pdf",
+      "https://www.natureinfocus.in/travel/guide/eaglenest-wildlife-sanctuary",
+      "https://www.birdforum.net/threads/ne-india-eaglesnest-and-singalila-np.456618/",
+      "https://www.birdforum.net/threads/solo-week-long-trip-to-eaglenest-in-arunachal-pradesh-india.452489/",
+      "https://northeastindiaconnect.com/eaglenest-wildlife-sanctuary-guide/",
+      "https://traveltriangle.com/blog/eaglenest-wildlife-sanctuary/",
+      "https://eilp.arunachal.gov.in/ilpInfo",
+      "https://arunachaltourism.com/ilp/",
+      "https://printing.arunachal.gov.in/uploads/pdf/69fd9724679ee_1778226980.pdf"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Elysium",
+        "address": "Bomdila, West Kameng, Arunachal Pradesh",
+        "phone": "03782-223156",
+        "website": null,
+        "note": "Town hotel in Bomdila, for the night before or after the camps. The number is from an older guide."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Lama Camp",
+        "address": "Eaglenest road above Singchung, West Kameng, Arunachal Pradesh",
+        "phone": "+91 87299 15566",
+        "website": null,
+        "note": "Community-run tented camp nearest the entrance, with meals and guides. Alternative number from a visitor report: +91 89741 39955."
+      },
+      {
+        "name": "Bompu Camp",
+        "address": "Eaglenest road beyond the pass, West Kameng, Arunachal Pradesh",
+        "phone": "+91 87299 15566",
+        "website": null,
+        "note": "Basic tented camp lower down on the far side of the pass, booked through the same contact as Lama Camp. No reliable phone signal at the camp."
+      },
+      {
+        "name": "Tourist Lodge, Bomdila",
+        "address": "Bomdila, West Kameng, Arunachal Pradesh",
+        "phone": "03782-222049",
+        "website": null,
+        "note": "State tourism lodge; the number is also the district tourism office. From an older guide."
+      }
+    ],
+    "sources": [
+      "https://www.natureinfocus.in/travel/guide/eaglenest-wildlife-sanctuary",
+      "https://www.birdforum.net/threads/ne-india-eaglesnest-and-singalila-np.456618/",
+      "https://www.birdforum.net/threads/solo-week-long-trip-to-eaglenest-in-arunachal-pradesh-india.452489/",
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/bomdila-lands-end"
+    ]
+  },
+  "rules": [
+    "Carry your Inner Line or Protected Area Permit at all times",
+    "Do not play bird calls for the Bugun liocichla or other rare birds",
+    "Stay on the road and go with a local guide",
+    "Do not walk after dark: wild elephants use the road",
+    "Take all rubbish back to Tenga"
+  ],
+  "confidence_notes": "Guides disagree about the monsoon: some say you can visit and others say the sanctuary is closed, so check before planning a trip between June and October. The entry fee is from an older tourism brochure, and camp rates and phone numbers are two or more years old. Call well ahead and agree the total for camp, guide, vehicle and permits. Flights to Tezpur are few, and the drive from Guwahati takes 8 to 9 hours.",
+  "research_notes": "FEES AND CONTACTS: the entry fee is from an older state tourism brochure that several guides repeat; camp rates and phone numbers are from guides and visitor reports two or more years old. Call well ahead and agree the total for camp, guide, vehicle and permits. SEASON: guides disagree about the monsoon, with some saying access is possible and others saying the sanctuary is closed. SIGHTINGS: the Bugun liocichla is among the world's rarest birds, with only a tiny known population, so do not plan a trip around seeing it. TRAVEL: the drive from Guwahati is about 335 km and takes 8–9 hours; flights to Tezpur are few. Nights are cold and electricity is limited. No premium stay exists in the sanctuary. Map positions are approximate. Bird months and origins are typical for the region, not taken from a park calendar."
+}

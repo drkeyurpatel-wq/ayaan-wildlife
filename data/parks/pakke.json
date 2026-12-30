@@ -1,0 +1,447 @@
+{
+  "slug": "pakke",
+  "name": "Pakke Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve",
+    "Wildlife Sanctuary"
+  ],
+  "state": "Arunachal Pradesh",
+  "districts": [
+    "Pakke Kessang",
+    "East Kameng"
+  ],
+  "center": {
+    "lat": 27.08,
+    "lng": 92.86
+  },
+  "area_sq_km": 861.95,
+  "established": 1977,
+  "summary": "Hill rainforest between the Kameng and Pakke rivers, joined to Nameri across the Assam border. It is best known for its four hornbill species and for the local Nyishi community's work to protect them. Visitors come for guided walks and short jeep rides from Seijosa or Tipi; this is a place for birds and forest rather than easy big-animal sightings.",
+  "forest_types": [
+    "semi_evergreen",
+    "tropical_wet_evergreen",
+    "wetland"
+  ],
+  "forest_notes": "Assam Valley semi-evergreen and evergreen lowland forest, with subtropical broadleaved forest on the hilltops.",
+  "flagship_species": [
+    "Great Hornbill",
+    "Bengal Tiger",
+    "White-winged Duck"
+  ],
+  "mammals": [
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Capped Langur",
+      "scientific": "Trachypithecus pileatus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Malayan Giant Squirrel",
+      "scientific": "Ratufa bicolor",
+      "iucn": "NT",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Dhole",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Leopard",
+      "scientific": "Panthera pardus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Clouded Leopard",
+      "scientific": "Neofelis nebulosa",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "King Cobra",
+    "Burmese Python",
+    "Forest butterflies (many species)"
+  ],
+  "birds": {
+    "species_count": 296,
+    "resident": [
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Wreathed Hornbill",
+        "scientific": "Rhyticeros undulatus"
+      },
+      {
+        "name": "Rufous-necked Hornbill",
+        "scientific": "Aceros nipalensis"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "White-winged Duck",
+        "scientific": "Asarcornis scutulata"
+      },
+      {
+        "name": "Oriental Bay Owl",
+        "scientific": "Phodilus badius"
+      },
+      {
+        "name": "Grey Peacock-Pheasant",
+        "scientific": "Polyplectron bicalcaratum"
+      },
+      {
+        "name": "Sultan Tit",
+        "scientific": "Melanochlora sultanea"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Ibisbill",
+        "scientific": "Ibidorhyncha struthersii",
+        "kind": "winter_visitor",
+        "months_present": [
+          12,
+          1,
+          2
+        ],
+        "comes_from": "High rivers of the Himalaya and Tibet",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Daurian Redstart",
+        "scientific": "Phoenicurus auroreus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "North-east Asia and the eastern Himalaya",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "White-capped Redstart",
+        "scientific": "Phoenicurus leucocephalus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Higher Himalayan streams",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Common Merganser",
+        "scientific": "Mergus merganser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan plateau and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Hooded Pitta",
+        "scientific": "Pitta sordida",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "South-east Asia",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pakke_Tiger_Reserve",
+      "https://www.incredibleindia.gov.in/en/arunachal-pradesh/pakke-kesang-hill-station/pakke-tiger-reserve",
+      "https://ncf-india.org/eastern-himalaya/hornbill-nest-adoption-program",
+      "https://ebird.org/region/IN-AR-PK/media"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "closed_period": "Monsoon. In 2025 the reserve opened on 1 October for walks and guided trips, with jeeps from mid-October once the tracks were repaired. Dates for 2026-27 have not been confirmed, so check before travelling",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://arunachaltimes.in/index.php/2025/10/01/ptr-to-open-for-visitors-from-1-oct/",
+      "https://northeastindiaconnect.com/pakke-tiger-reserve/",
+      "https://www.wildinsoul.com/tours/pakke-tiger-reserve-76904"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Seijosa (reserve headquarters, eastern side)",
+      "lat": 26.96,
+      "lng": 92.99,
+      "zones": [
+        "Khari",
+        "Mobusa",
+        "Langka"
+      ],
+      "nearest_railway": {
+        "name": "Soibari",
+        "code": null,
+        "distance_km": 36
+      },
+      "major_railway": {
+        "name": "Rangapara North Junction",
+        "code": "RPAN",
+        "distance_km": 60
+      },
+      "nearest_airport": {
+        "name": "Tezpur (Salonibari)",
+        "iata": "TEZ",
+        "distance_km": 65
+      },
+      "highway": "NH 15 to Soibari, then the Itakhola–Seijosa road",
+      "nearest_town": "Tezpur (about 65 km)"
+    },
+    {
+      "name": "Tipi (western side, near Bhalukpong)",
+      "lat": 27.04,
+      "lng": 92.61,
+      "zones": [
+        "Tipi"
+      ],
+      "nearest_railway": {
+        "name": "Bhalukpong",
+        "code": "BHNG",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Rangapara North Junction",
+        "code": "RPAN",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Tezpur (Salonibari)",
+        "iata": "TEZ",
+        "distance_km": null
+      },
+      "highway": "NH 13 (Balipara–Bhalukpong–Tawang road)",
+      "nearest_town": "Bhalukpong"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking",
+      "jeep",
+      "elephant",
+      "boat"
+    ],
+    "slots": [
+      {
+        "name": "Jeep – morning",
+        "time": "06:00–09:00",
+        "months": "Mid-Oct–Apr",
+        "note": null
+      },
+      {
+        "name": "Jeep – evening",
+        "time": "13:30–17:00",
+        "months": "Mid-Oct–Apr",
+        "note": null
+      },
+      {
+        "name": "Elephant (from Khari)",
+        "time": "06:00–11:30",
+        "months": "Oct–Apr",
+        "note": "Up to four people a trip; check that it is running."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Jeep safari, Seijosa side, per jeep (up to 6 people)",
+        "indian_inr": 4000,
+        "foreigner_inr": null,
+        "note": "Permit, entry, taxes, guide and guard are paid separately on the spot.",
+        "as_of": "Reserve booking page, undated; it warns that rates may rise"
+      },
+      {
+        "item": "Jeep safari, Tipi side, per jeep",
+        "indian_inr": 3000,
+        "foreigner_inr": null,
+        "note": "Plus ₹1,000 for the boat across the Kameng river. Permit and guard fees extra.",
+        "as_of": "Reserve booking page, undated; it warns that rates may rise"
+      },
+      {
+        "item": "Elephant ride from Khari, per person",
+        "indian_inr": 1000,
+        "foreigner_inr": null,
+        "note": "Up to four people a trip.",
+        "as_of": "Reserve booking page, undated"
+      },
+      {
+        "item": "Entry, per person",
+        "indian_inr": 50,
+        "foreigner_inr": 500,
+        "note": "From travel guides, not an official list.",
+        "as_of": "Undated travel guides"
+      }
+    ],
+    "extra_costs": "An older guide lists vehicle entry at ₹500 a day, still camera ₹100, video ₹500 and a guide at ₹1,000 a day. Hotel pick-up is not included in the jeep price.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://www.pakketigerreserve.com/safari-booking-home",
+      "authority": "Divisional Forest Officer, Pakke Tiger Reserve, Seijosa (Arunachal Pradesh Forest Department)",
+      "note": "Booking phone: +91 81318 70579. Reserve contact: +91 76358 46018, dfopakke@gmail.com. Indians from outside Arunachal Pradesh need an Inner Line Permit (https://eilp.arunachal.gov.in/). Permit guidelines changed in March 2026, so check the current rules there. Foreign nationals need a Protected Area Permit (also called a Restricted Area Permit), normally through a registered tour operator, so start early.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://www.pakketigerreserve.com/safari-booking-home",
+      "https://arunachaltimes.in/index.php/2025/10/01/ptr-to-open-for-visitors-from-1-oct/",
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/pakke-tiger-reserve-2",
+      "https://www.tripkrt.com/arunachal-pradesh/complete-guide-to-pakhui-tiger-reserve-arunachal-pradesh-4956/",
+      "https://eilp.arunachal.gov.in/ilpInfo",
+      "https://arunachaltourism.com/ilp/",
+      "https://printing.arunachal.gov.in/uploads/pdf/69fd9724679ee_1778226980.pdf"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Pakke Jungle Camp",
+        "address": "Near Seijosa, Pakke Kessang, Arunachal Pradesh",
+        "phone": "+91 97330 00440",
+        "website": null,
+        "note": "Community-run stilted cottages. The number belongs to Help Tourism, which handles bookings. A 2026 guide could not confirm that the camp is still open, so call first."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Khari Forest Rest House",
+        "address": "About 13 km inside the reserve from Seijosa, Arunachal Pradesh",
+        "phone": "+91 76358 46018",
+        "website": "https://pakketigerreserve.com/",
+        "note": "Simple Forest Department rest house, booked through the reserve office. Bring food supplies."
+      },
+      {
+        "name": "Prashanti Cottage, Bhalukpong",
+        "address": "Bhalukpong, Assam–Arunachal border",
+        "phone": "+91 99541 91202",
+        "website": null,
+        "note": "Assam state tourism property, useful for the Tipi side."
+      }
+    ],
+    "sources": [
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/pakke-tiger-reserve-2",
+      "https://helptourism.net/pakke-jungle-camp.php",
+      "https://www.pakketigerreserve.com/safari-booking-home",
+      "https://northeastindiaconnect.com/pakke-tiger-reserve/",
+      "https://tourism.assam.gov.in/portlet-innerpage/atdc-properties-infrastructure"
+    ]
+  },
+  "rules": [
+    "Carry your Inner Line or Protected Area Permit at all times",
+    "Go in only with a forest guide or guard",
+    "Never approach or disturb a hornbill nest",
+    "Do not buy wildlife products",
+    "No littering"
+  ],
+  "confidence_notes": "Opening dates for 2026-27 and the 2027 hornbill festival (held in mid-January in past years) are not confirmed, so check with the reserve office. Jeep and elephant prices come from an undated official page that warns of a rise, so ask for the current rate. Jeep rates for foreign visitors are not shown, and one source says entry is free, so ask for the full cost. We could not confirm any Seijosa homestays, so ask the same office.",
+  "research_notes": "OPENING DATES for 2026-27 are not confirmed; the pattern follows the previous season. FEES: the jeep and elephant prices are on the reserve's own booking page, which is undated and warns of a coming rise. Jeep rates for foreign visitors are not shown separately. Entry fees come from travel guides, and one source says entry is free. HISTORY: sources give 1966 (reserved forest), 1977 (game reserve, used here) and 2002 (tiger reserve). Homestays exist in Seijosa but we could not confirm names or numbers; ask the reserve office. The Pakke Paga Hornbill Festival has been held in Seijosa in mid-January in past years; dates for 2027 are not confirmed. Mobile signal is patchy. Map positions are approximate. Bird months and origins are typical for the region, not taken from a park calendar."
+}

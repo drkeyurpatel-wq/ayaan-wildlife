@@ -1,0 +1,360 @@
+{
+  "slug": "nanda-devi",
+  "name": "Nanda Devi National Park",
+  "type": "national_park",
+  "designations": [
+    "UNESCO World Heritage Site (with Valley of Flowers)",
+    "Core of Nanda Devi Biosphere Reserve",
+    "Key Biodiversity Area (Nanda Devi Biosphere Reserve)"
+  ],
+  "state": "Uttarakhand",
+  "districts": [
+    "Chamoli"
+  ],
+  "center": {
+    "lat": 30.42,
+    "lng": 79.85
+  },
+  "area_sq_km": 624.6,
+  "established": 1982,
+  "summary": "A ring of high peaks around Nanda Devi (7,816 m), guarded by the Rishi Ganga gorge and lying almost entirely above 3,500 m. The inner sanctuary is closed to visitors. What people actually do is a guided multi-day trek from Lata village to Lata Kharak and the Dharansi Pass on the park's outer edge, with a forest permit from Joshimath.",
+  "forest_types": [
+    "montane_temperate",
+    "alpine"
+  ],
+  "forest_notes": "Fir, birch and rhododendron forest on the approach from Lata, then alpine scrub, meadow, scree and glacier.",
+  "flagship_species": [
+    "Snow Leopard",
+    "Himalayan Musk Deer",
+    "Bharal (Blue Sheep)",
+    "Himalayan Monal"
+  ],
+  "mammals": [
+    {
+      "name": "Bharal (Blue Sheep)",
+      "scientific": "Pseudois nayaur",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Himalayan Tahr",
+      "scientific": "Hemitragus jemlahicus",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Central Himalayan Langur",
+      "scientific": "Semnopithecus schistaceus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Himalayan Musk Deer",
+      "scientific": "Moschus leucogaster",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Serow",
+      "scientific": "Capricornis sumatraensis thar",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Brown Bear",
+      "scientific": "Ursus arctos isabellinus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Snow Leopard",
+      "scientific": "Panthera uncia",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 114,
+    "resident": [
+      {
+        "name": "Himalayan Monal",
+        "scientific": "Lophophorus impejanus"
+      },
+      {
+        "name": "Koklass Pheasant",
+        "scientific": "Pucrasia macrolopha"
+      },
+      {
+        "name": "Snow Partridge",
+        "scientific": "Lerwa lerwa"
+      },
+      {
+        "name": "Himalayan Snowcock",
+        "scientific": "Tetraogallus himalayensis"
+      },
+      {
+        "name": "Bearded Vulture",
+        "scientific": "Gypaetus barbatus"
+      },
+      {
+        "name": "Himalayan Griffon",
+        "scientific": "Gyps himalayensis"
+      },
+      {
+        "name": "Yellow-billed Chough",
+        "scientific": "Pyrrhocorax graculus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Tickell's Leaf Warbler",
+        "scientific": "Phylloscopus affinis",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in the Himalayan foothills and peninsular India",
+        "flyway": null
+      },
+      {
+        "name": "Rosy Pipit",
+        "scientific": "Anthus roseatus",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in the northern plains and foothills",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Common Rosefinch",
+        "scientific": "Carpodacus erythrinus",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters across the Indian plains",
+        "flyway": null
+      },
+      {
+        "name": "White-capped Redstart",
+        "scientific": "Phoenicurus leucocephalus",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters along foothill rivers",
+        "flyway": "Himalayan altitudinal"
+      }
+    ],
+    "best_birding_months": [
+      5,
+      6,
+      9,
+      10
+    ],
+    "sources": [
+      "https://www.keybiodiversityareas.org/site/factsheet/18448",
+      "https://en.wikipedia.org/wiki/Nanda_Devi_National_Park"
+    ]
+  },
+  "season": {
+    "open_months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "closed_period": "November – April (snow and extreme cold). The inner sanctuary is closed to visitors all year.",
+    "best_months": [
+      5,
+      6,
+      9,
+      10
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://uttarakhandtourism.gov.in/explore/nanda-devi-national-park",
+      "https://traveltriangle.com/blog/nanda-devi-national-park/",
+      "https://trekthehimalayas.com/dharansi-pass-trek"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Lata village (road head for Lata Kharak and Dharansi Pass)",
+      "lat": 30.49,
+      "lng": 79.72,
+      "zones": [
+        "Lata Kharak",
+        "Dharansi Pass",
+        "Debrugheta (furthest point allowed)"
+      ],
+      "nearest_railway": {
+        "name": "Rishikesh",
+        "code": "RKSH",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Haridwar Junction",
+        "code": "HW",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Jolly Grant Airport, Dehradun",
+        "iata": "DED",
+        "distance_km": null
+      },
+      "highway": "Joshimath–Malari–Niti road, branching from NH 7 at Joshimath",
+      "nearest_town": "Joshimath (about 25 km)"
+    },
+    {
+      "name": "Joshimath (Forest Department office for permits)",
+      "lat": 30.55,
+      "lng": 79.56,
+      "zones": [
+        "Permits and guides"
+      ],
+      "nearest_railway": {
+        "name": "Rishikesh",
+        "code": "RKSH",
+        "distance_km": 273
+      },
+      "major_railway": {
+        "name": "Haridwar Junction",
+        "code": "HW",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Jolly Grant Airport, Dehradun",
+        "iata": "DED",
+        "distance_km": null
+      },
+      "highway": "NH 7 (Rishikesh–Badrinath road)",
+      "nearest_town": "Joshimath"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Multi-day trek from Lata",
+        "time": null,
+        "months": "May–Oct",
+        "note": "No jeep safari and no timed entry slots. Plan several days with a registered guide; start early because the weather often turns after noon."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Forest entry and trekking permit, per person",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "No official fee list is available. Guides quote ₹50 or ₹150 for Indians and ₹150 or ₹600 for foreigners, and one adds a separate trekking permit per group of five. Ask the Joshimath forest office before you commit to a trek.",
+        "as_of": "Undated travel guides, seen December 2026"
+      }
+    ],
+    "extra_costs": "Guide, porters or mules, camping gear and food are extra. Trek packages often charge foreign visitors more because their forest fee is higher; ask what is included.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Divisional Forest Officer, Nanda Devi National Park, Joshimath (Uttarakhand Forest Department)",
+      "note": "Permits are issued by the forest office in Joshimath, usually arranged with your guide or trek operator. An online permit system was launched for the biosphere reserve in June 2025 for the Valley of Flowers; it is not clear that it covers the Lata treks. Carry photo ID.",
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://en.wikivoyage.org/wiki/Nanda_Devi_National_Park",
+      "https://www.easeindiatrip.com/blog/nanda-devi-national-park-entry-fee-safari-timings-how-to-reach/",
+      "https://traveltriangle.com/blog/nanda-devi-national-park/",
+      "https://trekthehimalayas.com/dharansi-pass-trek",
+      "https://informatics.nic.in/news/1542",
+      "https://uttarakhandtourism.gov.in/destination/nanda-devi-national-park"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The Royal Village, Auli",
+        "address": "Joshimath, Dist. Chamoli, Uttarakhand 246443",
+        "phone": "+91 1389 222622",
+        "website": null,
+        "note": "Hill resort above Joshimath, the usual base before the trek. Number is from a local directory; call to confirm."
+      }
+    ],
+    "budget": [
+      {
+        "name": "GMVN Jyotir Tourist Complex, Joshimath",
+        "address": "NH 7, Joshimath, Dist. Chamoli, Uttarakhand 246443",
+        "phone": "9568006667",
+        "website": "https://gmvnonline.com/property/joshimath-jyotir-tourist-complex",
+        "note": "State-run rest house."
+      },
+      {
+        "name": "GMVN Narsingh Tourist Complex, Joshimath",
+        "address": "Joshimath, Dist. Chamoli, Uttarakhand 246443",
+        "phone": "9568006668",
+        "website": "https://gmvnonline.com/property/joshimath-narsingh-tourist-complex",
+        "note": "State-run rest house."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Shepherds Lodge Devangan (Latu Ka Lodge)",
+        "address": "Thuaa, Lata village, about 25 km from Joshimath, Dist. Chamoli",
+        "phone": "+91 9761188401",
+        "website": null,
+        "note": "Village lodge near the trailhead. Confirm it is open before travelling."
+      },
+      {
+        "name": "GMVN Auli Ski Resort",
+        "address": "Auli ropeway top station, Joshimath, Dist. Chamoli, Uttarakhand 246443",
+        "phone": "+91 9568006602",
+        "website": "https://gmvnonline.com/property/auli-ski-resort",
+        "note": "State-run rooms with wide views of Nanda Devi."
+      }
+    ],
+    "sources": [
+      "https://nitimana.com/index.php/home-2/hotels/30-the-royal-village-auli",
+      "https://gmvnonline.com/property/joshimath-jyotir-tourist-complex",
+      "https://gmvnonline.com/property/joshimath-narsingh-tourist-complex",
+      "https://gmvnonline.com/property/auli-ski-resort",
+      "https://en.wikivoyage.org/wiki/Nanda_Devi_National_Park"
+    ]
+  },
+  "rules": [
+    "Do not enter without a forest permit",
+    "The inner sanctuary is closed: do not go beyond Debrugheta",
+    "Trek with a registered guide",
+    "Carry all litter back to Joshimath",
+    "Do not pick plants or disturb wildlife"
+  ],
+  "confidence_notes": "We could not confirm an official entry fee, so ask the forest office in Joshimath before you commit to a trek. It is not clear that the online permit system launched in June 2025 covers the Lata treks, so ask there too. Only the outer edge of the park is open to trekkers, and the peaks opened to climbers in 2026 do not change that. Rishikesh to Joshimath is 273 km, so allow a full day or more by road.",
+  "research_notes": "ACCESS: only the outer edge of the park is open to trekkers. In 2026 the state opened 83 peaks to climbers, including Nanda Devi East, but that is for mountaineering expeditions with separate permission; it does not open the inner sanctuary to ordinary visitors. FEES: no official rate could be confirmed, so none is given; ask in Joshimath. TIMINGS: some guides list daily opening hours, but they disagree and do not suit a multi-day trek. AREA: the Forest Department gives both 624.6 and 630.3 sq km. BIRDS: 114 species come from a 1993 expedition; the bird area listing says 112. The four pheasant and partridge species are recorded for the park; the vultures, chough and summer visitors are typical of this part of the Himalaya but were not confirmed for the park itself. Sighting chances are our estimate. DISTANCES: Rishikesh to Joshimath is 273 km on the state tourism page; allow a full day or more by road and check for landslides in the monsoon. Map points are approximate."
+}

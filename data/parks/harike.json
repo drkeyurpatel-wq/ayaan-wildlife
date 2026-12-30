@@ -1,0 +1,441 @@
+{
+  "slug": "harike",
+  "name": "Harike Wetland and Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Ramsar Site",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Punjab",
+  "districts": [
+    "Tarn Taran",
+    "Ferozepur",
+    "Kapurthala"
+  ],
+  "center": {
+    "lat": 31.15,
+    "lng": 74.97
+  },
+  "area_sq_km": 86,
+  "established": 1982,
+  "summary": "Northern India's largest wetland, formed in the 1950s by a barrage where the Beas meets the Sutlej. Tens of thousands of ducks, geese and coots spend the winter here. Visitors get a permit at the wildlife office near the barrage and then watch birds from the embankment road and trails.",
+  "forest_types": [
+    "wetland",
+    "grassland"
+  ],
+  "forest_notes": "Shallow open water, bulrush (Typha) beds, water hyacinth and low islands with scattered trees.",
+  "flagship_species": [
+    "Bar-headed Goose",
+    "Smooth-coated Otter",
+    "Indus River Dolphin"
+  ],
+  "mammals": [
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indus River Dolphin",
+      "scientific": "Platanista minor",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Freshwater turtles"
+  ],
+  "birds": {
+    "species_count": 358,
+    "resident": [
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      },
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica"
+      },
+      {
+        "name": "Grey-headed Swamphen",
+        "scientific": "Porphyrio poliocephalus"
+      },
+      {
+        "name": "Purple Heron",
+        "scientific": "Ardea purpurea"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Pied Kingfisher",
+        "scientific": "Ceryle rudis"
+      },
+      {
+        "name": "Red-wattled Lapwing",
+        "scientific": "Vanellus indicus"
+      },
+      {
+        "name": "Striated Babbler",
+        "scientific": "Argya earlei"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau, Ladakh and Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greylag Goose",
+        "scientific": "Anser anser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Ladakh, Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Coot",
+        "scientific": "Fulica atra",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia (some stay all year)",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Pochard",
+        "scientific": "Aythya ferina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Tufted Duck",
+        "scientific": "Aythya fuligula",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ferruginous Duck",
+        "scientific": "Aythya nyroca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black-tailed Godwit",
+        "scientific": "Limosa limosa",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/index.php/site/factsheet/harike-lake-bird-sanctuary-iba-india",
+      "https://www.keybiodiversityareas.org/en/site/factsheet/18340",
+      "https://www.tribuneindia.com/news/punjab/migratory-birds-from-different-countries-arrive-at-harike-wetland-in-punjab-455260",
+      "https://www.tribuneindia.com/news/punjab/why-migratory-birds-skipped-punjabs-key-wetlands-like-harike-and-keshopur/",
+      "https://en.wikipedia.org/wiki/Harike_Wetland"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is published. Floods can close the embankment tracks in the monsoon (July–September).",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": "Sunday, according to the Punjab wildlife department page",
+    "sources": [
+      "https://wildlife.punjab.gov.in/protected-area-detail/10009",
+      "https://www.incredibleindia.gov.in/en/punjab/amritsar/harike-wetland-and-bird-sanctuary",
+      "https://site.outlookindia.com/traveller/ot-getaway-guides/harike-wetlands/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Harike Wildlife Office, near the barrage (opposite Canal Rest House)",
+      "lat": 31.14,
+      "lng": 74.95,
+      "zones": [
+        "Embankment road",
+        "Nanaksar Gurudwara side"
+      ],
+      "nearest_railway": {
+        "name": "Ferozepur Cantt",
+        "code": "FZR",
+        "distance_km": 45
+      },
+      "major_railway": {
+        "name": "Amritsar Junction",
+        "code": "ASR",
+        "distance_km": 58
+      },
+      "nearest_airport": {
+        "name": "Sri Guru Ram Dass Jee International Airport, Amritsar",
+        "iata": "ATQ",
+        "distance_km": null
+      },
+      "highway": "NH 54 (Amritsar–Tarn Taran–Harike), also NH 703A and 703B",
+      "nearest_town": "Makhu; Tarn Taran is 35 km away"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Birdwatching from the embankment and trails",
+        "time": "09:30–17:00",
+        "months": "Year-round; best Nov–Feb",
+        "note": "Monday to Saturday. No jeep safari. Get your permit first; it is checked at posts along the embankment. Ask the DFO if you want to enter earlier for birding."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry permit, per person",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "Several guides say entry is free with a permit from the wildlife office. One travel blog quotes ₹50 for Indians and ₹300 for foreigners. The department's page says permission is needed but gives no fee.",
+        "as_of": "Undated travel guides, seen December 2026"
+      },
+      {
+        "item": "Boat ride",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "Boats need special permission and are often not available. Prices quoted by travel sites run from ₹50 to ₹100 a person, or ₹500–1,000 a boat; none is official.",
+        "as_of": "Undated travel guides, seen December 2026"
+      }
+    ],
+    "extra_costs": "Bring your own binoculars and vehicle. A local bird guide, if you hire one, is extra.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Divisional Forest Officer (Wildlife), Ferozepur, Punjab Department of Forests and Wildlife Preservation",
+      "note": "There is no online booking. Collect the permit from the Range Officer at the Harike Wildlife Office, or call the DFO (Wildlife), Ferozepur, on 8872411400 before you travel. Carry photo ID.",
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://wildlife.punjab.gov.in/protected-area-detail/10009",
+      "https://www.incredibleindia.gov.in/en/punjab/amritsar/harike-wetland-and-bird-sanctuary",
+      "https://site.outlookindia.com/traveller/ot-getaway-guides/harike-bird-sanctuary-birds-feather/",
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/harike-wetlands/",
+      "https://www.tripoto.com/punjab/places-to-visit/harike-wetland",
+      "https://trekgo.in/blog/harike-bird-sanctuary-amritsar"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Taj Swarna, Amritsar",
+        "address": "Plot C-3, Outer Circular Road, Amritsar, Punjab 143001",
+        "phone": "+91 183 665 8000",
+        "website": "https://www.tajhotels.com/en-in/hotels/taj-amritsar",
+        "note": "City hotel; allow well over an hour by road to Harike."
+      },
+      {
+        "name": "Hyatt Regency Amritsar",
+        "address": "Grand Trunk Road, adjoining Nexus Mall, Amritsar, Punjab 143001",
+        "phone": "+91 183 525 1234",
+        "website": "https://www.hyatt.com/hyatt-regency/en-US/atqhy-hyatt-regency-amritsar-hotel-and-spa",
+        "note": "City hotel; allow well over an hour by road to Harike."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Seven Star, Tarn Taran",
+        "address": "Near Police Line, Amritsar Road, Tarn Taran, Punjab",
+        "phone": "94644-34533",
+        "website": null,
+        "note": "Simple hotel on the state tourism list; about 35 km from Harike."
+      },
+      {
+        "name": "Hotel Sun Star Plaza, Tarn Taran",
+        "address": "Amritsar Bypass, Tarn Taran, Punjab",
+        "phone": "01852-222100",
+        "website": null,
+        "note": "Simple hotel on the state tourism list."
+      },
+      {
+        "name": "Apollo Hotel, Tarn Taran",
+        "address": "Near railway crossing, Jandiala Road, Tarn Taran, Punjab",
+        "phone": "98722-10212",
+        "website": null,
+        "note": "Simple hotel on the state tourism list."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Canal Rest House, Harike",
+        "address": "Opposite Harike Wildlife Office, Harike, Punjab",
+        "phone": null,
+        "website": null,
+        "note": "Government rest house beside the wetland. How to book was not confirmed; ask the DFO (Wildlife), Ferozepur."
+      }
+    ],
+    "sources": [
+      "https://tajhotels.com/en-in/hotels/taj-amritsar",
+      "https://www.hyatt.com/hyatt-regency/en-US/atqhy-hyatt-regency-amritsar-hotel-and-spa/faqs",
+      "https://punjabtourism.punjab.gov.in/punjab-district-hotel/tarn-taran-hotel-list.pdf",
+      "https://site.outlookindia.com/traveller/ot-getaway-guides/harike-bird-sanctuary-birds-feather/"
+    ]
+  },
+  "rules": [
+    "Carry your permit and photo ID",
+    "Do not photograph the barrage",
+    "No boats without written permission",
+    "Stay on the embankment and trails",
+    "No littering or loud noise near the birds"
+  ],
+  "confidence_notes": "The state wildlife page gives 09:30 to 17:00, Monday to Saturday, while other sites say it is open daily from sunrise or 06:00. Trust the official hours, and call first if you can only come on a Sunday. Recent travel guides rarely mention the permit, but the wildlife department does, so get one. We found no official fee for entry or boats, and boats are often not available, so ask when you call.",
+  "research_notes": "TIMINGS: the state wildlife page gives 09:30–17:00, Monday to Saturday, closed on Sunday. Other sites say it is open daily from sunrise or 06:00. Trust the official hours, and call first if you can only come on a Sunday. PERMIT: recent travel guides rarely mention the permit, but the department and older guides do, so get one. BEST TIME: the department's page names September and October, but the big flocks are present from November to February. NUMBERS: the January 2026 count found 52,707 water birds, down from 57,251 in 2025 and well below the 123,128 counted in 2020; floods in 2025 are blamed. FESTIVAL: the national tourism site lists a Harike Wetland Festival with boat rides and birdwatching from 1 to 31 December 2026, 10:00 to 17:00; call the office to check what is running. BIRDS: 358 is a full historical list for the site, not what you will see in a day. Geese, shelduck, coot, pochard, tufted and ferruginous duck, teal and godwit are reported at Harike; gadwall and the listed residents are common in Punjab wetlands. MAMMALS: otter and dolphin are recorded but very hard to see. Jackal, mongoose and wild boar were found in a survey of Punjab river banks that included Harike; jungle cat is typical of the area but not confirmed. Sighting chances are our estimate. AREA: 86 sq km is the sanctuary; the Ramsar wetland is about 41 sq km. Map points are approximate."
+}

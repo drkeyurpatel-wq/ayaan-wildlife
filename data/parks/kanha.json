@@ -497,13 +497,13 @@
         "name": "Morning",
         "time": "about 06:00–11:00 (06:30–11:30 in December)",
         "months": "Oct–June",
-        "note": "Sunrise-based; changes by month. Third-party sources."
+        "note": "Based on sunrise, so it changes by month. Times are from unofficial sources."
       },
       {
         "name": "Evening",
         "time": "about 15:00–18:00 (15:00–17:30 in December)",
         "months": "Oct–June",
-        "note": "No evening safari on Wednesday. Third-party sources."
+        "note": "No evening safari on Wednesday. Times are from unofficial sources."
       }
     ],
     "prices": [
@@ -518,7 +518,7 @@
         "item": "Core-zone full-vehicle entry permit (up to 6 visitors), Saturday–Sunday / premium days",
         "indian_inr": 3300,
         "foreigner_inr": null,
-        "note": "Entry permit only; vehicle and guide extra. Foreigner weekend rate not found in any source read.",
+        "note": "Entry permit only. Vehicle and guide are extra. We could not find the weekend rate for foreigners.",
         "as_of": "2025-26 season (news reports, Sept–Oct 2025)"
       }
     ],
@@ -527,7 +527,7 @@
     "booking": {
       "official_url": "https://forest.mponline.gov.in/",
       "authority": "Madhya Pradesh Forest Department (permits sold through the MPOnline portal)",
-      "note": "Online booking exists and is the main route; a small quota is sold at park counters. Many look-alike '.com' sites are travel agents, not the forest department. A registered guide is compulsory and guide + vehicle charges are paid at the gate, not online. Portal service charge Rs 50; cancellation portal charge Rs 100. MPOnline customer care 0755-6720266 (per portal page). Morning Kanha zone: 36 vehicles max; from Mukki gate the Kanha zone can be entered in the morning only. Field Director, Mandla: +91 7642 250760."
+      "note": "Book on this portal (service charge Rs 50, cancellation Rs 100, helpline 0755-6720266). Park counters sell a small quota. A registered guide is compulsory. Pay guide and vehicle at the gate. Kanha zone takes at most 36 vehicles each morning, and is morning-only from Mukki gate. Field Director, Mandla: +91 7642 250760. Some private sites look official."
     },
     "sources": [
       "https://forest.mponline.gov.in/eBrochure/eBrochureDetailsV2.aspx?parkid=2",
@@ -550,7 +550,7 @@
         "address": "Village Manjitola, Tehsil Baihar, Kanha 481111",
         "phone": null,
         "website": "https://www.tajhotels.com/",
-        "note": "Taj tented luxury camp near Mukki; phone seen only on third-party listings"
+        "note": "Taj tented luxury camp near Mukki. We found a phone number only on unofficial sites."
       },
       {
         "name": "Kanha Earth Lodge (Pugdundee Safaris)",
@@ -564,7 +564,7 @@
         "address": "P.O. Mukki, Kanha National Park (about 0.5 km from Mukki gate)",
         "phone": null,
         "website": null,
-        "note": "Long-running naturalist-run lodge; phone seen only on a directory listing"
+        "note": "Long-running lodge run by naturalists. We found a phone number only in a directory."
       }
     ],
     "budget": [
@@ -580,7 +580,7 @@
         "address": "Mukki via Baihar, Kanha 481111",
         "phone": null,
         "website": null,
-        "note": "Near Mukki gate; details from a trade listing; rating not verified"
+        "note": "Near Mukki gate. Details are from a trade directory, and the rating is not checked."
       }
     ],
     "homestay_or_government": [
@@ -623,5 +623,6 @@
     "Carry the photo ID used for the booking",
     "No plastic litter, no loud music"
   ],
-  "confidence_notes": "Station and airport codes are standard codes, not taken from a source page. Prices: the 2025-26 statewide figures (full-vehicle core permit Rs 2,640 weekday / Rs 3,300 weekend for up to 6 visitors, after a 10% rise from Rs 2,400 / Rs 3,000) come from news reports, not the official portal. No source read confirmed the foreigner weekend rate, and no 2026-27 rate sheet was found, so the current-season price may be higher. Bird lists: species counts come from the cited surveys/factsheets; the individual resident and migrant species, their months and origins are typical for this part of central India and have not been checked against a park checklist. Area: the MP forest e-brochure gives core 917.44 + buffer 1,134.361 = 2,051.791 sq km for the tiger reserve; Wikipedia/WII give 940 sq km for the national park and a 1,067 sq km buffer. Established: 1 June 1955 as national park, tiger reserve 1973 (a Wikipedia snippet also showed 1933/1974). Road distances are from the reserve's site and are to cities, not stations/airports (Jabalpur–Khatia 160, Jabalpur–Mukki 200, Jabalpur–Sarhi 150, Nagpur–Khatia 220, Raipur–Khatia 250 km); third-party figures for Jabalpur range 160–184 km. Gondia–Mukki 140 km is third-party. Chiraidongri is named on the official route as the nearest broad-gauge station for Khatia but no distance or station code was found; Raipur airport distance to Mukki not found. Eight zones exist (4 core, Phen sanctuary, 3 buffer: Khatia, Khapa, Sijhora). Private-lodge phones are null unless given on an official page. Sighting chances are editorial judgements."
+  "confidence_notes": "The permit prices shown come from 2025-26 news reports. We found no 2026-27 price list and no confirmed rate for foreign visitors, so go by the price on the official portal. The park's own site says it usually opens on 15 October, while the monsoon closure is otherwise given as ending on 30 September, so check early October dates on the portal. Road distances are to cities, not stations or airports, and Jabalpur is quoted as 160 to 184 km.",
+  "research_notes": "Station and airport codes are standard codes, not taken from a source page. Prices: the 2025-26 statewide figures (full-vehicle core permit Rs 2,640 weekday / Rs 3,300 weekend for up to 6 visitors, after a 10% rise from Rs 2,400 / Rs 3,000) come from news reports, not the official portal. No source read confirmed the foreigner weekend rate, and no 2026-27 rate sheet was found, so the current-season price may be higher. Bird lists: species counts come from the cited surveys/factsheets; the individual resident and migrant species, their months and origins are typical for this part of central India and have not been checked against a park checklist. Area: the MP forest e-brochure gives core 917.44 + buffer 1,134.361 = 2,051.791 sq km for the tiger reserve; Wikipedia/WII give 940 sq km for the national park and a 1,067 sq km buffer. Established: 1 June 1955 as national park, tiger reserve 1973 (a Wikipedia snippet also showed 1933/1974). Road distances are from the reserve's site and are to cities, not stations/airports (Jabalpur–Khatia 160, Jabalpur–Mukki 200, Jabalpur–Sarhi 150, Nagpur–Khatia 220, Raipur–Khatia 250 km); third-party figures for Jabalpur range 160–184 km. Gondia–Mukki 140 km is third-party. Chiraidongri is named on the official route as the nearest broad-gauge station for Khatia but no distance or station code was found; Raipur airport distance to Mukki not found. Eight zones exist (4 core, Phen sanctuary, 3 buffer: Khatia, Khapa, Sijhora). Private-lodge phones are null unless given on an official page. Sighting chances are editorial judgements."
 }

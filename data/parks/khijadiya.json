@@ -1,0 +1,485 @@
+{
+  "slug": "khijadiya",
+  "name": "Khijadiya Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Ramsar Site",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Gujarat",
+  "districts": [
+    "Jamnagar"
+  ],
+  "center": {
+    "lat": 22.52,
+    "lng": 70.14
+  },
+  "area_sq_km": 6.05,
+  "established": 1981,
+  "summary": "A small wetland near Jamnagar where bunds hold back the sea, so freshwater lakes lie right beside salt marsh, mangroves and mudflats. That mix packs in around 300 kinds of birds, from pelicans and cranes to flamingos and black-necked storks. You explore on foot, by bicycle or in your own car, with watchtowers along the way.",
+  "forest_types": [
+    "wetland",
+    "salt_marsh",
+    "mangrove",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Shallow freshwater lakes and marsh on one side of earthen bunds, saltpans, creeks and mangroves on the other, with thorn scrub between.",
+  "flagship_species": [
+    "Black-necked Stork",
+    "Dalmatian Pelican",
+    "Common Crane"
+  ],
+  "mammals": [
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Cobra"
+  ],
+  "birds": {
+    "species_count": 300,
+    "resident": [
+      {
+        "name": "Black-necked Stork",
+        "scientific": "Ephippiorhynchus asiaticus"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Eurasian Spoonbill",
+        "scientific": "Platalea leucorodia"
+      },
+      {
+        "name": "Red-naped Ibis",
+        "scientific": "Pseudibis papillosa"
+      },
+      {
+        "name": "Greater Flamingo",
+        "scientific": "Phoenicopterus roseus"
+      },
+      {
+        "name": "Lesser Flamingo",
+        "scientific": "Phoeniconaias minor"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Pheasant-tailed Jacana",
+        "scientific": "Hydrophasianus chirurgus"
+      },
+      {
+        "name": "Great Thick-knee",
+        "scientific": "Esacus recurvirostris"
+      },
+      {
+        "name": "Knob-billed Duck",
+        "scientific": "Sarkidiornis melanotos"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "Little Tern",
+        "scientific": "Sternula albifrons"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Great White Pelican",
+        "scientific": "Pelecanus onocrotalus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and south-eastern Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Dalmatian Pelican",
+        "scientific": "Pelecanus crispus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Crane",
+        "scientific": "Grus grus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Demoiselle Crane",
+        "scientific": "Grus virgo",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greylag Goose",
+        "scientific": "Anser anser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Wigeon",
+        "scientific": "Mareca penelope",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Garganey",
+        "scientific": "Spatula querquedula",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black-tailed Godwit",
+        "scientific": "Limosa limosa",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Western Marsh Harrier",
+        "scientific": "Circus aeruginosus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and western Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eastern Imperial Eagle",
+        "scientific": "Aquila heliaca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and southern Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Grey Hypocolius",
+        "scientific": "Hypocolius ampelinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Iraq, Iran and nearby parts of West Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "European Roller",
+        "scientific": "Coracias garrulus",
+        "kind": "passage_migrant",
+        "months_present": [
+          9,
+          10
+        ],
+        "comes_from": "Central Asia, on the way to Africa",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Khijadiya_Bird_Sanctuary",
+      "https://www.keybiodiversityareas.org/site/factsheet/18135",
+      "https://rsis.ramsar.org/ris/2464",
+      "https://www.incredibleindia.gov.in/en/gujarat/jamnagar/khijadiya-bird-sanctuary",
+      "https://forests.gujarat.gov.in/khijadia-sanctuary.htm"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Usually 16 June – 15 October (monsoon). In 2026 Gujarat's sanctuaries reopened early, on 9 October.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://deshgujarat.com/2026/10/07/all-wildlife-sanctuaries-and-national-parks-in-gujarat-to-reopen-for-tourists-on-october-9/",
+      "https://deshgujarat.com/2025/06/12/all-sanctuaries-national-parks-in-gujarat-to-remain-shut-for-tourists-during-monsoon/",
+      "https://amdavadgully.com/gujarat-wildlife-sanctuaries-national-parks-reopen-october-9/",
+      "https://www.incredibleindia.gov.in/en/gujarat/jamnagar/khijadiya-bird-sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Khijadiya visitor centre",
+      "lat": 22.52,
+      "lng": 70.13,
+      "zones": [
+        "Part 1 – on foot or by bicycle",
+        "Part 2 – own car allowed with a vehicle ticket"
+      ],
+      "nearest_railway": {
+        "name": "Jamnagar",
+        "code": "JAM",
+        "distance_km": 12
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Jamnagar Airport",
+        "iata": "JGA",
+        "distance_km": 15
+      },
+      "highway": "Off the Jamnagar–Rajkot road (highway number not confirmed)",
+      "nearest_town": "Jamnagar (12–15 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Daily visit",
+        "time": "About 06:30–17:00",
+        "months": "Mid-October – mid-June",
+        "note": "Guides differ: some give 06:00–18:00. Arrive at first light and plan to be out by 17:00."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry on foot, per person, weekday",
+        "indian_inr": 40,
+        "foreigner_inr": null,
+        "note": "25% more on Saturdays and Sundays. Foreigners are quoted US$10 by one guide and ₹200 by others, so confirm.",
+        "as_of": "Travel guides, 2022–2026; not an official list"
+      },
+      {
+        "item": "Car entry (guides say 5 or 6 people)",
+        "indian_inr": 400,
+        "foreigner_inr": null,
+        "note": "One guide quotes US$40 for foreigners. Lets you drive the second part.",
+        "as_of": "Travel guides, 2022–2026; not an official list"
+      },
+      {
+        "item": "Camera",
+        "indian_inr": 200,
+        "foreigner_inr": null,
+        "note": null,
+        "as_of": "Travel guides, 2022–2026; not an official list"
+      }
+    ],
+    "extra_costs": "Taxi from Jamnagar. There is no Forest Department safari vehicle, so arrange your own car if you want to drive the second part.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Gujarat Forest Department – Marine National Park division, Jamnagar",
+      "note": "Tickets are normally bought at the sanctuary entrance. No official online booking was confirmed. For permission or current fees call the Marine National Park office, Van Sankul, near Nagnath Gate, Jamnagar: 0288-2679357. One guide says registration at the Jamnagar office closes at 14:00.",
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://www.trawell.in/gujarat/jamnagar/khijadia-bird-sanctuary",
+      "https://seekatour.com/khijadiya-bird-sanctuary/",
+      "https://www.tripoto.com/jamnagar/trips/heaven-for-migratory-birds-bird-lovers-khijadiya-bird-sanctuary-jamnagar-gujarat-india-3b470bead51aed3bc",
+      "https://forests.gujarat.gov.in/khijadia-sanctuary.htm"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Hotel Aram",
+        "address": "Opposite DKV College, P N Marg, Jamnagar 361008",
+        "phone": "+91 288 255 1702",
+        "website": "https://hotelaram.in/",
+        "note": "Heritage hotel in Jamnagar city with vegetarian restaurants."
+      },
+      {
+        "name": "The Fern Residency, Jamnagar",
+        "address": "Survey No. 612, Theba Cross, Dwarka Road, Jamnagar",
+        "phone": null,
+        "website": null,
+        "note": "Modern chain hotel on the edge of the city. Phone number not found."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel President",
+        "address": "Teen Batti, Jamnagar 361001",
+        "phone": "0288-2557491",
+        "website": null,
+        "note": "Long-running city hotel. The number is from an older directory, so check it before you rely on it."
+      },
+      {
+        "name": "Hotel Keshwara's Residency",
+        "address": "After Samarpan Hospital, Jamnagar–Reliance Road, Jamnagar 361006",
+        "phone": "+91 288 272 0888",
+        "website": null,
+        "note": "Listed by Gujarat Tourism as a registered hotel."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://hotelaram.in/",
+      "https://www.agoda.com/hotels-near-khijadiya-bird-sanctuary/attractions/jamnagar-in.html",
+      "https://www.mapsofindia.com/hotels-india/gujarat/jamnagar.html",
+      "https://gujarattourism.com/accommodation/registered-hotels/hotel-keshwara-s-residency--jamnagar.html"
+    ]
+  },
+  "rules": [
+    "Stay on the bunds and marked paths",
+    "Keep quiet and do not flush birds for photographs",
+    "No feeding, no plastic, no litter",
+    "Keep cars to the permitted track"
+  ],
+  "confidence_notes": "We found no official fee list. Most guides agree on ₹40 a person, ₹400 a car and ₹200 a camera, but foreigner rates vary widely, so carry extra cash. Tourism pages show 06:00 to 20:00, which is later than any birding guide suggests, so do not rely on evening entry. What we say about where you can drive and where you walk comes from a 2022 visit, so ask at the entrance.",
+  "research_notes": "FEES: No official fee list was found. ₹40 a person, ₹400 a car and ₹200 a camera are the figures most guides agree on, and they match the Forest Department's rates at Nal Sarovar, but take extra cash. Foreign visitor rates vary widely between guides. TIMES: Tourism pages show 06:00–20:00, which is later than any birding guide suggests; do not rely on evening entry. ONLINE TICKETS: One Gujarati news report mentions online booking, but no official page for Khijadiya was confirmed. YEAR AND COUNTS: The Forest Department says the sanctuary was declared in May 1981; other sources say November 1982. Bird totals range from 257 to over 320 species. The car-and-walking split comes from a 2022 visit and could have changed. STAYS: All places listed are in or near Jamnagar city; no homestay with confirmed contact details was found near the sanctuary. The gate position on the map is approximate."
+}

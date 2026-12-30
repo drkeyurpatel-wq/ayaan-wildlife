@@ -403,7 +403,7 @@
         "name": "Entry (all day)",
         "time": "08:00–14:00",
         "months": "April–January",
-        "note": "Entry time shown on the official booking site. A Forest Department ecotourism page lists 08:00–16:00, so 14:00 is probably last entry. Private vehicles stop at the gate; a Forest Department mini-bus takes visitors about 4 km up to Rajamalai, followed by a walk of roughly 1 km on a paved path. Allow 2–3 hours."
+        "note": "The booking site shows these hours. A Forest Department page lists 08:00–16:00, so 14:00 is probably last entry. Private vehicles stop at the gate. A park mini-bus goes about 4 km up to Rajamalai, then you walk roughly 1 km on a paved path. Allow 2–3 hours."
       }
     ],
     "prices": [
@@ -412,28 +412,28 @@
         "indian_inr": 200,
         "foreigner_inr": 500,
         "note": "The foreigner ticket page breaks ₹500 into ₹335 entry + ₹165 consolidated fee. Child rate not found.",
-        "as_of": "eravikulamnationalpark.in as indexed Dec 2026"
+        "as_of": "eravikulamnationalpark.in, December 2026"
       },
       {
         "item": "Ordinary (still) camera",
         "indian_inr": 50,
         "foreigner_inr": 50,
         "note": null,
-        "as_of": "eravikulamnationalpark.in as indexed Dec 2026"
+        "as_of": "eravikulamnationalpark.in, December 2026"
       },
       {
         "item": "Video camera",
         "indian_inr": 350,
         "foreigner_inr": 350,
         "note": null,
-        "as_of": "eravikulamnationalpark.in as indexed Dec 2026"
+        "as_of": "eravikulamnationalpark.in, December 2026"
       },
       {
         "item": "Advance reservation fee",
         "indian_inr": 50,
         "foreigner_inr": 50,
         "note": "Charged on reserved tickets; the reservation counter at the Munnar information centre works 09:00–15:00.",
-        "as_of": "eravikulamnationalpark.in as indexed Dec 2026"
+        "as_of": "eravikulamnationalpark.in, December 2026"
       }
     ],
     "extra_costs": "Camera ₹50, video camera ₹350, reservation fee ₹50. Child rate not found on the official site (old blogs quote ₹95).",
@@ -441,7 +441,8 @@
     "booking": {
       "official_url": "https://eravikulamnationalpark.in/",
       "authority": "Munnar Wildlife Division, Kerala Forest and Wildlife Department (Anamudi Forest Development Agency)",
-      "note": "There is no jeep safari: the visit is by Forest Department bus plus a walk. Book online and carry the same photo ID used for booking; queues are long on weekends and holidays. One online payment option accepts only foreign-issued cards. The park is shut every February–March. Beware of look-alike ticket sites that add their own fees. Wildlife Warden's office: Munnar P.O., Idukki 685612, tel +91 4865 231587."
+      "note": "Carry the photo ID you book with. One payment option accepts only foreign-issued cards. Shut every February–March. No government page confirms this site, so if unsure, check https://ecotourism.forest.kerala.gov.in/ or phone the Wildlife Warden's office, Munnar P.O., Idukki 685612, on +91 4865 231587. Some private sites look official and add fees. Queues are long on weekends and holidays.",
+      "confirmed_official": false
     },
     "sources": [
       "https://eravikulamnationalpark.in/axTicketRequest.php",
@@ -461,21 +462,21 @@
         "address": "Munnar–Bison Valley Road, Pothamedu, Munnar, Kerala",
         "phone": null,
         "website": null,
-        "note": "18-room plantation retreat; two listings give different phone numbers, so none is recorded."
+        "note": "18-room plantation retreat. We found two different phone numbers, so none is given."
       },
       {
         "name": "Fragrant Nature Munnar",
         "address": "Bison Valley Road, Pothamedu, Munnar, Kerala",
         "phone": null,
         "website": null,
-        "note": "Five-star classified, 41 rooms; listed phone looked unreliable, so not recorded."
+        "note": "Five-star classified, 41 rooms. We could not confirm a phone number."
       },
       {
         "name": "KTDC Tea County",
         "address": "Tea County Road, Munnar, Kerala",
         "phone": null,
         "website": "https://www.ktdc.com/",
-        "note": "Government (KTDC) resort; phone in the listing was garbled, so not recorded."
+        "note": "Government (KTDC) resort. We could not confirm a phone number."
       }
     ],
     "budget": [],
@@ -517,5 +518,6 @@
     "Carry the photo ID used for booking",
     "Park closed February–March for tahr calving"
   ],
-  "confidence_notes": "Coordinates, station/airport codes, highway numbers, IUCN categories and the species lists are from general reference knowledge and were not individually confirmed on a page. Eravikulam specifics: (1) Fees ₹200/₹500 are from the official booking site excerpt; older third-party pages quote ₹125/₹95/₹420. Child rate not found. (2) Hours conflict: official booking site 08:00–14:00; Forest ecotourism pages 08:00–14:00 and 08:00–16:00; blogs 07:30–16:00 / 08:30–16:00. (3) Closure: 'February and March' on the booking site; one page says 1 Feb–1 Apr; 2027 dates not announced. (4) Tahr population quoted as 750 and 700–800 by different sources. Bird total 132 (Wikipedia) vs 146 (KFRI 1997) vs 104 (2020 survey). (5) Distances: Kerala Tourism measures from the park (Aluva 120 km, Cochin airport 143 km); from Munnar town most sources say about 110 km to both. Ernakulam Junction distance is approximate. (6) No budget hotels with verifiable address and phone were found; premium hotel phones were conflicting and left null. Log-house tariffs come from undated Kerala Tourism pages. (7) No advance-booking window found. The WhatsApp booking number 85476 03222 appears only on aggregator sites and was not recorded as official."
+  "confidence_notes": "The 2027 dates for the February and March closure had not been announced when we checked, so confirm them before a trip near those months. Sources disagree on whether entry ends at 14:00 or 16:00, so arrive well before 14:00. We could not find the child ticket price or how far ahead you can book. We also found no budget hotel with an address and phone number we could confirm.",
+  "research_notes": "Coordinates, station/airport codes, highway numbers, IUCN categories and the species lists are from general reference knowledge and were not individually confirmed on a page. Eravikulam specifics: (1) Fees ₹200/₹500 are from the official booking site excerpt; older third-party pages quote ₹125/₹95/₹420. Child rate not found. (2) Hours conflict: official booking site 08:00–14:00; Forest ecotourism pages 08:00–14:00 and 08:00–16:00; blogs 07:30–16:00 / 08:30–16:00. (3) Closure: 'February and March' on the booking site; one page says 1 Feb–1 Apr; 2027 dates not announced. (4) Tahr population quoted as 750 and 700–800 by different sources. Bird total 132 (Wikipedia) vs 146 (KFRI 1997) vs 104 (2020 survey). (5) Distances: Kerala Tourism measures from the park (Aluva 120 km, Cochin airport 143 km); from Munnar town most sources say about 110 km to both. Ernakulam Junction distance is approximate. (6) No budget hotels with verifiable address and phone were found; premium hotel phones were conflicting and left null. Log-house tariffs come from undated Kerala Tourism pages. (7) No advance-booking window found. The WhatsApp booking number 85476 03222 appears only on aggregator sites and was not recorded as official."
 }
