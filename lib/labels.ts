@@ -1,4 +1,4 @@
-import type { Chance } from "./types";
+import type { Chance, Station } from "./types";
 
 export const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 export const MONTHS_LONG = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
@@ -91,3 +91,6 @@ export function rupees(v: number | string | null | undefined): string {
   if (typeof v === "number") return "₹" + v.toLocaleString("en-IN");
   return String(v);
 }
+
+/** The station to aim for: the nearest one, or the bigger one when no nearer one was found. */
+export const railOf = (g: { nearest_railway?: Station | null; major_railway?: Station | null }) => (g.nearest_railway?.name ? g.nearest_railway : g.major_railway?.name ? g.major_railway : null);

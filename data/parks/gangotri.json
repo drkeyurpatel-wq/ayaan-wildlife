@@ -207,7 +207,17 @@
       "https://newsonair.gov.in/gangotri-national-parks-three-main-entry-gates-closed-for-winter-season-in-uttarakhand/",
       "https://pioneeredge.in/first-winter-tourism-in-nelang-valley-spot-snow-leopards-till-march-31/",
       "https://www.outlooktraveller.com/News/gangotri-national-park-reopens-for-trek-date-permits-and-what-travellers-need-to-know"
-    ]
+    ],
+    "partly_open": {
+      "months": [
+        12,
+        1,
+        2,
+        3
+      ],
+      "what": "day trips to Nelong",
+      "until": "2027-03-31"
+    }
   },
   "gates": [
     {
@@ -276,13 +286,37 @@
         "name": "Gaumukh trek (from Gangotri, 1–2 nights)",
         "time": null,
         "months": "Apr–Nov",
-        "note": "No fixed slots, but the permit is for two days and only 150 trekkers a day are allowed. Monsoon landslides often shut the trail between late June and mid-September."
+        "note": "No fixed slots, but the permit is for two days and only 150 trekkers a day are allowed. Monsoon landslides often shut the trail between late June and mid-September.",
+        "in_months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
       },
       {
         "name": "Nelong valley day trip by registered vehicle",
         "time": null,
         "months": "Dec–Mar this winter, and the main season",
-        "note": "Daytime only. This winter the limit is 100 tourists and 20 vehicles a day, no further than Naga."
+        "note": "Daytime only. This winter the limit is 100 tourists and 20 vehicles a day, no further than Naga.",
+        "in_months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
       }
     ],
     "prices": [
@@ -321,7 +355,8 @@
       "https://pioneeredge.in/first-winter-tourism-in-nelang-valley-spot-snow-leopards-till-march-31/"
     ],
     "collected_on": "2026-12-30",
-    "last_verified": null
+    "last_verified": null,
+    "first_step": "Get your permit first."
   },
   "stays": {
     "premium": [

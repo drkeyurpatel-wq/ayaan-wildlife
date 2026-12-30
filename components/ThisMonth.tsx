@@ -10,5 +10,5 @@ export default function ThisMonth({ season }: { season: Season }) {
   useEffect(() => setM(new Date().getMonth() + 1), []);
   if (!m) return <>Best {monthList(best_months)}</>;
   const st = status(season, m);
-  return <><b className={`say t-${st}`}>{MONTHS_LONG[m - 1]}: {STATUS_LABEL[st].toLowerCase()}</b>{st !== "best" && best_months.length > 0 && <small>Best {monthList(best_months)}</small>}</>;
+  return <><b className={`say t-${st}`}>{MONTHS_LONG[m - 1]}: {STATUS_LABEL[st].toLowerCase()}</b>{st === "part" && <small>Only {season.partly_open!.what}</small>}{st !== "best" && best_months.length > 0 && <small>Best {monthList(best_months)}</small>}</>;
 }

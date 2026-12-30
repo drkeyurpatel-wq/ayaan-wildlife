@@ -20,9 +20,10 @@ export default function GateMap({ center, gates }: { center: [number, number]; g
       L.marker(center, { icon: L.divIcon({ className: "", html: '<span class="spot"></span>', iconSize: [16, 16] }), interactive: false, keyboard: false }).addTo(map);
       for (const g of gates) {
         pts.push([g.lat, g.lng]);
-        L.marker([g.lat, g.lng], { icon: L.divIcon({ className: "", html: `<span class="spot gate">${g.n}</span>`, iconSize: [28, 28] }), title: `Gate ${g.n}: ${g.name}`, alt: `Gate ${g.n}: ${g.name}`, riseOnHover: true })
+        const mk = L.marker([g.lat, g.lng], { icon: L.divIcon({ className: "", html: `<span class="spot gate" aria-hidden="true">${g.n}</span>`, iconSize: [28, 28] }), title: `Gate ${g.n}: ${g.name}`, alt: `Gate ${g.n}: ${g.name}`, riseOnHover: true })
           .bindTooltip(text(g.name), { direction: "top", offset: [0, -12], className: "gate-tip" })
           .on("click", () => document.getElementById(`gate-${g.n}`)?.scrollIntoView({ block: "center", behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" })).addTo(map);
+        mk.getElement()?.setAttribute("aria-label", `Gate ${g.n}: ${g.name}`);
       }
       if (pts.length > 1) map.fitBounds(L.latLngBounds(pts).pad(0.1), { maxZoom: 11, padding: [28, 28] });
     });

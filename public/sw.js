@@ -33,14 +33,16 @@ self.addEventListener("message", (e) => {
   if (d.type === "save-all" && Array.isArray(d.urls)) {
     e.waitUntil((async () => {
       const todo = [...SHELL, ...d.urls], total = d.urls.length;
-      let done = 0, failed = 0;
-      const tell = (end) => e.source && e.source.postMessage({ type: "save-progress", done, failed, total, end });
+      let done = 0, failed = 0, full = false;
+      // Tell every open page: the visitor may have moved on from the one that asked.
+      const tell = async (end) => { for (const c of await self.clients.matchAll({ type: "window" })) c.postMessage({ type: "save-progress", done, failed, total, full, end }); };
       await four(todo, async (u) => {
         const park = !SHELL.includes(u);
-        try { await savePage(u); if (park) done++; } catch { if (park) failed++; }
+        // Once the device is out of space, do not spend the visitor's data on the rest.
+        try { if (full) throw new Error("full"); await savePage(u); if (park) done++; } catch (x) { if (x.name === "QuotaExceededError") full = true; if (park) failed++; }
         if (park) tell(false);
       });
-      tell(true);
+      await tell(true);
     })());
   }
 });
@@ -58,7 +60,7 @@ self.addEventListener("fetch", (e) => {
   }
   if (isStatic(req.url) || url.pathname.startsWith("/map/")) return e.respondWith(cacheFirst(req, STATIC));
   if (url.pathname.startsWith("/photos/")) return e.respondWith(cacheFirst(req, PHOTOS));
-  e.respondWith(freshFirst(req, url));
+  e.respondWith(freshFirst(e, url));
 });
 
 const isPage = (path) => SHELL.includes(path) || /^\/parks\/[\w-]+$/.test(path);
@@ -76,11 +78,18 @@ async function cacheFirst(req, name) {
     then loads the page by its address, and gets the saved copy at once. */
 async function tapped(e, path) {
   const saved = await savedPage(path);
-  const net = fetch(e.request);
+  const net = fetch(e.request).then((res) => { weakUntil = 0; return res; });
   e.waitUntil(net.then((res) => { if (res.ok) return keepPage(path); }).catch(() => {}));
   if (!saved) return net;
   if (Date.now() < weakUntil) { net.catch(() => {}); return Response.error(); }
-  return Promise.race([net, new Promise((r) => setTimeout(() => { weakUntil = Date.now() + 30000; r(Response.error()); }, PATIENCE))]);
+  return patient(net, Response.error());
+}
+
+/** The answer, or the fallback if it takes too long. */
+async function patient(net, fallback) {
+  let timer;
+  const late = new Promise((r) => { timer = setTimeout(() => { weakUntil = Date.now() + 30000; r(fallback); }, PATIENCE); });
+  try { return await Promise.race([net, late]); } finally { clearTimeout(timer); }
 }
 
 /** Store a page someone has opened, unless today's copy is already here. */
@@ -115,15 +124,20 @@ async function carryOver() {
 async function four(todo, work) { await Promise.all([0, 1, 2, 3].map(async () => { while (todo.length) await work(todo.shift()); })); }
 
 /** Fresh page if it answers; the saved one when offline, when the site is down, or after a few seconds of weak signal. */
-async function freshFirst(req, url) {
-  const c = await caches.open(PAGES), key = url.pathname;
-  const net = fetch(req).then((res) => { if (res.ok && !res.redirected) c.put(key, res.clone()).catch(() => {}); return res; });
+async function freshFirst(e, url) {
+  const req = e.request, c = await caches.open(PAGES), key = url.pathname;
+  const net = fetch(req).then((res) => { weakUntil = 0; return res; });
+  // Keep the new copy only once its styles and scripts are here too, so it never replaces a good one half-loaded.
+  const stored = net.then((res) => (res.ok && !res.redirected ? storePage(key, res.clone()) : undefined));
+  e.waitUntil(stored.catch(() => {}));
   const saved = await savedPage(key);
   try {
     if (!saved) return await net;
-    net.catch(() => {});
+    // A page whose styles never arrive is a blank screen. Show the saved one unless the new one is complete.
+    const whole = stored.then(() => net);
+    whole.catch(() => {});
     if (Date.now() < weakUntil) return saved;
-    const res = await Promise.race([net, new Promise((r) => setTimeout(() => { weakUntil = Date.now() + 30000; r(saved); }, PATIENCE))]);
+    const res = await patient(whole, saved);
     return res.status >= 500 ? saved : res;
   } catch {
     if (saved) return saved;
@@ -142,6 +156,11 @@ async function saveFile(u, name) {
 async function savePage(u) {
   const res = await fetch(u, { cache: "no-cache", signal: AbortSignal.timeout(STALL) });
   if (!res.ok) throw new Error(String(res.status));
+  await storePage(u, res);
+}
+
+/** Store a page with everything it needs. The page itself goes in last. */
+async function storePage(u, res) {
   const html = await res.clone().text();
   const files = new Set(html.match(/\/_next\/static\/[^"'\\\s<>)]+/g) || []);
   const photos = new Set(html.match(/\/photos\/[\w-]+\.webp/g) || []);
@@ -152,9 +171,9 @@ async function savePage(u) {
     const fonts = ((css && (await css.text())) || "").match(/\/_next\/static\/media\/[^"')\s]+/g) || [];
     await Promise.all(fonts.map((x) => saveFile(x, STATIC)));
   }));
-  // A missing photo should not stop a guide being saved.
-  if (u.startsWith("/parks/")) await Promise.all([...photos].map((f) => saveFile(f, PHOTOS).catch(() => {})));
   await (await caches.open(PAGES)).put(u, res);
+  // A missing photo should not stop a guide being saved, or keep anyone waiting for it.
+  if (u.startsWith("/parks/")) await Promise.all([...photos].map((f) => saveFile(f, PHOTOS).catch(() => {})));
 }
 
 async function trim(name) {

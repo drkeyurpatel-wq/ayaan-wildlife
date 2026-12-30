@@ -136,7 +136,9 @@ export default function Explorer({ parks }: { parks: ParkIndex[] }) {
                 <h2>{card.short}</h2>
                 <p>{card.state}. {card.flagship.join(", ")}</p>
                 <YearStrip park={card} month={month} />
-                {month > 0 && <p className={`say t-${status(card, month)}`}>{MONTHS_LONG[month - 1]}: {STATUS_LABEL[status(card, month)].toLowerCase()}</p>}
+                {month > 0 && <p className={`say t-${status(card, month)}`}>{MONTHS_LONG[month - 1]}: {STATUS_LABEL[status(card, month)].toLowerCase()}{status(card, month) === "part" ? `, only ${card.partly_open!.what}` : ""}</p>}
+              </div>
+              <div className="card-foot">
                 <Link className="btn" href={`/parks/${card.slug}`} prefetch={false} onClick={remember}>Open the guide<Opening /></Link>
               </div>
               <button className="close" onClick={() => setActive(null)} aria-label="Close">×</button>

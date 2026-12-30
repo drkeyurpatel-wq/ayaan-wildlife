@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import GateMap from "@/components/GateMap";
 import ThisMonth from "@/components/ThisMonth";
 import Track from "@/components/Track";
-import { CHANCE, FOREST, MONTHS, TYPE, monthList, rupees } from "@/lib/labels";
+import { CHANCE, FOREST, MONTHS, TYPE, monthList, railOf, rupees } from "@/lib/labels";
 import { allParks, getPark, photoOf, shortOf } from "@/lib/parks";
 import { bookingKind, isGov, isWeb } from "@/lib/booking";
 import { STATUS_LABEL, keyFor, status } from "@/lib/season";
@@ -55,10 +55,11 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
         ) : <div className="trail" aria-hidden="true">{[0, 1, 2, 3, 4, 5, 6].map((i) => <Track key={i} kind={track} />)}</div>}
       </header>
 
+      {p.alert && <p className="alert"><strong>Check before you go.</strong> {p.alert}</p>}
       <dl className="quick">
-        <div><dt>Right now</dt><dd><ThisMonth season={{ open_months: p.season.open_months, best_months: p.season.best_months, no_official_closure: p.season.no_official_closure }} /></dd></div>
+        <div><dt>Right now</dt><dd><ThisMonth season={{ open_months: p.season.open_months, best_months: p.season.best_months, no_official_closure: p.season.no_official_closure, partly_open: p.season.partly_open }} /></dd></div>
         <div><dt>Known for</dt><dd>{p.flagship_species.slice(0, 3).map((s) => s.replace(/\s*\([^)]*\)/g, "")).join(", ") || "Not recorded"}</dd></div>
-        <div><dt>Nearest station</dt><dd>{station(g0?.nearest_railway)}</dd></div>
+        <div><dt>Nearest station</dt><dd>{station(g0 && railOf(g0))}</dd></div>
         <div><dt>Nearest airport</dt><dd>{station(g0?.nearest_airport)}</dd></div>
       </dl>
       <p className="row actions">
@@ -78,6 +79,7 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
         <p className="key" aria-hidden="true">{keyFor(seasons).map(([s, l]) => <span key={s}><i className={`dot s-${s}`} />{l}</span>)}</p>
         <dl className="rows">
           <div><dt>{p.season.no_official_closure ? "Main season" : "Open"}</dt><dd>{monthList(p.season.open_months)}</dd></div>
+          {p.season.partly_open && <div><dt>Partly open</dt><dd>{monthList(p.season.partly_open.months)}: only {p.season.partly_open.what}</dd></div>}
           {p.season.closed_period && <div><dt>{p.season.no_official_closure ? "Off season" : "Closed"}</dt><dd>{p.season.closed_period}</dd></div>}
           {p.season.weekly_closure && <div><dt>Weekly closure</dt><dd>{p.season.weekly_closure}</dd></div>}
         </dl>
@@ -88,12 +90,12 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
         <p className="check">{p.safari.last_verified ? `Checked against the official page on ${fmt(p.safari.last_verified)}. ` : `Collected from web searches${p.safari.collected_on ? ` on ${fmt(p.safari.collected_on)}` : ""} and not yet checked against the official page. `}Confirm timings, prices and phone numbers before you travel or pay.</p>
         <dl className="rows">
           <div><dt>{kind === "info" ? "Official site" : "Where to book"}</dt><dd>
-            {bookUrl ? <><a href={bookUrl} rel="noopener" target="_blank">{host(bookUrl)}</a>{book.authority && kind !== "doubt" ? `, run by ${book.authority}` : ""}{!isGov(bookUrl) && <small>This is not a .gov.in address. {book.confirmed_official ? "We believe the park or its forest department runs it" : "We could not confirm who runs it"}, so call the park office before you pay.</small>}</> : "No official online booking found."}
-            {book.note && <small>{book.note}</small>}
+            {bookUrl ? <><a href={bookUrl} rel="noopener" target="_blank">{host(bookUrl)}</a>{book.authority && kind !== "doubt" ? `, run by ${book.authority}` : ""}{!isGov(bookUrl) && <small>This is not a .gov.in address. {book.confirmed_official ? "We believe the park or its forest department runs it" : "We could not confirm who runs it"}, {officePhone(p) ? "so call the park office before you pay." : "and we found no phone number for the park office. Ask your hotel or the office itself before you pay."}</small>}</> : saysNone(book.note) ? book.note : "No official online booking found."}
+            {book.note && !(kind === "none" && saysNone(book.note)) && <small>{book.note}</small>}
           </dd></div>
           {book.authority && (kind === "doubt" || kind === "none") && <div><dt>Park authority</dt><dd>{book.authority}</dd></div>}
           {p.safari.advance_booking_window && <div><dt>How far ahead</dt><dd>{p.safari.advance_booking_window}</dd></div>}
-          {p.safari.types.length > 0 && <div><dt>Ways to go in</dt><dd>{p.safari.types.join(", ")}</dd></div>}
+          {p.safari.types.length > 0 && <div><dt>Ways to go in</dt><dd>{p.safari.types.map((t) => t.replace(/^e_/, "e-").replace(/_/g, " ")).join(", ")}</dd></div>}
           {p.safari.extra_costs && <div><dt>Extra costs</dt><dd>{p.safari.extra_costs}</dd></div>}
         </dl>
         <div className="two">
@@ -102,8 +104,8 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
         </div>
         {p.safari.prices.length > 0 && (<>
           <h3>Prices</h3>
-          <div className="scroll" tabIndex={0} role="group" aria-label="Prices table"><table><thead><tr><th scope="col">What</th><th scope="col">Indian visitors</th><th scope="col">Foreign visitors</th></tr></thead>
-            <tbody>{p.safari.prices.map((s, i) => <tr key={i}><th scope="row">{s.item || "Not named"}{s.note ? <small>{s.note}</small> : null}{s.as_of ? <small>As of {s.as_of}</small> : null}</th><td>{rupees(s.indian_inr)}</td><td>{rupees(s.foreigner_inr)}</td></tr>)}</tbody></table></div>
+          <div className="scroll prices"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">What</th><th role="columnheader" scope="col">Indian visitors</th><th role="columnheader" scope="col">Foreign visitors</th></tr></thead>
+            <tbody role="rowgroup">{p.safari.prices.map((s, i) => <tr key={i} role="row"><th role="rowheader" scope="row">{s.item || "Not named"}{s.note ? <small>{s.note}</small> : null}{s.as_of ? <small>{asOf(s.as_of)}</small> : null}</th><td role="cell" data-who="Indian visitors">{rupees(s.indian_inr)}</td><td role="cell" data-who="Foreign visitors">{rupees(s.foreigner_inr)}</td></tr>)}</tbody></table></div>
         </>)}
       </section>
 
@@ -179,7 +181,7 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
           {p.established ? <div><dt>Protected since</dt><dd>{p.established}</dd></div> : null}
         </dl>
         {p.confidence_notes && <details><summary>What we could not confirm</summary><p>{p.confidence_notes}</p></details>}
-        {sources.length > 0 && <details><summary>{sources.length} sources</summary><p className="note">Some of these are private travel sites. Book only through the link under Safari and booking.</p><ul className="sources">{sources.map((s) => <li key={s}><a href={s} rel="noopener nofollow" target="_blank">{host(s)}</a></li>)}</ul></details>}
+        {sources.length > 0 && <details><summary>{sources.length} sources</summary><p className="note">Some of these are private travel sites. {bookUrl ? "Book only through the link under Safari and booking." : "Do not book or pay through them unless the park office says so."}</p><ul className="sources">{sources.map((s) => <li key={s}><a href={s} rel="noopener nofollow" target="_blank">{host(s)}</a></li>)}</ul></details>}
       </section>
     </main>
   );
@@ -224,6 +226,11 @@ function StayGroup({ title, list }: { title: string; list: Stay[] }) {
 
 const tigerReserve = (p: Park) => p.type === "tiger_reserve" || p.designations.some((d) => /tiger reserve/i.test(d) && !/proposed|managed with/i.test(d));
 const PHONES = "Mobile phones are barred in the core tourism areas of tiger reserves by a November 2025 Supreme Court order. Ask at the gate before you carry one in";
+/** Is there any number for the park itself, as opposed to the hotels? */
+const officePhone = (p: Park) => /\d[\d\s-]{7,}\d/.test([p.safari.booking.note, p.safari.booking.authority, p.safari.advance_booking_window, p.safari.extra_costs, p.season.closed_period, p.confidence_notes].join(" | ").replace(/₹[\d,]+|\b(19|20)\d\d\b/g, ""));
+const saysNone = (note?: string | null) => /\bno (confirmed |official |confirmed official )*online (safari |park )?booking/i.test(note ?? "");
+/** "December 2026" reads "As of December 2026"; anything longer already says where the price came from. */
+const asOf = (t: string) => (/^(\d|(January|February|March|April|May|June|July|August|September|October|November|December) \d{4})/.test(t) ? `As of ${t}` : t.charAt(0).toUpperCase() + t.slice(1));
 const noPhone = (s: Stay) => !s.phone;
 const host = (u: string) => new URL(u).hostname.replace(/^www\./, "");
 const station = (s?: Station | null) => !s?.name ? "Not found" : `${s.name}${s.code || s.iata ? ` (${s.code || s.iata})` : ""}${typeof s.distance_km === "number" ? `, ${s.distance_km} km` : ""}`;

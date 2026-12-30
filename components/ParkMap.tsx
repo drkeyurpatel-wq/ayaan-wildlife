@@ -16,6 +16,7 @@ const INDIA: Bounds = [[6.8, 68.2], [37, 97.3]];
 const ASIA: Bounds = [[2, 58], [54, 124]];
 /** Pins grow as you zoom in, so a phone can show the whole country without a pile-up. */
 const pinSize = (zoom: number) => (zoom < 4.5 ? 18 : zoom < 5.6 ? 24 : 30);
+const WORLD: Bounds = [[-32, 20], [74, 152]]; // how far the map can be dragged
 const REACH = 24; // how close to a pin, in pixels, a tap has to land
 
 export default function ParkMap({ pins, month, flyways, active, hover, focusKey, onPick, onHover }: {
@@ -31,7 +32,9 @@ export default function ParkMap({ pins, month, flyways, active, hover, focusKey,
   const markers = useRef<Record<string, Leaflet.Marker>>({});
   const moved = useRef(false); // the visitor has dragged or zoomed, so leave the view alone
   const labels = useRef<Label[]>([]);
-  const lifted = useRef(0); // how far the map was slid to keep a pin clear of its card
+  const home = useRef<Leaflet.LatLng | null>(null); // where the map was before it slid to keep a pin clear of its card
+  const shownCard = useRef(active);
+  shownCard.current = active;
   const pick = useRef(onPick);
   pick.current = onPick;
   const over = useRef(onHover);
@@ -50,7 +53,7 @@ export default function ParkMap({ pins, month, flyways, active, hover, focusKey,
         const lf = (L.current = (mod as unknown as { default?: typeof Leaflet }).default ?? mod);
         const m = (map.current = lf.map(el.current, {
           zoomControl: false, minZoom: 2.5, maxZoom: 9, zoomSnap: 0.25, attributionControl: false,
-          maxBounds: [[-32, 20], [74, 152]], maxBoundsViscosity: 0.7, renderer: lf.svg({ padding: 0.6 }),
+          maxBounds: WORLD, maxBoundsViscosity: 0.7, renderer: lf.svg({ padding: 0.6 }),
         }));
         m.fitBounds(INDIA, { padding: [14, 14] });
         for (const k of ["land", "india", "states", "rivers", "lakes"] as const)
@@ -60,16 +63,17 @@ export default function ParkMap({ pins, month, flyways, active, hover, focusKey,
         pinLayer.current = lf.layerGroup().addTo(m);
         // Pins overlap, so a tap goes to the nearest one, not to whichever was drawn last.
         const near = (at: Leaflet.Point) => {
-          let best: string | null = null, far = REACH;
+          // Names are drawn beside the pins and look like links. On a name, that name wins, unless the tap is on a pin itself.
+          const named = labels.current.find(({ box }) => at.x >= box[0] && at.x <= box[2] && at.y >= box[1] - 4 && at.y <= box[3] + 4)?.slug;
+          let best: string | null = null, far = named ? pinSize(m.getZoom()) / 2 + 1 : REACH;
           for (const p of latest.current) { const d = at.distanceTo(m.latLngToContainerPoint([p.lat, p.lng])); if (d < far) { far = d; best = p.slug; } }
-          // Names are drawn beside the pins and look like links, so they work like them too.
-          return best ?? labels.current.find(({ box }) => at.x >= box[0] && at.x <= box[2] && at.y >= box[1] - 4 && at.y <= box[3] + 4)?.slug ?? null;
+          return best ?? named ?? null;
         };
         let last: string | null = null;
         m.on("click", (e) => pick.current(near(e.containerPoint)));
         m.on("mousemove", (e) => { const n = near(e.containerPoint); if (n !== last) { last = n; over.current(n); m.getContainer().style.cursor = n ? "pointer" : ""; } });
         m.on("mouseout", () => { last = null; over.current(null); });
-        const mine = () => { moved.current = true; lifted.current = 0; };
+        const mine = () => { moved.current = true; home.current = null; };
         m.on("dragstart", mine);
         const box = m.getContainer();
         // Leaflet focuses the map on every tap. Show the ring only to someone who came by keyboard.
@@ -87,7 +91,8 @@ export default function ParkMap({ pins, month, flyways, active, hover, focusKey,
         m.on("move", () => { if (Date.now() - named > 150) name(); });
         watch = new ResizeObserver(() => {
           m.invalidateSize({ pan: false });
-          if (!moved.current) m.fitBounds(INDIA, { padding: [14, 14], animate: false });
+          if (!moved.current) { home.current = null; m.fitBounds(INDIA, { padding: [14, 14], animate: false }); }
+          clearCard(m, latest.current.find((x) => x.slug === shownCard.current), home, false);
         });
         watch.observe(el.current);
         setReady(true);
@@ -119,14 +124,12 @@ export default function ParkMap({ pins, month, flyways, active, hover, focusKey,
     const m = map.current, p = active ? latest.current.find((x) => x.slug === active) : null;
     if (!ready || !m) return;
     const animate = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (!p) { if (lifted.current) m.panBy([0, -lifted.current], { animate }); lifted.current = 0; return; }
-    const card = m.getContainer().parentElement?.querySelector<HTMLElement>(".card");
-    if (!card || card.offsetTop < 90) return;
-    const at = m.latLngToContainerPoint([p.lat, p.lng]), gap = 26;
-    if (at.y < card.offsetTop - gap || at.x < card.offsetLeft - gap || at.x > card.offsetLeft + card.offsetWidth + gap) return;
-    const by = Math.round(at.y - card.offsetTop * 0.6);
-    lifted.current += by;
-    m.panBy([0, by], { animate });
+    if (p) { clearCard(m, p, home, animate); return; }
+    const back = home.current;
+    home.current = null;
+    if (!back) { if (!m.options.maxBounds) m.setMaxBounds(WORLD); return; }
+    m.once("moveend", () => m.setMaxBounds(WORLD));
+    m.panTo(back, { animate });
   }, [ready, active]);
 
   // Highlight
@@ -149,7 +152,9 @@ export default function ParkMap({ pins, month, flyways, active, hover, focusKey,
         const pts = smooth(l);
         if (on) lf.polyline(pts, { interactive: false, className: "fly-case" }).addTo(flyLayer.current);
         lf.polyline(pts, { color: f.colour, weight: on ? 4 : 2, opacity: on ? 1 : 0.35, dashArray: "2 9", lineCap: "round", className: on ? "fly fly-on" : "fly" })
-          .bindTooltip(`${f.name}${on ? "" : " (not moving this month)"}`, { sticky: true }).addTo(flyLayer.current);
+          .bindTooltip(`${f.name}${on ? "" : " (not moving this month)"}`, { sticky: true }).addTo(flyLayer.current)
+          // Browsers put these lines in the Tab order. The list of routes says the same, so take them out.
+          .getElement()?.setAttribute("tabindex", "-1");
       }
     }
   }, [ready, flyways, month]);
@@ -164,8 +169,8 @@ export default function ParkMap({ pins, month, flyways, active, hover, focusKey,
     const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const target = flyways ? lf.latLngBounds(ASIA) : focusKey && latest.current.length ? lf.latLngBounds(latest.current.map((p) => [p.lat, p.lng] as [number, number])).pad(0.35) : lf.latLngBounds(INDIA);
     moved.current = flyways || !!focusKey;
-    lifted.current = 0;
-    m.fitBounds(target, { paddingTopLeft: [flyways && m.getSize().x > 700 ? 350 : 14, 14], paddingBottomRight: [14, 14], maxZoom: 6.5, animate: !calm, duration: 0.6 });
+    home.current = null;
+    m.fitBounds(target, { paddingTopLeft: [flyways && window.matchMedia("(min-width: 1321px) and (min-height: 501px)").matches ? 350 : 14, 14], paddingBottomRight: [14, 14], maxZoom: 6.5, animate: !calm, duration: 0.6 });
   }, [ready, flyways, focusKey]);
 
   return (
@@ -174,6 +179,20 @@ export default function ParkMap({ pins, month, flyways, active, hover, focusKey,
       {failed && <p className="map-fail">The map could not load. Check your connection and reload. The list of parks still works.</p>}
     </>
   );
+}
+
+/** Slide the map if the open card covers its own pin: up if there is room above the card, else to its right. */
+function clearCard(m: Leaflet.Map, p: Pin | undefined, home: { current: Leaflet.LatLng | null }, animate: boolean) {
+  const card = m.getContainer().parentElement?.querySelector<HTMLElement>(".card");
+  if (!p || !card) return;
+  const at = m.latLngToContainerPoint([p.lat, p.lng]), gap = 26, right = card.offsetLeft + card.offsetWidth, room = m.getSize().x - right;
+  if (at.y < card.offsetTop - gap || at.x < card.offsetLeft - gap || at.x > right + gap) return;
+  const by: [number, number] | null = card.offsetTop >= 90 ? [0, Math.round(at.y - card.offsetTop * 0.6)] : room >= 90 ? [Math.round(at.x - right - room / 2), 0] : null;
+  if (!by) return;
+  home.current ??= m.getCenter();
+  // The limit on dragging would pull the pin back under the card. It returns when the card closes.
+  m.setMaxBounds(undefined as unknown as Leaflet.LatLngBounds);
+  m.panBy(by, { animate });
 }
 
 /** Leaflet finishes a running zoom after the map has gone, and throws. Stop it first. */

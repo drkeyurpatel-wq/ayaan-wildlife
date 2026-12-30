@@ -119,6 +119,13 @@ If a fact could not be found on the web, the value is `null` — never a guess.
 - `booking.online` is `false` when the linked site is official but visits cannot be booked on it.
 - `season.no_official_closure` is `true` when people seldom go outside `open_months` but no official
   closing date was found. Those months read "Off season", not "Closed".
+- `season.partly_open` is `{ months, what, until? }`, for months when the park is shut apart from one part of
+  it. `what` completes the sentence "Only … can be visited". `until` (YYYY-MM-DD) is for an exception that ends.
+- `safari.first_step` replaces the planner's first step where "Book the safari first" would be wrong, for
+  example when the site sells the entry permit but not the jeep.
+- `alert` is for something that could spoil the trip, such as safaris that have stopped. It is shown at the
+  top of the guide and the plan. Use it rarely, and take it out once it no longer holds.
+- `wet_kit` lists what to pack for the water, in place of "Sandals that can get wet".
 - `slots[].in_months` lists month numbers for parks whose times change with the season. Give it to every
   slot when two share a name. `months` stays the wording visitors read.
 - `confirmed_official` is `true` only when a government or park source names that booking

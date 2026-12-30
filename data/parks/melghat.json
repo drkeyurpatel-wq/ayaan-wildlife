@@ -306,7 +306,15 @@
       "https://thelivenagpur.com/2026/09/27/tiger-reserves-reopen-in-october-as-monsoon-safari-break-ends/",
       "https://www.marathi.hindusthanpost.com/social/melghat-jungle-safari-melghat-jungle-safari-closed-from-june-15-to-september-30-what-is-the-exact-reason/",
       "https://bigcatsindia.com/melghat-tiger-reserve/"
-    ]
+    ],
+    "partly_open": {
+      "months": [
+        7,
+        8,
+        9
+      ],
+      "what": "the buffer areas"
+    }
   },
   "gates": [
     {
@@ -422,19 +430,52 @@
         "name": "Morning",
         "time": "06:00–11:00",
         "months": "Oct–Jun",
-        "note": "From the national tourism site. Travel sites give 06:00–10:00; expect a later start in deep winter."
+        "note": "From the national tourism site. Travel sites give 06:00–10:00; expect a later start in deep winter.",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
       },
       {
         "name": "Evening",
         "time": "15:00–18:00",
         "months": "Oct–Jun",
-        "note": "Travel sites give 15:30–18:30."
+        "note": "Travel sites give 15:30–18:30.",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
       },
       {
         "name": "Full-day safari",
         "time": "By booking",
         "months": "Oct–Jun",
-        "note": "Offered on the state booking site; up to 6 people plus the driver, with a guide."
+        "note": "Offered on the state booking site; up to 6 people plus the driver, with a guide.",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
       }
     ],
     "prices": [

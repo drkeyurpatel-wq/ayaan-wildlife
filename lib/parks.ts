@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { ANIMALS, CHANCE_RANK } from "./labels";
 import { trackFor } from "./tracks";
-import type { Chance, Park, ParkIndex, Photo } from "./types";
+import type { Chance, Park, ParkIndex, PartlyOpen, Photo } from "./types";
 
 const DIR = path.join(process.cwd(), "data", "parks");
 const arr = <T,>(v: unknown): T[] => (Array.isArray(v) ? (v as T[]).filter((x) => x !== null && x !== undefined) : []);
@@ -18,13 +18,16 @@ function tidy(raw: any): Park {
     forest_types: arr(raw.forest_types), flagship_species: arr(raw.flagship_species),
     mammals: named<any>(raw.mammals), reptiles_and_others: arr<any>(raw.reptiles_and_others).map((x) => (typeof x === "string" ? x : x.name)).filter(Boolean),
     birds: { ...b, resident: named(b.resident), migratory: named<any>(b.migratory).map((m) => ({ ...m, months_present: months(m.months_present) })), best_birding_months: months(b.best_birding_months), sources: arr(b.sources) },
-    season: { ...s, open_months: months(s.open_months), best_months: months(s.best_months), sources: arr(s.sources) },
+    season: { ...s, partly_open: current(s.partly_open), open_months: months(s.open_months), best_months: months(s.best_months), sources: arr(s.sources) },
     gates: named(raw.gates),
     safari: { ...sf, types: arr(sf.types), slots: arr(sf.slots), prices: arr(sf.prices), booking: sf.booking ?? {}, sources: arr(sf.sources) },
     stays: { premium: arr(st.premium), budget: arr(st.budget), homestay_or_government: arr(st.homestay_or_government), sources: arr(st.sources) },
     rules: arr(raw.rules),
   };
 }
+
+/** An exception that has ended is dropped, so the park goes back to "closed". */
+const current = (x?: PartlyOpen) => (x && (!x.until || new Date(`${x.until}T23:59:59+05:30`) >= new Date()) ? x : undefined);
 
 let cache: Park[] | null = null;
 export function allParks(): Park[] {
@@ -82,7 +85,7 @@ export function parkIndex(): ParkIndex[] {
   return allParks().map((p) => ({
     slug: p.slug, name: p.name, short: shortOf(p), state: p.state, type: p.type, lat: p.center.lat, lng: p.center.lng,
     track: trackFor(p.flagship_species), forest_types: p.forest_types, flagship: p.flagship_species.slice(0, 3).map((s) => s.replace(/\s*\([^)]*\)/g, "")),
-    animals: animalsIn(p), open_months: p.season.open_months, best_months: p.season.best_months, ...(p.season.no_official_closure && { no_official_closure: true }), photo: photoOf(p.slug)?.file ?? null,
+    animals: animalsIn(p), open_months: p.season.open_months, best_months: p.season.best_months, ...(p.season.no_official_closure && { no_official_closure: true }), ...(p.season.partly_open && { partly_open: p.season.partly_open }), photo: photoOf(p.slug)?.file ?? null,
   }));
 }
 

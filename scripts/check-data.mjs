@@ -23,6 +23,10 @@ for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".json"))) {
     if (s.in_months && !s.in_months.every((m) => Number.isInteger(m) && m >= 1 && m <= 12)) say(`in_months for the slot "${s.name}" must be month numbers`);
     if (/night (safari|drive)/i.test(s.name ?? "") && (p.type === "tiger_reserve" || p.designations?.some((d) => /tiger reserve/i.test(d)))) say("lists a night safari, but these ended in tiger reserves in November 2025");
   }
+  const part = p.season?.partly_open;
+  if (part && (!part.months?.every((m) => Number.isInteger(m) && m >= 1 && m <= 12) || !part.what)) say("partly_open needs months and what");
+  if (part?.months?.some((m) => p.season.open_months.includes(m))) say("a month is both open and partly open");
+  if (part?.until && !(new Date(part.until) >= new Date(new Date().toISOString().slice(0, 10)))) say(`the partly_open exception ended on ${part.until}; check what replaced it`);
   const names = (p.safari?.slots ?? []).filter((s) => !s.in_months).map((s) => s.name);
   if (new Set(names).size < names.length) say("two slots share a name; add in_months so the planner can tell them apart");
   if (![undefined, true, false].includes(p.safari?.booking?.online)) say("booking.online must be true or false");

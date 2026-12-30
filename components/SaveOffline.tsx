@@ -28,6 +28,7 @@ export default function SaveOffline({ slugs }: { slugs: string[] }) {
       if (!d.end) { setBusy(true); setSay(`Saving ${d.done} of ${d.total}…`); watch(d.done); return; }
       clearTimeout(timer.current); setBusy(false);
       countSaved().then(setHere).catch(() => {});
+      if (d.full) { setSay(`This device is out of space. ${d.done} of ${d.total} guides are saved. Free some space, then try again.`); return; }
       if (d.failed) { setSay(`Saved ${d.done} of ${d.total}. ${d.failed} did not download; try again on a better connection.`); return; }
       const day = new Date().toLocaleDateString("en-IN", { day: "numeric", month: "long" });
       try { localStorage.setItem(KEY, day); } catch {}
@@ -52,8 +53,8 @@ export default function SaveOffline({ slugs }: { slugs: string[] }) {
   return (
     <div className="offline">
       <h2>No signal in the park?</h2>
-      <p>Save every guide to this phone before you leave.{saved && here !== null && (here >= total ? ` All ${total} are saved, last on ${saved}.` : ` Only ${here} of ${total} are saved now, so save them again.`)}</p>
-      <button className="btn quiet" onClick={save} disabled={busy}>{saved ? "Update saved guides" : "Save all guides"}</button>
+      <p>Save every guide to this phone before you leave.{here !== null && here > 0 && (here >= total ? ` All ${total} are saved${saved ? `, last on ${saved}` : ""}.` : ` ${here} of ${total} are saved now.`)}</p>
+      <button className="btn quiet" onClick={save} disabled={busy}>{here !== null && here >= total ? "Update saved guides" : "Save all guides"}</button>
       <p role="status">{say}</p>
     </div>
   );

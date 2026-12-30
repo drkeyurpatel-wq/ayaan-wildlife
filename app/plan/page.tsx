@@ -7,11 +7,11 @@ export const metadata = { title: "Plan a safari trip", description: "Choose a pa
 export default function Plan() {
   const parks = allParks().map((p) => ({
     slug: p.slug, name: p.name, short: shortOf(p), state: p.state, lat: p.center.lat, lng: p.center.lng, forest_types: p.forest_types,
-    open_months: p.season.open_months, best_months: p.season.best_months, no_official_closure: p.season.no_official_closure, closed_period: p.season.closed_period ?? null,
+    open_months: p.season.open_months, best_months: p.season.best_months, no_official_closure: p.season.no_official_closure, partly_open: p.season.partly_open, closed_period: p.season.closed_period ?? null,
     weekly_closure: p.season.weekly_closure ?? null, birding_months: p.birds.best_birding_months,
     types: p.safari.types, slots: p.safari.slots, window: p.safari.advance_booking_window ?? null,
     booking_kind: bookingKind(p.safari.booking), booking_url: p.safari.booking.official_url ?? null, booking_note: p.safari.booking.note ?? null,
-    gate: p.gates[0] ?? null, flagship: p.flagship_species,
+    gate: p.gates[0] ?? null, flagship: p.flagship_species, first_step: p.safari.first_step, alert: p.alert, wet_kit: p.wet_kit,
   })).sort((a, b) => a.short.localeCompare(b.short));
   return <Planner parks={parks} />;
 }
