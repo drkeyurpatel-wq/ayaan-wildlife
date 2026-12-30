@@ -9,7 +9,7 @@ const body = Instrument_Sans({ subsets: ["latin"], variable: "--font-body", disp
 
 export const metadata: Metadata = {
   title: { default: "Wild India — a map of India's parks and sanctuaries", template: "%s — Wild India" },
-  description: "Find India's national parks and wildlife sanctuaries by state, forest, animal and season, with safari timings, prices, official booking links and how to get there.",
+  description: "Find India's national parks and wildlife sanctuaries by state, forest, animal and season, with safari timings, prices, booking links and how to get there.",
   manifest: "/manifest.webmanifest",
 };
 export const viewport: Viewport = { themeColor: "#1f4a3a", width: "device-width", initialScale: 1 };

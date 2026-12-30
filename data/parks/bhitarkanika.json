@@ -2,133 +2,516 @@
   "slug": "bhitarkanika",
   "name": "Bhitarkanika National Park",
   "type": "national_park",
-  "designations": ["National Park", "Wildlife Sanctuary", "Ramsar Site", "Important Bird Area"],
+  "designations": [
+    "National Park",
+    "Wildlife Sanctuary",
+    "Ramsar Site",
+    "Important Bird Area"
+  ],
   "state": "Odisha",
-  "districts": ["Kendrapara"],
-  "center": { "lat": 20.72, "lng": 86.87 },
+  "districts": [
+    "Kendrapara"
+  ],
+  "center": {
+    "lat": 20.72,
+    "lng": 86.87
+  },
   "area_sq_km": 145,
   "established": 1998,
   "summary": "India's second-largest mangrove forest, in the delta of the Brahmani and Baitarani rivers, and the best place in the country to see saltwater crocodiles, including very large and white individuals. It is explored by motorboat through tidal creeks, with a huge monsoon heronry at Bagagahana and the Gahirmatha olive ridley turtle nesting beach next door.",
-
-  "forest_types": ["mangrove", "wetland", "coastal_marine"],
-  "forest_notes": "Tidal mangrove forest and creeks of the Brahmani–Baitarani delta, with mudflats and a sandy coast at Gahirmatha.",
-
-  "flagship_species": ["Saltwater Crocodile", "Olive Ridley Sea Turtle (Gahirmatha)", "Water Monitor Lizard", "Kingfishers (eight species)"],
-  "mammals": [
-    { "name": "Chital (Spotted Deer)", "scientific": "Axis axis", "iucn": "LC", "sighting_chance": "high" },
-    { "name": "Wild Boar", "scientific": "Sus scrofa", "iucn": "LC", "sighting_chance": "high" },
-    { "name": "Rhesus Macaque", "scientific": "Macaca mulatta", "iucn": "LC", "sighting_chance": "high" },
-    { "name": "Golden Jackal", "scientific": "Canis aureus", "iucn": "LC", "sighting_chance": "medium" },
-    { "name": "Sambar", "scientific": "Rusa unicolor", "iucn": "VU", "sighting_chance": "low" },
-    { "name": "Fishing Cat", "scientific": "Prionailurus viverrinus", "iucn": "VU", "sighting_chance": "low" },
-    { "name": "Smooth-coated Otter", "scientific": "Lutrogale perspicillata", "iucn": "VU", "sighting_chance": "low" },
-    { "name": "Jungle Cat", "scientific": "Felis chaus", "iucn": "LC", "sighting_chance": "low" },
-    { "name": "Indian Crested Porcupine", "scientific": "Hystrix indica", "iucn": "LC", "sighting_chance": "low" },
-    { "name": "Leopard Cat", "scientific": "Prionailurus bengalensis", "iucn": "LC", "sighting_chance": "rare" },
-    { "name": "Striped Hyena", "scientific": "Hyaena hyaena", "iucn": "NT", "sighting_chance": "rare" },
-    { "name": "Irrawaddy Dolphin (river mouths and coast)", "scientific": "Orcaella brevirostris", "iucn": "EN", "sighting_chance": "rare" }
+  "forest_types": [
+    "mangrove",
+    "wetland",
+    "coastal_marine"
   ],
-  "reptiles_and_others": ["Saltwater Crocodile (including white/albino individuals)", "Asian Water Monitor", "King Cobra", "Indian Rock Python", "Olive Ridley Sea Turtle (mass nesting at Gahirmatha)", "Mudskippers", "Horseshoe Crab"],
-
+  "forest_notes": "Tidal mangrove forest and creeks of the Brahmani–Baitarani delta, with mudflats and a sandy coast at Gahirmatha.",
+  "flagship_species": [
+    "Saltwater Crocodile",
+    "Olive Ridley Sea Turtle (Gahirmatha)",
+    "Water Monitor Lizard",
+    "Kingfishers (eight species)"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Fishing Cat",
+      "scientific": "Prionailurus viverrinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Leopard Cat",
+      "scientific": "Prionailurus bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Irrawaddy Dolphin (river mouths and coast)",
+      "scientific": "Orcaella brevirostris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Saltwater Crocodile (including white/albino individuals)",
+    "Asian Water Monitor",
+    "King Cobra",
+    "Indian Rock Python",
+    "Olive Ridley Sea Turtle (mass nesting at Gahirmatha)",
+    "Mudskippers",
+    "Horseshoe Crab"
+  ],
   "birds": {
     "species_count": null,
     "resident": [
-      { "name": "Brown-winged Kingfisher", "scientific": "Pelargopsis amauroptera" },
-      { "name": "Collared Kingfisher", "scientific": "Todiramphus chloris" },
-      { "name": "Stork-billed Kingfisher", "scientific": "Pelargopsis capensis" },
-      { "name": "Mangrove Pitta", "scientific": "Pitta megarhyncha" },
-      { "name": "Mangrove Whistler", "scientific": "Pachycephala cinerea" },
-      { "name": "Asian Openbill", "scientific": "Anastomus oscitans" },
-      { "name": "Oriental Darter", "scientific": "Anhinga melanogaster" },
-      { "name": "Little Cormorant", "scientific": "Microcarbo niger" },
-      { "name": "Lesser Adjutant", "scientific": "Leptoptilos javanicus" },
-      { "name": "White-bellied Sea Eagle", "scientific": "Haliaeetus leucogaster" },
-      { "name": "Black-crowned Night Heron", "scientific": "Nycticorax nycticorax" }
+      {
+        "name": "Brown-winged Kingfisher",
+        "scientific": "Pelargopsis amauroptera"
+      },
+      {
+        "name": "Collared Kingfisher",
+        "scientific": "Todiramphus chloris"
+      },
+      {
+        "name": "Stork-billed Kingfisher",
+        "scientific": "Pelargopsis capensis"
+      },
+      {
+        "name": "Mangrove Pitta",
+        "scientific": "Pitta megarhyncha"
+      },
+      {
+        "name": "Mangrove Whistler",
+        "scientific": "Pachycephala cinerea"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Lesser Adjutant",
+        "scientific": "Leptoptilos javanicus"
+      },
+      {
+        "name": "White-bellied Sea Eagle",
+        "scientific": "Haliaeetus leucogaster"
+      },
+      {
+        "name": "Black-crowned Night Heron",
+        "scientific": "Nycticorax nycticorax"
+      }
     ],
     "migratory": [
-      { "name": "Bar-headed Goose", "scientific": "Anser indicus", "kind": "winter_visitor", "months_present": [11, 12, 1, 2], "comes_from": "Tibetan Plateau / Mongolia", "flyway": "Central Asian Flyway" },
-      { "name": "Ruddy Shelduck", "scientific": "Tadorna ferruginea", "kind": "winter_visitor", "months_present": [11, 12, 1, 2, 3], "comes_from": "Tibetan Plateau / Central Asia", "flyway": "Central Asian Flyway" },
-      { "name": "Northern Pintail", "scientific": "Anas acuta", "kind": "winter_visitor", "months_present": [11, 12, 1, 2, 3], "comes_from": "Siberia / northern Eurasia", "flyway": "Central Asian Flyway" },
-      { "name": "Eurasian Wigeon", "scientific": "Mareca penelope", "kind": "winter_visitor", "months_present": [11, 12, 1, 2, 3], "comes_from": "Northern Eurasia", "flyway": "Central Asian Flyway" },
-      { "name": "Black-tailed Godwit", "scientific": "Limosa limosa", "kind": "winter_visitor", "months_present": [10, 11, 12, 1, 2, 3], "comes_from": "Central Asia / Siberia", "flyway": "Central Asian Flyway / East Asian–Australasian Flyway" },
-      { "name": "Eurasian Curlew", "scientific": "Numenius arquata", "kind": "winter_visitor", "months_present": [9, 10, 11, 12, 1, 2, 3], "comes_from": "Siberia / Central Asia", "flyway": "Central Asian Flyway / East Asian–Australasian Flyway" },
-      { "name": "Whimbrel", "scientific": "Numenius phaeopus", "kind": "winter_visitor", "months_present": [9, 10, 11, 12, 1, 2, 3, 4], "comes_from": "Arctic Siberia", "flyway": "Central Asian Flyway / East Asian–Australasian Flyway" },
-      { "name": "Common Redshank", "scientific": "Tringa totanus", "kind": "winter_visitor", "months_present": [9, 10, 11, 12, 1, 2, 3, 4], "comes_from": "Central Asia / Tibetan Plateau", "flyway": "Central Asian Flyway" },
-      { "name": "Lesser Sand Plover", "scientific": "Charadrius mongolus", "kind": "winter_visitor", "months_present": [9, 10, 11, 12, 1, 2, 3, 4], "comes_from": "Himalayas, Tibet and north-east Siberia", "flyway": "Central Asian Flyway / East Asian–Australasian Flyway" },
-      { "name": "Pacific Golden Plover", "scientific": "Pluvialis fulva", "kind": "winter_visitor", "months_present": [9, 10, 11, 12, 1, 2, 3, 4], "comes_from": "Arctic Siberia", "flyway": "East Asian–Australasian Flyway / Central Asian Flyway" },
-      { "name": "Black-capped Kingfisher", "scientific": "Halcyon pileata", "kind": "winter_visitor", "months_present": [10, 11, 12, 1, 2, 3], "comes_from": "China / Korea / East Asia", "flyway": "East Asian–Australasian Flyway" },
-      { "name": "Brown-headed Gull", "scientific": "Chroicocephalus brunnicephalus", "kind": "winter_visitor", "months_present": [10, 11, 12, 1, 2, 3], "comes_from": "Tibetan Plateau / Central Asia", "flyway": "Central Asian Flyway" }
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Tibetan Plateau / Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau / Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia / northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Wigeon",
+        "scientific": "Mareca penelope",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black-tailed Godwit",
+        "scientific": "Limosa limosa",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia / Siberia",
+        "flyway": "Central Asian Flyway / East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Eurasian Curlew",
+        "scientific": "Numenius arquata",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia / Central Asia",
+        "flyway": "Central Asian Flyway / East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Whimbrel",
+        "scientific": "Numenius phaeopus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Arctic Siberia",
+        "flyway": "Central Asian Flyway / East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Common Redshank",
+        "scientific": "Tringa totanus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia / Tibetan Plateau",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Lesser Sand Plover",
+        "scientific": "Charadrius mongolus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas, Tibet and north-east Siberia",
+        "flyway": "Central Asian Flyway / East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Pacific Golden Plover",
+        "scientific": "Pluvialis fulva",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Arctic Siberia",
+        "flyway": "East Asian–Australasian Flyway / Central Asian Flyway"
+      },
+      {
+        "name": "Black-capped Kingfisher",
+        "scientific": "Halcyon pileata",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "China / Korea / East Asia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Brown-headed Gull",
+        "scientific": "Chroicocephalus brunnicephalus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau / Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
     ],
-    "best_birding_months": [11, 12, 1, 2],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
     "sources": [
       "https://www.outlookindia.com/traveller/ot-getaway-guides/bhitarkanika-national-park/",
       "https://roundglasssustain.com/habitats/bhitarkanika-national-park",
       "https://apps.odishatourism.gov.in/tour/odisha-bird-watching"
     ]
   },
-
   "season": {
-    "open_months": [8, 9, 10, 11, 12, 1, 2, 3, 4],
+    "open_months": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
     "closed_period": "1 May – 31 July (saltwater crocodile breeding season)",
-    "best_months": [11, 12, 1, 2],
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
     "weekly_closure": null,
     "sources": [
       "https://odishatourism.gov.in/en/places/bhitarkanika-national-park",
       "https://jungleavengers.com/best-time-to-visit-bhitarkanika/"
     ]
   },
-
   "gates": [
     {
       "name": "Khola gate and jetty",
-      "lat": 20.69, "lng": 86.85,
-      "zones": ["Inner creeks: Khola – Dangmal – Bhitarkanika trail"],
-      "nearest_railway": { "name": "Bhadrak", "code": "BHC", "distance_km": 77 },
-      "major_railway": { "name": "Cuttack Junction", "code": "CTC", "distance_km": 140 },
-      "nearest_airport": { "name": "Biju Patnaik International Airport, Bhubaneswar", "iata": "BBI", "distance_km": 160 },
+      "lat": 20.69,
+      "lng": 86.85,
+      "zones": [
+        "Inner creeks: Khola – Dangmal – Bhitarkanika trail"
+      ],
+      "nearest_railway": {
+        "name": "Bhadrak",
+        "code": "BHC",
+        "distance_km": 77
+      },
+      "major_railway": {
+        "name": "Cuttack Junction",
+        "code": "CTC",
+        "distance_km": 140
+      },
+      "nearest_airport": {
+        "name": "Biju Patnaik International Airport, Bhubaneswar",
+        "iata": "BBI",
+        "distance_km": 160
+      },
       "highway": null,
       "nearest_town": "Rajnagar (30 km)"
     },
     {
       "name": "Gupti jetty",
-      "lat": 20.65, "lng": 86.92,
-      "zones": ["Gupti – Dangmal (via Patsala river and Bhitarkanika creek)", "Gupti – Habalikhati / Ekakula coast"],
-      "nearest_railway": { "name": "Bhadrak", "code": "BHC", "distance_km": null },
-      "major_railway": { "name": "Cuttack Junction", "code": "CTC", "distance_km": 140 },
-      "nearest_airport": { "name": "Biju Patnaik International Airport, Bhubaneswar", "iata": "BBI", "distance_km": 160 },
+      "lat": 20.65,
+      "lng": 86.92,
+      "zones": [
+        "Gupti – Dangmal (via Patsala river and Bhitarkanika creek)",
+        "Gupti – Habalikhati / Ekakula coast"
+      ],
+      "nearest_railway": {
+        "name": "Bhadrak",
+        "code": "BHC",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Cuttack Junction",
+        "code": "CTC",
+        "distance_km": 140
+      },
+      "nearest_airport": {
+        "name": "Biju Patnaik International Airport, Bhubaneswar",
+        "iata": "BBI",
+        "distance_km": 160
+      },
       "highway": null,
       "nearest_town": "Rajnagar (25 km)"
     },
     {
       "name": "Dangmal (Dangamal) jetty and forest complex",
-      "lat": 20.72, "lng": 86.87,
-      "zones": ["Dangmal crocodile breeding centre, interpretation centre, nature camp"],
-      "nearest_railway": { "name": "Bhadrak", "code": "BHC", "distance_km": null },
-      "major_railway": { "name": "Cuttack Junction", "code": "CTC", "distance_km": null },
-      "nearest_airport": { "name": "Biju Patnaik International Airport, Bhubaneswar", "iata": "BBI", "distance_km": 190 },
+      "lat": 20.72,
+      "lng": 86.87,
+      "zones": [
+        "Dangmal crocodile breeding centre, interpretation centre, nature camp"
+      ],
+      "nearest_railway": {
+        "name": "Bhadrak",
+        "code": "BHC",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Cuttack Junction",
+        "code": "CTC",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Biju Patnaik International Airport, Bhubaneswar",
+        "iata": "BBI",
+        "distance_km": 190
+      },
       "highway": null,
       "nearest_town": "Rajnagar (via Khola gate by road, or by boat from Khola/Gupti)"
     },
     {
       "name": "Chandbali jetty (Bhadrak side)",
-      "lat": 20.78, "lng": 86.74,
-      "zones": ["Chandbali – Khola/Dangmal by boat on the Baitarani (about 2.5 hours to Khola)"],
-      "nearest_railway": { "name": "Bhadrak", "code": "BHC", "distance_km": 52 },
+      "lat": 20.78,
+      "lng": 86.74,
+      "zones": [
+        "Chandbali – Khola/Dangmal by boat on the Baitarani (about 2.5 hours to Khola)"
+      ],
+      "nearest_railway": {
+        "name": "Bhadrak",
+        "code": "BHC",
+        "distance_km": 52
+      },
       "major_railway": null,
-      "nearest_airport": { "name": "Biju Patnaik International Airport, Bhubaneswar", "iata": "BBI", "distance_km": null },
+      "nearest_airport": {
+        "name": "Biju Patnaik International Airport, Bhubaneswar",
+        "iata": "BBI",
+        "distance_km": null
+      },
       "highway": null,
       "nearest_town": "Chandbali"
     }
   ],
-
   "safari": {
-    "types": ["boat", "walking"],
+    "types": [
+      "boat",
+      "walking"
+    ],
     "slots": [
-      { "name": "Day boat trips", "time": "08:00–17:00", "months": "Aug–Apr", "note": "Odisha Tourism gives 8 AM to 5 PM; travel guides say 7 AM to 5 PM with last entry about 15:30. Arrive at Khola by about 07:00 for on-the-spot boats." }
+      {
+        "name": "Day boat trips",
+        "time": "08:00–17:00",
+        "months": "Aug–Apr",
+        "note": "Odisha Tourism gives 8 AM to 5 PM; travel guides say 7 AM to 5 PM with last entry about 15:30. Arrive at Khola by about 07:00 for on-the-spot boats."
+      }
     ],
     "prices": [
-      { "item": "Entry fee, day visitor, per person per day", "indian_inr": 40, "foreigner_inr": null, "note": "₹40 per person per Odisha Tourism (included for nature camp guests on some listings, extra on others). Foreigner rate is quoted anywhere from ₹100 to ₹1,000 by different sites and could not be confirmed.", "as_of": "Year not stated on the Odisha Tourism page; seen Dec 2026" },
-      { "item": "Boat hire (whole boat), Khola–Dangmal inner route", "indian_inr": null, "foreigner_inr": null, "note": "No official tariff found. Travel guides quote about ₹3,000–3,500 for a private boat (Khola–Dangmal), ₹2,000–2,500 for Gupti–Habalikhati, ₹150–400 per seat on shared government boats; one page cites ₹4,000 per trip Chandbali–Dangmal from the Bhadrak district administration.", "as_of": "Unverified 2025-26 guide figures" }
+      {
+        "item": "Entry fee, day visitor, per person per day",
+        "indian_inr": 40,
+        "foreigner_inr": null,
+        "note": "₹40 per person per Odisha Tourism (included for nature camp guests on some listings, extra on others). Foreigner rate is quoted anywhere from ₹100 to ₹1,000 by different sites and could not be confirmed.",
+        "as_of": "Year not stated on the Odisha Tourism page; seen Dec 2026"
+      },
+      {
+        "item": "Boat hire (whole boat), Khola–Dangmal inner route",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "No official tariff found. Travel guides quote about ₹3,000–3,500 for a private boat (Khola–Dangmal), ₹2,000–2,500 for Gupti–Habalikhati, ₹150–400 per seat on shared government boats; one page cites ₹4,000 per trip Chandbali–Dangmal from the Bhadrak district administration.",
+        "as_of": "Unverified 2025-26 guide figures"
+      }
     ],
     "extra_costs": "Guide commonly ₹100–200 (often compulsory) and camera fees per travel guides; none confirmed from an official page.",
     "advance_booking_window": null,
@@ -144,23 +527,71 @@
       "https://www.nakshiq.com/en/safari/bhitarkanika",
       "https://briefvoy.com/bhitarkanika-national-park-guide/"
     ],
-    "last_verified": "2026-12-30"
+    "last_verified": null,
+    "collected_on": "2026-12-30"
   },
-
   "stays": {
     "premium": [
-      { "name": "Estuarine Village Resort", "address": "Nalitapatia village, near Dangmal, Kendrapara", "phone": "+91 94393 65707", "website": null, "note": "Cottage resort near Dangmal; Outlook Traveller lists ₹3,000–4,500 with meals (older figures). Second number 09163580464." },
-      { "name": "Bhitarkanika Eco Resorts", "address": "Nalitapatia, Bhitarkanika, Kendrapara", "phone": "+91 7008955210", "website": "https://bhitarkanikaecoresorts.com/tarief/", "note": "Non-AC deluxe double ₹4,400 on its Aug 2024 – Jul 2025 tariff. Other numbers 7008748100, 9437279558." },
-      { "name": "Herit Eco Resort", "address": null, "phone": "+91 7008655312", "website": "https://heritecoresort.com/contact/", "note": "Eco resort near the park; address not retrieved." }
+      {
+        "name": "Estuarine Village Resort",
+        "address": "Nalitapatia village, near Dangmal, Kendrapara",
+        "phone": "+91 94393 65707",
+        "website": null,
+        "note": "Cottage resort near Dangmal; Outlook Traveller lists ₹3,000–4,500 with meals (older figures). Second number 09163580464."
+      },
+      {
+        "name": "Bhitarkanika Eco Resorts",
+        "address": "Nalitapatia, Bhitarkanika, Kendrapara",
+        "phone": "+91 7008955210",
+        "website": "https://bhitarkanikaecoresorts.com/tarief/",
+        "note": "Non-AC deluxe double ₹4,400 on its Aug 2024 – Jul 2025 tariff. Other numbers 7008748100, 9437279558."
+      },
+      {
+        "name": "Herit Eco Resort",
+        "address": null,
+        "phone": "+91 7008655312",
+        "website": "https://heritecoresort.com/contact/",
+        "note": "Eco resort near the park; address not retrieved."
+      }
     ],
     "budget": [
-      { "name": "Jungle Avengers Resort", "address": "Boating Point, Khola, Bhitarkanika", "phone": "+91 8447845778", "website": "https://jungleavengers.com/hotels-in-bhitarkanika/", "note": "At the Khola boating point; rating not verified." },
-      { "name": "Bhitarkanika Home Stay", "address": "Entry Point, Paramanandpur, Bhitarkanika", "phone": "+91 9178193757", "website": "https://www.bhitarkanikahomestay.in/contact-us/", "note": "Rooms, restaurant and boating at the park entry; rating not verified." }
+      {
+        "name": "Jungle Avengers Resort",
+        "address": "Boating Point, Khola, Bhitarkanika",
+        "phone": "+91 8447845778",
+        "website": "https://jungleavengers.com/hotels-in-bhitarkanika/",
+        "note": "At the Khola boating point; rating not verified."
+      },
+      {
+        "name": "Bhitarkanika Home Stay",
+        "address": "Entry Point, Paramanandpur, Bhitarkanika",
+        "phone": "+91 9178193757",
+        "website": "https://www.bhitarkanikahomestay.in/contact-us/",
+        "note": "Rooms, restaurant and boating at the park entry; rating not verified."
+      }
     ],
     "homestay_or_government": [
-      { "name": "Dangamal Nature Camp (EcoTour Odisha, Forest Department)", "address": "Dangamal, inside Bhitarkanika National Park, Kendrapara", "phone": "+91 94372 85104", "website": "https://ecotourodisha.com/stays-camps/bhitarkanika-destination/bhitarkanika-nature-camps-dangmal", "note": "From ₹4,200 per night. Boat transfer from Gupti or Khola needed unless you drive in via Rajnagar and Khola gate. Phone is the site manager's. Other camps: Gupti, Habalikhati (2.5-hour boat ride)." },
-      { "name": "Mangrove Pitta Homestay", "address": null, "phone": "+91 89172 17826", "website": "https://www.mangrovepittahomestay.com/", "note": "Birder-run homestay; WhatsApp +91 95564 05159. Address not retrieved." },
-      { "name": "Bhitarkanika Mangroves Home Stay", "address": "Bankual, Dangamal, Kendrapara", "phone": "+91 83288 98151", "website": "https://www.bhitarkanikamangroveshomestay.com/contact-us/", "note": "Village homestay near Dangamal; second number +91 99379 54728." }
+      {
+        "name": "Dangamal Nature Camp (EcoTour Odisha, Forest Department)",
+        "address": "Dangamal, inside Bhitarkanika National Park, Kendrapara",
+        "phone": "+91 94372 85104",
+        "website": "https://ecotourodisha.com/stays-camps/bhitarkanika-destination/bhitarkanika-nature-camps-dangmal",
+        "note": "From ₹4,200 per night. Boat transfer from Gupti or Khola needed unless you drive in via Rajnagar and Khola gate. Phone is the site manager's. Other camps: Gupti, Habalikhati (2.5-hour boat ride)."
+      },
+      {
+        "name": "Mangrove Pitta Homestay",
+        "address": null,
+        "phone": "+91 89172 17826",
+        "website": "https://www.mangrovepittahomestay.com/",
+        "note": "Birder-run homestay; WhatsApp +91 95564 05159. Address not retrieved."
+      },
+      {
+        "name": "Bhitarkanika Mangroves Home Stay",
+        "address": "Bankual, Dangamal, Kendrapara",
+        "phone": "+91 83288 98151",
+        "website": "https://www.bhitarkanikamangroveshomestay.com/contact-us/",
+        "note": "Village homestay near Dangamal; second number +91 99379 54728."
+      }
     ],
     "sources": [
       "https://www.outlookindia.com/traveller/ot-getaway-guides/bhitarkanika-national-park",
@@ -172,12 +603,11 @@
       "https://ecotourodisha.com/stays-camps/bhitarkanika-destination/bhitarkanika-nature-camps-dangmal"
     ]
   },
-
   "rules": [
     "Park closed 1 May – 31 July for crocodile breeding",
     "Stay inside the boat; do not put hands in the water or get down on mudbanks",
     "Swimming and fishing are not allowed",
     "No plastic, no loud music; boats must return before dark"
   ],
-  "confidence_notes": "Research limits: page-reading tools could not open sites in this session, so volatile facts come from web-search extracts of the cited pages, not a full read. PRICES: only the ₹40 day-visitor entry fee comes from a government (Odisha Tourism) page; no official boat tariff, guide fee, camera fee or foreigner entry fee was found (sites quote ₹20–40 Indian, ₹100–1,000 foreigner). A 2020 news report gave ₹2,800 per hour for a boat at Dangmal — outdated. TIMINGS: 8–5 (Odisha Tourism) vs 7–5 (guides). CLOSURE: 1 May – 31 Jul is on the Odisha Tourism page; a short January closure for the crocodile/bird census is often mentioned but was not found in any source this session. BOOKING: no online day-visit/boat booking confirmed; the URL given is the forest department's nature camp portal. GATES: coordinates approximate (from general knowledge, not a read page). Distances conflict: nearest station Bhadrak ~77 km to the park (52–60 km to Chandbali); a Kendrapara district page instead names Cuttack (135 km); Bhubaneswar airport 160 km (to Khola/Gupti) or 190 km. Station codes BHC and CTC from memory. Highway numbers not found. The forest department's old rest-house booking number (DFO Rajnagar 06729-242460) comes from an older Outlook guide and is not listed as current. AREA/DATES: 145 sq km national park core (sanctuary 672 sq km), national park 1998, Ramsar 2002 — commonly cited, not re-read this session. BIRDS: no reliable species total found (figures of 215–320 circulate), so species_count is null; sources confirm eight kingfisher species, the Bagagahana heronry (about 30,000 birds; open-billed storks, cormorants, darters) and winter migrants in general; the named species, months and origins are otherwise from general knowledge of east-coast mangroves. MAMMALS: list and sighting chances from general knowledge. STAYS: phone numbers are from the properties' own pages except Estuarine Village Resort (older Outlook guide); ratings not verified; Sand Pebbles Jungle Resort and OTDC Aranya Nivas, Chandbali, could not be confirmed."
+  "confidence_notes": "PRICES: only the ₹40 day-visitor entry fee comes from a government (Odisha Tourism) page; no official boat tariff, guide fee, camera fee or foreigner entry fee was found (sites quote ₹20–40 Indian, ₹100–1,000 foreigner). A 2020 news report gave ₹2,800 per hour for a boat at Dangmal — outdated. TIMINGS: 8–5 (Odisha Tourism) vs 7–5 (guides). CLOSURE: 1 May – 31 Jul is on the Odisha Tourism page; a short January closure for the crocodile/bird census is often mentioned but we found no source for it. BOOKING: no online day-visit/boat booking confirmed; the URL given is the forest department's nature camp portal. GATES: coordinates approximate (not surveyed). Distances conflict: nearest station Bhadrak ~77 km to the park (52–60 km to Chandbali); a Kendrapara district page instead names Cuttack (135 km); Bhubaneswar airport 160 km (to Khola/Gupti) or 190 km. Station codes BHC and CTC from memory. Highway numbers not found. The forest department's old rest-house booking number (DFO Rajnagar 06729-242460) comes from an older Outlook guide and is not listed as current. AREA/DATES: 145 sq km national park core (sanctuary 672 sq km), national park 1998, Ramsar 2002 — commonly cited, not checked against an official page. BIRDS: no reliable species total found (figures of 215–320 circulate), so species_count is null; sources confirm eight kingfisher species, the Bagagahana heronry (about 30,000 birds; open-billed storks, cormorants, darters) and winter migrants in general; the named species, months and origins are otherwise from general knowledge of east-coast mangroves. MAMMALS: list and sighting chances from general knowledge. STAYS: phone numbers are from the properties' own pages except Estuarine Village Resort (older Outlook guide); ratings not verified; Sand Pebbles Jungle Resort and OTDC Aranya Nivas, Chandbali, could not be confirmed."
 }

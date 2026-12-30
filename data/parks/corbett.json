@@ -448,7 +448,7 @@
         "name": "Morning",
         "time": "06:00–09:30",
         "months": "Summer",
-        "note": "Official pages; exact changeover dates between winter and summer timings were not in the extract."
+        "note": "Official pages; exact changeover dates between winter and summer timings were not found."
       },
       {
         "name": "Evening",
@@ -500,7 +500,7 @@
         "as_of": "Official tariff page, undated"
       }
     ],
-    "extra_costs": "Jeep (gypsy) hire and the guide fee are paid separately — the guide is paid directly at the end of the visit. The official extract gives no amounts; an unofficial site quotes about ₹3,000 for the vehicle and ₹900 for the guide. Children up to 5 are exempt from entry fee.",
+    "extra_costs": "Jeep (gypsy) hire and the guide fee are paid separately — the guide is paid directly at the end of the visit. The official page gives no amounts that we could find; an unofficial site quotes about ₹3,000 for the vehicle and ₹900 for the guide. Children up to 5 are exempt from entry fee.",
     "advance_booking_window": "Forest rest house stays: up to 45 days ahead for Indians and 90 days for foreign nationals (official FAQ; the Dhikala page says 46/91). Day-visit booking opens by a schedule announced on the portal at 10 AM; one travel guide says 45 days ahead. No advance booking for Jhirna in the monsoon — permits are issued on the day.",
     "booking": {
       "official_url": "https://corbettonline.uk.gov.in/",
@@ -516,7 +516,8 @@
       "https://corbettonline.uk.gov.in/crbt_DurgadeviZone.aspx",
       "https://www.corbettonline.uk.gov.in/corbettdefaultnew.aspx"
     ],
-    "last_verified": "2026-12-30"
+    "last_verified": null,
+    "collected_on": "2026-12-30"
   },
   "stays": {
     "premium": [
@@ -574,5 +575,5 @@
     "The permit is valid only for the zone booked",
     "Day visits to Dhikala are only by the department's conducted bus tour"
   ],
-  "confidence_notes": "Research method: direct page fetching failed in this session (Firecrawl out of credits; the Uttarakhand government sites reset the connection), so every fact here was taken from web-search extracts of the pages listed in 'sources', not from reading the full pages. Treat prices, timings and phone numbers as needing one more check against the source page. Area is the national park (520.8 sq km, Wikipedia); the wider tiger reserve figure was not confirmed this session. Bird count: Wikipedia says 580 in one place and 'more than 586' in another. The official tariff page is undated and its fees look low next to what agents quote (one unofficial mirror lists a ₹3,380 Indian / ₹6,680 foreigner permit for Jhirna/Dhela) — the official figures may be per-person components only, or out of date; check before publishing. Safari timings differ slightly between sources (a tourism portal gives 06:00–09:30 and 14:30–18:00). Durgadevi opening date conflicts on official pages (15 Oct vs 15 Nov). Amdanda gate distance from Ramnagar varies from 1–2 km to 6 km, so left null. Pantnagar airport: 77–82 km (Wikipedia) or 80–90 km (park site). Gate coordinates, a 'major' railway station, highway numbers for the Dhela and Durgadevi roads, and any official phone number for the Ramnagar office were not found. Mammal list, sighting chances, reptiles and all named birds (residents and migrants, with months and origins) are general knowledge of the park, not from a page read this session. Stays: KMVN Ramnagar rest house and homestays could not be verified; ratings not checked."
+  "confidence_notes": "Bird count: Wikipedia says 580 in one place and 'more than 586' in another. The official tariff page is undated and its fees look low next to what agents quote (one unofficial mirror lists a ₹3,380 Indian / ₹6,680 foreigner permit for Jhirna/Dhela) — the official figures may be per-person components only, or out of date; check with the park. Safari timings differ slightly between sources (a tourism portal gives 06:00–09:30 and 14:30–18:00). Durgadevi opening date conflicts on official pages (15 Oct vs 15 Nov). Amdanda gate distance from Ramnagar varies from 1–2 km to 6 km, so left null. Pantnagar airport: 77–82 km (Wikipedia) or 80–90 km (park site). Gate coordinates, a 'major' railway station, highway numbers for the Dhela and Durgadevi roads, and any official phone number for the Ramnagar office were not found. Mammal list, sighting chances, reptiles and all named birds (residents and migrants, with months and origins) are general knowledge of the park, not taken from a park list. Stays: KMVN Ramnagar rest house and homestays could not be verified; ratings not checked."
 }

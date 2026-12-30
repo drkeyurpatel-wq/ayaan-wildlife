@@ -2,60 +2,328 @@
   "slug": "sundarbans",
   "name": "Sundarbans National Park & Tiger Reserve",
   "type": "national_park",
-  "designations": ["National Park", "Tiger Reserve", "UNESCO World Heritage Site", "Biosphere Reserve", "Ramsar Site", "Important Bird Area"],
+  "designations": [
+    "National Park",
+    "Tiger Reserve",
+    "UNESCO World Heritage Site",
+    "Biosphere Reserve",
+    "Ramsar Site",
+    "Important Bird Area"
+  ],
   "state": "West Bengal",
-  "districts": ["South 24 Parganas", "North 24 Parganas"],
-  "center": { "lat": 21.84, "lng": 88.89 },
+  "districts": [
+    "South 24 Parganas",
+    "North 24 Parganas"
+  ],
+  "center": {
+    "lat": 21.84,
+    "lng": 88.89
+  },
   "area_sq_km": 1330,
   "established": 1984,
   "summary": "The Indian part of the world's largest mangrove forest, in the Ganga–Brahmaputra delta, and the only mangrove habitat with tigers. There are no roads or jeeps: visitors travel by boat along tidal rivers and stop at fenced watchtowers such as Sajnekhali, Sudhanyakhali and Dobanki. Tigers are present but seldom seen; crocodiles, deer, dolphins and kingfishers are the usual sightings.",
-
-  "forest_types": ["mangrove", "coastal_marine", "wetland"],
-  "forest_notes": "Tidal mangrove forest (sundari, goran, garjan, hental palm) cut by estuaries, creeks and mudflats.",
-
-  "flagship_species": ["Bengal Tiger", "Saltwater Crocodile", "Ganges River Dolphin", "Irrawaddy Dolphin", "Northern River Terrapin"],
-  "mammals": [
-    { "name": "Bengal Tiger", "scientific": "Panthera tigris tigris", "iucn": "EN", "sighting_chance": "low" },
-    { "name": "Chital (Spotted Deer)", "scientific": "Axis axis", "iucn": "LC", "sighting_chance": "high" },
-    { "name": "Wild Boar", "scientific": "Sus scrofa", "iucn": "LC", "sighting_chance": "high" },
-    { "name": "Rhesus Macaque", "scientific": "Macaca mulatta", "iucn": "LC", "sighting_chance": "high" },
-    { "name": "Smooth-coated Otter", "scientific": "Lutrogale perspicillata", "iucn": "VU", "sighting_chance": "low" },
-    { "name": "Asian Small-clawed Otter", "scientific": "Aonyx cinereus", "iucn": "VU", "sighting_chance": "low" },
-    { "name": "Fishing Cat", "scientific": "Prionailurus viverrinus", "iucn": "VU", "sighting_chance": "low" },
-    { "name": "Jungle Cat", "scientific": "Felis chaus", "iucn": "LC", "sighting_chance": "low" },
-    { "name": "Leopard Cat", "scientific": "Prionailurus bengalensis", "iucn": "LC", "sighting_chance": "rare" },
-    { "name": "Ganges River Dolphin", "scientific": "Platanista gangetica", "iucn": "EN", "sighting_chance": "low" },
-    { "name": "Irrawaddy Dolphin", "scientific": "Orcaella brevirostris", "iucn": "EN", "sighting_chance": "low" }
+  "forest_types": [
+    "mangrove",
+    "coastal_marine",
+    "wetland"
   ],
-  "reptiles_and_others": ["Saltwater Crocodile", "Asian Water Monitor", "King Cobra", "Northern River Terrapin (Batagur baska; breeding centre at Sajnekhali)", "Olive Ridley Sea Turtle", "Mudskippers", "Fiddler Crabs"],
-
+  "forest_notes": "Tidal mangrove forest (sundari, goran, garjan, hental palm) cut by estuaries, creeks and mudflats.",
+  "flagship_species": [
+    "Bengal Tiger",
+    "Saltwater Crocodile",
+    "Ganges River Dolphin",
+    "Irrawaddy Dolphin",
+    "Northern River Terrapin"
+  ],
+  "mammals": [
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Small-clawed Otter",
+      "scientific": "Aonyx cinereus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Fishing Cat",
+      "scientific": "Prionailurus viverrinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Leopard Cat",
+      "scientific": "Prionailurus bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Ganges River Dolphin",
+      "scientific": "Platanista gangetica",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Irrawaddy Dolphin",
+      "scientific": "Orcaella brevirostris",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [
+    "Saltwater Crocodile",
+    "Asian Water Monitor",
+    "King Cobra",
+    "Northern River Terrapin (Batagur baska; breeding centre at Sajnekhali)",
+    "Olive Ridley Sea Turtle",
+    "Mudskippers",
+    "Fiddler Crabs"
+  ],
   "birds": {
     "species_count": 300,
     "resident": [
-      { "name": "Brown-winged Kingfisher", "scientific": "Pelargopsis amauroptera" },
-      { "name": "Collared Kingfisher", "scientific": "Todiramphus chloris" },
-      { "name": "Pied Kingfisher", "scientific": "Ceryle rudis" },
-      { "name": "Mangrove Pitta", "scientific": "Pitta megarhyncha" },
-      { "name": "Mangrove Whistler", "scientific": "Pachycephala cinerea" },
-      { "name": "Lesser Adjutant", "scientific": "Leptoptilos javanicus" },
-      { "name": "White-bellied Sea Eagle", "scientific": "Haliaeetus leucogaster" },
-      { "name": "Brahminy Kite", "scientific": "Haliastur indus" },
-      { "name": "Buffy Fish Owl", "scientific": "Ketupa ketupu" },
-      { "name": "Goliath Heron", "scientific": "Ardea goliath" }
+      {
+        "name": "Brown-winged Kingfisher",
+        "scientific": "Pelargopsis amauroptera"
+      },
+      {
+        "name": "Collared Kingfisher",
+        "scientific": "Todiramphus chloris"
+      },
+      {
+        "name": "Pied Kingfisher",
+        "scientific": "Ceryle rudis"
+      },
+      {
+        "name": "Mangrove Pitta",
+        "scientific": "Pitta megarhyncha"
+      },
+      {
+        "name": "Mangrove Whistler",
+        "scientific": "Pachycephala cinerea"
+      },
+      {
+        "name": "Lesser Adjutant",
+        "scientific": "Leptoptilos javanicus"
+      },
+      {
+        "name": "White-bellied Sea Eagle",
+        "scientific": "Haliaeetus leucogaster"
+      },
+      {
+        "name": "Brahminy Kite",
+        "scientific": "Haliastur indus"
+      },
+      {
+        "name": "Buffy Fish Owl",
+        "scientific": "Ketupa ketupu"
+      },
+      {
+        "name": "Goliath Heron",
+        "scientific": "Ardea goliath"
+      }
     ],
     "migratory": [
-      { "name": "Eurasian Curlew", "scientific": "Numenius arquata", "kind": "winter_visitor", "months_present": [9, 10, 11, 12, 1, 2, 3], "comes_from": "Siberia / Central Asia", "flyway": "Central Asian Flyway / East Asian–Australasian Flyway" },
-      { "name": "Whimbrel", "scientific": "Numenius phaeopus", "kind": "winter_visitor", "months_present": [9, 10, 11, 12, 1, 2, 3, 4], "comes_from": "Arctic Siberia", "flyway": "Central Asian Flyway / East Asian–Australasian Flyway" },
-      { "name": "Common Redshank", "scientific": "Tringa totanus", "kind": "winter_visitor", "months_present": [9, 10, 11, 12, 1, 2, 3, 4], "comes_from": "Central Asia / Tibetan Plateau", "flyway": "Central Asian Flyway" },
-      { "name": "Terek Sandpiper", "scientific": "Xenus cinereus", "kind": "winter_visitor", "months_present": [9, 10, 11, 12, 1, 2, 3, 4], "comes_from": "Siberia", "flyway": "East Asian–Australasian Flyway / Central Asian Flyway" },
-      { "name": "Lesser Sand Plover", "scientific": "Charadrius mongolus", "kind": "winter_visitor", "months_present": [9, 10, 11, 12, 1, 2, 3, 4], "comes_from": "Himalayas, Tibet and north-east Siberia", "flyway": "Central Asian Flyway / East Asian–Australasian Flyway" },
-      { "name": "Pacific Golden Plover", "scientific": "Pluvialis fulva", "kind": "winter_visitor", "months_present": [9, 10, 11, 12, 1, 2, 3, 4], "comes_from": "Arctic Siberia", "flyway": "East Asian–Australasian Flyway / Central Asian Flyway" },
-      { "name": "Black-capped Kingfisher", "scientific": "Halcyon pileata", "kind": "winter_visitor", "months_present": [10, 11, 12, 1, 2, 3], "comes_from": "China / Korea / East Asia", "flyway": "East Asian–Australasian Flyway" },
-      { "name": "Osprey", "scientific": "Pandion haliaetus", "kind": "winter_visitor", "months_present": [10, 11, 12, 1, 2, 3], "comes_from": "Northern Eurasia", "flyway": "Central Asian Flyway" },
-      { "name": "Eurasian Wigeon", "scientific": "Mareca penelope", "kind": "winter_visitor", "months_present": [11, 12, 1, 2, 3], "comes_from": "Northern Eurasia", "flyway": "Central Asian Flyway" },
-      { "name": "Brown-headed Gull", "scientific": "Chroicocephalus brunnicephalus", "kind": "winter_visitor", "months_present": [10, 11, 12, 1, 2, 3], "comes_from": "Tibetan Plateau / Central Asia", "flyway": "Central Asian Flyway" }
+      {
+        "name": "Eurasian Curlew",
+        "scientific": "Numenius arquata",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia / Central Asia",
+        "flyway": "Central Asian Flyway / East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Whimbrel",
+        "scientific": "Numenius phaeopus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Arctic Siberia",
+        "flyway": "Central Asian Flyway / East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Common Redshank",
+        "scientific": "Tringa totanus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia / Tibetan Plateau",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Terek Sandpiper",
+        "scientific": "Xenus cinereus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia",
+        "flyway": "East Asian–Australasian Flyway / Central Asian Flyway"
+      },
+      {
+        "name": "Lesser Sand Plover",
+        "scientific": "Charadrius mongolus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas, Tibet and north-east Siberia",
+        "flyway": "Central Asian Flyway / East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Pacific Golden Plover",
+        "scientific": "Pluvialis fulva",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Arctic Siberia",
+        "flyway": "East Asian–Australasian Flyway / Central Asian Flyway"
+      },
+      {
+        "name": "Black-capped Kingfisher",
+        "scientific": "Halcyon pileata",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "China / Korea / East Asia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Wigeon",
+        "scientific": "Mareca penelope",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Brown-headed Gull",
+        "scientific": "Chroicocephalus brunnicephalus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau / Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
     ],
-    "best_birding_months": [11, 12, 1, 2],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
     "sources": [
       "https://ebird.org/hotspot/L3915579",
       "https://datazone.birdlife.org/site/factsheet/sundarbans-biosphere-reserve-(national-park)-iba-india",
@@ -64,11 +332,28 @@
       "https://www.millenniumpost.in/bengal/over-30k-birds-recorded-at-4th-sundarban-bird-festival-645825"
     ]
   },
-
   "season": {
-    "open_months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
     "closed_period": "No fixed annual closure confirmed; the reserve occasionally shuts to all tourism for a few days for census work (a two-day closure was reported in December 2025)",
-    "best_months": [11, 12, 1, 2],
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
     "weekly_closure": "Watchtowers reported closed to tourists on Tuesdays since 2023 (boats still run river and creek routes)",
     "sources": [
       "https://www.sundarbantourpackage.com/en/news/sundarban-watchtowers-guide-2025-list-timings-fees-tiger-sighting-tips",
@@ -76,66 +361,155 @@
       "https://www.authenticjourneysindia.com/sundarbans-travel-guide/"
     ]
   },
-
   "gates": [
     {
       "name": "Godkhali (Gadkhali) jetty",
-      "lat": 22.17, "lng": 88.79,
-      "zones": ["Boat to Gosaba, Pakhiralaya, Dayapur, Sajnekhali"],
-      "nearest_railway": { "name": "Canning", "code": "CG", "distance_km": 30 },
-      "major_railway": { "name": "Sealdah (Kolkata)", "code": "SDAH", "distance_km": 100 },
-      "nearest_airport": { "name": "Netaji Subhas Chandra Bose International Airport, Kolkata", "iata": "CCU", "distance_km": 110 },
+      "lat": 22.17,
+      "lng": 88.79,
+      "zones": [
+        "Boat to Gosaba, Pakhiralaya, Dayapur, Sajnekhali"
+      ],
+      "nearest_railway": {
+        "name": "Canning",
+        "code": "CG",
+        "distance_km": 30
+      },
+      "major_railway": {
+        "name": "Sealdah (Kolkata)",
+        "code": "SDAH",
+        "distance_km": 100
+      },
+      "nearest_airport": {
+        "name": "Netaji Subhas Chandra Bose International Airport, Kolkata",
+        "iata": "CCU",
+        "distance_km": 110
+      },
       "highway": "Basanti Highway from Kolkata, then Basanti Road to Godkhali ferry ghat",
       "nearest_town": "Gosaba (across the river) / Basanti"
     },
     {
       "name": "Sajnekhali (permit office, watchtower and interpretation centre)",
-      "lat": 22.12, "lng": 88.83,
-      "zones": ["Sajnekhali", "Sudhanyakhali", "Pirkhali", "Dobanki", "Netidhopani (separate, higher fee)", "Burirdabri (by permit)"],
-      "nearest_railway": { "name": "Canning", "code": "CG", "distance_km": null },
-      "major_railway": { "name": "Sealdah (Kolkata)", "code": "SDAH", "distance_km": null },
-      "nearest_airport": { "name": "Netaji Subhas Chandra Bose International Airport, Kolkata", "iata": "CCU", "distance_km": null },
+      "lat": 22.12,
+      "lng": 88.83,
+      "zones": [
+        "Sajnekhali",
+        "Sudhanyakhali",
+        "Pirkhali",
+        "Dobanki",
+        "Netidhopani (separate, higher fee)",
+        "Burirdabri (by permit)"
+      ],
+      "nearest_railway": {
+        "name": "Canning",
+        "code": "CG",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Sealdah (Kolkata)",
+        "code": "SDAH",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Netaji Subhas Chandra Bose International Airport, Kolkata",
+        "iata": "CCU",
+        "distance_km": null
+      },
       "highway": "Reached only by boat: 1.5–2 hours (15–20 km) from Godkhali",
       "nearest_town": "Pakhiralaya / Dayapur (opposite bank)"
     },
     {
       "name": "Sonakhali jetty (range office, permits)",
-      "lat": 22.20, "lng": 88.71,
-      "zones": ["Boat to Sajnekhali side via Basanti"],
-      "nearest_railway": { "name": "Canning", "code": "CG", "distance_km": null },
-      "major_railway": { "name": "Sealdah (Kolkata)", "code": "SDAH", "distance_km": null },
-      "nearest_airport": { "name": "Netaji Subhas Chandra Bose International Airport, Kolkata", "iata": "CCU", "distance_km": null },
+      "lat": 22.2,
+      "lng": 88.71,
+      "zones": [
+        "Boat to Sajnekhali side via Basanti"
+      ],
+      "nearest_railway": {
+        "name": "Canning",
+        "code": "CG",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Sealdah (Kolkata)",
+        "code": "SDAH",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Netaji Subhas Chandra Bose International Airport, Kolkata",
+        "iata": "CCU",
+        "distance_km": null
+      },
       "highway": "Basanti Highway",
       "nearest_town": "Basanti"
     },
     {
       "name": "Jharkhali jetty",
-      "lat": 22.02, "lng": 88.68,
-      "zones": ["Western creeks; Jharkhali tiger rescue centre"],
-      "nearest_railway": { "name": "Canning", "code": "CG", "distance_km": null },
-      "major_railway": { "name": "Sealdah (Kolkata)", "code": "SDAH", "distance_km": null },
-      "nearest_airport": { "name": "Netaji Subhas Chandra Bose International Airport, Kolkata", "iata": "CCU", "distance_km": null },
+      "lat": 22.02,
+      "lng": 88.68,
+      "zones": [
+        "Western creeks; Jharkhali tiger rescue centre"
+      ],
+      "nearest_railway": {
+        "name": "Canning",
+        "code": "CG",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Sealdah (Kolkata)",
+        "code": "SDAH",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Netaji Subhas Chandra Bose International Airport, Kolkata",
+        "iata": "CCU",
+        "distance_km": null
+      },
       "highway": null,
       "nearest_town": "Basanti"
     }
   ],
-
   "safari": {
-    "types": ["boat"],
+    "types": [
+      "boat"
+    ],
     "slots": [
-      { "name": "Day boat safari and watchtower visits", "time": "about 07:00–16:00 (daylight only)", "months": "All year", "note": "Sources differ: Sajnekhali tower 08:00–16:00; other guides say 07:00–17:00; one says 06:00–16:00 Mon–Sat. Boats may not move inside the reserve after dark." }
+      {
+        "name": "Day boat safari and watchtower visits",
+        "time": "about 07:00–16:00 (daylight only)",
+        "months": "All year",
+        "note": "Sources differ: Sajnekhali tower 08:00–16:00; other guides say 07:00–17:00; one says 06:00–16:00 Mon–Sat. Boats may not move inside the reserve after dark."
+      }
     ],
     "prices": [
-      { "item": "Entry fee, per person per day (Sundarban Tiger Reserve)", "indian_inr": 180, "foreigner_inr": 1000, "note": "Netidhopani ₹300 for Indians. Sajnekhali / Jhingekhali camp visit ₹50 extra. Entry fee being (re)introduced by an office order of the Deputy Field Director. Foreigner figure is from one summary of the notice and from travel sites, not seen in the order itself.", "as_of": "Effective 1 January 2027 (news reports dated 20 Dec 2026)" },
-      { "item": "Boat entry fee, per vessel per day", "indian_inr": 1500, "foreigner_inr": 1500, "note": "Non-AC launch ₹1,500; AC boat or launch ₹3,000; non-AC boat reported as ₹1,000 in one summary only. This is the forest fee on the vessel, not the boat hire charge.", "as_of": "Effective 1 January 2027 (news reports dated 20 Dec 2026)" },
-      { "item": "Eco guide, per group/vessel per day", "indian_inr": 800, "foreigner_inr": 2000, "note": "Guide is compulsory on every boat. Older travel sites say ₹500 / ₹1,000. Not confirmed against the official order.", "as_of": "Reported alongside the January 2027 fee notice; unverified" }
+      {
+        "item": "Entry fee, per person per day (Sundarban Tiger Reserve)",
+        "indian_inr": 180,
+        "foreigner_inr": 1000,
+        "note": "Netidhopani ₹300 for Indians. Sajnekhali / Jhingekhali camp visit ₹50 extra. Entry fee being (re)introduced by an office order of the Deputy Field Director. Foreigner figure is from one summary of the notice and from travel sites, not seen in the order itself.",
+        "as_of": "Effective 1 January 2027 (news reports dated 20 Dec 2026)"
+      },
+      {
+        "item": "Boat entry fee, per vessel per day",
+        "indian_inr": 1500,
+        "foreigner_inr": 1500,
+        "note": "Non-AC launch ₹1,500; AC boat or launch ₹3,000; non-AC boat reported as ₹1,000 in one summary only. This is the forest fee on the vessel, not the boat hire charge.",
+        "as_of": "Effective 1 January 2027 (news reports dated 20 Dec 2026)"
+      },
+      {
+        "item": "Eco guide, per group/vessel per day",
+        "indian_inr": 800,
+        "foreigner_inr": 2000,
+        "note": "Guide is compulsory on every boat. Older travel sites say ₹500 / ₹1,000. Not confirmed against the official order.",
+        "as_of": "Reported alongside the January 2027 fee notice; unverified"
+      }
     ],
     "extra_costs": "Boat hire itself is arranged privately or through a tour operator and is not covered by the forest fees; camera fees are mentioned by guides but no amount was confirmed.",
     "advance_booking_window": null,
     "booking": {
       "official_url": "https://www.sundarbantigerreserve.org/",
       "authority": "Sundarban Tiger Reserve, Directorate of Forests, Government of West Bengal (Field Director's office, Canning)",
-      "note": "This is the reserve's own site as named by travel guides; it could not be opened in this session and its e-ticket page reportedly still showed an old 'temporarily closed' notice in Nov 2026. In practice permits are issued in person at the Field Director's office at Canning and the range offices at Sonakhali, Bagna, Sajnekhali and Jhingakhali, usually by your boat operator, against original photo ID. Foreign nationals may need a special permit (allow 24–48 hours; passport required). Sites such as sunderbannationalpark.com are private agents."
+      "note": "This is the reserve's own site as named by travel guides; we could not open it, and its e-ticket page reportedly still showed an old 'temporarily closed' notice in Nov 2026. In practice permits are issued in person at the Field Director's office at Canning and the range offices at Sonakhali, Bagna, Sajnekhali and Jhingakhali, usually by your boat operator, against original photo ID. Foreign nationals may need a special permit (allow 24–48 hours; passport required). Sites such as sunderbannationalpark.com are private agents.",
+      "confirmed_official": false
     },
     "sources": [
       "https://banglahunt.com/west-bengal-sundarban-tiger-reserve-entry-fee-to-start-from-january-spp/",
@@ -145,22 +519,64 @@
       "https://tourdesundarbans.com/sundarban-permit-process/",
       "https://www.sundarbantourpackage.com/en/news/sundarban-watchtowers-guide-2025-list-timings-fees-tiger-sighting-tips"
     ],
-    "last_verified": "2026-12-30"
+    "last_verified": null,
+    "collected_on": "2026-12-30"
   },
-
   "stays": {
     "premium": [
-      { "name": "Sunderban Tiger Camp", "address": "Dayapur island, opposite Sajnekhali, Gosaba, South 24 Parganas", "phone": null, "website": null, "note": "Long-established wildlife resort listed as 4-star at Dayapur; no phone or full address found." },
-      { "name": "Tora Eco Resort", "address": "Bali Island, Sundarban, Bally, West Bengal 743370", "phone": null, "website": null, "note": "Eco resort on Bali island; no phone found." },
-      { "name": "Sundarban Beckons", "address": "Village + P.O. Dulki, P.S. Gosaba, Block Gosaba, South 24 Parganas 743370", "phone": "+91 97356 44422", "website": "https://www.sundarbanbeckons.com/", "note": "Describes itself as a luxury resort; rating not verified." }
+      {
+        "name": "Sunderban Tiger Camp",
+        "address": "Dayapur island, opposite Sajnekhali, Gosaba, South 24 Parganas",
+        "phone": null,
+        "website": null,
+        "note": "Long-established wildlife resort listed as 4-star at Dayapur; no phone or full address found."
+      },
+      {
+        "name": "Tora Eco Resort",
+        "address": "Bali Island, Sundarban, Bally, West Bengal 743370",
+        "phone": null,
+        "website": null,
+        "note": "Eco resort on Bali island; no phone found."
+      },
+      {
+        "name": "Sundarban Beckons",
+        "address": "Village + P.O. Dulki, P.S. Gosaba, Block Gosaba, South 24 Parganas 743370",
+        "phone": "+91 97356 44422",
+        "website": "https://www.sundarbanbeckons.com/",
+        "note": "Describes itself as a luxury resort; rating not verified."
+      }
     ],
     "budget": [
-      { "name": "Royal Bengal Resort", "address": "Dayapur, opposite Sajnekhali Tourist Lodge, Gosaba, West Bengal 743370", "phone": null, "website": null, "note": "Listed phone number looked incomplete, so it is not given; rating not verified." },
-      { "name": "Royal Eco Resort", "address": "Balihatkhola, Bali 7, Gosaba, South 24 Parganas", "phone": "+91 70031 65029", "website": null, "note": "On Bali island; phone from a resort directory; rating not verified." }
+      {
+        "name": "Royal Bengal Resort",
+        "address": "Dayapur, opposite Sajnekhali Tourist Lodge, Gosaba, West Bengal 743370",
+        "phone": null,
+        "website": null,
+        "note": "Listed phone number looked incomplete, so it is not given; rating not verified."
+      },
+      {
+        "name": "Royal Eco Resort",
+        "address": "Balihatkhola, Bali 7, Gosaba, South 24 Parganas",
+        "phone": "+91 70031 65029",
+        "website": null,
+        "note": "On Bali island; phone from a resort directory; rating not verified."
+      }
     ],
     "homestay_or_government": [
-      { "name": "Matla Tourism Property (earlier Sajnekhali Tourist Lodge), WBTDCL", "address": "Sajnekhali, Sundarban Tiger Reserve, Gosaba, South 24 Parganas", "phone": null, "website": "https://wbtdcl.wb.gov.in/", "note": "West Bengal Tourism lodge inside the forest at Sajnekhali. WBTDCL boat pick-up from Godkhali 10:30–11:00, drop back 08:30–09:00. Only reseller phone numbers were found, so none is listed; book on the WBTDCL site." },
-      { "name": "Sundari Lodge", "address": "Pakhiralay, Gosaba, South 24 Parganas", "phone": null, "website": null, "note": "Small lodge in Pakhiralaya village opposite Sajnekhali; directory phone number not trusted." }
+      {
+        "name": "Matla Tourism Property (earlier Sajnekhali Tourist Lodge), WBTDCL",
+        "address": "Sajnekhali, Sundarban Tiger Reserve, Gosaba, South 24 Parganas",
+        "phone": null,
+        "website": "https://wbtdcl.wb.gov.in/",
+        "note": "West Bengal Tourism lodge inside the forest at Sajnekhali. WBTDCL boat pick-up from Godkhali 10:30–11:00, drop back 08:30–09:00. Only reseller phone numbers were found, so none is listed; book on the WBTDCL site."
+      },
+      {
+        "name": "Sundari Lodge",
+        "address": "Pakhiralay, Gosaba, South 24 Parganas",
+        "phone": null,
+        "website": null,
+        "note": "Small lodge in Pakhiralaya village opposite Sajnekhali; directory phone number not trusted."
+      }
     ],
     "sources": [
       "https://sundarbantourresort.in/top-resorts-hotels-in-sundarbans/",
@@ -170,7 +586,6 @@
       "https://www.justdial.com/South-24-Parganas/Hotels-in-Sundarban-National-Park/nct-10255012"
     ]
   },
-
   "rules": [
     "A forest permit and a licensed guide are compulsory on every boat; carry original photo ID (passport for foreigners)",
     "No landing anywhere except at designated watchtowers and camps",
@@ -178,5 +593,5 @@
     "No plastic, alcohol, loud music or feeding wildlife",
     "Watchtowers reported closed on Tuesdays"
   ],
-  "confidence_notes": "Research limits: page-reading tools could not open sites in this session, so volatile facts come from web-search extracts of the cited pages, not a full read. PRICES: the January 2027 entry-fee order is known only through Bengali news reports (Bangla Hunt, Sangbad Pratidin; translations are machine-level). Confirmed in two searches: Indian ₹180/day, non-AC launch ₹1,500, AC boat/launch ₹3,000. Reported in one summary only: Netidhopani ₹300, foreigner ₹1,000, camp ₹50, non-AC boat ₹1,000, guide ₹800/₹2,000. Older sites say guide ₹500/₹1,000 or that entry is free; the foreigner fee was reportedly raised from ₹300 to ₹1,000 in Sept 2024. The official order itself was not seen. BOOKING: sundarbantigerreserve.org is given as the official site on the strength of travel guides and general knowledge; it was not opened, and no working online permit system could be confirmed. No phone for the Field Director's office found. TIMINGS: conflicting (07:00–17:00, 08:00–16:00, 06:00–16:00). CLOSURES: no source confirms the reserve is open all year or closed in the monsoon; the Tuesday watchtower closure comes from two tour-operator sites. GATES: coordinates approximate (from general knowledge, not a read page). Canning–Godkhali is 29–30 km in most sources (one says 40); Kolkata–Godkhali 90–110 km; airport figure is one source's 110 km. Station codes CG and SDAH from memory. The state-highway number of the Basanti Highway (often given as SH 3) was not confirmed. No distances found for Sonakhali, Jharkhali, Bagna or Namkhana/Bony Camp (the western Bhagabatpur–Bony Camp sector is in the South 24 Parganas forest division, outside the tiger reserve, and is not listed). AREA/DATES: national park 1,330 sq km (tiger reserve about 2,585 sq km), national park 1984, tiger reserve 1973, World Heritage 1987 — commonly cited, not re-read this session. BIRDS: totals differ by scope — eBird hotspot 300, IUCN 260, BirdLife 219 (2003), ZSI 428 for the whole biosphere reserve; 300 used. Named species, months and origins are from general knowledge of Sundarbans birds, not a retrieved checklist; Masked Finfoot is omitted as it is now very rarely recorded. STAYS: few confirmed contacts; Sundarban Jungle Camp (Bali) and Solitary Nook could not be found; no homestay with a verified phone found; 'premium/budget' placement and ratings are not verified."
+  "confidence_notes": "PRICES: the January 2027 entry-fee order is known only through Bengali news reports (Bangla Hunt, Sangbad Pratidin; translations are machine-level). Confirmed in two searches: Indian ₹180/day, non-AC launch ₹1,500, AC boat/launch ₹3,000. Reported in one summary only: Netidhopani ₹300, foreigner ₹1,000, camp ₹50, non-AC boat ₹1,000, guide ₹800/₹2,000. Older sites say guide ₹500/₹1,000 or that entry is free; the foreigner fee was reportedly raised from ₹300 to ₹1,000 in Sept 2024. The official order itself was not seen. BOOKING: sundarbantigerreserve.org is given as the official site on the strength of travel guides and general knowledge; it was not opened, and no working online permit system could be confirmed. No phone for the Field Director's office found. TIMINGS: conflicting (07:00–17:00, 08:00–16:00, 06:00–16:00). CLOSURES: no source confirms the reserve is open all year or closed in the monsoon; the Tuesday watchtower closure comes from two tour-operator sites. GATES: coordinates approximate (not surveyed). Canning–Godkhali is 29–30 km in most sources (one says 40); Kolkata–Godkhali 90–110 km; airport figure is one source's 110 km. Station codes CG and SDAH from memory. The state-highway number of the Basanti Highway (often given as SH 3) was not confirmed. No distances found for Sonakhali, Jharkhali, Bagna or Namkhana/Bony Camp (the western Bhagabatpur–Bony Camp sector is in the South 24 Parganas forest division, outside the tiger reserve, and is not listed). AREA/DATES: national park 1,330 sq km (tiger reserve about 2,585 sq km), national park 1984, tiger reserve 1973, World Heritage 1987 — commonly cited, not checked against an official page. BIRDS: totals differ by scope — eBird hotspot 300, IUCN 260, BirdLife 219 (2003), ZSI 428 for the whole biosphere reserve; 300 used. Named species, months and origins are from general knowledge of Sundarbans birds, not a retrieved checklist; Masked Finfoot is omitted as it is now very rarely recorded. STAYS: few confirmed contacts; Sundarban Jungle Camp (Bali) and Solitary Nook could not be found; no homestay with a verified phone found; 'premium/budget' placement and ratings are not verified."
 }

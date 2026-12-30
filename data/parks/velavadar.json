@@ -2,55 +2,262 @@
   "slug": "velavadar",
   "name": "Blackbuck National Park, Velavadar",
   "type": "national_park",
-  "designations": ["Important Bird Area (BirdLife)"],
+  "designations": [
+    "Important Bird Area (BirdLife)"
+  ],
   "state": "Gujarat",
-  "districts": ["Bhavnagar"],
-  "center": { "lat": 22.04, "lng": 72.03 },
+  "districts": [
+    "Bhavnagar"
+  ],
+  "center": {
+    "lat": 22.04,
+    "lng": 72.03
+  },
   "area_sq_km": 34.08,
   "established": 1976,
   "summary": "A small, open grassland park in the Bhal region where large herds of blackbuck are almost guaranteed. It is one of the best places in India to look for Indian wolf and striped hyena in the open, and in winter it hosts what BirdLife calls the world's largest harrier roost. The lesser florican breeds here in the monsoon.",
-
-  "forest_types": ["grassland", "thorn_scrub", "salt_marsh"],
-  "forest_notes": "Flat savanna grassland with Prosopis scrub, saline flats and tidal mudflats towards the Gulf of Khambhat.",
-
-  "flagship_species": ["Blackbuck", "Indian Wolf", "Lesser Florican"],
-  "mammals": [
-    { "name": "Blackbuck", "scientific": "Antilope cervicapra", "iucn": "LC", "sighting_chance": "high" },
-    { "name": "Nilgai", "scientific": "Boselaphus tragocamelus", "iucn": "LC", "sighting_chance": "high" },
-    { "name": "Wild Boar", "scientific": "Sus scrofa", "iucn": "LC", "sighting_chance": "high" },
-    { "name": "Golden Jackal", "scientific": "Canis aureus", "iucn": "LC", "sighting_chance": "medium" },
-    { "name": "Jungle Cat", "scientific": "Felis chaus", "iucn": "LC", "sighting_chance": "medium" },
-    { "name": "Indian Fox", "scientific": "Vulpes bengalensis", "iucn": "LC", "sighting_chance": "medium" },
-    { "name": "Indian Wolf", "scientific": "Canis lupus pallipes", "iucn": "LC", "sighting_chance": "low" },
-    { "name": "Striped Hyena", "scientific": "Hyaena hyaena", "iucn": "NT", "sighting_chance": "low" },
-    { "name": "Indian Hare", "scientific": "Lepus nigricollis", "iucn": "LC", "sighting_chance": "medium" }
+  "forest_types": [
+    "grassland",
+    "thorn_scrub",
+    "salt_marsh"
   ],
-  "reptiles_and_others": ["Saw-scaled Viper", "Indian Cobra", "Bengal Monitor"],
-
+  "forest_notes": "Flat savanna grassland with Prosopis scrub, saline flats and tidal mudflats towards the Gulf of Khambhat.",
+  "flagship_species": [
+    "Blackbuck",
+    "Indian Wolf",
+    "Lesser Florican"
+  ],
+  "mammals": [
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    }
+  ],
+  "reptiles_and_others": [
+    "Saw-scaled Viper",
+    "Indian Cobra",
+    "Bengal Monitor"
+  ],
   "birds": {
     "species_count": 186,
     "resident": [
-      { "name": "Sarus Crane", "scientific": "Antigone antigone" },
-      { "name": "Stoliczka's (White-browed) Bushchat", "scientific": "Saxicola macrorhynchus" },
-      { "name": "Painted Francolin", "scientific": "Francolinus pictus" },
-      { "name": "Grey Francolin", "scientific": "Ortygornis pondicerianus" },
-      { "name": "Chestnut-bellied Sandgrouse", "scientific": "Pterocles exustus" },
-      { "name": "Short-toed Snake Eagle", "scientific": "Circaetus gallicus" },
-      { "name": "Rufous-tailed Lark", "scientific": "Ammomanes phoenicura" },
-      { "name": "Indian Bushlark", "scientific": "Mirafra erythroptera" }
+      {
+        "name": "Sarus Crane",
+        "scientific": "Antigone antigone"
+      },
+      {
+        "name": "Stoliczka's (White-browed) Bushchat",
+        "scientific": "Saxicola macrorhynchus"
+      },
+      {
+        "name": "Painted Francolin",
+        "scientific": "Francolinus pictus"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "Chestnut-bellied Sandgrouse",
+        "scientific": "Pterocles exustus"
+      },
+      {
+        "name": "Short-toed Snake Eagle",
+        "scientific": "Circaetus gallicus"
+      },
+      {
+        "name": "Rufous-tailed Lark",
+        "scientific": "Ammomanes phoenicura"
+      },
+      {
+        "name": "Indian Bushlark",
+        "scientific": "Mirafra erythroptera"
+      }
     ],
     "migratory": [
-      { "name": "Montagu's Harrier", "scientific": "Circus pygargus", "kind": "winter_visitor", "months_present": [9, 10, 11, 12, 1, 2, 3], "comes_from": "Eastern Europe and Central Asian steppes", "flyway": "Central Asian Flyway" },
-      { "name": "Pallid Harrier", "scientific": "Circus macrourus", "kind": "winter_visitor", "months_present": [10, 11, 12, 1, 2, 3], "comes_from": "Steppes of Kazakhstan and southern Russia", "flyway": "Central Asian Flyway" },
-      { "name": "Western Marsh Harrier", "scientific": "Circus aeruginosus", "kind": "winter_visitor", "months_present": [10, 11, 12, 1, 2, 3], "comes_from": "Central Asia and western Siberia", "flyway": "Central Asian Flyway" },
-      { "name": "Hen Harrier", "scientific": "Circus cyaneus", "kind": "winter_visitor", "months_present": [11, 12, 1, 2], "comes_from": "Northern Eurasia", "flyway": "Central Asian Flyway" },
-      { "name": "Lesser Florican", "scientific": "Sypheotides indicus", "kind": "summer_visitor", "months_present": [6, 7, 8, 9], "comes_from": "Elsewhere in peninsular India (arrives with the monsoon to breed)", "flyway": "Within the Indian subcontinent (Central Asian Flyway region)" },
-      { "name": "Common Crane", "scientific": "Grus grus", "kind": "winter_visitor", "months_present": [11, 12, 1, 2], "comes_from": "Northern Eurasia / Siberia", "flyway": "Central Asian Flyway" },
-      { "name": "Demoiselle Crane", "scientific": "Grus virgo", "kind": "winter_visitor", "months_present": [11, 12, 1, 2], "comes_from": "Central Asia / Mongolia", "flyway": "Central Asian Flyway" },
-      { "name": "Steppe Eagle", "scientific": "Aquila nipalensis", "kind": "winter_visitor", "months_present": [10, 11, 12, 1, 2, 3], "comes_from": "Steppes of Kazakhstan and Mongolia", "flyway": "Central Asian Flyway" },
-      { "name": "Eastern Imperial Eagle", "scientific": "Aquila heliaca", "kind": "winter_visitor", "months_present": [11, 12, 1, 2], "comes_from": "Central Asia and southern Siberia", "flyway": "Central Asian Flyway" }
+      {
+        "name": "Montagu's Harrier",
+        "scientific": "Circus pygargus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Eastern Europe and Central Asian steppes",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Pallid Harrier",
+        "scientific": "Circus macrourus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Steppes of Kazakhstan and southern Russia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Western Marsh Harrier",
+        "scientific": "Circus aeruginosus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and western Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Hen Harrier",
+        "scientific": "Circus cyaneus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Lesser Florican",
+        "scientific": "Sypheotides indicus",
+        "kind": "summer_visitor",
+        "months_present": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Elsewhere in peninsular India (arrives with the monsoon to breed)",
+        "flyway": "Within the Indian subcontinent (Central Asian Flyway region)"
+      },
+      {
+        "name": "Common Crane",
+        "scientific": "Grus grus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia / Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Demoiselle Crane",
+        "scientific": "Grus virgo",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia / Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Steppe Eagle",
+        "scientific": "Aquila nipalensis",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Steppes of Kazakhstan and Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eastern Imperial Eagle",
+        "scientific": "Aquila heliaca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and southern Siberia",
+        "flyway": "Central Asian Flyway"
+      }
     ],
-    "best_birding_months": [11, 12, 1, 2],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
     "sources": [
       "https://datazone.birdlife.org/site/factsheet/velavadar-national-park-iba-india",
       "https://www.keybiodiversityareas.org/site/factsheet/18142",
@@ -58,35 +265,83 @@
       "https://girlion.gujarat.gov.in/AboutVelavadarNationalPark.aspx"
     ]
   },
-
   "season": {
-    "open_months": [10, 11, 12, 1, 2, 3, 4, 5, 6],
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
     "closed_period": "16 June – 15 October every year (monsoon)",
-    "best_months": [11, 12, 1, 2, 3],
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
     "weekly_closure": null,
-    "sources": ["https://girlion.gujarat.gov.in/AboutVelavadarNationalPark.aspx"]
+    "sources": [
+      "https://girlion.gujarat.gov.in/AboutVelavadarNationalPark.aspx"
+    ]
   },
-
   "gates": [
     {
       "name": "Velavadar main gate (reception centre)",
-      "lat": 22.049, "lng": 72.023,
-      "zones": ["Grassland drive routes inside the park"],
-      "nearest_railway": { "name": "Bhavnagar Terminus", "code": "BVC", "distance_km": 65 },
+      "lat": 22.049,
+      "lng": 72.023,
+      "zones": [
+        "Grassland drive routes inside the park"
+      ],
+      "nearest_railway": {
+        "name": "Bhavnagar Terminus",
+        "code": "BVC",
+        "distance_km": 65
+      },
       "major_railway": null,
-      "nearest_airport": { "name": "Bhavnagar Airport", "iata": "BHU", "distance_km": 58 },
+      "nearest_airport": {
+        "name": "Bhavnagar Airport",
+        "iata": "BHU",
+        "distance_km": 58
+      },
       "highway": "Off the Bhavnagar–Ahmedabad road (highway number not confirmed)",
       "nearest_town": "Bhavnagar (64–72 km by different sources)"
     }
   ],
-
   "safari": {
-    "types": ["jeep"],
+    "types": [
+      "jeep"
+    ],
     "slots": [
-      { "name": "Morning (winter)", "time": "06:30–11:30", "months": "16 Oct – end Feb", "note": "Times as summarised from the official page; treat as approximate." },
-      { "name": "Afternoon (winter)", "time": "14:00–19:00", "months": "16 Oct – end Feb", "note": "As summarised from the official page; in practice entry ends at dusk." },
-      { "name": "Morning (summer)", "time": "06:00–11:00", "months": "1 Mar – 15 Jun", "note": null },
-      { "name": "Afternoon (summer)", "time": "14:30–19:30", "months": "1 Mar – 15 Jun", "note": null }
+      {
+        "name": "Morning (winter)",
+        "time": "06:30–11:30",
+        "months": "16 Oct – end Feb",
+        "note": "Times as summarised from the official page; treat as approximate."
+      },
+      {
+        "name": "Afternoon (winter)",
+        "time": "14:00–19:00",
+        "months": "16 Oct – end Feb",
+        "note": "As summarised from the official page; in practice entry ends at dusk."
+      },
+      {
+        "name": "Morning (summer)",
+        "time": "06:00–11:00",
+        "months": "1 Mar – 15 Jun",
+        "note": null
+      },
+      {
+        "name": "Afternoon (summer)",
+        "time": "14:30–19:30",
+        "months": "1 Mar – 15 Jun",
+        "note": null
+      }
     ],
     "prices": [
       {
@@ -125,18 +380,36 @@
       "https://www.tripoto.com/gujarat/places-to-visit/velavadar-blackbuck-national-park",
       "https://www.waytoindia.com/destinations/monuments/velavadar-black-buck-national-park"
     ],
-    "last_verified": "2026-12-30"
+    "last_verified": null,
+    "collected_on": "2026-12-30"
   },
-
   "stays": {
     "premium": [
-      { "name": "The Blackbuck Lodge", "address": "Opp. Velavadar National Park, Bhavnagar, Gujarat 364313", "phone": null, "website": null, "note": "Luxury cottages facing the park; from about ₹28,000 a night on one listing. Phone not found." }
+      {
+        "name": "The Blackbuck Lodge",
+        "address": "Opp. Velavadar National Park, Bhavnagar, Gujarat 364313",
+        "phone": null,
+        "website": null,
+        "note": "Luxury cottages facing the park; from about ₹28,000 a night on one listing. Phone not found."
+      }
     ],
     "budget": [
-      { "name": "Blackbuck Safari Lodge Velavadar", "address": "Velavadar, Ayodhyapuram Road, near Narmada Canal, Bhavnagar, Gujarat 364313", "phone": null, "website": null, "note": "Mid-range lodge; price band and rating not verified, and one guest review reports the property was hard to reach by phone." }
+      {
+        "name": "Blackbuck Safari Lodge Velavadar",
+        "address": "Velavadar, Ayodhyapuram Road, near Narmada Canal, Bhavnagar, Gujarat 364313",
+        "phone": null,
+        "website": null,
+        "note": "Mid-range lodge; price band and rating not verified, and one guest review reports the property was hard to reach by phone."
+      }
     ],
     "homestay_or_government": [
-      { "name": "Kaliyar Bhavan Forest Guest House (Forest Department, inside the park)", "address": "Blackbuck National Park, Velavadar. Booking office: Assistant Conservator of Forests, Blackbuck National Park, Bahumali Bhavan, Block S-10 Annexe, Bhavnagar 364001", "phone": "0278-2426425", "website": null, "note": "Official rates: room ₹3,000 a night for two (foreigners US$150); dormitory bed ₹500 A/C or ₹300 non-A/C. Only four rooms plus dormitories. Booking address and phone come from a traveller's account, which says booking was by demand draft; confirm the current procedure." }
+      {
+        "name": "Kaliyar Bhavan Forest Guest House (Forest Department, inside the park)",
+        "address": "Blackbuck National Park, Velavadar. Booking office: Assistant Conservator of Forests, Blackbuck National Park, Bahumali Bhavan, Block S-10 Annexe, Bhavnagar 364001",
+        "phone": "0278-2426425",
+        "website": null,
+        "note": "Official rates: room ₹3,000 a night for two (foreigners US$150); dormitory bed ₹500 A/C or ₹300 non-A/C. Only four rooms plus dormitories. Booking address and phone come from a traveller's account, which says booking was by demand draft; confirm the current procedure."
+      }
     ],
     "sources": [
       "https://girlion.gujarat.gov.in/AboutVelavadarNationalPark.aspx",
@@ -144,12 +417,11 @@
       "https://www.secret-retreats.com/hotels/india/gujarat/the-blackbuck-lodge"
     ]
   },
-
   "rules": [
     "A Forest Department guide must accompany every vehicle",
     "Stay on the marked tracks and do not get down from the vehicle",
     "Do not drive close to or chase blackbuck herds",
     "No littering"
   ],
-  "confidence_notes": "Web pages could not be opened directly in this session (network blocked), so facts come from search-engine extracts of the cited pages. PRICES: Indian and foreigner vehicle entry rates and guest house rates are from the official Velavadar page extract, which is undated; travel sites agree on ₹400 / US$40 per car, though one older listing says ₹200. Foreigner fees are in US dollars, so foreigner_inr is null. Guide and camera fees are not official. SLOT TIMES are from a summary of the official page that described them as 'roughly' these hours; the 19:00/19:30 end times look late and should be rechecked. HISTORY: Wikipedia says established 1976 with 18 sq km, expanded to 34 sq km in 1980; another site says 1972. Bird count: 186 (Forest Department) or 'over 185' (BirdLife). RAIL: no page gave the nearest station; Bhavnagar Terminus is entered at about 65 km because sources put Bhavnagar city 64–72 km away, but a smaller station (for example Dhola Junction) may be closer – not confirmed. Airport distance (57.8 km) is from a lodge listing measured from the lodge. Coordinates are approximate and not from a page. Station code BVC and IATA BHU are from general reference knowledge. STAYS: phone numbers for the private lodges were not found; no homestay and no verified well-rated budget stay were found. Lesser florican is present only in the monsoon, when the park is closed to visitors. Migrant months and origins are standard ornithological knowledge; the four harrier species, florican, sarus crane and bushchat are confirmed for the site by BirdLife/KBA extracts, while common and demoiselle cranes and the two eagles were not confirmed by a page."
+  "confidence_notes": "PRICES: Indian and foreigner vehicle entry rates and guest house rates are from the official Velavadar page, which is undated; travel sites agree on ₹400 / US$40 per car, though one older listing says ₹200. Foreigner fees are in US dollars, so foreigner_inr is null. Guide and camera fees are not official. SLOT TIMES are from a summary of the official page that described them as 'roughly' these hours; the 19:00/19:30 end times look late and should be rechecked. HISTORY: Wikipedia says established 1976 with 18 sq km, expanded to 34 sq km in 1980; another site says 1972. Bird count: 186 (Forest Department) or 'over 185' (BirdLife). RAIL: no page gave the nearest station; Bhavnagar Terminus is entered at about 65 km because sources put Bhavnagar city 64–72 km away, but a smaller station (for example Dhola Junction) may be closer – not confirmed. Airport distance (57.8 km) is from a lodge listing measured from the lodge. Coordinates are approximate and not from a page. Station code BVC and IATA BHU are from general reference knowledge. STAYS: phone numbers for the private lodges were not found; no homestay and no verified well-rated budget stay were found. Lesser florican is present only in the monsoon, when the park is closed to visitors. Migrant months and origins are standard ornithological knowledge; the four harrier species, florican, sarus crane and bushchat are confirmed for the site by BirdLife/KBA pages, while common and demoiselle cranes and the two eagles were not confirmed by a page."
 }

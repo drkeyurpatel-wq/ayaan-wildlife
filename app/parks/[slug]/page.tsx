@@ -120,8 +120,9 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
         <h2>Safari and booking</h2>
         <div className="book">
           {book.official_url ? (<>
-            <a className="btn" href={book.official_url} rel="noopener" target="_blank">Book on the official site</a>
+            <a className="btn" href={book.official_url} rel="noopener" target="_blank">{isGov(book.official_url) ? "Book on the government site" : "Open the booking site"}</a>
             <p>{book.authority ? `Run by ${book.authority}. ` : ""}<span className="url">{host(book.official_url)}</span></p>
+            {!isGov(book.official_url) && <p className="note">This is not a .gov.in address. We believe the park or forest department runs it, but call the park office before you pay.</p>}
           </>) : <p><strong>No official online booking found.</strong></p>}
           {book.note && <p>{book.note}</p>}
           {p.safari.advance_booking_window && <p><strong>How far ahead:</strong> {p.safari.advance_booking_window}</p>}
@@ -138,7 +139,7 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
             <tbody>{p.safari.prices.map((s, i) => <tr key={i}><td>{s.item || "—"}{s.note ? <small>{s.note}</small> : null}{s.as_of ? <small>As of {s.as_of}</small> : null}</td><td>{rupees(s.indian_inr)}</td><td>{rupees(s.foreigner_inr)}</td></tr>)}</tbody></table></div>
         </>)}
         {p.safari.extra_costs && <p><strong>Extra costs:</strong> {p.safari.extra_costs}</p>}
-        <p className="verified">Timings and prices change every season. {p.safari.last_verified ? `Last checked ${fmt(p.safari.last_verified)}. ` : ""}Confirm on the official site before you travel.</p>
+        <p className="verified">Timings and prices change every season. {p.safari.last_verified ? `Checked against the official page on ${fmt(p.safari.last_verified)}. ` : `Collected from web searches${p.safari.collected_on ? ` on ${fmt(p.safari.collected_on)}` : ""} and not yet checked against the official page. `}Confirm timings, prices and phone numbers before you travel or pay.</p>
         {p.rules.length > 0 && (<><h3>Park rules</h3><ul className="rules">{p.rules.map((r) => <li key={r}>{r}</li>)}</ul></>)}
       </section>
 
@@ -159,6 +160,8 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
     </main>
   );
 }
+
+const isGov = (u: string) => /\.(gov|nic)\.in$/.test(new URL(u).hostname);
 
 function StayGroup({ title, list }: { title: string; list: Stay[] }) {
   return (

@@ -66,7 +66,7 @@ export default function Planner({ parks }: { parks: P[] }) {
           <section>
             <h2>What to do, in order</h2>
             <ol className="steps">
-              <li><strong>Book the safari first.</strong> {park.window ? `${park.window}. ` : "Popular zones sell out weeks ahead. "}{park.booking_url ? <a href={park.booking_url} target="_blank" rel="noopener">Open the official booking site</a> : "This park has no official online booking; see the park guide for how to arrange entry."}{park.booking_note ? ` ${park.booking_note}` : ""}</li>
+              <li><strong>Book the safari first.</strong> {park.window ? `${park.window}. ` : "Popular zones sell out weeks ahead. "}{park.booking_url ? <a href={park.booking_url} target="_blank" rel="noopener">Open the booking site</a> : "This park has no online booking that we could find; see the park guide for how to arrange entry."}{park.booking_note ? ` ${park.booking_note}` : ""}</li>
               <li><strong>Then book travel.</strong> {park.gate ? <>For {park.gate.name}: {park.gate.nearest_railway?.name ? `train to ${park.gate.nearest_railway.name}${km(park.gate.nearest_railway.distance_km)}` : "no railway station found"}; {park.gate.nearest_airport?.name ? `fly to ${park.gate.nearest_airport.name}${km(park.gate.nearest_airport.distance_km)}` : "no airport found"}.</> : "See the park guide for stations and airports."}</li>
               <li><strong>Then a place to stay</strong> near the gate your safari leaves from. <Link href={`/parks/${park.slug}#stay`}>See places to stay</Link></li>
               <li><strong>Carry the same photo ID</strong> you used for the booking. It is checked at the gate.</li>

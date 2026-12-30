@@ -25,8 +25,8 @@ export interface Park {
   gates: Gate[];
   safari: {
     types: string[]; slots: Slot[]; prices: Price[]; extra_costs?: string | null; advance_booking_window?: string | null;
-    booking: { official_url?: string | null; authority?: string | null; note?: string | null };
-    sources: string[]; last_verified?: string | null;
+    booking: { official_url?: string | null; authority?: string | null; note?: string | null; confirmed_official?: boolean };
+    sources: string[]; last_verified?: string | null; collected_on?: string | null;
   };
   stays: { premium: Stay[]; budget: Stay[]; homestay_or_government: Stay[]; sources: string[] };
   rules: string[]; confidence_notes?: string | null;

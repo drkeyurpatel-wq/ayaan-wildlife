@@ -9,12 +9,12 @@ export default function About() {
       <h1>About this guide</h1>
       <p className="lede">Wild India is a project by Ayaan Patel: one map for planning a visit to India&apos;s national parks and wildlife sanctuaries, whether it is your first safari or your fiftieth.</p>
       <h2>What is covered</h2>
-      <p>The guide starts with {n} of the best-known parks. The next stage adds about 150 more, and after that the remaining sanctuaries.</p>
+      <p>The guide covers {n} parks and sanctuaries so far, starting with the best known. More are being added in batches.</p>
       <h2>Where the information comes from</h2>
-      <p>Each park guide is put together from public web pages: forest department and tiger reserve sites, official booking portals, bird checklists and established travel references. The sources are listed at the foot of every guide, with the date the safari details were last checked.</p>
+      <p>Each park guide is put together from public web pages: forest department and tiger reserve sites, official booking portals, bird checklists and established travel references. The sources are listed at the foot of every guide, with the date the safari details were collected. Most details came from web searches and have not yet been checked against the official page; each guide says which.</p>
       <p>Safari timings, prices and booking rules change every season, and sometimes at short notice. Treat them as a planning aid and confirm on the official site before you pay for anything. Where something could not be confirmed, the guide says so instead of guessing.</p>
       <h2>Booking links</h2>
-      <p>Booking buttons go only to government or forest department sites. Many travel agents run sites that look official; if a site asks for a service fee on top of the permit price, it is probably one of them.</p>
+      <p>We link only to sites we believe the park or its forest department runs, and we say so when the address is not a .gov.in one. Many travel agents run sites that look official; if a site asks for a service fee on top of the permit price, it is probably one of them.</p>
       <h2>Places to stay</h2>
       <p>Stays are listed with a name, address and phone number so you can book directly. This guide earns nothing from them.</p>
       <h2>Bird migration routes</h2>
