@@ -1,7 +1,13 @@
 import Link from "next/link";
 import { allParks, photoOf, shortOf } from "@/lib/parks";
 
-export const metadata = { title: "About the data", description: "Where the park details come from, how far to trust them, and how to use the guide without signal.", alternates: { canonical: "/about" } };
+export const metadata = { title: "About the guide and Ayaan Patel", description: "Who is behind Wild India, where the park details come from, how far to trust them, and how to use the guide without signal.", alternates: { canonical: "/about" } };
+
+/** The parks Ayaan has been to. Add one here after each trip. */
+const VISITED = [
+  { slug: "gir", name: "Gir" }, { slug: "tadoba", name: "Tadoba" }, { slug: "jawai", name: "Jawai" }, { slug: "corbett", name: "Corbett" },
+  { slug: "pench", name: "Pench" }, { slug: "nagarhole", name: "Nagarhole (Kabini)" }, { slug: "ranthambore", name: "Ranthambore" },
+];
 
 export default function About() {
   const n = allParks().length;
@@ -10,6 +16,10 @@ export default function About() {
     <main className="page prose">
       <h1>About this guide</h1>
       <p className="lede">Wild India is a project by Ayaan Patel: one map for planning a visit to India&apos;s national parks and wildlife sanctuaries, whether it is your first safari or your fiftieth.</p>
+      <h2 id="ayaan">About Ayaan</h2>
+      <p>Ayaan Patel is a teenager from Ahmedabad, Gujarat. He photographs wildlife, and he likes computer science and maths.</p>
+      <p>He has been taking pictures in India&apos;s parks for several years, and has visited seven of the places in this guide: {VISITED.map((v, i) => <span key={v.slug}>{i === 0 ? "" : i === VISITED.length - 1 ? " and " : ", "}<Link href={`/parks/${v.slug}`} prefetch={false}>{v.name}</Link></span>)}. The moment he remembers best is meeting a male Asiatic lion at a waterhole in Gir, close enough to hear it breathe.</p>
+      <p>The idea for Wild India is his. He decides what the guide should show and which parks come first, and he is checking the guides for the parks he knows. The code was written with Claude, an AI assistant, following his decisions.</p>
       <h2>What is covered</h2>
       <p>The guide covers {n} parks and sanctuaries so far, starting with the best known. More are being added in batches.</p>
       <h2>Where the information comes from</h2>
