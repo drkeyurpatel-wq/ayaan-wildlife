@@ -1,0 +1,411 @@
+{
+  "slug": "girnar",
+  "name": "Girnar Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Gujarat",
+  "districts": [
+    "Junagadh"
+  ],
+  "center": {
+    "lat": 21.5,
+    "lng": 70.53
+  },
+  "area_sq_km": 178.8,
+  "established": 2008,
+  "summary": "Forest around the sacred Girnar hill, right beside the city of Junagadh, with wild lions, leopards and sambar. Visitors take the Girnar Nature Safari, a guided open-jeep drive that is booked on the same official portal as Gir. Many people also climb the long stone steps to the temples or ride the ropeway. It is an easy add-on to a Gir trip.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Dry deciduous forest and thorn scrub on steep, rocky slopes around the highest hill in Gujarat.",
+  "flagship_species": [
+    "Asiatic Lion",
+    "Indian Leopard"
+  ],
+  "mammals": [
+    {
+      "name": "Asiatic Lion",
+      "scientific": "Panthera leo persica",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Rusty-spotted Cat",
+      "scientific": "Prionailurus rubiginosus",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile"
+  ],
+  "birds": {
+    "species_count": 276,
+    "resident": [
+      {
+        "name": "Indian Vulture",
+        "scientific": "Gyps indicus"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Bonelli's Eagle",
+        "scientific": "Aquila fasciata"
+      },
+      {
+        "name": "Indian Paradise Flycatcher",
+        "scientific": "Terpsiphone paradisi"
+      },
+      {
+        "name": "Black-hooded Oriole",
+        "scientific": "Oriolus xanthornus"
+      },
+      {
+        "name": "Yellow-footed Green Pigeon",
+        "scientific": "Treron phoenicopterus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Red-breasted Flycatcher",
+        "scientific": "Ficedula parva",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Eastern Europe and western Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Rosy Starling",
+        "scientific": "Pastor roseus",
+        "kind": "winter_visitor",
+        "months_present": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "South-eastern Europe and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black Redstart",
+        "scientific": "Phoenicurus ochruros",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and the Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Southern India and Sri Lanka",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://jad.lu.ac.ir/article_705772.html",
+      "https://jad.lu.ac.ir/article-1-285-en.pdf",
+      "https://girlion.gujarat.gov.in/AboutGirnarNatureSafari.aspx"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Safari usually closed 16 June – 15 October (monsoon). In 2026 it ran until 22 June, and Gujarat's sanctuaries reopened early, on 9 October. The safari also stops during the Girnar Parikrama (around November) and Mahashivratri (February or March).",
+    "best_months": [
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://deshgujarat.com/2026/10/07/all-wildlife-sanctuaries-and-national-parks-in-gujarat-to-reopen-for-tourists-on-october-9/",
+      "https://deshgujarat.com/2025/06/12/all-sanctuaries-national-parks-in-gujarat-to-remain-shut-for-tourists-during-monsoon/",
+      "https://girlion.gujarat.gov.in/AboutGirnarNatureSafari.aspx",
+      "https://english.gujaratsamachar.com/news/gujarat/gir-safari-closed-till-october-15-devaliya-ambardi-safari-parks-to-remain-open-75019380128.html",
+      "https://deshgujarat.com/2026/07/18/girnar-pilgrims-must-register-online-from-july-18-in-safety-initiative/"
+    ],
+    "partly_open": {
+      "months": [
+        7,
+        8,
+        9
+      ],
+      "what": "the Girnar temple steps and ropeway"
+    }
+  },
+  "gates": [
+    {
+      "name": "Girnar Nature Safari booking and reception centre, Indreshwar Thana, Junagadh",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Girnar Nature Safari route"
+      ],
+      "nearest_railway": {
+        "name": "Junagadh Junction",
+        "code": "JND",
+        "distance_km": null
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Keshod Airport",
+        "iata": "IXK",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Junagadh"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Morning",
+        "time": "06:45–09:45",
+        "months": "16 Oct – end Feb",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "note": null
+      },
+      {
+        "name": "Evening",
+        "time": "15:00–18:00",
+        "months": "16 Oct – end Feb",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "note": null
+      },
+      {
+        "name": "Morning",
+        "time": "06:00–09:00",
+        "months": "1 Mar – 15 Jun",
+        "in_months": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "note": null
+      },
+      {
+        "name": "Evening",
+        "time": "16:00–19:00",
+        "months": "1 Mar – 15 Jun",
+        "in_months": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "note": null
+      }
+    ],
+    "prices": [
+      {
+        "item": "Safari permit, weekday (up to 6 adults and 1 child aged 3 to 12)",
+        "indian_inr": 800,
+        "foreigner_inr": 7360,
+        "note": "An extra child costs ₹100 for Indians or ₹1,840 for foreigners.",
+        "as_of": "Official Girnar page on girlion.gujarat.gov.in, December 2026; page is undated"
+      },
+      {
+        "item": "Safari permit, weekend or festival (up to 6 adults and 1 child aged 3 to 12)",
+        "indian_inr": 1000,
+        "foreigner_inr": 9200,
+        "note": "An extra child costs ₹125 for Indians or ₹2,300 for foreigners.",
+        "as_of": "Official Girnar page on girlion.gujarat.gov.in, December 2026; page is undated"
+      },
+      {
+        "item": "Guide, per trip",
+        "indian_inr": 400,
+        "foreigner_inr": null,
+        "note": "Paid separately on the day.",
+        "as_of": "Official Girnar page on girlion.gujarat.gov.in, December 2026; page is undated"
+      },
+      {
+        "item": "Open jeep (gypsy) hire, per trip",
+        "indian_inr": 2000,
+        "foreigner_inr": null,
+        "note": "Paid separately on the day.",
+        "as_of": "Official Girnar page on girlion.gujarat.gov.in, December 2026; page is undated"
+      }
+    ],
+    "extra_costs": "An Indian family pays about ₹3,200 for a weekday jeep trip: permit, guide and vehicle. Ropeway tickets are separate.",
+    "advance_booking_window": "Opens three months ahead and closes two hours before the slot",
+    "booking": {
+      "official_url": "https://girlion.gujarat.gov.in/GirnarNatureSafariBooking.aspx",
+      "authority": "Gujarat Forest Department, Junagadh",
+      "note": "This is the only official booking site. One person can hold one e-permit per slot per day. Carry the original photo ID used for booking and report 30 minutes early at Indreshwar Thana. The permit does not include the guide or jeep.",
+      "confirmed_official": true,
+      "online": true
+    },
+    "sources": [
+      "https://girlion.gujarat.gov.in/AboutGirnarNatureSafari.aspx",
+      "https://girlion.gujarat.gov.in/GirnarNatureSafariBooking.aspx",
+      "https://girlion.gujarat.gov.in/TermsConditions.aspx",
+      "https://girlion.gujarat.gov.in/asset/gir-terms.pdf",
+      "https://newsonair.gov.in/gujarat-tightens-safety-measures-at-girnar-wildlife-sanctuary/",
+      "https://deshgujarat.com/2026/07/18/girnar-pilgrims-must-register-online-from-july-18-in-safety-initiative/",
+      "https://deshgujarat.com/2026/07/13/gujarat-govt-announces-new-safety-measures-for-girnar-pilgrims-after-lion-attack/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The Fern Leo Resort & Club, Junagadh",
+        "address": "Taleti Road, near Girnar Darwaja, Junagadh, Gujarat 362001",
+        "phone": "+91 63535 32085",
+        "website": "https://www.fernhotels.com/temple-towns/the-fern-leo-resort-club-junagadh",
+        "note": "On the road to the foot of Girnar."
+      },
+      {
+        "name": "Bellevue Sarovar Premiere",
+        "address": "Railway Station Road, Mullawada, Junagadh, Gujarat",
+        "phone": null,
+        "website": null,
+        "note": "City hotel near the railway station. No phone number is listed here."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Click Hotel Junagadh",
+        "address": "Junagadh, Gujarat",
+        "phone": "+91 285 2655077",
+        "website": null,
+        "note": "A 47-room city hotel. Ask for the full address when you call."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://www.fernhotels.com/temple-towns/the-fern-leo-resort-club-junagadh",
+      "https://in.trip.com/hotels/junagadh-hotels-list-61383/",
+      "https://ph.trip.com/hotels/junagadh-hotel-detail-10005096/click-hotel-junagadh"
+    ]
+  },
+  "rules": [
+    "Stay in the jeep during the safari",
+    "A guide must go with every jeep",
+    "Do not climb the Girnar steps late at night or before dawn",
+    "Keep children close on the steps",
+    "Keep noise down on the Girnar and Datar stairways, which are silence zones",
+    "No littering"
+  ],
+  "confidence_notes": "The official pages do not all show the same price for foreign visitors. The newer page says ₹7,360 on weekdays, and an older document says ₹6,400, so check the total before you pay. If you plan to climb the hill, ask about the current registration rule, because it began as a trial in July 2026. Check safari dates near Mahashivratri before booking. The ropeway often stops in strong wind.",
+  "research_notes": "AREA/YEAR: 178.8 sq km and 2008 come from several exam-prep pages and a study; one study says 182 sq km. Wikipedia redirects the sanctuary to Junagadh district. CENTRE: approximate, near Girnar hill (Wikipedia Girnar hill 21.49, 70.51). PRICES: from the official about page; the older terms PDF shows foreigner 6,400 / 8,000. LIONS: about 48 to 54 by different reports. BIRDS: 276 species from a 2020–22 survey (Journal of Animal Diversity); the official page says over 300. The individual bird names, except the vulture, are typical of the area and were not checked against the full checklist. MAMMALS: Forest Department list plus the official safari page (hyena, crocodile). ROUTE: an agent site says about 13 km in to the Patur an beat and back; not official, not shown. The girlion.in site is an agent. RAIL/AIR: distances not found; IATA IXK and code JND from general knowledge; Rajkot Hirasar (HSR) has more flights. PARIKRAMA: 2026 was 20–24 November; 2025 was cancelled after rain. HILL: registration by QR code from 18 July 2026 covered new stairs, old stairs and ropeway, with an offline desk; not known if still in force. The monsoon opening of the steps and ropeway is inferred from July 2026 reports. Ropeway hours 07:00–16:00 from a blog only, not shown. Migrant months and origins are standard ornithological knowledge, not from a page about this site. SECOND CHECK (31 Dec 2026): sambar lowered from high to medium, no source for daily sightings. Ropeway wind stops added (reports from 2024, 2025 and January 2026). Official terms confirm guide 400, jeep 2,000, three-month window. Foreigner permit 7,360/9,200 not seen again, warning kept. May 2025 count: 54 lions in Girnar and nearby areas. No late 2026 safari closure found.",
+  "alert": "A lion killed a child climbing the Girnar steps before dawn in July 2026. Climb only in daylight, keep children close, and check the registration rule for climbers before you go."
+}

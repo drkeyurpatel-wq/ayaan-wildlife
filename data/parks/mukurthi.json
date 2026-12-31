@@ -1,0 +1,425 @@
+{
+  "slug": "mukurthi",
+  "name": "Mukurthi National Park",
+  "type": "national_park",
+  "alert": "You cannot visit this park on your own. The public way in is a guided Forest Department trek, and these stop for about two months from 15 February.",
+  "designations": [
+    "UNESCO World Heritage Site (Western Ghats)",
+    "Nilgiri Biosphere Reserve"
+  ],
+  "state": "Tamil Nadu",
+  "districts": [
+    "The Nilgiris"
+  ],
+  "center": {
+    "lat": 11.27,
+    "lng": 76.48
+  },
+  "area_sq_km": 78.46,
+  "established": 1990,
+  "summary": "High, cold grassland and small shola forests west of Ooty, set aside to protect the Nilgiri tahr. There is no jeep safari and no walk-in gate. Visitors join a guided Forest Department trek from Parsons Valley or Avalanche. These are long mountain walks for fit adults and older children, not for little ones.",
+  "forest_types": [
+    "shola_grassland",
+    "montane_temperate"
+  ],
+  "forest_notes": "Rolling montane grassland with pockets of stunted evergreen shola in the damp valleys. Rhododendrons grow on the open slopes. It is wet, windy and can be near freezing on winter nights.",
+  "flagship_species": [
+    "Nilgiri Tahr",
+    "Nilgiri Langur",
+    "Nilgiri Marten"
+  ],
+  "mammals": [
+    {
+      "name": "Nilgiri Tahr",
+      "scientific": "Nilgiritragus hylocrius",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgiri Langur",
+      "scientific": "Semnopithecus johnii",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Black-naped Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Dhole",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Nilgiri Marten",
+      "scientific": "Martes gwatkinsii",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Horseshoe Pit Viper",
+    "Nilgiri Salea lizard",
+    "Perrotet's Shieldtail"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Nilgiri Laughingthrush",
+        "scientific": "Montecincla cachinnans"
+      },
+      {
+        "name": "Nilgiri Pipit",
+        "scientific": "Anthus nilghiriensis"
+      },
+      {
+        "name": "Nilgiri Wood Pigeon",
+        "scientific": "Columba elphinstonii"
+      },
+      {
+        "name": "Black-and-orange Flycatcher",
+        "scientific": "Ficedula nigrorufa"
+      },
+      {
+        "name": "Nilgiri Flycatcher",
+        "scientific": "Eumyias albicaudatus"
+      },
+      {
+        "name": "Malabar Whistling Thrush",
+        "scientific": "Myophonus horsfieldii"
+      },
+      {
+        "name": "Grey-headed Canary-flycatcher",
+        "scientific": "Culicicapa ceylonensis"
+      },
+      {
+        "name": "Black Eagle",
+        "scientific": "Ictinaetus malaiensis"
+      },
+      {
+        "name": "Black-winged Kite",
+        "scientific": "Elanus caeruleus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Eurasian Woodcock",
+        "scientific": "Scolopax rusticola",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Common Kestrel",
+        "scientific": "Falco tinnunculus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mukurthi_National_Park"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "Trek trails shut for two months from 15 February because of fire risk. Heavy rain from June to September and October to December can cancel treks.",
+    "best_months": [
+      1,
+      5,
+      9,
+      10,
+      11
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mukurthi_National_Park",
+      "https://www.tamilnadutourism.tn.gov.in/destinations/mukurthi-national-park",
+      "https://trektamilnadu.com/page/faq"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Parsons Valley trekking shed",
+      "lat": 11.39,
+      "lng": 76.6,
+      "zones": [
+        "Mukurthi Hut trek"
+      ],
+      "nearest_railway": {
+        "name": "Udhagamandalam (Ooty)",
+        "code": "UAM",
+        "distance_km": 20
+      },
+      "major_railway": {
+        "name": "Coimbatore Junction",
+        "code": "CBE",
+        "distance_km": 105
+      },
+      "nearest_airport": {
+        "name": "Coimbatore International",
+        "iata": "CJB",
+        "distance_km": 110
+      },
+      "highway": "Local forest road from Ooty (NH 181)",
+      "nearest_town": "Ooty"
+    },
+    {
+      "name": "Avalanche",
+      "lat": 11.3,
+      "lng": 76.58,
+      "zones": [
+        "Kolaribetta trek",
+        "Devarbetta trek"
+      ],
+      "nearest_railway": {
+        "name": "Udhagamandalam (Ooty)",
+        "code": "UAM",
+        "distance_km": 25
+      },
+      "major_railway": {
+        "name": "Coimbatore Junction",
+        "code": "CBE",
+        "distance_km": 110
+      },
+      "nearest_airport": {
+        "name": "Coimbatore International",
+        "iata": "CJB",
+        "distance_km": 115
+      },
+      "highway": "Ooty–Emerald–Avalanche road",
+      "nearest_town": "Emerald / Ooty"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Parsons Valley to Mukurthi Hut trek",
+        "time": "About 8 hours",
+        "months": "Mid-Apr to mid-Feb",
+        "note": "Tough. About 20 km there and back."
+      },
+      {
+        "name": "Avalanche to Kolaribetta trek",
+        "time": "About 6 hours",
+        "months": "Mid-Apr to mid-Feb",
+        "note": "Moderate. About 11 km there and back, after a local jeep ride."
+      },
+      {
+        "name": "Avalanche to Devarbetta trek",
+        "time": "About 6 to 8 hours",
+        "months": "Mid-Apr to mid-Feb",
+        "note": "Tough. About 13 to 15 km."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Parsons Valley to Mukurthi Hut trek, per person",
+        "indian_inr": 1599,
+        "foreigner_inr": null,
+        "note": "Plus 5% GST. Reduced from ₹2,199. Guide and insurance included.",
+        "as_of": "Trek Tamil Nadu site, December 2026 (page undated)"
+      },
+      {
+        "item": "Avalanche to Kolaribetta trek, per person",
+        "indian_inr": 1999,
+        "foreigner_inr": null,
+        "note": "Plus 5% GST. Reduced from ₹2,699. Guide and insurance included.",
+        "as_of": "Trek Tamil Nadu site, December 2026 (page undated)"
+      },
+      {
+        "item": "Avalanche to Devarbetta trek, per person",
+        "indian_inr": 2699,
+        "foreigner_inr": null,
+        "note": "Plus 5% GST. Reduced from ₹3,699. Guide and insurance included.",
+        "as_of": "Trek Tamil Nadu site, December 2026 (page undated)"
+      }
+    ],
+    "extra_costs": "Transport to the trailhead is extra. One trekker paid about ₹1,800 for the return trip to Parsons Valley.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://trektamilnadu.com/",
+      "authority": "Tamil Nadu Forest Department",
+      "note": "Trek Tamil Nadu is the Forest Department trek site. Phone 74189 94333 for questions. Children aged 9 and under may only join easy trails, so they cannot join these treks. Cancel more than 14 days ahead for a 90% refund. There is no refund in the last 72 hours.",
+      "confirmed_official": true,
+      "online": true
+    },
+    "first_step": "Book a guided Trek Tamil Nadu trek before you plan anything else.",
+    "sources": [
+      "https://www.forests.tn.gov.in/pages/view/online-services",
+      "https://trektamilnadu.com/trail/parsonvalley-trekking-shed-to-mukurthi-hut",
+      "https://trektamilnadu.com/trail/avalanche-cauliflower-shola-kolaribetta",
+      "https://trektamilnadu.com/trail/kolaribetta-junction-devarbetta",
+      "https://trektamilnadu.com/pdf/trail_jul_2026.pdf",
+      "https://tamilnadutourism.tn.gov.in/trekkingroute",
+      "https://trektamilnadu.com/page/faq",
+      "https://trektamilnadu.com/page/cancellation-policy"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Savoy, Ooty (IHCL SeleQtions)",
+        "address": "77 Sylks Road, Ooty, Tamil Nadu 643001",
+        "phone": "+91 423 222 5500",
+        "website": null,
+        "note": "Heritage hotel in Ooty town."
+      },
+      {
+        "name": "Sterling Ooty Fern Hill",
+        "address": "73 Kundah House Road, Fernhill Post, Ooty, Tamil Nadu 643004",
+        "phone": "0423-244 1073",
+        "website": null,
+        "note": "Hill resort on the edge of Ooty."
+      },
+      {
+        "name": "Fortune Hotel Sullivan Court",
+        "address": "123 Selbourne Road, opposite the Rose Garden, Ooty, Tamil Nadu 643001",
+        "phone": null,
+        "website": null,
+        "note": "Town hotel near the Rose Garden."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Golden City",
+        "address": "Showram Palace Road, behind S.M. Hospital, Coonoor Road, Ooty, Tamil Nadu 643001",
+        "phone": "0423-2440948",
+        "website": null,
+        "note": "Phone is from an older town directory."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Hotel Tamil Nadu, Ooty (state tourism hotel)",
+        "address": "Charring Cross, Wenlock Road, Ooty, Tamil Nadu 643001",
+        "phone": "0423-2444370",
+        "website": null,
+        "note": "Run by the state tourism corporation. Phone is from an older list."
+      },
+      {
+        "name": "Youth Hostel, Ooty (state tourism)",
+        "address": "171 Church Hill Road, Pudumund, Ooty, Tamil Nadu 643001",
+        "phone": "0423-2443665",
+        "website": null,
+        "note": "Simple rooms, beside Hotel Tamil Nadu Unit 2."
+      },
+      {
+        "name": "Red Hill Nature Resort",
+        "address": "Emerald, The Nilgiris, Tamil Nadu 643209",
+        "phone": "0423-2595755",
+        "website": null,
+        "note": "Old estate bungalow, handy for the Avalanche side."
+      }
+    ],
+    "sources": [
+      "https://g.co/kgs/h3uPjMC",
+      "https://www.successfulmeetings.com/Meeting-Event-Venues/Udhagamandalam-India/Convention-Hotel/Sterling-Ooty-Fernhill-p59462283",
+      "https://www.travelweekly.com/Hotels/Udhagamandalam-India/Fortune-Hotel-Sullivan-Court-Ooty-p4053296",
+      "https://www.tnurbantree.tn.gov.in/uthagamandalam/hotels/",
+      "https://lentlo.com/businesses/ttdc-hotel-tamilnadu-ooty",
+      "https://kochi2ladakh.com/ttdc-online-all-ttdc-hotels-tarif-contacts-tamil-nadu-tourism-hotels/",
+      "https://yatradham.org/ooty-2-hotel-tamil-nadu-unit-2.html",
+      "https://nilgiris.nic.in/?p=23033",
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/red-hills-painters-canvas/"
+    ]
+  },
+  "rules": [
+    "Go only with the Forest Department guide",
+    "Do not light fires",
+    "Take all plastic and rubbish back with you",
+    "Carry warm and waterproof clothes",
+    "Keep well back from tahr and elephants"
+  ],
+  "confidence_notes": "Trek prices may be old, so check the price and open dates when you book. The Forest Department can cancel a trek for bad weather. Some travel sites list a ₹15 entry ticket and opening hours, but do not turn up expecting a gate. Rain and landslides stopped the toy train from Mettupalayam in October 2026. Check trains and roads before you travel.",
+  "research_notes": "Read from summaries of pages; Trek Tamil Nadu pages could not be opened directly and are about two years old, but all three trails are on the July 2026 list. Not confirmed: that the Avalanche trails (Kolaribetta, Devarbetta) cross the legal park boundary; they run along its edge. Devarbetta is 13 km one way on its page and 15 km / 8 h on a list. Wikipedia says the department also holds occasional controlled visits and that the Bangitappal rest house is for staff and researchers. trawell and ootytourism give Rs 15 adult / Rs 10 child, 9:00-17:30, closed Tuesday and permits from the Nilgiris Forest Division, Ooty: unofficial, left out. Established: sanctuary 1982, national park 1990 (one infobox also gives 2001). Road: Ooty-Mettupalayam highway reopened after 40 days in early December 2026, light vehicles single lane (onmanorama, 4 Dec 2026). Wikipedia puts Ooty station 45 km and Coimbatore airport 140 km from the park; the gate distances here are shorter because they are to the trailheads. Trailhead coordinates, station codes, trailhead distances, IUCN categories, sighting chances and migrant months are general reference details, approximate. Hotel phones come from directories, some old. CHECKED 31 December 2026: booking.online set to true: treks are booked on the site, which government pages name. Prices for Parsons Valley and Devarbetta agree with the trek site; Kolaribetta was not seen again. Landslide wording limited to the train stoppage of October 2026; nothing found on the line for December. The g.co short link in the stay sources could not be read; replace it with a proper page for the Savoy."
+}

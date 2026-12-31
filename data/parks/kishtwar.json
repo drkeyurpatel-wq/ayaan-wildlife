@@ -1,0 +1,313 @@
+{
+  "slug": "kishtwar",
+  "name": "Kishtwar High Altitude National Park",
+  "type": "national_park",
+  "designations": [
+    "High-altitude national park",
+    "Important Bird Area"
+  ],
+  "state": "Jammu & Kashmir",
+  "districts": [
+    "Kishtwar"
+  ],
+  "center": {
+    "lat": 33.61,
+    "lng": 75.99
+  },
+  "area_sq_km": 2190.5,
+  "established": 1981,
+  "summary": "A huge, roadless mountain park of cedar forest, birch, high meadows and glaciers, between about 1,700 and 4,800 metres. Snow leopards, brown bears, ibex and Kashmir musk deer live here. There is no jeep safari and no tourist gate. In normal times visitors come on multi-day guided treks from the Dachhan side in summer. It is not a sensible family trip while security operations continue in the valleys around it.",
+  "alert": "Do not plan a trek here for now. Security forces were searching the Dachhan and Marwah forests after two police officers were killed in November 2026, so go only with written clearance from the district administration, the police and the Wildlife Department.",
+  "forest_types": [
+    "montane_temperate",
+    "alpine"
+  ],
+  "forest_notes": "Himalayan cedar (deodar), blue pine, silver fir, spruce and chilgoza pine cover the lower slopes. Birch takes over near the tree line, with alpine meadows, bare rock and permanent snow above. The Kiber, Nanth and Kiyar streams drain the park towards the Marwah (Marusudar) river.",
+  "flagship_species": [
+    "Snow Leopard",
+    "Himalayan Brown Bear",
+    "Asiatic (Siberian) Ibex",
+    "Kashmir Musk Deer"
+  ],
+  "mammals": [
+    {
+      "name": "Snow Leopard",
+      "scientific": "Panthera uncia",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Brown Bear",
+      "scientific": "Ursus arctos isabellinus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asiatic (Siberian) Ibex",
+      "scientific": "Capra sibirica",
+      "iucn": "NT",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Kashmir Musk Deer",
+      "scientific": "Moschus cupreus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Long-tailed Marmot",
+      "scientific": "Marmota caudata",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Red Fox",
+      "scientific": "Vulpes vulpes",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Leopard Cat",
+      "scientific": "Prionailurus bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Yellow-throated Marten",
+      "scientific": "Martes flavigula",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Leopard",
+      "scientific": "Panthera pardus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Woolly Flying Squirrel",
+      "scientific": "Eupetaurus cinereus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Kashmir Gray Langur",
+      "scientific": "Semnopithecus ajax",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 115,
+    "resident": [
+      {
+        "name": "Western Tragopan",
+        "scientific": "Tragopan melanocephalus"
+      },
+      {
+        "name": "Himalayan Monal",
+        "scientific": "Lophophorus impejanus"
+      },
+      {
+        "name": "Koklass Pheasant",
+        "scientific": "Pucrasia macrolopha"
+      },
+      {
+        "name": "Himalayan Snowcock",
+        "scientific": "Tetraogallus himalayensis"
+      },
+      {
+        "name": "Lammergeier (Bearded Vulture)",
+        "scientific": "Gypaetus barbatus"
+      },
+      {
+        "name": "Himalayan Griffon",
+        "scientific": "Gyps himalayensis"
+      },
+      {
+        "name": "Golden Eagle",
+        "scientific": "Aquila chrysaetos"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Western Crowned Warbler",
+        "scientific": "Phylloscopus occipitalis",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in peninsular India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Rusty-tailed Flycatcher",
+        "scientific": "Ficedula ruficauda",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in southern India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Tytler's Leaf Warbler",
+        "scientific": "Phylloscopus tytleri",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in the Western Ghats",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      5,
+      6,
+      9,
+      10
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/kistwar-national-park-iba-india/text",
+      "https://en.wikipedia.org/wiki/Kishtwar_National_Park"
+    ]
+  },
+  "season": {
+    "open_months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "closed_period": "No closed season has been announced. Snow cuts off the high valleys from about December to April.",
+    "best_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/jammu-and-kashmir/jammu/kishtwar-national-park",
+      "https://kishtwar.nic.in/tourist-place/kishtwar-national-park/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Kishtwar town (starting point, no park gate here)",
+      "lat": 33.32,
+      "lng": 75.77,
+      "zones": [
+        "Dachhan side of the park, reached by road to Ikhala and then on foot"
+      ],
+      "nearest_railway": {
+        "name": "Udhampur (Martyr Captain Tushar Mahajan)",
+        "code": null,
+        "distance_km": 150
+      },
+      "major_railway": {
+        "name": "Jammu Tawi",
+        "code": "JAT",
+        "distance_km": 248
+      },
+      "nearest_airport": {
+        "name": "Jammu Airport",
+        "iata": "IXJ",
+        "distance_km": 245
+      },
+      "highway": "NH 244 to Kishtwar, then hill roads north towards Palmar and Ikhala",
+      "nearest_town": "Kishtwar (the park is about 40 km away)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Ask the Kishtwar district administration and Wildlife Department if visitors are allowed.",
+    "slots": [
+      {
+        "name": "Guided multi-day trek",
+        "time": null,
+        "months": "May to October, only when the authorities allow it",
+        "note": "There are no fixed visiting hours. Dachhan had no through road when the district last described the route, so expect to walk in."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "The 2024 state wildlife rules say visitors pay a fee, but no rate has been published for this park. Guides, porters and ponies are arranged locally, so agree the price before you start.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Department of Wildlife Protection, UT of Jammu & Kashmir (Kishtwar)",
+      "note": "There is no jeep safari and no online booking. Ask the Wildlife Department in Kishtwar for permission in writing, and get clearance from the district administration and police too. Take a local guide.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://kishtwar.nic.in/tourist-place/kishtwar-national-park/",
+      "https://kishtwar.nic.in/?p=3331",
+      "https://wanderon.in/blogs/kishtwar-national-park-in-kashmir",
+      "https://newsonair.gov.in/jammu-and-kashmir-two-spos-found-dead-after-going-missing-in-kishtwar/",
+      "https://newsonair.gov.in/j-dgp-holds-high-level-meeting/",
+      "https://thewire.in/security/two-missing-police-officers-found-dead-in-kishtwar",
+      "https://rgp.jk.gov.in/pdf/SRO/SO-2024/S.%20O.%20%20320%20%20%20%202024%20%20%20%20PDF.pdf",
+      "https://www.dailyexcelsior.com/jk-govt-makes-wildlife-protection-rules-2024/"
+    ],
+    "last_verified": null,
+    "collected_on": "2026-12-31"
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Phoenix International",
+        "address": "Sarkoot Road, near the Forest Department and Chowgan Ground, Kishtwar",
+        "phone": null,
+        "website": null,
+        "note": "Town hotel, about 40 km from the park. No phone number is confirmed."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://www.expedia.co.in/Kishtwar-Hotels.d553248635939576438.Travel-Guide-Hotels"
+    ]
+  },
+  "rules": [
+    "Go in only with permission from the Wildlife Department",
+    "Get clearance from the district administration and police first",
+    "Walk with a local guide, never alone",
+    "Turn back if security forces ask you to",
+    "Carry all litter out",
+    "Keep well away from bears and never leave food outside your tent"
+  ],
+  "confidence_notes": "You need a permit and must pay a fee, but no rate or visiting hours have been published for this park. Security can change from week to week, so ring the Kishtwar district administration before you spend any money. Ask too how far vehicles can go now on the Dachhan side. Dachigam near Srinagar is easier with children, but ask first if it is open, as closures there have changed.",
+  "research_notes": "SECURITY: two SPOs found shot dead 12 Nov 2026 in Dachhan, with a cordon and search in the Dachhan-Marwah forests (newsonair, The Wire); encounters Jan-Feb 2026 in Chhatru and Dachhan (https://www.deccanherald.com/india/jammu-and-kashmir/7-soldiers-injured-in-jks-kishtwar-encounter-jaish-terrorist-holed-up-3866617). No formal closure order for the park was found. AREA: district site 2,190.5 sq km; SRO 212 of 2015 gives 2,191.50; Incredible India says over 400. Older sources use about 425 sq km. MAMMALS: camera-trap study recorded 16 species including 4 individual snow leopards (https://www.ncf-india.org/high-altitudes/a-new-dawn-population-baselines-of-snow-leopards-and-other-mammals-of-the-kishtwar-high-altitude-nationalpark-india and https://snowleopard.org/counting-ghosts-of-the-greater-himalayas-pioneering-snow-leopard-survey-released/). Markhor is only reported, so left out. Langur in this park is given as Himalayan grey langur by BirdLife; S. ajax assumed because of range. BIRDS: 115 species is a 2003 checklist. The three warblers and flycatchers are regional summer visitors, not confirmed from a park checklist; lammergeier, griffon and golden eagle likewise regional. STATION: Udhampur code not seen in a source, left null. Foreigners: Kishtwar district is not among the 13 J&K districts named in the 21 Dec 2026 protected-area list. STAY: Expedia page gives an address only. CHECK 31 Dec 2026: Type value corrected to national_park. 2024 J&K rules (S.O. 320) require a permit and a fee; rate not found. Dachigam advice softened: The Wire says the July 2026 Srinagar order lists it as restricted to 31 December 2026. November 2026 killings and search confirmed; no later change found."
+}

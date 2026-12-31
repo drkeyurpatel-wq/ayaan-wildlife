@@ -1,0 +1,510 @@
+{
+  "slug": "kudremukh",
+  "name": "Kudremukh National Park",
+  "type": "national_park",
+  "designations": [
+    "National Park",
+    "UNESCO World Heritage Site (Western Ghats)",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Karnataka",
+  "districts": [
+    "Chikkamagaluru",
+    "Udupi",
+    "Dakshina Kannada"
+  ],
+  "center": {
+    "lat": 13.25,
+    "lng": 75.2
+  },
+  "area_sq_km": 600.57,
+  "established": 1987,
+  "summary": "Rolling green hills, grassland and rainforest in the Western Ghats, topped by the 1,894-metre Kudremukh peak. There is no jeep safari. Visitors come to trek on a few permitted trails, or simply drive the forest road and stop at Hanuman Gundi Falls. The peak trek is about 20 km and takes a full day, so it suits fit older children and adults.",
+  "alert": "Treks here were stopped from 14 January to 31 May in 2026 because of forest fire risk, and the same could happen in early 2027. Check the forest department's booking site before you make plans.",
+  "forest_types": [
+    "shola_grassland",
+    "tropical_wet_evergreen",
+    "semi_evergreen"
+  ],
+  "forest_notes": "Open grassland covers the hilltops, with small shola forests in the folds and evergreen rainforest lower down. The park gets about 7,000 mm of rain a year. The Tunga, Bhadra and Netravati rivers begin here.",
+  "flagship_species": [
+    "Lion-tailed Macaque",
+    "Gaur",
+    "Nilgiri Sholakili"
+  ],
+  "mammals": [
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Black-footed Gray Langur",
+      "scientific": "Semnopithecus hypoleucos",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Lion-tailed Macaque",
+      "scientific": "Macaca silenus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur (Indian Bison)",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Dhole (Indian Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "King Cobra",
+    "Malabar Pit Viper",
+    "Many frogs in the monsoon",
+    "Leeches on wet trails"
+  ],
+  "birds": {
+    "species_count": 170,
+    "resident": [
+      {
+        "name": "Nilgiri Wood Pigeon",
+        "scientific": "Columba elphinstonii"
+      },
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Malabar Parakeet",
+        "scientific": "Psittacula columboides"
+      },
+      {
+        "name": "Nilgiri Sholakili",
+        "scientific": "Sholicola major"
+      },
+      {
+        "name": "Nilgiri Flycatcher",
+        "scientific": "Eumyias albicaudatus"
+      },
+      {
+        "name": "Crimson-backed Sunbird",
+        "scientific": "Leptocoma minima"
+      },
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "Malabar Whistling Thrush",
+        "scientific": "Myophonus horsfieldii"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Wood Snipe",
+        "scientific": "Gallinago nemoricola",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Indian Blue Robin",
+        "scientific": "Larvivora brunnea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia, Siberia and the Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://www.keybiodiversityareas.org/site/factsheet/18219",
+      "https://datazone.birdlife.org/site/factsheet/kudremukh-national-park-iba-india/details",
+      "https://en.wikipedia.org/wiki/Kudremukh_National_Park"
+    ]
+  },
+  "season": {
+    "open_months": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "Treks were shut from 14 January to 31 May in 2026 because of fire risk. The dates change each year, and treks may still run in early January. Heavy rain also stops treks for a few days at a time from June to September.",
+    "best_months": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "weekly_closure": null,
+    "partly_open": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "what": "the forest road and Hanuman Gundi Falls"
+    },
+    "sources": [
+      "https://www.deccanherald.com/india/karnataka/trekking-temporarily-banned-in-kudremukh-wildlife-division-to-prevent-forest-fires-3862929",
+      "https://daijiworld.com/news/newsDisplay?newsID=1303584",
+      "https://daijiworld.com/news/newsDisplay?newsID=1315970",
+      "https://newsable.asianetnews.com/karnataka-news/kudremukh-trekking-temporarily-suspended-due-to-heavy-rain-advance-booking-refunds-announced-articleshow-66iqkd1",
+      "https://trawell.in/karnataka/sringeri/hanuman-gundi-falls-kudremukh"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Balagal and Mullodi (Kudremukh peak trek)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Kudremukh peak trek"
+      ],
+      "nearest_railway": {
+        "name": "Udupi",
+        "code": "UD",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Mangaluru",
+        "code": null,
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Mangaluru International Airport",
+        "iata": "IXE",
+        "distance_km": 99
+      },
+      "highway": "SH 66 to Samse and Balagal, then about 6 km of rough jeep track",
+      "nearest_town": "Kalasa"
+    },
+    {
+      "name": "Hanuman Gundi Falls (Soothanabbi Falls)",
+      "lat": 13.27,
+      "lng": 75.16,
+      "zones": [
+        "Hanuman Gundi Falls",
+        "Forest road"
+      ],
+      "nearest_railway": {
+        "name": "Udupi",
+        "code": "UD",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Mangaluru",
+        "code": null,
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Mangaluru International Airport",
+        "iata": "IXE",
+        "distance_km": null
+      },
+      "highway": "Karkala–Kudremukh–Kalasa road",
+      "nearest_town": "Karkala"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Trek check-in",
+        "time": "06:00–09:00",
+        "months": "Jun to mid-Jan",
+        "note": "Permits and ID are checked before you start. Follow the time printed on your ticket."
+      },
+      {
+        "name": "Hanuman Gundi Falls",
+        "time": "09:00–17:00",
+        "months": "All year",
+        "note": "A long flight of steps leads down to the falls. Bathing depends on the water level."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Kudremukh peak trek permit, per person",
+        "indian_inr": 575,
+        "foreigner_inr": null,
+        "note": "No separate rate for foreign visitors is published.",
+        "as_of": "Trek guide quoting a forest department brochure, December 2026; check the booking site"
+      },
+      {
+        "item": "Netravati peak trek permit, per person",
+        "indian_inr": 500,
+        "foreigner_inr": null,
+        "note": null,
+        "as_of": "Trek guide quoting a forest department brochure, December 2026; check the booking site"
+      },
+      {
+        "item": "Kurinjal peak trek permit, per person",
+        "indian_inr": 475,
+        "foreigner_inr": null,
+        "note": null,
+        "as_of": "Trek guide quoting a forest department brochure, December 2026; check the booking site"
+      },
+      {
+        "item": "Local guide, per group of up to 10",
+        "indian_inr": 1000,
+        "foreigner_inr": null,
+        "note": "A guide is compulsory. Pay this on top of the permit.",
+        "as_of": "Trek guides, 2026"
+      },
+      {
+        "item": "Hanuman Gundi Falls entry",
+        "indian_inr": 50,
+        "foreigner_inr": null,
+        "note": "Other guides say ₹30–40. Parking is extra.",
+        "as_of": "Travel guide, 2021; may have changed"
+      }
+    ],
+    "extra_costs": "A shared or hired jeep from Balagal to Mullodi is extra. Agree the fare before you get in.",
+    "advance_booking_window": "1 to 30 days ahead",
+    "booking": {
+      "official_url": "https://aranyavihaara.karnataka.gov.in/login",
+      "authority": "Karnataka Forest Department (Kudremukh Wildlife Division, Karkala)",
+      "note": "This is the forest department's own site and the only place to get a trek permit. Everyone needs government ID. Reports differ on whether one booking covers three or five people, and on refunds, so read the rules on the site before you pay. No permit is needed for the road or the falls.",
+      "confirmed_official": true,
+      "online": true
+    },
+    "sources": [
+      "https://aranyavihaara.karnataka.gov.in/login",
+      "https://daijiworld.com/news/newsDisplay?newsID=1315970",
+      "https://www.goweekender.in/blogs/kudremukh-trek",
+      "https://www.goweekender.in/blogs/karnataka-trek-online-booking",
+      "https://www.goweekender.in/blogs/netravati-vs-kudremukh",
+      "https://www.thenewsminute.com/karnataka/karnataka-introduces-trekking-sop-in-kudremukh-enforces-new-rules-on-four-trails",
+      "https://nativeplanet.com/travel-guide/kudremukh-trekking-sop-2026-new-permit-rules-daily-caps-guide-requirements-011-22635.html",
+      "https://trawell.in/karnataka/sringeri/hanuman-gundi-falls-kudremukh",
+      "https://www.enidhi.net/2021/12/hanumangundi-soothanabbi-falls.html"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null,
+    "first_step": "Check open trek dates on the Aranya Vihaara site and book your permit there before you book a room."
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The Silent Valley Resort",
+        "address": "Kudremukh Road, Thodlu, Kalasa, Karnataka 577124",
+        "phone": null,
+        "website": "https://karnatakatourism.org/accommodation/the-silent-valley-resort",
+        "note": "Resort between Kalasa and Kudremukh. Phone numbers differ between listings, so none is given."
+      },
+      {
+        "name": "The Breeze Resort",
+        "address": "Samse, near Kudremukh, Karnataka",
+        "phone": "+91 97391 73369",
+        "website": null,
+        "note": "Resort close to the start of the peak trek."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Upasana Retreat",
+        "address": "Samse, near Kalasa, Karnataka 577124",
+        "phone": null,
+        "website": null,
+        "note": "Simple rooms near the trek start. No phone number listed."
+      },
+      {
+        "name": "Uttunga Homestay",
+        "address": "Mullodi road, Samse, Karnataka 577124",
+        "phone": null,
+        "website": null,
+        "note": "On the way to the trek start. No phone number listed."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Bhagavathi Nature Camp (Jungle Lodges and Resorts)",
+        "address": "Kudremukh, Mudigere taluk, Chikkamagaluru district, Karnataka 577142",
+        "phone": "080-40554055",
+        "website": "https://www.junglelodges.com/resort/bhagawathi-nature-camp/",
+        "note": "State-run camp inside the park, with meals. The number is the booking office in Bengaluru."
+      },
+      {
+        "name": "Suyoga Homestay",
+        "address": "SH 66, Samse, Karnataka 577124",
+        "phone": null,
+        "website": null,
+        "note": "Village homestay. No phone number listed."
+      },
+      {
+        "name": "Kanive Homestay",
+        "address": "Kudremukh Road, Samse, Karnataka 577124",
+        "phone": null,
+        "website": null,
+        "note": "Village homestay. No phone number listed."
+      }
+    ],
+    "sources": [
+      "https://www.junglelodges.com/resort/bhagawathi-nature-camp/",
+      "https://www.junglelodges.com/?p=330",
+      "https://karnatakatourism.org/accommodation/the-silent-valley-resort",
+      "https://site.outlookindia.com/traveller/?p=53184",
+      "https://uk.trip.com/hotels/dakshina-kannada-hotel-detail-126886094/the-breeze-resort",
+      "https://ph.trip.com/hotels/chikkamagaluru-hotel-detail-15050299/uttunga-homestay",
+      "https://www.ixigo.com/hotels/upasana-retreat-in-kalasa-3932288-d"
+    ]
+  },
+  "rules": [
+    "No trekking without a permit booked in advance",
+    "A local guide is compulsory, one for every 10 trekkers",
+    "Carry the same government ID you used for the booking",
+    "Single-use plastic is banned",
+    "No camping, fires or loud music in the park",
+    "Protect yourself from leeches in the rains and ticks from November to June"
+  ],
+  "confidence_notes": "No date has been announced yet for a 2027 fire-season trek ban, so check the booking site before travelling in January. Permit prices here may have changed. Daily limits are given as 50 or 300 trekkers, so book early for weekends. Aim to reach the check post by 07:00, as late arrivals can lose their trek. Ask the forest office about age limits before you plan the peak trek with children.",
+  "research_notes": "PORTAL: Aranya Vihaara is on karnataka.gov.in and named in June 2026 news as the compulsory route. FEES come from a trek guide quoting the department's brochure on 2 December 2026, not from the portal itself. DAILY CAP: portal cap reported as 300 for Kudremukh; older guides say 50; batches of up to 150 in the 2026 rules. JANUARY: kept as partly open because the 2026 ban began on 14 January; no December 2026 news on a new ban found. PARK ENTRY: one site quotes ₹200 Indian and ₹1,000 foreign with 10:00–17:00 hours, not confirmed officially, so left out. CAMP: Jungle Lodges page shows from ₹2,401 per person; its contact page also lists +91 94495 97875 and +91 94495 99780 for the camp. FOREST OFFICE: 08258-231183 (Karkala) from an older Outlook Traveller guide. SILENT VALLEY phone and tariff in the same guide are old. ALTITUDE and rainfall from Wikipedia. JEEP fares on blogs range from ₹600 to ₹1,500. MULLODI has no sourced position, so its coordinates are empty. HIGHWAY number from hotel addresses. KFD: 2026–27 cases were in Shivamogga and Honnavar, none found for Chikkamagaluru, but the season runs November to June. Great Hornbill, langur, giant squirrel, sloth bear and reptiles follow regional knowledge. Migrant months and origins, conservation status, scientific names and sighting chances follow standard field knowledge for this region, not an official park checklist. Coordinates are approximate. CHECKED 31 Dec 2026: 'partly open' wording fixed to fit the sentence shown to visitors. ₹575/₹500/₹475 could not be matched in a second source (others say ₹350, ₹470, ₹500), so labelled. ₹1,000 guide fee matches Indiahikes. Booking size: three in 2024 reports, five in June 2026 reports. The 50 per cent refund claim was removed because another guide says no refund. Silent Valley phone removed: three different numbers are listed. A New Year order shuts several Chikkamagaluru district sights, some in Kalasa taluk, from 6 pm on 31 December 2026 to 6 am on 1 January 2027; Kudremukh is not among the places named. 'Not confirmed' and 'not found' wording for visitors made plainer."
+}

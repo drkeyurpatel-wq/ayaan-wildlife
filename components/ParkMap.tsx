@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import "leaflet/dist/leaflet.css";
 import type * as Leaflet from "leaflet";
 import { FLYWAYS } from "@/lib/flyways";
+import { isKnown, knownRank } from "@/lib/known";
 import { STATUS_RANK, type Status } from "@/lib/season";
 import { TRACK_SVG, type Track } from "@/lib/tracks";
 
@@ -16,6 +17,11 @@ const INDIA: Bounds = [[6.8, 68.2], [37, 97.3]];
 const ASIA: Bounds = [[2, 58], [54, 124]];
 /** Pins grow as you zoom in, so a phone can show the whole country without a pile-up. */
 const pinSize = (zoom: number) => (zoom < 4.5 ? 18 : zoom < 5.6 ? 24 : 30);
+/** With many pins in view, the lesser-known parks shrink to dots until you zoom in or filter. */
+const DOT = 9;
+const crowded = (zoom: number, pins: number) => zoom < 6 && pins > 60;
+/** Later pins cover earlier ones: known parks over dots, then open over closed. */
+const depth = (p?: Pin) => (p ? STATUS_RANK[p.status] * 200 + (isKnown(p.slug) ? 2000 : 0) : 0);
 const WORLD: Bounds = [[-32, 20], [74, 152]]; // how far the map can be dragged
 const REACH = 24; // how close to a pin, in pixels, a tap has to land
 
@@ -109,9 +115,9 @@ export default function ParkMap({ pins, month, flyways, active, hover, focusKey,
     markers.current = {};
     for (const p of pins) {
       const mk = lf.marker([p.lat, p.lng], {
-        icon: lf.divIcon({ className: "mark", html: `<span class="pin s-${p.status}" aria-hidden="true"><svg viewBox="0 0 24 24">${TRACK_SVG[p.track]}</svg></span><b aria-hidden="true">${esc(p.short)}</b>`, iconSize: [0, 0] }),
+        icon: lf.divIcon({ className: isKnown(p.slug) ? "mark" : "mark minor", html: `<span class="pin s-${p.status}" aria-hidden="true"><svg viewBox="0 0 24 24">${TRACK_SVG[p.track]}</svg></span><b aria-hidden="true">${esc(p.short)}</b>`, iconSize: [0, 0] }),
         // The list beside the map offers the same parks to keyboard and screen-reader users.
-        interactive: false, keyboard: false, zIndexOffset: STATUS_RANK[p.status] * 200,
+        interactive: false, keyboard: false, zIndexOffset: depth(p),
       });
       mk.addTo(pinLayer.current);
       markers.current[p.slug] = mk;
@@ -136,7 +142,7 @@ export default function ParkMap({ pins, month, flyways, active, hover, focusKey,
   useEffect(() => {
     for (const [slug, mk] of Object.entries(markers.current)) {
       mk.getElement()?.classList.toggle("on", slug === active || slug === hover);
-      mk.setZIndexOffset(slug === active || slug === hover ? 5000 : STATUS_RANK[latest.current.find((p) => p.slug === slug)?.status ?? "any"] * 200);
+      mk.setZIndexOffset(slug === active || slug === hover ? 5000 : depth(latest.current.find((p) => p.slug === slug)));
     }
   }, [ready, active, hover, pins]);
 
@@ -212,15 +218,17 @@ interface Label { slug: string; box: Box }
 function placeLabels(m: Leaflet.Map, marks: Record<string, Leaflet.Marker>, pins: Pin[]): Label[] {
   const shown: Label[] = [];
   const PIN = pinSize(m.getZoom()), size = m.getSize();
+  const crowd = crowded(m.getZoom(), pins.length), across = (p: Pin) => (crowd && !isKnown(p.slug) ? DOT : PIN);
   m.getContainer().style.setProperty("--pin", `${PIN}px`);
+  m.getContainer().classList.toggle("crowd", crowd);
   const hit = (a: Box, b: Box) => a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1];
   const at = pins.map((p) => ({ p, c: m.latLngToContainerPoint([p.lat, p.lng]) }));
-  const taken: { slug: string; box: Box }[] = at.map(({ p, c }) => ({ slug: p.slug, box: [c.x - PIN / 2, c.y - PIN / 2, c.x + PIN / 2, c.y + PIN / 2] }));
+  const taken: { slug: string; box: Box }[] = at.map(({ p, c }) => ({ slug: p.slug, box: [c.x - across(p) / 2, c.y - across(p) / 2, c.x + across(p) / 2, c.y + across(p) / 2] }));
   // The list of bird routes lies over the map on wide screens. Keep names out from under it.
   const list = m.getContainer().closest(".stage")?.querySelector(".flykey")?.getBoundingClientRect(), me = m.getContainer().getBoundingClientRect();
   if (list) taken.push({ slug: "", box: [list.left - me.left, list.top - me.top, list.right - me.left, list.bottom - me.top] });
-  for (const { p, c } of [...at].sort((a, b) => STATUS_RANK[b.p.status] - STATUS_RANK[a.p.status] || a.p.short.length - b.p.short.length)) {
-    const w = p.short.length * 7 + 6, g = PIN / 2 + 3;
+  for (const { p, c } of [...at].sort((a, b) => knownRank(a.p.slug) - knownRank(b.p.slug) || STATUS_RANK[b.p.status] - STATUS_RANK[a.p.status] || a.p.short.length - b.p.short.length)) {
+    const w = p.short.length * 7 + 6, g = across(p) / 2 + 3;
     const right: Box = [c.x + g, c.y - 9, c.x + g + w, c.y + 9], left: Box = [c.x - g - w, c.y - 9, c.x - g, c.y + 9];
     const free = (b: Box) => b[0] > 2 && b[2] < size.x - 2 && !taken.some((t) => t.slug !== p.slug && hit(b, t.box));
     const side = free(right) ? "r" : free(left) ? "l" : "";

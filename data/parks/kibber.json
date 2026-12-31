@@ -1,0 +1,394 @@
+{
+  "slug": "kibber",
+  "name": "Kibber Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Part of the Cold Desert Biosphere Reserve",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Himachal Pradesh",
+  "districts": [
+    "Lahaul and Spiti"
+  ],
+  "center": {
+    "lat": 32.35,
+    "lng": 78.02
+  },
+  "area_sq_km": 2220.12,
+  "established": 1999,
+  "summary": "A vast, treeless cold desert above the Spiti valley, reached from Kibber village at about 4,270 m. In winter it is one of the best places in India to look for snow leopards, on foot with local spotters. In summer families come for blue sheep, big skies and village walks. There is no safari vehicle and no gate. The height and the cold are the real challenge.",
+  "forest_types": [
+    "desert",
+    "alpine"
+  ],
+  "forest_notes": "Above the tree line. Low thorny shrubs, thin summer grass, bare rock and snow.",
+  "flagship_species": [
+    "Snow Leopard",
+    "Bharal (Blue Sheep)",
+    "Himalayan (Siberian) Ibex",
+    "Himalayan Wolf"
+  ],
+  "mammals": [
+    {
+      "name": "Bharal (Blue Sheep)",
+      "scientific": "Pseudois nayaur",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Himalayan (Siberian) Ibex",
+      "scientific": "Capra sibirica",
+      "iucn": "NT",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Red Fox",
+      "scientific": "Vulpes vulpes",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Woolly Hare",
+      "scientific": "Lepus oiostolus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Royle's Pika",
+      "scientific": "Ochotona roylei",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Himalayan Marmot",
+      "scientific": "Marmota himalayana",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Snow Leopard",
+      "scientific": "Panthera uncia",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Himalayan Wolf",
+      "scientific": "Canis lupus chanco",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 90,
+    "resident": [
+      {
+        "name": "Himalayan Snowcock",
+        "scientific": "Tetraogallus himalayensis"
+      },
+      {
+        "name": "Tibetan Snowcock",
+        "scientific": "Tetraogallus tibetanus"
+      },
+      {
+        "name": "Chukar Partridge",
+        "scientific": "Alectoris chukar"
+      },
+      {
+        "name": "Bearded Vulture",
+        "scientific": "Gypaetus barbatus"
+      },
+      {
+        "name": "Himalayan Griffon",
+        "scientific": "Gyps himalayensis"
+      },
+      {
+        "name": "Golden Eagle",
+        "scientific": "Aquila chrysaetos"
+      },
+      {
+        "name": "Yellow-billed Chough",
+        "scientific": "Pyrrhocorax graculus"
+      },
+      {
+        "name": "Red-billed Chough",
+        "scientific": "Pyrrhocorax pyrrhocorax"
+      },
+      {
+        "name": "Horned Lark",
+        "scientific": "Eremophila alpestris"
+      },
+      {
+        "name": "Robin Accentor",
+        "scientific": "Prunella rubeculoides"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Common Rosefinch",
+        "scientific": "Carpodacus erythrinus",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Plains and hills of India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black Redstart",
+        "scientific": "Phoenicurus ochruros",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Plains of India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Desert Wheatear",
+        "scientific": "Oenanthe deserti",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Dry plains of north-west India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Wetlands of the Indian plains",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kibber_Wildlife_Sanctuary",
+      "https://en.wikipedia.org/wiki/Kibber",
+      "https://mbi-prh.s3.ap-south-1.amazonaws.com/UPJOZ_3350/Revised-ms_UPJOZ_3350_v1.pdf",
+      "https://birding.co.in/spiti-birding-wildlife-winter-tour/",
+      "https://www.keybiodiversityareas.org/en/site/factsheet/18156"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No official closing dates. Snow can cut the road for days in winter. The Manali side over Kunzum Pass is shut in winter, so you can only come through Shimla and Kinnaur.",
+    "best_months": [
+      1,
+      2,
+      3,
+      6,
+      7,
+      8,
+      9
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/himachal-pradesh/keylong/kibber-wildlife-sanctuary",
+      "https://spitiwildlifedivision.in/protected-areas/kibber-wildlife-sanctuary/",
+      "https://snowleopard.org/when-the-world-comes-for-the-snow-leopard/"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Kibber village (no gate)",
+      "lat": 32.33,
+      "lng": 78.01,
+      "zones": [
+        "Snow leopard viewing walks",
+        "Village and ridge walks",
+        "Kanamo Peak and Parang La treks"
+      ],
+      "nearest_railway": {
+        "name": "Shimla (narrow gauge)",
+        "code": "SML",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Chandigarh Junction",
+        "code": "CDG",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Kullu–Manali Airport, Bhuntar",
+        "iata": "KUU",
+        "distance_km": null
+      },
+      "highway": "NH 5 through Kinnaur, then NH 505 to Kaza and the Key and Kibber road. In summer, also NH 505 from Manali over Kunzum Pass",
+      "nearest_town": "Kaza (about 19 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Book a Kibber homestay with a local spotter, and get the forest permission in Kaza.",
+    "slots": [
+      {
+        "name": "Winter snow leopard trips",
+        "time": null,
+        "months": "January to March",
+        "note": "Allow a week or more. Days are spent waiting in deep cold, far below freezing. A sighting is never certain. Not suited to young children."
+      },
+      {
+        "name": "Summer walks from Kibber",
+        "time": null,
+        "months": "June to September",
+        "note": "Easy ridge and village walks. Spend two nights in Kaza first to get used to the height."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person per day (first 3 days)",
+        "indian_inr": 300,
+        "foreigner_inr": 600,
+        "note": "Statewide rate for Himachal's parks and sanctuaries. School students pay half and under-fives go free. Phone photos are included. Reported for Kibber too. The Spiti rate from June 2025 was ₹150 for Indians and ₹500 for foreigners.",
+        "as_of": "June 2026"
+      },
+      {
+        "item": "Entry, per person per day (after 3 days)",
+        "indian_inr": 500,
+        "foreigner_inr": 1000,
+        "note": "Same statewide rates.",
+        "as_of": "June 2026"
+      },
+      {
+        "item": "Light vehicle, per day",
+        "indian_inr": 1000,
+        "foreigner_inr": 1000,
+        "note": "From the Spiti Wildlife Division's permission form. A heavy vehicle is ₹2,000 a day.",
+        "as_of": "July 2026"
+      }
+    ],
+    "extra_costs": "Spotters, guides, porters and warm gear are separate. Cameras other than phones, drones, filming and camping need permission and may cost extra.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Spiti Wildlife Division, Kaza (Himachal Pradesh Forest Department)",
+      "note": "There is no online booking. Get permission from the wildlife office in Kaza, 01906-299024. Your homestay can often help. Foreign visitors also need a Protected Area Permit for the Kinnaur to Spiti road, issued at offices such as Reckong Peo. Indian visitors should carry photo ID.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.etvbharat.com/en/state/visiting-himachals-wildlife-sanctuaries-and-national-parks-gets-costlier-under-new-rules-enn26061103669",
+      "https://www.southasiatraveljournal.com/himachal-pradesh-doubles-entry-fees-for-wildlife-sanctuaries/",
+      "https://ianslive.in/himachal-congress-govts-decision-to-double-wildlife-parks-fee-sparks-political-storm--20260614160004",
+      "https://refuje.com/blog/himachal-pradesh-permits-2026-guide",
+      "https://spitiwildlifedivision.in/wp-content/uploads/2026/07/Permission-Proforma-1.pdf",
+      "https://spitiwildlifedivision.in/contact-us/",
+      "https://www.tribuneindia.com/news/himachal/forest-dept-imposes-entry-activity-fee-in-spitis-eco-sensitive-zones",
+      "https://snowleopard.org/when-the-world-comes-for-the-snow-leopard/",
+      "https://wanderon.in/blogs/spiti-valley-travel-permit-guide",
+      "https://discoverwithdheeraj.com/inner-line-permits-for-kinnaur-lahaul-spiti-valley"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Snow Leopard Lodge Kibber",
+        "address": "Kibber village, Spiti 172114",
+        "phone": "+91 98715 45012",
+        "website": "https://snowleopardlodgekibber.com/",
+        "note": "Base for winter snow leopard trips. Comfortable for the height, not a luxury hotel."
+      },
+      {
+        "name": "Hotel Deyzor, Kaza",
+        "address": "Behind BSNL Office, New Kaza, Spiti",
+        "phone": null,
+        "website": "https://hoteldeyzor.com/contact",
+        "note": "Small, well-known hotel in Kaza. Good for getting used to the height."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Our Snow Leopard Mud House",
+        "address": "Kibber village, Spiti 172114",
+        "phone": "+91 98165 11698",
+        "website": "https://thesnowleopardkhibber.com/",
+        "note": "Traditional mud house that also runs snow leopard trips."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Norling Homestay",
+        "address": "Kibber village, Spiti 172114",
+        "phone": "+91 89884 71107",
+        "website": "https://www.norlinghomestaykibber.com/",
+        "note": "Family homestay in the village."
+      },
+      {
+        "name": "HPTDC The Spiti, Kaza",
+        "address": "Kaza, Spiti 172114",
+        "phone": "85807-44251",
+        "website": "https://hptdc.in/index.php/the-spiti-kaza/",
+        "note": "State tourism hotel, open May to October."
+      },
+      {
+        "name": "PWD Rest Houses, Spiti",
+        "address": "Booked through the Public Works Department, Kaza",
+        "phone": "01906-222572",
+        "website": "https://hplahaulspiti.nic.in/accommodation/",
+        "note": "Basic government rooms. Officials have priority."
+      }
+    ],
+    "sources": [
+      "https://snowleopardlodgekibber.com/",
+      "https://hoteldeyzor.com/contact",
+      "https://thesnowleopardkhibber.com/",
+      "https://www.norlinghomestaykibber.com/",
+      "https://hptdc.in/index.php/the-spiti-kaza/",
+      "https://hplahaulspiti.nic.in/accommodation/"
+    ]
+  },
+  "rules": [
+    "Never follow, crowd or bait a snow leopard. Stay where your spotter tells you",
+    "Keep well back from blue sheep and ibex, above all in winter",
+    "Camp only where the forest department allows it",
+    "Do not fly a drone without written permission",
+    "Rest for two days in Kaza before going higher",
+    "Carry out all litter"
+  ],
+  "confidence_notes": "Do not trust any promise of a snow leopard sighting. Tour companies quote high success rates, but there is no official figure. Fees rose in 2026 and some guides still show old ones, so confirm the total with the Kaza office. In winter, snow can trap you in the village for days, so keep spare days and ask a doctor about the height before bringing children or older relatives.",
+  "research_notes": "Established 1999 by Wikipedia (1,400 sq km, then 2,220.12 in 2013); some sources say 1992. About 25 to 30 snow leopards reported in 2018. Tour operators claim 70 to 85% success on winter trips; the 'low' chance here is for an ordinary visitor and is rare outside winter. Wikipedia also lists Himalayan tahr and Tibetan gazelle, both doubtful here, left out. The Norling number differs in one guide (94185 56107). Deshek Homestay also has a number in a travel guide. A Kibber and Chicham village tourism deal was reported in November 2026 (indiawildlifenews.com); terms not seen in full. A SADA or 4x4 levy at Sumdo was reported in February 2026, unclear. Winter car rallies were banned in 2021. Shimla airport is 436 km away by Wikipedia; Bhuntar used because it matches the other Spiti record, distance left null. Wildlife office phone page is about three years old. Birds: 64 species in Kibber village on eBird, 90 or more in the sanctuary by Wikipedia. CHECK 31 Dec 2026: Centre moved from 32.21, 78.08 (Kaza town) to 32.35, 78.02 by Kibber village; the KBA point is further north-west at 32.545, 77.605. Wolf changed from LC to VU (IUCN 2023 assessment of the Himalayan wolf). Kaza office phone confirmed on the Spiti Wildlife Division site."
+}

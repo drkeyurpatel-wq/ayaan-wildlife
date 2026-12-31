@@ -1,0 +1,413 @@
+{
+  "slug": "kamlang",
+  "name": "Kamlang Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve",
+    "Wildlife Sanctuary",
+    "Ramsar Site (Glaw Lake)",
+    "Key Biodiversity Area"
+  ],
+  "state": "Arunachal Pradesh",
+  "districts": [
+    "Lohit"
+  ],
+  "center": {
+    "lat": 27.67,
+    "lng": 96.43
+  },
+  "area_sq_km": 783,
+  "established": 1989,
+  "summary": "Remote mountain rainforest next to Namdapha, running from warm river valleys up to snowy peaks. There is no confirmed jeep safari. The main visit is a tough guided trek from Wakro to Glaw Lake, which became the first Ramsar wetland in Arunachal Pradesh in 2026. Tigers are very rarely recorded, so do not expect to see one. It suits fit, experienced walkers more than young children.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen",
+    "montane_temperate",
+    "alpine"
+  ],
+  "forest_notes": "Dense evergreen forest with bamboo and orchids covers the slopes below about 1,200 m. Higher up the forest gets cooler, and the top of the Daphabum range has open alpine plants. The Kamlang river gives the reserve its name.",
+  "flagship_species": [
+    "Clouded Leopard",
+    "Western Hoolock Gibbon",
+    "Rufous-necked Hornbill"
+  ],
+  "mammals": [
+    {
+      "name": "Western Hoolock Gibbon",
+      "scientific": "Hoolock hoolock",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Capped Langur",
+      "scientific": "Trachypithecus pileatus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Malayan Giant Squirrel",
+      "scientific": "Ratufa bicolor",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Assamese Macaque",
+      "scientific": "Macaca assamensis",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Stump-tailed Macaque",
+      "scientific": "Macaca arctoides",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Slow Loris",
+      "scientific": "Nycticebus bengalensis",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Clouded Leopard",
+      "scientific": "Neofelis nebulosa",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Snow Leopard",
+      "scientific": "Panthera uncia",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Marbled Cat",
+      "scientific": "Pardofelis marmorata",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Leopard Cat",
+      "scientific": "Prionailurus bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "About 20 kinds of reptile",
+    "49 kinds of wild orchid"
+  ],
+  "birds": {
+    "species_count": 105,
+    "resident": [
+      {
+        "name": "Rufous-necked Hornbill",
+        "scientific": "Aceros nipalensis"
+      },
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Wreathed Hornbill",
+        "scientific": "Rhyticeros undulatus"
+      },
+      {
+        "name": "Snowy-throated Babbler",
+        "scientific": "Stachyris oglei"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Red-headed Trogon",
+        "scientific": "Harpactes erythrocephalus"
+      },
+      {
+        "name": "Asian Fairy-bluebird",
+        "scientific": "Irena puella"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "Scarlet Minivet",
+        "scientific": "Pericrocotus speciosus"
+      },
+      {
+        "name": "Common Hill Myna",
+        "scientific": "Gracula religiosa"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayan hills, moving down for winter",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Rufous-bellied Niltava",
+        "scientific": "Niltava sundara",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Higher Himalayan forest, moving down for winter",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Taiga Flycatcher",
+        "scientific": "Ficedula albicilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "White Wagtail",
+        "scientific": "Motacilla alba",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Northern and central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kamlang_Wildlife_Sanctuary",
+      "https://datazone.birdlife.org/site/factsheet/namdapha--kamlang-iba-india",
+      "https://www.borderlens.com/2025/01/23/kamlang-tiger-reserve-a-biodiversity-and-cultural-haven-on-the-path-to-ramsar-recognition/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "closed_period": "No official closing dates are confirmed. From May to September rivers rise, trails are slippery and landslides can block the roads.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://lohit.nic.in/tourist-place/glaw-tuwi-hawai-lake/",
+      "https://www.tourmyindia.com/states/arunachalpradesh/kamlang-wildlife-sanctuary.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Wakro (reserve office and start point)",
+      "lat": 27.78,
+      "lng": 96.35,
+      "zones": [
+        "Glaw Lake trek"
+      ],
+      "nearest_railway": {
+        "name": "New Tinsukia Junction",
+        "code": "NTSK",
+        "distance_km": 140
+      },
+      "major_railway": {
+        "name": "New Tinsukia Junction",
+        "code": "NTSK",
+        "distance_km": 140
+      },
+      "nearest_airport": {
+        "name": "Tezu",
+        "iata": "TEI",
+        "distance_km": 70
+      },
+      "highway": "NH 15 from Tinsukia and Namsai to Wakro",
+      "nearest_town": "Wakro"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Guided trek to Glaw Lake",
+        "time": "7 to 8 hours of walking",
+        "months": "Oct–Apr",
+        "note": "Drive from Wakro to the end of the road near the forest gate, then cross the hanging bridge over the Kamlang river on foot. Plan to camp. Carry a tent, first aid and drinking water."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "There is no confirmed entry fee. Ask the reserve office. Guide, porters, food, camping gear and the vehicle from Wakro are extra.",
+    "advance_booking_window": null,
+    "first_step": "Get your Inner Line Permit first, then phone the reserve office in Wakro on 03807-222222 for permission and a local guide.",
+    "booking": {
+      "official_url": null,
+      "authority": "Divisional Forest Officer, Kamlang Tiger Reserve, Wakro (Arunachal Pradesh Forest Department)",
+      "note": "No online booking. Ask the reserve office in Wakro (03807-222222) for permission and a guide. Indians from outside Arunachal Pradesh need an Inner Line Permit from https://eilp.arunachal.gov.in/. Foreign nationals need a Protected Area Permit, normally through a registered tour operator.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://lohit.nic.in/tourist-place/glaw-tuwi-hawai-lake/",
+      "https://arunachalforests.gov.in/about-the-department/whos-who",
+      "https://arunachalforests.gov.in/wildlife_kamlang_wstr.html",
+      "https://ntca.gov.in/assets/uploads/notification/tigerreserve/kamlang_notification.pdf",
+      "https://mee-tr.wii.gov.in/Home/Geospatial/kamlang-tiger-reserve",
+      "https://www.deccanherald.com/india/arunachal-pradesh/glaw-lake-recognised-as-indias-101st-arunachal-pradeshs-first-ramsar-site-tag-boost-for-conservation-tourism-4099112",
+      "https://praveenmusafir.com/arunachal-pradesh/lohit/glow-lake-trek/",
+      "https://eilp.arunachal.gov.in/ilpInfo",
+      "https://arunachaltourism.com/ilp/",
+      "https://printing.arunachal.gov.in/uploads/pdf/69fd9724679ee_1778226980.pdf",
+      "https://www.indiatodayne.in/arunachal-pradesh/story/arunachal-cabinet-tightens-ilp-rules-announces-austerity-measures-and-new-anti-exam-leak-safeguards-1391738-2026-05-14",
+      "https://india.mongabay.com/2021/04/not-two-only-one-species-of-hoolock-gibbon-in-india-study/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Taboka Hotel",
+        "address": "Tezu, Lohit district",
+        "phone": null,
+        "website": null,
+        "note": "Town hotel, about 70 km from Wakro."
+      },
+      {
+        "name": "Duda Lodge",
+        "address": "Tezu, Lohit district",
+        "phone": "70050 55901",
+        "website": null,
+        "note": "Simple town lodge, about 70 km from Wakro."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Ninashi Homestay",
+        "address": "Mawai village, Wakro, Lohit district",
+        "phone": "81328 89099",
+        "website": null,
+        "note": "Six rooms in a Mishmi village about 8 km from Wakro. Registered with the state tourism department."
+      },
+      {
+        "name": "Azi Homestay",
+        "address": "Medo, Wakro circle, Lohit district",
+        "phone": "87299 49875",
+        "website": null,
+        "note": "Village homestay on the Wakro side."
+      },
+      {
+        "name": "Circuit House, Tezu",
+        "address": "Tezu, Lohit district",
+        "phone": null,
+        "website": null,
+        "note": "Government rooms. Ask well ahead whether visitors can book."
+      }
+    ],
+    "sources": [
+      "https://www.indiacustomercare.com/lohit-district-all-important-contact-no",
+      "https://homestaysofindia.com/?p=23572",
+      "https://rural.tourism.gov.in/mawai-destination.html"
+    ]
+  },
+  "rules": [
+    "Carry your Inner Line or Protected Area Permit at all times",
+    "Get permission from the reserve office in Wakro before you enter",
+    "Trek only with a local guide",
+    "Carry first aid, drinking water and a tent",
+    "Do not wash with soap or leave rubbish at Glaw Lake"
+  ],
+  "confidence_notes": "There is no confirmed entry fee or fixed timetable, and guides are arranged informally, so phone the Wakro office on 03807-222222 at least a week ahead. If a website sells a jeep safari here, check it with the office before you pay. Homestay numbers may be old. Permit rules for Arunachal Pradesh were tightened in 2026, so apply early. The trek is long, with little phone signal and no quick medical help.",
+  "research_notes": "Sanctuary 1989; tiger reserve 2016/2017 (sources differ on the year; NTCA notification exists). Gate point is Wakro town, not a surveyed gate. Glaw Lake (also Glow Lake) designated Ramsar 21 January 2026, announced August 2026. Distance to the lake varies by source: 18-20 km from Wakro; altitude 1,168 m. Tezu-Wakro distance about 70 km is quoted for the town and used for the airport, so approximate. NTSK 140-144 km; Dibrugarh DIB about 187 km has far more flights. Wikipedia places Wakro on NH 13 as well as NH 15. No official fee found: some guides say free, one lists a ₹2,000 jeep safari that no government source supports. A nature trail and angling site were announced in October 2025, not confirmed open. The management review says guide arrangements are informal. Bird total of 105 is an old partial count; the real number is surely higher. Resident bird list for Kamlang is partly inferred from the joint Namdapha-Kamlang bird area, not a Kamlang-only list. Snow leopard is reported from the upper reaches only; hoolock species taken as eastern from its range east of the Dibang/Lohit. Two mobiles in the NTCA directory were left out as personal. Homestay and hotel phones are from one unofficial directory. Eco-Resort Wakro and other names could not be confirmed. The 03807 code for the office is as shown on the state forest site. Checked 31 December 2026: Summary no longer says tigers live here: the 2022 national count found no resident tigers. Tiger dropped from the flagship list, kept as rare. Gibbon changed to western hoolock after the 2021 CCMB genetic study. Phones for Taboka Hotel and the Tezu Circuit House removed: not found on a second check. A reserve website, kamlangtigerreserve.org, was launched by the state's Chief Secretary (Arunachal Times). It could not be opened and nothing shows it takes bookings, so it is not linked. Office number 03807-222222 confirmed on the state forest directory. Ramsar date confirmed.",
+  "alert": null
+}

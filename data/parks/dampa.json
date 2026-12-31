@@ -1,0 +1,440 @@
+{
+  "slug": "dampa",
+  "name": "Dampa Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve",
+    "Wildlife Sanctuary",
+    "Important Bird Area"
+  ],
+  "state": "Mizoram",
+  "districts": [
+    "Mamit"
+  ],
+  "center": {
+    "lat": 23.57,
+    "lng": 92.37
+  },
+  "area_sq_km": 988,
+  "established": 1985,
+  "summary": "Mizoram's largest protected area, a steep rainforest on the Bangladesh border with gibbons, leaf monkeys, hornbills and clouded leopards. There is no jeep safari. Visitors stay at the edge of the forest and explore on foot with forest staff, mostly from Teirei. Come for the birds, the monkeys and the forest itself, because tigers are almost never recorded here. The core covers about 500 sq km, with a buffer of 488 sq km around it.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen",
+    "moist_deciduous"
+  ],
+  "forest_notes": "Steep evergreen and semi-evergreen rainforest with fast streams, surrounded by large tracts of bamboo.",
+  "flagship_species": [
+    "Clouded Leopard",
+    "Phayre's Leaf Monkey",
+    "Western Hoolock Gibbon"
+  ],
+  "mammals": [
+    {
+      "name": "Phayre's Leaf Monkey",
+      "scientific": "Trachypithecus phayrei",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Western Hoolock Gibbon",
+      "scientific": "Hoolock hoolock",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Capped Langur",
+      "scientific": "Trachypithecus pileatus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Bengal Slow Loris",
+      "scientific": "Nycticebus bengalensis",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Malayan Giant Squirrel",
+      "scientific": "Ratufa bicolor",
+      "iucn": "NT",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Mainland Serow",
+      "scientific": "Capricornis sumatraensis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Clouded Leopard",
+      "scientific": "Neofelis nebulosa",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Chinese Pangolin",
+      "scientific": "Manis pentadactyla",
+      "iucn": "CR",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "King Cobra",
+    "Burmese Python",
+    "Tokay Gecko",
+    "Forest frogs"
+  ],
+  "birds": {
+    "species_count": 237,
+    "resident": [
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Wreathed Hornbill",
+        "scientific": "Rhyticeros undulatus"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Grey Peacock-Pheasant",
+        "scientific": "Polyplectron bicalcaratum"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Red-headed Trogon",
+        "scientific": "Harpactes erythrocephalus"
+      },
+      {
+        "name": "Long-tailed Broadbill",
+        "scientific": "Psarisomus dalhousiae"
+      },
+      {
+        "name": "White-browed Piculet",
+        "scientific": "Sasia ochracea"
+      },
+      {
+        "name": "Greater Flameback",
+        "scientific": "Chrysocolaptes guttacristatus"
+      },
+      {
+        "name": "Asian Fairy-bluebird",
+        "scientific": "Irena puella"
+      },
+      {
+        "name": "White-rumped Shama",
+        "scientific": "Copsychus malabaricus"
+      },
+      {
+        "name": "Slaty-backed Forktail",
+        "scientific": "Enicurus schistaceus"
+      },
+      {
+        "name": "Mountain Imperial Pigeon",
+        "scientific": "Ducula badia"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Hooded Pitta",
+        "scientific": "Pitta sordida",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "South-east Asia",
+        "flyway": null
+      },
+      {
+        "name": "Taiga Flycatcher",
+        "scientific": "Ficedula albicilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and north-east Asia",
+        "flyway": null
+      },
+      {
+        "name": "Grey-headed Canary-flycatcher",
+        "scientific": "Culicicapa ceylonensis",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Higher Himalayan and north-eastern hill forests",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Amur Falcon",
+        "scientific": "Falco amurensis",
+        "kind": "passage_migrant",
+        "months_present": [
+          10,
+          11
+        ],
+        "comes_from": "Eastern Siberia and northern China, on the way to southern Africa",
+        "flyway": "Asian–East African Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dampa_Tiger_Reserve",
+      "https://www.keybiodiversityareas.org/site/factsheet/18319",
+      "https://roundglasssustain.com/habitats/dampa-tiger-reserve-mizoram",
+      "https://forest.mizoram.gov.in/page/dampa-tiger-reserve"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "No official closing dates are confirmed. Travel guides disagree on a monsoon break: some say June to September, others July to October. Heavy rain, leeches and landslides make those months unsuitable anyway.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://roundglasssustain.com/habitats/dampa-tiger-reserve-mizoram",
+      "https://www.tripoto.com/mamit/places-to-visit/dampa-tiger-reserve",
+      "https://theprint.in/india/mizoram-govt-urges-tourists-to-defer-travel-as-heavy-rain-causes-inundation-landslides/2985037/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Teirei range",
+      "lat": 23.69,
+      "lng": 92.45,
+      "zones": [
+        "Teirei forest walks"
+      ],
+      "nearest_railway": {
+        "name": "Sairang (Aizawl)",
+        "code": "SANG",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Silchar",
+        "code": "SCL",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Lengpui (Aizawl)",
+        "iata": "AJL",
+        "distance_km": null
+      },
+      "highway": "Hill road from Aizawl to West Phaileng, then local road to Teirei",
+      "nearest_town": "West Phaileng"
+    },
+    {
+      "name": "Phuldungsei range",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Phuldungsei side"
+      ],
+      "nearest_railway": {
+        "name": "Sairang (Aizawl)",
+        "code": "SANG",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Silchar",
+        "code": "SCL",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Lengpui (Aizawl)",
+        "iata": "AJL",
+        "distance_km": null
+      },
+      "highway": "Hill road through West Phaileng",
+      "nearest_town": "West Phaileng"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "08:00–17:00",
+        "months": "Oct–May",
+        "note": "Hours given by the national tourism site. Walks go at first light, so agree the start time with the range staff."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Reserve entry, per person",
+        "indian_inr": 20,
+        "foreigner_inr": null,
+        "note": "Travel guides give ₹5 to ₹20 for adults. Confirm it with the Field Director's office.",
+        "as_of": "Undated travel guides"
+      },
+      {
+        "item": "Mizoram Inner Line Permit, applied online, up to 15 days",
+        "indian_inr": 350,
+        "foreigner_inr": null,
+        "note": "For Indian visitors from outside the state. Reported by a travel magazine, so check the amount on ilp.mizoram.gov.in.",
+        "as_of": "September 2026"
+      }
+    ],
+    "extra_costs": "A guide, the room and meals are extra. Ask for the rates when you call. Foreign visitors also pay for a Protected Area Permit. A news report in October 2026 gave the fee as ₹4,000.",
+    "advance_booking_window": null,
+    "first_step": "Call the Field Director's office on 0389-2312071 to ask for the entry permit, a guide and a room, then get your Inner Line Permit.",
+    "booking": {
+      "official_url": "https://forest.mizoram.gov.in/page/dampa-tiger-reserve",
+      "authority": "Field Director, Dampa Tiger Reserve (Mizoram Forest Department)",
+      "note": "The website is for information only. The forest office must approve your visit, so you cannot just turn up. Indians from outside Mizoram need an Inner Line Permit from ilp.mizoram.gov.in, and it is not given at road check gates. Foreigners need a Protected Area Permit, applied for on indianfrro.gov.in after reaching India.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/mizoram/aizawl/dampa-tiger-reserve",
+      "https://ntca.gov.in/contact-us/",
+      "https://mizoramtourism.com/top-destination/119",
+      "https://mizohican.blogspot.com/2021/03/chp-851-dampa-tiger-reserve-where-to.html",
+      "https://www.tripoto.com/mamit/places-to-visit/dampa-tiger-reserve",
+      "https://traveltriangle.com/blog/dampa-tiger-reserve/",
+      "https://mizoramtourism.com/about/4",
+      "https://aizawl.nic.in/?p=25118",
+      "https://curlytales.com/india/travel/world-tourism-day-places-in-india-that-require-inner-line-permit-how-to-apply/",
+      "https://eastmojo.com/news/2026/10/06/eastmojo-exclusive-confusion-over-pap-is-ruining-foreigners-trips-to-mizoram/",
+      "https://www.indiatodayne.in/mizoram/story/foreign-nationals-detained-in-mizoram-for-entering-without-pap-slovak-deported-russian-awaiting-exit-1366341-2026-03-27"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Forest Rest House, Teirei",
+        "address": "Teirei range headquarters, Dampa Tiger Reserve",
+        "phone": "+91 389 2312071",
+        "website": null,
+        "note": "The usual base for visitors. It is simple and sleeps about 10. The number is the Field Director's office, which arranges rooms with your permit."
+      },
+      {
+        "name": "Forest Rest House, Phuldungsei",
+        "address": "Phuldungsei range headquarters, Dampa Tiger Reserve",
+        "phone": "+91 389 2312071",
+        "website": null,
+        "note": "Sleeps about 10. Ask the Field Director's office if it is open to visitors."
+      },
+      {
+        "name": "Tourist Lodge, West Phaileng",
+        "address": "West Phaileng, Mamit district",
+        "phone": null,
+        "website": "https://mizoramtourism.com/booking",
+        "note": "State Tourism Department lodge outside the reserve, booked on the state tourism site."
+      }
+    ],
+    "sources": [
+      "https://mizoramtourism.com/top-destination/119",
+      "https://ntca.gov.in/contact-us/",
+      "https://tourism.mizoram.gov.in/post/mandatory-booking-of-tourist-lodges",
+      "https://tourism.mizoram.gov.in/page/list-of-hotels-other-accommodations",
+      "https://roundglasssustain.com/habitats/dampa-tiger-reserve-mizoram"
+    ]
+  },
+  "rules": [
+    "Carry your permits and photo ID",
+    "Walk only with forest staff or an approved guide",
+    "Do not go near the international border",
+    "Keep quiet and never play calls to gibbons or birds",
+    "Take all your rubbish back with you",
+    "Carry leech socks, a torch and basic medicines"
+  ],
+  "confidence_notes": "There is no published entry fee, guide rate or room price, so ask the Field Director's office before you travel. Rules for foreigners have caused trouble in 2026, and some visitors without the right permit were sent back. Get the permit answer in writing before booking flights. Heavy rain led the state to ask tourists to put off trips in July 2026.",
+  "research_notes": "No finished Mizoram record existed to reuse. Area: NTCA brief gives core 500 + buffer 488 = 988 sq km. WII says Serhmun (45 sq km) was added to the core in 2018, making 545. The state sanctuary page says 550. Tiger: none in the 2018-19 estimate, and Roundglass reports one 2021 camera-trap photo. No 2025-26 figure found. Entry fee of Rs 20 comes from Tripoto and TravelTriangle only. Tripoto also gives Rs 100 a vehicle, Rs 500/300 rooms at Teirei and elephant rides (not credible, left out). June-September closure is Tripoto only. Field Director phone and Aizawl address (10 Phailong, 796001) are on the NTCA contact page, though Mizoram Tourism places the office at West Phaileng. A third-party directory gives 0389-2322645. ILP fee Rs 350 from Curly Tales (Sept 2026), not seen on a government page. PAP fee Rs 4,000 from EastMojo (Oct 2026). Road distance from Aizawl is given as 116 to 130 km (127 km on two government pages). District site lists Bairabi as the station, but Sairang opened September 2025. Station code SANG from Wikipedia. No 2025-26 report of a closure, security order or attack at Dampa found. Camera-trap photos of armed men were reported by Scroll some years ago. Teirei coordinates approximate. Bird count 237 is the KBA figure, while a travel site claims 300+. Reptiles beyond general snakes and frogs are from general knowledge. Capped Langur is from general knowledge. Scientific names, IUCN statuses, some common birds, migrant months and origins, station and airport codes and highway numbers come from general reference knowledge unless a source is named here. Checked 31 December 2026: Booking note now says the forest page is for information only. Monsoon break and entry fee: travel sites conflict, so both are worded as such. Zero resident tigers in the 2022 national count and one photo in 2021, which matches the summary. No closure found for 2026. Office number 0389-2312071 confirmed in an NTCA contact list. Centre matches Wikipedia."
+}

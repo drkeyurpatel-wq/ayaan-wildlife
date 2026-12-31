@@ -1,0 +1,486 @@
+{
+  "slug": "nandhaur",
+  "name": "Nandhaur Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary",
+    "Shivalik Elephant Reserve"
+  ],
+  "state": "Uttarakhand",
+  "districts": [
+    "Nainital",
+    "Champawat"
+  ],
+  "center": {
+    "lat": 29.03,
+    "lng": 79.8
+  },
+  "area_sq_km": 270,
+  "established": 2012,
+  "summary": "A little-visited sal forest near Haldwani, between the Gola and Sharda rivers. It links the forests around Corbett with Shuklaphanta in Nepal, so tigers and elephants move through it. Visitors explore by safari vehicle on forest roads or join a guided bird trail, both booked on the forest department's own website.",
+  "forest_types": [
+    "terai_sal",
+    "moist_deciduous",
+    "subtropical_pine"
+  ],
+  "forest_notes": "Mostly sal, with shisham, bamboo and teak, and chir pine on the higher ridges.",
+  "flagship_species": [
+    "Bengal Tiger",
+    "Asian Elephant"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "King Cobra",
+    "Bengal Monitor"
+  ],
+  "birds": {
+    "species_count": 235,
+    "resident": [
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Black Stork",
+        "scientific": "Ciconia nigra",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Great Crested Grebe",
+        "scientific": "Podiceps cristatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Steppe Eagle",
+        "scientific": "Aquila nipalensis",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Wallcreeper",
+        "scientific": "Tichodroma muraria",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "High Himalaya",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Southern India and Sri Lanka",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://nandhaurwildlife.uk.gov.in/storage/pub_attachment_1771240476.pdf",
+      "https://nandhaurwildlife.uk.gov.in/",
+      "https://nandhaurwildlife.uk.gov.in/attractions/jungle-safari",
+      "https://nandhaurwildlife.uk.gov.in/publications/3"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "July to October (monsoon and just after). Exact official dates are not published. Safari times are published from 1 November.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://nandhaurwildlife.uk.gov.in/attractions/jungle-safari",
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/uttarakhand-nandhaur-wildlife-sanctuary/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Chorgalia Gate",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Nandhaur zone"
+      ],
+      "nearest_railway": {
+        "name": "Haldwani",
+        "code": "HDW",
+        "distance_km": 32
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Pantnagar",
+        "iata": "PGH",
+        "distance_km": 48
+      },
+      "highway": "Haldwani–Tanakpur road",
+      "nearest_town": "Haldwani (about 32 km)"
+    },
+    {
+      "name": "Dolpokhara entry",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Surya Devi zone"
+      ],
+      "nearest_railway": {
+        "name": "Haldwani",
+        "code": "HDW",
+        "distance_km": null
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Pantnagar",
+        "iata": "PGH",
+        "distance_km": null
+      },
+      "highway": "Haldwani–Tanakpur road",
+      "nearest_town": "Haldwani"
+    },
+    {
+      "name": "Kakrali Gate",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Kakrali–Senapani zone"
+      ],
+      "nearest_railway": {
+        "name": "Tanakpur",
+        "code": "TPU",
+        "distance_km": null
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Pantnagar",
+        "iata": "PGH",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Tanakpur"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Morning safari",
+        "time": "06:30–10:30",
+        "months": "1 Nov to 15 Feb",
+        "note": "Be at the gate before the start time.",
+        "in_months": [
+          11,
+          12,
+          1
+        ]
+      },
+      {
+        "name": "Morning safari",
+        "time": "06:15–10:15",
+        "months": "16 Feb to 15 Apr",
+        "note": "Be at the gate before the start time.",
+        "in_months": [
+          2,
+          3
+        ]
+      },
+      {
+        "name": "Morning safari",
+        "time": "05:45–09:45",
+        "months": "From 16 Apr",
+        "note": "Be at the gate before the start time.",
+        "in_months": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "name": "Evening safari",
+        "time": "13:30–17:30",
+        "months": "1 Nov to 15 Feb",
+        "note": null,
+        "in_months": [
+          11,
+          12,
+          1
+        ]
+      },
+      {
+        "name": "Evening safari",
+        "time": "14:00–18:00",
+        "months": "16 Feb to 15 Apr",
+        "note": null,
+        "in_months": [
+          2,
+          3
+        ]
+      },
+      {
+        "name": "Evening safari",
+        "time": "15:00–19:00",
+        "months": "From 16 Apr",
+        "note": null,
+        "in_months": [
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Safari entry, per person",
+        "indian_inr": 100,
+        "foreigner_inr": null,
+        "note": "Free for children under 12. The website does not show a separate rate for foreign visitors.",
+        "as_of": "Official website (no date given)"
+      },
+      {
+        "item": "Safari vehicle",
+        "indian_inr": 500,
+        "foreigner_inr": null,
+        "note": "Charge per vehicle. Ask whether jeep hire is included.",
+        "as_of": "Official website (no date given)"
+      }
+    ],
+    "extra_costs": "Jeep hire, a nature guide and bird trails may cost extra. Some bird trails can only be walked with a forest watcher and a trained guide.",
+    "advance_booking_window": null,
+    "first_step": "Book your zone and time on the official website, then ask about the vehicle.",
+    "booking": {
+      "official_url": "https://nandhaurwildlife.uk.gov.in/",
+      "authority": "Haldwani Forest Division, Uttarakhand Forest Department",
+      "note": "Safaris, bird trails and forest rest houses are booked and paid for in full on this official website. There is no refund if you cancel. Forest office in Haldwani: 05946-220002 (weekdays, 9 am to 5 pm).",
+      "confirmed_official": true,
+      "online": true
+    },
+    "sources": [
+      "https://nandhaurwildlife.uk.gov.in/",
+      "https://nandhaurwildlife.uk.gov.in/attractions/jungle-safari",
+      "https://nandhaurwildlife.uk.gov.in/storage/pub_attachment_1744107642.pdf",
+      "https://nandhaurwildlife.uk.gov.in/cancellation-refund",
+      "https://nandhaurwildlife.uk.gov.in/terms-and-conditions",
+      "https://nandhaurwildlife.uk.gov.in/contact"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Nandhaur Forest Rest House and Bamboo Hut",
+        "address": "Nandhaur zone, inside the sanctuary",
+        "phone": "05946-220002",
+        "website": "https://nandhaurwildlife.uk.gov.in/",
+        "note": "Simple forest department rooms. Tell them early if you need meals."
+      },
+      {
+        "name": "Jaulasal Forest Rest House",
+        "address": "Jaulasal, inside the sanctuary",
+        "phone": "05946-220002",
+        "website": "https://nandhaurwildlife.uk.gov.in/",
+        "note": "Two suites in a rest house built in 1923. Ask the Haldwani forest office if it is open."
+      }
+    ],
+    "sources": [
+      "https://nandhaurwildlife.uk.gov.in/gallery?name=eco-tourism-zones",
+      "https://nandhaurwildlife.uk.gov.in/contact",
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/uttarakhand-nandhaur-wildlife-sanctuary/",
+      "https://www.euttaranchal.com/tourism/nandhaur-wildlife-sanctuary.php"
+    ]
+  },
+  "rules": [
+    "Stay in the vehicle except at marked places",
+    "Keep at least 20 m from wild animals",
+    "Keep 50 m between vehicles, and no more than 5 minutes at a sighting",
+    "Wear dull colours",
+    "No plastic, pets or alcohol",
+    "Reach your gate before the entry time"
+  ],
+  "confidence_notes": "Safari times change three times a year and the website's front page shows only one set, so check your slot after you book. It is not clear what foreign visitors pay, or whether the ₹500 vehicle charge includes the jeep and driver. Ring the Haldwani forest office to ask, and to check which gates and rest houses are open. Confirm dates too if you plan to visit in May, June or October.",
+  "research_notes": "SEASON: official best time is October to April; safari times start on 1 November and the last set is 'from 16 April onwards' with no end date. An older Outlook guide says open October to June. Months outside November to June are left out for that reason. FEES: from the official home page, undated, no foreigner rate seen. GATES: an old guide says only Chorgalia is open; the official site lists three zones with their own entries. DISTANCES: Chorgalia 32 km from Haldwani; Pantnagar 48 km in one guide and about 100 in another; Kathgodam up to 60 km in one guide. No gate points found. AREA: 269.95 sq km. BIRDS: home page 235 species, census of 19–21 December 2025 recorded 215. Black Stork, Great Crested Grebe and Steppe Eagle are in the census; Great Hornbill, Ruddy Shelduck and Black Stork are on the Sharda trail page. The other residents, Wallcreeper, Indian Pitta and all months are general knowledge. OTTER: first seen here in February 2026, New Indian Express. A bird and wildlife gallery opened in 2026 (ThePrint). Official pages say tigers and spotted deer are commonly seen; tiger is set to rare as the honest chance for one visit. REST HOUSES: tariff of ₹1,250 is about ten years old and left out. Aonlakhera is named as another rest house. The office also lists mobile +91 94581 51631. No hotel in Haldwani was checked.\nCHECK 2026-12-31:\n- Chital and rhesus lowered from high to medium: little-visited hill forest, no proof of daily sightings.\n- Official site confirmed: terms page says safari and bird trails can be booked online, no refunds. Fees, hours, area, year and centre matched.\n- The site also shows a mobile helpline; not added."
+}

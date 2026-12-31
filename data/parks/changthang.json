@@ -1,0 +1,491 @@
+{
+  "slug": "changthang",
+  "name": "Changthang Cold Desert Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Tso Moriri Ramsar wetland",
+    "Tso Kar Ramsar wetland",
+    "Important Bird Area",
+    "Hanle Dark Sky Reserve"
+  ],
+  "state": "Ladakh",
+  "districts": [
+    "Changthang",
+    "Leh"
+  ],
+  "center": {
+    "lat": 33.0,
+    "lng": 78.3
+  },
+  "area_sq_km": 4000,
+  "established": 1987,
+  "summary": "A vast, high cold desert of blue lakes, marshes and wide plains in eastern Ladakh. It takes in Tso Moriri, Tso Kar and Hanle, mostly above 4,200 metres. There is no jeep safari. You hire a car in Leh, keep to the roads and stop to look for wild asses, marmots and lake birds. Hanle also has some of the darkest night skies in India. Rest in Leh for a few days first because the air is very thin.",
+  "forest_types": [
+    "desert",
+    "alpine",
+    "wetland"
+  ],
+  "forest_notes": "There are almost no trees. Sparse grass, sedge and low cushion plants cover the plains, with salt marsh and wet meadow around the lakes. Changpa herders graze goats, sheep and yaks here.",
+  "flagship_species": [
+    "Black-necked Crane",
+    "Kiang (Tibetan Wild Ass)",
+    "Snow Leopard"
+  ],
+  "mammals": [
+    {
+      "name": "Kiang (Tibetan Wild Ass)",
+      "scientific": "Equus kiang",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Himalayan Marmot",
+      "scientific": "Marmota himalayana",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Bharal (Blue Sheep)",
+      "scientific": "Pseudois nayaur",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Tibetan Argali",
+      "scientific": "Ovis ammon hodgsoni",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Tibetan Gazelle",
+      "scientific": "Procapra picticaudata",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Tibetan Wolf",
+      "scientific": "Canis lupus chanco",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Red Fox",
+      "scientific": "Vulpes vulpes",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Snow Leopard",
+      "scientific": "Panthera uncia",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Eurasian Lynx",
+      "scientific": "Lynx lynx",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Woolly Hare",
+      "scientific": "Lepus oiostolus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Large-eared Pika",
+      "scientific": "Ochotona macrotis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Plateau Pika",
+      "scientific": "Ochotona curzoniae",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Tibetan Sandgrouse",
+        "scientific": "Syrrhaptes tibetanus"
+      },
+      {
+        "name": "Tibetan Snowcock",
+        "scientific": "Tetraogallus tibetanus"
+      },
+      {
+        "name": "Lammergeier (Bearded Vulture)",
+        "scientific": "Gypaetus barbatus"
+      },
+      {
+        "name": "Himalayan Griffon",
+        "scientific": "Gyps himalayensis"
+      },
+      {
+        "name": "Golden Eagle",
+        "scientific": "Aquila chrysaetos"
+      },
+      {
+        "name": "Red-billed Chough",
+        "scientific": "Pyrrhocorax pyrrhocorax"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Black-necked Crane",
+        "scientific": "Grus nigricollis",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "comes_from": "Winters lower down in the eastern Himalaya and Tibet",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "comes_from": "Winters on the plains of India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Brown-headed Gull",
+        "scientific": "Chroicocephalus brunnicephalus",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters on the coasts and lakes of India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Great Crested Grebe",
+        "scientific": "Podiceps cristatus",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters on lower lakes in India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black-necked Grebe",
+        "scientific": "Podiceps nigricollis",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters on lower lakes in India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "comes_from": "Winters across the plains of India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Tibetan Sand Plover (Lesser Sand Plover)",
+        "scientific": "Anarhynchus atrifrons",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Winters on the coasts of India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Tern",
+        "scientific": "Sterna hirundo",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Winters on the coasts of the Indian Ocean",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tso_Moriri",
+      "https://en.wikipedia.org/wiki/Tso_Kar",
+      "https://datazone.birdlife.org/site/factsheet/tso-morari-lake-and-adjacent-marshes-iba-india/text",
+      "https://www.keybiodiversityareas.org/site/factsheet/18198",
+      "https://rsistest.ramsar.org/ris/1213"
+    ]
+  },
+  "season": {
+    "open_months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "closed_period": "No closed season has been announced. From November to April it is bitterly cold, Tso Moriri freezes and most places to stay there shut. Hanle can still be visited if the road is clear and a homestay has agreed to host you.",
+    "best_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tso_Moriri",
+      "https://discoverwithdheeraj.com/travel-guide-for-tso-moriri-lake-in-ladakh/",
+      "https://discoverwithdheeraj.com/hanle-village-hidden-gems-ladakh/amp"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Korzok, Tso Moriri",
+      "lat": 32.97,
+      "lng": 78.26,
+      "zones": [
+        "Tso Moriri lake",
+        "Korzok village and monastery"
+      ],
+      "nearest_railway": {
+        "name": null,
+        "code": null,
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Jammu Tawi",
+        "code": "JAT",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Kushok Bakula Rimpochee Airport, Leh",
+        "iata": "IXL",
+        "distance_km": 220
+      },
+      "highway": "NH 3 from Leh to Upshi, then the Indus road by Chumathang to Mahe and on to Korzok",
+      "nearest_town": "Korzok (Leh is 220 to 240 km away)"
+    },
+    {
+      "name": "Tso Kar",
+      "lat": 33.3,
+      "lng": 77.98,
+      "zones": [
+        "Tso Kar and Startsapuk Tso lakes",
+        "Tukje (Thukje) village"
+      ],
+      "nearest_railway": {
+        "name": null,
+        "code": null,
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Jammu Tawi",
+        "code": "JAT",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Kushok Bakula Rimpochee Airport, Leh",
+        "iata": "IXL",
+        "distance_km": null
+      },
+      "highway": "Side road off NH 3 (the Leh–Manali road)",
+      "nearest_town": "Leh"
+    },
+    {
+      "name": "Hanle",
+      "lat": 32.79,
+      "lng": 79.0,
+      "zones": [
+        "Hanle marshes and plains",
+        "Hanle Dark Sky Reserve and observatory"
+      ],
+      "nearest_railway": {
+        "name": null,
+        "code": null,
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Jammu Tawi",
+        "code": "JAT",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Kushok Bakula Rimpochee Airport, Leh",
+        "iata": "IXL",
+        "distance_km": 255
+      },
+      "highway": "NH 3 from Leh to Upshi, then the Indus road by Nyoma and Loma",
+      "nearest_town": "Nyoma (Leh is about 255 km away)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Pay the Ladakh environment fee, or get your permit, first.",
+    "slots": [
+      {
+        "name": "Drive and short walks by the lakes",
+        "time": null,
+        "months": "Mainly May to October",
+        "note": "There are no gate hours. Early morning and late afternoon are best. Drive only by daylight and keep to the road."
+      },
+      {
+        "name": "Stargazing at Hanle",
+        "time": null,
+        "months": "Best on clear, moonless nights",
+        "note": "Bright white lights are not allowed in the Dark Sky Reserve. Use a dim red torch and dip your headlights."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Ladakh environment fee (one time, per person)",
+        "indian_inr": 400,
+        "foreigner_inr": 400,
+        "note": "A wildlife fee of ₹20 per person per day is added, with an optional ₹50 Red Cross gift. Foreign visitors also need a Protected Area Permit, and the agent charges for that.",
+        "as_of": "2026, from travel guides describing the Leh permit site"
+      }
+    ],
+    "extra_costs": "You need a taxi from Leh or your own car. Homestays, camps and guides cost extra. Fill up with fuel before you leave the Leh side.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://www.lahdclehpermit.in/",
+      "authority": "Department of Wildlife Protection, UT of Ladakh; permits and fees by the Leh district administration and LAHDC Leh",
+      "note": "No safari to book. Indians pay the environment fee on the linked site and carry the receipt with photo ID. Foreign visitors need a Protected Area Permit through a registered Leh travel agent, normally as a group of two or more. Hire a car in Leh.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://jtreks.co/ladakh/articles/ladakh-permits-guide",
+      "https://discoverwithdheeraj.com/how-to-get-ladakh-inner-line-permits-online/",
+      "https://www.tribuneindia.com/news/archive/community/rs-400-green-fee-to-enter-ladakh-359116",
+      "https://www.lahdclehpermit.in/",
+      "https://ladakh.gov.in/?p=9693",
+      "https://ladakh.gov.in/?p=61453",
+      "https://newsonair.gov.in/protected-areas-in-jammu-and-kashmir-revised-through-immigration-and-foreigners-second-amendment-order-2026/",
+      "https://ladakh.gov.in/?p=26318",
+      "https://theprint.in/india/foreign-tourists-can-now-stay-overnight-in-ladakhs-high-altitude-hanle-village/1783596",
+      "https://www.iiap.res.in/outreach/hdsr/preserving-dark-skies/regulations-inside-hdsr",
+      "https://www.iiap.res.in/outreach/hdsr/visit-hdsr/",
+      "https://ladakh.gov.in/?p=58922",
+      "https://kashmirlife.net/ladakh-fines-12-bikers-suv-driver-rs-1-70-lakh-for-illegal-off-roading-in-protected-wildlife-areas-443046/",
+      "https://ladakh.gov.in/l-g-vk-saxena-orders-strict-ban-on-single-use-plastics-and-littering-across-ladakh/",
+      "https://travelcoffee.in/blog/leh-to-hanle-to-tso-moriri-route-guide",
+      "https://leh.nic.in/green-fee-shall-continue-to-remain-in-effect-for-domestic-tourists-visiting-leh/"
+    ],
+    "last_verified": null,
+    "collected_on": "2026-12-31"
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Lake View (Tsomoriri)",
+        "address": "Korzok village, Tso Moriri",
+        "phone": null,
+        "website": null,
+        "note": "About 26 rooms facing the lake. Closed in the coldest months. Book through a Leh travel agent."
+      },
+      {
+        "name": "Lake View Guest House",
+        "address": "Korzok village, Tso Moriri",
+        "phone": "01982-264867",
+        "website": null,
+        "note": "Simple rooms by the lake. The number is from an older guide, so check it first."
+      },
+      {
+        "name": "Tsomoriri Camp and Resort",
+        "address": "Near Korzok, Tso Moriri",
+        "phone": "01982-267321",
+        "website": null,
+        "note": "Tented camp for the summer season. Ask about heating and extra blankets."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Padma Homestay (once Sonam Guest House)",
+        "address": "Hanle village",
+        "phone": null,
+        "website": null,
+        "note": "Family homestay in Hanle village. Ask a Leh agent or your driver to book it."
+      },
+      {
+        "name": "Tibetan Argali Homestay",
+        "address": "Tso Kar area",
+        "phone": null,
+        "website": null,
+        "note": "Village homestay close to the lake. Arrange it through a Leh agent."
+      }
+    ],
+    "sources": [
+      "https://www.go2ladakh.in/blogs/?p=189",
+      "https://discoverwithdheeraj.com/index.php/good-hotels-or-accommodation-options-near-tso-moriri-ladakh/",
+      "https://discoverwithdheeraj.com/sonam-guest-house-hanle-detailed-review/",
+      "https://lehladakhtaxis.com/best-hotels-leh-ladakh/homestays-in-ladakh",
+      "https://en.wikipedia.org/wiki/Tso_Kar"
+    ]
+  },
+  "rules": [
+    "Never drive off the road, on the plains or along the lake shore. Fines in 2026 reached ₹50,000 per vehicle",
+    "Watch cranes and other birds from the road and never walk towards them",
+    "Carry the fee receipt or permit and photo ID for check posts",
+    "Do not bring single-use plastic, which can cost a ₹10,000 fine",
+    "No bright white lights at Hanle after dark",
+    "Spend at least two or three nights in Leh before you go up",
+    "Do not chase kiang with a car for photos"
+  ],
+  "confidence_notes": "The list of protected areas for foreign visitors changed on 21 December 2026. Foreign families should ask a registered Leh agent which places they can visit now. Guides disagree on extra permits for Hanle and Umling La, so ask in Leh. Phone numbers at Tso Moriri are old and mobile signal is poor. Take cash, warm clothes, food and medicine, and get medical advice before taking small children this high.",
+  "research_notes": "BOUNDARIES: notified 1987 at about 4,000 sq km. Ladakh has approved a redrawn 9,695 sq km and sent it to the Centre (https://ladakh.gov.in/?p=46002); no final notice found. Incredible India says 1,600. Whether Tso Kar and Hanle lie wholly inside the 1987 line is not certain. DISTRICT: Changthang district (headquarters Nyoma) created 27 April 2026 (https://newsonair.gov.in/five-new-districts-created-in-union-territory-of-ladakh-fulfilling-peoples-long-pending-demand/). FEES: Rs 400 plus Rs 20 a day are from travel guides and match the figures used for Hemis; the foreign figure rests on jtreks and an older Tribune report of a uniform fee. Protected Area Permit cost (one blog says Rs 600) left out. PERMITS: foreigners may stay overnight at Hanle since Sept 2023; one guide still says Hanle is barred. A single permit is only proposed. New order: https://newsonair.gov.in/protected-areas-in-jammu-and-kashmir-revised-through-immigration-and-foreigners-second-amendment-order-2026/ names Changthang as one of four Ladakh sectors; village list not seen. HOURS: Incredible India gives 06:30-08:30 and 15:30-17:30, not real gate hours, so left out. DISTANCES: Leh to Korzok 220-240 km, Leh to Hanle 235-275 km. BIRDS: lists of 34 and 40 species cover Tso Moriri only, so species_count is null. No crane breeding places are given. Argali, gazelle and snow leopard ratings are judgement. STAYS: several places give only private mobiles, left null. The same number 01982-267321 is shown for two camps. Tibetan Argali Homestay is known only from a photo caption. PLASTIC and off-road fines are June and July 2026. CHECK 31 Dec 2026: Type value corrected to wildlife_sanctuary. Wolf changed from LC to VU (IUCN 2023 assessment). partly_open removed, since the area is not shut in winter; the Hanle line moved to closed_period. Permit site confirmed by leh.nic.in and ladakh.gov.in. Sand plover renamed after the split of the Lesser Sand Plover. ₹50,000 off-road fine confirmed."
+}

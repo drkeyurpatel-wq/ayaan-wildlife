@@ -1,0 +1,379 @@
+{
+  "slug": "ranebennur",
+  "name": "Ranebennur Blackbuck Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary (1974)",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Karnataka",
+  "districts": [
+    "Haveri"
+  ],
+  "center": {
+    "lat": 14.63,
+    "lng": 75.7
+  },
+  "area_sq_km": 119,
+  "established": 1974,
+  "summary": "A small sanctuary of scrub, open grassland and old eucalyptus plantations near Ranebennur town, made to protect blackbuck. Visitors take a short forest jeep ride in the early morning or evening to look for herds, jackals and dry-country birds. The great Indian bustard once lived here but has not been seen since about 2002. The Forest Department is clearing eucalyptus to bring back grassland.",
+  "alert": null,
+  "forest_types": [
+    "thorn_scrub",
+    "grassland"
+  ],
+  "forest_notes": "Thorn scrub and grassland, with eucalyptus plantations that are being cut back to restore open grassland.",
+  "flagship_species": [
+    "Blackbuck"
+  ],
+  "mammals": [
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Black-footed Gray Langur",
+      "scientific": "Semnopithecus hypoleucos",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Bengal Monitor"
+  ],
+  "birds": {
+    "species_count": 104,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Sirkeer Malkoha",
+        "scientific": "Taccocua leschenaultii"
+      },
+      {
+        "name": "Large Grey Babbler",
+        "scientific": "Argya malcolmi"
+      },
+      {
+        "name": "Bay-backed Shrike",
+        "scientific": "Lanius vittatus"
+      },
+      {
+        "name": "Red-wattled Lapwing",
+        "scientific": "Vanellus indicus"
+      },
+      {
+        "name": "Black Drongo",
+        "scientific": "Dicrurus macrocercus"
+      },
+      {
+        "name": "Tickell's Blue Flycatcher",
+        "scientific": "Cyornis tickelliae"
+      },
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      },
+      {
+        "name": "Little Grebe",
+        "scientific": "Tachybaptus ruficollis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Pallid Harrier",
+        "scientific": "Circus macrourus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Steppes of Kazakhstan and southern Russia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Montagu's Harrier",
+        "scientific": "Circus pygargus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Eastern Europe and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Rosy Starling",
+        "scientific": "Pastor roseus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia and eastern Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Booted Warbler",
+        "scientific": "Iduna caligata",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia and southern Russia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Kestrel",
+        "scientific": "Falco tinnunculus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and the Himalaya",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://innspub.net/a-preliminary-checklist-of-avifauna-in-hullathi-section-of-ranebennur-blackbuck-sanctuary-haveri-district-karnataka-india/",
+      "https://www.keybiodiversityareas.org/site/factsheet/18230",
+      "https://en.wikipedia.org/wiki/Ranibennur_Blackbuck_Sanctuary",
+      "https://karnatakatourism.org/en/experiences/ranebennur-blackbuck-sanctuary-experience/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is published. April and May are very hot.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://karnatakatourism.org/en/experiences/ranebennur-blackbuck-sanctuary-experience/",
+      "https://www.karnataka.com/tourism/sanctuary/ranebennur-blackbuck-sanctuary/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Sanctuary entrance, near Ranebennur town",
+      "lat": 14.63,
+      "lng": 75.7,
+      "zones": [
+        "Tourism zone"
+      ],
+      "nearest_railway": {
+        "name": "Ranibennur",
+        "code": "RNR",
+        "distance_km": 8
+      },
+      "major_railway": {
+        "name": "Davangere",
+        "code": "DVG",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Hubballi Airport",
+        "iata": "HBX",
+        "distance_km": 108
+      },
+      "highway": "NH 48 (Bengaluru–Hubballi), turn off at Ranebennur",
+      "nearest_town": "Ranebennur (5–8 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep"
+    ],
+    "slots": [
+      {
+        "name": "Morning",
+        "time": "06:00–09:00",
+        "months": "All year",
+        "note": "About 1 hour and 8 km by forest jeep. Early is best."
+      },
+      {
+        "name": "Evening",
+        "time": "16:00–18:00",
+        "months": "All year",
+        "note": "You may wait about 30 minutes for the jeep."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per adult",
+        "indian_inr": 50,
+        "foreigner_inr": 300,
+        "note": "Child: ₹25.",
+        "as_of": "Travel guides, undated, seen December 2026. Not an official list"
+      },
+      {
+        "item": "Forest jeep safari, per person",
+        "indian_inr": 200,
+        "foreigner_inr": null,
+        "note": "About 1 hour.",
+        "as_of": "Visitor report from December 2024"
+      }
+    ],
+    "extra_costs": "Guides and visitors also mention a vehicle charge of about ₹500 for a car. Ask at the counter what applies, because a recent visitor said private cars are not allowed inside.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Karnataka Forest Department, Haveri district",
+      "note": "There is no known official online booking. Get your permit and jeep from the forest staff before you reach the sanctuary entrance, and carry cash and photo ID.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Go to the forest office near the sanctuary early in the morning and ask for an entry permit and a seat on the forest jeep.",
+    "sources": [
+      "https://karnatakatourism.org/en/experiences/ranebennur-blackbuck-sanctuary-experience/",
+      "https://www.karnataka.com/tourism/sanctuary/ranebennur-blackbuck-sanctuary/",
+      "https://traveltriangle.com/blog/places-to-visit-in-haveri/",
+      "https://wanderlog.com/tp/3158/haveri-trip-planner",
+      "https://wanderlog.com/place/details/552700/ranebennur-blackbuck-sanctuary",
+      "https://www.tripadvisor.in/Attraction_Review-g4163525-d4153529-Reviews-Ranebennur_Blackbuck_Sanctuary-Haveri_Haveri_District_Karnataka.html",
+      "https://www.deccanherald.com/india/karnataka/ranebennur-eyes-bustard-return-with-eucalyptus-action-3299414"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Nimba International",
+        "address": "P.B. Road, Ranebennur, Haveri district, Karnataka",
+        "phone": null,
+        "website": null,
+        "note": "Town hotel about 1.5 km from the centre of Ranebennur. Ask for the price before you book."
+      },
+      {
+        "name": "Mallikarjuna Residency",
+        "address": "5th Cross, Mruthyunjaya Nagar, P.B. Road, Ranebennur, Karnataka 581115",
+        "phone": null,
+        "website": null,
+        "note": "Town hotel. Ask for the price before you book."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://ostrovok.ru/hotel/india/devaragudda/mid8702316/hotel_nimba_international/",
+      "https://www.hotele.pl/en/india/ranebennur/mallikarjuna-residency"
+    ]
+  },
+  "rules": [
+    "Stay in the forest jeep unless staff say you may get down",
+    "Do not chase or crowd the blackbuck",
+    "Keep quiet and wear dull colours",
+    "No plastic, fire or smoking"
+  ],
+  "confidence_notes": "Entry, jeep and car charges here come from travel guides and visitors, not the Forest Department, so carry extra cash. Accounts differ on whether private cars may enter. Some visitors saw many blackbuck and others saw none, so go at first light and keep plans flexible. Do not come for bustards or wolves, as neither has been reliably seen for years.",
+  "research_notes": "PRICES: ₹50, ₹25 and ₹300 appear on Karnataka.com and TravelTriangle, with car parking or entry ₹500 (also in a 2021 blog and a 2026 review). The ₹200 jeep is from a December 2024 visitor on Wanderlog. One site says entry is free. HOURS: the guides say open 06:00–18:00; other slots quoted are 06:00–11:30 and 15:30–18:30. OFFICE: one guide names the Gadag division and others Haveri; no office phone was confirmed. A forest rest house on the boundary is mentioned in older pages but booking details were not found. ANIMALS: more than 6,000 blackbuck in the 2005 census, no newer count found. Deccan Herald (December 2024) says wolves were last seen about five years earlier and that six to eight leopards live here, and that nearly 800 hectares of eucalyptus will be removed. BUSTARD: last seen about 2002, so not listed as a bird of the sanctuary. BIRDS: 104 species in the Hullathi section (2023 paper abstract; the paper text also says 52), about 90 in the Key Biodiversity Areas sheet, and more than 200 claimed by Karnataka Tourism. Both harriers are from the Key Biodiversity Areas sheet, kestrels from Karnataka Tourism, and the other two migrants are typical of the area. EVENTS: a golden jubilee week was planned for 2–8 October 2026. Distances: town to sanctuary 5 or 8 km, Hubballi airport 100 or 108 km. The entrance position is the sanctuary centre, not a surveyed gate. Sighting chances, conservation categories, migrant months and origins, and map positions are general guidance and approximate. CHECKED 31 Dec 2026: ₹50/₹25/₹300 seen again on Karnataka.com; a 2021 visitor paid ₹25 each and ₹500 for the car. BirdLife (December 2024) gives nearly 1,000 blackbuck, far below the 6,000 of 2005. Sanctuary was declared on 17 June 1974, so its 50th year was 2024. Centre and area agree with Wikipedia. 'Not confirmed' and 'not found' wording for visitors made plainer. Booking marked not online."
+}

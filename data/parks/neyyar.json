@@ -1,0 +1,474 @@
+{
+  "slug": "neyyar",
+  "name": "Neyyar Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary",
+    "Agasthyamala Biosphere Reserve",
+    "Important Bird Area"
+  ],
+  "state": "Kerala",
+  "districts": [
+    "Thiruvananthapuram"
+  ],
+  "center": {
+    "lat": 8.55,
+    "lng": 77.21
+  },
+  "area_sq_km": 128,
+  "established": 1958,
+  "summary": "A reservoir and forest sanctuary about 30 km from Thiruvananthapuram, below the peak of Agasthyamalai. Most families come for a short boat ride from Neyyar Dam and a stop at the crocodile park. Forest Department treks go deeper into the hills. The old lion safari here has no lions, so do not plan a trip around it.",
+  "forest_types": [
+    "moist_deciduous",
+    "tropical_wet_evergreen",
+    "grassland",
+    "wetland"
+  ],
+  "forest_notes": "Mostly moist mixed deciduous forest on the lower slopes, with evergreen forest, reed brakes and grassland higher up.",
+  "flagship_species": [
+    "Asian Elephant",
+    "Nilgiri Langur",
+    "Mugger Crocodile"
+  ],
+  "mammals": [
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Nilgiri Langur",
+      "scientific": "Semnopithecus johnii",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Nilgiri Tahr",
+      "scientific": "Nilgiritragus hylocrius",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile (seen in the crocodile park)",
+    "King Cobra",
+    "Indian Rock Python"
+  ],
+  "birds": {
+    "species_count": 176,
+    "resident": [
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "White-bellied Treepie",
+        "scientific": "Dendrocitta leucogastra"
+      },
+      {
+        "name": "Nilgiri Wood Pigeon",
+        "scientific": "Columba elphinstonii"
+      },
+      {
+        "name": "Malabar Parakeet",
+        "scientific": "Psittacula columboides"
+      },
+      {
+        "name": "White-cheeked Barbet",
+        "scientific": "Psilopogon viridis"
+      },
+      {
+        "name": "Malabar Whistling Thrush",
+        "scientific": "Myophonus horsfieldii"
+      },
+      {
+        "name": "Crimson-backed Sunbird",
+        "scientific": "Leptocoma minima"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Stork-billed Kingfisher",
+        "scientific": "Pelargopsis capensis"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayan foothills and central India",
+        "flyway": null
+      },
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Large-billed Leaf Warbler",
+        "scientific": "Phylloscopus magnirostris",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Ashy Drongo",
+        "scientific": "Dicrurus leucophaeus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Brown Shrike",
+        "scientific": "Lanius cristatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and East Asia",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "http://old.forest.kerala.gov.in/index.php?option=com_content&task=view&id=93&Itemid=282",
+      "https://datazone.birdlife.org/site/factsheet/neyyar-wildlife-sanctuary-iba-india",
+      "https://en.wikipedia.org/wiki/Neyyar_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closing dates are published. Boats can stop in a dry summer when the reservoir is low.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": "Monday",
+    "no_official_closure": true,
+    "sources": [
+      "https://www.dtpcthiruvananthapuram.com/destination/neyyar-wildlife-sanctuary",
+      "https://ecotourism.forest.kerala.gov.in/searchlistpage/82",
+      "https://en.wikipedia.org/wiki/Neyyar_Wildlife_Sanctuary",
+      "https://www.deccanchronicle.com/nation/in-other-news/270517/services-stopped-as-neyyar-dam-recedes.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Neyyar Dam (boat jetty and crocodile park)",
+      "lat": 8.53,
+      "lng": 77.15,
+      "zones": [
+        "Neyyar reservoir",
+        "Crocodile park",
+        "Kottur and Kappukadu"
+      ],
+      "nearest_railway": {
+        "name": "Thiruvananthapuram Central",
+        "code": "TVC",
+        "distance_km": 30
+      },
+      "major_railway": {
+        "name": "Thiruvananthapuram Central",
+        "code": "TVC",
+        "distance_km": 30
+      },
+      "nearest_airport": {
+        "name": "Thiruvananthapuram International",
+        "iata": "TRV",
+        "distance_km": 35
+      },
+      "highway": "Thiruvananthapuram–Kattakada–Neyyar Dam road",
+      "nearest_town": "Kattakada (10 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "boat",
+      "walking"
+    ],
+    "first_step": "Phone the Neyyar forest office to check that boats are running, and do not go on a Monday.",
+    "slots": [
+      {
+        "name": "Boat trip 1",
+        "time": "10:00",
+        "months": "All year",
+        "note": "About 45 minutes. A boat may wait until there are 10 people."
+      },
+      {
+        "name": "Boat trip 2",
+        "time": "12:00",
+        "months": "All year",
+        "note": null
+      },
+      {
+        "name": "Boat trip 3",
+        "time": "14:00",
+        "months": "All year",
+        "note": null
+      },
+      {
+        "name": "Boat trip 4",
+        "time": "16:00",
+        "months": "All year",
+        "note": "Offices list closing time as 16:00, so ask if this trip is running."
+      },
+      {
+        "name": "Crocodile park",
+        "time": "09:00–16:00",
+        "months": "All year",
+        "note": "One page says it stays open until 17:00."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Reservoir boat trip, per person",
+        "indian_inr": 250,
+        "foreigner_inr": null,
+        "note": "About 45 minutes, passing the deer park and crocodile park. At least 10 people are needed.",
+        "as_of": "District tourism site and Kerala Forest Ecotourism, December 2026 (page undated)"
+      },
+      {
+        "item": "Crocodile park, adult",
+        "indian_inr": 25,
+        "foreigner_inr": 40,
+        "note": "Child ₹15 (Indian) or ₹35 (foreign).",
+        "as_of": "Kerala Forest Ecotourism site, page data from late 2024"
+      },
+      {
+        "item": "Kappukkadu to Kakkaathookki trek, group of 5",
+        "indian_inr": 4000,
+        "foreigner_inr": null,
+        "note": "Starting price. Children up to 13 are not allowed. No treks on Mondays.",
+        "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
+      },
+      {
+        "item": "Agasthyarkoodam peak trek, per person",
+        "indian_inr": 3000,
+        "foreigner_inr": null,
+        "note": "Seasonal trek with a limit of 70 people a day. In 2026 it ran from 14 January to 11 February. Foreign visitors are not permitted. Apply at https://serviceonline.gov.in/trekking.",
+        "as_of": "2026 season"
+      }
+    ],
+    "extra_costs": "A combined trip from the dam to the Kottur elephant centre was reported at ₹500 in August 2025.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://ecotourism.forest.kerala.gov.in/searchlistpage/82",
+      "authority": "Thiruvananthapuram Wildlife Division, Kerala Forest and Wildlife Department",
+      "online": false,
+      "note": "Buy boat tickets at the dam. The district tourism site says there is no online booking for boats, and some forest packages are shown online as not available. Neyyar forest office: +91 8547602970. Wildlife division booking: +91 8547602955.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://ecotourism.forest.kerala.gov.in/searchlistpage/82",
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/344",
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/78",
+      "https://keralaforestecotourism.com/neyyartvm",
+      "https://keralaforestecotourism.com/app/booking/30/Crocodile-park.html",
+      "https://www.dtpcthiruvananthapuram.com/destination/neyyar-wildlife-sanctuary",
+      "https://www.keralatourism.org/ecotourism/trekking-programs/neyyar-packages/21",
+      "http://www.keralatourism.org/images/eco-tourism/e-brochures/e-brochure-old/Thiruvananthapuram-E-Brochure.pdf",
+      "https://www.onmanorama.com/travel/kerala/2025/08/04/what-to-see-in-thiruvananthapuram-beaches-kerala-tourism.html",
+      "https://www.onmanorama.com/travel/kerala/2026/01/14/agasthyarkoodam-kerala-trek-dates-route.html",
+      "https://serviceonline.gov.in/trekking",
+      "https://keralakaumudi.com/en/kerala/general/reason-why-neyyar-lion-safari-park-which-once-had-17-inmates-remains-vacant-wildlife-photographer-explains-1051918"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "KTDC Tamarind Neyyar",
+        "address": "Neyyardam P.O., Kattakada, Thiruvananthapuram",
+        "phone": "+91 471 2272160",
+        "website": "https://www.ktdc.com/tamarind/neyyar",
+        "note": "State-run hotel at the dam with reservoir views. Second number: +91 9400008688."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Kottur ecotourism cottages (Forest Department)",
+        "address": "Kottur, Kattakada, Thiruvananthapuram",
+        "phone": null,
+        "website": "https://www.keralatourism.org/ecotourism/trekking-programs/kottur-ecotourism/37",
+        "note": "Six cottages named after birds. Ask the wildlife division on +91 8547602955 if they are open."
+      }
+    ],
+    "sources": [
+      "https://www.ktdc.com/tamarind/neyyar",
+      "https://www.keralatourism.org/hotels/tamarind-ktdc-easy-hotel/3284",
+      "https://www.keralatourism.org/ecotourism/trekking-programs/kottur-ecotourism/37"
+    ]
+  },
+  "rules": [
+    "Treks only with Forest Department permission and a guide",
+    "Wear the life jacket on every boat",
+    "Do not swim or wade in the reservoir because there are crocodiles",
+    "No plastic or littering"
+  ],
+  "confidence_notes": "Many websites still sell a lion safari at Neyyar, but the last lion died in 2021 and there is no sign that it has reopened. Boat prices for foreign visitors are not published, so ask at the counter. Boats can stop when the reservoir is low. The 2027 dates for the Agasthyarkoodam trek had not been announced by the end of December 2026.",
+  "research_notes": "LION SAFARI: a Central Zoo Authority annual report says the last lion died in June 2021 and the recognition was cancelled; Wikipedia still says open. BOATS: ₹250 is on the district tourism site, a forest listing and Onmanorama (August 2025). Trip times 10, 12, 2 and 4 are from the forest listing. An old brochure priced a two-hour lion, deer and crocodile package at ₹395. MONDAY: closure stated by the district tourism site and the forest treks page. PACKAGES: the Kombai (Nestler's Harbour) stay is ₹10,800 Indian and ₹21,600 foreign on one site, ₹11,780 foreign group on the other, and marked inactive for online maintenance. The Kottamanpuram stay shows ₹9,000 for foreign adults. AGASTHYARKOODAM: the route starts at Bonacaud on the Peppara side. Coordinates in the Wikipedia infobox differ from its text; the text position (8.55, 77.21) is used. The boat-stoppage report is from an earlier dry year (2017). SAFETY RULE on crocodiles is common sense, not an official quote. No homestay with a clean address near the dam was found. Coordinates, station and airport codes, highway numbers, IUCN categories, some road distances, reptile lists, parts of the mammal and resident bird lists, sighting chances and migrant months are general reference details, approximate, and were not each confirmed on a page. All web facts except those from Wikipedia and incredibleindia.gov.in were read as summaries of the pages, not on the pages themselves. CHECKED 31 Dec 2026: ₹250 boat, 09:00–16:00, Monday holiday and offline booking confirmed on the district tourism site. Crocodile park prices confirmed. Phone numbers confirmed in a 2025 Forest Department magazine. No 2027 trek dates found. Wikipedia's pin (8.40, 77.16) lies outside the latitude range in its own text, so the text position is kept. Flyways corrected. 'Not confirmed' and 'not found' wording for visitors made plainer."
+}

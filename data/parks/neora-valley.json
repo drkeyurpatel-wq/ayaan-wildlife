@@ -1,0 +1,437 @@
+{
+  "slug": "neora-valley",
+  "name": "Neora Valley National Park",
+  "type": "national_park",
+  "designations": [
+    "National Park (1986)",
+    "Important Bird Area (BirdLife)",
+    "UNESCO World Heritage tentative list"
+  ],
+  "state": "West Bengal",
+  "districts": [
+    "Kalimpong"
+  ],
+  "center": {
+    "lat": 27.06,
+    "lng": 88.7
+  },
+  "area_sq_km": 88,
+  "established": 1986,
+  "summary": "Steep, misty forest above Lava, close to Sikkim and Bhutan, and one of the wildest corners of the eastern Himalaya. Visitors go in with a permit and guide for a day, by four-wheel-drive along a rough forest road or on foot, mainly for birds and mountain views. Red pandas, black bears and a few tigers live here but are hardly ever seen.",
+  "forest_types": [
+    "montane_temperate",
+    "semi_evergreen",
+    "moist_deciduous"
+  ],
+  "forest_notes": "Sal and mixed forest low down, rising to oak, bamboo and rhododendron forest at about 3,200 m.",
+  "flagship_species": [
+    "Red Panda",
+    "Bengal Tiger"
+  ],
+  "mammals": [
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Yellow-throated Marten",
+      "scientific": "Martes flavigula",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Red Panda",
+      "scientific": "Ailurus fulgens",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Serow",
+      "scientific": "Capricornis sumatraensis thar",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Leopard Cat",
+      "scientific": "Prionailurus bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Golden Cat",
+      "scientific": "Catopuma temminckii",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Clouded Leopard",
+      "scientific": "Neofelis nebulosa",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "King Cobra",
+    "Common Krait",
+    "Green pit vipers"
+  ],
+  "birds": {
+    "species_count": 387,
+    "resident": [
+      {
+        "name": "Satyr Tragopan",
+        "scientific": "Tragopan satyra"
+      },
+      {
+        "name": "Rufous-throated Partridge",
+        "scientific": "Arborophila rufogularis"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Darjeeling Woodpecker",
+        "scientific": "Dendrocopos darjellensis"
+      },
+      {
+        "name": "Bay Woodpecker",
+        "scientific": "Blythipicus pyrrhotis"
+      },
+      {
+        "name": "Golden-throated Barbet",
+        "scientific": "Psilopogon franklinii"
+      },
+      {
+        "name": "Black Eagle",
+        "scientific": "Ictinaetus malaiensis"
+      },
+      {
+        "name": "Hoary-throated Barwing",
+        "scientific": "Actinodura nipalensis"
+      },
+      {
+        "name": "Black-faced Laughingthrush",
+        "scientific": "Trochalopteron affine"
+      },
+      {
+        "name": "Yellow-browed Tit",
+        "scientific": "Sylviparus modestus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Large Hawk-Cuckoo",
+        "scientific": "Hierococcyx sparverioides",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Winters in southern India and South-east Asia",
+        "flyway": null
+      },
+      {
+        "name": "Lesser Cuckoo",
+        "scientific": "Cuculus poliocephalus",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in eastern Africa and southern India",
+        "flyway": "Asian–East African Flyway"
+      },
+      {
+        "name": "Maroon-backed Accentor",
+        "scientific": "Prunella immaculata",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Higher Himalayan forests",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Gold-naped Finch",
+        "scientific": "Pyrrhoplectes epauletta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Higher Himalayan forests",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Fire-tailed Sunbird",
+        "scientific": "Aethopyga ignicauda",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Higher Himalayan slopes",
+        "flyway": "Himalayan altitudinal"
+      }
+    ],
+    "best_birding_months": [
+      3,
+      4,
+      5,
+      10,
+      11,
+      12
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Neora_Valley_National_Park",
+      "https://ebird.org/hotspot/L11277996/media",
+      "https://roundglasssustain.com/photo-stories/birds-neora-valley-national-park",
+      "https://datazone.birdlife.org/site/factsheet/lava--neora-valley-national-park-iba-india/text"
+    ]
+  },
+  "season": {
+    "open_months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "16 June – 15 September every year (monsoon)",
+    "best_months": [
+      10,
+      11,
+      12,
+      3,
+      4
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://offbeatpeak.com/destination/lava-kalimpong-guide/",
+      "https://offbeatpeak.com/destination/dooars-in-monsoon-what-stays-open/",
+      "https://www.millenniumpost.in/bengal/bengal-forests-reopen-for-tourists-after-monsoon-break-entry-fee-restored-676286"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Lava (forest range office for permits)",
+      "lat": 27.09,
+      "lng": 88.66,
+      "zones": [
+        "Chouddu Feri viewpoint",
+        "Kolakham side"
+      ],
+      "nearest_railway": {
+        "name": "New Mal Junction",
+        "code": "NMZ",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": 97
+      },
+      "nearest_airport": {
+        "name": "Bagdogra (Siliguri)",
+        "iata": "IXB",
+        "distance_km": null
+      },
+      "highway": "NH 717A",
+      "nearest_town": "Kalimpong"
+    },
+    {
+      "name": "Samsing",
+      "lat": 26.99,
+      "lng": 88.81,
+      "zones": [
+        "Southern forest near Suntalekhola"
+      ],
+      "nearest_railway": {
+        "name": "Chalsa Junction",
+        "code": "CLD",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bagdogra (Siliguri)",
+        "iata": "IXB",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Chalsa"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking",
+      "jeep"
+    ],
+    "slots": [
+      {
+        "name": "Day visit from Lava",
+        "time": null,
+        "months": "16 Sep – 15 Jun",
+        "note": "Permits are given only on the day of the visit, early in the morning. Be at the Lava range office when it opens. Night stays inside the park are not allowed."
+      },
+      {
+        "name": "Nature Interpretation Centre, Lava",
+        "time": "08:00–12:00 and 13:00–16:00",
+        "months": "16 Sep – 15 Jun",
+        "note": "Closed on Thursdays. These hours are from an older guide."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry fee, per person",
+        "indian_inr": 200,
+        "foreigner_inr": null,
+        "note": "Fees came back in September 2026. Older guides show ₹500 for foreign visitors.",
+        "as_of": "September 2026 (news report), same as the 2023 state list"
+      },
+      {
+        "item": "Guide, per group",
+        "indian_inr": 350,
+        "foreigner_inr": 350,
+        "note": "Needed for the Chouddu Feri viewpoint.",
+        "as_of": "February 2026 news report"
+      },
+      {
+        "item": "Jeep hire from Lava, whole vehicle",
+        "indian_inr": 2000,
+        "foreigner_inr": 2000,
+        "note": "An old rate, so expect to pay more. Fix the price before you start.",
+        "as_of": "March 2022"
+      }
+    ],
+    "extra_costs": "There is also a vehicle fee. Ask for the current rate at Lava.",
+    "advance_booking_window": null,
+    "first_step": "Stay in Lava the night before, then get the permit, guide and vehicle at the forest range office in the morning.",
+    "booking": {
+      "official_url": null,
+      "authority": "West Bengal Forest Department, Gorumara Wildlife Division, Lava range office",
+      "note": "There is no online booking. Get the permit on the morning of your visit at the forest range office in Lava, about 1 km from the jeep stand, or at Samsing. Bring original photo ID and a photocopy. If you stay in Kolakham, you still have to go to Lava for the permit.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://uttarbangasambad.com/west-bengal-forest-entry-fee-reintroduced/",
+      "https://www.millenniumpost.in/bengal/hike-in-rates-jungle-trips-to-cost-more-from-now-532779",
+      "https://www.millenniumpost.in/bengal/forest-dept-promotes-chouddu-feri-as-rachela-remains-closed-649952",
+      "https://uttarbangasambad.com/neora-valley-chowddo-ferry-viewpoint-trekking-tiger-sighting/",
+      "https://uttarbangasambad.com/rachela-viewpoint-rachela-viewpoint-neora-valley-trekking-opens/",
+      "https://offbeatpeak.com/destination/lava-kalimpong-guide/",
+      "https://offbeatpeak.com/destination/kolakham-village-guide/",
+      "https://darjeeling-tourism.com/darj_00017c.htm"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Neora Valley Jungle Camp",
+        "address": "Kolakham, near Lava, Kalimpong district",
+        "phone": "+91 33 2455 0917",
+        "website": "https://helptourism.com/",
+        "note": "Eco camp run by Help Tourism. The number is its Kolkata office."
+      },
+      {
+        "name": "Red Panda Eco Huts",
+        "address": "Kolakham, near Lava, Kalimpong district",
+        "phone": null,
+        "website": null,
+        "note": "Small, simple place facing the park."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Lava Nature Resort (WBFDC)",
+        "address": "Lava, Kalimpong district",
+        "phone": "+91 76040 44479",
+        "website": "https://wbfdc.net/",
+        "note": "Forest corporation cottages. The number is the central booking line in Kolkata."
+      }
+    ],
+    "sources": [
+      "https://wbfdc.net/Kalimpong",
+      "https://site.outlookindia.com/traveller/?p=56344",
+      "https://obeta.ttef.in/my-kolkata/places/ecotourism-venture-neora-valley-jungle-camp-in-kolakham-kalimpong-offers-travellers-a-respite/cid/1839200",
+      "https://www.skyscanner.ie/hotels/india/darjeeling-hotels/red-panda-eco-huts/ht-213299831"
+    ]
+  },
+  "rules": [
+    "Enter only with a permit and a guide",
+    "No night stay inside the park",
+    "No plastic",
+    "Keep together on the trail, as bears live here",
+    "Carry original photo ID and a photocopy"
+  ],
+  "confidence_notes": "The Rachela viewpoint was closed in 2026 and no reopening has been announced, so ask at Lava first. The usual trip is the Chouddu Feri viewpoint, about 14 km from the gate on a dirt road that needs a four-wheel-drive. It had no entry fee in early 2026, and may now charge ₹200. Some guides still show ₹120. Prices for vehicles are old, so carry enough cash.",
+  "research_notes": "AREA: 88 sq km is the original park; an enlarged figure of about 159.9 sq km is sometimes quoted, not confirmed. FEES: 2023 state order (Millennium Post) gives ₹200 for Neora; Uttarbanga Sambad (Sept 2026) says ₹200 per tourist in protected forests from 18 September. A state committee may cut rates. Foreigner ₹500 is March 2022 (darjeeling-tourism). Vehicle entry conflicts: ₹400 (2022) vs ₹120 (2023 trip report); ₹480 is quoted for the Dooars parks and Sandakphu. RACHELA: Uttarbanga Sambad (Oct 2026) says it may open late November after a watchtower, with limited numbers; Dec 2026 report has the forest minister saying no tourism plans for the valley for now. CLOSURE dates for 2026 come from guides plus the state-wide reopening on 16 September; no order naming Neora was seen. Neora Jungle Camp was on the 2026 monsoon closed list. HOURS: guides disagree (06:00–18:00 vs 09:00–16:00) so left out. STATION distance: NJP to Lava 96 to 119 km. NH 717A and New Mal as nearest station are from general knowledge. TIGERS: camera traps have photographed them; the 2022 national count did not credit the park. Wikipedia also lists sloth bear and tahr, left out as doubtful. BIRDS: 387 is the eBird hotspot total; Incredible India says over 260. Winter status of accentor, finch and sunbird is regional knowledge. Help Tourism mobile numbers differ between pages; only the landline that two sources share is given. CHECK 31 Dec 2026: ₹200 entry rests on the 2023 state list and the September 2026 restart; a 2026 guide still shows ₹120 (2022), so a warning was added. Permits at Lava and Samsing confirmed. No report of Rachela reopening by the end of December 2026. Mammals and centre agree with Wikipedia."
+}

@@ -1,0 +1,401 @@
+{
+  "slug": "sri-venkateswara",
+  "name": "Sri Venkateswara National Park",
+  "type": "national_park",
+  "designations": [
+    "National Park",
+    "Seshachalam Biosphere Reserve"
+  ],
+  "state": "Andhra Pradesh",
+  "districts": [
+    "Tirupati"
+  ],
+  "center": {
+    "lat": 13.75,
+    "lng": 79.34
+  },
+  "area_sq_km": 353,
+  "established": 1989,
+  "summary": "Red sandstone hills, deep valleys and waterfalls beside the temple town of Tirupati, in the Seshachalam Biosphere Reserve. Most families visit Talakona, where a forest walk leads to a fall of about 270 ft, the highest in Andhra Pradesh. A Forest Department vehicle safari runs from Kalyani Dam to Pulibonu. This is a place for walks, waterfalls and forest birds. Big animals are here but are seldom seen.",
+  "forest_types": [
+    "dry_deciduous",
+    "moist_deciduous"
+  ],
+  "forest_notes": "Dry deciduous forest with moist deciduous valleys. Red sanders trees and the rare cycad Cycas beddomei grow here.",
+  "flagship_species": [
+    "Yellow-throated Bulbul",
+    "Indian Giant Squirrel",
+    "Gray Slender Loris"
+  ],
+  "mammals": [
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Tufted Grey Langur",
+      "scientific": "Semnopithecus priam",
+      "iucn": "NT",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chousingha (Four-horned Antelope)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Spotted Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Gray Slender Loris",
+      "scientific": "Loris lydekkerianus",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Dhole (Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Golden Gecko",
+    "Gliding lizard (Draco)"
+  ],
+  "birds": {
+    "species_count": 178,
+    "resident": [
+      {
+        "name": "Yellow-throated Bulbul",
+        "scientific": "Pycnonotus xantholaemus"
+      },
+      {
+        "name": "Grey-fronted Green Pigeon",
+        "scientific": "Treron affinis"
+      },
+      {
+        "name": "Blue-faced Malkoha",
+        "scientific": "Phaenicophaeus viridirostris"
+      },
+      {
+        "name": "Yellow-browed Bulbul",
+        "scientific": "Acritillas indica"
+      },
+      {
+        "name": "Indian Scimitar Babbler",
+        "scientific": "Pomatorhinus horsfieldii"
+      },
+      {
+        "name": "Loten's Sunbird",
+        "scientific": "Cinnyris lotenius"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Large Hawk-Cuckoo",
+        "scientific": "Hierococcyx sparverioides",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Himalaya",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sri_Venkateswara_National_Park"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is published. Waterfall paths can be shut after heavy rain, which is most likely from October to December.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/andhra-pradesh/tirupati/sri-venkateswara-national-park",
+      "https://www.incredibleindia.gov.in/en/andhra-pradesh/tirupati/talakona-waterfall",
+      "https://templesmap.com/tirupati-talakona-waterfalls-open-timings-entry-and-current-status/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Talakona (Nerabailu village)",
+      "lat": 13.81,
+      "lng": 79.22,
+      "zones": [
+        "Talakona waterfall",
+        "Forest walks"
+      ],
+      "nearest_railway": {
+        "name": "Tirupati",
+        "code": "TPTY",
+        "distance_km": 58
+      },
+      "major_railway": {
+        "name": "Tirupati",
+        "code": "TPTY",
+        "distance_km": 58
+      },
+      "nearest_airport": {
+        "name": "Tirupati Airport",
+        "iata": "TIR",
+        "distance_km": null
+      },
+      "highway": "State roads from Tirupati through Bhakarapet",
+      "nearest_town": "Pileru (49 km) or Tirupati (58 km)"
+    },
+    {
+      "name": "Kalyani Dam (Rangampet)",
+      "lat": 13.65,
+      "lng": 79.27,
+      "zones": [
+        "Kalyani Dam to Pulibonu vehicle safari"
+      ],
+      "nearest_railway": {
+        "name": "Tirupati",
+        "code": "TPTY",
+        "distance_km": 15
+      },
+      "major_railway": {
+        "name": "Tirupati",
+        "code": "TPTY",
+        "distance_km": 15
+      },
+      "nearest_airport": {
+        "name": "Tirupati Airport",
+        "iata": "TIR",
+        "distance_km": null
+      },
+      "highway": "NH 71 (Tirupati to Pileru side)",
+      "nearest_town": "Tirupati (15 km)"
+    },
+    {
+      "name": "Mamandur",
+      "lat": 13.75,
+      "lng": 79.45,
+      "zones": [
+        "Forest trails and waterfalls"
+      ],
+      "nearest_railway": {
+        "name": "Tirupati",
+        "code": "TPTY",
+        "distance_km": 25
+      },
+      "major_railway": {
+        "name": "Tirupati",
+        "code": "TPTY",
+        "distance_km": 25
+      },
+      "nearest_airport": {
+        "name": "Tirupati Airport",
+        "iata": "TIR",
+        "distance_km": null
+      },
+      "highway": "NH 716 (Tirupati to Kadapa)",
+      "nearest_town": "Tirupati (25 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking",
+      "jeep"
+    ],
+    "slots": [
+      {
+        "name": "Talakona waterfall and forest walk",
+        "time": "Sunrise to sunset",
+        "months": "All year, unless rain closes the path",
+        "note": "Arrive in the morning. Some guides say entry ends at 17:00."
+      },
+      {
+        "name": "Kalyani Dam to Pulibonu vehicle safari",
+        "time": "06:00–17:00",
+        "months": "All year, unless rain closes the track",
+        "note": "About 15 km. Runs as trips for a group, so agree a time when you phone."
+      },
+      {
+        "name": "National park visiting hours",
+        "time": "08:30–17:30",
+        "months": "All year",
+        "note": "General hours given by the national tourism site."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Kalyani Dam to Pulibonu safari, per vehicle (up to 10 people)",
+        "indian_inr": 2000,
+        "foreigner_inr": null,
+        "note": "About ₹200 each for a full group. No separate rate for foreign visitors is given.",
+        "as_of": "Vanadarshani site, seen December 2026; undated"
+      }
+    ],
+    "extra_costs": "Talakona has no official published entry fee. Guides say anything from free to ₹50 for an adult, so carry cash. Parking or vehicle entry there is quoted at ₹10–20 for a bike and ₹30–100 for a car.",
+    "advance_booking_window": null,
+    "first_step": "Choose the Talakona walk or the Kalyani Dam safari, then phone to check it is open.",
+    "booking": {
+      "official_url": null,
+      "authority": "Andhra Pradesh Forest Department (Tirupati)",
+      "note": "Pay for Talakona at the forest checkpost. A site called Vanadarshani shows rooms and the vehicle safari and says it belongs to the Tirupati forest office. That is not confirmed by a government page. Phone the Forest Department in Tirupati on 94408 10287 before you pay anyone online.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://vanadarshani.com/junglesafari-kalyanidam-pulibonu",
+      "https://vanadarshani.com/talakonawaterfalls",
+      "https://vanadarshani.com/terms-conditions",
+      "https://rural.tourism.gov.in/Talakona-Eco-Tourism.html",
+      "http://www.aptourism.gov.in/k2-separator/k2/item/42-talakonawaterfall",
+      "https://www.incredibleindia.gov.in/en/andhra-pradesh/tirupati/sri-venkateswara-national-park",
+      "https://www.incredibleindia.gov.in/en/andhra-pradesh/tirupati/talakona-waterfall",
+      "https://traveltriangle.com/blog/talakona-falls",
+      "https://www.gosahin.com/places-to-visit/talakona-waterfall/",
+      "https://myholidayhappiness.com/place/andhra-pradesh/tirupati/talakona-waterfall",
+      "https://forests.ap.gov.in/tourism_center.php",
+      "https://forests.ap.gov.in/contactlist.html"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Taj Tirupati",
+        "address": "260 1B Tanapalli Road, Tirupati, Andhra Pradesh 517501",
+        "phone": "+91 877 225 6666",
+        "website": "https://www.tajhotels.com/en-in/hotels/taj-tirupati",
+        "note": "Five-star hotel in the city."
+      },
+      {
+        "name": "Fortune Select Grand Ridge",
+        "address": "Tiruchanoor Road, Shilparamam, Tirupati, Andhra Pradesh 517501",
+        "phone": "+91 877 222 1818",
+        "website": null,
+        "note": "Large full-service hotel on the edge of the city."
+      },
+      {
+        "name": "Ekanté Bliss",
+        "address": "19-3-45, near Ramanuja Circle, Renigunta Road, Tirupati, Andhra Pradesh 517501",
+        "phone": "+91 877 223 7773",
+        "website": null,
+        "note": "City hotel in the same group as the Taj."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Talakona forest log huts and dormitory",
+        "address": "Talakona, Nerabailu village, Yerravaripalem mandal, Tirupati district, Andhra Pradesh",
+        "phone": "94408 10287",
+        "website": null,
+        "note": "Simple forest rooms beside the falls. Check-in 12:00, check-out 11:00. No alcohol. The number is the Forest Department office in Tirupati."
+      },
+      {
+        "name": "Mamandur eco-cottages",
+        "address": "Mamandur, Tirupati to Kadapa road, Tirupati district, Andhra Pradesh",
+        "phone": null,
+        "website": null,
+        "note": "Forest cottages and camping about 25 km from Tirupati."
+      }
+    ],
+    "sources": [
+      "https://www.tajhotels.com/en-in/hotels/taj-tirupati",
+      "https://www.tajhotels.com/en-in/destination/hotels-in-tirupati",
+      "https://www.travelagewest.com/Hotels/Tirupati-India/Fortune-Select-Grand-Ridge-p6659706",
+      "https://vanadarshani.com/Accomodation",
+      "https://vanadarshani.com/terms-conditions",
+      "https://www.deccanchronicle.com/southern-states/andhra-pradesh/mamandur-forest-treks-offers-blend-of-nature-history-and-adventure-1961651"
+    ]
+  },
+  "rules": [
+    "Do not trek in the Seshachalam hills without forest permission. The department acts against illegal treks",
+    "Stay on the marked path to the falls, as the rocks are slippery",
+    "Do not climb the rocks or jump into the pools",
+    "Keep children close on forest paths, as leopards live here",
+    "Do not feed the monkeys, and keep food out of sight",
+    "No alcohol, and take plastic back with you"
+  ],
+  "confidence_notes": "Talakona entry fees and closing times differ from guide to guide, and none is official. Arrive in the morning and carry cash. The path to the falls can be closed after heavy rain. The vehicle safari price is undated, so confirm it by phone. The old rope walk at Talakona may no longer be open, so do not plan your day around it.",
+  "research_notes": "BOOKING SITE: vanadarshani.com presents itself as the Sub-DFO Tirupati site (rooms, safari, Aare, Mamandur, Ubbalamadugu, Jungle Book). Only third-party guides call it the Forest Department portal; no government page naming it was found, so official_url is null. If a government link is found, set it and confirmed_official true. PHONES: 94946 51729 is given on that site both for Talakona enquiries and as the Forest Beat Officer, Bakarapeta. CBET Talakona +91 89191 50488 is on its contact page. 0877-2243306 is the tourism information bureau on an old AP Tourism page. TALAKONA FEES: free, ₹20, ₹25, ₹50 and ₹50/₹300 (foreigners, one tour operator only) were all seen. The foreigner figure is not used. Sister site Aare falls charges ₹20 local and ₹50 non-local. ROOMS: ₹600–1,500 for a log hut and up to ₹5,000 for a dormitory, all old. ENTRY CUT-OFF: 17:00 is in the Vanadarshani terms, mostly about Mamandur. CLOSURES: none official found. The Annamayya footpath to Tirumala is closed because of wildlife, but it is a pilgrim path and not a park route. COORDINATES: park and Talakona from Wikipedia; Kalyani Dam and Mamandur are estimates. HIGHWAYS: NH 71 and NH 716 are general knowledge. LARGE HAWK-CUCKOO: listed for the park by Wikipedia; winter status and months are general knowledge. LIZARD: source says gliding lizard, Draco. DISTRICT: Wikipedia gives Tirupati only; the park may also touch a neighbouring district. White-rumped Vulture is a historic record and is left out. SIGHTING CHANCES are estimates. CHECKED 31 December 2026: Removed 'no resident tigers': a tiger was photographed in the wider Seshachalam forests in 2025 (Hans India, Deccan Chronicle). Talakona fee moved out of the price list because no official figure exists. booking.online set to false. Phone changed to the Sub-DFO Tirupati office mobile on the state Forest Department contact list. The number removed from the stay belonged to a single beat officer; 0877-2243306 came from an old page. Vanadarshani's contact page carries the same Sub-DFO number, which supports its claim, but no government page names the site. Centre, area and safari price agree with other pages."
+}

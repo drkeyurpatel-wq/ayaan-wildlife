@@ -1,0 +1,524 @@
+{
+  "slug": "madhav",
+  "name": "Madhav National Park (Tiger Reserve)",
+  "type": "tiger_reserve",
+  "designations": [
+    "National Park",
+    "Tiger Reserve",
+    "Sakhya Sagar Ramsar site",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Madhya Pradesh",
+  "districts": [
+    "Shivpuri"
+  ],
+  "center": {
+    "lat": 25.48,
+    "lng": 77.69
+  },
+  "area_sq_km": 375,
+  "established": 1958,
+  "summary": "Madhav is a quiet forest and lake park on the edge of Shivpuri, once a hunting ground of the Scindia rulers of Gwalior. Tigers were brought back in 2023 and it became a tiger reserve in March 2025. Visitors take a jeep safari of up to three hours, or visit the old Sailing Club beside Sakhya Sagar lake to look for crocodiles and winter birds. There are only about a dozen tigers, so treat a sighting as a bonus.",
+  "forest_types": [
+    "dry_deciduous",
+    "grassland",
+    "wetland"
+  ],
+  "forest_notes": "Dry forest of kardhai (Anogeissus pendula), salai and khair, with open grass around two old lakes.",
+  "flagship_species": [
+    "Bengal Tiger",
+    "Mugger Crocodile",
+    "Chinkara"
+  ],
+  "mammals": [
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Chinkara (Indian Gazelle)",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Grey Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile",
+    "Bengal Monitor"
+  ],
+  "birds": {
+    "species_count": 227,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Indian Paradise Flycatcher",
+        "scientific": "Terpsiphone paradisi"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Indian Robin",
+        "scientific": "Copsychus fulicatus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and the Tibetan plateau",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greylag Goose",
+        "scientific": "Anser anser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Mallard",
+        "scientific": "Anas platyrhynchos",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Pochard",
+        "scientific": "Aythya ferina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/18310-madhav-national-park",
+      "https://rsis.ramsar.org/ris/2483",
+      "https://en.wikipedia.org/wiki/Madhav_National_Park"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "1 July – 30 September (monsoon), the closure used for tiger reserves across Madhya Pradesh",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": "Not certain. Portal notices mention Fridays and Wednesday afternoons, so ask the park office",
+    "sources": [
+      "https://www.deccanchronicle.com/nation/madhya-pradesh-to-hike-entry-fees-for-tiger-reserves-and-national-parks-from-october-1-1889258",
+      "https://peoplesupdate.com/safari-in-mps-tiger-reserve-and-national-parks-will-be-expensive-ticket-rates-will-increase-by-10-from-october-1",
+      "https://www.mpforest.gov.in/img/files/NP_Madhav.pdf"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Bharkuli Gate",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Safari gate used since December 2024"
+      ],
+      "nearest_railway": {
+        "name": "Shivpuri",
+        "code": "SVPI",
+        "distance_km": 7
+      },
+      "major_railway": {
+        "name": "Gwalior Junction",
+        "code": "GWL",
+        "distance_km": 120
+      },
+      "nearest_airport": {
+        "name": "Gwalior",
+        "iata": "GWL",
+        "distance_km": 120
+      },
+      "highway": null,
+      "nearest_town": "Shivpuri"
+    },
+    {
+      "name": "Jhansi Road Gate",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Entrance on the old Jhansi road"
+      ],
+      "nearest_railway": {
+        "name": "Shivpuri",
+        "code": "SVPI",
+        "distance_km": 7
+      },
+      "major_railway": {
+        "name": "Gwalior Junction",
+        "code": "GWL",
+        "distance_km": 120
+      },
+      "nearest_airport": {
+        "name": "Gwalior",
+        "iata": "GWL",
+        "distance_km": 120
+      },
+      "highway": "Old NH 25 (Jhansi–Shivpuri road)",
+      "nearest_town": "Shivpuri"
+    },
+    {
+      "name": "Gwalior Road Gate",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Entrance on the Shivpuri to Gwalior road"
+      ],
+      "nearest_railway": {
+        "name": "Shivpuri",
+        "code": "SVPI",
+        "distance_km": 7
+      },
+      "major_railway": {
+        "name": "Gwalior Junction",
+        "code": "GWL",
+        "distance_km": 120
+      },
+      "nearest_airport": {
+        "name": "Gwalior",
+        "iata": "GWL",
+        "distance_km": 120
+      },
+      "highway": "Old NH 3 (Agra–Mumbai road)",
+      "nearest_town": "Shivpuri"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep"
+    ],
+    "slots": [
+      {
+        "name": "Morning",
+        "time": "06:00–11:30",
+        "months": "Oct–Nov",
+        "note": null,
+        "in_months": [
+          10,
+          11
+        ]
+      },
+      {
+        "name": "Afternoon",
+        "time": "15:00–18:00",
+        "months": "Oct–Nov",
+        "note": null,
+        "in_months": [
+          10,
+          11
+        ]
+      },
+      {
+        "name": "Morning",
+        "time": "06:20–11:30",
+        "months": "Dec–Jan",
+        "note": null,
+        "in_months": [
+          12,
+          1
+        ]
+      },
+      {
+        "name": "Afternoon",
+        "time": "15:00–18:00",
+        "months": "Dec–Jan",
+        "note": null,
+        "in_months": [
+          12,
+          1
+        ]
+      },
+      {
+        "name": "Morning",
+        "time": "Entry from 06:10",
+        "months": "Feb–Mar",
+        "note": "Exit time not confirmed. Check your permit.",
+        "in_months": [
+          2,
+          3
+        ]
+      },
+      {
+        "name": "Morning",
+        "time": "05:30–11:00",
+        "months": "Apr–Jun",
+        "note": null,
+        "in_months": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "name": "Afternoon",
+        "time": "15:30–19:00",
+        "months": "Apr–Jun",
+        "note": null,
+        "in_months": [
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Vehicle entry for a safari of up to three hours",
+        "indian_inr": 750,
+        "foreigner_inr": null,
+        "note": "Vehicle hire is extra if you use a park jeep.",
+        "as_of": "December 2024 news report"
+      },
+      {
+        "item": "Guide",
+        "indian_inr": 360,
+        "foreigner_inr": null,
+        "note": "Per vehicle. A guide is needed.",
+        "as_of": "December 2024 news report"
+      },
+      {
+        "item": "Sailing Club visit by electric vehicle, three people",
+        "indian_inr": 200,
+        "foreigner_inr": null,
+        "note": "₹300 for six people.",
+        "as_of": "December 2024 news report"
+      }
+    ],
+    "extra_costs": "Fees across Madhya Pradesh parks went up by about 10% in October 2025, so expect to pay more than these older amounts. The portal adds a ₹50 service charge.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://forest.mponline.gov.in/",
+      "authority": "Madhya Pradesh Forest Department (permits sold through the MPOnline portal)",
+      "note": "Choose Madhav National Park on the portal, then pick a gate and slot. Tickets are not refunded, so first ask the park office if a safari vehicle is free. If none is free, the park may let you use your own. Park office, Shivpuri: 07492-223379.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://forest.mponline.gov.in/",
+      "https://forest.mponline.gov.in/Tier2Forest/SelectTripCategoryEntryNew.aspx?T=Tier2&ParkID=MNP",
+      "https://www.etvbharat.com/hi/!state/shivpuri-madhav-national-park-open-tiger-safari-guidelines-facilities-and-fees-madhya-pradesh-news-mps24122502319",
+      "https://www.etvbharat.com/hi/state/mp-same-timing-for-wildlife-sanctuary-and-tiger-reserves-safari-from-1-october-2026-mps26091604615",
+      "https://www.mpforest.gov.in/img/files/NP_Madhav.pdf",
+      "https://indianmasterminds.com/news/madhya-pradesh-jungle-safari-rules-amended-154734/",
+      "https://peoplesupdate.com/safari-in-mps-tiger-reserve-and-national-parks-will-be-expensive-ticket-rates-will-increase-by-10-from-october-1",
+      "https://indianmasterminds.com/news/ifs-forest/mp-night-safari-ban-tiger-reserves-supreme-court-order-2025-164709/",
+      "https://www.freepressjournal.in/bhopal/jyotiraditya-scindia-launches-safari-vehicles-takes-ride-at-madhav-tiger-reserve-watch",
+      "https://www.amarujala.com/madhya-pradesh/madhav-tiger-reserve-shivpuri-tigress-mt3-two-cubs-tiger-count-11-2026-10-25",
+      "https://www.mptourism.com/destination-shivpuri.php"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "MPT Tourist Village, Shivpuri",
+        "address": "Near Bhadaiya Kund, Shivpuri, Madhya Pradesh 473551",
+        "phone": "07492-223760",
+        "website": "https://mpstdc.com/accommodation/Shivpuri/MPT-Tourist-Village-",
+        "note": "State tourism stay close to the lakes. The district website prints the number as 07492-233760."
+      },
+      {
+        "name": "Tranquility Farmstay",
+        "address": "Gill Farms, Jhansi Road, Karai, Shivpuri, Madhya Pradesh",
+        "phone": "+91 78984 10647",
+        "website": "https://www.mptourism.com/homestays/index.php?route=hotel%2Fdetails&product_id=181",
+        "note": "Farm homestay on the state tourism homestay list."
+      }
+    ],
+    "sources": [
+      "https://www.mptourism.com/destination-shivpuri.php",
+      "https://shivpuri.nic.in/en/accommodation/tourist-village-shivpuri/",
+      "https://www.mptourism.com/homestays/index.php?route=hotel%2Fdetails&product_id=181"
+    ]
+  },
+  "rules": [
+    "Motorbikes are not allowed",
+    "Take a guide in every vehicle",
+    "Stay in the vehicle",
+    "Keep well back from the lake edge because of crocodiles",
+    "No littering",
+    "Mobile phones are barred in the core tourism areas of tiger reserves by a November 2025 Supreme Court order"
+  ],
+  "confidence_notes": "Prices are from December 2024 and the foreigner fee is not confirmed, so trust the amount on the portal. The booking pages carry notices about a Friday closure and a Wednesday half day. We could not confirm which applies now, so ask before you pay. Safari hours are the common Madhya Pradesh hours for 2026 and may differ here. The reserve closes from July to September. Phone the park office to confirm your gate, hours and vehicle.",
+  "research_notes": "Fee conflict: 1,500 per vehicle (2017-18 PDF), 750 (ETV Bharat, Dec 2024), and a state rule setting Madhav's core fee at 50% of standard (about 1,320 at 2025-26 rates). ETV Oct 2026 hours article does not name Madhav though it says all tiger reserves and sanctuaries. The park office number is from the 2017-18 official PDF and may have changed. Area 375 sq km is the national park (Wikipedia and MP Tourism say 354); the tiger reserve with buffer was reported as 1,751 sq km but core and buffer figures in the news do not add up, so it is not used. Centre is BirdLife's point; Wikipedia's 25.50, 77.82 looks too far east. Bharkuli may be the same as one of the two older gates; no gate coordinates found. Highway numbers are the old ones. Boating at Sakhya Sagar is advertised by MP Tourism but not confirmed for 2026. Tigers: 11 in October 2026 after two cubs. Portal has a 'closed on Fridays' notice that seems to belong to Van Vihar; not shown. BirdLife migrants are given as groups ('geese'), so bar-headed and greylag are inferred. Sonchiraiya Hotel, Circular Road, has no phone from an official source.\nChecked 2026-12-31: weekly closure is now shown as uncertain. The Madhav (MNP) permit page itself carries the Friday notice, and the MP portal banner says tiger reserves have a half day off on Wednesday. The first version hid the Friday notice.\nChecked 2026-12-31: portal page says a private vehicle may be allowed at buffer rates if no registered vehicle is free, and shows a ₹50 service charge. Both added.\nChecked 2026-12-31: ₹750 and ₹360 match the ETV report of December 2024. Office phone matches the official PDF. phone rule added from LiveLaw report of the 17 Nov 2025 Supreme Court directions."
+}

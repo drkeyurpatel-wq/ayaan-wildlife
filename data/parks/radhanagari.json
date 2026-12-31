@@ -1,0 +1,345 @@
+{
+  "slug": "radhanagari",
+  "name": "Radhanagari Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife sanctuary (1958, renamed 1985)",
+    "Part of the Western Ghats UNESCO World Heritage Site",
+    "Important Bird Area"
+  ],
+  "state": "Maharashtra",
+  "districts": [
+    "Kolhapur"
+  ],
+  "center": {
+    "lat": 16.38,
+    "lng": 73.96
+  },
+  "area_sq_km": 351.16,
+  "established": 1958,
+  "summary": "Maharashtra's oldest wildlife sanctuary, often called Dajipur, in the wet hills west of Kolhapur. It is known for herds of gaur, the huge wild cattle also called Indian bison. Visitors ride a shared forest van or jeep from the Dajipur gate on a morning trip. It is also a lovely place for hornbills and other hill birds.",
+  "forest_types": [
+    "semi_evergreen",
+    "moist_deciduous",
+    "grassland"
+  ],
+  "forest_notes": "Hill forest broken by open rocky plateaus, between the Radhanagari and Kalammawadi reservoirs.",
+  "flagship_species": [
+    "Gaur"
+  ],
+  "mammals": [
+    {
+      "name": "Gaur (Indian Bison)",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Dhole (Indian Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Malabar Pit Viper"
+  ],
+  "birds": {
+    "species_count": 264,
+    "resident": [
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Nilgiri Wood Pigeon",
+        "scientific": "Columba elphinstonii"
+      },
+      {
+        "name": "Yellow-browed Bulbul",
+        "scientific": "Acritillas indica"
+      },
+      {
+        "name": "Malabar Whistling Thrush",
+        "scientific": "Myophonus horsfieldii"
+      },
+      {
+        "name": "Crimson-backed Sunbird",
+        "scientific": "Leptocoma minima"
+      },
+      {
+        "name": "Sri Lanka Frogmouth",
+        "scientific": "Batrachostomus moniliger"
+      },
+      {
+        "name": "Dusky Eagle-Owl",
+        "scientific": "Ketupa coromanda"
+      },
+      {
+        "name": "Speckled Piculet",
+        "scientific": "Picumnus innominatus"
+      },
+      {
+        "name": "Malabar Lark",
+        "scientific": "Galerida malabarica"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Blue Robin",
+        "scientific": "Larvivora brunnea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia, Siberia and the Himalayas",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Radhanagari_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "Closed for the monsoon from June to the end of October. The forest roads shut in the rains.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weekly_closure": "Not clear. The state tourism site says Monday, a travel guide says Tuesday",
+    "sources": [
+      "https://www.mypunepulse.com/?p=115404",
+      "https://radhanagariwildlifesanctuary.in/booking/safari",
+      "https://www.trawell.in/maharashtra/kolhapur/radhanagari-dajipur-wildlife-sanctuary",
+      "https://www.outlooktraveller.com/amp/story/explore-maharashtra/this-hidden-sanctuary-in-maharashtra-is-home-to-indias-largest-wild-bison"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Dajipur",
+      "lat": 16.38,
+      "lng": 73.86,
+      "zones": [
+        "Dajipur safari route"
+      ],
+      "nearest_railway": {
+        "name": "Kolhapur (Shri Chhatrapati Shahu Maharaj Terminus)",
+        "code": "KOP",
+        "distance_km": 55
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Kolhapur Airport",
+        "iata": "KLH",
+        "distance_km": 60
+      },
+      "highway": "SH 116, Kolhapur–Radhanagari–Dajipur road",
+      "nearest_town": "Radhanagari"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "canter"
+    ],
+    "slots": [
+      {
+        "name": "Safari van",
+        "time": "06:00–14:00",
+        "months": "Nov–May",
+        "note": "Go at the start for the best chance of gaur."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Safari van, up to 8 people",
+        "indian_inr": 1800,
+        "foreigner_inr": null,
+        "note": "Works out at ₹225 a person when full. Another guide gives ₹1,900. Foreign visitors should ask for their rate.",
+        "as_of": "Checked December 2026"
+      },
+      {
+        "item": "Entry, adult",
+        "indian_inr": 100,
+        "foreigner_inr": null,
+        "note": "₹50 for a child aged 6 to 12. Older guides say ₹50 an adult.",
+        "as_of": "Travel site, checked December 2026"
+      }
+    ],
+    "extra_costs": "Guides mention about ₹300 for a forest guide and ₹100 for a private car. Private jeep operators charge about ₹2,500 or more.",
+    "advance_booking_window": null,
+    "first_step": "Call the Kolhapur wildlife office to reserve a morning safari.",
+    "booking": {
+      "official_url": null,
+      "authority": "Deputy Conservator of Forests (Wildlife), Kolhapur",
+      "note": "Ask the wildlife office at Bindu Chowk, Ganji Galli, Kolhapur, on 0231-2542766 how to reserve. Safari forms on the web may only be a request, so wait for a call or message back before you travel. You can also ask at the Dajipur gate.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://radhanagariwildlifesanctuary.in/booking/safari",
+      "https://www.businessessanctuary.com/radhanagari-wildlife-sanctuary-maharashtra/",
+      "https://hiddenroutes.in/guide/radhanagari-wildlife-sanctuary-bison-and-birding-guide",
+      "https://www.roaring-india.com/radhanagari-wildlife-sanctuary-dajipur-jungle-safari-gate",
+      "https://en.wikipedia.org/wiki/Radhanagari_Wildlife_Sanctuary",
+      "https://www.trawell.in/maharashtra/kolhapur/radhanagari-dajipur-wildlife-sanctuary"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Nimbus Park Resort",
+        "address": "Kariwade, Taluka Radhanagari, Kolhapur district",
+        "phone": "+91 95292 41005",
+        "website": "https://www.nimbuspark.com/",
+        "note": "Resort between the backwaters and Dajipur."
+      },
+      {
+        "name": "Niralay Resort",
+        "address": "Kalammawadi Dam Road, Radhanagari, Kolhapur district",
+        "phone": "+91 96657 77677",
+        "website": null,
+        "note": "Small resort near the reservoir."
+      },
+      {
+        "name": "Dajipur Wild Safari",
+        "address": "Kolhapur–Radhanagari Road, Radhanagari 416212",
+        "phone": "+91 94032 33376",
+        "website": null,
+        "note": "Simple stay near the forest. Call ahead to confirm."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Dajipur Forest Guest House",
+        "address": "Dajipur, Kolhapur district",
+        "phone": "0231-2542766",
+        "website": null,
+        "note": "One room and three tents, with no food. Reserve about a week ahead with the wildlife office in Kolhapur."
+      }
+    ],
+    "sources": [
+      "https://www.nimbuspark.com/",
+      "https://www.instagram.com/niralay__resort/",
+      "https://www.google.com/travel/hotels/entity/ChoIrLCw3IaXo7_3ARoNL2cvMTFoMXo1c3g1chAE",
+      "https://www.outlooktraveller.com/destinations/india/quick-guide-radhanagari-wildlife-sanctuary-maharashtra"
+    ]
+  },
+  "rules": [
+    "Stay inside the vehicle on the safari route.",
+    "Keep well away from gaur, even when they look calm.",
+    "Do not leave litter in the forest.",
+    "Carry food and water, as there is little to buy near the gate."
+  ],
+  "confidence_notes": "The weekly holiday is not clear: some say Monday, others Tuesday, so ask before you go. Safari hours and fees also differ between guides. Plan for the morning. The forest guest house details are several years old. Call the Kolhapur wildlife office before you drive out, above all in early November, when opening depends on the state of the roads.",
+  "research_notes": "radhanagariwildlifesanctuary.in calls itself Maharashtra Eco-Tourism and gives a DFO mobile 8668817372, but no government page seen names that site and kolhapurtourism.org points to radhanagari.in, so official_url is null and the mobile is not shown. Its notice said closed to end of October. Reopened 1 November 2024. Tourists on safari on 2 November 2026 reportedly saw a tiger (STR-T10), so it was open for 2026-27. Other hours seen: 06:00 to 18:00; passes 07:00 to 14:30; 06:00 to 10:00 and 14:30 to 18:00. One guide gives closure 15 June to 15 October. Gate coordinates are those of Dajipur village on Wikipedia. Distances to Kolhapur range 46 to 65 km. Safari van mapped to canter. Kolhapur railway full name from general knowledge. UNESCO 2012. Guest house and office phone are old (also on Wikipedia). Ekant Homestay and the PWD rest house left out for thin or old sources. Two male tigers recorded in the area, so rare is right.\nCHECK 2026-12-31:\n- Weekly closure was a flat Tuesday; the state tourism page says Monday, Trawell says the ticket counter shuts on Tuesday. Conflict now shown.\n- Trawell gives 1,900 for the safari and 50 a person; first added to the note.\n- Season (June to October closed), centre, area and year confirmed. Tourists saw a tiger on 2 Nov 2026, so the season is open.\n- Office phone and resort numbers not matched in a second source."
+}

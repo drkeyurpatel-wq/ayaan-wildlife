@@ -1,0 +1,459 @@
+{
+  "slug": "debrigarh",
+  "name": "Debrigarh Wildlife Sanctuary (Hirakud)",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary",
+    "Important Bird Area"
+  ],
+  "state": "Odisha",
+  "districts": [
+    "Bargarh"
+  ],
+  "center": {
+    "lat": 21.56,
+    "lng": 83.65
+  },
+  "area_sq_km": 347,
+  "established": 1985,
+  "summary": "Dry forested hills beside the huge Hirakud reservoir, and one of the easier places in Odisha to see wild gaur. Visitors take a forest department safari vehicle, ride a boat on the reservoir and look for ducks and geese in winter. There is a lakeside nature camp inside the forest.",
+  "forest_types": [
+    "dry_deciduous",
+    "grassland",
+    "wetland"
+  ],
+  "forest_notes": "Dry deciduous forest with sal, teak and bamboo, open meadows and the shore of Hirakud reservoir.",
+  "flagship_species": [
+    "Gaur",
+    "Indian Leopard",
+    "Four-horned Antelope (Chousingha)",
+    "Wintering ducks and geese on Hirakud"
+  ],
+  "mammals": [
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Northern Plains Grey Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Dhole",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile",
+    "Bengal Monitor Lizard",
+    "Indian Rock Python"
+  ],
+  "birds": {
+    "species_count": 200,
+    "resident": [
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Black-rumped Flameback",
+        "scientific": "Dinopium benghalense"
+      },
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica"
+      },
+      {
+        "name": "River Tern",
+        "scientific": "Sterna aurantia"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Red-crested Pochard",
+        "scientific": "Netta rufina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Tufted Duck",
+        "scientific": "Aythya fuligula",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Tibetan Plateau and Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Wigeon",
+        "scientific": "Mareca penelope",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://wildlife.odisha.gov.in/wildlife-unit-details?unitId=68740ffaadf3cfe6dae13fd5",
+      "https://datazone.birdlife.org/site/factsheet/heerakund-reservoir-and-debrigarh-wildlife-sanctuary-iba-india",
+      "https://theprint.in/india/4-21-lakh-migratory-birds-spotted-in-odishas-hirakud-reservoir/2831728",
+      "https://www.orissapost.com/4-21-lakh-migratory-birds-spotted-in-odishas-hirakud-reservoir/amp"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "15 June – 30 October on the state ticket site. A 2025 news report says safaris ran all year, so ask before planning a trip in these months.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://wildlife.odisha.gov.in/wildlife-unit-details?unitId=68740ffaadf3cfe6dae13fd5",
+      "https://odishatourism.gov.in/en/places/debrigarh-wildlife-sanctuary",
+      "https://www.orissapost.com/debrigarh-wildlife-sanctuary-reopens-october-15",
+      "https://entrytickets-wildlife.odisha.gov.in/view_details/5"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Zeropoint, Dhodrokusum (main entrance)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Safari zone, nature camp and reservoir boats"
+      ],
+      "nearest_railway": {
+        "name": "Sambalpur Junction",
+        "code": "SBP",
+        "distance_km": 40
+      },
+      "major_railway": {
+        "name": "Sambalpur Junction",
+        "code": "SBP",
+        "distance_km": 40
+      },
+      "nearest_airport": {
+        "name": "Veer Surendra Sai Airport, Jharsuguda",
+        "iata": "JRG",
+        "distance_km": 60
+      },
+      "highway": null,
+      "nearest_town": "Sambalpur (40 km), Bargarh (60 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "boat",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Sanctuary hours",
+        "time": "06:00–18:00",
+        "months": "Nov – mid Jun",
+        "note": "Hours given by Odisha Tourism. Other pages say the gate shuts at 16:00 or 17:00, so arrive early in the day."
+      },
+      {
+        "name": "Guided bird walk",
+        "time": "06:00–09:00 and 15:00–18:00",
+        "months": "Nov – mid Jun",
+        "note": "Takes 2 to 3 hours with a naturalist. Best from December to February."
+      },
+      {
+        "name": "Jungle safari",
+        "time": "About 2.5 hours, or 5 hours for the longer route",
+        "months": "Nov – mid Jun",
+        "note": "Start times are shown when you book. Arrive 30 minutes early."
+      },
+      {
+        "name": "Speed boat to the island cafe",
+        "time": "07:30–10:30 and 15:00–18:00",
+        "months": "Nov – mid Jun",
+        "note": "Leaves from Zeropoint."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry fee, per adult per day",
+        "indian_inr": 40,
+        "foreigner_inr": null,
+        "note": "Pay at the gate. Children under 8 are free. No separate rate for foreign visitors is published.",
+        "as_of": "EcoTour Odisha, seen December 2026"
+      },
+      {
+        "item": "Guided bird walk, per person",
+        "indian_inr": 200,
+        "foreigner_inr": null,
+        "note": "With a naturalist.",
+        "as_of": "EcoTour Odisha, seen December 2026"
+      },
+      {
+        "item": "Zeropoint to Parbatitang safari, whole vehicle",
+        "indian_inr": 3000,
+        "foreigner_inr": null,
+        "note": "About 2.5 hours, up to 12 people. Taxes are extra. Another official page shows a safari at ₹4,650.",
+        "as_of": "EcoTour Odisha, seen December 2026"
+      },
+      {
+        "item": "Bird village and Kedarnath temple safari, whole vehicle",
+        "indian_inr": 3500,
+        "foreigner_inr": null,
+        "note": "About 5 hours.",
+        "as_of": "EcoTour Odisha, seen December 2026"
+      },
+      {
+        "item": "Speed boat to the island cafe, whole boat",
+        "indian_inr": 4000,
+        "foreigner_inr": null,
+        "note": "Another official page shows ₹2,520, so check the price at checkout.",
+        "as_of": "EcoTour Odisha, seen December 2026"
+      },
+      {
+        "item": "Luxury boat at sunset, whole boat",
+        "indian_inr": 5500,
+        "foreigner_inr": null,
+        "note": "About 2 hours, up to 8 people.",
+        "as_of": "EcoTour Odisha, seen December 2026"
+      }
+    ],
+    "extra_costs": "Safaris and boats are sold as a whole vehicle or boat, not by the seat. The entry fee is paid separately at the gate.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://www.ecotourodisha.com/destination/debrigarh-wildlife-sanctuary",
+      "authority": "Hirakud Wildlife Division, Odisha Forest, Environment & Climate Change Department (EcoTour Odisha)",
+      "note": "Book safaris, boats and rooms on EcoTour Odisha, the forest department site. Site manager: +91 87633 73989. Forest office in Sambalpur: 0663-2548743.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://www.ecotourodisha.com/destination/debrigarh-wildlife-sanctuary",
+      "https://www.ecotourodisha.com/jungle-safaris",
+      "https://www.ecotourodisha.com/experiences/debrigarh-wildlife-sanctuary/debrigarh-zeropoint-parbatitang",
+      "https://ecotourodisha.com/jungle-safaris/debrigarh-wildlife-sanctuary/debrigarh-bird-village-safari",
+      "https://www.ecotourodisha.com/cruise-boating",
+      "https://odishatourism.gov.in/en/places/debrigarh-wildlife-sanctuary",
+      "https://www.ecotourodisha.com/stays-camps?destinationSlug=debrigarh-wildlife-sanctuary",
+      "https://entrytickets-wildlife.odisha.gov.in/view_details/5"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Debrigarh Nature Camp (EcoTour Odisha)",
+        "address": "Inside the sanctuary, about 5 km from Zeropoint, Bargarh district",
+        "phone": "+91 87633 73989",
+        "website": "https://www.ecotourodisha.com/stays-camps?destinationSlug=debrigarh-wildlife-sanctuary",
+        "note": "Lakeside forest department camp, from ₹5,200 a night. Phone is the site manager."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Panthanivas Sambalpur (OTDC)",
+        "address": "Brooks Hills, Sambalpur 768001",
+        "phone": "0663-2411282",
+        "website": null,
+        "note": "State tourism hotel in the city, about 40 km away. The number comes from an older directory."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Dhodrokusum Homestay (EcoTour Odisha)",
+        "address": "Dhodrokusum village, about 15 minutes from the gate",
+        "phone": "+91 87633 73989",
+        "website": "https://www.ecotourodisha.com/stays-camps?destinationSlug=debrigarh-wildlife-sanctuary",
+        "note": "Rooms run by the village community, from ₹5,000 a night. Phone is the site manager."
+      }
+    ],
+    "sources": [
+      "https://www.ecotourodisha.com/stays-camps?destinationSlug=debrigarh-wildlife-sanctuary",
+      "https://www.ecotourodisha.com/destination/debrigarh-wildlife-sanctuary",
+      "https://www.indiacustomercare.com/sambalpur-district-all-important-contact-no"
+    ]
+  },
+  "rules": [
+    "Book the whole safari vehicle or boat in advance",
+    "Arrive 30 minutes before your slot",
+    "Stay in the vehicle in the safari zone",
+    "Keep noise down near gaur herds and waterbirds",
+    "Carry your litter out"
+  ],
+  "alert": null,
+  "confidence_notes": "Boat and safari prices differ between pages of the official site, so trust the amount shown when you pay. No entry rate for foreign visitors is published. Official and news reports disagree about the monsoon months, so ask the site manager before a trip between mid June and the end of October. The government has approved plans for a tiger reserve here, which could change routes and fees.",
+  "research_notes": "Official pages were read as search summaries, not opened. TIGER RESERVE: NTCA approval reported, formal notification still pending in Nov 2026 (orissapost ?p=906317, ?p=907233; sambadenglish.com), so type stays wildlife_sanctuary. Male tiger seen 9 Nov 2026 (theprint 3094451). GAUR: 848 in Jan 2026 census, 98 in eight herds in the 50 sq km safari zone, regularly seen by tourists (orissapost gaur-population-climbs-to-848). Leopards: 82 estimated from signs in 2023. SEASON: state wildlife portal says best Nov-Jun; Odisha Tourism Oct-Mar; the only closure found is a 2019 report; newer packages invited monsoon visitors. PRICES: speed boat 4,000 vs 2,520; Govindpur bird village cruise 4,621-7,500 (left out); safari 3,000 vs 4,650. A bat-viewing boat trip exists; described only as the sunset boat so no roost site is named. A second state entry-ticket portal exists (entrytickets-wildlife.odisha.gov.in/view_details/5), not examined. BIRDS: 200+ on the state portal; a birding-trail news report claims 340+; 128 species in the Jan 2026 Hirakud count. Reptiles, River Tern and Greater Racket-tailed Drongo are from general knowledge. Elephant is on the state list only. GATE: coordinates not found. Airport distance 60 km (Odisha Tourism), others say 80 km. Highway not sourced. SBP and JRG: SBP checked, JRG from general knowledge. CHECK 31 Dec 2026: SEASON corrected: state ticket portal says closed 15 June to 30 October; October removed from open_months, no_official_closure removed. OrissaPost/PTI September 2025 says year-round access; a July 2026 report mentions monsoon visitors at waterfalls. Entry ₹40, site manager number and camp and homestay rates confirmed on EcoTour Odisha. Forest office number added from the ticket portal. Homestay room count removed (5 and 15 both reported). Tiger reserve still not formally notified on 11 November 2026."
+}

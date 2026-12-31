@@ -1,0 +1,363 @@
+{
+  "slug": "mount-abu",
+  "name": "Mount Abu Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area",
+    "Eco-sensitive zone declared in 2020"
+  ],
+  "state": "Rajasthan",
+  "districts": [
+    "Sirohi"
+  ],
+  "center": {
+    "lat": 24.63,
+    "lng": 72.77
+  },
+  "area_sq_km": 288,
+  "established": 1960,
+  "summary": "Green forest around Rajasthan's only hill station, rising to Guru Shikhar at 1,722 m. Most visitors walk a forest trail with a guide, birdwatch, and drive to Trevor's Tank to look for basking crocodiles. Sloth bears and leopards live here and sometimes come close to town. This is a place for walks and views more than for a big-animal safari.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub",
+    "semi_evergreen"
+  ],
+  "forest_notes": "Thorn forest at the foot of the hill, then dry forest and bamboo. The higher valleys hold subtropical evergreen forest with wild orchids, which is rare in Rajasthan.",
+  "flagship_species": [
+    "Sloth Bear",
+    "Indian Leopard",
+    "Green Avadavat"
+  ],
+  "mammals": [
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Chinkara (Indian Gazelle)",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Small Indian Civet",
+      "scientific": "Viverricula indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile"
+  ],
+  "birds": {
+    "species_count": 250,
+    "resident": [
+      {
+        "name": "Green Avadavat",
+        "scientific": "Amandava formosa"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "White-naped Tit",
+        "scientific": "Machlolophus nuchalis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Paradise Flycatcher",
+        "scientific": "Terpsiphone paradisi",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Peninsular India",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mount_Abu_Wildlife_Sanctuary",
+      "https://www.incredibleindia.gov.in/en/rajasthan/mount-abu/mount-abu-wildlife-sanctuary",
+      "https://datazone.birdlife.org/site/factsheet/mount-abu-wildlife-sanctuary-iba-india/text"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No official closing dates are published. From July to September trails are slippery, leeches are common and some paths may be shut.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/rajasthan/mount-abu/mount-abu-wildlife-sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Trevor's Tank side",
+      "lat": 24.63,
+      "lng": 72.75,
+      "zones": [
+        "Trevor's Tank, about 5 km from town",
+        "Crocodile viewing and birdwatching"
+      ],
+      "nearest_railway": {
+        "name": "Abu Road",
+        "code": "ABR",
+        "distance_km": 27
+      },
+      "major_railway": {
+        "name": "Abu Road",
+        "code": "ABR",
+        "distance_km": 27
+      },
+      "nearest_airport": {
+        "name": "Maharana Pratap Airport, Udaipur",
+        "iata": "UDR",
+        "distance_km": 185
+      },
+      "highway": null,
+      "nearest_town": "Mount Abu"
+    },
+    {
+      "name": "Guru Shikhar",
+      "lat": 24.65,
+      "lng": 72.78,
+      "zones": [
+        "Highest point in the Aravalli hills, 15 km from Mount Abu by road"
+      ],
+      "nearest_railway": {
+        "name": "Abu Road",
+        "code": "ABR",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Abu Road",
+        "code": "ABR",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Maharana Pratap Airport, Udaipur",
+        "iata": "UDR",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Mount Abu"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking",
+      "jeep"
+    ],
+    "slots": [
+      {
+        "name": "Sanctuary visiting hours",
+        "time": "06:00–20:00",
+        "months": "All year",
+        "note": "From the national tourism website. Many guides give 09:00–17:30, so plan to be out of the forest before dark."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": 165,
+        "foreigner_inr": null,
+        "note": "Statewide rate for parks and sanctuaries other than Ranthambore and Keoladeo. Not confirmed for Trevor's Tank or each trail, and other websites give different fees. Foreigners: ₹1,010 is reported for other parks, but one guide gives ₹610 for ordinary sanctuaries, so ask at the gate. Students ₹65.",
+        "as_of": "From 1 April 2026, for two years"
+      }
+    ],
+    "extra_costs": "Trevor's Tank has its own charge. Travel sites give about ₹30 to ₹55 a person for Indians and ₹200 to ₹250 for a car. Shared jeep trips are quoted at about ₹300 to ₹800 a person. A trail guide is extra.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Rajasthan Forest Department, Mount Abu",
+      "note": "There is no confirmed online booking for this sanctuary. Buy entry at the gate, and arrange forest walks with an authorised guide through the Forest Department office in Mount Abu.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/rajasthan/mount-abu/mount-abu-wildlife-sanctuary",
+      "https://theprint.in/india/jungle-safari-in-rajasthan-to-become-costly-from-april-1/2893461/",
+      "https://www.holidify.com/places/mount-abu/trevors-tank-sightseeing-2854.html",
+      "https://www.trawell.in/rajasthan/mount-abu/trevors-tank",
+      "https://www.transindiatravels.com/rajasthan/mount-abu/trevors-tank/",
+      "https://indiahikes.com/documented-trek/kodra-lake-trek-mount-abu",
+      "https://traveltriangle.com/blog/wildlife-sanctuary-mount-abu/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null,
+    "first_step": "Arrange an authorised guide through the Forest Department office before any forest walk."
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Cama Rajputana Club Resort",
+        "address": "Adhar Devi Road, Mount Abu 307501",
+        "phone": "02974-238205",
+        "website": "https://camarajputana.com/",
+        "note": "Large heritage-style resort with gardens."
+      },
+      {
+        "name": "Palace Hotel (Bikaner House)",
+        "address": "Delwara Road, Mount Abu 307501",
+        "phone": "02974-238673",
+        "website": null,
+        "note": "Former royal summer home. Another number is also published, so check before you call."
+      },
+      {
+        "name": "WelcomHeritage Connaught House",
+        "address": "Rajendra Marg, Mount Abu",
+        "phone": "1800 102 2333",
+        "website": null,
+        "note": "Old hill bungalow. The number is a toll-free booking line."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "RTDC Hotel Shikhar",
+        "address": "Near the petrol pump, Mount Abu 307501",
+        "phone": "02974-238944",
+        "website": null,
+        "note": "State tourism hotel. Call to confirm it is taking guests."
+      }
+    ],
+    "sources": [
+      "https://camarajputana.com/contact-us",
+      "https://deals.mountabuonline.in/city-guide/heritage-hotels-in-mount-abu",
+      "https://www.indiacustomercare.com/rajasthan-tourism-development-corporation-ltd-rtdc-contact-no",
+      "https://hotelsrajasthan.net/mountabuhotels/rtdchotelshikhar.html"
+    ]
+  },
+  "rules": [
+    "Walk only with an authorised guide on forest trails",
+    "Keep well away from bears, and do not walk forest edges after dark",
+    "Stay back from the water at Trevor's Tank",
+    "Do not feed the langurs",
+    "No littering, smoking or fires"
+  ],
+  "confidence_notes": "Fees here are unclear. Websites give anything from free entry to ₹130 for Indians, and up to ₹500 for foreigners, so carry cash and ask at the gate. Opening hours also differ, and 09:00 to 17:00 is the safest window for Trevor's Tank. Treks into the forest need permission and an authorised guide, so arrange this a day ahead. In the monsoon, ask whether your trail is open.",
+  "research_notes": "ENTRY: ₹165 is the statewide rate from ThePrint; nothing found naming Mount Abu, and the forest office may charge by site. Other figures: ₹100/₹300; ₹130/₹500/₹50 student; free; ₹300 with jeep. TREVOR'S TANK: ₹50 + car ₹250 (Holidify); ₹30 + car ₹200 (Trans India, others); ₹55/₹330 + car ₹220 (Hindi guide, about 2019); hours 06:00-18:00, 09:00-17:00 or 09:30-17:30. ESTABLISHED: 1960 (Wikipedia infobox, BirdLife); Wikipedia text also says 1980. FOREST: semi_evergreen used as the nearest allowed value to subtropical evergreen; dry_deciduous for the mid slopes is general knowledge. BIRDS: Wikipedia also lists red junglefowl, doubtful for Abu, left out. White-naped Tit from BirdLife (\"pied tit\") via search only. Paradise flycatcher named by Incredible India without months; months are typical for the region. NEWS: a 22 km Gulabganj-Mount Abu road through the sanctuary has an approved alignment (2026), clearances pending; no 2026 closure found. MAP: Trevor's Tank point is approximate; Guru Shikhar from Wikipedia. HIGHWAY not sourced (NH 27 near Abu Road likely). STAYS: Palace Hotel phones conflict (02974-238673 on two sites, 02974-235121 on one); Cama phone from its own site; RTDC Shikhar also shown as 8875641234; budget hotels not found with safe contacts. SECOND CHECK (31 Dec 2026): PTI/ThePrint report of 31 March 2026 confirms 165 Indian, 1,010 foreign, 65 student, and 695 per jeep or car, for parks outside Ranthambore and Keoladeo. 610 for ordinary sanctuaries is from a travel guide. Foreigner figure put in the note, not the price. Centre, area and year agree with Wikipedia. No 2026 trail closure found."
+}

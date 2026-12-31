@@ -1,0 +1,345 @@
+{
+  "slug": "kalesar",
+  "name": "Kalesar National Park",
+  "type": "national_park",
+  "designations": [
+    "National Park",
+    "Wildlife Sanctuary (adjoining)"
+  ],
+  "state": "Haryana",
+  "districts": [
+    "Yamunanagar"
+  ],
+  "center": {
+    "lat": 30.37,
+    "lng": 77.53
+  },
+  "area_sq_km": 46.8,
+  "established": 2003,
+  "summary": "Haryana's only natural sal forest, in the Shivalik foothills beside the Yamuna. Leopards live here and elephants wander in from Rajaji, but deer, monkeys and birds are what most families see. You explore on a short jeep ride along forest tracks in a vehicle registered with the wildlife department.",
+  "forest_types": [
+    "moist_deciduous",
+    "dry_deciduous",
+    "terai_sal"
+  ],
+  "forest_notes": "Tall sal forest with semul, amaltas, bahera, khair and shisham, crossed by dry stony streams.",
+  "flagship_species": [
+    "Indian Leopard",
+    "Asian Elephant"
+  ],
+  "mammals": [
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Rusty-spotted Cat",
+      "scientific": "Prionailurus rubiginosus",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Rock Python",
+    "Bengal Monitor",
+    "King Cobra"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Red-billed Blue Magpie",
+        "scientific": "Urocissa erythroryncha"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Grey-hooded Warbler",
+        "scientific": "Phylloscopus xanthoschistos",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Higher Himalaya",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6
+        ],
+        "comes_from": "Southern India and Sri Lanka",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://wildlife.haryanaforest.gov.in/places-centres/kalesar-national-park/",
+      "https://www.tribuneindia.com/news/haryana/with-tiger-sighting-in-haryana-1st-time-in-110-years-experts-want-multi-state-tiger-reserve-501827/",
+      "https://en.wikipedia.org/wiki/Kalesar_National_Park"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "July to September (monsoon)",
+    "best_months": [
+      11,
+      12,
+      3,
+      4
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://haryanaforest.gov.in/places-centres/kalesar-national-park-district-yamunanagar/",
+      "https://www.tribuneindia.com/news/haryana/jungle-safari-to-resume-at-kalesar-national-park-from-october-1/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Kalesar entrance",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Safari track"
+      ],
+      "nearest_railway": {
+        "name": "Yamunanagar-Jagadhri",
+        "code": "YJUD",
+        "distance_km": 45
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Chandigarh",
+        "iata": "IXC",
+        "distance_km": null
+      },
+      "highway": "NH 907 (Yamunanagar–Paonta Sahib)",
+      "nearest_town": "Paonta Sahib (about 15 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep"
+    ],
+    "slots": [
+      {
+        "name": "Jungle safari",
+        "time": "08:00–16:00",
+        "months": "October to June",
+        "note": "Visiting hours announced for the season from October 2026. The forest department website still shows split hours: 06:00–10:00 and 16:00–19:00 in summer, 07:00–11:00 and 15:30–18:00 in winter."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, adult",
+        "indian_inr": 30,
+        "foreigner_inr": null,
+        "note": "₹10 for a child or student. A travel site gives ₹100 for foreign visitors. A guide from October 2025 gives higher rates: ₹50 for Indians, ₹200 for foreign visitors and ₹200 a vehicle. Carry extra cash.",
+        "as_of": "Forest department fee sheet as quoted by a travel site (no date given)"
+      }
+    ],
+    "extra_costs": "Jeep hire is separate and is paid to the owner at the local rate. Guides quote anything from ₹100 a person to ₹2,000 a jeep, so agree the price before you set off.",
+    "advance_booking_window": null,
+    "first_step": "Check with the wildlife office at Kalesar that safaris are running and a jeep is free.",
+    "booking": {
+      "official_url": "https://wildlife.haryanaforest.gov.in/places-centres/kalesar-national-park/",
+      "authority": "Haryana Forest Department, Wildlife Wing (Wildlife Inspector, Kalesar)",
+      "note": "This page has information only, not tickets. Pay at the park. Private cars cannot go on the safari track: you need a vehicle registered with the Wildlife Inspector's office. Only three were on duty in autumn 2026, so go early.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://wildlife.haryanaforest.gov.in/places-centres/kalesar-national-park/",
+      "https://haryanaforest.gov.in/places-centres/kalesar-national-park-district-yamunanagar/",
+      "https://www.tribuneindia.com/news/haryana/jungle-safari-to-resume-at-kalesar-national-park-from-october-1/",
+      "https://www.thebusinessnational.com/kalesar-national-park-haryana/",
+      "https://www.holidify.com/state/haryana/kalesar-national-park--sightseeing-125245.html",
+      "https://www.tribuneindia.com/news/haryana/jungle-safari-begins-again-in-yamunanagars-kalesar-national-park-575994/",
+      "https://nationalparktravel.in/all-national-parks/haryana-2-national-parks/kalesar-national-park-a-comprehensive-guide/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Yamuna (HPTDC), Paonta Sahib",
+        "address": "Paonta Sahib, Himachal Pradesh 173025",
+        "phone": "01704-222341",
+        "website": "https://hptdc.hp.gov.in/hotel-detail/67",
+        "note": "Himachal state tourism hotel, about 15 km from the park."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Kaleshwar Forest Valley Home Stay",
+        "address": "Village Kalesar, P.O. Bhud Kalan, Block Partap Nagar, Yamunanagar, Haryana",
+        "phone": "9467158499",
+        "website": "https://haryanatourism.gov.in/homestays/kaleshwar-forest-valley/",
+        "note": "Homestay on the Haryana Tourism list, in Kalesar village."
+      },
+      {
+        "name": "Kalesar Forest Rest House",
+        "address": "On NH 907 at Kalesar, near the Kalesar Mahadev temple",
+        "phone": null,
+        "website": "https://wildlife.haryanaforest.gov.in/places-centres/kalesar-national-park/",
+        "note": "Old forest bungalow with a view of the Yamuna. You must book ahead with the forest department."
+      }
+    ],
+    "sources": [
+      "https://hptdc.hp.gov.in/hotel-detail/67",
+      "https://haryanatourism.gov.in/homestays/kaleshwar-forest-valley/",
+      "https://wildlife.haryanaforest.gov.in/places-centres/kalesar-national-park/",
+      "https://haryanatourism.gov.in/places_of_interest/kalesar-forest-reserve/",
+      "https://en.wikipedia.org/wiki/Kalesar_National_Park"
+    ]
+  },
+  "rules": [
+    "Only registered safari vehicles may use the track",
+    "Stay in the vehicle",
+    "Do not feed the monkeys on the highway",
+    "No littering or loud music",
+    "Stop at a safe distance if you meet elephants"
+  ],
+  "confidence_notes": "The safari was due to restart on 1 October 2026 after the monsoon, but please confirm it is running. Guides also disagree on the fee. The hours announced then differ from those on the forest department website. Track repairs may also shorten the ride. Contact the Kalesar wildlife office or your homestay before you drive out, and arrive early because there are only a few jeeps.",
+  "research_notes": "SAFARI STATUS: started 2017, stopped 2020, restarted late December 2023, closed each monsoon. The Tribune of 25 September 2026 says it resumes on 1 October 2026, 8 am to 4 pm, 14 km track, three vehicles, repairs under way. No report after 1 October was seen. The website speaks of three routes totalling about 16 km. FEES: the department's 'Entry Fees for National Park & Zoo' PDF was not readable; ₹30/₹10 is quoted from it by The Business National; Holidify says ₹100 for foreigners and ₹100 for safari; another guide says ₹400 for foreigners and ₹2,000 a jeep. AREA: 11,570 acres (46.8 sq km) on the department pages and 13,000 acres (about 53 sq km) elsewhere; the adjoining sanctuary has its own area. TIGER: camera-trapped in 2023, the first in Haryana in 110 years, and not counted as a park animal here. MAMMALS: from a 2016 camera survey on Wikipedia and department pages. HORNBILLS: official pages say only 'hornbills'; species, Grey Wagtail, Indian Pitta and months are general knowledge. KING COBRA is on an official page. DISTANCES: Yamunanagar 45 km on one official page and 30 on another; Paonta Sahib 15 km. Chandigarh city is about 120 km; no airport distance found. Works named after Guru Tegh Bahadur, a new gate and a canopy walk were launched at Kalesar in November 2025. PHONES: officers' personal mobiles are published by the department but left out. The homestay number is on the state tourism site. Prithvi Farm Cottage is listed at both Kalesar and Pinjore, so left out.\nCHECK 2026-12-31:\n- Second, newer fee set (October 2025 blog) added to the price note. No official fee page found.\n- Tribune 25 Sept 2026 confirms 1 October restart, 8 am to 4 pm, 14 km, three vehicles. Centre and 2003 confirmed.\n- Wikipedia gives 53 sq km; kept 46.8 (11,570 acres)."
+}

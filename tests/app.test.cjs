@@ -4,6 +4,8 @@ const http = require("node:http");
 const { chromium } = require("playwright");
 const U = process.env.SITE || "http://localhost:3000";
 const only = process.argv[2];
+const COUNT = require("node:fs").readdirSync(require("node:path").join(__dirname, "../data/parks")).length;
+const LIONS = require("node:fs").readdirSync(require("node:path").join(__dirname, "../data/parks")).filter((f) => /"name": "Asiatic Lion"/.test(require("node:fs").readFileSync(require("node:path").join(__dirname, "../data/parks", f), "utf8"))).length;
 const hasPhotos = require("node:fs").existsSync(require("node:path").join(__dirname, "../data/photos.json"));
 const results = [];
 const test = (name, fn) => { if (!only || name.includes(only)) results.push({ name, fn }); };
@@ -87,8 +89,8 @@ test("the map opens offline after a first visit to a page without one", async (p
 });
 test("saving goes on when you leave the page, and says so when you return", async (p) => {
   await p.goto(`${U}/`); await ready(p); await worker(p); await p.click("text=Save all guides"); await p.waitForFunction(() => /Saving/.test(document.querySelector(".offline [role=status]").textContent));
-  await p.goto(`${U}/parks/gir`); await until(p, async () => { let n = 0; for (const k of await caches.keys()) for (const r of await (await caches.open(k)).keys()) if (r.url.includes("/parks/")) n++; return n >= 88; }, null, 40000);
-  await p.goto(`${U}/`); await ready(p); await p.waitForFunction(() => /All 88 are saved/.test(document.querySelector(".offline").textContent));
+  await p.goto(`${U}/parks/gir`); await until(p, async (total) => { let n = 0; for (const k of await caches.keys()) for (const r of await (await caches.open(k)).keys()) if (r.url.includes("/parks/")) n++; return n >= total; }, COUNT, 40000);
+  await p.goto(`${U}/`); await ready(p); await p.waitForFunction((n) => new RegExp(`All ${n} are saved`).test(document.querySelector(".offline").textContent), COUNT);
 });
 test("a full phone is told to free space, not to find better signal", async (p, c) => {
   await p.goto(`${U}/`); await ready(p); await worker(p); await p.waitForTimeout(5500);
@@ -98,7 +100,7 @@ test("a full phone is told to free space, not to find better signal", async (p, 
   await cdp.send("Storage.overrideQuotaForOrigin", { origin: new URL(U).origin });
 });
 test("save all: one page that never answers does not block the button", async (p) => middleman(async (S, mode) => {
-  await p.goto(`${S}/`); await ready(p); await worker(p); await p.waitForTimeout(1500); mode.only = "/parks/gir"; mode.now = "hang";
+  await p.goto(`${S}/`); await ready(p); await worker(p); await p.waitForTimeout(1500); mode.only = "/parks/keoladeo"; mode.now = "hang";
   await p.click("text=Save all guides"); await p.waitForFunction(() => /did not download/.test(document.querySelector(".offline [role=status]").textContent), null, { timeout: 60000 });
   ok(/1 did not/.test(await p.locator(".offline [role=status]").textContent()), "wrong count"); ok(await p.locator(".offline .btn").isEnabled(), "button stuck");
 }));
@@ -106,6 +108,12 @@ test("guides saved by an earlier version are carried over", async (p) => {
   await p.goto(`${U}/`); await ready(p); await worker(p); await p.waitForTimeout(4500);
   await p.evaluate(async () => { const c = await caches.open("wild-india-v1"); await c.put("/parks/kanha", new Response("<h1>old</h1>", { headers: { "content-type": "text/html" } })); });
   await p.reload(); await kept(p, "/parks/kanha"); await until(p, async () => !(await caches.keys()).includes("wild-india-v1"));
+});
+test("map: lesser-known parks are dots until you filter, and known parks are named first", async (p) => {
+  await p.setViewportSize({ width: 1360, height: 860 }); await p.goto(`${U}/?month=12`); await ready(p);
+  const wide = () => p.evaluate(() => [...document.querySelectorAll(".mark.minor .pin")].map((e) => e.offsetWidth)), names = await p.locator(".mark:is(.lab-r, .lab-l) b").allTextContents();
+  ok((await wide()).length > 60 && (await wide()).every((w) => w === 9), "lesser-known parks should be dots"); ok(names.includes("Gir") && names.includes("Sundarbans"), `named: ${names}`);
+  await p.selectOption("[name=animal]", "lion"); await p.waitForTimeout(300); ok((await wide()).length && (await wide()).every((w) => w >= 18), "dots should grow once few parks are left");
 });
 test("map: zoom survives a resize, and names follow a drag", async (p) => {
   await p.goto(`${U}/`); await ready(p); for (let i = 0; i < 2; i++) { await p.click(".leaflet-control-zoom-in"); await p.waitForTimeout(400); }
@@ -177,7 +185,7 @@ test("bird routes: the list of routes never hides the parks, and can be closed",
 test("what you choose before the page is ready is kept", async (p) => {
   await p.route(/_next\/static\/.*\.js/, async (r) => { await new Promise((x) => setTimeout(x, 1500)); await r.continue(); });
   await p.goto(`${U}/`, { waitUntil: "commit" }); await p.waitForSelector("[name=q]"); await p.fill("[name=q]", "gir"); await p.selectOption("[name=animal]", "lion"); await ready(p); await p.waitForTimeout(300);
-  ok((await p.inputValue("[name=q]")) === "gir" && (await p.inputValue("[name=animal]")) === "lion" && (await count(p)) === 1, "early choices were lost");
+  ok((await p.inputValue("[name=q]")) === "gir" && (await p.inputValue("[name=animal]")) === "lion" && (await count(p)) < 5, "early choices were lost");
 });
 test("moving map: opening a park straight after a filter causes no error", async (p) => {
   await p.emulateMedia({ reducedMotion: "no-preference" }); await p.goto(`${U}/`); await ready(p); await p.selectOption("[name=animal]", "lion"); await p.locator(".results a").first().click(); await p.waitForURL(/gir/); await p.waitForTimeout(800);
@@ -239,7 +247,7 @@ test("back button keeps filters, month and list position", async (p) => {
   await p.waitForTimeout(300); ok((await p.locator(".panel").evaluate((e) => e.scrollTop)) > 900, "list jumped to the top");
 });
 test("tapping Map again clears filters; unknown filters are ignored", async (p) => {
-  await p.goto(`${U}/?animal=lion`); await ready(p); ok((await count(p)) === 1, "lion should be one park");
+  await p.goto(`${U}/?animal=lion`); await ready(p); ok((await count(p)) === LIONS, `lion should be ${LIONS} parks`);
   await p.click("nav.top a:has-text('Map')"); await p.waitForFunction(() => document.querySelectorAll(".results li").length > 50);
   await p.goto(`${U}/?animal=panda&state=Narnia&month=99`); await ready(p); ok((await count(p)) > 50, "unknown filter hid everything");
 });

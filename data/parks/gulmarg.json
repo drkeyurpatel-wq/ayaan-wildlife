@@ -1,0 +1,368 @@
+{
+  "slug": "gulmarg",
+  "name": "Gulmarg Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area"
+  ],
+  "state": "Jammu & Kashmir",
+  "districts": [
+    "Baramulla"
+  ],
+  "center": {
+    "lat": 34.08,
+    "lng": 74.36
+  },
+  "area_sq_km": 180,
+  "established": 1987,
+  "summary": "The fir forests, flower meadows and snow slopes around the Gulmarg hill resort are a wildlife sanctuary. There is no jeep safari. Families walk near the resort, look for birds and ride the Gulmarg Gondola cable car up through the forest to Kongdori and Apharwat. Expect birds, flowers and views, and perhaps langurs or macaques. Bears, leopards and musk deer stay well hidden.",
+  "alert": "Treks in the Gulmarg forests need prior approval, and police have barred visitors from the upper Tangmarg forests and the Mulbangil-Batoo route. Stay on the usual resort paths unless the Gulmarg tourist office says a route is open.",
+  "forest_types": [
+    "montane_temperate",
+    "alpine"
+  ],
+  "forest_notes": "Silver fir covers most of the slopes, with blue pine, spruce and some deodar. Birch and juniper grow higher up, then alpine meadow and bare rock on Apharwat. Heights run from about 2,400 to 4,300 metres.",
+  "flagship_species": [
+    "Kashmir Musk Deer",
+    "Himalayan Brown Bear",
+    "Himalayan Monal"
+  ],
+  "mammals": [
+    {
+      "name": "Kashmir Musk Deer",
+      "scientific": "Moschus cupreus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Brown Bear",
+      "scientific": "Ursus arctos isabellinus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Leopard",
+      "scientific": "Panthera pardus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Red Fox",
+      "scientific": "Vulpes vulpes",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Kashmir Gray Langur",
+      "scientific": "Semnopithecus ajax",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 95,
+    "resident": [
+      {
+        "name": "Himalayan Monal",
+        "scientific": "Lophophorus impejanus"
+      },
+      {
+        "name": "Koklass Pheasant",
+        "scientific": "Pucrasia macrolopha"
+      },
+      {
+        "name": "Himalayan Snowcock",
+        "scientific": "Tetraogallus himalayensis"
+      },
+      {
+        "name": "Himalayan Griffon",
+        "scientific": "Gyps himalayensis"
+      },
+      {
+        "name": "Lammergeier (Bearded Vulture)",
+        "scientific": "Gypaetus barbatus"
+      },
+      {
+        "name": "Himalayan Woodpecker",
+        "scientific": "Dendrocopos himalayensis"
+      },
+      {
+        "name": "Yellow-billed Blue Magpie",
+        "scientific": "Urocissa flavirostris"
+      },
+      {
+        "name": "Orange Bullfinch",
+        "scientific": "Pyrrhula aurantiaca"
+      },
+      {
+        "name": "Kashmir Nuthatch",
+        "scientific": "Sitta cashmirensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Kashmir Flycatcher",
+        "scientific": "Ficedula subrubra",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in Sri Lanka and the southern Western Ghats",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Tytler's Leaf Warbler",
+        "scientific": "Phylloscopus tytleri",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in the Western Ghats",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Western Crowned Warbler",
+        "scientific": "Phylloscopus occipitalis",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in peninsular India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Rusty-tailed Flycatcher",
+        "scientific": "Ficedula ruficauda",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in southern India",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      5,
+      6,
+      7
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gulmarg_Wildlife_Sanctuary",
+      "https://datazone.birdlife.org/site/factsheet/gulmarg-wildlife-sanctuary-iba-india",
+      "https://www.keybiodiversityareas.org/site/factsheet/18183"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": null,
+    "best_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/jammu-and-kashmir/gulmarg/gulmarg-biosphere-reserve",
+      "https://travelcoffee.in/blog/gulmarg-gondola-guide",
+      "https://himalayangateways.in/gulmarg-gondola-guide/"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Gulmarg meadow and gondola base",
+      "lat": 34.05,
+      "lng": 74.38,
+      "zones": [
+        "Resort meadow and forest-edge walks",
+        "Kongdori (gondola Phase 1)",
+        "Apharwat (gondola Phase 2)"
+      ],
+      "nearest_railway": {
+        "name": "Mazhom",
+        "code": "MZMA",
+        "distance_km": 20
+      },
+      "major_railway": {
+        "name": "Jammu Tawi",
+        "code": "JAT",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Srinagar International Airport (Sheikh ul-Alam)",
+        "iata": "SXR",
+        "distance_km": 53
+      },
+      "highway": "NH 1 from Srinagar to Narbal, then the Magam–Tangmarg–Gulmarg road",
+      "nearest_town": "Gulmarg (Tangmarg is about 12 km downhill)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Book the gondola online before you travel.",
+    "slots": [
+      {
+        "name": "Sanctuary walks near the resort",
+        "time": "10:00–16:00",
+        "months": "All year, with deep snow from about December to March",
+        "note": "These are the hours given by India's national tourism site. There is no staffed park gate."
+      },
+      {
+        "name": "Gondola Phase 1 to Kongdori",
+        "time": "First ride 08:30, last ride up 16:00, last ride down 17:00",
+        "months": "From December 2026",
+        "note": "Closed on the second and fourth Monday of each month. The Cable Car Corporation's own site also shows 15:30 for the last ride up, so go early. Snow or a fault can stop it at any time."
+      },
+      {
+        "name": "Gondola Phase 2 to Apharwat",
+        "time": "First ride 09:15, last ride up 15:00, last ride down 16:00",
+        "months": "From December 2026",
+        "note": "You need a Phase 1 ticket first. The top is near 4,000 metres, so check with a doctor for small children or heart and lung problems."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Gondola Phase 1, return",
+        "indian_inr": 810,
+        "foreigner_inr": null,
+        "note": "Some 2026 guides say ₹800. Check the fare shown when you pay.",
+        "as_of": "2026, from travel guides"
+      },
+      {
+        "item": "Gondola Phase 2, return",
+        "indian_inr": 1010,
+        "foreigner_inr": null,
+        "note": "Paid on top of Phase 1. Some 2026 guides say ₹1,000.",
+        "as_of": "2026, from travel guides"
+      }
+    ],
+    "extra_costs": "Travel sites disagree on any sanctuary entry fee, from free to ₹100, and no official fee is published. Guides, ponies, sledges, ski hire and winter snow-chain taxis from Tangmarg cost extra.",
+    "advance_booking_window": "Gondola tickets open up to 60 days ahead",
+    "booking": {
+      "official_url": "https://etickets.jammukashmircablecar.com/",
+      "authority": "Department of Wildlife Protection, UT of Jammu & Kashmir; gondola by the Jammu & Kashmir Cable Car Corporation",
+      "note": "This site sells gondola tickets only. It is run by the state's Cable Car Corporation. No booking is needed to walk near the resort. Never buy from touts, as fake tickets have been sold. For any trek, ask the Gulmarg tourist office for approval first.",
+      "confirmed_official": true,
+      "online": true
+    },
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/jammu-and-kashmir/gulmarg/gulmarg-biosphere-reserve",
+      "https://kashmirobserver.net/2026/12/01/jk-tourism-deptt-revises-gulmarg-gondola-boarding-hours/",
+      "https://www.dailyexcelsior.com/tourism-dept-sets-boarding-timings-for-gulmarg-gondola",
+      "https://travelcoffee.in/blog/gulmarg-gondola-guide",
+      "https://himalayangateways.in/gulmarg-gondola-guide/",
+      "https://happyjacks.co.in/gulmarg-gondola-ride-tickets-price-timings/",
+      "https://risingkashmir.com/gulmarg-gondola-booking-window-extended-to-60-days-for-tourist-convenience",
+      "https://kashmirlife.net/tourism-authorities-restrict-trekking-in-north-kashmir-404030/",
+      "https://m.greaterkashmir.com/article/baramulla-police-issues-safety-advisory-restricts-trekking-in-tangmarg-forest-areas/464320",
+      "https://kashmirlife.net/north-kashmir-police-restrict-tourist-movement-to-several-areas-over-safety-concerns-438899/",
+      "https://eunnat.jk.gov.in/pages/Home.aspx",
+      "https://www.jammukashmircablecar.com/notifications.html",
+      "https://rgp.jk.gov.in/pdf/SRO/SO-2024/S.%20O.%20%20320%20%20%20%202024%20%20%20%20PDF.pdf"
+    ],
+    "last_verified": null,
+    "collected_on": "2026-12-31"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The Khyber Himalayan Resort & Spa",
+        "address": "Hotel Khyber Road, Forest Block, Gulmarg 193403",
+        "phone": "+91 1954 350666",
+        "website": "https://www.khyberhotels.com",
+        "note": "Luxury resort in the fir forest close to the gondola."
+      },
+      {
+        "name": "Hotel Highlands Park",
+        "address": "Church Road, Gulmarg 193403",
+        "phone": "+91 1954 254430",
+        "website": null,
+        "note": "Long-established hotel close to the meadow."
+      },
+      {
+        "name": "Grand Mumtaz Resorts",
+        "address": "Near the gondola, Gulmarg 193403",
+        "phone": null,
+        "website": null,
+        "note": "Hotel near the gondola. No landline is confirmed."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "JKTDC tourist huts, Gulmarg",
+        "address": "Gulmarg Road, near the golf course, Gulmarg",
+        "phone": "0194-2502270",
+        "website": "https://www.jktdc.co.in/Gulmarg.aspx",
+        "note": "Government huts that suit families. The number is the JKTDC office in Srinagar."
+      }
+    ],
+    "sources": [
+      "https://www.travelweekly-asia.com/Hotels/Gulmarg-India/Khyber-Himalayan-Resort-Spa-p8427062",
+      "https://www.travelweekly-asia.com/Hotels/Gulmarg-India/Highlands-Park-Hotel-p54434669",
+      "https://www.travelweekly-asia.com/Hotels/Gulmarg-India/Grand-Mumtaz-Resorts-Gulmarg-p59980014",
+      "https://www.jktdc.co.in/Gulmarg.aspx",
+      "https://yatradham.org/gulmarg-jktdc-huts-gulmarg.html",
+      "https://www.indiacustomercare.com/jammu-and-kashmir-tourism"
+    ]
+  },
+  "rules": [
+    "No treks in the forest without prior approval",
+    "Stay on marked resort paths and approved routes",
+    "Use guides approved by the tourism department",
+    "Do not feed monkeys or wild animals",
+    "Follow avalanche and weather warnings in winter",
+    "Take your litter home"
+  ],
+  "confidence_notes": "The gondola stopped for several days in December 2026 because of snow and a fault. Check that it is running on the day. Fares differ between guides, and the fare for foreign visitors is not confirmed. India changed its list of protected areas for foreign visitors on 21 December 2026, and parts of Baramulla district are on it. Foreign families should ask their hotel or the police if Gulmarg needs a permit.",
+  "research_notes": "BOOKING: the gondola site jammukashmircablecar.com is named by many guides and newspapers but no government page naming it was seen, so official_url is null. J&K tourism pages could not be opened. FARES: Rs 810 and Rs 1,010 in most 2026 guides, Rs 800 and Rs 1,000 in others, older Rs 740 and Rs 950. The new boarding hours are from the Assistant Director Tourism, Gulmarg, reported 1 Dec 2026. The gondola was shut 25 May to 25 June 2026 and then reopened. ENTRY FEE conflicts: free, Rs 100 and Rs 50, or Rs 100 Indians and Rs 300 foreigners. RESTRICTIONS: Gulmarg tourism order Sept 2025; Baramulla police orders Dec 2025 (Tangmarg) and June 2026 (Mulbangil, Batoo, Babareshi); not known if renewed. AREA: 180 sq km (Wikipedia) against 139.25 (BirdLife). BIRDS: 95 species is a department figure repeated by Wikipedia; KBA says no recent checklist, and the older list is Osmaston 1923 with 76. MAMMALS: 1979 survey cited by BirdLife. Wikipedia also lists impossible species (cougar, bald eagle, Tibetan antelope), ignored. STATION: Mazhom about 20 km is from one source; Wikipedia says Baramulla (BRML), 53 km. STAYS: Khyber has a second number (+91 195 425 4666). Grand Mumtaz shows only a mobile number, left null. JKTDC huts number 0194-2542011 unverified. PROTECTED AREA: Baramulla is one of 13 J&K districts with named places in the 21 Dec 2026 order (https://newsonair.gov.in/protected-areas-in-jammu-and-kashmir-revised-through-immigration-and-foreigners-second-amendment-order-2026/); the village list was not seen. CHECK 31 Dec 2026: Type value corrected to wildlife_sanctuary. Booking link added: the J&K government e-UNNAT portal lists gondola booking under the Tourism Department and sends users to the Cable Car Corporation, whose notices name etickets.jammukashmircablecar.com as its official ticket site. First rides and Monday closure are from the Corporation notices; last ride up to Kongdori conflicts (15:30 there, 16:00 in the 1 December 2026 tourism notice). Gondola shut about 8 to 11 December (fault) and from 25 December 2026 (snow), restarted by about 30 December. One guide says tickets open 120 days ahead, Rising Kashmir says 60. 2024 J&K rules also ask for a permit to enter a sanctuary; not known to be applied on resort paths."
+}

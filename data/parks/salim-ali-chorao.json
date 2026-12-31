@@ -1,0 +1,405 @@
+{
+  "slug": "salim-ali-chorao",
+  "name": "Dr Salim Ali Bird Sanctuary, Chorao",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Bird Sanctuary"
+  ],
+  "state": "Goa",
+  "districts": [
+    "North Goa"
+  ],
+  "center": {
+    "lat": 15.51,
+    "lng": 73.86
+  },
+  "area_sq_km": 1.78,
+  "established": 1988,
+  "summary": "A small mangrove forest on Chorao island in the Mandovi river, minutes from Panaji. You cross by ferry from Ribandar, then follow a paved path through the mangroves to look for herons, kingfishers and wading birds. When the tide is right, a forest department boat explores the creeks. There is no jeep safari.",
+  "alert": "The sanctuary was closed for renovation for part of 2026. A new visitor centre was reported open in late December 2026, but work on the walking path may not be finished. Ring the forest department on 0832-2229701 before you go.",
+  "forest_types": [
+    "mangrove",
+    "wetland"
+  ],
+  "forest_notes": "Tidal mangrove forest cut by narrow creeks. The mud flats come into view at low tide, which is when wading birds feed.",
+  "flagship_species": [
+    "Collared Kingfisher",
+    "Striated Heron",
+    "Western Reef Heron"
+  ],
+  "mammals": [
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Flying Fox",
+      "scientific": "Pteropus medius",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mudskippers",
+    "Fiddler crabs",
+    "Mugger Crocodile"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Collared Kingfisher",
+        "scientific": "Todiramphus chloris"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Striated Heron",
+        "scientific": "Butorides striata"
+      },
+      {
+        "name": "Western Reef Heron",
+        "scientific": "Egretta gularis"
+      },
+      {
+        "name": "Purple Heron",
+        "scientific": "Ardea purpurea"
+      },
+      {
+        "name": "Little Egret",
+        "scientific": "Egretta garzetta"
+      },
+      {
+        "name": "Black Bittern",
+        "scientific": "Ixobrychus flavicollis"
+      },
+      {
+        "name": "Brahminy Kite",
+        "scientific": "Haliastur indus"
+      },
+      {
+        "name": "White-bellied Sea Eagle",
+        "scientific": "Haliaeetus leucogaster"
+      },
+      {
+        "name": "Lesser Adjutant",
+        "scientific": "Leptoptilos javanicus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Common Sandpiper",
+        "scientific": "Actitis hypoleucos",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Redshank",
+        "scientific": "Tringa totanus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Curlew",
+        "scientific": "Numenius arquata",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Pied Avocet",
+        "scientific": "Recurvirostra avosetta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and north-west India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Jack Snipe",
+        "scientific": "Lymnocryptes minimus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Salim_Ali_Bird_Sanctuary",
+      "https://goa-tourism.com/wildlife/salim-ali-bird-sanctuary/",
+      "https://indo-germanbiodiversity.com/pdf/publication/publication25-09-2017-1506334884.pdf",
+      "https://www.oceanpalmsgoa.com/blogs/salim-ali-bird-sanctuary-chorao"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "Normally open all year. Boats may stop in the monsoon, roughly June to September. The sanctuary was shut for renovation for part of 2026.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://goa-tourism.com/wildlife/salim-ali-bird-sanctuary/",
+      "https://www.incredibleindia.gov.in/en/goa/goa/dr-salim-ali-bird-sanctuary",
+      "https://www.oceanpalmsgoa.com/blogs/salim-ali-bird-sanctuary-chorao",
+      "https://digitalgoa.com/online-ticket-booking-to-be-introduced-for-salim-ali-bird-sanctuary-cm/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Chorao entrance, near the ferry landing",
+      "lat": 15.51,
+      "lng": 73.86,
+      "zones": [
+        "Mangrove path",
+        "Creek boats"
+      ],
+      "nearest_railway": {
+        "name": "Karmali",
+        "code": "KRMI",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Madgaon Junction",
+        "code": "MAO",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Goa International Airport (Dabolim)",
+        "iata": "GOI",
+        "distance_km": null
+      },
+      "highway": "Panaji–Ribandar–Old Goa road, then the Ribandar–Chorao ferry",
+      "nearest_town": "Panaji"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking",
+      "boat"
+    ],
+    "slots": [
+      {
+        "name": "Mangrove path",
+        "time": "06:00–18:00",
+        "months": "All year",
+        "note": "Go in the first two hours after opening."
+      },
+      {
+        "name": "Forest department boat",
+        "time": "Depends on the tide",
+        "months": "Oct–May",
+        "note": "Low tide limits where boats can go. Ring ahead for the day's timing."
+      },
+      {
+        "name": "Ribandar–Chorao ferry",
+        "time": "06:00–02:00",
+        "months": "All year",
+        "note": "Free for people on foot. Cars pay a small fare."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Sanctuary entry, adult",
+        "indian_inr": 20,
+        "foreigner_inr": null,
+        "note": "Children ₹10. Some guides quote ₹100 for foreign visitors.",
+        "as_of": "Goa Forest Department charter, 2017; may change after the renovation"
+      },
+      {
+        "item": "Forest department boat, per person per hour",
+        "indian_inr": 75,
+        "foreigner_inr": null,
+        "note": "A whole boat was ₹900 an hour in 2017.",
+        "as_of": "Goa Forest Department charter and brochure, 2017; may change after the renovation"
+      }
+    ],
+    "extra_costs": "Private boatmen and guides set their own prices. Agree the full price for the whole group before you start.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Goa Forest Department, Junta House, Panaji",
+      "note": "Buy tickets at the sanctuary. The state announced in December 2026 that online tickets are coming, but gave no start date. Ring the forest office in Panaji on 0832-2229701 to ask about the boat.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://goa-tourism.com/wildlife/salim-ali-bird-sanctuary/",
+      "https://www.goa.gov.in/wp-content/uploads/2017/04/forest-citizen-charter.pdf",
+      "https://forest.goa.gov.in/sites/default/files/2022-05/cc_0.pdf",
+      "https://indo-germanbiodiversity.com/pdf/publication/publication25-09-2017-1506334884.pdf",
+      "https://rnd.goa.gov.in/ferry-routes/",
+      "https://digitalgoa.com/online-ticket-booking-to-be-introduced-for-salim-ali-bird-sanctuary-cm/",
+      "https://forest.goa.gov.in/node/1187"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null,
+    "first_step": "Ring the forest office on 0832-2229701 to check that the path and boats are open, then plan around the tide."
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Vivanta Goa, Panaji",
+        "address": "Off D. B. Bandodkar Road, Panaji, Goa 403001",
+        "phone": "+91 832 663 3636",
+        "website": null,
+        "note": "City hotel, a short drive from the Ribandar ferry."
+      },
+      {
+        "name": "WelcomHeritage Panjim Inn",
+        "address": "E-212, 31st January Road, Fontainhas, Panaji, Goa 403001",
+        "phone": "0832-2221122",
+        "website": "https://welcomheritagehotels.in/hotel-details/panjim-inn-goa",
+        "note": "Heritage house in the old Latin quarter."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Fidalgo",
+        "address": "18 June Road, Panaji, Goa",
+        "phone": "+91 832 222 6291",
+        "website": null,
+        "note": "Mid-range hotel in the city centre."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Panaji Residency (Goa Tourism)",
+        "address": "Behind the Old Secretariat, Panaji, Goa 403001",
+        "phone": "+91 832 222 3396",
+        "website": "https://goa-tourism.com/stay/panaji-residency/",
+        "note": "State tourism hotel by the river."
+      },
+      {
+        "name": "The Island Sanctuary, A Village Secret",
+        "address": "Chorao island, Goa",
+        "phone": null,
+        "website": null,
+        "note": "Homestay on the island itself. No phone number listed."
+      }
+    ],
+    "sources": [
+      "https://goa-tourism.com/stay/panaji-residency/",
+      "https://goa-tourism.com/GTDC-holidays/images/downloads/RESIDENCY_Contact.pdf",
+      "https://welcomheritagehotels.in/hotel-details/panjim-inn-goa",
+      "https://www.hotelassociationofindia.com/pdf/Goa/Vivanta%20Goa,%20Panaji.pdf",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Panaji-India/Convention-Hotel/Fidalgo-Hotel-p4606939",
+      "https://gomantaktimes.com/my-goa/places-to-stay-in-goa/take-a-ferry-ride-to-seclusion-in-an-otherwise-bustling-goa"
+    ]
+  },
+  "rules": [
+    "Stay on the paved path",
+    "Keep voices low and phones on silent",
+    "Wear a life jacket in the boat",
+    "Collect a receipt for every ticket",
+    "Do not cut, climb or litter the mangroves",
+    "Carry water and insect repellent, as there is little shade or food"
+  ],
+  "confidence_notes": "The sanctuary has just been renovated. Ticket and boat prices here are from 2017 and may have gone up. Ring 0832-2229701 before you travel to check that the path and boats are open. Boats depend on the tide and can stop in the rains. Some private boatmen quote much higher prices, so settle the total first.",
+  "research_notes": "RENOVATION: visitor reviews say closed on 1 October 2026 and in September 2026, one adding that pathways were being rebuilt and work could run into 2027. A Digital Goa report (about 23 December 2026) says the Chief Minister opened a new Nature Interpretation Centre with a 360-degree show, an admin block and a food kiosk, and that online ticketing will come. It does not say whether the path is complete. PRICES: other guides give ₹10/₹100 Indian/foreign or ₹50–100/₹300–500; not official, left out. FERRY: hours from the River Navigation Department; free for foot passengers and two-wheelers, about ₹15 for cars announced in 2025, fares under review. PERMISSION: an older state page says the Chief Wildlife Warden's permission is needed, but tickets are sold at the entrance. HOTELS: Fidalgo directory gives PIN 403401, likely a slip, so PIN left out. BIRDS: no official checklist found; redshank, osprey, sea eagle and exact months follow regional knowledge. One page claims 255 kinds, another 400 (probably all of Goa), so the count is left empty. OTTER, flying fox, jackal and mugger follow regional knowledge of the Mandovi islands and guidebook mentions. Migrant months and origins, conservation status, scientific names and sighting chances follow standard field knowledge for this region, not an official park checklist. Coordinates are approximate. CHECKED 31 Dec 2026: the late December opening rests on one report; two further searches found no second source, and a visitor listing expects path work to run into 2027, so the alert was made more careful. ₹100 foreign rate is in two guides, shown as a note only. Centre agrees with Wikipedia. 'Not confirmed' and 'not found' wording for visitors made plainer."
+}

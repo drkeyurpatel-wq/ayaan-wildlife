@@ -1,0 +1,426 @@
+{
+  "slug": "guru-ghasidas",
+  "name": "Guru Ghasidas-Tamor Pingla Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve",
+    "National Park",
+    "Wildlife Sanctuary",
+    "Important Bird Area"
+  ],
+  "state": "Chhattisgarh",
+  "districts": [
+    "Manendragarh-Chirmiri-Bharatpur",
+    "Korea",
+    "Surajpur",
+    "Balrampur"
+  ],
+  "center": {
+    "lat": 23.6,
+    "lng": 82.47
+  },
+  "area_sq_km": 2829,
+  "established": 2024,
+  "summary": "A very large and little-visited sal forest in northern Chhattisgarh. It became India's 56th tiger reserve in November 2024 by joining a national park and a wildlife sanctuary. Visitor services are still being set up, so this is a place for people who arrange a forest drive with the reserve office first, not for a ready-made safari.",
+  "forest_types": [
+    "moist_deciduous",
+    "dry_deciduous"
+  ],
+  "forest_notes": "Sal forest with saja, dhavda, kusum and bamboo over hills and river valleys.",
+  "flagship_species": [
+    "Bengal Tiger",
+    "Asian Elephant",
+    "Gaur",
+    "Sloth Bear"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Northern Plains Grey Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Dhole",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Chinkara (Indian Gazelle)",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Bengal Monitor Lizard",
+    "Indian Rock Python"
+  ],
+  "birds": {
+    "species_count": 230,
+    "resident": [
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Black-rumped Flameback",
+        "scientific": "Dinopium benghalense"
+      },
+      {
+        "name": "Red-naped Ibis",
+        "scientific": "Pseudibis papillosa"
+      },
+      {
+        "name": "Asian Woollyneck",
+        "scientific": "Ciconia episcopus"
+      },
+      {
+        "name": "Red-headed Falcon",
+        "scientific": "Falco chicquera"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas, Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Taiga Flycatcher",
+        "scientific": "Ficedula albicilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberian taiga",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Brown Shrike",
+        "scientific": "Lanius cristatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and East Asia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asian mountains",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Sandpiper",
+        "scientific": "Actitis hypoleucos",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Southern India and Sri Lanka",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/guru-ghasidas-tiger-reserve-iba-india/details",
+      "https://datazone.birdlife.org/species/factsheet/red-headed-falcon-falco-chicquera",
+      "https://datazone.birdlife.org/species/factsheet/indian-peafowl-pavo-cristatus/details"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Mid-June to 1 October, when all tiger reserves and sanctuaries in Chhattisgarh close for the monsoon (2026 dates)",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.amarujala.com/chhattisgarh/all-tiger-reserves-and-sanctuaries-in-chhattisgarh-closed-from-today-forest-safaris-banned-till-october-1-2026-06-16",
+      "https://www.patrika.com/en/raipur-news/forests-closed-to-tourists-chhattisgarh-shuts-down-forests-for-3-months-starting-today-order-issued-20669736"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Sonhat side, from Baikunthpur",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Guru Ghasidas part of the reserve"
+      ],
+      "nearest_railway": {
+        "name": "Baikunthpur Road",
+        "code": "BRH",
+        "distance_km": 23
+      },
+      "major_railway": {
+        "name": "Ambikapur",
+        "code": "ABKP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Maa Mahamaya Airport, Ambikapur",
+        "iata": "AHA",
+        "distance_km": null
+      },
+      "highway": "NH 43 to Baikunthpur",
+      "nearest_town": "Baikunthpur (35 km)"
+    },
+    {
+      "name": "Tamor Pingla side, from Surajpur",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Tamor Pingla part of the reserve"
+      ],
+      "nearest_railway": null,
+      "major_railway": {
+        "name": "Ambikapur",
+        "code": "ABKP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Maa Mahamaya Airport, Ambikapur",
+        "iata": "AHA",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Surajpur"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep"
+    ],
+    "first_step": "Contact the reserve office in Baikunthpur and get permission before you book travel.",
+    "slots": [],
+    "prices": [],
+    "extra_costs": "No official fees are published for entry, vehicles or guides. Ask the reserve office for the full cost in writing.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Guru Ghasidas-Tamor Pingla Tiger Reserve, Baikunthpur, Chhattisgarh Forest Department",
+      "note": "There is no official booking website yet. Write to the reserve office at ggdru_bkp@yahoo.com. State tourism helpline: 1800 102 6415. Do not pay a website for a safari here until the office confirms it.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://ntca.gov.in/tiger-reserves/",
+      "https://korea.gov.in/en/tourist-place/guru-ghasidas-tamor-pingla-tiger-reserve/",
+      "https://www.forest.cg.gov.in/directory/post/2632",
+      "https://www.etvbharat.com/hi/state/tiger-day-special-story-guru-ghasidas-tamor-pingla-tiger-reserve-chhattisgarh-cts26072902848",
+      "https://tourism.cgstate.gov.in/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Shree Annapurna",
+        "address": "Ghadi Chowk, Baikunthpur 497335",
+        "phone": null,
+        "website": null,
+        "note": "Town hotel, about 35 km from the reserve. No phone number is listed."
+      },
+      {
+        "name": "Hotel Ganga Shree",
+        "address": "NH 43 Main Road, Bhattipara, Pani Tanki Road, Baikunthpur",
+        "phone": null,
+        "website": null,
+        "note": "Town hotel. No phone number is listed."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://www.travelocity.com/Baikunthpur-Hotels-Hotel-Shree-Annapurna.h125744548.Hotel-Information",
+      "https://www.explurger.com/pd/6uzrmyzb7cswmdxf6"
+    ]
+  },
+  "rules": [
+    "Get permission from the reserve office before you enter",
+    "Do not drive or walk in the forest without forest staff",
+    "Be out of the forest before dark",
+    "Keep well away from elephants",
+    "Carry water, food and fuel, and take your litter home"
+  ],
+  "alert": "No regular public safari is known to be running in this new tiger reserve. In July 2026 the safari, homestays and trails were still described as plans, so confirm with the reserve office before you travel.",
+  "confidence_notes": "No official gates, timings or fees are published for this reserve. Some travel sites list safari times and online permits, but no government page backs them up. Do not travel until the office confirms your permission, vehicle and guide. Tigers are very few here, so come for the forest and the quiet.",
+  "research_notes": "Official pages were read as search summaries, not opened. STATUS: notified Nov 2024 (PIB PRID 2074302), 2,829.38 sq km, core 2,049.2, buffer 780.15. established is the tiger-reserve year; the park and sanctuary are older (Tamor Pingla 1978). NTCA lists its website as coming soon. VISITOR ACCESS: ETV Bharat, 29 July 2026, describes safari, homestays, trails and interpretation centre as plans. Local paper Ghatati Ghatna (4 Sept, 6 Oct and 14 Nov 2026) reports that a tourist vehicle inaugurated earlier (June 2022 per the November story) cannot be traced. Travel sites claim 06:00 and 15:00 safaris; not used. types is set to jeep only because a drive is the realistic visit; no operating jeep safari is confirmed. SEASON: 2026 closure from 15 or 16 June to 1 October, reopening 2 October (Patrika, Amar Ujala), statewide, no order naming this reserve seen; Achanakmar opens 1 November, so October may differ here. PHONE: a forest directory dated 2023 gives 08234015900 for the Deputy Director; it looks like a mobile, so it is not shown. The email is from the same 2023 page. ACCESS: korea.gov.in gives 35 km from Baikunthpur, 5 km from Sonhat, station 23 km; another site says 45 km. Ambikapur airport is 93 km from Baikunthpur; flights to Delhi and Kolkata began 30 March 2026, late-2026 schedule not confirmed. Raipur is about 330 km. Gate coordinates not found. TIGERS: 5-7 in 2024-25 reports; a tigress with three cubs reported in 2026; two tigers near a Koriya village in July 2026. FAUNA from India Today 2024 (753 species, 230 birds) and forest department lists. The state page for Tamor Pingla lists wild buffalo; left out as unlikely today. Migrants and reptiles are typical of the region, from general knowledge. Vultures occur (IBA trigger species), named only here. CHECK 31 Dec 2026: removed 0771-2512880: it could not be tied to the wildlife office. Email confirmed on two forest department pages (directory post 2632 and recruitment). Named officers' mobile numbers seen, deliberately not used. Langur lowered to medium because ordinary visitors are few. 2026 closure to 1 October confirmed."
+}

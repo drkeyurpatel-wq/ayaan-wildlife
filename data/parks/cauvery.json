@@ -1,0 +1,521 @@
+{
+  "slug": "cauvery",
+  "name": "Cauvery Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary (1987)",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Karnataka",
+  "districts": [
+    "Mandya",
+    "Chamarajanagar",
+    "Bengaluru South"
+  ],
+  "center": {
+    "lat": 12.17,
+    "lng": 77.54
+  },
+  "area_sq_km": 1027.53,
+  "established": 1987,
+  "summary": "A long, hot, rocky forest on both sides of the Cauvery river, south of Bengaluru. Most families stay at or visit a state-run river camp such as Bheemeshwari for coracle rides, nature walks and birds. Others make a day trip to Sangama and the narrow Mekedatu gorge. It is a rare place to see the grizzled giant squirrel, and mugger crocodiles and otters live in the river.",
+  "alert": null,
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Dry deciduous and thorn forest on the hills, with tall arjuna and jamun trees along the river.",
+  "flagship_species": [
+    "Grizzled Giant Squirrel",
+    "Asian Elephant",
+    "Smooth-coated Otter"
+  ],
+  "mammals": [
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Grizzled Giant Squirrel",
+      "scientific": "Ratufa macroura",
+      "iucn": "NT",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Tufted Gray Langur",
+      "scientific": "Semnopithecus priam",
+      "iucn": "NT",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Dhole (Asiatic Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Honey Badger (Ratel)",
+      "scientific": "Mellivora capensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile",
+    "Hump-backed Mahseer",
+    "Indian Rock Python",
+    "Indian Cobra",
+    "Russell's Viper"
+  ],
+  "birds": {
+    "species_count": 280,
+    "resident": [
+      {
+        "name": "Lesser Fish Eagle",
+        "scientific": "Icthyophaga humilis"
+      },
+      {
+        "name": "Yellow-throated Bulbul",
+        "scientific": "Pycnonotus xantholaemus"
+      },
+      {
+        "name": "White-naped Tit",
+        "scientific": "Machlolophus nuchalis"
+      },
+      {
+        "name": "Stork-billed Kingfisher",
+        "scientific": "Pelargopsis capensis"
+      },
+      {
+        "name": "Green Imperial Pigeon",
+        "scientific": "Ducula aenea"
+      },
+      {
+        "name": "Brown Boobook",
+        "scientific": "Ninox scutulata"
+      },
+      {
+        "name": "Indian Scops Owl",
+        "scientific": "Otus bakkamoena"
+      },
+      {
+        "name": "White-bellied Blue Flycatcher",
+        "scientific": "Cyornis pallidipes"
+      },
+      {
+        "name": "Crested Goshawk",
+        "scientific": "Accipiter trivirgatus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Blue Robin",
+        "scientific": "Larvivora brunnea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Green Warbler",
+        "scientific": "Phylloscopus nitidus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "The Caucasus and western Asia",
+        "flyway": null
+      },
+      {
+        "name": "Western Crowned Warbler",
+        "scientific": "Phylloscopus occipitalis",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Western Himalaya",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Large-billed Leaf Warbler",
+        "scientific": "Phylloscopus magnirostris",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalaya",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Greater Spotted Eagle",
+        "scientific": "Clanga clanga",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Russia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cauvery_Wildlife_Sanctuary",
+      "https://karnatakatourism.org/en/experiences/bheemeshwari-bird-sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is published. Coracle rides depend on the river level. Sangama and Mekedatu were shut for about a week until 3 May 2026 after a wild elephant injured a visitor. Muthathi, Sangama and Mekedatu were restricted at New Year in 2025-26 by local order.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://karnatakatourism.org/en/experiences/bheemeshwari-bird-sanctuary",
+      "https://starofmysore.com/elephant-scare-sangama-mekedatu-shut-till-may-3/",
+      "https://starofmysore.com/crowds-swell-at-tourist-spots-muthathi-shut-on-dec-31-jan-1/",
+      "https://karnatakatourism.org/tour-item/mekedatu",
+      "https://www.oneindia.com/bengaluru/new-year-2026-what-is-closed-and-what-is-open-across-karnataka-including-bangalore-7954916.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Bheemeshwari (river camp, via Halagur)",
+      "lat": 12.31,
+      "lng": 77.27,
+      "zones": [
+        "Bheemeshwari river camp",
+        "Coracle rides",
+        "Nature walks"
+      ],
+      "nearest_railway": {
+        "name": "Maddur",
+        "code": "MAD",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "KSR Bengaluru",
+        "code": "SBC",
+        "distance_km": 101
+      },
+      "nearest_airport": {
+        "name": "Kempegowda International Airport, Bengaluru",
+        "iata": "BLR",
+        "distance_km": null
+      },
+      "highway": "NH 948 (Bengaluru–Kanakapura–Kollegal), turn off at Halagur",
+      "nearest_town": "Halagur (about 20 km)"
+    },
+    {
+      "name": "Sangama and Mekedatu (via Kanakapura)",
+      "lat": 12.26,
+      "lng": 77.45,
+      "zones": [
+        "Sangama riverside",
+        "Mekedatu gorge",
+        "Galibore river camp"
+      ],
+      "nearest_railway": {
+        "name": "KSR Bengaluru",
+        "code": "SBC",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "KSR Bengaluru",
+        "code": "SBC",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Kempegowda International Airport, Bengaluru",
+        "iata": "BLR",
+        "distance_km": null
+      },
+      "highway": "NH 948 to Kanakapura, then the Sangama road",
+      "nearest_town": "Kanakapura"
+    },
+    {
+      "name": "Gopinatham (south-east, beyond MM Hills)",
+      "lat": 12.05,
+      "lng": 77.7,
+      "zones": [
+        "Gopinatham camp",
+        "Gopinatham jeep safari"
+      ],
+      "nearest_railway": {
+        "name": "Mysuru Junction",
+        "code": "MYS",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Mysuru Junction",
+        "code": "MYS",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Mysuru Airport",
+        "iata": "MYQ",
+        "distance_km": null
+      },
+      "highway": "SH 79 from Kollegal through Hanur and MM Hills",
+      "nearest_town": "MM Hills"
+    }
+  ],
+  "safari": {
+    "types": [
+      "boat",
+      "walking",
+      "jeep"
+    ],
+    "slots": [
+      {
+        "name": "Bheemeshwari day visit",
+        "time": "10:00–17:30",
+        "months": "All year, if the river is safe",
+        "note": "State river camp package. Book ahead."
+      },
+      {
+        "name": "Mekedatu visit",
+        "time": "08:30–17:30",
+        "months": "All year, when the site is open",
+        "note": "Private vehicles stop at Sangama and a shuttle bus goes on to the gorge. The last bus and boat are before 17:30."
+      },
+      {
+        "name": "Gopinatham jeep safari, morning",
+        "time": "06:00–10:00",
+        "months": "Ask before travelling",
+        "note": "From 2023 reports. Confirm with the Gopinatham camp."
+      },
+      {
+        "name": "Gopinatham jeep safari, evening",
+        "time": "16:00–18:00",
+        "months": "Ask before travelling",
+        "note": "From 2023 reports. Confirm with the Gopinatham camp."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Bheemeshwari day package without adventure sports, per person",
+        "indian_inr": 1750,
+        "foreigner_inr": null,
+        "note": "Starting price. Includes a nature walk and a coracle ride if the river is safe.",
+        "as_of": "Jungle Lodges page, undated, seen December 2026"
+      },
+      {
+        "item": "Bheemeshwari day package with adventure sports, per person",
+        "indian_inr": 2500,
+        "foreigner_inr": null,
+        "note": "Starting price.",
+        "as_of": "Jungle Lodges page, undated, seen December 2026"
+      },
+      {
+        "item": "Gopinatham jeep safari, per person",
+        "indian_inr": 400,
+        "foreigner_inr": null,
+        "note": "A 2024 visitor paid ₹500 plus tax, with at least four people needed.",
+        "as_of": "2023 news reports"
+      }
+    ],
+    "extra_costs": "Ask whether forest entry and GST are already in the camp price. A 2026 visitor reported ₹100 for the return shuttle bus at Mekedatu. Rafting and other adventure sports cost extra.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://www.junglelodges.com/resort/bheemeshwari-adventure-and-nature-camp/",
+      "authority": "Jungle Lodges & Resorts (Government of Karnataka) for the river camps, Karnataka Forest Department for the sanctuary",
+      "note": "This site is for stays and day packages at the state river camps. It does not sell a general entry ticket. For a day visit, ring reservations on 080 4055 4055. Sangama and Mekedatu have no known advance ticket, so go early and pay there.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "first_step": "Book a stay or a day visit at a state river camp such as Bheemeshwari.",
+    "sources": [
+      "https://www.junglelodges.com/resort/bheemeshwari-adventure-and-nature-camp/",
+      "https://karnatakatourism.org/accommodation/bheemeshwari-adventure-and-nature-camp",
+      "https://karnatakatourism.org/tour-item/mekedatu",
+      "https://www.outlooktraveller.com/whats-new/a-new-jungle-safari-to-open-at-cauvery-wildlife-sanctuary",
+      "https://backpackrkl.wordpress.com/2024/09/01/gopinatham-mystery-trails/",
+      "https://kishusworld.blogspot.com/2026/06/mekedatu.html",
+      "https://www.montevayus.com/chunchi-falls-sangama-mekedatu-day-trip.html"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Bheemeshwari Adventure & Nature Camp (Jungle Lodges & Resorts, Govt. of Karnataka)",
+        "address": "Bheemeshwari, Byadarahalli Post, Halagur Hobli, Malavalli Taluk, Mandya district, Karnataka 571421",
+        "phone": "+91 94495 97885",
+        "website": "https://www.junglelodges.com/resort/bheemeshwari-adventure-and-nature-camp/",
+        "note": "Riverside tents and cottages from about ₹4,865 per person sharing, with meals. The camp number takes WhatsApp calls only. Central reservations: 080 4055 4055."
+      },
+      {
+        "name": "Galibore Nature Camp (Jungle Lodges & Resorts, Govt. of Karnataka)",
+        "address": "Uyamballi Post, Kanakapura Taluk, about 10 km from Sangama, Karnataka",
+        "phone": "+91 80 4055 4055",
+        "website": "https://www.junglelodges.com/?p=171",
+        "note": "Quiet tents by the river from about ₹4,814 per person sharing, with meals. The last 10 km is a dirt track. The number is central reservations."
+      },
+      {
+        "name": "Gopinatham Mystery Trails (Jungle Lodges & Resorts, Govt. of Karnataka)",
+        "address": "Gopinatham, Hanur Taluk, Chamarajanagar district, Karnataka 571490",
+        "phone": "+91 94808 85300",
+        "website": "https://www.junglelodges.com/?p=3224",
+        "note": "Tented camp from about ₹2,920 per person sharing, with meals."
+      },
+      {
+        "name": "Hotel Mayura Sangama, Mekedatu (KSTDC, Govt. of Karnataka)",
+        "address": "Sangama, Kanakapura Taluk, Karnataka 562117",
+        "phone": "+91 80 4334 4334",
+        "website": "https://kstdc.co/hotels/hotel-mayura-sangama-mekedatu",
+        "note": "Simple state hotel near Sangama. The number is the KSTDC central line."
+      },
+      {
+        "name": "Hotel Mayura Bharachukki, Shivanasamudra (KSTDC, Govt. of Karnataka)",
+        "address": "Barachukki Falls Road, Shivanasamudra, Karnataka 571440",
+        "phone": "+91 89706 50053",
+        "website": "https://kstdc.co/hotels/hotel-mayura-bharachukki-shivanasamudra/",
+        "note": "State hotel by the Shivanasamudra waterfalls, upstream of the sanctuary."
+      }
+    ],
+    "sources": [
+      "https://www.junglelodges.com/resort/bheemeshwari-adventure-and-nature-camp/",
+      "https://www.junglelodges.com/?p=171",
+      "https://www.junglelodges.com/?p=3224",
+      "https://www.junglelodges.com/contact/",
+      "https://kstdc.co/hotels/hotel-mayura-sangama-mekedatu",
+      "https://kstdc.co/hotels/hotel-mayura-bharachukki-shivanasamudra/",
+      "https://kstdc.co/hotel_categories/budget-hotels/"
+    ]
+  },
+  "rules": [
+    "Do not swim or bathe in the river, which has strong currents, rocks and crocodiles",
+    "Wear a life jacket in the coracle",
+    "Move away quietly if you see elephants, and never approach them on foot",
+    "Follow barricades and forest staff at Sangama and Mekedatu",
+    "No plastic, alcohol or littering"
+  ],
+  "confidence_notes": "Sangama and Mekedatu can shut at short notice because of elephants or high water, so check local news that morning. Muthathi, Sangama and Mekedatu were all restricted around New Year last winter, so expect the same again. The Gopinatham safari details are from 2023 and 2024, so phone the camp before driving there. Camp prices are starting prices, so ask what tax is added.",
+  "research_notes": "NAME AND AREA: 510.52 sq km in 1987, expanded to 1,027.53 sq km in 2013. It is separate from the Cauvery North and South sanctuaries in Tamil Nadu. CLOSURES: Star of Mysore reports Sangama and Mekedatu shut until 3 May 2026; no report confirmed the reopening, though December 2026 guides treat it as over. Muthathi order: 6 pm on 31 December 2025 to 6 am on 2 January 2026; no order for 2026-27 was found. MEKEDATU: 08:30–17:30 from Karnataka Tourism; blogs say 08:00 or 09:00 to 17:00. The dam project at Mekedatu is still only proposed. OTHER HOURS: one guide gives 10:00–16:30 and ₹150 or ₹275 entry, which looks copied from Bannerghatta, so not used. CAMP PHONES: a hotel listing gives 94495 99795 for Bheemeshwari; the Jungle Lodges page gives 94495 97885. Doddamakali camp could not be confirmed. ANGLING: the former fishing camps no longer advertise fishing; the current rule was not confirmed. BIRDS: 280 species from a 2014 survey. Threatened vultures are recorded, with no locations given here. KSR Bengaluru to Bheemeshwari is 101 km by one guide. Other distances were not confirmed. Bheemeshwari position is from a butterfly record site, Mekedatu and Gopinatham from Wikipedia. Sighting chances, conservation categories, migrant months and origins, and map positions are general guidance and approximate. CHECKED 31 Dec 2026: booking marked not online because the site sells camp stays and packages, not sanctuary entry. New Year limits at Sangama and Mekedatu added from Oneindia (evening of 31 December 2025 to early 1 January 2026); no order for this New Year found. Day package ₹1,750 and ₹2,500 confirmed on the Jungle Lodges page, which says forest entry and GST are included in the adventure package, so the tax wording was softened. Gopinatham price ₹2,896 to ₹2,920 confirmed; an activity listing shows ₹5,266 with safari. Centre agrees with Wikipedia."
+}

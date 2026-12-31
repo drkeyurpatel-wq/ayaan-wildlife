@@ -1,0 +1,364 @@
+{
+  "slug": "phawngpui",
+  "name": "Phawngpui (Blue Mountain) National Park",
+  "type": "national_park",
+  "designations": [
+    "Important Bird Area"
+  ],
+  "state": "Mizoram",
+  "districts": [
+    "Lawngtlai"
+  ],
+  "center": {
+    "lat": 22.63,
+    "lng": 93.04
+  },
+  "area_sq_km": 50,
+  "established": 1992,
+  "summary": "Phawngpui, the Blue Mountain, is Mizoram's highest peak at 2,157 m. The park around it has cliffs, open meadows and misty oak and bamboo forest close to the Myanmar border. There is no jeep safari. You travel to Sangau village, then walk to the meadow and the summit or go birdwatching with a local guide. It is a well-known place to look for Mrs Hume's Pheasant, the state bird. It is open for only half the year.",
+  "forest_types": [
+    "montane_temperate",
+    "semi_evergreen",
+    "grassland"
+  ],
+  "forest_notes": "Mountain forest with oak, rhododendron and bamboo, opening into grassy meadow at Far Pak.",
+  "flagship_species": [
+    "Mrs Hume's Pheasant",
+    "Himalayan Goral"
+  ],
+  "mammals": [
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Mainland Serow",
+      "scientific": "Capricornis sumatraensis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Capped Langur",
+      "scientific": "Trachypithecus pileatus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Stump-tailed Macaque",
+      "scientific": "Macaca arctoides",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Slow Loris",
+      "scientific": "Nycticebus bengalensis",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Leopard Cat",
+      "scientific": "Prionailurus bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Clouded Leopard",
+      "scientific": "Neofelis nebulosa",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mountain toads and frogs",
+    "Butterflies"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Mrs Hume's Pheasant",
+        "scientific": "Syrmaticus humiae"
+      },
+      {
+        "name": "Mount Victoria Babax",
+        "scientific": "Pterorhinus woodi"
+      },
+      {
+        "name": "Hume's Treecreeper",
+        "scientific": "Certhia manipurensis"
+      },
+      {
+        "name": "Blyth's Tragopan",
+        "scientific": "Tragopan blythii"
+      },
+      {
+        "name": "Mountain Bamboo Partridge",
+        "scientific": "Bambusicola fytchii"
+      },
+      {
+        "name": "Grey Sibia",
+        "scientific": "Heterophasia gracilis"
+      },
+      {
+        "name": "Striped Laughingthrush",
+        "scientific": "Trochalopteron virgatum"
+      },
+      {
+        "name": "Dark-rumped Swift",
+        "scientific": "Apus acuticauda"
+      },
+      {
+        "name": "Purple Cochoa",
+        "scientific": "Cochoa purpurea"
+      },
+      {
+        "name": "Golden-throated Barbet",
+        "scientific": "Psilopogon franklinii"
+      },
+      {
+        "name": "Black Eagle",
+        "scientific": "Ictinaetus malaiensis"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Olive-backed Pipit",
+        "scientific": "Anthus hodgsoni",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalaya and northern Asia",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Taiga Flycatcher",
+        "scientific": "Ficedula albicilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and north-east Asia",
+        "flyway": null
+      },
+      {
+        "name": "Amur Falcon",
+        "scientific": "Falco amurensis",
+        "kind": "passage_migrant",
+        "months_present": [
+          10,
+          11
+        ],
+        "comes_from": "Eastern Siberia and northern China, on the way to southern Africa",
+        "flyway": "Asian–East African Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Phawngpui_National_Park",
+      "https://en.wikipedia.org/wiki/Phawngpui",
+      "https://roundglasssustain.com/habitats/phawngpui-national-park",
+      "https://groups.google.com/g/delhibirdpix/c/bSxhXqZIMrg",
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/hmuifang-trekkers-paradise/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "closed_period": "May to October. The state allows visits only in the dry season.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": "Sunday",
+    "sources": [
+      "https://lawngtlai.nic.in/tourist-place/phawngpui/",
+      "https://en.wikipedia.org/wiki/Phawngpui_National_Park",
+      "https://www.incredibleindia.gov.in/en/mizoram/serchhip/phawngpui-national-park",
+      "https://forest.mizoram.gov.in/page/phawngpui-national-park",
+      "https://india.mongabay.com/2025/06/fire-in-the-mountain-sparks-debate-on-jhum-safety/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Sangau village (start for the park, about 12 km away)",
+      "lat": 22.73,
+      "lng": 93.07,
+      "zones": [
+        "Far Pak meadow",
+        "Phawngpui summit"
+      ],
+      "nearest_railway": {
+        "name": "Sairang (Aizawl)",
+        "code": "SANG",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Silchar",
+        "code": "SCL",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Lengpui (Aizawl)",
+        "iata": "AJL",
+        "distance_km": 291
+      },
+      "highway": "NH 2 from Aizawl to Lawngtlai (older maps say NH 54), then hill road to Sangau",
+      "nearest_town": "Sangau (12 km), Lawngtlai"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "06:00–17:00",
+        "months": "Nov–Apr",
+        "note": "Hours given by the national tourism site. Other guides say 08:00 to 17:00. Closed on Sundays."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Park entry, per person",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "There is a small fee, but websites disagree on it. They give ₹20 to ₹100 for Indians and ₹250 to ₹500 for foreigners. Ask when you get the permit.",
+        "as_of": null
+      },
+      {
+        "item": "Mizoram Inner Line Permit, applied online, up to 15 days",
+        "indian_inr": 350,
+        "foreigner_inr": null,
+        "note": "For Indian visitors from outside the state. Reported by a travel magazine, so check the amount on ilp.mizoram.gov.in.",
+        "as_of": "September 2026"
+      }
+    ],
+    "extra_costs": "Vehicle hire from Aizawl or Lawngtlai, a guide and food are extra. Foreign visitors also pay for a Protected Area Permit. A news report in October 2026 gave the fee as ₹4,000.",
+    "advance_booking_window": null,
+    "first_step": "Book the Sangau tourist lodge and arrange the park permit with the wildlife office in Lawngtlai before you leave Aizawl.",
+    "booking": {
+      "official_url": "https://forest.mizoram.gov.in/page/phawngpui-national-park",
+      "authority": "Chhimtuipui Wildlife Division, Lawngtlai (Mizoram Forest Department)",
+      "note": "The website is for information only. Get the park permit in person from the wildlife office. Indians from outside Mizoram also need an Inner Line Permit from ilp.mizoram.gov.in, and it is not given at road check gates. Foreigners need a Protected Area Permit, applied for on indianfrro.gov.in after reaching India.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/mizoram/serchhip/phawngpui-national-park",
+      "https://forest.mizoram.gov.in/page/chhimtuipui-wildlife-division-lawngtlai",
+      "https://tripxl.com/blog/phawngpui-national-park/",
+      "https://traveltriangle.com/blog/phawngpui-national-park/",
+      "https://tripoto.com/mizoram/places-to-visit/phawngpui-national-park",
+      "https://mizoramtourism.com/about/4",
+      "https://aizawl.nic.in/?p=25118",
+      "https://curlytales.com/india/travel/world-tourism-day-places-in-india-that-require-inner-line-permit-how-to-apply/",
+      "https://eastmojo.com/news/2026/10/06/eastmojo-exclusive-confusion-over-pap-is-ruining-foreigners-trips-to-mizoram/",
+      "https://www.indiatodayne.in/mizoram/story/foreign-nationals-detained-in-mizoram-for-entering-without-pap-slovak-deported-russian-awaiting-exit-1366341-2026-03-27"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Tourist Lodge, Sangau",
+        "address": "Sangau Vengthar, Lawngtlai district",
+        "phone": null,
+        "website": "https://mizoramtourism.com/booking",
+        "note": "State Tourism Department lodge and the usual base for the park. Tourism lodges must be booked on the state site."
+      },
+      {
+        "name": "Forest Rest House, Sangau",
+        "address": "Sangau Dinthar, Lawngtlai district",
+        "phone": null,
+        "website": null,
+        "note": "Run by the forest Range Officer at Sangau. Ask about a room when you apply for the park permit."
+      },
+      {
+        "name": "Far Pak forest lodge",
+        "address": "Far Pak, inside the national park",
+        "phone": null,
+        "website": null,
+        "note": "A simple, remote forest lodge used by birdwatchers. Only with Forest Department permission. Carry food and warm bedding."
+      },
+      {
+        "name": "Tourist Lodge, Lawngtlai",
+        "address": "Electric Veng, Lawngtlai",
+        "phone": "+91 98627 32626",
+        "website": "https://mizoramtourism.com/booking",
+        "note": "A useful night halt on the long drive to Sangau."
+      }
+    ],
+    "sources": [
+      "https://lawngtlai.nic.in/where-to-stay/",
+      "https://tourism.mizoram.gov.in/post/mandatory-booking-of-tourist-lodges",
+      "https://roundglasssustain.com/habitats/phawngpui-national-park"
+    ]
+  },
+  "rules": [
+    "Carry your permits and photo ID",
+    "Do not visit on a Sunday",
+    "Walk with a local guide and stay well back from cliff edges",
+    "Light no fires, as a fire burned here for 17 days in March 2025",
+    "Take all your rubbish back with you",
+    "Carry warm clothes, food, water and basic medicines"
+  ],
+  "confidence_notes": "The entry fee and this season's exact opening date are not published, so ask the wildlife office in Lawngtlai first. The drive from the airport takes two to three days with night halts, and the area is remote. Think carefully before bringing small children. The park is near the Myanmar border, so check official travel advice and local news. Foreigners should have the permit settled before booking flights.",
+  "research_notes": "Season: the Lawngtlai district site says November to April only. The state forest page gives October to March as best. TripXL says open all year, which was not used. Sunday closure and 06:00-17:00 hours are from Incredible India, which wrongly files the park under Serchhip and sends visitors to Saiha for the permit. The state forest page names the Chhimtuipui Wildlife Division, Lawngtlai. Fee conflict: Rs 100/500, Rs 20/250 and Rs 30/150 on private sites, so prices are null. Distance: 12 km from Sangau (wildlife division), Sangau about 229 km from Aizawl by the direct road, 300 km by other sources, 291 km from Lengpui in a 2024 trip report that took three days with halts at Hmuifang and Sangau. The state tourism page gives the nearest lodge as 34.9 km away, which conflicts with 12 km. No phone found for the Sangau lodge, rest house or wildlife office. The Lawngtlai lodge mobile is the one on the district site. Tiger is listed by old web pages only and was left out. Fire: Mongabay June 2025. No 2026 closure or security order for Sangau found. Gate point is Sangau village (Wikipedia), not the actual gate. Goral at Phawngpui is sometimes treated as a separate red or grey species. Hume's/Manipur Treecreeper taxonomy varies. Cliff-breeding of the swift is deliberately not mentioned to visitors. Scientific names, IUCN statuses, some common birds, migrant months and origins, station and airport codes and highway numbers come from general reference knowledge unless a source is named here. Checked 31 December 2026: November to April season and Sunday closure confirmed by a second source. Hours conflict noted. Booking note now says the forest page is for information only. Lawngtlai tightened border movement rules in 2026 (ThePrint); no closure at Sangau found, so only a general border warning is shown."
+}

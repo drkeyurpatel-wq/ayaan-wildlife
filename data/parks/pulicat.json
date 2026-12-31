@@ -1,0 +1,436 @@
+{
+  "slug": "pulicat",
+  "name": "Pulicat Lake and Nelapattu Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Bird Sanctuary",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Andhra Pradesh",
+  "districts": [
+    "Tirupati"
+  ],
+  "center": {
+    "lat": 13.65,
+    "lng": 80.1
+  },
+  "area_sq_km": 331.9,
+  "established": 1976,
+  "summary": "A huge shallow lagoon by the Bay of Bengal, and a small wooded wetland just inland. Visitors go birdwatching. Walk to the viewpoints at Nelapattu to see pelicans, storks and ibises, then drive the Sullurpeta to Sriharikota road, which crosses the lagoon, to look for flamingos. Both are near Sullurpeta and fit into one day. The next Flamingo Festival is planned for 9 and 10 January 2027. The lagoon's southern end is in Tamil Nadu.",
+  "forest_types": [
+    "wetland",
+    "coastal_marine",
+    "thorn_scrub"
+  ],
+  "forest_notes": "A brackish lagoon with mudflats. Nelapattu has flooded Barringtonia trees and dry evergreen scrub.",
+  "flagship_species": [
+    "Greater Flamingo",
+    "Spot-billed Pelican",
+    "Painted Stork"
+  ],
+  "mammals": [
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Black-naped Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Prawns and crabs in the lagoon"
+  ],
+  "birds": {
+    "species_count": 189,
+    "resident": [
+      {
+        "name": "Spot-billed Pelican",
+        "scientific": "Pelecanus philippensis"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Black-crowned Night Heron",
+        "scientific": "Nycticorax nycticorax"
+      },
+      {
+        "name": "Grey Heron",
+        "scientific": "Ardea cinerea"
+      },
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Greater Flamingo",
+        "scientific": "Phoenicopterus roseus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Gujarat and western Asia",
+        "flyway": null
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Garganey",
+        "scientific": "Spatula querquedula",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Wigeon",
+        "scientific": "Mareca penelope",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Tibet and Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Brown-headed Gull",
+        "scientific": "Chroicocephalus brunnicephalus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nelapattu_Bird_Sanctuary",
+      "https://en.wikipedia.org/wiki/Pulicat_Lake",
+      "https://tirupati.ap.gov.in/tourist-place/pulicat-lake/",
+      "http://forests.ap.gov.in/nelapattu.php",
+      "https://www.deccanchronicle.com/southern-states/andhra-pradesh/winter-brings-migratory-birds-making-pulicat-nelapattu-a-feast-for-eyes-1917504"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "closed_period": "The wildlife office says the sanctuaries are open to visitors from October to April. Phone the range office if you want to come at another time. There is much less to see from May to September.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://tirupati.ap.gov.in/eco-tourism/",
+      "https://tirupati.ap.gov.in/tourist-place/pulicat-lake/",
+      "https://www.deccanchronicle.com/southern-states/andhra-pradesh/pulicat-and-nelapattu-sanctuaries-shine-as-models-of-community-led-conservation-1877913"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Nelapattu Bird Sanctuary",
+      "lat": 13.84,
+      "lng": 79.98,
+      "zones": [
+        "Watchtowers and walking path"
+      ],
+      "nearest_railway": {
+        "name": "Sullurupeta",
+        "code": "SPE",
+        "distance_km": 20
+      },
+      "major_railway": {
+        "name": "Gudur Junction",
+        "code": "GDR",
+        "distance_km": 41
+      },
+      "nearest_airport": {
+        "name": "Tirupati Airport",
+        "iata": "TIR",
+        "distance_km": 75
+      },
+      "highway": "NH 16 (Chennai–Nellore), near Doravarisatram",
+      "nearest_town": "Sullurpeta (about 20 km)"
+    },
+    {
+      "name": "Sullurpeta to Sriharikota road, Atakanitippa",
+      "lat": 13.71,
+      "lng": 80.12,
+      "zones": [
+        "Lagoon crossing and roadside birdwatching"
+      ],
+      "nearest_railway": {
+        "name": "Sullurupeta",
+        "code": "SPE",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Chennai Central",
+        "code": "MAS",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Chennai International Airport",
+        "iata": "MAA",
+        "distance_km": null
+      },
+      "highway": "NH 16, then the Sriharikota road",
+      "nearest_town": "Sullurpeta"
+    },
+    {
+      "name": "BV Palem boat point, near Tada",
+      "lat": 13.57,
+      "lng": 80.07,
+      "zones": [
+        "Lagoon edge and boats"
+      ],
+      "nearest_railway": {
+        "name": "Sullurupeta",
+        "code": "SPE",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Chennai Central",
+        "code": "MAS",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Chennai International Airport",
+        "iata": "MAA",
+        "distance_km": null
+      },
+      "highway": "NH 16 at Tada",
+      "nearest_town": "Tada"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking",
+      "boat"
+    ],
+    "slots": [
+      {
+        "name": "Nelapattu bird walk",
+        "time": "08:00–16:00",
+        "months": "Oct–Apr. Best Nov–Feb",
+        "note": "Hours given by the wildlife officer in late 2025. Come early in the morning for the most birds."
+      },
+      {
+        "name": "Lagoon road birdwatching",
+        "time": "Daylight hours",
+        "months": "Best Nov–Feb",
+        "note": "Stop only where it is safe to park."
+      },
+      {
+        "name": "Flamingo Festival",
+        "time": "9–10 January 2027",
+        "months": "January 2027",
+        "note": "Two days of events at Sullurpeta, Nelapattu, Atakanitippa, BV Palem, Sri City and Irakam. Expect crowds."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "No official entry fee is published for Nelapattu. Guides give ₹2 to ₹50 for Indian adults and some say ₹400 for foreign visitors, so carry cash. A camera may be about ₹50 and parking ₹20. Boats on the lagoon are arranged locally, so agree the price first.",
+    "advance_booking_window": null,
+    "first_step": "Plan to reach Nelapattu early, and phone the range office to ask how the water and birds are.",
+    "booking": {
+      "official_url": null,
+      "authority": "Andhra Pradesh Forest Department (Wildlife Division, Sullurpeta)",
+      "note": "No booking is needed. Pay at the Nelapattu gate. The Forest Department lists these offices: Nelapattu range 79892 34885, Pulicat range 94902 80230, and the wildlife division in Sullurpeta 94408 10071.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://forests.ap.gov.in/contactlist.html",
+      "https://travelsetu.com/guide/nelapattu-bird-sanctuary-tourism",
+      "https://gotirupati.com/?p=16589",
+      "https://www.holidify.com/places/nellore/nelapattu-bird-sanctuary-sightseeing-5496.html",
+      "https://www.indianholiday.com/wildlife-india/bird-sanctuaries-in-india/nelapattu-bird-sanctuary.html",
+      "https://www.thehansindia.com/news/cities/tirupathi/preparations-begin-for-flamingo-festival-2027-1150625",
+      "https://www.uniindia.com/south-india/event-ap-flamingo-festival/274228",
+      "https://www.thehansindia.com/andhra-pradesh/boating-facility-steals-the-show-at-flamingo-festival-938282",
+      "https://www.deccanchronicle.com/southern-states/andhra-pradesh/winter-brings-migratory-birds-making-pulicat-nelapattu-a-feast-for-eyes-1917504"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Orion Tree Hotel",
+        "address": "Eastern side of NH 16, Sullurpeta, Andhra Pradesh 524121",
+        "phone": null,
+        "website": null,
+        "note": "Highway hotel, handy for both Nelapattu and the lagoon road."
+      },
+      {
+        "name": "Monarch Express",
+        "address": "Sri City Zero Point, Tada, Andhra Pradesh 524401",
+        "phone": null,
+        "website": null,
+        "note": "Business hotel near Sri City."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://nz.hotels.com/ho3741783968/orion-tree-hotel-sullurupeta",
+      "https://za.hotels.com/ho3755139072/monarch-express/"
+    ]
+  },
+  "rules": [
+    "Keep your voice down near the birds",
+    "Stay on the path and in the watchtowers",
+    "Do not try to make flamingos or pelicans fly for a photo",
+    "Keep to the public road near the Sriharikota space centre",
+    "Wear a life jacket on any boat",
+    "Take all your plastic home"
+  ],
+  "confidence_notes": "Ticket prices at Nelapattu differ from guide to guide, and none is official. Other guides give longer opening hours, but arrive between 08:00 and 16:00 to be safe. Bird numbers depend on the rain: in a dry year the water shrinks and many birds go elsewhere. Phone the range office before a long drive. Check the festival dates again before you book a room.",
+  "research_notes": "FESTIVAL: 9–10 January 2027 from Hans India and a UNI report of December 2026. The 2026 edition was 10–11 January. The festival slot will go out of date after 10 January 2027. AREA: Nelapattu 4.59 sq km plus the Andhra Pradesh part of Pulicat, 327.33 sq km on Wikipedia. Another figure of 172 sq km exists. Whole Pulicat sanctuary is given as 759 sq km across both states. FEES: ₹10/₹5 is the most common; ₹2/₹1 with ₹400 for foreigners, ₹20/₹100 and ₹50 also seen. TIMES: 06:00–18:00, 08:00–17:00 and 09:00–17:00 all seen. The narrowest is used. BIRD COUNT: 189 is for Nelapattu only. SPECIES: all named birds are on the Wikipedia pages for Nelapattu or the lagoon; months and origins are general guidance. Spot-billed Pelicans, painted storks and openbills breed in the area; locations deliberately not given. COORDINATES: Sullurpeta station from Wikipedia. Nelapattu, Atakanitippa and BV Palem are estimates. DISTANCES vary: Sullurpeta 13–20 km, Chennai airport 50–120 km, Tirupati airport 67–75 km. SPACE CENTRE: the public-road rule is general caution; no notice seen. TAMIL NADU side (Pulicat town boats) is not covered. HOTELS: no phone numbers or hotel websites found. A third hotel, ILARA in Tada, was left out because its source link was not kept. PHONES are from the Forest Department contact list and are office mobiles. CHECKED 31 December 2026: Nelapattu hours changed to 08:00-16:00, as told to Deccan Chronicle by the wildlife DFO (late 2025). Open months changed to October to April on the same office's word; another report says October to May, so no_official_closure is set. Unofficial entry fee moved out of the price list. Festival dates of 9 and 10 January 2027 agree with a Deccan Chronicle report of late December 2026. Take the festival slot and the summary line out after 10 January 2027. No report on water or bird numbers for this winter found."
+}

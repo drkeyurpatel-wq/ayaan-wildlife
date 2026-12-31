@@ -1,0 +1,331 @@
+{
+  "slug": "thane-creek",
+  "name": "Thane Creek Flamingo Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Flamingo sanctuary (2015)",
+    "Ramsar wetland (2022)",
+    "Important Bird Area"
+  ],
+  "state": "Maharashtra",
+  "districts": [
+    "Thane",
+    "Mumbai Suburban"
+  ],
+  "center": {
+    "lat": 19.08,
+    "lng": 72.97
+  },
+  "area_sq_km": 16.9,
+  "established": 2015,
+  "summary": "A tidal creek between Mumbai and Navi Mumbai that turns pink with flamingos in winter and spring. There is no jeep safari. Families visit the mangrove centre at Airoli and take a boat ride of about an hour to see the birds feed. Boats go only when the tide is high enough, so check the day before you travel.",
+  "forest_types": [
+    "mangrove",
+    "wetland",
+    "coastal_marine"
+  ],
+  "forest_notes": "About 9 sq km of mangrove forest beside 8 sq km of open creek, with wide mudflats at low tide.",
+  "flagship_species": [
+    "Lesser Flamingo",
+    "Greater Flamingo"
+  ],
+  "mammals": [
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mudskippers",
+    "Fiddler crabs"
+  ],
+  "birds": {
+    "species_count": 167,
+    "resident": [
+      {
+        "name": "Western Reef Heron",
+        "scientific": "Egretta gularis"
+      },
+      {
+        "name": "Little Egret",
+        "scientific": "Egretta garzetta"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Brahminy Kite",
+        "scientific": "Haliastur indus"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Lesser Flamingo",
+        "scientific": "Phoeniconaias minor",
+        "kind": "winter_visitor",
+        "months_present": [
+          12,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "comes_from": "Gujarat, mainly the Rann of Kutch",
+        "flyway": null
+      },
+      {
+        "name": "Greater Flamingo",
+        "scientific": "Phoenicopterus roseus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "comes_from": "Gujarat and western Asia",
+        "flyway": null
+      },
+      {
+        "name": "Pallas's Gull",
+        "scientific": "Ichthyaetus ichthyaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Brown-headed Gull",
+        "scientific": "Chroicocephalus brunnicephalus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan plateau and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greater Sand Plover",
+        "scientific": "Anarhynchus leschenaultii",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black-tailed Godwit",
+        "scientific": "Limosa limosa",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thane_Creek",
+      "https://rsis.ramsar.org/ris/2490",
+      "https://ebird.org/hotspot/L3137433/media"
+    ]
+  },
+  "season": {
+    "open_months": [
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "Boat rides stop for the monsoon and restart when the flamingos are back. Last season boats began on 17 January 2026 and usually run until May.",
+    "best_months": [
+      2,
+      3,
+      4
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://theterntravellers.com/trip/flamingo-boat-safari-mumbai/",
+      "https://www.treksandtrails.org/tours/flamingo-boat-safari-airoli-creek",
+      "https://www.asianage.com/metros/mumbai/191119/vashi-airoli-flamingo-boat-rides-resume.html"
+    ],
+    "partly_open": {
+      "months": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "what": "the Coastal and Marine Biodiversity Centre at Airoli"
+    }
+  },
+  "gates": [
+    {
+      "name": "Coastal and Marine Biodiversity Centre, Airoli",
+      "lat": 19.15,
+      "lng": 72.98,
+      "zones": [
+        "Centre, mangrove walk and boat jetty"
+      ],
+      "nearest_railway": {
+        "name": "Airoli",
+        "code": "AIRL",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Thane",
+        "code": "TNA",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Chhatrapati Shivaji Maharaj International Airport, Mumbai",
+        "iata": "BOM",
+        "distance_km": null
+      },
+      "highway": "Thane–Belapur Road, then Sector 10, Diva Nagar Road",
+      "nearest_town": "Airoli, Navi Mumbai"
+    }
+  ],
+  "safari": {
+    "types": [
+      "boat",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Boat ride",
+        "time": "Changes daily with the high tide",
+        "months": "Dec–May",
+        "note": "About one hour. The centre shares the timetable by message."
+      },
+      {
+        "name": "Biodiversity centre",
+        "time": "10:00–18:00",
+        "months": "All year",
+        "note": "Some guides give shorter hours. Check before you go."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Boat ride, per person, weekday",
+        "indian_inr": 475,
+        "foreigner_inr": null,
+        "note": "₹650 at weekends.",
+        "as_of": "Travel blogs, date not shown; seen December 2026"
+      },
+      {
+        "item": "Centre entry, adult",
+        "indian_inr": 50,
+        "foreigner_inr": null,
+        "note": "₹25 for a child. Some guides say this is included with a boat ticket.",
+        "as_of": "Travel blogs, date not shown; seen December 2026"
+      }
+    ],
+    "extra_costs": "Private groups sell guided boat trips for about ₹1,200 to ₹1,300 a person. Foreign visitors should ask for their rate.",
+    "advance_booking_window": null,
+    "first_step": "Message the Airoli centre for the boat timetable before you go.",
+    "booking": {
+      "official_url": "https://mangroves.maharashtra.gov.in/Site/1113/Coastal-and-Marine-Biodiversity-Centre,-Airoli",
+      "authority": "Maharashtra Forest Department, Mangrove Cell",
+      "note": "Boats are reserved by phone or message with the Airoli centre on +91 99876 73737. The government page gives this number but does not take bookings. Weekend boats fill up fast. Trips sold on other sites are run by private groups.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://mangroves.maharashtra.gov.in/Site/1113/Coastal-and-Marine-Biodiversity-Centre,-Airoli",
+      "https://thetravelingca.com/flamingo-mumbai-thane-creek-flamingo-sanctuary/",
+      "https://bestofindiatravels.com/airoli-flamingo/",
+      "https://bestofindiatravels.com/thane-flamingo-boat-ride-mumbai/",
+      "https://airial.travel/attractions/india/navi-mumbai/flamingo-point-airoli-wkjvRBNE",
+      "https://www.treksandtrails.org/tours/flamingo-boat-safari-airoli-creek",
+      "https://theterntravellers.com/trip/flamingo-boat-safari-mumbai/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Express Airoli",
+        "address": "Airoli Station Main Road, Airoli, Navi Mumbai 400708",
+        "phone": null,
+        "website": null,
+        "note": "About 15 minutes on foot from Airoli station."
+      },
+      {
+        "name": "Welcome Airoli",
+        "address": "Plot No. 8, Sector 1, near Banger Hospital, Airoli, Navi Mumbai 400708",
+        "phone": null,
+        "website": null,
+        "note": "About 20 minutes on foot from Airoli station."
+      },
+      {
+        "name": "Ginger Thane",
+        "address": "Old Agra Road, Majiwada, Thane West 400601",
+        "phone": "1860-266-3333",
+        "website": "https://www.gingerhotels.com/",
+        "note": "City hotel across the creek. The number is the hotel group line."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://www.hotels.com/ho3957566848",
+      "https://nz.hotels.com/ho3894174944/",
+      "https://yappe.in/maharashtra/thane/ginger-thane/7164",
+      "https://www.businesstravelnews.com/Hotels/Thane-India/Hotel-Ginger-Thane-p54495646"
+    ]
+  },
+  "rules": [
+    "Wear the life jacket for the whole ride.",
+    "Stay seated and keep voices low near the birds.",
+    "Do not ask the boatman to chase or flush the flamingos.",
+    "Take all plastic and food wrappers back with you."
+  ],
+  "confidence_notes": "The start of boat rides for this winter is not confirmed. Message the centre and get a time slot before you leave home. Fares are from travel blogs, which quote from ₹330 to ₹650, so ask for the current rate. Low tide can cancel a ride. Flamingo numbers are usually best from February to April. Some guides give a weekly holiday, so ask about that too.",
+  "research_notes": "Treks and Trails said the next season would start in November 2026; nothing seen confirms that 2026-27 boats are running. December is listed as open because the season is usually given as December to May. Piramal Vaikunth says 10:00 to 17:00, 16:00 on Saturday, closed Sunday, which clashes with weekend fares. Fare history: 330 and 440, 396 and 528, 475 and 650; the last pair is a blog answer, exact page not certain between the two bestofindiatravels pages. mahaatithi says 720 for 30 minutes. Monsoon access to the centre is an assumption from no closure found. About 5,000 flamingos arrived early in November 2026; local reports in March 2026 raised pollution at nearby wetlands. Ramsar site is 6,521 ha including reserved forest. Centre coordinate moved from the creek mouth value to mid sanctuary, approximate; jetty coordinate is approximate from Airoli station. TNA, BOM, road names and Mumbai Suburban are general knowledge. Navi Mumbai airport (NMI) also has flights since December 2025; distance not found. Resident birds, crabs, mudskippers, gull and godwit months are from regional knowledge. Ginger Thane may be an old listing. CHECK 31 Dec 2026: Phone 99876 73737 confirmed on the Mangrove Cell centre page and its contact page. Centre point, area and year agree with Wikipedia and Ramsar. No suspension of boats reported in 2026 and no official start date for this season; fares still conflict (₹396 and ₹528 also quoted). No visitor text changed."
+}

@@ -5,9 +5,11 @@ export const metadata = { title: "About the guide and Ayaan Patel", description:
 
 /** Ayaan's own photos for his profile, below the big one. `at` moves the crop to the animal. */
 const HIS: { caption: string; photos: { file: string; alt: string; width: number; height: number; at?: string }[] }[] = [
-  { caption: "A lion at rest and a sleeping lion's paw, Gir, May 2024", photos: [
+  { caption: "A lion at rest, a sleeping lion's paw, an owl at home and a young lion, Gir, May 2024", photos: [
     { file: "ayaan-lion-watching", alt: "A male lion lying down with crossed paws, looking past the camera", width: 1600, height: 901 },
     { file: "ayaan-lion-paw", alt: "The upturned paw of a lion asleep on dry leaves", width: 1600, height: 901, at: "30% 100%" },
+    { file: "ayaan-owl", alt: "A small owl looking out of a hole in a tree", width: 1351, height: 901 },
+    { file: "ayaan-young-lion", alt: "A young lion sitting on a bare rock, looking at the camera", width: 1600, height: 901 },
   ] },
   { caption: "The lions of Gir, May 2026", photos: [
     { file: "ayaan-lioness", alt: "A lioness walking towards the camera, framed by tree trunks", width: 1600, height: 1067 },
@@ -44,14 +46,24 @@ export default function About() {
         <h2 id="ayaan">Ayaan Patel</h2>
         <p className="role">Creator of Wild India and wildlife photographer, Ahmedabad</p>
         <p className="lede">At a waterhole in Gir, Ayaan came face to face with a male Asiatic lion, close enough to hear it breathe.</p>
-        <p>He is a teenager who has spent several years photographing wildlife, among the leopards of Jawai&apos;s granite hills, in the tiger forests of Tadoba, Pench and Ranthambore, and from the foothills of Corbett to the Kabini river in the south.</p>
+        <p>He is in Grade 10 and has photographed wildlife since he was eight. He taught himself, in seven parks so far: among the leopards of Jawai&apos;s granite hills and the lions of Gir, in the tiger forests of Tadoba, Pench and Ranthambore, and from the foothills of Corbett to the Kabini river in the south.</p>
+        <figure>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/photos/ayaan-at-work.webp" srcSet="/photos/ayaan-at-work-s.webp 480w, /photos/ayaan-at-work.webp 1351w" sizes="(max-width: 48rem) 100vw, 46rem" width={1351} height={900} loading="lazy" alt="Ayaan lying on the ground beside a jeep, steadying a camera with a long lens on a rock" />
+          <figcaption>Ayaan at work in Jawai, May 2024</figcaption>
+        </figure>
+        <h3>From a handwritten file to a map</h3>
+        <p>Ayaan has compiled a file, by hand, on nearly 190 species of birds, reptiles, amphibians and spiders, with pencil sketches. Wild India takes the same habit to the parks themselves.</p>
+        <p>Anyone planning a safari needs to know which month to go, which gate to use and which booking site is the real one. The answers are scattered over dozens of websites, and they often disagree. Putting them on one map was Ayaan&apos;s idea. He decided what it should show and which parks should come first.</p>
+        <p>Some of its hardest problems belong to computer science and mathematics, the subjects he is drawn to. How do you show what is known about a park without hiding what is not? How does a small screen choose which of {n} names to print so that none overlap? How does a map keep working deep in a forest, where there is no signal?</p>
+        <p>The code was written with Claude, an AI assistant, following his decisions.</p>
+        <h3>Away from the forest</h3>
+        <p>At tennis practice, Ayaan noticed how fast the drinking water warmed up. His answer was CoolNest, a reusable sleeve that keeps a bottle cool. His team of four built a working prototype and finished third of 13 teams in TiE Young Entrepreneurs, Product and Concept, in 2025–26.</p>
+        <p>He has played tennis since he was six and has reached five semi-finals in Gujarat State Ranking tournaments. He also paints: about 50 of his abstract works are on display.</p>
         <figure>
           <video src="/videos/ayaan-lion-walking.mp4" poster="/photos/ayaan-lion-walking.webp" width={1280} height={720} controls muted playsInline preload="none" aria-label="A male Asiatic lion walks towards the camera. No sound." />
           <figcaption>A male lion walks towards the camera, Gir, May 2024. Six seconds, no sound. Video: Ayaan Patel</figcaption>
         </figure>
-        <p>Anyone planning a trip like that needs to know which month to go, which gate to use and which booking site is the real one. The answers are scattered over dozens of websites, and they often disagree. Wild India was Ayaan&apos;s idea for putting them on one map. He decided what it should show and which parks should come first.</p>
-        <p>Some of its hardest problems belong to computer science and mathematics, the subjects he is drawn to. How do you show what is known about a park without hiding what is not? How does a small screen choose which of {n} names to print so that none overlap? How does a map keep working deep in a forest, where there is no signal?</p>
-        <p>The code was written with Claude, an AI assistant, following his decisions.</p>
         {HIS.map((set) => (
           <figure key={set.caption}>
             <div className="his">

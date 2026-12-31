@@ -1,0 +1,375 @@
+{
+  "slug": "vansda",
+  "name": "Vansda National Park",
+  "type": "national_park",
+  "designations": [],
+  "state": "Gujarat",
+  "districts": [
+    "Navsari"
+  ],
+  "center": {
+    "lat": 20.73,
+    "lng": 73.47
+  },
+  "area_sq_km": 23.99,
+  "established": 1979,
+  "summary": "A small, shady forest beside the Ambika river, where the Western Ghats begin in Gujarat. There is no organised jeep safari. Visitors buy a permit at the gate, drive in with their own car and look for forest birds, giant squirrels and giant wood spiders. Tigers are gone from here, so come for the trees and birds rather than big animals.",
+  "forest_types": [
+    "moist_deciduous"
+  ],
+  "forest_notes": "Tall moist deciduous forest with teak and dense bamboo thickets known locally as katas. No trees have been felled here since 1952, and about 443 kinds of plants grow in the park.",
+  "flagship_species": [
+    "Indian Giant Squirrel",
+    "Indian Leopard"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Dhole (Asiatic Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Rusty-spotted Cat",
+      "scientific": "Prionailurus rubiginosus",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Common Palm Civet",
+      "scientific": "Paradoxurus hermaphroditus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Small Indian Civet",
+      "scientific": "Viverricula indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Giant Flying Squirrel",
+      "scientific": "Petaurista philippensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Giant Wood Spider",
+    "Indian Rock Python",
+    "Russell's Viper",
+    "Indian Cobra",
+    "Common Krait"
+  ],
+  "birds": {
+    "species_count": 155,
+    "resident": [
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "White-rumped Shama",
+        "scientific": "Copsychus malabaricus"
+      },
+      {
+        "name": "Malabar Whistling Thrush",
+        "scientific": "Myophonus horsfieldii"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Grey-fronted Green Pigeon",
+        "scientific": "Treron affinis"
+      },
+      {
+        "name": "Jungle Babbler",
+        "scientific": "Argya striata"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Forest Wagtail",
+        "scientific": "Dendronanthus indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Eastern Asia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "The Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Red-breasted Flycatcher",
+        "scientific": "Ficedula parva",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Eastern Europe and western Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vansda_National_Park",
+      "https://forests.gujarat.gov.in/vansda-nat-park.htm",
+      "https://deshgujarat.com/2016/02/09/rare-birds-sighted-at-vansda-western-ghat-national-park-in-gujarat/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Usually 16 June – 15 October (monsoon). In 2026 Gujarat's sanctuaries reopened early, on 9 October.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://deshgujarat.com/2026/10/07/all-wildlife-sanctuaries-and-national-parks-in-gujarat-to-reopen-for-tourists-on-october-9/",
+      "https://deshgujarat.com/2025/06/12/all-sanctuaries-national-parks-in-gujarat-to-remain-shut-for-tourists-during-monsoon/",
+      "https://roundglasssustain.com/travel/guide-vansda-national-park-gujarat"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Kilad gate, on the Vansda–Waghai road",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Forest road through the park"
+      ],
+      "nearest_railway": {
+        "name": "Waghai (narrow gauge)",
+        "code": "WGI",
+        "distance_km": 4
+      },
+      "major_railway": {
+        "name": "Bilimora Junction",
+        "code": "BIM",
+        "distance_km": 54
+      },
+      "nearest_airport": {
+        "name": "Surat Airport",
+        "iata": "STV",
+        "distance_km": 120
+      },
+      "highway": "Vansda–Waghai state highway, about 65 km east of Chikhli on NH 48",
+      "nearest_town": "Waghai (about 4 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "07:00–17:00",
+        "months": "16 Oct – 15 Jun",
+        "note": "Each permit lasts three hours. Another travel site says 09:00 opening, so check before an early start."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per car (three hours)",
+        "indian_inr": 500,
+        "foreigner_inr": null,
+        "note": "You drive your own four-wheeler. Other travel sites quote ₹400.",
+        "as_of": "Nature travel guide, updated April 2024"
+      },
+      {
+        "item": "Camera",
+        "indian_inr": 100,
+        "foreigner_inr": null,
+        "note": "Other travel sites quote ₹200.",
+        "as_of": "Nature travel guide, updated April 2024"
+      }
+    ],
+    "extra_costs": "Guides are hard to find on the spot. Ask the forest office in advance and agree the fee first.",
+    "advance_booking_window": "Permits are bought at the gate. Gujarat Tourism suggests asking the forest office a few days ahead.",
+    "booking": {
+      "official_url": "https://ecotourismforest.gujarat.gov.in/",
+      "authority": "Gujarat Forest Department",
+      "note": "The official portal takes bookings for the Kilad forest camp only. Buy the park permit at the ticket counter by the gate. For questions, call the South Dangs forest office on 02631-220246.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "first_step": "Buy the entry permit at the Kilad gate and drive in with your own car.",
+    "sources": [
+      "https://roundglasssustain.com/travel/guide-vansda-national-park-gujarat",
+      "https://ecotourismforest.gujarat.gov.in/",
+      "https://ecotourismforest.gujarat.gov.in/Home/Main?strsiteid=ofGvAhDE50kLcoYfg9NpZA%3D%3D",
+      "https://forests.gujarat.gov.in/kilad-camping-site.htm",
+      "https://forests.gujarat.gov.in/vansda-nat-park.htm",
+      "https://www.holidify.com/places/saputara/vansda-national-park-sightseeing-5819.html",
+      "https://trawell.in/gujarat/saputara/vansda-national-park"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Radisson Resort Hatgad Saputara",
+        "address": "Ghat No 68/1, Saputara–Nashik Road, Hatgad, Surgana, Maharashtra 422211",
+        "phone": "+91 253 350 8100",
+        "website": "https://www.radissonhotels.com/en-us/hotels/radisson-resort-hatgad-saputara",
+        "note": "In the hills beyond Saputara, a long drive from the park."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Toran Hotel Saputara",
+        "address": "Near Circuit House, main circle, Saputara, Gujarat 394720",
+        "phone": "+91 99091 60930",
+        "website": null,
+        "note": "State tourism hotel in the Saputara hill station. Phone comes from a hotel listing, so confirm first."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Kilad Nature Education Campsite (Forest Department)",
+        "address": "Nani Waghai, 1.5 km off the Vansda–Waghai road, near Waghai, Gujarat",
+        "phone": "02631-220246",
+        "website": "https://ecotourismforest.gujarat.gov.in/",
+        "note": "Tents and simple rooms by the Ambika river, next to the park. It was shut for a time around early 2025, so phone before you plan on it."
+      }
+    ],
+    "sources": [
+      "https://www.radissonhotels.com/en-us/hotels/radisson-resort-hatgad-saputara/contact",
+      "https://nz.trip.com/hotels/saputara-hotel-detail-42266941/toran-hotel-saputara",
+      "https://forests.gujarat.gov.in/kilad-camping-site.htm",
+      "https://ecotourismforest.gujarat.gov.in/Home/Main?strsiteid=ofGvAhDE50kLcoYfg9NpZA%3D%3D"
+    ]
+  },
+  "rules": [
+    "Buy a permit before entering",
+    "No motorbikes or scooters inside the park",
+    "Drive slowly and do not use the horn",
+    "Keep to the forest road and marked paths",
+    "Do not touch the large spider webs across the trails",
+    "No plastic or littering"
+  ],
+  "confidence_notes": "The entry and camera charges are from 2024 and are not official, so carry extra cash. Opening time is given as 07:00 or 09:00, so phone 02631-220246 before an early start. Ask the same office whether the Kilad camp is taking guests. You need your own car, because two-wheelers are not allowed and there are no safari jeeps at the gate.",
+  "research_notes": "HOURS/FEES: Roundglass guide (updated April 2024): open 16 October to 14 June, 07:00–17:00, three-hour permits, 500 per vehicle, 100 per camera. Holidify: 09:00–17:00, vehicle 400, entry 20. No official fee found; foreigner rate not found. KILAD: kiladcampsite.com carried an undated notice, around January 2025, saying closed until further notice after a mishap; reopening not confirmed, though the state portal shows a Book Now button. Old rates there: tent 1,400, deluxe tent 1,800, room 2,950. Gujarat Tourism's Range Forest Officer number looks wrong and is not shown. SAFARI TYPES: the real visit is a self-drive; the schema has no value for that, so walking is used. RAIL: Waghai is 3 to 4 km from Kilad; service on the narrow-gauge line to Bilimora not checked. Airport code STV and distance 120 km from guides. BIRDS: about 155 (Forest Department/Wikipedia); 115 in a 2000 study. Verditer and red-breasted flycatchers are typical and unconfirmed. MAMMALS: Wikipedia and Forest Department lists; dhole was camera-trapped in 2020; rusty-spotted cat record is from 1992; tiger and sloth bear are locally extinct. Forest owlet occurs but is left off the visible list because it is Endangered and sensitive. Gate coordinates not found. Migrant months and origins are standard ornithological knowledge, not from a page about this site. SECOND CHECK (31 Dec 2026): macaque and langur lowered from high to medium. Two-wheeler ban added (travel guides). Trawell and Wanderlog give 400 per car and 200 per camera, noted beside the 500/100 figures. Place, area and year agree with Wikipedia. Kilad camp status still not known."
+}

@@ -1,0 +1,397 @@
+{
+  "slug": "nandur-madhmeshwar",
+  "name": "Nandur Madhmeshwar Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Ramsar wetland (2020), Maharashtra's first",
+    "Wildlife sanctuary (1986)",
+    "Important Bird Area"
+  ],
+  "state": "Maharashtra",
+  "districts": [
+    "Nashik"
+  ],
+  "center": {
+    "lat": 20.02,
+    "lng": 74.11
+  },
+  "area_sq_km": 100.12,
+  "established": 1986,
+  "summary": "A wide, shallow lake behind an old weir on the Godavari river, about 45 km from Nashik. There is no jeep safari. Families walk along the banks to watchtowers and look at ducks, storks and waders through binoculars. Winter mornings are best, when thousands of birds are here.",
+  "forest_types": [
+    "wetland",
+    "grassland"
+  ],
+  "forest_notes": "Open water, reed beds, mudflats and small islands, edged by babul, neem and tamarind trees and farmland.",
+  "flagship_species": [
+    "Greater Flamingo",
+    "Eurasian Spoonbill"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Common Palm Civet",
+      "scientific": "Paradoxurus hermaphroditus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 265,
+    "resident": [
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Asian Woolly-necked Stork",
+        "scientific": "Ciconia episcopus"
+      },
+      {
+        "name": "Glossy Ibis",
+        "scientific": "Plegadis falcinellus"
+      },
+      {
+        "name": "Eurasian Spoonbill",
+        "scientific": "Platalea leucorodia"
+      },
+      {
+        "name": "Grey-headed Swamphen",
+        "scientific": "Porphyrio poliocephalus"
+      },
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Wigeon",
+        "scientific": "Mareca penelope",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Pochard",
+        "scientific": "Aythya ferina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Demoiselle Crane",
+        "scientific": "Grus virgo",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Crane",
+        "scientific": "Grus grus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "White Stork",
+        "scientific": "Ciconia ciconia",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Western Marsh Harrier",
+        "scientific": "Circus aeruginosus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eastern Imperial Eagle",
+        "scientific": "Aquila heliaca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Bluethroat",
+        "scientific": "Luscinia svecica",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://rsis.ramsar.org/ris/2410",
+      "https://en.wikipedia.org/wiki/Nandur_Madhmeshwar_Bird_Sanctuary",
+      "https://www.freepressjournal.in/pune/nashik-nandur-madhmeshwar-bird-sanctuary-records-11780-birds-during-census"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": null,
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://thelivenagpur.com/2026/05/24/wildlife-sanctuaries-to-stay-open-for-tourists-during-monsoon/",
+      "https://www.incredibleindia.gov.in/en/maharashtra/nashik/nandur-madhyameshwar-sanctuary"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Chapadgaon",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Ticket point, watchtowers and bird walks"
+      ],
+      "nearest_railway": {
+        "name": "Niphad",
+        "code": "NR",
+        "distance_km": 12
+      },
+      "major_railway": {
+        "name": "Nashik Road",
+        "code": "NK",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Nashik Airport (Ozar)",
+        "iata": "ISK",
+        "distance_km": null
+      },
+      "highway": "Local road by Saykheda and Manjargaon, about 45 km from Nashik",
+      "nearest_town": "Niphad"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Birdwatching hours",
+        "time": "07:00–18:00",
+        "months": "All year",
+        "note": "Come at sunrise in winter for the most birds."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, adult",
+        "indian_inr": 20,
+        "foreigner_inr": null,
+        "note": "₹10 for a child aged 6 to 12. Foreign visitors should ask for their rate.",
+        "as_of": "Travel site, date not shown; seen December 2026"
+      },
+      {
+        "item": "Car parking",
+        "indian_inr": 50,
+        "foreigner_inr": null,
+        "note": "₹15 for a two-wheeler.",
+        "as_of": "Travel site, date not shown; seen December 2026"
+      }
+    ],
+    "extra_costs": "Local bird guides and binoculars can be hired near the entrance. One guide gives ₹50 for binoculars. Agree the guide fee first.",
+    "advance_booking_window": null,
+    "first_step": "Go early and buy your ticket at the Chapadgaon entrance.",
+    "booking": {
+      "official_url": null,
+      "authority": "Maharashtra Forest Department (Wildlife), Nashik",
+      "note": "There is no online ticket. Pay at the entrance in cash. The forest office is at Kale Bhuvan, opposite H.P.T. College, College Road, Nashik. The local range office is at Khangaon Thadi, by the lake.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://7thtraveler.com/nandur-madhmeshwar-bird-sanctuary-nashik/",
+      "https://www.waytoindia.com/destinations/monuments/nandur-madhyameshwar-wildlife-sanctuary",
+      "https://mahaforest.gov.in/sanctuary_detail.php?lang_eng_mar=Mar&sat_id=21&sid=33",
+      "https://www.mahaecotourism.gov.in/ecotourism/sites/default/files/inline-files/Nandur.pdf"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The Source at Sula",
+        "address": "Gat 36/2, Govardhan Village, Gangapur–Savargaon Road, Nashik 422222",
+        "phone": "+91 78755 55735",
+        "website": null,
+        "note": "Vineyard hotel on the far side of Nashik. Allow well over an hour to the lake."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Ginger Nashik",
+        "address": "Nashik–Trimbakeshwar Road, near Satpur MIDC Police Station, Nashik",
+        "phone": "+91 253 661 6333",
+        "website": "https://www.gingerhotels.com/ginger-nashik",
+        "note": "City hotel. Start before dawn to reach the lake for sunrise."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Irrigation Department rest houses",
+        "address": "Khangaon Thadi, by the lake, Niphad taluka",
+        "phone": null,
+        "website": null,
+        "note": "Two government rest houses. Reserve through the Executive Engineer, Irrigation, Nashik."
+      },
+      {
+        "name": "MTDC Grape Park Resort",
+        "address": "Near Gangapur Dam, Mahadevpur, Nashik 422222",
+        "phone": "022-41580902",
+        "website": "https://mtdc.co/en/stays/mtdc-grape-park",
+        "note": "State tourism resort by a lake west of Nashik. The number is the main MTDC booking line."
+      }
+    ],
+    "sources": [
+      "https://yappe.in/maharashtra/nashik/the-source-at-sula/142913",
+      "https://www.gingerhotels.com/ginger-nashik?source=taj",
+      "https://mtdc.co/en/stays/mtdc-grape-park",
+      "https://mahaforest.gov.in/sanctuary_detail.php?lang_eng_mar=Mar&sat_id=21&sid=33"
+    ]
+  },
+  "rules": [
+    "Walk quietly and do not flush the birds for photos.",
+    "Do not play music or fly drones.",
+    "Take all litter home.",
+    "Keep children away from the water edge and soft mud."
+  ],
+  "confidence_notes": "Ticket prices come from travel sites and may have gone up, with some quoting ₹50 an adult. Carry cash. Bird numbers change with the water level, and the lake can be low and muddy by early summer. Do not count on a boat ride, and plan on walking. Monsoon opening is being challenged in court, so check before a June to September visit.",
+  "research_notes": "Fees: 7thtraveler 20 and 10, parking 15, 30, 50, 75; airial says 50 plus 20 parking and 50 binoculars. Phones 08007994951 and 84599 62549 seen on travel sites, unconfirmed and left out. Chapadgaon coordinates not found; the 12 km to Niphad is from the sanctuary, not the station. November 2026 census counted 11,780 birds. Free Press Journal reported pollution and delayed visitor works, and an eco-tourism upgrade planned in August 2026. Mammals from the Ramsar taxonomic list; fishing cat, otter and jackal are named by secondary pages and left out. Woolly-necked stork, imperial eagle and cranes are named in site lists; months are typical regional months. Spoonbill and painted stork treated as resident though numbers rise in winter. Swamphen and spot-billed duck are from regional knowledge. Regenta Soma left out: only an agent page gave its details. Tiger Hill Vineyards left out, old source. CHECK 31 Dec 2026: Centre moved from 20.01, 74.01 to 20.02, 74.11 (Ramsar sheet 20°01'18\"N 74°06'24\"E; BirdLife gives 19.98, 74.03 for the wider sanctuary). Added monsoon line: a High Court petition (Hitavada, 23 July 2026) challenges the 4 May 2026 circular that keeps sanctuaries open in the rains. Fees of ₹20 and ₹10 seen again on 7thtraveler; ₹50 on another guide."
+}

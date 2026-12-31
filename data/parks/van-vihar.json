@@ -1,0 +1,468 @@
+{
+  "slug": "van-vihar",
+  "name": "Van Vihar National Park",
+  "type": "national_park",
+  "designations": [
+    "Run as a modern zoo under Central Zoo Authority rules",
+    "Beside Bhoj Wetland (Ramsar site)"
+  ],
+  "state": "Madhya Pradesh",
+  "districts": [
+    "Bhopal"
+  ],
+  "center": {
+    "lat": 23.23,
+    "lng": 77.37
+  },
+  "area_sq_km": 4.45,
+  "established": 1983,
+  "summary": "Van Vihar is a small national park in the middle of Bhopal, run like an open zoo. Most of its big animals, including the tigers, lions, leopards, bears and hyenas, are kept in large enclosures, so this is not a wild safari. Deer, antelope and wild boar roam more freely around the road. Visitors walk, cycle or ride a golf cart or park vehicle beside the Upper Lake, which is also good for birds.",
+  "forest_types": [
+    "dry_deciduous",
+    "grassland",
+    "wetland"
+  ],
+  "forest_notes": "Low hills of dry woodland and grass along the shore of the Upper Lake.",
+  "flagship_species": [
+    "Bengal Tiger (in enclosures)",
+    "Asiatic Lion (in enclosures)",
+    "Sloth Bear (in enclosures)"
+  ],
+  "mammals": [
+    {
+      "name": "Bengal Tiger (in enclosures)",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Asiatic Lion (in enclosures)",
+      "scientific": "Panthera leo persica",
+      "iucn": "EN",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Indian Leopard (in enclosures)",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sloth Bear (in enclosures)",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Striped Hyena (in enclosures)",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Gaur (Indian Bison) (in enclosures)",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Grey Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    }
+  ],
+  "reptiles_and_others": [
+    "Gharial (in enclosures)",
+    "Mugger Crocodile (in enclosures)",
+    "Freshwater turtles (in enclosures)",
+    "Butterflies (butterfly park)"
+  ],
+  "birds": {
+    "species_count": 210,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Indian Pond Heron",
+        "scientific": "Ardeola grayii"
+      },
+      {
+        "name": "Grey-headed Swamphen",
+        "scientific": "Porphyrio poliocephalus"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Coppersmith Barbet",
+        "scientific": "Psilopogon haemacephalus"
+      },
+      {
+        "name": "Indian Robin",
+        "scientific": "Copsychus fulicatus"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://vanviharnationalpark.org/",
+      "https://en.wikipedia.org/wiki/Van_Vihar_National_Park"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No seasonal closure. Closed every Friday, and on Holi, Rangpanchami and Deepawali.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": "Friday",
+    "sources": [
+      "https://www.vanviharnationalpark.org/tourist/timing"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Ramu Dwar (Bhadbhada side)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Entrance on the Bhadbhada Road and Prempura side"
+      ],
+      "nearest_railway": {
+        "name": "Bhopal Junction",
+        "code": "BPL",
+        "distance_km": 5
+      },
+      "major_railway": {
+        "name": "Bhopal Junction",
+        "code": "BPL",
+        "distance_km": 5
+      },
+      "nearest_airport": {
+        "name": "Bhopal (Raja Bhoj)",
+        "iata": "BHO",
+        "distance_km": 12
+      },
+      "highway": "Bhadbhada Road, Bhopal (city road)",
+      "nearest_town": "Bhopal"
+    },
+    {
+      "name": "Chiku Dwar (Boat Club side)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Entrance on Lake View Road, near the Boat Club"
+      ],
+      "nearest_railway": {
+        "name": "Bhopal Junction",
+        "code": "BPL",
+        "distance_km": 5
+      },
+      "major_railway": {
+        "name": "Bhopal Junction",
+        "code": "BPL",
+        "distance_km": 5
+      },
+      "nearest_airport": {
+        "name": "Bhopal (Raja Bhoj)",
+        "iata": "BHO",
+        "distance_km": 12
+      },
+      "highway": "Lake View Road, Bhopal (city road)",
+      "nearest_town": "Bhopal"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking",
+      "bicycle",
+      "canter"
+    ],
+    "first_step": "Go to the gate and buy your ticket there. Do not go on a Friday.",
+    "slots": [
+      {
+        "name": "Summer hours",
+        "time": "06:00–19:00",
+        "months": "16 Apr–31 Jul",
+        "note": "Last entry is one hour before closing.",
+        "in_months": [
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "name": "Monsoon hours",
+        "time": "06:30–18:30",
+        "months": "1 Aug–31 Oct",
+        "note": "Last entry is one hour before closing.",
+        "in_months": [
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "name": "Winter hours",
+        "time": "06:30–18:00",
+        "months": "1 Nov–15 Feb",
+        "note": "Last entry is one hour before closing.",
+        "in_months": [
+          11,
+          12,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "Spring hours",
+        "time": "06:30–18:30",
+        "months": "16 Feb–15 Apr",
+        "note": "Last entry is one hour before closing.",
+        "in_months": [
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry on foot, per person",
+        "indian_inr": 25,
+        "foreigner_inr": 50,
+        "note": null,
+        "as_of": "2025-26 rates, park website"
+      },
+      {
+        "item": "Entry with your own bicycle, per person",
+        "indian_inr": 30,
+        "foreigner_inr": 60,
+        "note": null,
+        "as_of": "2025-26 rates, park website"
+      },
+      {
+        "item": "Entry with a bicycle hired from the park, per person",
+        "indian_inr": 40,
+        "foreigner_inr": 80,
+        "note": null,
+        "as_of": "2025-26 rates, park website"
+      },
+      {
+        "item": "Park safari vehicle, per person",
+        "indian_inr": 100,
+        "foreigner_inr": 200,
+        "note": "Full vehicle for up to six people: ₹1,000.",
+        "as_of": "2025-26 rates, park website"
+      },
+      {
+        "item": "Golf cart ride, per person",
+        "indian_inr": 60,
+        "foreigner_inr": 120,
+        "note": "Extra to the entry ticket. Children aged 5 to 12 pay ₹40 and under-fives ride free. A full cart for up to six is ₹400.",
+        "as_of": "2025-26 rates, park website"
+      }
+    ],
+    "extra_costs": "Foreign visitors pay double the Indian rate.",
+    "advance_booking_window": "No advance booking needed for a day visit. Ticket sales stop before closing time.",
+    "booking": {
+      "official_url": "https://vanviharnationalpark.org/",
+      "authority": "Van Vihar National Park, Madhya Pradesh Forest Department",
+      "note": "Buy day tickets at the gate. Petrol and diesel cars have been banned inside since 1 October 2025, so park outside Gate 2 or come in an electric car. Park office: 0755-2674278. Gate and golf carts: 94247 90611.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://www.vanviharnationalpark.org/tourist/timing",
+      "https://vanviharnationalpark.org/tourist/gate-charges",
+      "https://www.vanviharnationalpark.org/management/contact",
+      "https://www.vanviharnationalpark.org/public/assets/images/docs/FAQs.pdf",
+      "https://www.freepressjournal.in/bhopal/bhopal-news-van-vihar-bans-petrol-diesel-vehicles-from-october-1-starts-golf-cart-rides-at-60",
+      "http://www.vanviharnationalpark.org/news/news-details/no-private-vehicle-zone",
+      "https://bhopal.nic.in/en/tourist-place/van-vihar-national-park/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Taj Lakefront Bhopal",
+        "address": "Link Road No. 3, Prempura, Bhadbhada Chouraha, Bhopal, Madhya Pradesh 462003",
+        "phone": "+91 75543 70000",
+        "website": "https://www.tajhotels.com/en-in/hotels/taj-lakefront-bhopal",
+        "note": "Lakeside hotel on the Bhadbhada side of the park."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "MPT Lake View Residency",
+        "address": "Opposite Doordarshan, Shyamla Hills, Bhopal, Madhya Pradesh 462013",
+        "phone": "0755-2660090",
+        "website": "https://www.mpstdc.com/accommodation/Bhopal/MPT-Lake-View-Residency-Bhopal",
+        "note": "State tourism hotel in Shyamla Hills, above the Upper Lake."
+      },
+      {
+        "name": "MPT Palash Residency",
+        "address": "Near 45 Bungalows, T.T. Nagar, Bhopal, Madhya Pradesh 462003",
+        "phone": "0755-2553006",
+        "website": "https://mpstdc.com/accommodation/Bhopal/MPT-Palash-Residency-Bhopal",
+        "note": "State tourism hotel in the city centre."
+      }
+    ],
+    "sources": [
+      "https://www.tajhotels.com/en-in/hotels/taj-lakefront-bhopal",
+      "https://bhopal.nic.in/en/accommodation/mpt-lake-view-residency/",
+      "https://bhopal.nic.in/en/accommodation/mpt-palash-residency/"
+    ]
+  },
+  "rules": [
+    "Closed every Friday",
+    "No petrol or diesel vehicles inside",
+    "Do not feed or tease the animals",
+    "Stay on the road and outside the enclosure barriers",
+    "No plastic or litter"
+  ],
+  "confidence_notes": "An evening safari in the park's own vehicle has been offered at about ₹300 per person, but bookings were shown as closed in October 2026. Ask the park office before you plan around it. One park leaflet gives an earlier closing time of 17:30 in late February to mid April, so arrive in good time. The park sometimes shuts for a morning for an animal count, so check for notices.",
+  "research_notes": "Tickets, timings and closures come from the park's own site pages (excerpts, not opened directly). Wikipedia gives 1979/1983 for the declaration; 1983 used. Which of the two named gates is 'Gate 1' or 'Gate 2' was not confirmed; gate coordinates not found. Foreigner fees are computed from the site's 'double' rule. Night safari: portal page SearchNightSafari.aspx?ParkID=VVNP showed 19:00-20:00 slots as closed for 16-22 Oct 2026; Van Vihar is not a tiger reserve. District site says 5 km from the railway station and 12 km from the airport; MP Tourism says 6 km. Migratory duck and most resident bird names are typical of the Upper Lake and not from a park checklist. A homestay named Bhopal Lake Stays is listed by MP Tourism but no address or phone was found. Sighting chances for tiger, lion, leopard, bear, hyena, gaur are for enclosure animals. Vehicle types: 'canter' stands for the park's safari vehicle.\nChecked 2026-12-31: six enclosure mammals labelled so they do not read as wild.\nChecked 2026-12-31: timings, Friday closure and ₹100 park safari confirmed on the park site. A park FAQ gives 18:30 as winter closing, so the earlier 18:00 is kept."
+}

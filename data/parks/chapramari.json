@@ -1,0 +1,388 @@
+{
+  "slug": "chapramari",
+  "name": "Chapramari Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary (1998)"
+  ],
+  "state": "West Bengal",
+  "districts": [
+    "Jalpaiguri"
+  ],
+  "center": {
+    "lat": 26.87,
+    "lng": 88.86
+  },
+  "area_sq_km": 9.6,
+  "established": 1998,
+  "summary": "A small forest across the Murti river from Gorumara, used by elephants and gaur. Visitors take a short jeep trip with a guide to the Chapramari watchtower, which looks over a clearing where animals come for salt. Most people combine it with Gorumara, and the permits are sold at the same counter in Lataguri.",
+  "forest_types": [
+    "moist_deciduous",
+    "terai_sal",
+    "grassland"
+  ],
+  "forest_notes": "Sal and mixed forest with grassy clearings, on the plain below the Bhutan hills.",
+  "flagship_species": [
+    "Asian Elephant",
+    "Gaur"
+  ],
+  "mammals": [
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Rhinoceros",
+      "scientific": "Rhinoceros unicornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Red-breasted Parakeet",
+        "scientific": "Psittacula alexandri"
+      },
+      {
+        "name": "Yellow-footed Green Pigeon",
+        "scientific": "Treron phoenicopterus"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "Scarlet Minivet",
+        "scientific": "Pericrocotus speciosus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "White-capped Redstart",
+        "scientific": "Phoenicurus leucocephalus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Higher Himalayan streams",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Asian Emerald Cuckoo",
+        "scientific": "Chrysococcyx maculatus",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Winters in South-east Asia",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chapramari_Wildlife_Sanctuary",
+      "https://www.darjeeling-tourism.com/darj_000212.htm"
+    ]
+  },
+  "season": {
+    "open_months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "16 June – 15 September every year (monsoon)",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weekly_closure": "Thursday. The forest department has opened on some holiday Thursdays, so check around festivals.",
+    "sources": [
+      "https://offbeatpeak.com/destination/dooars-safari-booking-guide/",
+      "https://offbeatpeak.com/destination/dooars-in-monsoon-what-stays-open/",
+      "https://www.millenniumpost.in/bengal/tourist-activities-in-natl-parks-wildlife-sanctuaries-suspended-for-3-months-568005",
+      "https://www.millenniumpost.in/bengal/safaris-to-remain-open-on-christmas-and-new-years-day-forest-department-640707"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Lataguri counter (Nature Interpretation Centre)",
+      "lat": 26.71,
+      "lng": 88.77,
+      "zones": [
+        "Chapramari watchtower"
+      ],
+      "nearest_railway": {
+        "name": "New Mal Junction",
+        "code": "NMZ",
+        "distance_km": 18
+      },
+      "major_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bagdogra (Siliguri)",
+        "iata": "IXB",
+        "distance_km": 80
+      },
+      "highway": "NH 717",
+      "nearest_town": "Lataguri"
+    },
+    {
+      "name": "Chapramari gate",
+      "lat": 26.88,
+      "lng": 88.84,
+      "zones": [
+        "Chapramari watchtower"
+      ],
+      "nearest_railway": {
+        "name": "Chalsa Junction",
+        "code": "CLD",
+        "distance_km": 8
+      },
+      "major_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bagdogra (Siliguri)",
+        "iata": "IXB",
+        "distance_km": null
+      },
+      "highway": "Chalsa to Bindu road",
+      "nearest_town": "Chalsa (about 8 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep"
+    ],
+    "slots": [
+      {
+        "name": "Winter jeep trips",
+        "time": "06:30–08:00 (first) and 15:30–17:00 (last)",
+        "months": "Oct–Feb",
+        "note": "There are more trips in between. Not on Thursdays. From a travel guide, so confirm at the counter."
+      },
+      {
+        "name": "Summer jeep trips",
+        "time": "06:00–07:30, 08:30–10:00, 14:00–15:30, 16:30–18:00",
+        "months": "Mar – 15 Jun",
+        "note": "Not on Thursdays. From a travel guide, so confirm at the counter."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry fee, per person",
+        "indian_inr": 200,
+        "foreigner_inr": null,
+        "note": "Charged again from 18 September 2026. Older lists charge foreign visitors more, so ask at the counter.",
+        "as_of": "September 2026"
+      },
+      {
+        "item": "Vehicle entry fee, per vehicle",
+        "indian_inr": 480,
+        "foreigner_inr": null,
+        "note": "Paid on top of jeep hire.",
+        "as_of": "September 2026"
+      },
+      {
+        "item": "Jeep hire, whole vehicle (about 6 people)",
+        "indian_inr": 1500,
+        "foreigner_inr": null,
+        "note": "Reported as ₹1,350–1,500. Hire only at the counter.",
+        "as_of": "September 2026 (travel guide)"
+      }
+    ],
+    "extra_costs": "A guide goes with each jeep. Older guides show ₹180–300 a trip.",
+    "advance_booking_window": null,
+    "first_step": "Go to the Lataguri counter early, or ask your lodge to queue for the permit, and ask for the Chapramari watchtower.",
+    "booking": {
+      "official_url": "https://wbsfda.wb.gov.in/",
+      "authority": "West Bengal Forest Department, Gorumara Wildlife Division",
+      "note": "Buy Chapramari tickets at the Lataguri counter. The link is the state forest agency that sells some safaris online, but Chapramari trips are not confirmed there. Some Gorumara watchtower tickets were reported online from 22 October 2026, so check the site first. Carry original photo ID.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://offbeatpeak.com/destination/dooars-safari-booking-guide/",
+      "https://offbeatpeak.com/destination/lataguri-guide/",
+      "https://offbeatpeak.com/destination/chalsa-dooars-guide/",
+      "https://www.darjeeling-tourism.com/darj_000212.htm",
+      "https://wbtourism.gov.in/Wildlife/details?template_id=1&id=63d81005e4bbd858c20633d2",
+      "https://wbsfda.wb.gov.in/",
+      "https://www.millenniumpost.in/bengal/no-online-booking-tourists-struggle-for-dooars-safaris-676508",
+      "https://www.millenniumpost.in/bengal/online-jeep-safari-booking-to-return-in-bengal-forests-674201",
+      "https://uttarbangasambad.com/gorumara-medla-watchtower-entry-fee-road-charge-dooars-tourism/",
+      "https://www.millenniumpost.in/bengal/hike-in-rates-jungle-trips-to-cost-more-from-now-532779"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Sinclairs Retreat Dooars",
+        "address": "Chalsa Hill Top, Chalsa, Jalpaiguri district 735206",
+        "phone": "+91 3562 260282",
+        "website": "https://www.sinclairshotels.com/",
+        "note": "Hill-top resort at Chalsa, about 8 km from the sanctuary gate."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Resort Trimurti",
+        "address": "Uttar Dhupjhora Road, Batabari, Murti, Jalpaiguri district 735206",
+        "phone": "+91 70633 50501",
+        "website": "https://www.resorttrimurti.com/",
+        "note": "Small resort on the Murti side."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Murti Eco Cottage / Banani (WBFDC)",
+        "address": "Murti, Jalpaiguri district",
+        "phone": "+91 76040 44479",
+        "website": "https://wbfdc.net/",
+        "note": "Forest corporation cottages by the Murti river. The number is the central booking line in Kolkata."
+      },
+      {
+        "name": "Tilottama Tourism Property (earlier Tilabari Tourist Complex, WBTDCL)",
+        "address": "NH 717, Tilabari, P.O. Batabari, Jalpaiguri district 735206",
+        "phone": "+91 86979 84959",
+        "website": "https://wbtdcl.wb.gov.in/",
+        "note": "State tourism property between Lataguri and Chalsa. The number comes from a directory. State tourism helpline: 1800 212 1655."
+      },
+      {
+        "name": "Chapramari Wilderness Camp",
+        "address": "Near Panjhora Forest Village, Upper Tendu Forest, Jalpaiguri district 735223",
+        "phone": null,
+        "website": null,
+        "note": "Forest department camp at the edge of the sanctuary. Ask the Lataguri counter if it is taking guests."
+      }
+    ],
+    "sources": [
+      "https://sinclairshotels.com/contacts",
+      "https://www.windhorsetours.com/hotels/hotel-sinclairs-retreat-dooars",
+      "https://www.resorttrimurti.com/blog/murti-tourist-resort--tour-guide",
+      "https://wbfdc.net/destinationDetails?did=3",
+      "https://www.indiacustomercare.com/west-bengal-tourism-devt-corp-ltd-contact-no-033-2358-5189",
+      "https://northbengaltourism.com/hotel-booking/chapramari-wilderness-camp-panjhora/0/",
+      "https://wbtourism.gov.in/contact-us"
+    ]
+  },
+  "rules": [
+    "Take an authorised guide",
+    "Stay in the vehicle except at the watchtower",
+    "Keep silent at the watchtower",
+    "No plastic or smoking",
+    "No picnics on the Murti river bank beside the forest",
+    "Carry original photo ID"
+  ],
+  "confidence_notes": "The Chapramari tower was reported open in December 2026. Queues at Lataguri are long on holidays, and tickets can run out, so arrive early. A trip does not always include both Gorumara and Chapramari, so ask which tower your permit covers. Prices and times come from news reports and travel guides, not a government list. Jeep fares are quoted from ₹1,200 to ₹2,400. Check the Thursday closing day before you go.",
+  "research_notes": "FEES: ₹200 and ₹480 per vehicle via offbeatpeak quoting the press; 2023 state order also gave ₹200 for Chapramari. Medla watchtower had an extra ₹80 road charge from October 2026 (Uttarbanga Sambad); not known if Chapramari has one. Foreign rate unknown, historically double or ₹500. OPEN: Uttarbanga Sambad (late Dec 2026) names Jatraprasad, Chapramari and Medla as the open towers. The same paper reports the forest department enforcing a no-picnic zone on the Murti bank. SHIFTS from darjeeling-tourism.com. Murti counter not confirmed for 2026, so only Lataguri is given. RHINO is listed by Wikipedia; other sources do not report it, so rare. BIRDS: no checklist was found; Wikipedia names groups (parakeets, kingfishers, green pigeons, hornbills) and the exact species and migrant months are regional knowledge; one site claims over 200 species. Chapramari gate coordinates approximate; Chalsa Junction distance 7 to 8 km. Forest types are inferred from Dooars foothill forest. The old Chapramari Forest Bungalow was reported not bookable in 2023, so left out. Trains through the forest have killed elephants. CHECK 31 Dec 2026: booking.online set to false: the agency sells safaris online but nothing shows Chapramari among them. Resort Trimurti number +91 94344 10892 was not on its own site; replaced with +91 70633 50501, which is. Tilottama number is only in a third-party directory, so this is now stated, with the official helpline. State tourism website changed to its wb.gov.in address. Thursday closing confirmed only by guides."
+}

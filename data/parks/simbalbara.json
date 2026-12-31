@@ -1,0 +1,334 @@
+{
+  "slug": "simbalbara",
+  "name": "Simbalbara (Colonel Sher Jung) National Park",
+  "type": "national_park",
+  "designations": [],
+  "state": "Himachal Pradesh",
+  "districts": [
+    "Sirmaur"
+  ],
+  "center": {
+    "lat": 30.44,
+    "lng": 77.47
+  },
+  "area_sq_km": 27.88,
+  "established": 2010,
+  "summary": "A small, quiet sal forest in the Shivalik foothills near Paonta Sahib, also called Colonel Sher Jung National Park. Very few tourists come. You walk the forest tracks with local staff, or drive a sturdy vehicle to the forest rest house where allowed. Deer, langurs and forest birds are the usual sights. A tiger is a very rare visitor.",
+  "forest_types": [
+    "terai_sal",
+    "moist_deciduous",
+    "grassland"
+  ],
+  "forest_notes": "Tall sal forest with open grassy glades and a stream that runs all year.",
+  "flagship_species": [
+    "Sambar",
+    "Chital (Spotted Deer)",
+    "Himalayan Goral",
+    "Indian Leopard"
+  ],
+  "mammals": [
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "17 kinds of reptile are listed for the park"
+  ],
+  "birds": {
+    "species_count": 140,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Oriental Dollarbird",
+        "scientific": "Eurystomus orientalis",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": null,
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://naparks.com/simbalbara-national-park/",
+      "https://www.outlooktraveller.com/explore/story/46957/offbeat-sanctuaries-in-india-simbalbara-wildlife-sanctuary-in-himachal-pradesh",
+      "https://en.wikipedia.org/wiki/Simbalbara_National_Park"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "No official closing dates. July to September is best avoided because heavy rain makes the tracks slippery.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://himachaltourism.gov.in/destination/nature-parks/",
+      "https://www.outlooktraveller.com/explore/features/offbeat-sanctuaries-in-india-simbalbara-wildlife-sanctuary-in-himachal-pradesh"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Amargarh forest office (main gate)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Track to Simbalbara Forest Rest House, 14 to 18 km"
+      ],
+      "nearest_railway": {
+        "name": "Ambala Cantt",
+        "code": "UMB",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Ambala Cantt",
+        "code": "UMB",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Chandigarh",
+        "iata": "IXC",
+        "distance_km": 100
+      },
+      "highway": "NH 7 (old NH 72), the Paonta Sahib to Nahan road, then about 12 km of side road",
+      "nearest_town": "Paonta Sahib"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Call the forest office in Paonta Sahib for permission and a guide.",
+    "slots": [
+      {
+        "name": "Forest walks with local staff",
+        "time": null,
+        "months": "October to June",
+        "note": "Published hours differ, from 6:00 to 10:00 for opening and 16:30 to 18:00 for closing. Ask the forest office. Be out of the forest well before dusk."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person per day (first 3 days)",
+        "indian_inr": 300,
+        "foreigner_inr": 600,
+        "note": "Statewide rate for Himachal's parks and sanctuaries. School students pay half and under-fives go free. Phone photos are included. Older guides give ₹50 for Indians and ₹200 for foreigners.",
+        "as_of": "June 2026"
+      },
+      {
+        "item": "Entry, per person per day (after 3 days)",
+        "indian_inr": 500,
+        "foreigner_inr": 1000,
+        "note": "Same statewide rates.",
+        "as_of": "June 2026"
+      }
+    ],
+    "extra_costs": "The 2026 state rates also list ₹1,000 a day for a light vehicle and ₹2,000 for a heavy one. Cameras other than phones cost extra. Guides and a hired four-wheel-drive are separate.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Divisional Forest Officer, Paonta Sahib (Himachal Pradesh Forest Department)",
+      "note": "There is no online booking. Call the forest office in Paonta Sahib on 01704-222397 before you go. Ask about permission, a guide, the track and the rest house. Jeep safaris are advertised by some websites but are not confirmed.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.etvbharat.com/en/state/visiting-himachals-wildlife-sanctuaries-and-national-parks-gets-costlier-under-new-rules-enn26061103669",
+      "https://www.southasiatraveljournal.com/himachal-pradesh-doubles-entry-fees-for-wildlife-sanctuaries/",
+      "https://ianslive.in/himachal-congress-govts-decision-to-double-wildlife-parks-fee-sparks-political-storm--20260614160004",
+      "https://refuje.com/blog/himachal-pradesh-permits-2026-guide",
+      "https://hpsirmaur.nic.in/telephone-directory/",
+      "https://naparks.com/simbalbara-national-park/",
+      "https://www.tribuneindia.com/news/himachal/paonta-villagers-warned-against-venturing-into-forest-after-dark-504936",
+      "https://www.euttaranchal.com/tourism/simbalbara-national-park.php"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Pontika",
+        "address": "Gurudwara Road, Main Bazar, Paonta Sahib",
+        "phone": "+91 97362 00038",
+        "website": "http://www.hotelpontika.com/",
+        "note": "Town hotel near the Gurudwara."
+      },
+      {
+        "name": "Hotel Paonta Valley",
+        "address": "Bye Pass Road, Paonta Sahib",
+        "phone": null,
+        "website": null,
+        "note": "Town hotel. We have no confirmed phone number."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "HPTDC Hotel The Yamuna",
+        "address": "Paonta Sahib, Sirmaur district 173025",
+        "phone": "01704-222341",
+        "website": "https://hptdc.hp.gov.in/hotel-detail/67",
+        "note": "State tourism hotel in Paonta Sahib. The easiest base."
+      },
+      {
+        "name": "Forest Rest House, Simbalbara",
+        "address": "Inside the park, Sirmaur district",
+        "phone": "01704-222397",
+        "website": null,
+        "note": "Basic rooms in the forest. The number is the forest office in Paonta Sahib, which gives permission."
+      }
+    ],
+    "sources": [
+      "https://hptdc.hp.gov.in/hotel-detail/67",
+      "http://www.hotelpontika.com/",
+      "https://www.google.com/travel/hotels/entity/ChgIpNvdvr2N0rt_GgwvZy8xaGRfY3d4cnoQAQ",
+      "https://www.google.com/travel/hotels/entity/ChgI44el3PbR-64eGgwvZy8xaGYyMmZjZGIQAQ",
+      "https://naparks.com/simbalbara-national-park/",
+      "https://hpsirmaur.nic.in/telephone-directory/"
+    ]
+  },
+  "rules": [
+    "Get permission from the forest office first",
+    "Walk with a guide or forest staff",
+    "Leave the forest before dusk. Wild elephants move through this area",
+    "Never approach elephants or block their path",
+    "Carry out all litter"
+  ],
+  "confidence_notes": "Entry rates went up across Himachal in June 2026, so older guides show lower fees. Opening hours differ between guides, so ask the Paonta Sahib forest office before you travel. October to March suits most visitors. Wild elephants come in from Uttarakhand, and one killed a person nearby, so ask about them on the day and do not walk alone.",
+  "research_notes": "Sanctuary since 1958 (19.03 sq km), national park 2010. Coordinates for the Amargarh gate not found. Ambala Cantt is 63 km from Nahan, distance to the gate not found. Chandigarh airport about 100 km (state tourism, Wikipedia). One guide puts Dehradun airport at about 79 km, which may be nearer; not confirmed. Tiger on camera February and August 2023, and in the Khara block of Paonta forest division in June 2026 (Tribune, Prajasatta). Elephants on camera and in villages (Tribune). State tourism nature parks page: October to March; another page of the same site: June to October with December to March difficult, which looks copied from a high-altitude park. Langur scientific name follows other finished records. Paonta Valley and Walia numbers come from Google hotel listings. Mantaruwala also has a forest rest house. The fatal elephant attack was reported by the Tribune (504936).\nCHECK 2026-12-31:\n- June 2026 state rates confirmed by a second news source; confidence note rewritten to match.\n- Forest office 01704-222397 confirmed on the Sirmaur district directory.\n- Hotel Paonta Valley number removed and Walia Guest House dropped: mobile numbers could not be matched to the hotels.\n- Centre, area and 2010 confirmed."
+}

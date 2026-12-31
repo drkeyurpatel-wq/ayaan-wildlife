@@ -1,0 +1,229 @@
+{
+  "slug": "inderkilla",
+  "name": "Inderkilla National Park",
+  "type": "national_park",
+  "designations": [],
+  "state": "Himachal Pradesh",
+  "districts": [
+    "Kullu"
+  ],
+  "center": {
+    "lat": 32.23,
+    "lng": 77.41
+  },
+  "area_sq_km": 104,
+  "established": 2010,
+  "summary": "A high, wild park of forest, meadow and snow in the mountains east of Manali. There is no safari, no gate and no visitor centre. People come to trek, usually starting from Prini and the Hamta valley with a local guide. Expect big views and mountain birds. Bears and snow leopards live here but are very rarely seen.",
+  "forest_types": [
+    "montane_temperate",
+    "alpine"
+  ],
+  "forest_notes": "Conifer forest on the lower slopes, then alpine meadows, rock and snow.",
+  "flagship_species": [
+    "Asiatic Black Bear",
+    "Himalayan Brown Bear",
+    "Himalayan (Siberian) Ibex",
+    "Himalayan Monal"
+  ],
+  "mammals": [
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Brown Bear",
+      "scientific": "Ursus arctos isabellinus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan (Siberian) Ibex",
+      "scientific": "Capra sibirica",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Tahr",
+      "scientific": "Hemitragus jemlahicus",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Snow Leopard",
+      "scientific": "Panthera uncia",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Himalayan Monal",
+        "scientific": "Lophophorus impejanus"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      4,
+      5,
+      6
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Inderkilla_National_Park",
+      "https://www.exploreourindia.com/inderkilla-national-park",
+      "https://tripxl.com/blog/inderkilla-national-park/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "closed_period": "No official closing dates. Deep snow makes the high trails unsafe from about December to March.",
+    "best_months": [
+      5,
+      6,
+      9,
+      10
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.exploreourindia.com/inderkilla-national-park",
+      "https://tripxl.com/blog/inderkilla-national-park/"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Prini village (road end for Hamta and Sethan, no park gate)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Hamta valley treks"
+      ],
+      "nearest_railway": {
+        "name": "Joginder Nagar (narrow gauge)",
+        "code": "JDNX",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Chandigarh Junction",
+        "code": "CDG",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Kullu–Manali Airport, Bhuntar",
+        "iata": "KUU",
+        "distance_km": 46
+      },
+      "highway": "NH 3 to Manali, then the left-bank road to Prini",
+      "nearest_town": "Manali"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Ask the forest office in Kullu or Manali about a trekking permit, then hire a local guide.",
+    "slots": [
+      {
+        "name": "Guided treks from Prini and the Hamta side",
+        "time": null,
+        "months": "May to June and September to October",
+        "note": "No fixed slots. Camping treks take several days. Families can take a short day walk around Sethan or Hamta instead."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person per day (first 3 days)",
+        "indian_inr": 300,
+        "foreigner_inr": 600,
+        "note": "Statewide rate for Himachal's parks and sanctuaries. School students pay half and under-fives go free. Phone photos are included. Not confirmed for Inderkilla by name. Older guides say free, ₹50 or ₹100.",
+        "as_of": "June 2026"
+      },
+      {
+        "item": "Entry, per person per day (after 3 days)",
+        "indian_inr": 500,
+        "foreigner_inr": 1000,
+        "note": "Same statewide rates.",
+        "as_of": "June 2026"
+      }
+    ],
+    "extra_costs": "The 2026 state rates also list ₹1,000 a day for a light vehicle and ₹2,000 for a heavy one. Cameras other than phones cost extra. Guides, camping gear and transport are separate. Cars going up the Hamta road may need a paid permit from the state's Manali permit site.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Himachal Pradesh Forest Department, Wildlife Division Kullu",
+      "note": "There is no online booking for the park. Ask the forest office in Kullu or Manali which route you may walk and whether you need a trekking permit. Trek companies in Manali often arrange this. Ask to see the permit.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.etvbharat.com/en/state/visiting-himachals-wildlife-sanctuaries-and-national-parks-gets-costlier-under-new-rules-enn26061103669",
+      "https://www.southasiatraveljournal.com/himachal-pradesh-doubles-entry-fees-for-wildlife-sanctuaries/",
+      "https://ianslive.in/himachal-congress-govts-decision-to-double-wildlife-parks-fee-sparks-political-storm--20260614160004",
+      "https://refuje.com/blog/himachal-pradesh-permits-2026-guide",
+      "https://hpforest.gov.in/protected-area-detail-5",
+      "https://hiddenroutes.in/hp/wildlife/inderkilla",
+      "https://discoverwithdheeraj.com/hampta-pass-trek-comprehensive-guide/",
+      "https://www.outlooktraveller.com/experiences/nature/all-you-need-to-know-about-the-5-stunning-national-parks-of-himachal-pradesh",
+      "https://rohtangpermits.hp.gov.in/HamtaPass/InformatoryScreen"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Whitestone Resorts",
+        "address": "Hamta Road, Prini, Manali 175143",
+        "phone": "01902-250321",
+        "website": "https://www.whitestoneresorts.com/contact.html",
+        "note": "Mountain resort in Prini, about 3 km from Manali."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "HPTDC The Log Huts",
+        "address": "Manali, Kullu district 175131",
+        "phone": "01902-253225",
+        "website": "https://hptdc.hp.gov.in/hotel-detail/3",
+        "note": "State tourism cottages about 2 km from Manali town. Good for families."
+      }
+    ],
+    "sources": [
+      "https://www.whitestoneresorts.com/contact.html",
+      "https://hptdc.hp.gov.in/hotel-detail/3"
+    ]
+  },
+  "rules": [
+    "Do not trek without a local guide",
+    "Get the forest department's permission before camping",
+    "Allow a day or two in Manali to get used to the height",
+    "Turn back if snow, rain or cloud moves in",
+    "Carry out all litter"
+  ],
+  "confidence_notes": "This park has almost no visitor information. Fees, hours and permit rules differ between guides, so settle them with the forest office in Kullu or Manali before you pay a trek company. Treks near Hampta Pass were reported stopped until the end of September 2025, so ask about bans in the rains. It is not clear how much of that route lies inside the park. Ask your guide to show you the boundary on a map.",
+  "research_notes": "Area: 104 sq km in most sources; the forest department table shows 40 and the Wikipedia infobox 46.1. Bird count: Wikipedia says over 250 bird species, while a ZSI report gives about 250 species in total, so left null. Mammal list is from secondary sources and partly general to the area; musk deer also mentioned, left out. Prini coordinates not found. Airport distance of 46 km is from travel guides. No phone for the Kullu Wildlife Division found. Hampta Pass trek permit quoted at ₹150 to ₹300, not confirmed. No 2025 or 2026 closure or news found for the park. Sethan homestays exist but no phone was found. CHECK 31 Dec 2026: Added Hamta vehicle permit (state permit site shows ₹200 congestion charge for cars; table unclear, so no price given). Added 2025 trek suspension (trek operator quoting Kullu Forest Division, https://www.trekupindia.com/?p=21264); no 2026 notice found. Centre matches Wikipedia; internationalparks.org gives 32.308, 77.25."
+}

@@ -1,0 +1,275 @@
+{
+  "slug": "dholpur-karauli",
+  "name": "Dholpur-Karauli Tiger Reserve (with Kailadevi)",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve (notified October 2023)",
+    "Includes part of Kailadevi Wildlife Sanctuary"
+  ],
+  "state": "Rajasthan",
+  "districts": [
+    "Dholpur",
+    "Karauli"
+  ],
+  "center": {
+    "lat": 26.5,
+    "lng": 77.0
+  },
+  "area_sq_km": 1057.88,
+  "established": 2023,
+  "summary": "Rajasthan's newest tiger reserve, on the rocky Daang plateau above the Chambal ravines. It is still being set up, so there is no regular tiger safari to book. What you can do is stay near Karauli, take a countryside jeep trip arranged by a hotel, and see the forts, gorges and the Kaila Devi temple. Tigers live here but you should not expect to see one.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub",
+    "grassland"
+  ],
+  "forest_notes": "Dry forest of dhok trees on a stony plateau, cut by deep wooded valleys called khoh. Thorn scrub and ravines lead down to the Chambal river.",
+  "flagship_species": [
+    "Bengal Tiger",
+    "Indian Leopard",
+    "Indian Wolf"
+  ],
+  "mammals": [
+    {
+      "name": "Chinkara (Indian Gazelle)",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Caracal",
+      "scientific": "Caracal caracal",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Four-horned Antelope (Chausingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Ganges River Dolphin",
+      "scientific": "Platanista gangetica",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Gharial (Chambal river)",
+    "Mugger Crocodile"
+  ],
+  "birds": {
+    "species_count": 200,
+    "resident": [],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kailadevi_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "No timetable is published for this reserve. Rajasthan's other tiger reserves close their core areas from 1 July to 30 September for the monsoon.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.aajtak.in/rajasthan/story/alwar-all-tiger-reserves-closed-for-3-months-from-1-july-2026-lcln-strc-2591949-2026-07-01",
+      "https://wildlifenavigator.com/dholpur-karauli-tiger-reserve/"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Karauli and Kaila Devi side",
+      "lat": 26.34,
+      "lng": 76.89,
+      "zones": [
+        "Kaila Devi temple area",
+        "Hotel jeep trips across the Daang plateau"
+      ],
+      "nearest_railway": {
+        "name": "Gangapur City",
+        "code": "GGC",
+        "distance_km": 34
+      },
+      "major_railway": {
+        "name": "Gangapur City",
+        "code": "GGC",
+        "distance_km": 34
+      },
+      "nearest_airport": {
+        "name": "Jaipur International Airport",
+        "iata": "JAI",
+        "distance_km": 170
+      },
+      "highway": null,
+      "nearest_town": "Karauli, 23 km from the temple"
+    },
+    {
+      "name": "Dholpur and Sarmathura side",
+      "lat": 26.51,
+      "lng": 77.37,
+      "zones": [
+        "Damoh waterfall near Sarmathura, best in the monsoon"
+      ],
+      "nearest_railway": {
+        "name": "Dholpur Junction",
+        "code": "DHO",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Dholpur Junction",
+        "code": "DHO",
+        "distance_km": null
+      },
+      "nearest_airport": null,
+      "highway": null,
+      "nearest_town": "Sarmathura"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep"
+    ],
+    "slots": [],
+    "prices": [],
+    "extra_costs": "There is no published safari fare for this reserve. Hotel jeep trips are priced by the hotel, so ask what is included and whether forest entry is part of it.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Rajasthan Forest Department",
+      "note": "There is no known government booking page for this reserve. Ask the forest office in Karauli or Dholpur whether any route is open and what permission you need. Do not pay a website for a tiger safari here until they confirm it.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://wildlifenavigator.com/dholpur-karauli-tiger-reserve/",
+      "https://www.etvbharat.com/hi/state/dholpur-chambal-river-gharial-crocodile-dolphin-migratory-birds-chambal-safari-not-started-tourists-disappointed-rjs26121304084",
+      "https://www.patrika.com/dholpur-news/dholpur-chambal-safari-not-started-yet-prt-21147565",
+      "https://www.outlooktraveller.com/explore/features/ramathra-fort",
+      "https://www.patrika.com/en/special-news/rajasthan-to-establish-fifth-tiger-reserve-roar-of-tigers-to-echo-soon-with-108-villages-from-dholpur-karauli-included-19098139",
+      "https://ntca.gov.in/tiger-reserves"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null,
+    "first_step": "Ask the forest office in Karauli or Dholpur what is open before you book anything."
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Bhanwar Vilas Palace",
+        "address": "Karauli 322241",
+        "phone": "+91 99297 73744",
+        "website": "https://karauli.com/",
+        "note": "Heritage palace hotel in Karauli town."
+      },
+      {
+        "name": "Ramathra Fort",
+        "address": "Ramathra, near Sapotra, District Karauli 322218",
+        "phone": null,
+        "website": null,
+        "note": "Fort hotel about 15 km from the Kailadevi forest. It arranges jeep trips on the Daang plateau. Several phone numbers are published, so none is given here."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": [
+      "https://karauli.com/contact-us/",
+      "https://www.outlooktraveller.com/explore/features/ramathra-fort",
+      "https://ph.trip.com/hotels/karauli-hotel-detail-7518892/ramathra-fort",
+      "https://www.outlookindia.com/traveller/destinations/ramathra-fort/"
+    ]
+  },
+  "rules": [
+    "Do not enter the forest without permission from the Forest Department",
+    "Stay on public roads and keep out of the army firing range",
+    "Do not swim or wade in the Chambal, which has crocodiles",
+    "No littering, smoking or fires"
+  ],
+  "confidence_notes": "This reserve is new, and no public safari gate, fare or timetable has been published. Ring the forest office or your hotel before you travel. The Dholpur boat ride on the Chambal had still not started in mid-December 2026, so ask about the boats at Morena or Palighat instead. If seeing a tiger is your main aim, choose Ranthambore. Part of Kailadevi is run as part of the Ranthambore reserve, so ask which office covers your visit.",
+  "research_notes": "STATUS: NTCA final approval Aug 2023 (ThePrint); notification date 6 Oct 2023 and areas (about 1,075 sq km; core about 580-600, buffer 495) come from a declined Wikipedia draft written by a connected author, so check against the notification. OPENING: Patrika in 2024 expected tourism \"by the beginning of next year\"; no report found that it began. Gate, route and fare figures on travel blogs (₹600 to ₹4,000) are unsupported and left out. Indian Panorama (undated) gives Kailadevi 10:00-17:00, ₹50/₹300, not used. CHAMBAL: ETV Bharat 13 Dec 2026 and Patrika 7 Dec 2026 say the Dholpur municipal boat had not started (licence, insurance). TIGERS: 5 to 10 in various reports; Kailadevi study released Oct 2026: 3 adults, 8 cubs in five years, 29 leopards, 27 mammals. SEASON: monsoon closure is inferred from the statewide tiger reserve rule; Aaj Tak did not name this reserve. BIRDS: 200+ is for Kailadevi; no checked species list, so none shown. Nilgai almost certainly present but not in a source seen. MAP: points are the temple and Sarmathura town, not gates; centre from the draft. STATION: 34 km is Gangapur City to the temple. Draft page names a vulture colony, deliberately left out. STAYS: Ramathra numbers conflict (+91 93289 03854, +91 79769 00625, +91 11 4242 3100). SECOND CHECK (31 Dec 2026): area changed from 1,075 to 1,057.88 sq km, from the national tiger authority's list (core 599.64, buffer 458.24, notified 2023). Morena and Palighat boats could not be shown to be running this month, so visitors are told to ask. Centre is Karauli town, at the edge of the reserve, and is approximate. No report of a safari opening found.",
+  "alert": "There is no confirmed public tiger safari in this new reserve, and the boat ride at Dholpur had not started in mid-December 2026. Check with the forest office before making a special trip."
+}

@@ -1,0 +1,421 @@
+{
+  "slug": "asola-bhatti",
+  "name": "Asola Bhatti Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Delhi",
+  "districts": [
+    "South Delhi",
+    "South East Delhi"
+  ],
+  "center": {
+    "lat": 28.48,
+    "lng": 77.23
+  },
+  "area_sq_km": 32.71,
+  "established": 1986,
+  "summary": "Delhi's own wildlife sanctuary, on the rocky Aravalli ridge at the southern edge of the city. There is no jeep safari. You book a visit online, then walk or cycle to Neeli Jheel, a blue lake in an old mine pit, or see the butterfly park and nature centre near Tughlakabad. Leopards live here but are almost never seen by day.",
+  "forest_types": [
+    "thorn_scrub",
+    "dry_deciduous",
+    "wetland"
+  ],
+  "forest_notes": "Dry thorn forest and scrub on the Delhi ridge, with dhak and dhok trees. Old mine pits have filled with water and become lakes.",
+  "flagship_species": [
+    "Indian Leopard",
+    "Nilgai",
+    "Golden Jackal",
+    "Indian Peafowl"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Small Indian Civet",
+      "scientific": "Viverricula indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "More than 80 kinds of butterflies"
+  ],
+  "birds": {
+    "species_count": 193,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "Rufous Treepie",
+        "scientific": "Dendrocitta vagabunda"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Asian Green Bee-eater",
+        "scientific": "Merops orientalis"
+      },
+      {
+        "name": "Shikra",
+        "scientific": "Accipiter badius"
+      },
+      {
+        "name": "Egyptian Vulture",
+        "scientific": "Neophron percnopterus"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Coot",
+        "scientific": "Fulica atra",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black Redstart",
+        "scientific": "Phoenicurus ochruros",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and the Himalaya",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Bluethroat",
+        "scientific": "Luscinia svecica",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Asola_Bhatti_Wildlife_Sanctuary",
+      "https://abwls.eforest.delhi.gov.in/eco-tourism.aspx"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": null,
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": "Closed on Mondays, and on some public holidays such as Republic Day",
+    "sources": [
+      "https://abwls.eforest.delhi.gov.in/",
+      "https://abwls.eforest.delhi.gov.in/booking.aspx"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Main entry, Shooting Range Road, Tughlakabad",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Tughlakabad zone: butterfly park and nature centre",
+        "Cycle track to Neeli Jheel (16 km)"
+      ],
+      "nearest_railway": {
+        "name": "Okhla",
+        "code": "OKA",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Hazrat Nizamuddin",
+        "code": "NZM",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Indira Gandhi International Airport, Delhi",
+        "iata": "DEL",
+        "distance_km": 25
+      },
+      "highway": null,
+      "nearest_town": "Tughlakabad / Surajkund"
+    },
+    {
+      "name": "Neeli Jheel gate, Asola",
+      "lat": 28.48,
+      "lng": 77.23,
+      "zones": [
+        "Asola zone: Neeli Jheel lake and watchtower"
+      ],
+      "nearest_railway": {
+        "name": "Okhla",
+        "code": "OKA",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Hazrat Nizamuddin",
+        "code": "NZM",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Indira Gandhi International Airport, Delhi",
+        "iata": "DEL",
+        "distance_km": 25
+      },
+      "highway": null,
+      "nearest_town": "Asola / Chhatarpur"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "07:00–15:00, Tuesday to Sunday",
+        "months": "All year",
+        "note": "Aim to enter in the morning, as the sanctuary shuts early.",
+        "in_months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Walk in the woods with the nature centre, per person",
+        "indian_inr": 100,
+        "foreigner_inr": null,
+        "note": "A programme by the conservation education centre. Ask for dates.",
+        "as_of": "Sanctuary website (no date given)"
+      },
+      {
+        "item": "Lake drive with the nature centre, per person",
+        "indian_inr": 500,
+        "foreigner_inr": null,
+        "note": "Ask whether it is running, as vehicle rules have changed.",
+        "as_of": "Sanctuary website (no date given)"
+      }
+    ],
+    "extra_costs": "Children under 5 enter free. The website shows small charges for vehicles and bicycles, and no charge for a guide.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://abwls.eforest.delhi.gov.in/booking.aspx",
+      "authority": "Department of Forests and Wildlife, Government of Delhi",
+      "note": "Choose the Tughlakabad zone or the Asola zone (Neeli Jheel), then the date. List every visitor, up to 10 people. Only people on the list can enter. Office: 011-2604-4711. Helpline: 1800-11-8600.",
+      "confirmed_official": true,
+      "online": true
+    },
+    "sources": [
+      "https://abwls.eforest.delhi.gov.in/",
+      "https://abwls.eforest.delhi.gov.in/booking.aspx",
+      "https://abwls.eforest.delhi.gov.in/free-structure.aspx",
+      "https://abwls.eforest.delhi.gov.in/CEC.aspx",
+      "https://abwls.eforest.delhi.gov.in/contact.aspx"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null,
+    "first_step": "Book your visit on the sanctuary website and add the name of every person in your group."
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Taj Surajkund Resort and Spa, NCR",
+        "address": "Shooting Range Road, Block C, Surajkund, Faridabad, Haryana 121009",
+        "phone": "+91 129 419 0000",
+        "website": "https://www.tajhotels.com/en-in/hotels/taj-surajkund-ncr",
+        "note": "Large resort on the same road as the main entry."
+      },
+      {
+        "name": "The Suryaa New Delhi",
+        "address": "New Friends Colony, New Delhi 110025",
+        "phone": "+91 11 4780 8080",
+        "website": null,
+        "note": "Full-service hotel in south-east Delhi."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Hotel Rajhans (Haryana Tourism)",
+        "address": "Surajkund, Faridabad, Haryana 121009",
+        "phone": "0129-2512843",
+        "website": "https://haryanatourism.gov.in/where_to_stay/hotel-rajhans/",
+        "note": "State tourism hotel beside Surajkund lake."
+      },
+      {
+        "name": "Sunbird Tourist Resort (Haryana Tourism)",
+        "address": "Surajkund, Faridabad, Haryana 121009",
+        "phone": "0129-2983555",
+        "website": "https://haryanatourism.gov.in/",
+        "note": "Smaller state tourism resort."
+      },
+      {
+        "name": "Hermitage Huts (Haryana Tourism)",
+        "address": "Surajkund, Faridabad, Haryana 121009",
+        "phone": "93115 33714",
+        "website": "https://haryanatourism.gov.in/where_to_stay/hermitage-huts/",
+        "note": "Simple state tourism huts."
+      }
+    ],
+    "sources": [
+      "https://www.tajhotels.com/en-in/hotels/taj-surajkund-ncr",
+      "https://www.hotelassociationofindia.com/pdf/New%20Delhi/The%20Suryaa%20New%20Delhi.pdf",
+      "https://haryanatourism.gov.in/where_to_stay/hotel-rajhans/",
+      "https://haryanatourism.gov.in/where_to_stay/hermitage-huts/",
+      "https://haryanatourism.gov.in/hotel-detail?serviceid=17"
+    ]
+  },
+  "rules": [
+    "Private vehicles are not allowed inside",
+    "Only people named on the booking can enter",
+    "Do not feed the monkeys, and keep food in your bag",
+    "Do not swim in the lakes: they are deep, with steep sides",
+    "Keep children close and leave before closing time, as leopards live here",
+    "No plastic or littering"
+  ],
+  "confidence_notes": "The sanctuary website does not show a clear entry price for each person, so ask when you book and carry cash. Private vehicles have been banned inside since 2024. A few electric carts run on most days and more are planned, but do not count on a seat. Neeli Jheel is a long way in, so be ready to walk or cycle. Some guides give a later closing time. Trust 07:00 to 15:00 and avoid Mondays.",
+  "research_notes": "Written 2026-12-31. Official site spells it Asola Bhati. The official fee page shows LMV ₹10, HMV ₹5, SUV ₹10, bicycle ₹5, guide ₹0, but which number belongs to which label is unclear, so no vehicle price is given. Per-person entry fee not found. Unofficial reviews mention ₹500 a head for a ride and no tickets after 14:00; quotas for Neeli Jheel vary (25 at a time or 36 a day). Vehicle ban Feb 2024: https://www.magzter.com/stories/newspaper/Hindustan-Times/VEHICLES-BANNED-AT-ASOLA-BHATTI-SANCTUARY-TO-PREVENT-DISTURBANCE-AND-ECOLOGICAL-DAMAGE . Tender for 12 six-seat carts, December 2026: https://theprint.in/india/delhi-forest-department-floats-tender-for-12-golf-carts-at-asola-bhatti-sanctuary/3132964/ . The closure notice for 26 January is from 2025. CEC page says online booking for its programmes is 'coming soon'. VanVaani nature centre opened 2026 (https://theprint.in/india/new-nature-learning-centre-vanvaani-inaugurated-at-delhis-asola-bhatti-sanctuary/2911779/). About 16 leopards (June 2026, thepatriot.in). 10-year plan: Outlook Traveller May 2026, 23 mammal species, striped hyena. Neeli Jheel gate coordinates are the sanctuary's centre (Wikipedia), not a surveyed gate; main entry coordinates not found. Black Redstart, Bluethroat, Shikra, bee-eater and ducks are from general knowledge of the Delhi ridge, not a site list. OKA and NZM codes from Wikipedia; nearest station is a judgement (Tughlakabad station may be closer). Taj page prints the phone as +91 12941 90000. Hermitage Huts publishes only mobile numbers, on its government page.\nCHECK 2026-12-31:\n- Cart note was wrong: PTI (ThePrint, 21 Dec 2026) says five to six carts already run almost daily; tender out for 12 more.\n- Leopard, hyena, porcupine and civet lowered to rare: camera-trap animals, not seen by ordinary visitors.\n- Hours, area, year, centre and office phone matched on official pages. Entry fee still unknown."
+}

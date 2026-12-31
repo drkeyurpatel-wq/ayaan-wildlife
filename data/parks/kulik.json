@@ -1,0 +1,290 @@
+{
+  "slug": "kulik",
+  "name": "Raiganj (Kulik) Wildlife Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary (1985)",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "West Bengal",
+  "districts": [
+    "Uttar Dinajpur"
+  ],
+  "center": {
+    "lat": 25.64,
+    "lng": 88.12
+  },
+  "area_sq_km": 1.3,
+  "established": 1985,
+  "summary": "A small wood beside the Kulik river near Raiganj that fills with waterbirds in the rains. More than 100,000 birds were counted in 2025, most of them Asian Openbill storks. Visitors walk the paths and watch the treetops, so there is no jeep safari. Come between July and October, as most birds have left by winter.",
+  "forest_types": [
+    "wetland",
+    "moist_deciduous"
+  ],
+  "forest_notes": "Planted kadam, jarul, sissoo and eucalyptus trees around canals fed by the Kulik river.",
+  "flagship_species": [
+    "Asian Openbill"
+  ],
+  "mammals": [
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Bengal Monitor",
+    "Yellow Monitor",
+    "Indian Roofed Turtle",
+    "Indian Rat Snake",
+    "Cobra"
+  ],
+  "birds": {
+    "species_count": 164,
+    "resident": [
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Black Kite",
+        "scientific": "Milvus migrans"
+      },
+      {
+        "name": "Black Drongo",
+        "scientific": "Dicrurus macrocercus"
+      },
+      {
+        "name": "Black-rumped Flameback",
+        "scientific": "Dinopium benghalense"
+      },
+      {
+        "name": "Spotted Owlet",
+        "scientific": "Athene brama"
+      },
+      {
+        "name": "Indian Pond Heron",
+        "scientific": "Ardeola grayii"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans",
+        "kind": "summer_visitor",
+        "months_present": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "comes_from": "Wetlands across eastern India and nearby countries",
+        "flyway": null
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger",
+        "kind": "summer_visitor",
+        "months_present": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "comes_from": "Wetlands across the region",
+        "flyway": null
+      },
+      {
+        "name": "Little Egret",
+        "scientific": "Egretta garzetta",
+        "kind": "summer_visitor",
+        "months_present": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "comes_from": "Wetlands across the region",
+        "flyway": null
+      },
+      {
+        "name": "Black-crowned Night Heron",
+        "scientific": "Nycticorax nycticorax",
+        "kind": "summer_visitor",
+        "months_present": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "comes_from": "Wetlands across the region",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raiganj_Wildlife_Sanctuary",
+      "https://uttardinajpur.gov.in/tourist-place/kulik-bird-sanctuary-raiganj/",
+      "https://www.millenniumpost.in/bengal/record-number-of-migratory-birds-flock-kulik-bird-sanctuary-633518",
+      "https://www.millenniumpost.in/bengal/raiganj-migratory-birds-start-arriving-at-kulik-bird-sanctuary-664898"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": null,
+    "best_months": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://uttardinajpur.gov.in/tourist-place/kulik-bird-sanctuary-raiganj/",
+      "https://www.outlookindia.com/travel/raiganj-wildlife-sanctuary-weekending-with-birds-news-202340",
+      "https://uttarbangasambad.com/kulik-bird-sanctuary-raiganj-empty-christmas-120-entry-fee/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Main gate, Raiganj",
+      "lat": 25.64,
+      "lng": 88.12,
+      "zones": [
+        "Walking paths",
+        "Nature interpretation centre"
+      ],
+      "nearest_railway": {
+        "name": "Raiganj",
+        "code": "RGJ",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Malda Town",
+        "code": "MLDT",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bagdogra (Siliguri)",
+        "iata": "IXB",
+        "distance_km": 160
+      },
+      "highway": "NH 12 (earlier NH 34)",
+      "nearest_town": "Raiganj (4 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Sanctuary walk",
+        "time": "10:00–17:00",
+        "months": "All year",
+        "note": "From an older travel article. Another guide says 09:00–17:00."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry fee, per person",
+        "indian_inr": 120,
+        "foreigner_inr": null,
+        "note": "Charged again since 15 September 2026. Students pay half.",
+        "as_of": "December 2026"
+      }
+    ],
+    "extra_costs": "There may be a camera fee. Reports differ, from ₹40 to ₹200.",
+    "advance_booking_window": null,
+    "first_step": "Just go to the main gate beside the highway and buy a ticket. Take binoculars.",
+    "booking": {
+      "official_url": null,
+      "authority": "West Bengal Forest Department, Raiganj Division",
+      "note": "No booking is needed. Buy your ticket at the main gate. Students should carry their student card for the half-price ticket.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://uttarbangasambad.com/kulik-bird-sanctuary-raiganj-empty-christmas-120-entry-fee/",
+      "https://www.outlookindia.com/travel/raiganj-wildlife-sanctuary-weekending-with-birds-news-202340",
+      "https://www.millenniumpost.in/bengal/threefold-hike-in-ticket-prices-upsets-visitors-542577",
+      "https://uttarbangasambad.com/the-entrance-fee-to-the-kulik-bird-sanctuary-is-no-more-the-guide-is-posted-at-the-main-gate/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Gitanjali",
+        "address": "Bhagat Singh Market, Raiganj, Uttar Dinajpur",
+        "phone": null,
+        "website": null,
+        "note": "Hotel in Raiganj town, under 3 km from the sanctuary."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Dinantey Tourism Property (earlier Raiganj Tourist Lodge, WBTDCL)",
+        "address": "Madhupur, Raiganj, Uttar Dinajpur 733134",
+        "phone": "+91 97330 08791",
+        "website": "https://wbtdcl.wb.gov.in/",
+        "note": "State tourism lodge beside the sanctuary. A rebuild was announced in 2026, so call before you travel."
+      },
+      {
+        "name": "PWD Rest House (Kulik Rest Shed)",
+        "address": "Soharai, Raiganj, Uttar Dinajpur 733134",
+        "phone": "+91 3523 241855",
+        "website": null,
+        "note": "Government rest house. Call before you travel."
+      }
+    ],
+    "sources": [
+      "https://uttardinajpur.gov.in/?p=2813",
+      "https://northbengaltourism.com/government-resorts/dinantey-tourism-property",
+      "https://uttarbangasambad.com/raiganj-raiganj-tourist-lodge-kulik-bird-sanctuary-ppp-model/",
+      "https://www.expedia.co.uk/Raiganj-Hotels-Hotel-Gitanjali-Raiganj.h27859171.Hotel-Information"
+    ]
+  },
+  "rules": [
+    "Stay on the paths",
+    "Keep quiet under the trees",
+    "Do not disturb or feed the birds",
+    "No plastic or litter",
+    "Wear a hat, as thousands of birds sit overhead"
+  ],
+  "confidence_notes": "Opening hours come from an older article, and one guide says the sanctuary shuts on Mondays, so ask your hotel before a Monday visit. Most West Bengal forests close from 16 June to 15 September. Kulik's main bird season falls in those months and no closure is announced for it, but check before you travel. In December and January you will see few of the big waterbirds.",
+  "research_notes": "FEE: ₹120 with half price for students, Uttarbanga Sambad, late December 2026; it had been ₹40, tripled around late 2023, then waived in January 2025. COUNTS: 100,058 birds in 2025 including 69,558 openbills (Millennium Post); 2026 count finished but no figure seen. SPECIES: 164 (Wikipedia), 127 (BirdLife). AREA: 1.30 sq km. CLOSURE: no notice naming Kulik; arrivals were reported in June 2026 without mention of a closure. The fee restart on 15 September matches the state reopening date, so a monsoon closure in 2026 cannot be ruled out. TRAINS: Radhikapur Express and Kulik Express from Kolkata. Malda Town as the major station and its code are from general knowledge; New Jalpaiguri is the other choice. Airport distance quoted as 160 to 167 km. Resident bird species are typical of the groups named by Wikipedia (kingfishers, kites, drongos, woodpeckers, owls). LODGE: the tourism minister announced a public-private rebuild in September 2026; earlier reports describe poor upkeep; closure not reported. One older landline for the lodge conflicts, so the mobile WBTDCL number is used. CHECK 31 Dec 2026: ₹120 entry, half for students, from 15 September 2026 confirmed (Uttarbanga Sambad). Dinantey number confirmed on the district website; rest house number found in two directories. State tourism website changed to its wb.gov.in address. No monsoon closure notice found."
+}

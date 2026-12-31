@@ -1,0 +1,390 @@
+{
+  "slug": "barnawapara",
+  "name": "Barnawapara Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary"
+  ],
+  "state": "Chhattisgarh",
+  "districts": [
+    "Baloda Bazar",
+    "Mahasamund"
+  ],
+  "center": {
+    "lat": 21.4,
+    "lng": 82.46
+  },
+  "area_sq_km": 244.66,
+  "established": 1976,
+  "summary": "Barnawapara is a gentle, hilly forest about two hours from Raipur and a popular choice for a family jeep safari. Leopards, sloth bears, gaur and deer live here, and a herd of about 200 blackbuck has grown since they were brought back in 2018. More than 200 kinds of birds were counted in January 2026. Tigers are not something to expect here.",
+  "alert": "Village protests stopped safaris here for the first 18 days of November 2026, and villagers said they could restart from 11 December. Check that safaris are running before you travel.",
+  "forest_types": [
+    "dry_deciduous",
+    "moist_deciduous",
+    "grassland"
+  ],
+  "forest_notes": "Teak, sal, mixed trees and bamboo on low hills, with open meadows.",
+  "flagship_species": [
+    "Indian Leopard",
+    "Gaur",
+    "Blackbuck"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur (Indian Bison)",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Dhole (Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chinkara (Indian Gazelle)",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Giant Flying Squirrel",
+      "scientific": "Petaurista philippensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Grey Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    }
+  ],
+  "reptiles_and_others": [
+    "Bengal Monitor",
+    "Indian Rock Python"
+  ],
+  "birds": {
+    "species_count": 202,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "Black-rumped Flameback",
+        "scientific": "Dinopium benghalense"
+      },
+      {
+        "name": "Green Avadavat",
+        "scientific": "Amandava formosa"
+      },
+      {
+        "name": "White-rumped Vulture",
+        "scientific": "Gyps bengalensis"
+      },
+      {
+        "name": "Bonelli's Eagle",
+        "scientific": "Aquila fasciata"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Plum-headed Parakeet",
+        "scientific": "Psittacula cyanocephala"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Lesser Kestrel",
+        "scientific": "Falco naumanni",
+        "kind": "passage_migrant",
+        "months_present": [
+          10,
+          11
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://www.thehitavada.com/Encyc/2026/1/19/bird-survey-2026-records-over-200-species.html",
+      "https://en.wikipedia.org/wiki/Barnawapara_Wildlife_Sanctuary",
+      "https://www.etvbharat.com/hi/state/bonelli-eagle-rare-bird-spotted-in-barnawapara-wildlife-sanctuary-aquila-fasciata-captured-on-camera-cts26112402195"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Closed for the monsoon from about 15 June. The safari season here starts on 1 November.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.amarujala.com/chhattisgarh/all-tiger-reserves-and-sanctuaries-in-chhattisgarh-closed-from-today-forest-safaris-banned-till-october-1-2026-06-16",
+      "https://www.patrika.com/en/raipur-news/forests-closed-to-tourists-chhattisgarh-shuts-down-forests-for-3-months-starting-today-order-issued-20669736",
+      "https://www.etvbharat.com/hi/state/safari-service-started-in-barnawapara-sanctuary-villagers-warned-of-agitation-in-balodabazar-cts26111806154",
+      "https://www.etvbharat.com/en/!state/a-burst-of-greenery-after-heavy-rains-chhattisgarh-barnawapara-wildlife-sanctuary-set-to-open-for-visitors-on-nov-1-enn25101301970"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Rawan Gate (Leopard Gate)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Known for deer, nilgai and sometimes elephants"
+      ],
+      "nearest_railway": {
+        "name": "Mahasamund",
+        "code": null,
+        "distance_km": 45
+      },
+      "major_railway": {
+        "name": "Raipur Junction",
+        "code": "R",
+        "distance_km": 100
+      },
+      "nearest_airport": {
+        "name": "Swami Vivekananda, Raipur",
+        "iata": "RPR",
+        "distance_km": null
+      },
+      "highway": "Raipur–Kolkata highway, then local roads",
+      "nearest_town": "Rawan"
+    },
+    {
+      "name": "Barbaspur Gate (Elephant Gate)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "The bird-watching route starts on this side"
+      ],
+      "nearest_railway": {
+        "name": "Mahasamund",
+        "code": null,
+        "distance_km": 45
+      },
+      "major_railway": {
+        "name": "Raipur Junction",
+        "code": "R",
+        "distance_km": 100
+      },
+      "nearest_airport": {
+        "name": "Swami Vivekananda, Raipur",
+        "iata": "RPR",
+        "distance_km": null
+      },
+      "highway": "Raipur–Kolkata highway, then local roads",
+      "nearest_town": "Barbaspur"
+    },
+    {
+      "name": "Pakrid Gate (Bear Gate)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Known for gaur and sloth bears"
+      ],
+      "nearest_railway": {
+        "name": "Mahasamund",
+        "code": null,
+        "distance_km": 45
+      },
+      "major_railway": {
+        "name": "Raipur Junction",
+        "code": "R",
+        "distance_km": 100
+      },
+      "nearest_airport": {
+        "name": "Swami Vivekananda, Raipur",
+        "iata": "RPR",
+        "distance_km": null
+      },
+      "highway": "Raipur–Kolkata highway, then local roads",
+      "nearest_town": "Pakrid"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "canter"
+    ],
+    "first_step": "Phone the forest office or your resort to check that safaris are running, then arrange a jeep and guide at the gate.",
+    "slots": [],
+    "prices": [],
+    "extra_costs": "There is no confirmed official fare. Quoted prices run from about ₹1,000 to ₹2,800 for a jeep, with the guide and entry extra. Agree the full price before you start.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://www.forest.cg.gov.in/posts/online-booking",
+      "authority": "Chhattisgarh Forest Department (Baloda Bazar Forest Division)",
+      "note": "The Forest Department page links to online tickets for this sanctuary, but the ticket site has shown a notice that bookings are paused. Plan to arrange the jeep and guide at the gate. Forest office, Baloda Bazar: 07727-223526. For the resort inside the sanctuary, call state tourism: 1800 102 6415.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://www.forest.cg.gov.in/posts/online-booking",
+      "https://services.india.gov.in/service/detail/barnawapara-wildlife-sanctuary",
+      "https://bwsanctuary.com/",
+      "https://www.etvbharat.com/hi/state/safari-service-started-in-barnawapara-sanctuary-villagers-warned-of-agitation-in-balodabazar-cts26111806154",
+      "https://www.etvbharat.com/en/!state/a-burst-of-greenery-after-heavy-rains-chhattisgarh-barnawapara-wildlife-sanctuary-set-to-open-for-visitors-on-nov-1-enn25101301970",
+      "https://www.etvbharat.com/hi/!state/jungle-safari-services-started-in-barnawapara-wildlife-sanctuary-of-chhattisgarh-chhattisgarh-news-cts24111804519",
+      "https://www.patrika.com/baloda-bazar-news/barnawapara-jungle-safari-closed-for-18-days-21062606",
+      "https://india-guide.in/destinations/barnawapara/timings/",
+      "https://india-guide.in/destinations/barnawapara/wildlife/",
+      "https://tourism.cgstate.gov.in/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Muba's Machaan",
+        "address": "Barbaspur village, near Barbaspur Gate, Chhattisgarh",
+        "phone": null,
+        "website": null,
+        "note": "Small forest resort about 2 km from the gate. We have no current phone number, so check that it is open."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Hareli Eco Resort",
+        "address": "Mohda, Barnawapara, Chhattisgarh",
+        "phone": "1800 102 6415",
+        "website": "https://tourism.cgstate.gov.in/hotels/hotel-details?hotel_name=HARELI+ECO+RESORT%2C+Barnawapara",
+        "note": "State tourism resort inside the sanctuary. The number is the Chhattisgarh Tourism Board helpline."
+      }
+    ],
+    "sources": [
+      "https://tourism.cgstate.gov.in/hotels/hotel-details?hotel_name=HARELI+ECO+RESORT%2C+Barnawapara&check_in_date=2026-05-30&check_out_date=2026-05-31",
+      "https://tourism.cgstate.gov.in/blogs/barnawapara",
+      "https://www.outlookindia.com/society/wilder-ness-news-283913"
+    ]
+  },
+  "rules": [
+    "Take a guide on every safari",
+    "Stay in the vehicle",
+    "Keep a safe distance from elephants and bears",
+    "No plastic or litter",
+    "No loud music"
+  ],
+  "confidence_notes": "We could not confirm whether the village protest started again after 11 December 2026, so call the forest office or your resort first. Jeep fares are not fixed, and villagers have asked for a set price, so agree it in advance. Published safari hours differ. Mornings start between about 06:00 and 07:00 and afternoons between 14:30 and 15:00, so ask for the exact time.",
+  "research_notes": "Online tickets: Wikipedia names bwsanctuary.com, whose page says all bookings are paused by the department. The state forest page has a 'Book Online Ticket for Barnawapara Sanctuary' link whose target could not be seen, so the forest page is used as the official link. Fares seen: 1,500 small and 2,000 big gypsy plus 500 guide (Wanderlog), 1,000/2,500 Indian/foreign per jeep (India Guide), 1,300-2,800 elsewhere; old Outlook page has entry 30/200. Hours elsewhere: 06:00-10:00 and 15:00-18:00. The third gate is spelt Bakrid in an English report and Pakrid in Hindi. The statewide order reopened reserves on 1 October 2026 but local reports say the season starts 1 November, so October is left out. Sanctuary office numbers were only in an unofficial directory (not shown). Hareli Eco Resort contact numbers on a private travel site differ; the state helpline is used. Muba's Machaan phones in an old Outlook article were a named person's mobiles, so left out. The state services page mentions forest cottages with online booking, now paused. Mahasamund station code not sourced; 45 and 100 km are distances to the towns from Wikipedia. Highway number not sourced (probably NH 53). Blackbuck: about 190 in 2025, 200 in April 2026; two or three died in November 2026. Wild buffalo kept for reintroduction are not listed as visitors cannot count on them. Tiger status not checked with a source. No gate coordinates.\nChecked 2026-12-31: safari slots removed. Three travel guides give three different sets of hours and no official one was found.\nChecked 2026-12-31: forest division office 07727-223526 added from the Baloda Bazar district website (balodabazar.gov.in). The listing is about two years old.\nChecked 2026-12-31: booking link confirmed: forest.cg.gov.in and services.india.gov.in both list tickets for this sanctuary, and the ticket site says all bookings are paused.\nChecked 2026-12-31: protest dates confirmed (ETV, Patrika). Nothing found after 11 December 2026, so the alert stays."
+}

@@ -1,0 +1,487 @@
+{
+  "slug": "idukki",
+  "name": "Idukki Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary",
+    "Important Bird Area"
+  ],
+  "state": "Kerala",
+  "districts": [
+    "Idukki"
+  ],
+  "center": {
+    "lat": 9.78,
+    "lng": 76.97
+  },
+  "area_sq_km": 105.36,
+  "established": 1976,
+  "summary": "Forested hills around the long Idukki reservoir, held back by the Idukki, Cheruthoni and Kulamavu dams. You see it from the water, on a Forest Department boat or bamboo raft from Vellappara, or on a guided trek. Elephants sometimes come to the shore. There is no jeep safari inside.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen",
+    "moist_deciduous",
+    "grassland",
+    "wetland"
+  ],
+  "forest_notes": "Evergreen, semi-evergreen and moist deciduous forest with grassy hills, around 33 sq km of reservoir.",
+  "flagship_species": [
+    "Asian Elephant",
+    "Sambar",
+    "Nilgiri Langur",
+    "Great Hornbill"
+  ],
+  "mammals": [
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgiri Langur",
+      "scientific": "Semnopithecus johnii",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Dhole (Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "King Cobra",
+    "Bengal Monitor",
+    "Southern Birdwing (butterfly)",
+    "Malabar Tree Nymph (butterfly)"
+  ],
+  "birds": {
+    "species_count": 219,
+    "resident": [
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "Heart-spotted Woodpecker",
+        "scientific": "Hemicircus canente"
+      },
+      {
+        "name": "Nilgiri Wood Pigeon",
+        "scientific": "Columba elphinstonii"
+      },
+      {
+        "name": "White-bellied Treepie",
+        "scientific": "Dendrocitta leucogastra"
+      },
+      {
+        "name": "Malabar Parakeet",
+        "scientific": "Psittacula columboides"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "White-cheeked Barbet",
+        "scientific": "Psilopogon viridis"
+      },
+      {
+        "name": "Crimson-backed Sunbird",
+        "scientific": "Leptocoma minima"
+      },
+      {
+        "name": "Stork-billed Kingfisher",
+        "scientific": "Pelargopsis capensis"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayan foothills and central India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Large-billed Leaf Warbler",
+        "scientific": "Phylloscopus magnirostris",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ashy Drongo",
+        "scientific": "Dicrurus leucophaeus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Rusty-tailed Flycatcher",
+        "scientific": "Ficedula ruficauda",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Western Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Brown Shrike",
+        "scientific": "Lanius cristatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and East Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/idukki-wildlife-sanctuary-iba-india",
+      "https://en.wikipedia.org/wiki/Idukki_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": null,
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.onmanorama.com/travel/kerala/2026/05/31/idukki-dam-boat-trip-vaishali-movie-details.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Vellappara (forest office, boat jetty and rafting)",
+      "lat": 9.84,
+      "lng": 76.96,
+      "zones": [
+        "Idukki reservoir boating",
+        "Bamboo rafting",
+        "Vellappara treks"
+      ],
+      "nearest_railway": {
+        "name": "Kottayam",
+        "code": "KTYM",
+        "distance_km": 85
+      },
+      "major_railway": {
+        "name": "Kottayam",
+        "code": "KTYM",
+        "distance_km": 85
+      },
+      "nearest_airport": {
+        "name": "Cochin International (Nedumbassery)",
+        "iata": "COK",
+        "distance_km": 128
+      },
+      "highway": "NH 185 (Adimali–Cheruthoni–Kumily) and the Thodupuzha–Painavu road",
+      "nearest_town": "Cheruthoni (3 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "boat",
+      "walking"
+    ],
+    "first_step": "Book a boat or bamboo raft at the Vellappara forest centre, and go early on weekends and holidays.",
+    "slots": [
+      {
+        "name": "Forest Department boat",
+        "time": "09:00–17:00",
+        "months": "All year",
+        "note": "About 30 minutes from Vellappara jetty, with views of the dams and the Vaishali cave. One boat with 18 seats."
+      },
+      {
+        "name": "Bamboo rafting",
+        "time": "08:00–17:00",
+        "months": "All year",
+        "note": "One hour on the reservoir. Started in December 2026. Life jackets are provided."
+      },
+      {
+        "name": "Vellappara treks",
+        "time": "07:00–15:00",
+        "months": "All year",
+        "note": "With a forest guide. Ask about routes and prices at the centre."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Forest Department boat, adult",
+        "indian_inr": 170,
+        "foreigner_inr": 170,
+        "note": "Child under 12 ₹95. A May 2026 news report gave ₹178 for adults and ₹85 for children.",
+        "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
+      },
+      {
+        "item": "Entry fee, adult",
+        "indian_inr": 30,
+        "foreigner_inr": null,
+        "note": "Child under 15 ₹15. Ask if this is added to the boat fare.",
+        "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
+      },
+      {
+        "item": "Bamboo rafting, one hour, per person",
+        "indian_inr": 400,
+        "foreigner_inr": null,
+        "note": "One report printed ₹40, which looks like a mistake.",
+        "as_of": "December 2026 news report"
+      },
+      {
+        "item": "Idukki Dam visit with buggy, adult",
+        "indian_inr": 150,
+        "foreigner_inr": null,
+        "note": "Child ₹100. Run by Kerala Hydel Tourism, not the Forest Department. Open 10:00–16:30 every day until 15 January 2027, then only on Saturdays, Sundays and public holidays. Shut on heavy rain alert days.",
+        "as_of": "December 2026"
+      }
+    ],
+    "extra_costs": "Trek prices and rates for foreign visitors on the raft and at the dam are not published clearly.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://ecotourism.forest.kerala.gov.in/propertydetail/198",
+      "authority": "Idukki Wildlife Division, Kerala Forest and Wildlife Department",
+      "online": true,
+      "note": "The forest site lists boating and rafting here. If online booking is shut, buy tickets at the Vellappara centre. Be there half an hour early. Wildlife Warden, Idukki: +91 4862 232271. For the dam walk, book at https://www.keralahydeltourism.com/. Numbers are limited each day, so book that part ahead.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/198",
+      "https://www.onmanorama.com/travel/kerala/2026/05/31/idukki-dam-boat-trip-vaishali-movie-details.html",
+      "https://www.onmanorama.com/news/kerala/2026/12/05/bamboo-rafting-launched-on-idukki-reservoir.html",
+      "https://www.keralakaumudi.com/en/lifestyle/general/peaceful-weekend-getaway-idukki-dam-bamboo-rafting-1833338",
+      "https://www.onmanorama.com/travel/travel-news/2026/12/31/idukki-dam-tourism-holidays.html",
+      "https://www.onmanorama.com/news/kerala/2026/12/29/idukki-dam-christmas-tourism-surge.html",
+      "http://old.forest.kerala.gov.in/index.php?option=com_content&task=view&id=89&Itemid=282",
+      "https://www.dtpcidukki.com/destination/idukki-wildlife-sanctuary"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Arabian Holiday Resort",
+        "address": "Calvary Mount, Idukki",
+        "phone": "+91 9526600085",
+        "website": null,
+        "note": "About 12 km from Idukki, with some private-pool rooms."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Damview Homestay",
+        "address": "Opposite Idukki Arch Dam, Nayarupara P.O., Idukki 685602",
+        "phone": "+91 4862 236475",
+        "website": null,
+        "note": "Graded Gold House by Kerala Tourism. Mobile: +91 9447197763."
+      },
+      {
+        "name": "Panchami Homestay",
+        "address": "Idukki Colony P.O., Alinchuvadu, Cheruthoni, Idukki 685602",
+        "phone": "+91 9773756025",
+        "website": null,
+        "note": "Graded Silver House by Kerala Tourism."
+      },
+      {
+        "name": "Vellappara forest stays (Forest Department)",
+        "address": "Vellappara, near Cheruthoni, Idukki",
+        "phone": null,
+        "website": "https://ecotourism.forest.kerala.gov.in/propertydetail/198",
+        "note": "The Forest Department lists stay packages here. Ask the Wildlife Warden's office about rooms and prices."
+      }
+    ],
+    "sources": [
+      "https://www.keralatourism.org/resorts/arabian-holiday-resort/5592",
+      "https://www.keralatourism.org/homestays/damview-homestay/3826",
+      "https://www.keralatourism.org/homestays/panchami-homestay/7279",
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/198"
+    ]
+  },
+  "rules": [
+    "Wear the life jacket on boats and rafts",
+    "Treks only with a Forest Department guide",
+    "No phones or cameras where dam staff do not allow them",
+    "No plastic or littering"
+  ],
+  "confidence_notes": "The boat fare is ₹170 on the forest site and ₹178 in a 2026 news report, and entry may be extra, so carry a little more. There is only one boat, so expect a wait on holidays. Boats, rafts and the dam walk stop on heavy rain alert days, as happened in August 2026. Phone first from June to November.",
+  "research_notes": "FARES: a second forest site lists ₹155 Indian, ₹50 child and ₹305 foreign for a package under an Idukki page that mixes in Thattekad packages; not used because it may be a Thattekad trail. RAFTING: Onmanorama's text says 'forty rupees', Kerala Kaumudi says ₹400. DAM: Idukki Dam opening dates come from an Onmanorama report dated 31 December 2026; a daily cap of 1,248 people was reported on 29 December. AREA: 70, 77 or 105.36 sq km; the Forest Department total of 105.36 includes about 33 sq km of water. BIRDS: 219 is an old baseline; a 2025 survey added 14 species. KOTTAYAM is 84.6 km by the district site. The Vairamani islet is a bird breeding place and is left out on purpose. The warden's landline comes from an older Forest Department page. The advice about shutters and rain, and the phone and camera rule at the dam, are cautious general advice and not quotes from an official page. Season best months: sources say December to April; October and November were added for the wider hill season. Coordinates, station and airport codes, highway numbers, IUCN categories, some road distances, reptile lists, parts of the mammal and resident bird lists, sighting chances and migrant months are general reference details, approximate, and were not each confirmed on a page. All web facts except those from Wikipedia and incredibleindia.gov.in were read as summaries of the pages, not on the pages themselves. CHECKED 31 December 2026: Warden landline regrouped to STD code 04862 (same digits). Added that boats and dam visits stop on rain alert days (Onmanorama 3 December 2026; forest page says boating depends on weather alerts). Booking note softened: forest page describes boating and rafting and the package list has a Book Package button, but live boat booking was not seen and the older portal showed some activities closed. Centre, area, year, mammals and dam hours agree with other sources."
+}

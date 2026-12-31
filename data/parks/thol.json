@@ -1,0 +1,358 @@
+{
+  "slug": "thol",
+  "name": "Thol Lake Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Ramsar Site",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Gujarat",
+  "districts": [
+    "Mehsana"
+  ],
+  "center": {
+    "lat": 23.14,
+    "lng": 72.41
+  },
+  "area_sq_km": 6.99,
+  "established": 1988,
+  "summary": "A shallow lake about an hour from Ahmedabad that fills with water birds in winter. Visitors walk along the bank with binoculars and look for flamingos, pelicans, ducks, geese and the tall sarus crane. Winter counts often pass 20,000 birds. It is an easy half-day trip for families, best at sunrise.",
+  "forest_types": [
+    "wetland"
+  ],
+  "forest_notes": "A shallow freshwater lake built in 1912 to store water for farms, ringed by marsh, scrub and fields.",
+  "flagship_species": [
+    "Sarus Crane",
+    "Greater Flamingo"
+  ],
+  "mammals": [
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 320,
+    "resident": [
+      {
+        "name": "Sarus Crane",
+        "scientific": "Antigone antigone"
+      },
+      {
+        "name": "Greater Flamingo",
+        "scientific": "Phoenicopterus roseus"
+      },
+      {
+        "name": "Glossy Ibis",
+        "scientific": "Plegadis falcinellus"
+      },
+      {
+        "name": "Eurasian Spoonbill",
+        "scientific": "Platalea leucorodia"
+      },
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Little Grebe",
+        "scientific": "Tachybaptus ruficollis"
+      },
+      {
+        "name": "Great Egret",
+        "scientific": "Ardea alba"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Dalmatian Pelican",
+        "scientific": "Pelecanus crispus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Great White Pelican",
+        "scientific": "Pelecanus onocrotalus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and south-eastern Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greylag Goose",
+        "scientific": "Anser anser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Pochard",
+        "scientific": "Aythya ferina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Crane",
+        "scientific": "Grus grus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia and Siberia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://rsis.ramsar.org/ris/2458",
+      "https://indianwetlands.in/wp-content/uploads/briefdocuments/RIS_of_Thol_lake_WS_10082021.pdf",
+      "https://datazone.birdlife.org/site/factsheet/thol-lake-wildlife-sanctuary-iba-india",
+      "https://www.keybiodiversityareas.org/site/factsheet/18141",
+      "https://en.wikipedia.org/wiki/Thol_Lake_Bird_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Usually 16 June – 15 October (monsoon). In 2026 Gujarat's sanctuaries reopened early, on 9 October.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://deshgujarat.com/2026/10/07/all-wildlife-sanctuaries-and-national-parks-in-gujarat-to-reopen-for-tourists-on-october-9/",
+      "https://deshgujarat.com/2025/06/12/all-sanctuaries-national-parks-in-gujarat-to-remain-shut-for-tourists-during-monsoon/",
+      "https://www.incredibleindia.gov.in/en/gujarat/ahmedabad/thol-lake-sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Thol Lake entrance",
+      "lat": 23.14,
+      "lng": 72.41,
+      "zones": [
+        "Lakeside walking path"
+      ],
+      "nearest_railway": {
+        "name": "Ahmedabad Junction",
+        "code": "ADI",
+        "distance_km": 31
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Ahmedabad (Sardar Vallabhbhai Patel)",
+        "iata": "AMD",
+        "distance_km": 34
+      },
+      "highway": null,
+      "nearest_town": "Kadi and Sanand, with Ahmedabad 30 to 40 km away"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "06:00–17:30",
+        "months": "16 Oct – 15 Jun",
+        "note": "Arrive at opening time for the best light and the most birds."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry permit, per person",
+        "indian_inr": 40,
+        "foreigner_inr": null,
+        "note": "Some visitors report paying ₹50 to ₹60. Foreign visitors pay more, but the current rate is unclear.",
+        "as_of": "Forest Department eco-tourism fee page, undated, seen December 2026"
+      },
+      {
+        "item": "Camera",
+        "indian_inr": 200,
+        "foreigner_inr": null,
+        "note": null,
+        "as_of": "Forest Department eco-tourism fee page, undated, seen December 2026"
+      },
+      {
+        "item": "Parking, car",
+        "indian_inr": 400,
+        "foreigner_inr": null,
+        "note": "Some visitors report ₹500.",
+        "as_of": "Forest Department eco-tourism fee page, undated, seen December 2026"
+      },
+      {
+        "item": "Parking, two-wheeler",
+        "indian_inr": 30,
+        "foreigner_inr": null,
+        "note": null,
+        "as_of": "Forest Department eco-tourism fee page, undated, seen December 2026"
+      },
+      {
+        "item": "Parking, bus",
+        "indian_inr": 3500,
+        "foreigner_inr": null,
+        "note": null,
+        "as_of": "Forest Department eco-tourism fee page, undated, seen December 2026"
+      }
+    ],
+    "extra_costs": "Carry cash. Binoculars are not always available to hire, so bring your own.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://ecotourismforest.gujarat.gov.in/",
+      "authority": "Gujarat Forest Department",
+      "note": "The official forest portal has a page for Thol with fees and a Book Now button. Some guides say tickets are sold only at the entrance, so bring cash in case online booking does not work. For help, call 92279 78203 or write to Thol-ecots@gujarat.gov.in.",
+      "confirmed_official": true
+    },
+    "first_step": "Plan to arrive at sunrise and buy your ticket on the forest portal or at the entrance.",
+    "sources": [
+      "https://ecotourismforest.gujarat.gov.in/Home/Abouts?strsiteid=HFG6Z7%2FSTmq4iDkwACVnPw%3D%3D",
+      "https://ecotourismforest.gujarat.gov.in/",
+      "https://www.incredibleindia.gov.in/en/gujarat/ahmedabad/thol-lake-sanctuary",
+      "https://ahmedabadtourism.in/thol-lake-ahmedabad",
+      "https://amdavadgully.com/thol-lake-ahmedabad/",
+      "https://forests.gujarat.gov.in/thol-sanctuary.htm",
+      "https://gujarattourism.com/central-zone/ahmedabad/thol-lake-sanctuary.html"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Welcome",
+        "address": "Kadi to Nandasan Road, Kadi, Gujarat 382715",
+        "phone": null,
+        "website": null,
+        "note": "About 30 minutes by car from the lake. No phone number is listed here. Most visitors stay in Ahmedabad instead."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://www.expedia.com.au/Kadi-Hotels-Hotel-Welcome.h42352570.Hotel-Information"
+    ]
+  },
+  "rules": [
+    "Keep to the path and stay back from the birds",
+    "Do not play music or shout",
+    "Never throw stones to make birds fly",
+    "Do not feed the birds",
+    "Take all litter home"
+  ],
+  "confidence_notes": "Fees on the official page are lower than some visitors report paying, so carry extra cash. The rate for foreign visitors is not clear, so call 92279 78203 before you go. There is little food or shade at the lake, and toilets are few. Bring water, snacks and a hat. Bird numbers fall quickly after February.",
+  "research_notes": "AREA: Ramsar 699 ha; Wikipedia 6.49 sq km; the information sheet says about 6. BIRD COUNT: 320+ (Ramsar/Wikipedia), 327 in the Ramsar information sheet, 150+ in BirdLife/KBA. FEES: official portal page 40 entry, 200 camera, 400 car, 3,500 bus, 30 lower tier (read as two-wheeler); it also shows a dollar figure. Guides say 50 weekday, 60 weekend, 350 or US$10 for foreigners. BOOKING: portal shows Book Now; two travel guides say tickets are only sold at the entrance, so booking.online is left unset. BOATS: no confirmed boat ride. DISTRICT: Mehsana, though tourism pages file it under Ahmedabad. COORDINATES: lake centre used for the entrance. MAMMALS: Ramsar information sheet (nilgai, jackal, jungle cat, mongoose, langur, blackbuck visiting in the dry season); one Ramsar summary mentioning grey wolf may belong to another site. BIRDS: sarus, flamingo, Dalmatian pelican, pochard, glossy ibis, geese, spoonbills and whistling ducks come from the pages; painted stork, grebe, egret, white pelican, pintail, shoveler and common crane are typical of the lake and unconfirmed. Rare species on the pages (sociable lapwing, lesser white-fronted goose, Indian skimmer) left out of the lists. STAYS: weak; a golf resort near Bavla is too far away to be useful. Forest office phone on the department page is incomplete. Migrant months and origins are standard ornithological knowledge, not from a page about this site. SECOND CHECK (31 Dec 2026): nilgai lowered from high to medium. Booking note now warns that guides report entrance-only, cash-only tickets. Hours 06:00-17:30 agree with other guides. Guides say 50 entry, 500 car; one says about 200 for foreigners, not official."
+}

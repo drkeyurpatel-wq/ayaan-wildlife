@@ -1,0 +1,524 @@
+{
+  "slug": "amrabad",
+  "name": "Amrabad Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve",
+    "Wildlife Sanctuary"
+  ],
+  "state": "Telangana",
+  "districts": [
+    "Nagarkurnool",
+    "Nalgonda"
+  ],
+  "center": {
+    "lat": 16.6,
+    "lng": 78.83
+  },
+  "area_sq_km": 2611.39,
+  "established": 2015,
+  "summary": "The Telangana side of the Nallamala forest, on the north bank of the Krishna river. It is one tiger landscape with Nagarjunsagar Srisailam in Andhra Pradesh, but it is run and booked separately. Visitors take a Forest Department safari from Mannanur or Farahabad, walk a guided trail, or stay at the department's jungle resort. The forest department's early count for 2026 is 42 tigers, cubs included. The Hyderabad to Srisailam road runs through the reserve.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Southern dry deciduous forest with bamboo, on a high plateau cut by deep valleys.",
+  "flagship_species": [
+    "Bengal Tiger",
+    "Indian Leopard",
+    "Sloth Bear"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Tufted Grey Langur",
+      "scientific": "Semnopithecus priam",
+      "iucn": "NT",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chousingha (Four-horned Antelope)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Dhole (Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile (Krishna river)",
+    "Bengal Monitor",
+    "Indian Rock Python"
+  ],
+  "birds": {
+    "species_count": 305,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "Painted Spurfowl",
+        "scientific": "Galloperdix lunulata"
+      },
+      {
+        "name": "Yellow-throated Bulbul",
+        "scientific": "Pycnonotus xantholaemus"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Changeable Hawk-Eagle",
+        "scientific": "Nisaetus cirrhatus"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Blue-faced Malkoha",
+        "scientific": "Phaenicophaeus viridirostris"
+      },
+      {
+        "name": "White-bellied Drongo",
+        "scientific": "Dicrurus caerulescens"
+      },
+      {
+        "name": "Indian Eagle-Owl",
+        "scientific": "Bubo bengalensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Western Marsh Harrier",
+        "scientific": "Circus aeruginosus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and western Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Sandpiper",
+        "scientific": "Actitis hypoleucos",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalaya and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blyth's Reed Warbler",
+        "scientific": "Acrocephalus dumetorum",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia and Russia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia, Siberia and the Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Brown Shrike",
+        "scientific": "Lanius cristatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and East Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://mee-tr.wii.gov.in/Home/Geospatial/amrabad-tiger-reserve",
+      "https://en.wikipedia.org/wiki/Amrabad_Tiger_Reserve"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "1 July – 30 September, every year. The main road to Srisailam stays open by day.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "partly_open": {
+      "months": [
+        7,
+        8,
+        9
+      ],
+      "what": "the jungle resort at Mannanur, with a guided nature walk in place of the safari,"
+    },
+    "sources": [
+      "https://www.deccanchronicle.com/southern-states/telangana/amrabad-tiger-reserve-shuts-for-tourism-from-july-1-1966754",
+      "https://www.deccanchronicle.com/southern-states/telangana/amrabad-reopens-for-wildlife-tourism-1992408",
+      "https://deccanwoodsandtrails.com/munnanur-jungle-resort-on-the-tigers-trail/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Mannanur",
+      "lat": 16.38,
+      "lng": 78.77,
+      "zones": [
+        "Munnanur Jungle Resort",
+        "Gundam safari route"
+      ],
+      "nearest_railway": {
+        "name": "Jadcherla",
+        "code": "JCL",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Secunderabad Junction",
+        "code": "SC",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Rajiv Gandhi International, Hyderabad",
+        "iata": "HYD",
+        "distance_km": null
+      },
+      "highway": "NH 765 (Hyderabad–Srisailam)",
+      "nearest_town": "Achampet"
+    },
+    {
+      "name": "Farahabad",
+      "lat": 16.32,
+      "lng": 78.74,
+      "zones": [
+        "Farahabad viewpoint safari"
+      ],
+      "nearest_railway": {
+        "name": "Jadcherla",
+        "code": "JCL",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Secunderabad Junction",
+        "code": "SC",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Rajiv Gandhi International, Hyderabad",
+        "iata": "HYD",
+        "distance_km": null
+      },
+      "highway": "NH 765 (Hyderabad–Srisailam)",
+      "nearest_town": "Mannanur"
+    },
+    {
+      "name": "Domalapenta",
+      "lat": 16.12,
+      "lng": 78.88,
+      "zones": [
+        "Akkamahadevi Caves trip"
+      ],
+      "nearest_railway": {
+        "name": "Jadcherla",
+        "code": "JCL",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Secunderabad Junction",
+        "code": "SC",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Rajiv Gandhi International, Hyderabad",
+        "iata": "HYD",
+        "distance_km": null
+      },
+      "highway": "NH 765 (Hyderabad–Srisailam)",
+      "nearest_town": "Srisailam"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Morning safari",
+        "time": "06:30–10:30",
+        "months": "Oct–Jun",
+        "note": "Guides also give 07:00–10:00, so confirm the time with the gate."
+      },
+      {
+        "name": "Evening safari",
+        "time": "14:30–18:30",
+        "months": "Oct–Jun",
+        "note": "Resort guests meet at 15:00 and are back by about 18:45."
+      },
+      {
+        "name": "Guided morning walk (resort guests)",
+        "time": "06:00–08:45",
+        "months": "Oct–Jun",
+        "note": "Part of the stay at Munnanur Jungle Resort."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Farahabad safari, 16 km, per vehicle (7 seats)",
+        "indian_inr": 3000,
+        "foreigner_inr": null,
+        "note": "Or about ₹430 for one seat.",
+        "as_of": "Travel guide, January 2026"
+      },
+      {
+        "item": "Gundam safari, 35 km, per vehicle (7 seats)",
+        "indian_inr": 5000,
+        "foreigner_inr": null,
+        "note": "Or about ₹715 for one seat.",
+        "as_of": "Travel guide, January 2026"
+      },
+      {
+        "item": "Akkamahadevi Caves trip, 14 km, per vehicle (5 seats)",
+        "indian_inr": 3000,
+        "foreigner_inr": null,
+        "note": "Or about ₹600 for one seat.",
+        "as_of": "Travel guide, January 2026"
+      },
+      {
+        "item": "Resort stay with safari, per person sharing (Chenchu Hut or Tree House)",
+        "indian_inr": 5600,
+        "foreigner_inr": null,
+        "note": "One night with meals, an evening safari and a morning walk. For one person alone, the Chenchu Hut is ₹7,500.",
+        "as_of": "Resort site, seen December 2026"
+      },
+      {
+        "item": "Resort stay without safari, per person sharing (standard room)",
+        "indian_inr": 3500,
+        "foreigner_inr": null,
+        "note": "One night with meals, an evening walk and a morning walk.",
+        "as_of": "Resort site, seen December 2026"
+      }
+    ],
+    "extra_costs": "Resort guests pay the guide ₹100 per person for each activity. Some day visitors report paying about ₹200 for a guide.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://deccanwoodsandtrails.com/",
+      "authority": "Telangana Forest Department (Amrabad Tiger Reserve)",
+      "note": "Book resort stays with safari on the Deccan Woods and Trails site, which the national tiger authority lists for this reserve. For a day safari without a stay, ask the booking office on +91 91542 81766 or at the Farahabad gate. No separate rate for foreign visitors is given.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://ntca.gov.in/tiger-reserves/",
+      "https://deccanwoodsandtrails.com/",
+      "https://deccanwoodsandtrails.com/munnanur-jungle-resort-on-the-tigers-trail/",
+      "https://deccanwoodsandtrails.com/tiger-stay-package-at-munnanur/",
+      "https://deccanwoodsandtrails.com/product/standard-rooms/",
+      "https://deccanwoodsandtrails.com/product/chenchu-hutround-mud-house/",
+      "https://deccanwoodsandtrails.com/product/tree-house-farha/",
+      "https://www.telangana360.com/2023/10/farahabad-view-point.html",
+      "https://www.telangana360.com/2023/10/amrabad-tiger-reserve.html",
+      "https://www.deccanchronicle.com/southern-states/telangana/amrabad-reopens-for-wildlife-tourism-1992408"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Jungle Trails Resort (formerly Transit Mrugavani)",
+        "address": "Srisailam Road, opposite Mannanur Lake, Mannanur, Telangana 509201",
+        "phone": "+91 91549 13114",
+        "website": "https://mrugavaniresorts.com/transit",
+        "note": "Private resort on the highway at Mannanur."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Munnanur Jungle Resort (Forest Department)",
+        "address": "Mannanur, Nagarkurnool district, Telangana",
+        "phone": "+91 91542 81766",
+        "website": "https://deccanwoodsandtrails.com/munnanur-jungle-resort-on-the-tigers-trail/",
+        "note": "Rooms, mud huts and a tree house from ₹3,500 per person with meals. Check-in 12:30."
+      },
+      {
+        "name": "Vanavihanga cottages, Domalapenta (Forest Department)",
+        "address": "Domalapenta, Nagarkurnool district, Telangana",
+        "phone": null,
+        "website": "https://amrabadtigerreserve.com/domalapenta-akkamaha-devi-stay-package/",
+        "note": "Used for the Akkamahadevi Caves package. Ask the booking office if it is running."
+      }
+    ],
+    "sources": [
+      "https://deccanwoodsandtrails.com/munnanur-jungle-resort-on-the-tigers-trail/",
+      "https://deccanwoodsandtrails.com/tiger-stay-package-at-munnanur/",
+      "https://mrugavaniresorts.com/transit",
+      "https://amrabadtigerreserve.com/domalapenta-akkamaha-devi-stay-package/"
+    ]
+  },
+  "rules": [
+    "Safari only in Forest Department vehicles with a guide",
+    "Do not get down from the vehicle",
+    "The forest road between Mannanur and Domalapenta is closed from 21:00 to 06:00",
+    "Keep to 30 km/h on the forest road",
+    "No plastic: it is banned in the reserve",
+    "Do not stop to feed the monkeys"
+  ],
+  "confidence_notes": "Day safari prices and times come from travel guides and news reports, not an official list, so confirm them by phone. An older reserve website says its own bookings are on hold, so use the newer site. Safaris also paused for a few days in January 2026 for the tiger count. Hold children's hands at the Farahabad viewpoint, as a broken railing has been reported. If you are driving to Srisailam, plan to cross the forest well before 21:00.",
+  "research_notes": "OFFICIAL SITE: the NTCA tiger-reserve page lists deccanwoodsandtrails.com. The older amrabadtigerreserve.com says Munnanur stays have moved to it and are on hold on the old site; its Domalapenta package (₹6,500–8,000 for two) may also be out of date. MONSOON: the resort site describes stays with a trek in place of the safari during closure, while the news report says the reserve is shut to tourism from 1 July to 30 September. partly_open rests on the resort site alone. PRICES: resort figures are per person, double occupancy; extra person ₹2,500 standard and ₹3,000 hut; single ₹5,000 standard; Chital and Otter rooms ₹4,200. DAY SAFARIS: from telangana360, January 2026. TIMES: 06:30–10:30 and 14:30–18:30, or 07:00–10:00 and 15:00–17:30; Farahabad also given as 07:00–16:00. The older reserve site has the afternoon safari at 15:40–19:00. Kollam 20 km route is planned. TIGERS: 42 is a preliminary 2026 count (18 females, 14 males, 2 sub-adults, 8 cubs). Tigers were seen on opening day, 1 October 2026. Tiger chance is set to low as an estimate. BIRDS: 305 species, 50 mammals from the WII page. Named birds follow the finished record for the southern half of the same forest. GAUR: absent; reintroduction is only being discussed, so not listed. REPTILES are general knowledge for this landscape. NIGHT CLOSURE: 21:00–06:00, with festival exceptions. COORDINATES: centre from Wikipedia; gates are estimates. STATIONS: Jadcherla is named as a possible railhead, distance not found; SC is general knowledge. NO personal number has been used; Farahabad is spelled Farhabad in places; Mannanur is also Munnanur. CHECK 31 Dec 2026: official booking site, phone 91542 81766, July-September safari closure and the nature walk in those months all confirmed on deccanwoodsandtrails.com. Farahabad ₹3,000 per vehicle confirmed by two news outlets. Added guide cost reported by a visitor and the viewpoint railing warning (Deccan Chronicle). No closure notice for December 2026 or January 2027 found."
+}

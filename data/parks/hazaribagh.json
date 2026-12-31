@@ -1,0 +1,384 @@
+{
+  "slug": "hazaribagh",
+  "name": "Hazaribagh Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary",
+    "Important Bird Area"
+  ],
+  "state": "Jharkhand",
+  "districts": [
+    "Hazaribagh"
+  ],
+  "center": {
+    "lat": 24.15,
+    "lng": 85.36
+  },
+  "area_sq_km": 184,
+  "established": 1955,
+  "summary": "A quiet sal forest on low hills, once a hunting reserve of the Ramgarh rajas. Visitors drive in from the Pokhariya gate to the lake and forest lodges at Rajderwa, then walk, picnic and watch birds. Come for the forest and the birds, because large animals are few and there is no regular safari.",
+  "forest_types": [
+    "moist_deciduous",
+    "dry_deciduous"
+  ],
+  "forest_notes": "Mixed deciduous forest with a lot of sal, at about 615 metres.",
+  "flagship_species": [
+    "Chital (Spotted Deer)",
+    "Sloth Bear",
+    "Forest birds"
+  ],
+  "mammals": [
+    {
+      "name": "Northern Plains Grey Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Bengal Monitor Lizard",
+    "Indian Rock Python"
+  ],
+  "birds": {
+    "species_count": 183,
+    "resident": [
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Black-rumped Flameback",
+        "scientific": "Dinopium benghalense"
+      },
+      {
+        "name": "Red-naped Ibis",
+        "scientific": "Pseudibis papillosa"
+      },
+      {
+        "name": "Asian Woollyneck",
+        "scientific": "Ciconia episcopus"
+      },
+      {
+        "name": "Red-headed Falcon",
+        "scientific": "Falco chicquera"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Himalayan Vulture",
+        "scientific": "Gyps himalayensis",
+        "kind": "winter_visitor",
+        "months_present": [
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas, Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Taiga Flycatcher",
+        "scientific": "Ficedula albicilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberian taiga",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Brown Shrike",
+        "scientific": "Lanius cristatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and East Asia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asian mountains",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Southern India and Sri Lanka",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://www.keybiodiversityareas.org/site/factsheet/49077",
+      "https://forestsclearance.nic.in/writereaddata/Addinfo/0_0_6112012271215119_IBA_Hazaribag.pdf",
+      "https://datazone.birdlife.org/species/factsheet/indian-peafowl-pavo-cristatus/details"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": null,
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://tourism.jharkhand.gov.in/how-to-reach/116/1"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Pokhariya gate (main entrance)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Forest road to Rajderwa, about 10 km, unpaved"
+      ],
+      "nearest_railway": {
+        "name": "Hazaribagh Town",
+        "code": "HZBN",
+        "distance_km": 23
+      },
+      "major_railway": {
+        "name": "Koderma Junction",
+        "code": "KQR",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Birsa Munda Airport, Ranchi",
+        "iata": "IXR",
+        "distance_km": 108
+      },
+      "highway": "NH 20 (old NH 33), the Hazaribagh–Barhi road",
+      "nearest_town": "Hazaribagh"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Email the forest office in Hazaribagh to ask about entry, fees and rooms before you go.",
+    "slots": [
+      {
+        "name": "Day visit",
+        "time": "09:00–17:00",
+        "months": "All year",
+        "note": "Hours from Jharkhand Tourism. Drive in with your own or a hired car."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "Travel guides disagree on the entry and car fees, and no official list is published. Carry cash and ask at the gate.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://forest.jharkhand.gov.in/know-your-division_hazaribaghwildlife.aspx",
+      "authority": "Hazaribagh Wildlife Division, Jharkhand Forest, Environment & Climate Change Department",
+      "note": "The link is the forest department page, which has office contacts but no online booking. Ask for a room at Rajderwa by email: dfo-wlhaz@gov.in. Day visitors pay at the gate.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://forest.jharkhand.gov.in/know-your-division_hazaribaghwildlife.aspx",
+      "https://forest.jharkhand.gov.in/wings_wildlife_protectedarea_hazaribag.aspx",
+      "https://tourism.jharkhand.gov.in/how-to-reach/116/1",
+      "https://hazaribag.nic.in/tourist-place/hazaribag-wildlife-sanctuary/",
+      "https://www.prabhatkhabar.com/state/jharkhand/hazaribagh/hazaribagh-wildlife-sanctuary-rajderwa-tourism"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel A.K. International",
+        "address": "Matwari, near Gandhi Maidan, Hazaribagh",
+        "phone": null,
+        "website": null,
+        "note": "Town hotel. No phone number is listed."
+      },
+      {
+        "name": "Canary Inn",
+        "address": "NH 20 (old NH 33), near the stadium and old bus stand, Hazaribagh",
+        "phone": null,
+        "website": null,
+        "note": "Town hotel. No phone number is listed."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Rajderwa forest cottages and lodge",
+        "address": "Rajderwa, inside the sanctuary, about 10 km from Pokhariya gate",
+        "phone": null,
+        "website": "https://forest.jharkhand.gov.in/know-your-division_hazaribaghwildlife.aspx",
+        "note": "Five cottages, a lodge and a dormitory. Bring your own food for the cook to prepare. Expect no power or phone signal. Ask by email: dfo-wlhaz@gov.in."
+      }
+    ],
+    "sources": [
+      "https://forest.jharkhand.gov.in/know-your-division_hazaribaghwildlife.aspx",
+      "https://forest.jharkhand.gov.in/wings_wildlife_protectedarea_hazaribag.aspx",
+      "https://www.prabhatkhabar.com/state/jharkhand/hazaribagh/hazaribagh-wildlife-sanctuary-rajderwa-tourism",
+      "https://guides.travel.sygic.com/production/en/Hazaribag",
+      "https://www.goindigo.in/hotels/hotels-in-hazaribagh"
+    ]
+  },
+  "rules": [
+    "Leave by 17:00",
+    "Stay on the forest road and marked paths",
+    "Do not swim in the lake",
+    "Take your litter home",
+    "Keep noise down"
+  ],
+  "alert": null,
+  "confidence_notes": "A December 2026 news report says Rajderwa lacks electricity, phone signal and firm safety arrangements, and its boats are out of use. Bring food, water, a torch and a full fuel tank, and plan a day trip if you have small children. Entry fees are not published. Deer or boar in the fenced enclosure at Rajderwa are not wild sightings. Many travel guides describe tigers and busy safaris that visitors will not find here.",
+  "research_notes": "Official pages were read as search summaries, not opened. FEES: conflicting unofficial figures (50 Indian / 100 foreigner; 20 adult / 10 child; 100 per private vehicle; 25), so prices left empty. PHONES: 8292881696 and 06562-222650 in a directory belong to Palamau, not used. CONDITION: Prabhat Khabar, about 26 Dec 2026: no electricity or network, about 10 km of unpaved road from the main gate, four repaired boats not running, five cottages, single-bed lodges, six-bed dormitory, guests bring rations. A safari planned in 2025 (Daily Pioneer) has no sign of having started. No closure found; Jharkhand Tourism lists all months. GATES: Pokhariya, Salparni and Bahimar (forest department); coordinates not found. The district site gives 23 km from Hazaribagh railway station, taken to be HZBN. The forest department calls the road NH-33; NH 20 is the newer number (IndiGo puts a Hazaribagh hotel on NH-20). AREA: 184, the forest department figure may be 186. BIRDS: 183 in the 2009-14 survey, 197 in Prakash et al.; Himalayan Vulture is a regular winter visitor per the IBA profile; its months are approximate. Egyptian, Indian and White-rumped Vultures are IBA trigger species, left out of the resident list to avoid drawing people to sites. Other migrants, langur and reptiles from general knowledge of the region. A tiger passed through in Jan 2024 (not listed). An Indian Express report in 2023 called it an empty forest. Hotel names from travel listings, no phones. CHECK 31 Dec 2026: official page and dfo-wlhaz@gov.in confirmed. Wild boar lowered to low and an enclosure note added: Wikipedia describes a Rajderwa enclosure with boar, barking deer and nilgai and says hunting removed most wildlife. Fees conflict, prices stay empty. No closure found."
+}

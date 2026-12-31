@@ -1,0 +1,330 @@
+{
+  "slug": "sepahijala",
+  "name": "Sepahijala Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Contains Clouded Leopard National Park",
+    "Sepahijala Zoological Park"
+  ],
+  "state": "Tripura",
+  "districts": [
+    "Sepahijala"
+  ],
+  "center": {
+    "lat": 23.66,
+    "lng": 91.31
+  },
+  "area_sq_km": 18.53,
+  "established": 1987,
+  "summary": "An easy family day trip from Agartala, with a zoo, a boating lake, a botanical garden and forest trails in one place. Tigers, leopards, clouded leopards and most deer here live in zoo enclosures, not in the wild. The wild animals to look for are monkeys in the trees, above all the spectacled Phayre's leaf monkey, and forest birds. There is no jeep safari. It is closed on Fridays.",
+  "forest_types": [
+    "moist_deciduous",
+    "semi_evergreen",
+    "wetland"
+  ],
+  "forest_notes": "Sal and mixed moist deciduous forest with planted areas, bamboo and small lakes.",
+  "flagship_species": [
+    "Phayre's Leaf Monkey"
+  ],
+  "mammals": [
+    {
+      "name": "Phayre's Leaf Monkey",
+      "scientific": "Trachypithecus phayrei",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Capped Langur",
+      "scientific": "Trachypithecus pileatus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Pig-tailed Macaque",
+      "scientific": "Macaca leonina",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Bengal Slow Loris",
+      "scientific": "Nycticebus bengalensis",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Monitor lizards (wild)",
+    "Butterflies"
+  ],
+  "birds": {
+    "species_count": 150,
+    "resident": [
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "Black-hooded Oriole",
+        "scientific": "Oriolus xanthornus"
+      },
+      {
+        "name": "Lineated Barbet",
+        "scientific": "Psilopogon lineatus"
+      },
+      {
+        "name": "Red-whiskered Bulbul",
+        "scientific": "Pycnonotus jocosus"
+      },
+      {
+        "name": "Oriental Magpie-Robin",
+        "scientific": "Copsychus saularis"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Taiga Flycatcher",
+        "scientific": "Ficedula albicilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and north-east Asia",
+        "flyway": null
+      },
+      {
+        "name": "Brown Shrike",
+        "scientific": "Lanius cristatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and north-east Asia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Siberia and northern Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://forest.tripura.gov.in/sepahijala-wls",
+      "https://tripuratourism.gov.in/single-tour.php?id=18",
+      "https://tourism.tripura.gov.in/hotel/sepahijala-loghut",
+      "https://en.wikipedia.org/wiki/Sepahijala_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": null,
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": "Friday",
+    "sources": [
+      "https://cza.nic.in/uploads/documents/zoos/information/english/256.pdf",
+      "https://forest.tripura.gov.in/sepahijala-wls"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Sepahijala main entrance, near Bishalgarh",
+      "lat": 23.66,
+      "lng": 91.31,
+      "zones": [
+        "Zoo",
+        "Boating lake",
+        "Botanical garden",
+        "Jungle trail"
+      ],
+      "nearest_railway": {
+        "name": "Bishalgarh",
+        "code": "BLGH",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Agartala",
+        "code": "AGTL",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Agartala (Maharaja Bir Bikram)",
+        "iata": "IXA",
+        "distance_km": 34
+      },
+      "highway": "NH 8 (Agartala to Bishalgarh and Udaipur)",
+      "nearest_town": "Bishalgarh, Agartala (20 to 28 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking",
+      "boat"
+    ],
+    "slots": [
+      {
+        "name": "Zoo and sanctuary visit",
+        "time": "08:30–16:30",
+        "months": "All year",
+        "note": "Closed on Fridays. Come at opening time for monkeys and birds."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Zoo entry, adult",
+        "indian_inr": 12,
+        "foreigner_inr": 100,
+        "note": "From the Central Zoo Authority. The sheet is undated and newer guides give ₹10 to ₹30, so carry small notes.",
+        "as_of": "Undated official sheet"
+      },
+      {
+        "item": "Zoo entry, child",
+        "indian_inr": 8,
+        "foreigner_inr": null,
+        "note": "From the same official sheet.",
+        "as_of": "Undated official sheet"
+      }
+    ],
+    "extra_costs": "Boating, the toy train, parking and cameras are charged separately. Ask for the rates at the entrance.",
+    "advance_booking_window": null,
+    "first_step": "No booking is needed for a day visit. Go early, buy tickets at the entrance, and pick any day except Friday.",
+    "booking": {
+      "official_url": "https://forest.tripura.gov.in/sepahijala-wls",
+      "authority": "Wildlife Warden, Sepahijala (Tripura Forest Department)",
+      "note": "Buy tickets at the entrance. The website is for information only. The forest rest house inside is on 0381-2361225. Tripura does not ask Indian visitors for an Inner Line Permit. New Year and winter holidays are very crowded, with over 4,500 visitors on 1 January 2026.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://cza.nic.in/uploads/documents/zoos/information/english/256.pdf",
+      "https://forest.tripura.gov.in/sepahijala-wls",
+      "https://tripuratourism.gov.in/single-tour.php?id=18",
+      "https://www.gosahin.com/places-to-visit/sepahijala-wildlife-sanctuary",
+      "https://india-guide.in/destinations/sepahijala/timings/",
+      "https://tripuranet.com/?p=41082",
+      "https://en.wikipedia.org/wiki/Inner_Line_Permit"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Sonar Tori",
+        "address": "Ronaldsay Road, near Fire Brigade Chowmuhani, Agartala 799001",
+        "phone": null,
+        "website": null,
+        "note": "Town hotel in Agartala, about an hour from the sanctuary."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Sepahijala Log Huts",
+        "address": "Inside Sepahijala Wildlife Sanctuary",
+        "phone": "+91 381 2325930",
+        "website": "https://tourism.tripura.gov.in/hotel/sepahijala-loghut",
+        "note": "Tripura Tourism log huts inside the forest, booked online. Carry the printed booking slip."
+      },
+      {
+        "name": "Abasarika Forest Rest House",
+        "address": "Inside Sepahijala Wildlife Sanctuary",
+        "phone": "+91 381 2361225",
+        "website": null,
+        "note": "Forest Department rest house, booked through the Wildlife Warden. The number is from a Tripura Tourism leaflet."
+      },
+      {
+        "name": "Geetanjali Tourism Guest House",
+        "address": "Kunjaban, Agartala",
+        "phone": "+91 381 2410009",
+        "website": "https://tripuratourism.gov.in/accommodation.php?id=8",
+        "note": "State tourism guest house in the city, about 10 km from the airport. The number is from an older leaflet."
+      }
+    ],
+    "sources": [
+      "https://tourism.tripura.gov.in/hotel/sepahijala-loghut",
+      "https://tripuratourism.gov.in/images/documents/1731057878.pdf",
+      "https://sepahijala.nic.in/accommodation/",
+      "https://tripuratourism.gov.in/accommodation.php?id=8",
+      "https://www.tripuratourism.gov.in/images/documents/1731059654.pdf"
+    ]
+  },
+  "rules": [
+    "Do not feed, tease or shout at the animals",
+    "Stay on the paths and behind the barriers",
+    "Never offer food to wild monkeys",
+    "No plastic litter in the forest or lake",
+    "Wear life jackets on the boats"
+  ],
+  "confidence_notes": "The official ticket price has no date and may have gone up. The toy train and some boats may not be running. A ₹57 crore renovation was announced in January 2026, so some parts may be closed for work. Call 0381-2361225 before a long drive.",
+  "research_notes": "No finished Tripura record existed to reuse. Hours, Friday closure and fees (Rs 12, 8 and 100) come from the CZA sheet, undated. Private sites give Rs 10, 20/10, 30 and 50, and one gives foreigner rates of Rs 400 and 500 by enclosure. Forest Department table gives the area as 13.46 sq km in one place and 18.53 elsewhere. Distance from Agartala: 20, 25 and 28 km. Tiger numbers: three cubs in May 2025 (first in 53 years) made five, and reports in October 2026 of three more cubs would make seven. A June 2026 opinion piece says visible monkeys and deer have fallen sharply, so the wild monkey chances were kept at medium or below. The leopard and clouded leopard enclosures were in reports of different years and their present stock was not confirmed. Clouded Leopard National Park (5.08 sq km, 2007) lies inside the sanctuary and is not covered as a separate visitor site. Station code BLGH from Wikipedia, AGTL from general knowledge. Entrance point is approximate and is the sanctuary centre. Travel time from Agartala of about an hour is an estimate. Geetanjali address is Kunjaban in one document and Bholagiri, Airport Road in another. An aggregator number for Hotel Sonar Tori was not used. Officer mobile numbers and the zoo director's email were left out. Several common birds, monitor lizards and all three migrants are from general knowledge, as no checklist was seen. No closure for bird flu or other reasons was found for 2025-26. Tripura's proposed second master plan includes a safari, not yet built. Scientific names, IUCN statuses, some common birds, migrant months and origins, station and airport codes and highway numbers come from general reference knowledge unless a source is named here. Checked 31 December 2026: Zoo animals removed from the mammal list so none is shown as wild; the summary still says they are in enclosures. 0381-2361225 is listed by Tripura Tourism for the Abasarika rest house, not the Wildlife Warden, so it was relabelled. Hours and Friday closure confirmed on the Central Zoo Authority sheet. Ticket prices still conflict. No closure found."
+}

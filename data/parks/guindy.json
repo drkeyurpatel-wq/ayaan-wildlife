@@ -1,0 +1,359 @@
+{
+  "slug": "guindy",
+  "name": "Guindy National Park",
+  "type": "national_park",
+  "alert": "The Children's Park shut in late November 2026 because of bird flu. One newspaper said it would reopen on 31 December 2026, so phone 044-29505150 or 044-22200335 before you go. The national park itself is not open to walk-in visitors.",
+  "designations": [],
+  "state": "Tamil Nadu",
+  "districts": [
+    "Chennai"
+  ],
+  "center": {
+    "lat": 13.0,
+    "lng": 80.23
+  },
+  "area_sq_km": 2.7,
+  "established": 1978,
+  "summary": "A patch of dry forest and grassland in the middle of Chennai, home to wild blackbuck, spotted deer and jackals. The forest itself is closed unless the Wildlife Warden gives permission. Families visit the Guindy Children's Park next door, a small zoo and nature park, and the separate Chennai Snake Park. There is no safari.",
+  "forest_types": [
+    "thorn_scrub",
+    "grassland"
+  ],
+  "forest_notes": "One of the last pieces of tropical dry evergreen scrub on this coast, with open grassland, thorn trees and a few ponds. About 350 kinds of plants grow here.",
+  "flagship_species": [
+    "Blackbuck",
+    "Chital (Spotted Deer)",
+    "Golden Jackal"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Palm Squirrel",
+      "scientific": "Funambulus palmarum",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Black-naped Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Small Indian Civet",
+      "scientific": "Viverricula indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Common Palm Civet",
+      "scientific": "Paradoxurus hermaphroditus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Star Tortoise",
+    "Monitor lizard",
+    "Fan-throated Lizard",
+    "Saw-scaled Viper"
+  ],
+  "birds": {
+    "species_count": 130,
+    "resident": [
+      {
+        "name": "Blue-faced Malkoha",
+        "scientific": "Phaenicophaeus viridirostris"
+      },
+      {
+        "name": "Greater Coucal",
+        "scientific": "Centropus sinensis"
+      },
+      {
+        "name": "Rose-ringed Parakeet",
+        "scientific": "Psittacula krameri"
+      },
+      {
+        "name": "Asian Koel",
+        "scientific": "Eudynamys scolopaceus"
+      },
+      {
+        "name": "Black-rumped Flameback",
+        "scientific": "Dinopium benghalense"
+      },
+      {
+        "name": "Red-wattled Lapwing",
+        "scientific": "Vanellus indicus"
+      },
+      {
+        "name": "Yellow-wattled Lapwing",
+        "scientific": "Vanellus malabaricus"
+      },
+      {
+        "name": "Indian Thick-knee",
+        "scientific": "Burhinus indicus"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "Black Kite",
+        "scientific": "Milvus migrans"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Paradise Flycatcher",
+        "scientific": "Terpsiphone paradisi",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas and northern India",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Garganey",
+        "scientific": "Spatula querquedula",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://www.tamilnadutourism.tn.gov.in/destinations/guindy-national-park",
+      "https://en.wikipedia.org/wiki/Guindy_National_Park"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure. The Children's Park shut twice in 2026 because of bird flu, in March and again from late November.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": "Tuesday",
+    "sources": [
+      "https://wlwchennai.tn.gov.in/guindy_children_park.html",
+      "https://www.dinakaran.com/news/guindy-childrens-park-open-to-the-public",
+      "https://www.etvbharat.com/ta/state/chennai-guindy-childrens-park-reopening-march-27th-tourists-tamil-nadu-news-tns26032606701",
+      "https://cza.nic.in/uploads/documents/zoos/information/hindi/243.pdf"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Guindy Children's Park, Sardar Patel Road",
+      "lat": 13.01,
+      "lng": 80.24,
+      "zones": [
+        "Children's Park",
+        "Nature Education Centre",
+        "Chennai Snake Park (separate gate and ticket)"
+      ],
+      "nearest_railway": {
+        "name": "Guindy",
+        "code": "GDY",
+        "distance_km": 2
+      },
+      "major_railway": {
+        "name": "Chennai Central",
+        "code": "MAS",
+        "distance_km": 10
+      },
+      "nearest_airport": {
+        "name": "Chennai International",
+        "iata": "MAA",
+        "distance_km": 8
+      },
+      "highway": "Sardar Patel Road",
+      "nearest_town": "Guindy, Chennai"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Children's Park and Nature Education Centre",
+        "time": "09:30–17:30",
+        "months": null,
+        "note": "Closed on Tuesdays. Go early, when it is cooler and quieter."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Children's Park, adult",
+        "indian_inr": 60,
+        "foreigner_inr": null,
+        "note": "No separate rate for foreign visitors is shown.",
+        "as_of": "Wildlife Division Chennai site, December 2026 (page undated)"
+      },
+      {
+        "item": "Children's Park, child aged 5 to 12",
+        "indian_inr": 10,
+        "foreigner_inr": null,
+        "note": "Children under 5 enter free.",
+        "as_of": "Wildlife Division Chennai site, December 2026 (page undated)"
+      },
+      {
+        "item": "Augmented reality show, adult",
+        "indian_inr": 50,
+        "foreigner_inr": null,
+        "note": "₹15 for children.",
+        "as_of": "Wildlife Division Chennai site, December 2026 (page undated)"
+      },
+      {
+        "item": "Video camera",
+        "indian_inr": 200,
+        "foreigner_inr": null,
+        "note": "Per camera.",
+        "as_of": "Wildlife Division Chennai site, December 2026 (page undated)"
+      }
+    ],
+    "extra_costs": "The Chennai Snake Park next door is run by a separate trust. It sells its own tickets and also shuts on Tuesdays.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://wlwchennai.tn.gov.in/guindy_children_park.html",
+      "authority": "Wildlife Warden, Chennai, Tamil Nadu Forest Department",
+      "note": "Buy Children's Park tickets at the gate. In January 2025 the Forest Department also began WhatsApp tickets: send \"Hi\" to 86676 09954. To enter the national park itself, ask the Wildlife Warden for permission first, on 044-22200335. School nature trails are arranged on request.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "first_step": "Phone the Forest Department on 044-29505150 or 044-22200335 to check that the Children's Park is open.",
+    "sources": [
+      "https://wlwchennai.tn.gov.in/guindy_children_park.html",
+      "https://wlwchennai.tn.gov.in/Guindy_National_Park.html",
+      "https://wlwchennai.tn.gov.in/contact-us.html",
+      "https://www.dtnext.in/amp/story/news/chennai/guindy-national-park-introduces-whatsapp-based-entry-tickets-818906",
+      "https://cza.nic.in/uploads/documents/zoos/information/hindi/243.pdf",
+      "https://cza.nic.in/uploads/documents/reports/hindi/AR_childrenparkguindy_1920.pdf",
+      "https://cza.nic.in/uploads/documents/reports/hindi/AR_chennaizoo_2425.pdf",
+      "https://citizenmatters.in/?p=20956",
+      "https://www.dinakaran.com/news/guindy-childrens-park-open-to-the-public",
+      "https://spiritofchennai.com/guindy-national-park-childrens-park-fees-timings/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "ITC Grand Chola",
+        "address": "63 Mount Road, Guindy, Chennai, Tamil Nadu 600032",
+        "phone": "044-22200000",
+        "website": null,
+        "note": "Large luxury hotel close to the park."
+      },
+      {
+        "name": "Hilton Chennai",
+        "address": "124/1 Jawaharlal Nehru Road, Guindy, Chennai, Tamil Nadu 600032",
+        "phone": "044-22255555",
+        "website": null,
+        "note": "Business hotel near Guindy metro."
+      },
+      {
+        "name": "Lemon Tree Hotel, Chennai",
+        "address": "72 Sardar Patel Road, Guindy, Chennai, Tamil Nadu 600032",
+        "phone": "044-44232323",
+        "website": null,
+        "note": "On the same road as the park."
+      }
+    ],
+    "budget": [
+      {
+        "name": "New Liberty Hotel",
+        "address": "64 Anna Salai, Guindy, Chennai, Tamil Nadu",
+        "phone": "044-22330719",
+        "website": null,
+        "note": "Simple hotel. Phone is from a city directory."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Chennai-India/Convention-Hotel/ITC-Grand-Chola-Luxury-Collection-Hotel-p51087264",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Chennai-India/Convention-Hotel/Hilton-Chennai-p2879234",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Chennai-India/Convention-Hotel/Lemon-Tree-Hotel-Chennai-p2542010",
+      "https://www.livechennai.com/guindy_hotels.asp"
+    ]
+  },
+  "rules": [
+    "Do not enter the forest without permission",
+    "Do not touch or pick up sick or dead birds",
+    "Do not feed deer or monkeys",
+    "No plastic inside",
+    "Keep children away from cage barriers"
+  ],
+  "confidence_notes": "Only one newspaper reported the Children's Park reopening on 31 December 2026, so phone first. Older guides show lower ticket prices. The park shares its name with the national park, but a Children's Park ticket does not let you into the forest. Animals in the Children's Park live in enclosures. Deer in the forest are hard to see from outside.",
+  "research_notes": "Reopening: Dinakaran, dated 31 December 2026, after a second round of samples was reported negative; Dinamalar (undated, probably earlier) says results were still awaited; spiritofchennai, written earlier in December, says closed. The park first shut about 27-28 November and flu was confirmed on 4 December. In March 2026 it shut on about 20 March and reopened 27 March. The need for permission for the national park rests on Wikipedia, Citizen Matters and a traveller post saying closed since Covid; the official park page was not seen to give entry rules. Phone 044-22351471 is from the CZA page; another is 044-22301328. CZA page gives 09:00-17:30 with older fees of Rs 20/10. Snake Park fees conflict (Rs 30/10 most often, Rs 15/5 in an undated CZA plan), so not priced; its lease was due to end in 2026. Established 1978 (1977 in one infobox). Bird totals range from 130 to over 185. Hilton also listed as 3085-5555. Mammal chances assume a Children's Park visit plus views from the edge; captive animals not counted. Coordinates of the gate, station codes, distances, IUCN categories and migrant months are general reference details, approximate. CHECKED 31 December 2026: Phone changed to the two numbers on the official contact page; 044-22351471 is only on an older zoo authority paper. The reopening rests on one newspaper (Dinakaran, 31 December 2026). Added that Children's Park animals are in enclosures. Fees, hours, Tuesday closure, centre, area and year agree with the official page and Wikipedia. The alert should be taken out once the reopening is confirmed."
+}

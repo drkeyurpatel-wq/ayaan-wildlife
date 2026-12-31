@@ -1,0 +1,453 @@
+{
+  "slug": "srivilliputhur-megamalai",
+  "name": "Srivilliputhur-Megamalai Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve (2021)"
+  ],
+  "state": "Tamil Nadu",
+  "districts": [
+    "Virudhunagar",
+    "Theni",
+    "Madurai"
+  ],
+  "center": {
+    "lat": 9.58,
+    "lng": 77.5
+  },
+  "area_sq_km": 1016.57,
+  "established": 2021,
+  "summary": "A long wall of Western Ghats forest along the Kerala border, best known for the shy grizzled giant squirrel. There is no jeep safari. Families can take a short guided walk at Shenbagathoppu near Srivilliputhur. On the Theni side you can drive up through tea estates to Megamalai or stop at Chinna Suruli falls.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen",
+    "moist_deciduous",
+    "dry_deciduous",
+    "thorn_scrub",
+    "shola_grassland"
+  ],
+  "forest_notes": "Dry scrub and deciduous forest at the foot of the hills, tall riverside trees along the streams, then wet evergreen forest and grassland on the tops. Tea estates sit inside the Megamalai hills.",
+  "flagship_species": [
+    "Grizzled Giant Squirrel",
+    "Bengal Tiger",
+    "Lion-tailed Macaque",
+    "Nilgiri Tahr"
+  ],
+  "mammals": [
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Grizzled Giant Squirrel",
+      "scientific": "Ratufa macroura",
+      "iucn": "NT",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgiri Langur",
+      "scientific": "Semnopithecus johnii",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Lion-tailed Macaque",
+      "scientific": "Macaca silenus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Nilgiri Tahr",
+      "scientific": "Nilgiritragus hylocrius",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Dhole",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "King Cobra",
+    "Indian Rock Python",
+    "Malabar Gliding Frog",
+    "Hutton's Pit Viper"
+  ],
+  "birds": {
+    "species_count": 275,
+    "resident": [
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Malabar Pied Hornbill",
+        "scientific": "Anthracoceros coronatus"
+      },
+      {
+        "name": "Sri Lanka Frogmouth",
+        "scientific": "Batrachostomus moniliger"
+      },
+      {
+        "name": "Nilgiri Wood Pigeon",
+        "scientific": "Columba elphinstonii"
+      },
+      {
+        "name": "Black-and-orange Flycatcher",
+        "scientific": "Ficedula nigrorufa"
+      },
+      {
+        "name": "Nilgiri Flycatcher",
+        "scientific": "Eumyias albicaudatus"
+      },
+      {
+        "name": "Black Eagle",
+        "scientific": "Ictinaetus malaiensis"
+      },
+      {
+        "name": "Rufous-bellied Eagle",
+        "scientific": "Lophotriorchis kienerii"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Pied Thrush",
+        "scientific": "Geokichla wardii",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas, on the way to and from Sri Lanka",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Eurasian Sparrowhawk",
+        "scientific": "Accipiter nisus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grizzled_Squirrel_Wildlife_Sanctuary",
+      "https://en.wikipedia.org/wiki/Meghamalai"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "The whole reserve has no published yearly closure. The Shenbagathoppu trail shuts for two months from 15 February because of fire risk. Bathing at the falls stops after heavy rain.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://www.tamilnadutourism.tn.gov.in/destinations/meghamalai",
+      "https://trektamilnadu.com/page/faq",
+      "https://www.livechennai.com/detailnews.asp?catid=3&newsid=85774"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Forest Range Office, Srivilliputhur (for Shenbagathoppu)",
+      "lat": 9.51,
+      "lng": 77.63,
+      "zones": [
+        "Shenbagathoppu trail"
+      ],
+      "nearest_railway": {
+        "name": "Srivilliputtur",
+        "code": "SVPR",
+        "distance_km": 5
+      },
+      "major_railway": {
+        "name": "Madurai Junction",
+        "code": "MDU",
+        "distance_km": 75
+      },
+      "nearest_airport": {
+        "name": "Madurai",
+        "iata": "IXM",
+        "distance_km": 80
+      },
+      "highway": "NH 744",
+      "nearest_town": "Srivilliputhur"
+    },
+    {
+      "name": "Megamalai (Highwavys)",
+      "lat": 9.69,
+      "lng": 77.4,
+      "zones": [
+        "Megamalai tea estates and viewpoints"
+      ],
+      "nearest_railway": {
+        "name": "Theni",
+        "code": "TENI",
+        "distance_km": 50
+      },
+      "major_railway": {
+        "name": "Madurai Junction",
+        "code": "MDU",
+        "distance_km": 125
+      },
+      "nearest_airport": {
+        "name": "Madurai",
+        "iata": "IXM",
+        "distance_km": 130
+      },
+      "highway": "Chinnamanur–Megamalai ghat road, off NH 183",
+      "nearest_town": "Chinnamanur"
+    },
+    {
+      "name": "Chinna Suruli (Megamalai) falls",
+      "lat": 9.72,
+      "lng": 77.48,
+      "zones": [
+        "Waterfall"
+      ],
+      "nearest_railway": {
+        "name": "Theni",
+        "code": "TENI",
+        "distance_km": 54
+      },
+      "major_railway": {
+        "name": "Madurai Junction",
+        "code": "MDU",
+        "distance_km": 110
+      },
+      "nearest_airport": {
+        "name": "Madurai",
+        "iata": "IXM",
+        "distance_km": 115
+      },
+      "highway": "Theni–Kombaithozhu road",
+      "nearest_town": "Kombaithozhu"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Shenbagathoppu easy trail",
+        "time": "About 2 hours",
+        "months": "Mid-Apr to mid-Feb",
+        "note": "About 5 km there and back, with a guide. The best choice with children."
+      },
+      {
+        "name": "Shenbagathoppu longer trail",
+        "time": "About 4 to 5 hours",
+        "months": "Mid-Apr to mid-Feb",
+        "note": "Moderate. About 9 to 10 km, with a guide."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Shenbagathoppu easy trail, per person",
+        "indian_inr": 549,
+        "foreigner_inr": null,
+        "note": "Plus 5% GST. Reduced from ₹1,699. Guide and insurance included.",
+        "as_of": "Trek Tamil Nadu site, December 2026 (page undated)"
+      },
+      {
+        "item": "Shenbagathoppu longer trail, per person",
+        "indian_inr": 999,
+        "foreigner_inr": null,
+        "note": "Plus 5% GST. Reduced from ₹1,699. Guide and insurance included.",
+        "as_of": "Trek Tamil Nadu site, December 2026 (page undated)"
+      }
+    ],
+    "extra_costs": "No official ticket price is published for the falls or the Megamalai road. Carry some cash for small forest or parking charges.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://trektamilnadu.com/",
+      "authority": "Tamil Nadu Forest Department",
+      "note": "This site books the Shenbagathoppu guided walks only. Meet at the Forest Range Office in Srivilliputhur. Phone 74189 94333 for questions. For anything else, phone the reserve's Field Director in Madurai on 0452-2535043.",
+      "confirmed_official": true,
+      "online": true
+    },
+    "first_step": "Book the Shenbagathoppu guided walk, or plan a drive to Megamalai.",
+    "sources": [
+      "https://www.forests.tn.gov.in/pages/view/online-services",
+      "https://www.trektamilnadu.com/trail/shenbagathoppu-wpudhupatti-1",
+      "https://trektamilnadu.com/trail/shenbagathoppu-wpudhupatti",
+      "https://trektamilnadu.com/pdf/trail_jul_2026.pdf",
+      "https://ntca.gov.in/tiger-reserves/",
+      "https://ntca.gov.in/contact-us/",
+      "https://theni.nic.in/tourist-place/megamalichinnasuruli/",
+      "https://theni.nic.in/tourist-place/megamali/",
+      "https://www.livechennai.com/detailnews.asp?catid=3&newsid=85774",
+      "https://trektamilnadu.com/page/faq",
+      "https://trektamilnadu.com/page/cancellation-policy",
+      "https://www.livelaw.in/supreme-court/supreme-court-directs-removal-of-encroachments-stopping-of-illegal-resorts-in-srivilliputhur-megamalai-tiger-reserve-536313",
+      "https://www.etvbharat.com/en/state/supreme-court-order-puts-meghamalai-residents-on-edge-as-encroachment-drive-intensifies-enn26082106047"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Cloud Mountain Bungalow",
+        "address": "W-8-265 Manalar Division, Highwavys, Theni, Tamil Nadu 625519",
+        "phone": "+91 94422 02001",
+        "website": "https://www.teabungalows.com/",
+        "note": "Tea-estate bungalow in the Megamalai hills. Phone first to check it is open, because some lodges here were shut in 2026."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Theni International",
+        "address": "Near the Old Bus Stand, Madurai Road, Theni, Tamil Nadu 625531",
+        "phone": "04546-250656",
+        "website": null,
+        "note": "Town hotel. Phone is from an older town directory."
+      },
+      {
+        "name": "Hotel Western Gatz",
+        "address": "7/8-A NRT Main Road, Theni, Tamil Nadu 625531",
+        "phone": "04546-251475",
+        "website": null,
+        "note": "Town hotel. Phone is from an older town directory."
+      },
+      {
+        "name": "Hotel Amil",
+        "address": "885 Tenkasi Road, Rajapalayam, Tamil Nadu 626117",
+        "phone": "04563-233600",
+        "website": null,
+        "note": "Town hotel south of Srivilliputhur, for the Shenbagathoppu side."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Panchayat Guest House, Megamalai",
+        "address": "Highwavys, Theni, Tamil Nadu 625519",
+        "phone": "04554-232225",
+        "website": null,
+        "note": "Simple local-government rooms. Phone well ahead to check it is open."
+      }
+    ],
+    "sources": [
+      "https://www.tickettogetlost.com/2025/04/25/megamalai-resorts-homestays-and-cottages-your-guide",
+      "https://www.tnurbantree.tn.gov.in/theni/hotels/",
+      "https://www.trip.com/hotels/rajapalayam-hotel-detail-10942688/hotel-amil/",
+      "https://traveltriangle.com/blog/hotels-in-rajapalayam/"
+    ]
+  },
+  "rules": [
+    "Walk only with a forest guide",
+    "No plastic, alcohol or loud music",
+    "Obey bathing bans at the falls because water can rise fast",
+    "Stay in your vehicle if elephants or gaur are on the road",
+    "Do not feed monkeys"
+  ],
+  "confidence_notes": "In May 2026 the Supreme Court ordered illegal resorts in Megamalai to close, and some lodges were sealed. Phone your stay before you pay or drive up. Bathing at Chinna Suruli falls reopened on 20 December 2026 but can stop after rain. The Megamalai check post was reported open from 07:00 to 17:00, so come down before dark. Ask the forest office before walking the Sathuragiri temple path. Trek prices may be old.",
+  "research_notes": "No safari of any kind was found. NTCA lists the reserve website as coming soon. Field Director phone 0452-2535043 is from NTCA; an RTI list gives 0452-2537476. Core 641.86 plus buffer 374.70 sq km; notified February 2021 (NTCA notification). The edge toward Tenkasi/Tirunelveli was not listed as a district. The Megamalai road may have night limits; trawell gives 6:00-18:00 and free entry (unofficial). Falls entry fee conflicts. LiveChennai reported bathing reopened on 20 December 2026. Sathuragiri from Thaniparai: a 2015 court-filed rule says 06:00-16:00 on new moon, full moon and pradosham days only, Wikipedia says daily with entry 06:00-10:00; not listed as a visit. A 2026 guide gives Rs 15 / Rs 150 entry at Shenbagathoppu; unreliable, left out. The moderate trail is 9 km one way on one page and 9-10 km total on another. Species count 275 is for the Srivilliputhur part; 254 is reported for Megamalai. Coordinates, highway numbers, distances to Madurai, IUCN categories, sighting chances and migrant months are general reference details, approximate. TENI code from RailYatri, SVPR from Wikipedia. CHECKED 31 December 2026: Added the Supreme Court order of 29 May 2026 on illegal resorts; ETV Bharat says some lodges were sealed and the High Court gave interim relief to certain bungalows. Which stays are affected is not known, so the Megamalai stays here need a phone check. Red-faced Malkoha removed: Wikipedia lists it, but bird bodies treat south India records as doubtful. Asian Elephant lowered from medium to low for a short walk or road visitor. Check-post hours of 07:00-17:00 come from a 2023 Onmanorama article. booking.online set to true for the guided walks. Easy-trail price was not seen again."
+}

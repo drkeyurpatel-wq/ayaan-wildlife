@@ -1,0 +1,434 @@
+{
+  "slug": "singalila",
+  "name": "Singalila National Park",
+  "type": "national_park",
+  "designations": [
+    "National Park (1992)",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "West Bengal",
+  "districts": [
+    "Darjeeling"
+  ],
+  "center": {
+    "lat": 27.12,
+    "lng": 88.07
+  },
+  "area_sq_km": 78.6,
+  "established": 1992,
+  "summary": "A high ridge on the Nepal border with red pandas, rhododendrons and views of Kangchenjunga and Everest. Visitors walk the Sandakphu and Phalut trail over several days, or ride up in a hired Land Rover or Bolero from Manebhanjan. Sandakphu, at 3,636 m, is the highest point in West Bengal. There is no short jeep safari of the usual kind.",
+  "forest_types": [
+    "montane_temperate",
+    "alpine"
+  ],
+  "forest_notes": "Oak, magnolia, bamboo and rhododendron forest, with silver fir and open meadows near the top.",
+  "flagship_species": [
+    "Red Panda",
+    "Asiatic Black Bear"
+  ],
+  "mammals": [
+    {
+      "name": "Red Panda",
+      "scientific": "Ailurus fulgens",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Yellow-throated Marten",
+      "scientific": "Martes flavigula",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Himalayan Serow",
+      "scientific": "Capricornis sumatraensis thar",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Leopard Cat",
+      "scientific": "Prionailurus bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Clouded Leopard",
+      "scientific": "Neofelis nebulosa",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Himalayan Salamander (Himalayan Newt), near ponds outside the park"
+  ],
+  "birds": {
+    "species_count": 350,
+    "resident": [
+      {
+        "name": "Satyr Tragopan",
+        "scientific": "Tragopan satyra"
+      },
+      {
+        "name": "Blood Pheasant",
+        "scientific": "Ithaginis cruentus"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Himalayan Griffon",
+        "scientific": "Gyps himalayensis"
+      },
+      {
+        "name": "Fire-tailed Myzornis",
+        "scientific": "Myzornis pyrrhoura"
+      },
+      {
+        "name": "Golden-breasted Fulvetta",
+        "scientific": "Lioparus chrysotis"
+      },
+      {
+        "name": "Brown Parrotbill",
+        "scientific": "Cholornis unicolor"
+      },
+      {
+        "name": "Fulvous Parrotbill",
+        "scientific": "Suthora fulvifrons"
+      },
+      {
+        "name": "Rufous-vented Tit",
+        "scientific": "Periparus rubidiventris"
+      },
+      {
+        "name": "Black-faced Laughingthrush",
+        "scientific": "Trochalopteron affine"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Large Hawk-Cuckoo",
+        "scientific": "Hierococcyx sparverioides",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Winters in southern India and South-east Asia",
+        "flyway": null
+      },
+      {
+        "name": "Fire-tailed Sunbird",
+        "scientific": "Aethopyga ignicauda",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in lower forests of the eastern Himalaya",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Rosy Pipit",
+        "scientific": "Anthus roseatus",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in the foothills and plains",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Maroon-backed Accentor",
+        "scientific": "Prunella immaculata",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Higher Himalayan forests",
+        "flyway": "Himalayan altitudinal"
+      }
+    ],
+    "best_birding_months": [
+      3,
+      4,
+      5,
+      10,
+      11
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Singalila_National_Park",
+      "https://roundglasssustain.com/photo-stories/birds-singalila-national-park",
+      "https://datazone.birdlife.org/site/factsheet/singhalila-national-park-iba-india/text"
+    ]
+  },
+  "season": {
+    "open_months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "16 June – 15 September every year (monsoon)",
+    "best_months": [
+      3,
+      4,
+      5,
+      10,
+      11
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Singalila_National_Park",
+      "https://sikkimexpress.com/news-details/bengal-reintroduces-entry-fees-at-protected-areas-tourists-to-pay-rs-200-for-sandakphu",
+      "https://offbeatpeak.com/destination/sandakphu-phalut-trek-guide/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Manebhanjan (permits, guides and vehicles)",
+      "lat": 26.98,
+      "lng": 88.11,
+      "zones": [
+        "Tonglu and Tumling",
+        "Sandakphu",
+        "Phalut"
+      ],
+      "nearest_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": 86
+      },
+      "major_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": 86
+      },
+      "nearest_airport": {
+        "name": "Bagdogra (Siliguri)",
+        "iata": "IXB",
+        "distance_km": 82
+      },
+      "highway": "Hill road through Ghum and Sukhiapokhri, off NH 110",
+      "nearest_town": "Darjeeling (28 km)"
+    },
+    {
+      "name": "Park gate near Tumling",
+      "lat": 27.02,
+      "lng": 88.06,
+      "zones": [
+        "Gairibas",
+        "Kalipokhri",
+        "Sandakphu"
+      ],
+      "nearest_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bagdogra (Siliguri)",
+        "iata": "IXB",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Manebhanjan (about 13 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking",
+      "jeep"
+    ],
+    "slots": [
+      {
+        "name": "Vehicles going up from Manebhanjan",
+        "time": "07:00–14:00",
+        "months": "16 Sep – 15 Jun",
+        "note": "From a travel guide, so check at Manebhanjan. Start early, as snow can slow the road."
+      },
+      {
+        "name": "Permit desk at Manebhanjan",
+        "time": "06:00–18:00",
+        "months": "16 Sep – 15 Jun",
+        "note": "From a 2026 travel guide."
+      },
+      {
+        "name": "Sandakphu and Phalut trek",
+        "time": null,
+        "months": "16 Sep – 15 Jun",
+        "note": "A walk of several days with nights in lodges on the way."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry fee for Sandakphu and Phalut, per person",
+        "indian_inr": 200,
+        "foreigner_inr": 500,
+        "note": "Charged again since September 2026. The state called the rate temporary, so it may change.",
+        "as_of": "September 2026"
+      },
+      {
+        "item": "Entry fee for Tumling and Tonglu only, per person",
+        "indian_inr": 20,
+        "foreigner_inr": null,
+        "note": "For visitors who stay on the lower part of the route.",
+        "as_of": "September 2026"
+      },
+      {
+        "item": "Vehicle fee, per vehicle per day",
+        "indian_inr": 480,
+        "foreigner_inr": 480,
+        "note": "Paid on top of the vehicle hire.",
+        "as_of": "September 2026"
+      },
+      {
+        "item": "Bolero from Manebhanjan, round trip",
+        "indian_inr": 4800,
+        "foreigner_inr": 4800,
+        "note": "Add about ₹1,000 for each night the vehicle waits. Agree the price before you start.",
+        "as_of": "2026 travel guide"
+      },
+      {
+        "item": "Registered guide, per day",
+        "indian_inr": 1000,
+        "foreigner_inr": 1000,
+        "note": "For a group of up to seven. A trek operator quotes ₹1,500–2,500.",
+        "as_of": "2026 travel guide"
+      }
+    ],
+    "extra_costs": "Porters about ₹800 a day. Camera fees of ₹100 for photos and ₹400 for video appear in travel guides.",
+    "advance_booking_window": null,
+    "first_step": "Read the health advice for Sandakphu, then book your lodge beds. Get the permit, guide and vehicle at Manebhanjan.",
+    "booking": {
+      "official_url": null,
+      "authority": "West Bengal Forest Department, forest office at Manebhanjan",
+      "note": "There is no official online booking. Permits are given at Manebhanjan, at the Dhotrey check post and at the park gate past Tumling. A registered guide is needed beyond Tumling. Private cars and motorbikes are not allowed on the park road, so use a local association vehicle. Bring original photo ID.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://sikkimexpress.com/news-details/bengal-reintroduces-entry-fees-at-protected-areas-tourists-to-pay-rs-200-for-sandakphu",
+      "https://offbeatpeak.com/destination/sandakphu-phalut-trek-guide/",
+      "https://discoverwithdheeraj.com/sandakphu-travel-guide/",
+      "https://explore-natural-beauty-of-india.blogspot.com/2026/02/sandakphu-phalut-trekking-entry-fees-and-other-expenses.html",
+      "https://www.darjeeling-tourism.com/darj_000079.htm",
+      "https://uttarbangasambad.com/sandakphu-sandakphu-tourist-deaths-strict-health-guidelines/",
+      "https://uttarbangasambad.com/sandakphu-trek-mandatory-health-check-sandakphu-trek/",
+      "https://darjeelingpolice.wb.gov.in/tenancy/assets/uploads/2024112998.pdf",
+      "https://sikkimexpress.com/news-details/medical-fitness-certificate-mandatory-for-tourists-visiting-sandakhpu-starting-jan-1"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Siddhartha Lodge",
+        "address": "Tumling, on the Sandakphu route",
+        "phone": null,
+        "website": null,
+        "note": "Simple lodge run by a local family."
+      },
+      {
+        "name": "Shikhar Lodge",
+        "address": "Tumling, on the Sandakphu route",
+        "phone": null,
+        "website": null,
+        "note": "Simple lodge near the park gate. Older phone numbers may not work, so ask your guide to book."
+      },
+      {
+        "name": "Sherpa Chalet",
+        "address": "Sandakphu, Mabu-8, Ilam, Nepal",
+        "phone": null,
+        "website": null,
+        "note": "At the summit, just on the Nepal side of the border."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "GTA Trekkers' Hut, Tumling",
+        "address": "Tumling, on the Sandakphu route",
+        "phone": null,
+        "website": null,
+        "note": "Basic government hut. Book at a GTA tourism office in person."
+      },
+      {
+        "name": "GTA Trekkers' Hut, Phalut",
+        "address": "Phalut, at the north end of the ridge",
+        "phone": null,
+        "website": null,
+        "note": "Basic government hut. GTA tourism offices do not take bookings by phone or email."
+      }
+    ],
+    "sources": [
+      "https://darjeeling-tourism.com/darj_0000f4.htm",
+      "https://darjeeling-tourism.com/darj_0000b1.htm",
+      "https://darjeeling-tourism.com/darj_0000f9.htm",
+      "https://darjeeling-tourism.com/darj_0000b2.htm",
+      "https://sites.google.com/view/sandakphuhomestay/home"
+    ]
+  },
+  "rules": [
+    "Get a permit before you enter the park",
+    "Carry a recent doctor's fitness certificate",
+    "Take a registered guide beyond Tumling",
+    "No private cars or motorbikes on the park road",
+    "No plastic",
+    "Climb slowly and go down at once if anyone feels ill from the height"
+  ],
+  "alert": "Carry a recent doctor's fitness certificate, even if you go up by vehicle. Health checks are done on the way, and people have died on this route. Darjeeling district's 2024 advice says children under 13 and adults over 70 may not trek to Sandakphu. Ask at Manebhanjan before planning this trip with children or grandparents.",
+  "confidence_notes": "The health rules have been announced more than once and may not be applied the same way every day, so ask the forest office at Manebhanjan first. Tumling is lower than Sandakphu, but it is still high and cold, so take it slowly. Older guides still show ₹120 entry, but ₹200 is the 2026 rate. Snow can block the road in winter, and lodges fill up in holiday weeks, so book beds early. Red pandas are very hard to spot.",
+  "research_notes": "FEES: Sikkim Express (Sept 2026) quotes a Directorate of Forests order: ₹200 Indian, ₹500 foreign, ₹480 vehicle/day, ₹20 for Tumling/Tonglu; fees described as interim, a committee will set new SOP. The page text was seen only in part. FOREIGN RATE for vehicle, guide and hire is assumed the same because no separate one was given. HEALTH: under-13, over-70 and over-six-weeks-pregnant limits come from offbeatpeak citing the 2024 district advisory; Uttarbanga Sambad (late Oct 2026) reports checks at Manebhanjan and Meghma and a planned compulsory fitness certificate; Millennium Post in 2025 said nobody was checking. GUIDE: car visitors are said not to need a guide (darjeeling-tourism, 2022). BIRDS: counts vary: 120 (Wikipedia), 160, 272 (2021 study), over 350 (Roundglass). Migrant months are regional knowledge. MAMMALS: Wikipedia lists takin, pangolin and wandering tigers; left out as weak. A 2026 operator says about one group in twenty sees a red panda. Red panda numbers: 31 to 42 in 2019, 2025 census result not found. The 07:00 to 14:00 vehicle window comes from one blog and a wider check did not confirm it. CLOSURE: sources say 15 or 16 June to 15 September. The Statesman (16 Dec 2026) reports snow at Sandakphu and full bookings. Tumling gate coordinates approximate. LODGES: phones online are old mobiles, one reported switched off, so left null. NH 110 is from general knowledge. CHECK 31 Dec 2026: HEALTH: district PDF confirms under-13 and over-70 rule for trekking; Sikkim Express says a fitness certificate is compulsory from 1 January 2025, also for Land Rover visitors; enforcement was delayed and announced again in October 2026. Alert, rule and notes strengthened. A 40-year-old tourist died near Tumling in March 2026, so \"easier for families\" was removed. Fees ₹200, ₹500, ₹480 and ₹20 confirmed by Sikkim Express, September 2026."
+}

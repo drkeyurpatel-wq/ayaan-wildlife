@@ -1,0 +1,386 @@
+{
+  "slug": "nokrek",
+  "name": "Nokrek National Park",
+  "type": "national_park",
+  "designations": [
+    "Core of the UNESCO Nokrek Biosphere Reserve",
+    "National Citrus Gene Sanctuary",
+    "Important Bird Area"
+  ],
+  "state": "Meghalaya",
+  "districts": [
+    "West Garo Hills",
+    "East Garo Hills",
+    "South Garo Hills"
+  ],
+  "center": {
+    "lat": 25.46,
+    "lng": 90.33
+  },
+  "area_sq_km": 47.48,
+  "established": 1986,
+  "summary": "A small hill forest around Nokrek Peak, the highest point of the Garo Hills at 1,412 m. It protects the wild orange, an ancestor of the citrus fruit we eat, and it is a good place to hear hoolock gibbons sing. There is no jeep safari. Families stay in a village such as Daribokgre or Chandigre and walk with a local guide, with a trek of about 3.5 km to the peak.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen",
+    "moist_deciduous"
+  ],
+  "forest_notes": "Tall evergreen and semi-evergreen hill forest with streams, waterfalls and wild citrus trees.",
+  "flagship_species": [
+    "Western Hoolock Gibbon",
+    "Stump-tailed Macaque"
+  ],
+  "mammals": [
+    {
+      "name": "Western Hoolock Gibbon",
+      "scientific": "Hoolock hoolock",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Stump-tailed Macaque",
+      "scientific": "Macaca arctoides",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Pig-tailed Macaque",
+      "scientific": "Macaca leonina",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Capped Langur",
+      "scientific": "Trachypithecus pileatus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Bengal Slow Loris",
+      "scientific": "Nycticebus bengalensis",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Malayan Giant Squirrel",
+      "scientific": "Ratufa bicolor",
+      "iucn": "NT",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Chinese Pangolin",
+      "scientific": "Manis pentadactyla",
+      "iucn": "CR",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "King Cobra",
+    "Burmese Python",
+    "Ornate Flying Snake",
+    "Banded Krait"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "White-cheeked Partridge",
+        "scientific": "Arborophila atrogularis"
+      },
+      {
+        "name": "Grey Peacock-Pheasant",
+        "scientific": "Polyplectron bicalcaratum"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Flavescent Bulbul",
+        "scientific": "Pycnonotus flavescens"
+      },
+      {
+        "name": "Black Bulbul",
+        "scientific": "Hypsipetes leucocephalus"
+      },
+      {
+        "name": "Scarlet Minivet",
+        "scientific": "Pericrocotus speciosus"
+      },
+      {
+        "name": "Great Barbet",
+        "scientific": "Psilopogon virens"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Amur Falcon",
+        "scientific": "Falco amurensis",
+        "kind": "passage_migrant",
+        "months_present": [
+          10,
+          11
+        ],
+        "comes_from": "Eastern Siberia and northern China, on the way to southern Africa",
+        "flyway": "Asian–East African Flyway"
+      },
+      {
+        "name": "Black Stork",
+        "scientific": "Ciconia nigra",
+        "kind": "passage_migrant",
+        "months_present": [
+          10,
+          11,
+          3
+        ],
+        "comes_from": "Northern and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Taiga Flycatcher",
+        "scientific": "Ficedula albicilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and north-east Asia",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nokrek_National_Park",
+      "https://www.keybiodiversityareas.org/en/site/factsheet/18285"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "No official closing dates are confirmed. June to September brings very heavy rain, slippery trails and leeches.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://www.meghalayatourism.in/explore/destinations/by-interest/sacred-groves-&-forest-sanctuaries/nokrek-national-park/",
+      "https://rc-www.meghalayatourism.in/destinations/daribokgre/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Daribokgre entrance (north side)",
+      "lat": 25.49,
+      "lng": 90.32,
+      "zones": [
+        "Nokrek Peak trail"
+      ],
+      "nearest_railway": {
+        "name": "Mendipathar",
+        "code": "MNDP",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Guwahati",
+        "code": "GHY",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Guwahati (Lokpriya Gopinath Bordoloi International)",
+        "iata": "GAU",
+        "distance_km": 262
+      },
+      "highway": "NH 217 to Asanang near Tura, or NH 127B from Williamnagar, then the Daribokgre road",
+      "nearest_town": "Williamnagar (about 15 km), Tura"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Daylight visits",
+        "time": null,
+        "months": "Oct–May",
+        "note": "No official hours are confirmed. Start early with your guide, because gibbons call mostly in the morning."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry at Daribokgre, per person",
+        "indian_inr": 100,
+        "foreigner_inr": null,
+        "note": "From a Meghalaya Tourism page about Daribokgre, the village at the start of the trail. Older travel guides say ₹40. The park permit may be separate, so ask your host.",
+        "as_of": "Undated state tourism page"
+      }
+    ],
+    "extra_costs": "Meghalaya Tourism lists a guided trek at ₹300 and village stays at ₹300 to ₹1,200 a night. The page has no date, so check the rates. Meals are extra.",
+    "advance_booking_window": null,
+    "first_step": "Arrange a village stay and a local guide in Daribokgre or Chandigre, and ask the wildlife office in Tura about the park permit.",
+    "booking": {
+      "official_url": null,
+      "authority": "Divisional Forest Officer, East and West Garo Hills Wildlife Division, Tura",
+      "note": "There is no online booking. The Forest Department gives a paid entry permit for the park, and the Daribokgre community manages entry to its village. Meghalaya does not ask for an Inner Line Permit. For help, Meghalaya Tourism is on +91 76400 03050.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nokrek_National_Park",
+      "http://www.eastgarohills.gov.in/Tourism/daribokgre.html",
+      "https://www.viacation.com/attractions/nokrek-national-park-in-meghalaya",
+      "https://pickyourtrail.com/blog/nokrek-national-park",
+      "https://tripxl.com/blog/?p=29797",
+      "https://www.meghalayatourism.in/destinations/balphakram/",
+      "https://en.wikipedia.org/wiki/Inner_Line_Permit",
+      "https://theprint.in/india/night-curfew-lifted-in-meghalayas-west-garo-hills-as-normalcy-returns/2894984",
+      "https://theprint.in/india/garo-tribal-council-polls-delayed-further-as-meghalaya-cabinet-extends-term/3064655/",
+      "https://rc-www.meghalayatourism.in/?p=3055",
+      "https://www.sentinelassam.com/north-east-india-news/meghalaya-news/meghalaya-ghadc-elections-scheduled-for-january-29-counting-on-february-1"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Hotel Polo Orchid",
+        "address": "Tourism Complex, Tura, West Garo Hills 794101",
+        "phone": "+91 3651 232082",
+        "website": null,
+        "note": "Tura's best-known hotel. The state plans to redevelop it, so check it is open before you book."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Rikman Continental",
+        "address": "Tura Bazar, Tura",
+        "phone": "+91 82750 27095",
+        "website": null,
+        "note": "In the town centre. Good for shops and food before the drive to the park."
+      },
+      {
+        "name": "Hotel Sundare",
+        "address": "Tura Bazar, Tura",
+        "phone": "+91 74219 83200",
+        "website": null,
+        "note": "In the town centre."
+      },
+      {
+        "name": "Hotel C and C",
+        "address": "Burny Hills, Tura",
+        "phone": "+91 70054 08239",
+        "website": null,
+        "note": "On the hill side of town."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Chandigre Rural Tourist Resort",
+        "address": "Chandigre village, West Garo Hills",
+        "phone": null,
+        "website": null,
+        "note": "Run by the village, with tea and coffee gardens around it. It is 9 to 12 km from the Daribokgre entrance."
+      },
+      {
+        "name": "Village stays, Daribokgre",
+        "address": "Daribokgre village, East Garo Hills",
+        "phone": null,
+        "website": null,
+        "note": "Simple Garo homes, a village guest house and a campsite at the start of the peak trail."
+      },
+      {
+        "name": "Wildlife Inspection Bungalow",
+        "address": "Near the northern entrance, Daribokgre side",
+        "phone": null,
+        "website": null,
+        "note": "Forest Department bungalow. Ask the wildlife office in Tura about a room."
+      }
+    ],
+    "sources": [
+      "https://westgarohills.gov.in/where-to-stay/",
+      "https://westgarohills.gov.in/accommodation/hotel-polo-orchid-tura/",
+      "https://westgarohills.gov.in/tourist-place/chandigre-resort/",
+      "https://rc-www.meghalayatourism.in/re-development-operation-and-maintenance-of-polo-orchid-hotel-located-at-tura-west-garo-hills-district-meghalaya-to-a-5-star-upscale-hotel-under-design-build-finance-operate-and-transfer-dbfot/",
+      "https://en.wikipedia.org/wiki/Nokrek_National_Park"
+    ]
+  },
+  "rules": [
+    "No single-use plastic, including water bottles",
+    "Walk with a local guide",
+    "Do not pick wild oranges, orchids or any plant",
+    "Never play calls to gibbons",
+    "Ask before taking photos of people and homes",
+    "Carry leech protection and rain cover"
+  ],
+  "confidence_notes": "Violence in the Garo Hills in March 2026 led to two deaths, a curfew and an internet cut. The curfew ended by early April. The delayed council election is now set for 29 January 2027, with counting on 1 February, so avoid those weeks or check local news first. Fees and hours are not firmly published, so carry cash and ask your host. The hotel numbers are from an older government list, so call ahead.",
+  "research_notes": "No finished Meghalaya record existed to reuse. Coordinates: Wikipedia's infobox point (25°32'N 90°7'E) is west of Tura and wrong, so the KBA centre (25.4583, 90.3333) was used. Daribokgre point from Wikipedia. Fee: Rs 40 on Viacation and Pickyourtrail, free on TripXL. A 2024 forest circular (FOR 22 2024 4) appears on meghalaya.gov.in but its content could not be seen and may hold revised rates. Peak trail: 3.5 km on the East Garo Hills site, 16 km on a Meghalaya Tourism blog. The peak's height of 1,412 m is the common figure. Airport distance 262 km from Guwahati and 367 km from Shillong per Meghalaya Tourism. Station distance not found. Red panda: one animal shot in the 1960s, thought to be an escape, so left out. Security: ThePrint on 2 April 2026 (night curfew lifted), cabinet extended the council term on 7 October 2026 and said polls would be early 2027 at the earliest. One undated UNI page seems to give 29 January 2027 for the poll but could be an old article, so not used. Hotel numbers are from the West Garo Hills district site, whose page is about four years old. Polo Orchid is under a state redevelopment tender. The wildlife division name is from the park's management plan cited on Wikipedia. Great Barbet, Black Bulbul, Scarlet Minivet, capped langur, slow loris and giant squirrel are from general knowledge. Scientific names, IUCN statuses, some common birds, migrant months and origins, station and airport codes and highway numbers come from general reference knowledge unless a source is named here. Checked 31 December 2026: Price changed from Rs 40 (travel guides) to Rs 100 (Meghalaya Tourism page on Daribokgre). It is not clear if this is village or park entry, and the note says so. Guide and village stay rates added from the same page. Council election date of 29 January 2027, counting 1 February, now confirmed by Sentinel Assam reports; this replaces the older doubt here."
+}

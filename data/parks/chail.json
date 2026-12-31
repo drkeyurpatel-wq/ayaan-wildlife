@@ -1,0 +1,360 @@
+{
+  "slug": "chail",
+  "name": "Chail Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Himachal Pradesh",
+  "districts": [
+    "Solan",
+    "Shimla"
+  ],
+  "center": {
+    "lat": 31.0,
+    "lng": 77.2
+  },
+  "area_sq_km": 16,
+  "established": 1976,
+  "summary": "Oak, pine and deodar hills around the small town of Chail, once the hunting reserve of the Maharaja of Patiala. There is no jeep safari and no main gate. You walk quiet forest roads and trails at dawn or dusk, looking for barking deer, kalij pheasants and other hill birds. It is an easy weekend from Shimla or Chandigarh.",
+  "forest_types": [
+    "montane_temperate",
+    "subtropical_pine",
+    "grassland"
+  ],
+  "forest_notes": "Thick oak forest with deodar and pine, and steep grassy slopes.",
+  "flagship_species": [
+    "Cheer Pheasant",
+    "Sambar",
+    "Himalayan Goral",
+    "Kalij Pheasant"
+  ],
+  "mammals": [
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Central Himalayan Langur",
+      "scientific": "Semnopithecus schistaceus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Yellow-throated Marten",
+      "scientific": "Martes flavigula",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Red Fox",
+      "scientific": "Vulpes vulpes",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Red Giant Flying Squirrel",
+      "scientific": "Petaurista petaurista",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 139,
+    "resident": [
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Koklass Pheasant",
+        "scientific": "Pucrasia macrolopha"
+      },
+      {
+        "name": "Cheer Pheasant",
+        "scientific": "Catreus wallichii"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Himalayan Bulbul",
+        "scientific": "Pycnonotus leucogenys"
+      },
+      {
+        "name": "Blue Whistling Thrush",
+        "scientific": "Myophonus caeruleus"
+      },
+      {
+        "name": "Himalayan Griffon",
+        "scientific": "Gyps himalayensis"
+      },
+      {
+        "name": "Bar-tailed Treecreeper",
+        "scientific": "Certhia himalayana"
+      },
+      {
+        "name": "Rufous Sibia",
+        "scientific": "Heterophasia capistrata"
+      },
+      {
+        "name": "Grey-winged Blackbird",
+        "scientific": "Turdus boulboul"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Blue-capped Redstart",
+        "scientific": "Phoenicurus coeruleocephala",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": null,
+        "flyway": "Himalayan altitudinal"
+      }
+    ],
+    "best_birding_months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "sources": [
+      "https://www.keybiodiversityareas.org/en/site/factsheet/18146",
+      "https://hpforest.gov.in/storage/files/1/pdf/Management%20Plan/Complete%20Book%20Chail%20Management%20Plan_.pdf",
+      "https://en.wikipedia.org/wiki/Chail_Sanctuary",
+      "https://blog.summitersadventures.com/birding-tour-in-chail"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No official closing dates. Winter snow can make the hill roads slippery for a few days at a time.",
+    "best_months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chail_Sanctuary",
+      "https://www.india-guide.in/destinations/chail/timings"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Chail town (no main gate)",
+      "lat": 30.97,
+      "lng": 77.2,
+      "zones": [
+        "Forest roads and trails around Chail"
+      ],
+      "nearest_railway": {
+        "name": "Kandaghat (narrow gauge, Kalka–Shimla line)",
+        "code": "KDZ",
+        "distance_km": 25
+      },
+      "major_railway": {
+        "name": "Kalka",
+        "code": "KLK",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Chandigarh",
+        "iata": "IXC",
+        "distance_km": null
+      },
+      "highway": "NH 5 to Kandaghat, then the Kandaghat to Chail and Kufri road",
+      "nearest_town": "Chail"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "No booking is needed for the forest roads. Ask your hotel for a local guide and start at dawn.",
+    "slots": [
+      {
+        "name": "Forest and bird walks",
+        "time": null,
+        "months": "March to June and September to November",
+        "note": "No fixed slots. Dawn and dusk are best for pheasants and barking deer. Be back before dark."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person per day (first 3 days)",
+        "indian_inr": 300,
+        "foreigner_inr": 600,
+        "note": "Statewide rate for Himachal's parks and sanctuaries. School students pay half and under-fives go free. Phone photos are included. Reported for Chail by a travel guide. Older guides say free, or ₹50.",
+        "as_of": "June 2026"
+      },
+      {
+        "item": "Entry, per person per day (after 3 days)",
+        "indian_inr": 500,
+        "foreigner_inr": 1000,
+        "note": "Same statewide rates.",
+        "as_of": "June 2026"
+      }
+    ],
+    "extra_costs": "The 2026 state rates also list ₹1,000 a day for a light vehicle and ₹2,000 for a heavy one. Cameras other than phones cost extra. A local bird guide is separate. The Chail Palace hotel charges day visitors its own entry fee.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Himachal Pradesh Forest Department, Wildlife Wing",
+      "note": "There is no online booking for visits. Ask your hotel or the forest staff in Chail where the entry fee is paid and which trails are open. Cheer pheasants at the state's breeding centre are captive birds, and it may not take visitors. Camping needs the forest department's permission.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.etvbharat.com/en/state/visiting-himachals-wildlife-sanctuaries-and-national-parks-gets-costlier-under-new-rules-enn26061103669",
+      "https://www.southasiatraveljournal.com/himachal-pradesh-doubles-entry-fees-for-wildlife-sanctuaries/",
+      "https://ianslive.in/himachal-congress-govts-decision-to-double-wildlife-parks-fee-sparks-political-storm--20260614160004",
+      "https://refuje.com/blog/himachal-pradesh-permits-2026-guide",
+      "https://traveltriangle.com/blog/places-to-visit-in-chail/",
+      "https://himachaltourism.gov.in/destination/solan/",
+      "https://www.euttaranchal.com/tourism/how-to-reach-chail.php",
+      "https://www.railyatri.in/stations/kandaghat-kdz"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "HPTDC The Palace, Chail",
+        "address": "Chail, Solan district 173217",
+        "phone": "01792-248141",
+        "website": "https://hptdc.hp.gov.in/hotel-detail/13",
+        "note": "The old palace of the Maharaja of Patiala, run by state tourism."
+      },
+      {
+        "name": "Tarika's Jungle Retreat",
+        "address": "Chail, Tehsil Kandaghat, Solan district",
+        "phone": "+91 88607 06060",
+        "website": "https://www.tarikajungleretreat.com/",
+        "note": "Forest resort outside Chail."
+      },
+      {
+        "name": "Kavin, The Chail Resort",
+        "address": "Main Road, Village Nagali, Tehsil Kandaghat",
+        "phone": null,
+        "website": null,
+        "note": "Hill resort on the Chail road. Get the current number from the resort's own listing."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Maple Resort Chail",
+        "address": "Village Dunu, P.O. Chail 173217",
+        "phone": "01792-292900",
+        "website": "https://www.mapleresorts.in/contact.php",
+        "note": "Hill resort near Chail."
+      },
+      {
+        "name": "Ghungree's Resort",
+        "address": "Kandaghat, Solan district",
+        "phone": "+91 88940 21967",
+        "website": "https://www.ghungrees.com/",
+        "note": "Small resort on the Kandaghat side."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Peace Holiday Homestay",
+        "address": "Near Chail 173217",
+        "phone": null,
+        "website": null,
+        "note": "Family homestay near Chail. Check its current listing before you travel."
+      }
+    ],
+    "sources": [
+      "https://hptdc.hp.gov.in/hotel-detail/13",
+      "https://www.tarikajungleretreat.com/",
+      "https://helptravelindia.com/listings/kavin-the-chail-resort/",
+      "https://www.mapleresorts.in/contact.php",
+      "https://www.ghungrees.com/",
+      "https://www.tripadvisor.in/Hotels-g777777-Chail_Kandaghat_Tehsil_Solan_District_Himachal_Pradesh-Hotels.html"
+    ]
+  },
+  "rules": [
+    "Keep to roads and marked trails",
+    "Never play bird calls to draw out pheasants",
+    "Keep well away from nesting birds in spring",
+    "Do not feed monkeys",
+    "Carry out all litter"
+  ],
+  "confidence_notes": "It is not clear where, or whether, the entry fee is collected, because the sanctuary has no main gate. State rates from June 2026 are ₹300 for Indians and ₹600 for foreigners, while many guides say entry is free. Ask your hotel first. Many guides also say red deer live here, but they are long gone. Road distances vary between guides, so allow extra time on the hill roads.",
+  "research_notes": "Area about 16 sq km since the 2013 boundary change; older sources give 100 to 110 sq km. The KBA factsheet gives at least 139 birds and five pheasants. Do not publish the cheer pheasant sites named in older guides. Managing division is unclear: a secondary source says the Shimla Wildlife Division, another points to a Solan office; no phone found. Kandaghat station code from rail booking sites; 25 km is approximate. Kalka 77 to 85 km, Chandigarh airport 113 to 118 km, Shimla airport (Jubbarhatti) 62 to 72 km. The government approved eight HPTDC hotels for private partners in August 2026; not known if The Palace is one. Langur name follows Wikipedia's 'common langur' and the management plan's 'grey langur'; species name is my match for the Shimla hills. Red deer were not seen in a 1988 survey. Hours of 7:00 to 18:00 and 8:00 to 18:00 are quoted, left out. Tarika's address names a sensitive bird area, so it is shortened. CHECK 31 Dec 2026: Booking note reworded: the cheer pheasants are captive and public access is not confirmed. Removed the homestay mobile (TripAdvisor only, may be private) and the Kavin mobile (another page gives a different number). Homestay road address not confirmed, shortened. Palace day entry quoted at ₹100 or ₹200. Area of 16 sq km and the 2013 notice confirmed in the management plan."
+}

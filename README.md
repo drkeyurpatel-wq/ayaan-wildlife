@@ -41,7 +41,7 @@ came from in `sources`. If something cannot be found, leave it `null` and say so
 
 ## State of the data
 
-All 88 parks were researched from web search results, not from a full read of
+All 188 parks were researched from web search results, not from a full read of
 each official page, so prices, timings and phone numbers still need one check against
 the official source. Each park page lists what could not be confirmed.
 
@@ -64,5 +64,5 @@ or one that still holds its location.
 1. Accounts, visitor photo uploads with moderation (exact location removed from photos
    of endangered species), sighting reports, and a "check again now" button that
    re-reads the official site. These need a database.
-2. About 100 more parks to complete this stage, then the rest.
+2. The remaining smaller parks and sanctuaries.
 3. App Store and Play Store apps.

@@ -1,0 +1,515 @@
+{
+  "slug": "ratapani",
+  "name": "Ratapani Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve",
+    "Wildlife Sanctuary",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Madhya Pradesh",
+  "districts": [
+    "Raisen",
+    "Sehore"
+  ],
+  "center": {
+    "lat": 22.92,
+    "lng": 77.72
+  },
+  "area_sq_km": 1271.47,
+  "established": 1976,
+  "summary": "Ratapani is a teak forest close to Bhopal that became a tiger reserve in December 2024. Visitors take a jeep safari from the Jhiri or Delawadi gate through hills, streams and old ruins. It has a good number of tigers and leopards, but the forest is thick and they are hard to see. The Bhimbetka rock shelters, a World Heritage Site with ancient paintings, are on its edge and make an easy family stop.",
+  "forest_types": [
+    "dry_deciduous",
+    "moist_deciduous"
+  ],
+  "forest_notes": "Dry and moist deciduous forest on the Vindhya hills. A little over half of it is teak.",
+  "flagship_species": [
+    "Bengal Tiger",
+    "Indian Leopard",
+    "Dhole"
+  ],
+  "mammals": [
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Dhole (Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Grey Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    }
+  ],
+  "reptiles_and_others": [
+    "Bengal Monitor",
+    "Indian Rock Python"
+  ],
+  "birds": {
+    "species_count": 150,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Indian Paradise Flycatcher",
+        "scientific": "Terpsiphone paradisi"
+      },
+      {
+        "name": "White-rumped Vulture",
+        "scientific": "Gyps bengalensis"
+      },
+      {
+        "name": "Indian Vulture",
+        "scientific": "Gyps indicus"
+      },
+      {
+        "name": "Red-headed Vulture",
+        "scientific": "Sarcogyps calvus"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Sarus Crane",
+        "scientific": "Antigone antigone"
+      },
+      {
+        "name": "Asian Woolly-necked Stork",
+        "scientific": "Ciconia episcopus"
+      },
+      {
+        "name": "Indian Robin",
+        "scientific": "Copsychus fulicatus"
+      },
+      {
+        "name": "White-spotted Fantail",
+        "scientific": "Rhipidura albogularis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://www.keybiodiversityareas.org/site/factsheet/18314",
+      "https://datazone.birdlife.org/site/factsheet/ratapani-wildlife-sanctuary-iba-india",
+      "https://en.wikipedia.org/wiki/Ratapani_Tiger_Reserve",
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/ratapani-wildlife-sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "1 July – 30 September (monsoon)",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": "Wednesday afternoon, going by a state portal notice for Madhya Pradesh tiger reserves. Check your date on the portal",
+    "sources": [
+      "https://www.deccanchronicle.com/nation/madhya-pradesh-to-hike-entry-fees-for-tiger-reserves-and-national-parks-from-october-1-1889258",
+      "https://peoplesupdate.com/safari-in-mps-tiger-reserve-and-national-parks-will-be-expensive-ticket-rates-will-increase-by-10-from-october-1",
+      "https://www.mptourism.com/ratapani-tiger-reserve-wilderness-near-bhopal.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Jhiri Gate",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Jhiri and Ranbhainsa side. Closest gate to Bhopal"
+      ],
+      "nearest_railway": {
+        "name": "Bhopal Junction",
+        "code": "BPL",
+        "distance_km": 34
+      },
+      "major_railway": {
+        "name": "Bhopal Junction",
+        "code": "BPL",
+        "distance_km": 34
+      },
+      "nearest_airport": {
+        "name": "Bhopal (Raja Bhoj)",
+        "iata": "BHO",
+        "distance_km": 41
+      },
+      "highway": null,
+      "nearest_town": "Bhopal"
+    },
+    {
+      "name": "Delawadi Gate",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Delawadi and Ginnorgarh Fort side"
+      ],
+      "nearest_railway": {
+        "name": "Bhopal Junction",
+        "code": "BPL",
+        "distance_km": 52
+      },
+      "major_railway": {
+        "name": "Bhopal Junction",
+        "code": "BPL",
+        "distance_km": 52
+      },
+      "nearest_airport": {
+        "name": "Bhopal (Raja Bhoj)",
+        "iata": "BHO",
+        "distance_km": 64
+      },
+      "highway": null,
+      "nearest_town": "Delawadi"
+    },
+    {
+      "name": "Bhimbetka",
+      "lat": 22.94,
+      "lng": 77.61,
+      "zones": [
+        "Rock shelter side. Tickets at the gate only, and private vehicles are allowed"
+      ],
+      "nearest_railway": {
+        "name": "Obedullaganj",
+        "code": null,
+        "distance_km": 6
+      },
+      "major_railway": {
+        "name": "Bhopal Junction",
+        "code": "BPL",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bhopal (Raja Bhoj)",
+        "iata": "BHO",
+        "distance_km": 54
+      },
+      "highway": null,
+      "nearest_town": "Obedullaganj"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep"
+    ],
+    "slots": [
+      {
+        "name": "Morning",
+        "time": "06:00–11:30",
+        "months": "Oct–Nov",
+        "note": null,
+        "in_months": [
+          10,
+          11
+        ]
+      },
+      {
+        "name": "Afternoon",
+        "time": "15:00–18:00",
+        "months": "Oct–Nov",
+        "note": null,
+        "in_months": [
+          10,
+          11
+        ]
+      },
+      {
+        "name": "Morning",
+        "time": "06:20–11:30",
+        "months": "Dec–Jan",
+        "note": null,
+        "in_months": [
+          12,
+          1
+        ]
+      },
+      {
+        "name": "Afternoon",
+        "time": "15:00–18:00",
+        "months": "Dec–Jan",
+        "note": null,
+        "in_months": [
+          12,
+          1
+        ]
+      },
+      {
+        "name": "Morning",
+        "time": "Entry from 06:10",
+        "months": "Feb–Mar",
+        "note": "Exit time not confirmed. Check your permit.",
+        "in_months": [
+          2,
+          3
+        ]
+      },
+      {
+        "name": "Morning",
+        "time": "05:30–11:00",
+        "months": "Apr–Jun",
+        "note": null,
+        "in_months": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "name": "Afternoon",
+        "time": "15:30–19:00",
+        "months": "Apr–Jun",
+        "note": null,
+        "in_months": [
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry permit, whole vehicle, Jhiri or Delawadi",
+        "indian_inr": 1320,
+        "foreigner_inr": null,
+        "note": "Ordinary days. Foreign visitors are reported to pay double for entry.",
+        "as_of": "Official park brochure, December 2026"
+      },
+      {
+        "item": "Entry permit on premium days, whole vehicle",
+        "indian_inr": 2640,
+        "foreigner_inr": null,
+        "note": "The portal shows which dates count as premium.",
+        "as_of": "Official park brochure, December 2026"
+      },
+      {
+        "item": "Safari vehicle hire",
+        "indian_inr": 3000,
+        "foreigner_inr": null,
+        "note": "Per vehicle. Only registered vehicles may use Jhiri and Delawadi.",
+        "as_of": "Official park brochure, December 2026"
+      },
+      {
+        "item": "Guide",
+        "indian_inr": 800,
+        "foreigner_inr": null,
+        "note": "Per vehicle.",
+        "as_of": "Official park brochure, December 2026"
+      }
+    ],
+    "extra_costs": "Add the permit, vehicle and guide together. On an ordinary day that is about ₹5,120 for a whole vehicle. The portal adds a small service charge.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://forest.mponline.gov.in/",
+      "authority": "Madhya Pradesh Forest Department (permits sold through the MPOnline portal)",
+      "note": "Book Jhiri and Delawadi online, or ask at the gate if places remain. Bhimbetka tickets are sold only at the gate. Carry the photo ID used for booking. Portal helpline: 0755-6720266.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://forest.mponline.gov.in/",
+      "https://forest.mponline.gov.in/eBrochure/eBrochureDetailsV2.aspx?parkid=RTR",
+      "https://forest.mponline.gov.in/Search.aspx?park=RTR",
+      "https://www.etvbharat.com/hi/state/mp-same-timing-for-wildlife-sanctuary-and-tiger-reserves-safari-from-1-october-2026-mps26091604615",
+      "https://peoplesupdate.com/safari-in-mps-tiger-reserve-and-national-parks-will-be-expensive-ticket-rates-will-increase-by-10-from-october-1",
+      "https://indianmasterminds.com/news/madhya-pradesh-jungle-safari-rules-amended-154734/",
+      "https://indianmasterminds.com/news/ifs-forest/mp-night-safari-ban-tiger-reserves-supreme-court-order-2025-164709/",
+      "https://mpstdc.com/accommodation/Bhimbetka/MPT-Highway-Treat-Bhimbetka"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The Jungle Brook",
+        "address": "Near Ratapani Tiger Reserve and Kolar Dam, Madhya Pradesh",
+        "phone": "+91 92015 95500",
+        "website": "https://www.mptourism.com/accomodation.php?destination=Bhopal",
+        "note": "Luxury forest resort, about 45 km from Rani Kamlapati station. The link is the state tourism page."
+      },
+      {
+        "name": "Yaarnagar Jungle Resort",
+        "address": "Near Ginnorgarh Fort and Salkanpur, Ratapani, Madhya Pradesh",
+        "phone": "+91 91114 44400",
+        "website": "https://www.mptourism.com/accomodation.php?destination=Bhopal",
+        "note": "Forest resort about 75 km from Bhopal. The link is the state tourism page."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "MPT Highway Treat Bhimbetka",
+        "address": "Near the Bhimbetka rock shelters, Obedullaganj, Raisen district, Madhya Pradesh",
+        "phone": "07480-281558",
+        "website": "https://mpstdc.com/accommodation/Bhimbetka/MPT-Highway-Treat-Bhimbetka",
+        "note": "State tourism stop with only three rooms, half a kilometre from the caves."
+      },
+      {
+        "name": "Delawadi Jungle Camp",
+        "address": "Delawadi, Sehore district, Madhya Pradesh",
+        "phone": null,
+        "website": null,
+        "note": "Forest camp named by the Sehore district website. Ask the Forest Department if it is taking guests."
+      }
+    ],
+    "sources": [
+      "https://www.mptourism.com/accomodation.php?destination=Bhopal",
+      "https://mpstdc.com/accommodation/Bhimbetka/MPT-Highway-Treat-Bhimbetka",
+      "https://sehore.nic.in/en/gallery/delawadi/delawadi7/"
+    ]
+  },
+  "rules": [
+    "A guide is compulsory on safari",
+    "Carry the photo ID used for booking",
+    "Stay in the vehicle",
+    "No littering or loud music",
+    "Do not touch the rock paintings",
+    "Mobile phones are barred in the core tourism areas of tiger reserves by a November 2025 Supreme Court order"
+  ],
+  "confidence_notes": "An older official page shows lower fees than these, and the fee for foreign visitors is not confirmed, so check the total on the portal before you pay. Afternoon hours for February and March are not confirmed, so follow the time on your permit. Do not plan a trip for July to September unless the park office says a gate is open. The gates are far apart, so ask for a map pin when you book.",
+  "research_notes": "Fees come from the official eBrochure excerpt (undated); it matches the rule fixing the Ratapani core fee at 50% of the standard core fee (50% of 2,640 = 1,320). Foreigner double rate is a statewide news report. Centre from Wikipedia/Wikidata; the Key Biodiversity Areas site gives 23.12, 77.88 for the older sanctuary. Area is core 763.81 plus buffer 507.65 sq km. Jhiri and Delawadi coordinates and highway numbers not found. Distances to Bhopal station and airport are from the eBrochure; Bhimbetka distances from the MPSTDC hotel page (airport 53.5 km). Buffer opening in monsoon rests on an MP Tourism blog. Bird count: 150+ (Wikipedia, district site) against about 210 (a tourism agency). Pintail, teal and gadwall are typical ducks for the reservoirs, not from a named list. Ratapani Jungle Lodge and Kolar Jungle Retreat (Lawakhadi, near Kolar Dam) have addresses but no phone found, so left out. Python and monitor from general knowledge. Obedullaganj station code not sourced.\nChecked 2026-12-31: partly_open for July to September removed. It rested on one MP Tourism blog and the state monsoon buffer guide does not list Ratapani.\nChecked 2026-12-31: weekly closure added from the MPOnline banner (half day off on Wednesday for MP tiger reserves). It does not name Ratapani.\nChecked 2026-12-31: older eBrochure shows permit ₹750, vehicle ₹3,000 or ₹2,600, guide ₹480. The newer brochure figures are kept with a warning.\nChecked 2026-12-31: hours, 1 October reopening and helpline 0755-6720266 confirmed. phone rule added from LiveLaw report of the 17 Nov 2025 Supreme Court directions."
+}
