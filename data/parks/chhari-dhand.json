@@ -1,0 +1,284 @@
+{
+  "slug": "chhari-dhand",
+  "name": "Chhari Dhand Conservation Reserve",
+  "type": "conservation_reserve",
+  "designations": [
+    "Conservation Reserve (2008)",
+    "Ramsar Site (2026)",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Gujarat",
+  "districts": [
+    "Kutch"
+  ],
+  "center": {
+    "lat": 23.56,
+    "lng": 69.41
+  },
+  "area_sq_km": 227,
+  "established": 2008,
+  "summary": "A shallow seasonal lake on the edge of the Banni grassland in Kutch. In good winters it draws huge flocks of cranes, flamingos and storks. Birdwatchers from many countries come for the rare Grey Hypocolius. You explore in your own hired vehicle with a local bird guide.",
+  "forest_types": [
+    "wetland",
+    "grassland",
+    "salt_marsh"
+  ],
+  "forest_notes": "Seasonal lake and salty mudflats with the Banni grassland and thorn scrub around them.",
+  "flagship_species": [
+    "Grey Hypocolius",
+    "Common Crane"
+  ],
+  "mammals": [
+    {
+      "name": "Chinkara (Indian Gazelle)",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Desert Fox (White-footed Fox)",
+      "scientific": "Vulpes vulpes pusilla",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Desert Cat (Asiatic Wildcat)",
+      "scientific": "Felis lybica ornata",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Caracal",
+      "scientific": "Caracal caracal",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 283,
+    "resident": [
+      {
+        "name": "Greater Flamingo",
+        "scientific": "Phoenicopterus roseus"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Eurasian Spoonbill",
+        "scientific": "Platalea leucorodia"
+      },
+      {
+        "name": "White-naped Tit",
+        "scientific": "Machlolophus nuchalis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Common Crane",
+        "scientific": "Grus grus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia / Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Grey Hypocolius",
+        "scientific": "Hypocolius ampelinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Iraq, Iran and nearby parts of West Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Dalmatian Pelican",
+        "scientific": "Pelecanus crispus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://thenewsmill.com/2026/02/grey-hypocolius-draws-global-tourists-to-chhari-dhandh-wetland-in-kachchh/",
+      "https://en.wikipedia.org/wiki/Chari-Dhand_Wetland_Conservation_Reserve",
+      "https://deshgujarat.com/2026/01/31/chhari-dhandh-bird-sanctuary-in-gujarat-added-to-ramsar-sites-list",
+      "https://gujarattourism.com/kutch-zone/kutch/chhari-dhand-wetland-reserve.html",
+      "https://thenewsmill.com/2026/12/gujarats-chhari-dhand-becomes-fifth-ramsar-wetland-site/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "Come between October and March. The lake shrinks in the hot months, and rain turns the tracks to mud.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://gujarattourism.com/kutch-zone/kutch/chhari-dhand-wetland-reserve.html",
+      "https://gujarattourism.com/tripplanner/details/338",
+      "https://www.trawell.in/gujarat/rann-of-kutch/chhari-dhand-bird-sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Fulay village",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Lake shore",
+        "Banni grassland edge"
+      ],
+      "nearest_railway": {
+        "name": "Bhuj",
+        "code": "BHUJ",
+        "distance_km": 93
+      },
+      "major_railway": {
+        "name": "Bhuj",
+        "code": "BHUJ",
+        "distance_km": 93
+      },
+      "nearest_airport": {
+        "name": "Bhuj Airport",
+        "iata": "BHJ",
+        "distance_km": null
+      },
+      "highway": "Bhuj–Nakhatrana road, turning off at Deshalpar for Fulay",
+      "nearest_town": "Nakhatrana (about 30 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Birdwatching",
+        "time": "Sunrise to sunset",
+        "months": "October to March",
+        "note": "Arrive at first light for the best birds. A guide from Fulay or Nakhatrana is strongly advised."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "You pay for your own four-wheel drive and guide. Travel guides disagree on whether there is an entry or vehicle fee, so carry cash.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Gujarat Forest Department, Kutch West Division, Bhuj",
+      "note": "There is no online booking. Phone the Kutch West forest office on 02832-231500 to ask about permission, any vehicle fee and road conditions. A bird guide or a birding homestay can arrange the vehicle.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Phone the Bhuj forest office on 02832-231500, then book a local bird guide with a four-wheel drive.",
+    "sources": [
+      "https://gujarattourism.com/kutch-zone/kutch/chhari-dhand-wetland-reserve.html",
+      "https://gujarattourism.com/tripplanner/details/338",
+      "https://kachchh.nic.in/?p=28080",
+      "https://forests.gujarat.gov.in/narayan-sarovar-sanctuary.htm",
+      "https://hiddenroutes.in/guide/chari-dhand-wetland-conservation-reserve-banni-kutch-guide",
+      "https://www.trawell.in/gujarat/rann-of-kutch/chhari-dhand-bird-sanctuary",
+      "https://thenewsmill.com/2026/12/gujarats-chhari-dhand-becomes-fifth-ramsar-wetland-site/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The Fern Residency Bhuj",
+        "address": "Plot No. 14-15, Madhapar Highway, Bhuj–Anjar Road, Madhapar, Bhuj 370020",
+        "phone": "+91 98799 48053",
+        "website": "https://www.fernhotels.com/metro-getaway-cities/the-fern-residency-bhuj",
+        "note": "In Bhuj, so you need a very early start."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Bharat Inn Hotel and Restaurant",
+        "address": "Nakhatrana 370615",
+        "phone": null,
+        "website": null,
+        "note": "Simple hotel in the nearest town."
+      },
+      {
+        "name": "Hotel Navkar Residency",
+        "address": "Hari Krishna Chambers, Station Road, opposite State Bank of India, Lal Tekri, Bhuj",
+        "phone": "+91 95377 58883",
+        "website": null,
+        "note": "In Bhuj."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Centre for Desert & Ocean (CEDO)",
+        "address": "13 Umiya Nagar, Moti Virani, Nakhatrana taluka, Kutch",
+        "phone": null,
+        "website": null,
+        "note": "Homestay for birdwatchers, run by naturalists who guide in this area."
+      }
+    ],
+    "sources": [
+      "https://www.fernhotels.com/metro-getaway-cities/the-fern-residency-bhuj",
+      "https://au.trip.com/hotels/kutch-hotel-detail-14258839/hotel-navkar-residency",
+      "https://gujarattourism.com/kutch-zone/kutch/centre-for-desert---ocean.html",
+      "https://gujarattourism.com/tripplanner/details/338"
+    ]
+  },
+  "rules": [
+    "Stay on existing tracks, as soft mud can trap a vehicle",
+    "Tell someone your plan, because phone signal is poor",
+    "Keep well back from flocks and never drive at them",
+    "Carry water, food and photo ID",
+    "No littering"
+  ],
+  "confidence_notes": "Visitors reported very large flocks in late December 2026. Water still depends on the last monsoon, so ask a local guide how full the lake is before you book. Guides disagree about fees. One says a vehicle permit is needed from the Bhuj or Nakhatrana forest office, and another says entry is free. Phone the Bhuj office first. Foreign visitors should also ask about any border-area permit.",
+  "research_notes": "Ramsar listing 31 January 2026, Gujarat's fifth and Kutch's first. Area 22,700 ha, of which about 80 sq km is water. Bird counts differ: 283 documented, elsewhere 187 and 180+. Up to 200,000 birds in good years. Fee claims seen: ₹20/₹10; ₹100 to ₹200 per vehicle; ₹50 to ₹100 Indian and ₹300 to ₹500 foreign. None official. The statewide monsoon closure names sanctuaries and national parks; whether it binds a conservation reserve is unknown. Flamingo type taken as Greater. Demoiselle crane is likely but only from a travel guide. No figure for water in winter 2026-27 found, and western Rajasthan next door had a drought. Bharat Inn address is from an earlier search with no phone. CHECK 31 Dec 2026: News report of 25 December 2026 added: open, forest staff guiding visitors, very large flocks. Striped hyena and Dalmatian pelican added from that report and Gujarat Tourism. Hours, area, year and place agree with Gujarat Tourism and Wikipedia. No official fee found."
+}

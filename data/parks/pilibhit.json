@@ -365,7 +365,7 @@
         "name": "Morning",
         "time": "07:00–10:00",
         "months": "Nov–Mar",
-        "note": null,
+        "note": "The district website says 06:30–10:00.",
         "in_months": [
           1,
           2,
@@ -378,7 +378,7 @@
         "name": "Afternoon",
         "time": "14:00–17:00",
         "months": "Nov–Mar",
-        "note": "From November 2026 news; the state booking site still says 15:00 to sunset.",
+        "note": "From November 2026 news. The district website says from 14:30 and the state booking site from 15:00.",
         "in_months": [
           1,
           2,
@@ -391,7 +391,7 @@
         "name": "Morning",
         "time": "06:00–09:00",
         "months": "Apr–Jun",
-        "note": "State tourism site; confirm nearer the date.",
+        "note": "State booking site. The district website says 06:00–09:30.",
         "in_months": [
           4,
           5,
@@ -402,7 +402,7 @@
         "name": "Afternoon",
         "time": "16:30 to sunset",
         "months": "Apr–Jun",
-        "note": "State tourism site; the district website says from 15:30.",
+        "note": "State booking site. The district website says from 15:30.",
         "in_months": [
           4,
           5,
@@ -413,17 +413,17 @@
     "prices": [
       {
         "item": "Safari from Mustafabad, whole vehicle (up to 7 people)",
-        "indian_inr": 3600,
+        "indian_inr": 4000,
         "foreigner_inr": null,
-        "note": "The state tariff page says guide and vehicle entry are included. ₹720 a seat when booked offline. Another page of the state booking site shows ₹4,000 with entry extra.",
-        "as_of": "UP Wildlife Tourism tariff page, undated, seen December 2026"
+        "note": "Guide and road fees are included. ₹800 a seat when booked offline. Entry is extra, and 18% GST is added. Two other state pages still show ₹3,600.",
+        "as_of": "State booking page, undated, seen December 2026"
       },
       {
         "item": "Safari from Pilibhit city, whole vehicle (up to 7 people)",
-        "indian_inr": 4500,
+        "indian_inr": 5000,
         "foreigner_inr": null,
-        "note": "₹900 a seat when booked offline. Another state page shows ₹5,000 with entry extra.",
-        "as_of": "UP Wildlife Tourism tariff page, undated, seen December 2026"
+        "note": "Guide and road fees are included. ₹1,000 a seat when booked offline. Entry is extra, and 18% GST is added. Two other state pages still show ₹4,500.",
+        "as_of": "State booking page, undated, seen December 2026"
       },
       {
         "item": "Entry per adult, weekend",
@@ -458,8 +458,8 @@
     "advance_booking_window": "Not confirmed; half of the 46 vehicles in each shift are kept for online booking",
     "booking": {
       "official_url": "https://www.upecotourism.in/OnlySafariBooking.aspx",
-      "authority": "Uttar Pradesh Eco-Tourism / UP Forest Corporation, with Pilibhit Tiger Reserve",
-      "note": "You can also book offline through the reserve. The reserve's own site is pilibhittigerreserve.in. Some other sites with very similar names look official but are not the official booking site.",
+      "authority": "Uttar Pradesh Eco-Tourism / UP Forest Corporation (Government of Uttar Pradesh)",
+      "note": "You can also book in person at Nehru Urja Udyan or Assam Chauraha in Pilibhit, at Sahid Surendra Singh Park in Puranpur, or at the Mustafabad and Mahof gates. The site pilibhittigerreserve.in is a private blog. It is not run by the reserve, even though some official pages link to it.",
       "confirmed_official": true
     },
     "sources": [
@@ -476,7 +476,8 @@
       "https://www.amarujala.com/uttar-pradesh/pilibhit/tourism-season-begins-at-pilibhit-tiger-reserve-2026-11-01"
     ],
     "collected_on": "2026-12-30",
-    "last_verified": null
+    "last_verified": null,
+    "compared_on": "2026-12-31"
   },
   "stays": {
     "premium": [
@@ -524,7 +525,7 @@
         "address": "Chuka Beach, Pilibhit Tiger Reserve, Uttar Pradesh",
         "phone": null,
         "website": "https://upecotourism.in/ChukaForestPilibhit.aspx",
-        "note": "Government huts inside the forest. The undated state tariff shows Tharu huts at ₹4,400 single and ₹4,700 double, and tree huts at ₹7,100 and ₹7,900, for Indian visitors; foreign visitors pay ₹11,400–15,600."
+        "note": "Government huts inside the forest. State price pages are undated and differ a little: Tharu huts are about ₹4,250 to ₹4,700 a night and tree huts ₹6,950 to ₹7,900 for Indian visitors. Foreign visitors pay about ₹10,400 to ₹15,600."
       },
       {
         "name": "Earthome Pilibhit Tiger Reserve",
@@ -550,6 +551,6 @@
     "No littering",
     "Do not walk near fields or forest edges at dawn, dusk or night: tigers use the farmland around the reserve"
   ],
-  "confidence_notes": "News reports say higher weekend rates began on 19 December 2026 but disagree on the Indian entry fee (₹150 or ₹200 at weekends), so ask for the current rate and whether your vehicle price includes entry. Winter safari hours differ by up to an hour between official websites and exact gate positions are not confirmed, so follow your booking. Bareilly airport is closer, but some official pages name Lucknow, about 230 km away.",
-  "research_notes": "PRICES CHANGED IN DECEMBER 2026: news reports say higher weekend rates began on Saturday 19 December. They disagree on the Indian weekend entry fee (₹150 or ₹200; the two agreeing reports are shown) and on the weekday fee. The state safari tariff is undated and may be out of date, so ask whether entry is included in your vehicle price. SAFARI TIMES: winter hours are those reported for November 2026; the district and state websites differ by up to an hour. GATES: in mid-December 2026 visitors were entering from Mustafabad, Mahof (gate no. 1) and Barahi. Exact gate positions were not confirmed, so follow the directions on your booking. TIGERS: about 80 according to a December 2026 report. Tigers also use farmland around the reserve, so do not walk near fields or forest edges at dawn, dusk or night. AIRPORT: Bareilly is closer, but some official pages name Lucknow, about 230 km away. BIRDS: published totals range from 236 to 450; 350 is the Wildlife Institute of India figure. The migrant birds and months are typical for the Terai rather than a confirmed site list."
+  "confidence_notes": "The state booking page asks for more than two undated state price pages, so go by the total shown when you book. News reports say higher weekend entry rates began on 19 December 2026 but disagree on the Indian fee (₹150 or ₹200), so ask for the current rate. Safari hours differ by up to an hour between official websites, so follow your booking. Bareilly airport is closer, but some official pages name Lucknow, about 230 km away.",
+  "research_notes": "PRICES CHANGED IN DECEMBER 2026: news reports say higher weekend rates began on Saturday 19 December. They disagree on the Indian weekend entry fee (₹150 or ₹200; the two agreeing reports are shown) and on the weekday fee. The state safari tariff is undated and may be out of date, so ask whether entry is included in your vehicle price. SAFARI TIMES: winter hours are those reported for November 2026; the district and state websites differ by up to an hour. GATES: in mid-December 2026 visitors were entering from Mustafabad, Mahof (gate no. 1) and Barahi. Exact gate positions were not confirmed, so follow the directions on your booking. TIGERS: about 80 according to a December 2026 report. Tigers also use farmland around the reserve, so do not walk near fields or forest edges at dawn, dusk or night. AIRPORT: Bareilly is closer, but some official pages name Lucknow, about 230 km away. BIRDS: published totals range from 236 to 450; 350 is the Wildlife Institute of India figure. The migrant birds and months are typical for the Terai rather than a confirmed site list. CHECKED ON OFFICIAL PAGES 2026-12-31: booking page shows Mustafabad 4,000 / 800 a seat and Pilibhit City 5,000 / 1,000 plus GST; ecotourism.up.gov.in tariff still 3,600 and 4,500. District page gives Nov-Mar 06:30-10:00 and 14:30-sunset, Apr-15 Jun 06:00-09:30 and 15:30-sunset, and five booking points. pilibhittigerreserve.in/disclaimer says it is owned by a private firm and not linked to any government department. SECOND CHECK 2026-12-31: ChukaTariff.aspx, linked by the district site as the tariff, also shows 3,600/720 and 4,500/900, so two state pages are lower than the booking page. Prices on the booking page did not load this time; 4,000 and 5,000 kept as the higher figures. ChukaTariff huts: Tharu 4,250 single and 4,400 double, tree 6,950 and 7,600. District hours and five booking points match."
 }

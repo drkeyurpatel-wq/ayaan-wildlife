@@ -1,0 +1,251 @@
+{
+  "slug": "hirpora",
+  "name": "Hirpora Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Key Biodiversity Area"
+  ],
+  "state": "Jammu and Kashmir",
+  "districts": [
+    "Shopian",
+    "Kulgam"
+  ],
+  "center": {
+    "lat": 33.6,
+    "lng": 74.62
+  },
+  "area_sq_km": 341,
+  "established": 1987,
+  "summary": "High pine forest and mountain pasture beside the old Mughal Road, home to the rare Pir Panjal markhor, a wild goat with corkscrew horns. There is no safari. Most families see it on the drive from Shopian to Peer Ki Gali pass, with stops for short walks and birdwatching near Hirpora village.",
+  "alert": "Snow at Peer Ki Gali shut the Mughal Road again and again in December 2026, and it was still closed on 31 December. Check with the traffic police before you set out.",
+  "forest_types": [
+    "montane_temperate",
+    "alpine"
+  ],
+  "forest_notes": "Blue pine (kail) forest with spruce and fir, then birch, juniper and open pasture higher up.",
+  "flagship_species": [
+    "Pir Panjal Markhor",
+    "Himalayan Brown Bear",
+    "Asiatic Black Bear",
+    "Kashmir Musk Deer"
+  ],
+  "mammals": [
+    {
+      "name": "Pir Panjal Markhor",
+      "scientific": "Capra falconeri",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Brown Bear",
+      "scientific": "Ursus arctos isabellinus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Kashmir Musk Deer",
+      "scientific": "Moschus cupreus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Tibetan Wolf",
+      "scientific": "Canis lupus chanco",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Masked Palm Civet",
+      "scientific": "Paguma larvata",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 130,
+    "resident": [
+      {
+        "name": "Spotted Forktail",
+        "scientific": "Enicurus maculatus"
+      },
+      {
+        "name": "Himalayan Woodpecker",
+        "scientific": "Dendrocopos himalayensis"
+      },
+      {
+        "name": "Himalayan Vulture",
+        "scientific": "Gyps himalayensis"
+      },
+      {
+        "name": "White-capped Redstart",
+        "scientific": "Phoenicurus leucocephalus"
+      },
+      {
+        "name": "Red-billed Blue Magpie",
+        "scientific": "Urocissa erythroryncha"
+      },
+      {
+        "name": "Rock Bunting",
+        "scientific": "Emberiza cia"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea"
+      },
+      {
+        "name": "Western Tragopan",
+        "scientific": "Tragopan melanocephalus"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      5,
+      6,
+      9,
+      10
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hirpora_Wildlife_Sanctuary",
+      "https://www.keybiodiversityareas.org/site/factsheet/18187"
+    ]
+  },
+  "season": {
+    "open_months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "closed_period": "No official closing dates for the sanctuary. Snow covers it in winter and often shuts the Mughal Road. In 2026 the road opened to traffic on 23 April, from 10 am to 5 pm.",
+    "best_months": [
+      5,
+      6,
+      9,
+      10
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://jkmedia.net/mughal-road-reopens-for-traffic-from-april-23-timings-fixed-from-10-am-to-5-pm/",
+      "https://etvbharat.com/en/bharat/kashmir-weather-snowfall-dal-lake-freezes-srinagar-records-4th-lowest-december-temperature-in-history-kupwara-breaks-all-time-record-enn26123001218",
+      "https://www.aninews.in/news/national/general-news/jk-mughal-road-remains-closed-as-heavy-snow-blankets-route-bro-clears-snow20261231100601/",
+      "https://www.greaterkashmir.com/pir-panjal/mughal-road-closed-for-4th-day-12942357",
+      "https://newsonair.gov.in/mughal-road-in-jammu-and-kashmir-closed-to-traffic-following-fresh-snowfall-at-peer-ki-gali/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Hirpora village (no gate)",
+      "lat": 33.68,
+      "lng": 74.77,
+      "zones": [
+        "Mughal Road from Hirpora up to Peer Ki Gali"
+      ],
+      "nearest_railway": {
+        "name": "Anantnag",
+        "code": "ANT",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Jammu Tawi",
+        "code": "JAT",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Srinagar International Airport (Sheikh ul-Alam)",
+        "iata": "SXR",
+        "distance_km": null
+      },
+      "highway": "NH 701A, the Mughal Road, from Shopian",
+      "nearest_town": "Shopian, 12 km away"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Check that the Mughal Road is open, then ask the Wildlife Department for permission before walking off the road.",
+    "slots": [
+      {
+        "name": "Drive on the Mughal Road",
+        "time": "10:00–17:00",
+        "months": "Late April to November",
+        "note": "These were the road hours set in April 2026. They can change with weather and traffic orders.",
+        "in_months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "name": "Walks near Hirpora village",
+        "time": null,
+        "months": "May to October",
+        "note": "Go with a local guide and turn back well before dark. Bears live here.",
+        "in_months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    ],
+    "prices": [],
+    "extra_costs": "No entry fee has been published for this sanctuary. State rules allow a permit fee, so carry cash. A taxi from Shopian or Srinagar and a local guide are separate.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Department of Wildlife Protection, UT of Jammu & Kashmir",
+      "note": "There is no online booking and no main gate. State rules ask for a Wildlife Department permit to enter a sanctuary. Ask the wildlife staff in Shopian before you leave the road. Carry photo ID for road checks.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://rgp.jk.gov.in/pdf/SRO/SO-2024/S.%20O.%20%20320%20%20%20%202024%20%20%20%20PDF.pdf",
+      "https://www.dailyexcelsior.com/jk-govt-makes-wildlife-protection-rules-2024/",
+      "https://jkmedia.net/mughal-road-reopens-for-traffic-from-april-23-timings-fixed-from-10-am-to-5-pm/",
+      "https://en.wikipedia.org/wiki/Hirpora_Wildlife_Sanctuary",
+      "https://www.greaterkashmir.com/national/centre-revises-list-of-protected-areas-for-foreign-nationals-in-j-k-ladakh-and-uttarakhand-12935824"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Get permission before leaving the road",
+    "Do not follow or call to wild animals",
+    "Keep food packed away because of bears",
+    "Be off the high road before dark",
+    "Take all rubbish home"
+  ],
+  "confidence_notes": "We could not confirm any place to stay near the sanctuary, so plan it as a day trip from Srinagar or Anantnag. Entry fees and permit steps are not published. Some beauty spots in Kashmir are still shut for security reasons, so ask in Shopian which stops are open that week. Five places in Shopian district are on the December 2026 list where foreign visitors need a permit, so foreigners should check first.",
+  "research_notes": "Area 341 sq km and 1987 from Wikipedia; KBA factsheet 18187 agrees on markhor importance. Markhor about 50 animals per Wikipedia, older. Older report (kashmirobserver.net/?p=12642) says there are no designated entry points. No order found that closes Hirpora by name. Fourteen Kashmir spots reopened Feb 2026 including one in Shopian, name not seen. Mughal Road closures: 4-8, 10-?, 16-18 Dec, 20-23 Dec, and ETV Bharat about 30 Dec and ANI on 31 Dec still closed. Foreigners protected area list was revised 21 Dec 2026; whether Shopian is on it was not seen. Musk deer assigned to Moschus cupreus as in the finished Kashmir records. Bird total 130 is from Wikipedia. Western tragopan is on that list but no recent sighting found. Circuit House Shopian and Khen Pahar Hotel exist but nothing was confirmed, so left out. Winter markhor survey planned Jan 2026, result not found. Checked 2026-12-31: (1) Visitor note on foreigners changed: the revised list has five places in Shopian (names not seen). (2) ANI report of 31 Dec 2026 opened and confirms the road is still shut. (3) Place, area and year match Wikipedia (KBA area is 310.7). (4) No order naming Hirpora as closed was found."
+}

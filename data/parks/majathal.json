@@ -1,0 +1,289 @@
+{
+  "slug": "majathal",
+  "name": "Majathal Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area (BirdLife)",
+    "Key Biodiversity Area"
+  ],
+  "state": "Himachal Pradesh",
+  "districts": [
+    "Solan",
+    "Shimla"
+  ],
+  "center": {
+    "lat": 31.27,
+    "lng": 76.98
+  },
+  "area_sq_km": 30.86,
+  "established": 1954,
+  "summary": "Steep grassy slopes and pine and oak woods above the Sutlej, between Shimla and Bilaspur. It is known for the rare Cheer Pheasant and for goral, a small wild goat-antelope. There is no safari and little is set up for tourists. Visitors walk with a local guide, best in the cool months.",
+  "forest_types": [
+    "subtropical_pine",
+    "montane_temperate",
+    "grassland"
+  ],
+  "forest_notes": "Chir pine and open grass slopes low down, with ban oak in the cooler gullies.",
+  "flagship_species": [
+    "Cheer Pheasant",
+    "Himalayan Goral",
+    "Kalij Pheasant"
+  ],
+  "mammals": [
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Central Himalayan Langur",
+      "scientific": "Semnopithecus schistaceus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Yellow-throated Marten",
+      "scientific": "Martes flavigula",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 106,
+    "resident": [
+      {
+        "name": "Cheer Pheasant",
+        "scientific": "Catreus wallichii"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Koklass Pheasant",
+        "scientific": "Pucrasia macrolopha"
+      },
+      {
+        "name": "Black Francolin",
+        "scientific": "Francolinus francolinus"
+      },
+      {
+        "name": "White-rumped Vulture",
+        "scientific": "Gyps bengalensis"
+      },
+      {
+        "name": "Grey-crowned Prinia",
+        "scientific": "Prinia cinereocapilla"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      10,
+      11,
+      12,
+      2,
+      3,
+      4
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/majathal-wildlife-sanctuary-iba-india/text",
+      "https://www.keybiodiversityareas.org/site/factsheet/18159",
+      "https://en.wikipedia.org/wiki/Majthal_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No official closing dates. July and August are left out because rain makes the rough road and steep paths unsafe.",
+    "best_months": [
+      10,
+      11,
+      12,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Majthal_Sanctuary",
+      "https://www.himachal.exploreindia.in/majathal-sanctuary-solan.htm"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Kashlog village (road end, no gate)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Walks from Kashlog into the sanctuary"
+      ],
+      "nearest_railway": {
+        "name": "Shimla (narrow gauge)",
+        "code": "SML",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Chandigarh",
+        "code": "CDG",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Chandigarh",
+        "iata": "IXC",
+        "distance_km": null
+      },
+      "highway": "The Shimla to Bilaspur highway to Kararaghat, then about 10 km of rough road",
+      "nearest_town": "Kararaghat"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Speak to the wildlife office in Shimla first. Ask for permission and a local guide.",
+    "slots": [
+      {
+        "name": "Guided walk from Kashlog",
+        "time": null,
+        "months": "September to June",
+        "note": "Go early or late in the day. The slopes are steep and have little shade or water.",
+        "in_months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person per day (first 3 days)",
+        "indian_inr": 300,
+        "foreigner_inr": 600,
+        "note": "Statewide rate for Himachal's parks and sanctuaries. School students pay half and under-fives go free. Phone photos are included.",
+        "as_of": "June 2026"
+      },
+      {
+        "item": "Entry, per person per day (after 3 days)",
+        "indian_inr": 500,
+        "foreigner_inr": 1000,
+        "note": "Same statewide rates.",
+        "as_of": "June 2026"
+      }
+    ],
+    "extra_costs": "The 2026 state rates also list ₹1,000 a day for a light vehicle and ₹2,000 for a heavy one. A professional still camera costs extra, so ask if yours counts. A local guide and taxi are separate.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Himachal Pradesh Forest Department, Wildlife Wing",
+      "note": "There is no online booking and no visitor centre. Ask the Himachal wildlife office in Shimla for permission before you travel. Forest staff can tell you which paths are open and keep you away from sensitive bird areas.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.etvbharat.com/en/state/visiting-himachals-wildlife-sanctuaries-and-national-parks-gets-costlier-under-new-rules-enn26061103669",
+      "https://www.southasiatraveljournal.com/himachal-pradesh-doubles-entry-fees-for-wildlife-sanctuaries/",
+      "https://ianslive.in/himachal-congress-govts-decision-to-double-wildlife-parks-fee-sparks-political-storm--20260614160004",
+      "https://refuje.com/blog/himachal-pradesh-permits-2026-guide",
+      "https://wildtrails.in/?p=3813",
+      "https://www.himachal.exploreindia.in/majathal-sanctuary-solan.htm",
+      "https://spitiwildlifedivision.in/wp-content/uploads/2026/07/Permission-Proforma-1.pdf",
+      "https://eiacp.moef.gov.in/file/PA_Information_WLS1764326529117658.pdf"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "HPTDC The Peterhof, Shimla",
+        "address": "Chaura Maidan, Shimla 171004",
+        "phone": "0177-2812236",
+        "website": "https://hptdc.hp.gov.in/hotel-detail/14",
+        "note": "State hotel in Shimla. Visit the sanctuary as a long day trip."
+      },
+      {
+        "name": "HPTDC Holiday Home, Shimla",
+        "address": "Shimla 171001",
+        "phone": "0177-2812890",
+        "website": "https://hptdc.hp.gov.in/all-hotels",
+        "note": "State hotel in Shimla."
+      }
+    ],
+    "sources": [
+      "https://hptdc.hp.gov.in/hotel-detail/14",
+      "https://hptdc.hp.gov.in/all-hotels"
+    ]
+  },
+  "rules": [
+    "Get permission first",
+    "Do not play bird calls or chase pheasants",
+    "Never share the exact spot of a Cheer Pheasant",
+    "No fires, as the grass burns easily",
+    "Carry your own water and take rubbish back"
+  ],
+  "confidence_notes": "Few tourists come here and we found no recent visitor report, so confirm the road, the guide and permission before you set out. There may be no usable rest house near the sanctuary. Fees are the state rates and may not be collected on site. Cement works and quarries run nearby, so expect trucks on the road.",
+  "research_notes": "Area: about 39.4 to 40 sq km (BirdLife 4,000 ha), Wikipedia now says 30.86. Centre is the KBA point 31.2688, 76.9833; Wikipedia has 31.31, 76.96. Year of founding garbled on Wikipedia and not confirmed, left null. Count of 106 birds is from 1992-93. Grey-crowned prinia record is on Wikipedia. Old lists include white-rumped vulture; present status unknown. Koklass at this height is from the old list. Cheer pheasant release sites were seen in reports and left out on purpose. Macaque is expected by range. Seventeen settlements lie inside. A rest house is mentioned by one travel page and tents only by another. Cement works near Kararaghat is general knowledge. A wildlife office number, 0177-2620151, was seen in an undated government list naming an officer, not used. Checked 2026-12-31: (1) Area changed from 39.4 to 30.86 and year set to 1954, both from the environment ministry list; Wikipedia also has 30.86, others give 1962 or 1974 and 39.4 to 40. (2) Place and districts fine. (3) State fees confirmed on an official Himachal wildlife form, July 2026."
+}

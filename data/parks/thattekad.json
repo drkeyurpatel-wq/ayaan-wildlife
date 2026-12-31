@@ -369,35 +369,56 @@
         "name": "Guided bird trails (3 hours)",
         "time": "06:30–15:00",
         "months": "Sep–May. Ask first from June to August",
-        "note": "Black Baza and Trogon trails, up to 15 people with a guide. Start early for the most birds."
+        "note": "Trogon and Frogmouth trails run 06:30–15:00. The Black Baza trail is listed from 07:00. Start early for the most birds."
       },
       {
         "name": "Buggy ride for birdwatching",
         "time": "08:00–16:30",
         "months": "Sep–May. Ask first from June to August",
-        "note": "Useful for visitors who cannot walk far. Ask for the price."
+        "note": "Useful for visitors who cannot walk far."
       },
       {
         "name": "Boating on the Periyar",
         "time": "08:00–16:00",
         "months": "Sep–May. Ask first from June to August",
-        "note": "Depends on water and weather. Ask for the price."
+        "note": "Depends on water and weather."
       }
     ],
     "prices": [
       {
-        "item": "Salim Ali bird trail, self-guided, adult",
-        "indian_inr": 150,
-        "foreigner_inr": 150,
-        "note": "Child ₹70.",
+        "item": "Sanctuary entry and Salim Ali bird trail, adult",
+        "indian_inr": 60,
+        "foreigner_inr": 200,
+        "note": "Child ₹45, student ₹15. An older official page showed ₹150 for an adult, so ask at the gate.",
         "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
       },
       {
-        "item": "Guided bird trail (3 hours), per person",
-        "indian_inr": 500,
+        "item": "Trogon trail with a guide, adult",
+        "indian_inr": 300,
         "foreigner_inr": null,
-        "note": "Black Baza or Trogon trail. Includes the guide, entry and a bottle of water. This is a starting price.",
-        "as_of": "Kerala Forest Ecotourism and Kerala Tourism, December 2026 (page undated)"
+        "note": "The only foreign rate shown is ₹440, marked for a child. Ask for the adult rate.",
+        "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
+      },
+      {
+        "item": "Black Baza trail with a guide, adult",
+        "indian_inr": 620,
+        "foreigner_inr": null,
+        "note": "Entry of ₹30 is added.",
+        "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
+      },
+      {
+        "item": "Buggy ride, smallest charge",
+        "indian_inr": 275,
+        "foreigner_inr": null,
+        "note": "The site says ₹60 a person with entry, for at least 4 people, plus tax.",
+        "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
+      },
+      {
+        "item": "Boating on the Periyar, per person",
+        "indian_inr": 177,
+        "foreigner_inr": 177,
+        "note": "Entry is added: ₹30 for Indians, ₹177 for foreign visitors.",
+        "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
       },
       {
         "item": "Trogon Nest tree hut or Frogmouth night camp",
@@ -407,13 +428,13 @@
         "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
       }
     ],
-    "extra_costs": "Buggy and boat prices are not published clearly. Older pages give about ₹150 for boating.",
-    "advance_booking_window": null,
+    "extra_costs": "A still camera costs ₹45 and a video camera ₹255. Parking is ₹10 for a two-wheeler, ₹15 for an auto and ₹40 for a car. The boat jetty has its own parking rates, such as ₹30 for a car.",
+    "advance_booking_window": "Online bookings open 45 days ahead and close 24 hours before the start",
     "booking": {
       "official_url": "https://ecotourism.forest.kerala.gov.in/searchlistpage/94",
       "authority": "Thattekad Bird Sanctuary, Kerala Forest and Wildlife Department",
       "online": true,
-      "note": "Book guided trails and forest stays on the state ecotourism site. For the self-guided trail you can also ask at the gate. Sanctuary office: +91 485 2588302. Ecotourism booking: +91 8547603195.",
+      "note": "Book guided trails, boats and forest stays on the state ecotourism site. For the self-guided trail you can also ask at the gate. Sanctuary office: +91 485 2588302. Ecotourism booking: +91 8547603195 or 8547603174.",
       "confirmed_official": true
     },
     "sources": [
@@ -422,10 +443,17 @@
       "https://keralaforestecotourism.com/app/booking/737/Entry-(salim-ali-bird-trail-).html",
       "https://www.keralatourism.org/ecotourism/trekking-programs/thattekkad-trails/18",
       "http://old.forest.kerala.gov.in/index.php?option=com_content&task=view&id=89&Itemid=282",
-      "https://www.incredibleindia.gov.in/en/kerala/kochi/thattekad-bird-sanctuary"
+      "https://www.incredibleindia.gov.in/en/kerala/kochi/thattekad-bird-sanctuary",
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/206",
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/201",
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/205",
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/264",
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/263",
+      "https://ecotourism.forest.kerala.gov.in/refund"
     ],
     "collected_on": "2026-12-31",
-    "last_verified": null
+    "last_verified": null,
+    "compared_on": "2026-12-31"
   },
   "stays": {
     "premium": [
@@ -483,6 +511,6 @@
     "No plastic or littering",
     "Swim or enter the river only where forest staff say it is allowed"
   ],
-  "confidence_notes": "Entry prices differ. The current ticket page shows ₹150 for all adults, but older pages show ₹50 to ₹60 for Indians and ₹200 for foreigners, so carry a little extra. Official dates for a monsoon break are not published. If you plan to come from June to August, phone the sanctuary office first. Boat rides depend on the river level.",
-  "research_notes": "PRICES: Salim Ali trail listing 737 gives ₹150/₹70/₹150. Listing 237 shows a 'common entry fee' of 50/45/200/45 with a zero fare. Kerala Tourism still shows ₹45. A private operator shows ₹60/₹200. BOATING: one Kerala Tourism page gives ₹150 with '20 people' and a February to July season, another guide says ₹150 per person. MONSOON: closure claimed only by a travel blog. BIRDS: 270 (Forest Department), 271 (BirdLife), 272 (eBird), over 300 (Incredible India). Nine new records were added in 2025. AIRPORT: Kerala Tourism 44 km, old Forest Department page 71 km. ERNAKULAM distance uses the road distance from Kochi (58 km). ELEPHANTS are occasional. No budget hotel with an address and phone was found. Rules are common-sense birding rules, not copied from an official list. No 2025 or 2026 closure was found. Coordinates, station and airport codes, highway numbers, IUCN categories, some road distances, reptile lists, parts of the mammal and resident bird lists, sighting chances and migrant months are general reference details, approximate, and were not each confirmed on a page. All web facts except those from Wikipedia and incredibleindia.gov.in were read as summaries of the pages, not on the pages themselves. CHECKED 31 Dec 2026: ₹150/₹70 and 07:00–17:30 confirmed on the state ecotourism listing. Office and booking numbers confirmed on Kerala Tourism and state ecotourism pages. Slots said 'All year' although the season leaves out June to August, so reworded. A plan to remove about 9 sq km of settled land and add about 10 sq km of forest was still undecided in mid 2025, so the area is unchanged. Flyways corrected for Himalayan and East Asian birds. No 2026 closure found. 'Not confirmed' and 'not found' wording for visitors made plainer."
+  "confidence_notes": "Confirm the entry fee when you book. It is ₹60 for Indian adults on the state booking site's entry page, ₹30 on some trail and boat pages, and ₹150 on an older official one, so carry extra. Rates for foreign adults are missing for the guided trails. Dates for a monsoon break are not published. If you plan to come from June to August, phone the sanctuary office first. Boat rides depend on the river level.",
+  "research_notes": "PRICES: Salim Ali trail listing 737 gives ₹150/₹70/₹150. Listing 237 shows a 'common entry fee' of 50/45/200/45 with a zero fare. Kerala Tourism still shows ₹45. A private operator shows ₹60/₹200. BOATING: one Kerala Tourism page gives ₹150 with '20 people' and a February to July season, another guide says ₹150 per person. MONSOON: closure claimed only by a travel blog. BIRDS: 270 (Forest Department), 271 (BirdLife), 272 (eBird), over 300 (Incredible India). Nine new records were added in 2025. AIRPORT: Kerala Tourism 44 km, old Forest Department page 71 km. ERNAKULAM distance uses the road distance from Kochi (58 km). ELEPHANTS are occasional. No budget hotel with an address and phone was found. Rules are common-sense birding rules, not copied from an official list. No 2025 or 2026 closure was found. Coordinates, station and airport codes, highway numbers, IUCN categories, some road distances, reptile lists, parts of the mammal and resident bird lists, sighting chances and migrant months are general reference details, approximate, and were not each confirmed on a page. All web facts except those from Wikipedia and incredibleindia.gov.in were read as summaries of the pages, not on the pages themselves. CHECKED 31 Dec 2026: ₹150/₹70 and 07:00–17:30 confirmed on the state ecotourism listing. Office and booking numbers confirmed on Kerala Tourism and state ecotourism pages. Slots said 'All year' although the season leaves out June to August, so reworded. A plan to remove about 9 sq km of settled land and add about 10 sq km of forest was still undecided in mid 2025, so the area is unchanged. Flyways corrected for Himalayan and East Asian birds. No 2026 closure found. 'Not confirmed' and 'not found' wording for visitors made plainer. OFFICIAL PAGES OPENED 31 December 2026: Entry ₹60 Indian adult, ₹45 child, ₹15 student, ₹200 foreign adult replaces ₹150/₹70/₹150 from the older portal. Trogon ₹300, Black Baza ₹620 plus ₹30. Boat ₹177. Buggy ₹275, with unclear wording. SECOND CHECK 31 December 2026: Trogon trail page read again: Indian adult ₹300, foreign child ₹440, both phones, all agree. Not marked verified: an earlier check on the same day recorded ₹150/₹70 entry on the state listing, against ₹60/₹45 on propertydetail/206, and other pages say ₹30. Page 206 was not read a second time."
 }

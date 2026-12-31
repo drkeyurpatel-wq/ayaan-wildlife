@@ -1,0 +1,283 @@
+{
+  "slug": "sessa-orchid",
+  "name": "Sessa Orchid Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Orchid sanctuary",
+    "Part of Kameng Elephant Reserve"
+  ],
+  "state": "Arunachal Pradesh",
+  "districts": [
+    "West Kameng"
+  ],
+  "center": {
+    "lat": 27.2,
+    "lng": 92.5
+  },
+  "area_sq_km": 100,
+  "established": 1989,
+  "summary": "Sessa is a steep, misty forest set aside for wild orchids, on the road from Bhalukpong to Bomdila and Tawang. More than 200 kinds grow here. Visitors stop to see the orchid nursery and walk a short trail. Many families also stop at the Tipi Orchid Research Centre near Bhalukpong, where orchids in a glasshouse are much easier to see. Come between March and May for the most flowers. There is no safari.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "montane_temperate"
+  ],
+  "forest_notes": "Very wet forest from about 1,100 to 1,800 metres, next to Eaglenest Wildlife Sanctuary. Orchids grow on tree trunks, rocks and the ground.",
+  "flagship_species": [
+    "Wild orchids (more than 200 kinds)"
+  ],
+  "mammals": [
+    {
+      "name": "Capped Langur",
+      "scientific": "Trachypithecus pileatus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Yellow-throated Marten",
+      "scientific": "Martes flavigula",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Orchids",
+    "Butterflies",
+    "Ferns and mosses"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Rufous-necked Hornbill",
+        "scientific": "Aceros nipalensis"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Great Barbet",
+        "scientific": "Psilopogon virens"
+      },
+      {
+        "name": "Golden-throated Barbet",
+        "scientific": "Psilopogon franklinii"
+      },
+      {
+        "name": "Blue Whistling Thrush",
+        "scientific": "Myophonus caeruleus"
+      },
+      {
+        "name": "Black Bulbul",
+        "scientific": "Hypsipetes leucocephalus"
+      },
+      {
+        "name": "Slaty-backed Forktail",
+        "scientific": "Enicurus schistaceus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "White-capped Redstart",
+        "scientific": "Phoenicurus leucocephalus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Higher Himalayan streams",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Daurian Redstart",
+        "scientific": "Phoenicurus auroreus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "North-east Asia and the eastern Himalaya",
+        "flyway": "East Asian–Australasian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      3,
+      4
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sessa_Orchid_Sanctuary",
+      "https://arunachalforests.gov.in/wildlife_sessa_os.html",
+      "https://arunachaltourism.com/wp-content/uploads/2021/07/widlife.pdf"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "June to September brings very heavy rain and landslides on the only road. No official closing dates are published.",
+    "best_months": [
+      3,
+      4,
+      5
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://arunachalforests.gov.in/wildlife_sessa_os.html",
+      "https://arunachaltourism.com/sessa/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Bhalukpong (nearest town and state check gate)",
+      "lat": 27.01,
+      "lng": 92.65,
+      "zones": [
+        "Tipi Orchid Research Centre",
+        "Road to Sessa"
+      ],
+      "nearest_railway": {
+        "name": "Bhalukpong",
+        "code": "BHNG",
+        "distance_km": 30
+      },
+      "major_railway": {
+        "name": "Rangapara North Junction",
+        "code": "RPAN",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Tezpur (Salonibari)",
+        "iata": "TEZ",
+        "distance_km": null
+      },
+      "highway": "NH 13 from Balipara through Bhalukpong to Bomdila",
+      "nearest_town": "Bhalukpong (about 30 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Orchid nursery and trail",
+        "time": null,
+        "months": "Oct–May",
+        "note": "No official hours are published. Travel guides say from 08:00 or 09:00 to 17:00. Aim for late morning on the drive up."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Arunachal tourist Inner Line Permit, applied online",
+        "indian_inr": 300,
+        "foreigner_inr": null,
+        "note": "₹300 for up to 3 days, ₹500 for 4 to 14 days, for Indian visitors from outside the state. The fee page on the permit website still shows ₹100, so pay what the payment screen shows. Children under 14 are said to go on an adult's permit. The state tightened its permit rules in 2026, so check them on eilp.arunachal.gov.in.",
+        "as_of": "October 2026 travel guide"
+      },
+      {
+        "item": "Orchid sanctuary entry",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "Websites say it is free or about ₹10. No official fee is published.",
+        "as_of": null
+      }
+    ],
+    "extra_costs": "A car and driver from Tezpur or Bhalukpong is the main cost.",
+    "advance_booking_window": null,
+    "first_step": "Get your Arunachal permit, then plan Sessa and the Tipi orchid centre as stops on the drive to Bomdila or Dirang.",
+    "booking": {
+      "official_url": "https://arunachalforests.gov.in/wildlife_sessa_os.html",
+      "authority": "Range Officer (Wildlife), Sessa, Arunachal Pradesh Forest Department",
+      "note": "The website is for information only. A roadside stop needs no booking. For a longer walk, ask first at dfobhalukpong@gmail.com. Indians from outside Arunachal Pradesh need an Inner Line Permit from https://eilp.arunachal.gov.in/. Foreign nationals need a Protected Area Permit, normally through a registered tour operator.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://arunachalforests.gov.in/wildlife_sessa_os.html",
+      "https://arunachaltourism.com/sessa/",
+      "https://westkameng.nic.in/tourist-place/tippi-orchid-research-centre/",
+      "https://www.outlookindia.com/outlooktraveller/explore/story/72976/orchid-haven-the-sessa-orchid-sanctuary-in-arunachal-pradesh",
+      "https://eilp.arunachal.gov.in/ilpInfo",
+      "https://arunachaltourism.com/ilp/",
+      "https://discoverwithdheeraj.com/tawang-arunachal-pradesh-travel-guide-2026/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Waii International Hotel",
+        "address": "Lower Bhalukpong, near the IOCL petrol pump",
+        "phone": null,
+        "website": null,
+        "note": "A mid-range hotel on the main road."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Prashanti Tourist Lodge, Bhalukpong",
+        "address": "Bhalukpong",
+        "phone": "+91 94028 02234",
+        "website": null,
+        "note": "Assam state tourism lodge on the Assam side of the check gate. The number is from an older list."
+      },
+      {
+        "name": "Tourist Lodge, Bhalukpong",
+        "address": "Bhalukpong",
+        "phone": "03782-234037",
+        "website": null,
+        "note": "Arunachal Tourism lodge. The number is from an older list."
+      }
+    ],
+    "sources": [
+      "https://www.indiacustomercare.com/node/13833",
+      "https://arunachaltourism.com/sessa/"
+    ]
+  },
+  "rules": [
+    "Never pick or buy wild orchids. It is against the law",
+    "Stay on the trail, as slopes are steep and slippery",
+    "Carry your permit and photo ID for the check gate",
+    "Take a rain jacket in every month",
+    "Watch for traffic when you stop beside the road",
+    "No plastic or litter"
+  ],
+  "confidence_notes": "No official opening hours or fee are published for Sessa. The Tipi orchid centre is the safer stop, but guides disagree on whether it shuts on Sundays, so go on another day. The road can close without warning after rain. Ask your driver or hotel about landslides before you leave, and keep a spare day in the plan.",
+  "research_notes": "Coordinates are the rough Wikipedia point. The highway passes nearer 27.1, 92.6. Tipi is 20 to 24 km from Sessa. The Bhalukpong railway distance is the official 30 km figure for the sanctuary. Hollongi airport is 185 km by the official page. Hours seen for Tipi: 08:00 to 16:00 Monday to Saturday, or 09:00 to 17:00 daily. Mammals and birds are taken from the joined Kameng forests, mostly the finished Eaglenest and Pakke entries, and not from a Sessa checklist. Subtropical pine and montane types follow the altitude range. No December 2026 road report was found. The hotel address is from a travel page. CHECK 31 December 2026: Height range changed to 1,100 to 1,800 m, as on the Forest Department page (Wikipedia gives 900 to 3,250 m, BirdLife 200 to 2,800 m). Subtropical pine was dropped with it. That page says set up in 1979, most others say 1989, so 1989 was kept. It estimates more than 236 kinds of orchid. BirdLife puts the centre at 27.14, 92.36 and Wikipedia at 27.2, 92.5. The point was kept. The permit website fee page shows Rs 100, against Rs 300 and Rs 500 in guides, and the note now says so. No 2026 closure of Sessa or Tipi found."
+}

@@ -270,8 +270,37 @@
         "note": "From a travel guide, not an official page. Confirm by phone."
       }
     ],
-    "prices": [],
-    "extra_costs": "No official entry fee is published, and travel sites give very different amounts. Carry cash for entry, vehicle and guide charges.",
+    "prices": [
+      {
+        "item": "Entry permit at Udhalmahuda forest camp",
+        "indian_inr": 40,
+        "foreigner_inr": null,
+        "note": "The table does not say whether this is per person. It also shows US$1, which may be the rate for foreign visitors.",
+        "as_of": "Forest Department eco-tourism fee table, undated, seen December 2026"
+      },
+      {
+        "item": "Field guide at Udhalmahuda",
+        "indian_inr": 200,
+        "foreigner_inr": null,
+        "note": null,
+        "as_of": "Forest Department eco-tourism fee table, undated, seen December 2026"
+      },
+      {
+        "item": "Camera at Udhalmahuda",
+        "indian_inr": 200,
+        "foreigner_inr": null,
+        "note": "The table also shows US$2.",
+        "as_of": "Forest Department eco-tourism fee table, undated, seen December 2026"
+      },
+      {
+        "item": "Vehicle with entry permit at Udhalmahuda, two-wheeler",
+        "indian_inr": 40,
+        "foreigner_inr": null,
+        "note": "A bus pays ₹3,500. The next line on the table is ₹400. It seems to be for cars, so ask.",
+        "as_of": "Forest Department eco-tourism fee table, undated, seen December 2026"
+      }
+    ],
+    "extra_costs": "These are the charges at the Udhalmahuda forest camp. Other entry points may charge differently, so carry cash.",
     "advance_booking_window": null,
     "booking": {
       "official_url": "https://ecotourismforest.gujarat.gov.in/",
@@ -287,10 +316,12 @@
       "https://ecotourismforest.gujarat.gov.in/",
       "https://traveltriangle.com/blog/ratanmahal-sloth-bear-sanctuary/",
       "https://deshgujarat.com/2025/12/26/gujarat-reinstated-as-tiger-present-state-after-three-decades",
-      "https://deshgujarat.com/2026/10/31/gujarat-to-build-two-5-hectare-enclosures-for-tigresses-at-ratanmahal-forest/"
+      "https://deshgujarat.com/2026/10/31/gujarat-to-build-two-5-hectare-enclosures-for-tigresses-at-ratanmahal-forest/",
+      "https://ecotourismforest.gujarat.gov.in/Home/Abouts?strsiteid=TxBqH7lFVmCoVr41GZRyJA%253d%253d"
     ],
     "collected_on": "2026-12-31",
-    "last_verified": null
+    "last_verified": null,
+    "compared_on": "2026-12-31"
   },
   "stays": {
     "premium": [
@@ -337,8 +368,8 @@
         "name": "Udhalmahuda Eco Campsite (Forest Department)",
         "address": "Udhalmahuda, Ratanmahal area, Dahod, Gujarat",
         "phone": "78630 35699",
-        "website": "https://ecotourismforest.gujarat.gov.in/",
-        "note": "Forest camp with a lake view and watchtower. Book on the official portal."
+        "website": "https://ecotourismforest.gujarat.gov.in/Home/Abouts?strsiteid=TxBqH7lFVmCoVr41GZRyJA%253d%253d",
+        "note": "Forest camp with a lake view and watchtower. A room or tent for two is ₹2,200. Book on the official portal."
       },
       {
         "name": "Kanjeta Eco Campsite (Forest Department)",
@@ -352,7 +383,7 @@
         "address": "On the road between Jambughoda and Ratanmahal sanctuaries, Gujarat",
         "phone": null,
         "website": "https://ecotourismforest.gujarat.gov.in/",
-        "note": "The official portal lists an air-conditioned room at ₹2,400 and a bamboo hut at ₹1,900 for two. There is another Kevdi camp near Surat, so check you have the right one."
+        "note": "The official portal lists an air-conditioned room at ₹2,400 and a bamboo hut at ₹1,900 for two. Choose \"Kevdi (Jetpur)\" on the portal, because the similar name \"Kevadi\" is a different camp near Surat."
       }
     ],
     "sources": [
@@ -374,6 +405,6 @@
     "Do not leave the trail to look for the tiger",
     "No littering"
   ],
-  "confidence_notes": "A tiger now lives here and enclosures for tigresses are planned, so some trails may be shut at short notice. Phone the Bariya forest office before you travel. Entry fees and visiting hours are not officially published, and travel sites disagree. Dahod and Vadodara are both a long drive, so plan to stay the night.",
-  "research_notes": "STATUS: NTCA confirmed the tiger in December 2025. The state wants to bring in tigresses; enclosures near Sagtala not yet built in October 2026. Not a notified tiger reserve. No published tourist restriction found. COORDINATES: from Wikipedia. FEES: 30 per person, 50/200 Indian/foreigner, none, or 1,000 per vehicle, by different blogs; all left out. HOURS: traveltriangle only; another blog says 05:00–19:00. SEASON: Forest Department and Gujarat Tourism say October to May; statewide closure starts 16 June, so early June is uncertain and left closed. DISTANCES: Dahod 55 to 70 km, Vadodara airport 130 to 170 km. Station codes DHD and BRC and IATA BDQ from general knowledge. PORTAL: Udhalmahuda has a Book Now button; contact 78630 35699 is on the portal. A private mobile for a Kanjeta contact was left out. Kevdi: old blog gives Chhota Udepur division 02669-232032. Naldha waterfall walk is about 5 km (travel guide). BIRDS: 147 species from Singh (2002), quoted in a Journal of Threatened Taxa paper on Gujarat birds; resident names from Wikipedia and Forest Department pages; the three migrants are typical and unconfirmed. Migrant months and origins are standard ornithological knowledge, not from a page about this site. SECOND CHECK (31 Dec 2026): langur lowered from high to medium, no source for daily sightings. Wikipedia's page text holds no coordinates now, so the centre is approximate. Wikipedia says enclosure work began in November 2026; DeshGujarat (31 Oct) expected about three months' delay. No tourist restriction found."
+  "confidence_notes": "A tiger now lives here and enclosures for tigresses are planned, so some trails may be shut at short notice. Phone the Bariya forest office before you travel. The charges shown are for the Udhalmahuda camp and have no date, and no official fee is published for the rest of the sanctuary. Visiting hours come from a travel guide. Dahod and Vadodara are both a long drive, so plan to stay the night.",
+  "research_notes": "STATUS: NTCA confirmed the tiger in December 2025. The state wants to bring in tigresses; enclosures near Sagtala not yet built in October 2026. Not a notified tiger reserve. No published tourist restriction found. COORDINATES: from Wikipedia. FEES: 30 per person, 50/200 Indian/foreigner, none, or 1,000 per vehicle, by different blogs; all left out. HOURS: traveltriangle only; another blog says 05:00–19:00. SEASON: Forest Department and Gujarat Tourism say October to May; statewide closure starts 16 June, so early June is uncertain and left closed. DISTANCES: Dahod 55 to 70 km, Vadodara airport 130 to 170 km. Station codes DHD and BRC and IATA BDQ from general knowledge. PORTAL: Udhalmahuda has a Book Now button; contact 78630 35699 is on the portal. A private mobile for a Kanjeta contact was left out. Kevdi: old blog gives Chhota Udepur division 02669-232032. Naldha waterfall walk is about 5 km (travel guide). BIRDS: 147 species from Singh (2002), quoted in a Journal of Threatened Taxa paper on Gujarat birds; resident names from Wikipedia and Forest Department pages; the three migrants are typical and unconfirmed. Migrant months and origins are standard ornithological knowledge, not from a page about this site. SECOND CHECK (31 Dec 2026): langur lowered from high to medium, no source for daily sightings. Wikipedia's page text holds no coordinates now, so the centre is approximate. Wikipedia says enclosure work began in November 2026; DeshGujarat (31 Oct) expected about three months' delay. No tourist restriction found. OFFICIAL PAGES (31 Dec 2026): Portal page for Udhalmahuda: guide 200, camera 200, entry permit 40, two-wheeler 40, a second line printed \"2 Wheeler - 400\" that is evidently the car rate, bus 3,500, room or tent 2,200, dormitory 3,000. Undated. Forest Department page confirms 02678 220425, October to May, 55.65 sq km, rest house at Kanjeta. SCEPTIC CHECK (31 Dec 2026): table re-read: figures correct, but it does not say per person, so that was removed. The timetable row (9:15 AM to 9:00 AM) is camp check-in and check-out, not sanctuary hours. Portal lists Kevdi (Jetpur) and Kevadi separately."
 }

@@ -1,0 +1,375 @@
+{
+  "slug": "tansa",
+  "name": "Tansa Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife sanctuary",
+    "Important Bird Area"
+  ],
+  "state": "Maharashtra",
+  "districts": [
+    "Thane",
+    "Palghar"
+  ],
+  "center": {
+    "lat": 19.55,
+    "lng": 73.27
+  },
+  "area_sq_km": 320,
+  "established": 1970,
+  "summary": "A big forest around the lakes that send drinking water to Mumbai, about 95 km from the city. There is no jeep safari. Families come for a day of birdwatching, short walks and a look at Tansa dam and its lake. Fit walkers climb the rocky Mahuli fort on the edge of the forest. Leopards live here but are very rarely seen.",
+  "forest_types": [
+    "moist_deciduous"
+  ],
+  "forest_notes": "Mostly moist teak forest, with bamboo and green strips along the streams. It surrounds the Tansa, Vaitarna and Modak Sagar lakes.",
+  "flagship_species": [
+    "Forest Owlet",
+    "Indian Leopard",
+    "Northern Red Muntjac (Barking Deer)"
+  ],
+  "mammals": [
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Common Palm Civet",
+      "scientific": "Paradoxurus hermaphroditus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Rusty-spotted Cat",
+      "scientific": "Prionailurus rubiginosus",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Bengal Monitor",
+    "Indian Rock Python",
+    "Butterflies after the rains"
+  ],
+  "birds": {
+    "species_count": 200,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "Jungle Owlet",
+        "scientific": "Glaucidium radiatum"
+      },
+      {
+        "name": "Forest Owlet",
+        "scientific": "Athene blewitti"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Coppersmith Barbet",
+        "scientific": "Psilopogon haemacephalus"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "Black-rumped Flameback",
+        "scientific": "Dinopium benghalense"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Paradise Flycatcher",
+        "scientific": "Terpsiphone paradisi",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern India and the Himalayan foothills",
+        "flyway": null
+      },
+      {
+        "name": "Ashy Drongo",
+        "scientific": "Dicrurus leucophaeus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and northern Asia",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Southern India and Sri Lanka",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tansa_Wildlife_Sanctuary",
+      "https://datazone.birdlife.org/site/factsheet/tansa-wildlife-sanctuary-iba-india/text",
+      "https://www.business-standard.com/article/pti-stories/forest-owlet-sighted-in-tansa-wildlife-sanctuary-114112900122_1.html"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No fixed closure is announced. From June to September the paths are muddy and streams rise fast.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://thelivenagpur.com/2026/05/24/wildlife-sanctuaries-to-stay-open-for-tourists-during-monsoon/",
+      "https://www.thehitavada.com//Encyc/2026/7/23/monsoon-tourism-in-wildlife-sanctuaries-challenged-.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Tansa dam and lake",
+      "lat": 19.56,
+      "lng": 73.26,
+      "zones": [
+        "Lake views, birdwatching and short walks"
+      ],
+      "nearest_railway": {
+        "name": "Atgaon",
+        "code": "ATG",
+        "distance_km": 13
+      },
+      "major_railway": {
+        "name": "Kalyan Junction",
+        "code": "KYN",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Chhatrapati Shivaji Maharaj International Airport, Mumbai",
+        "iata": "BOM",
+        "distance_km": null
+      },
+      "highway": "Mumbai–Nashik highway to Shahapur or Atgaon, then the Tansa road",
+      "nearest_town": "Shahapur"
+    },
+    {
+      "name": "Mahuli village (fort climb)",
+      "lat": 19.48,
+      "lng": 73.24,
+      "zones": [
+        "Steep trek to Mahuli fort"
+      ],
+      "nearest_railway": {
+        "name": "Asangaon",
+        "code": "ASO",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Kalyan Junction",
+        "code": "KYN",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Chhatrapati Shivaji Maharaj International Airport, Mumbai",
+        "iata": "BOM",
+        "distance_km": null
+      },
+      "highway": "Mumbai–Nashik highway to Asangaon, then the Mahuli road",
+      "nearest_town": "Asangaon and Shahapur"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "07:00–18:00",
+        "months": "All year",
+        "note": "These hours come from travel guides. Come early for birds. The gate staff may ask you to sign in."
+      },
+      {
+        "name": "Mahuli fort trek",
+        "time": "Start by 07:00",
+        "months": "Best from Oct to Feb",
+        "note": "A steep, full-day climb with a ladder and loose rock. It is for fit adults and teenagers with a local guide.",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, adult",
+        "indian_inr": 50,
+        "foreigner_inr": null,
+        "note": "Not an official price. One guide gives about ₹25 for a child, and another says entry is free. Foreign visitors should ask for their rate.",
+        "as_of": "Travel guide, date not shown, seen December 2026"
+      }
+    ],
+    "extra_costs": "You need your own car or a taxi, as the sights are far apart. Village guides at Mahuli charge separately. There may be a small charge for your car.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Deputy Conservator of Forests (Wildlife), Thane",
+      "note": "There is no online ticket. Pay at the forest post. The dam is part of the Mumbai water supply, so some parts may be off limits. For permission and forest huts, write to or visit the Thane Wildlife Division, L.B.S. Marg, Naupada, Thane West 400602.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Hire a car for the day and reach the Tansa forest post by 07:00.",
+    "sources": [
+      "https://www.holidify.com/places/thane/tansa-wildlife-sanctuary--sightseeing-1257437.html",
+      "https://www.thrillophilia.com/attractions/tansa-wildlife-sanctuary",
+      "https://tripxl.com/blog/tansa-wildlife-sanctuary/",
+      "https://indiahikes.com/documented-trek/mahuli-trek"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "MARS Resort",
+        "address": "Near Vitthal Rukmini Mandir, Asangaon, Shahapur 421601",
+        "phone": null,
+        "website": null,
+        "note": "Mid-range resort near Asangaon station, about 22 km from the lake."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Forest log house and hut, Tansa",
+        "address": "Tansa, Shahapur taluka, Thane",
+        "phone": null,
+        "website": null,
+        "note": "Three simple suites near the lake. Reserve through the Deputy Conservator of Forests (Wildlife), Thane."
+      },
+      {
+        "name": "Forest rest house, Suryamal",
+        "address": "Suryamal plateau",
+        "phone": null,
+        "website": null,
+        "note": "Two suites in the cooler hills. Reserve through the same Thane office."
+      }
+    ],
+    "sources": []
+  },
+  "rules": [
+    "Never swim or wade in the lakes. They are deep and supply drinking water.",
+    "Stay on roads and clear paths, and keep children close.",
+    "Do not play recorded owl calls.",
+    "Take all litter home."
+  ],
+  "confidence_notes": "Fees differ from guide to guide, so carry cash and ask for a receipt. Some visitors say you need permission from the forest office and the Mumbai water department to go near the dam. Others just signed in. Ask at the Thane forest office first. Do not count on a room in the forest huts until the office confirms it.",
+  "research_notes": "Established left null: not stated consistently (Wikipedia/other lists differ). Bird total: mahaforest 200, Wikipedia 250+, exoticbirding 285. Forest Owlet is Endangered; location deliberately not given. ₹50/₹25 and vehicle ₹100-150 come from one travel guide, most likely the tripxl page (exact page not certain). Another gives ₹50-200 Indian and ₹500-1500 foreign, not used. Holidify says no entry fee, tours from ₹650. KYN code is general knowledge (Wikipedia infobox gives K..). Highway is NH 160, formerly NH 3, not stated in the guide. Python, langur, junglefowl, drongo and migrant months are typical for these forests rather than from a site checklist. White-rumped Vulture was the IBA trigger in 2004, current status unknown, left out. A travel blog says there is no lodging inside, against the forest department page. Mahuli fort coordinates from Wikipedia. Mahuli guide and charge ₹20-25 from old trek blogs, left out. Changes 2026-12-31: mahaforest sanctuary_detail pages now answer page not found, so removed as sources; details taken from them are unconfirmed. Established 1970 added (Wikipedia, 12 February 1970). Car price removed (one guide only). Entry marked unofficial; the ₹650 on Holidify and Thrillophilia looks like a tour price. Travelocity link removed, MARS Resort has no site of its own. Centre checked against Wikipedia 19.545, 73.265. No 2026 closure found."
+}

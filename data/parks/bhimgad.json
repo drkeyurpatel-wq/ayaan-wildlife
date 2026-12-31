@@ -1,0 +1,340 @@
+{
+  "slug": "bhimgad",
+  "name": "Bhimgad Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area (BirdLife)",
+    "Key Biodiversity Area"
+  ],
+  "state": "Karnataka",
+  "districts": [
+    "Belagavi"
+  ],
+  "center": {
+    "lat": 15.54,
+    "lng": 74.35
+  },
+  "area_sq_km": 190.42,
+  "established": 2011,
+  "summary": "Bhimgad is a deep green rainforest in the Western Ghats south-west of Belagavi, next to Goa. It has no confirmed jeep safari. Visitors drive the forest road by day, stay near the edge, look for hornbills and giant squirrels, and trek only with Forest Department permission. Tigers, leopards and gaur live here, but it is a place for forest and birds, not big cat sightings.",
+  "alert": "In July 2026 the authorities put a temporary monsoon ban on tourists in the sanctuary and at waterfalls around it, after a drowning and heavy rain. We have not seen a notice that it has ended, so ask a Belagavi hotel or the Khanapur forest office before you travel.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen",
+    "moist_deciduous",
+    "shola_grassland"
+  ],
+  "forest_notes": "Moist evergreen forest with patches of grassland, limestone rocks and many streams. The Mhadei river, called Mandovi in Goa, begins here.",
+  "flagship_species": [
+    "Gaur",
+    "Malabar Grey Hornbill",
+    "Indian Giant Squirrel"
+  ],
+  "mammals": [
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Dhole",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "King Cobra"
+  ],
+  "birds": {
+    "species_count": 285,
+    "resident": [
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "Malabar Parakeet",
+        "scientific": "Psittacula columboides"
+      },
+      {
+        "name": "White-bellied Treepie",
+        "scientific": "Dendrocitta leucogastra"
+      },
+      {
+        "name": "Grey-headed Bulbul",
+        "scientific": "Brachypodius priocephalus"
+      },
+      {
+        "name": "Rufous Babbler",
+        "scientific": "Argya subrufa"
+      },
+      {
+        "name": "Velvet-fronted Nuthatch",
+        "scientific": "Sitta frontalis"
+      },
+      {
+        "name": "Asian Emerald Dove",
+        "scientific": "Chalcophaps indica"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/bhimgad-forests-iba-india/text",
+      "https://datazone.birdlife.org/site/factsheet/bhimgad-forests-iba-india/details",
+      "https://karnatakatourism.org/en/experiences/bhimgad-wildlife-sanctuary-avian"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "Forest and waterfall visits have been banned in the monsoon in recent years, roughly June to September. Dates change with the rain.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.thegoan.net/goa-news/karnataka-bans-tourist-entry-to-waterfalls-bordering-goa/150605.html",
+      "https://www.deccanherald.com/india/karnataka/administration-restricts-access-to-monsoon-waterfalls-4070581",
+      "https://karnatakatourism.org/en/experiences/bhimgad-wildlife-sanctuary-avian"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Khanapur, for the Hemmadaga forest road",
+      "lat": 15.64,
+      "lng": 74.5,
+      "zones": [
+        "Hemmadaga road"
+      ],
+      "nearest_railway": {
+        "name": "Khanapur",
+        "code": "KNP",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Belagavi",
+        "code": "BGM",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Belagavi Airport",
+        "iata": "IXG",
+        "distance_km": null
+      },
+      "highway": "NH 748 (Belagavi to Goa) to Khanapur, then the Hemmadaga road",
+      "nearest_town": "Khanapur"
+    },
+    {
+      "name": "Jamboti side",
+      "lat": 15.69,
+      "lng": 74.37,
+      "zones": [
+        "Jamboti and Kankumbi forests"
+      ],
+      "nearest_railway": {
+        "name": "Khanapur",
+        "code": "KNP",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Belagavi",
+        "code": "BGM",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Belagavi Airport",
+        "iata": "IXG",
+        "distance_km": null
+      },
+      "highway": "Belagavi to Goa road through Jamboti and Chorla",
+      "nearest_town": "Jamboti"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Drive on the Hemmadaga road",
+        "time": "Daytime only",
+        "months": "October to May",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "note": "The forest road is shut to traffic at night. Reports give the evening closing time as 18:00 or 21:00, so be out before 18:00."
+      },
+      {
+        "name": "Guided trek with permission",
+        "time": "As agreed with the forest office",
+        "months": "October to May",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "note": "Treks need Forest Department permission and a guide. Do not enter old fort paths or caves on your own."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "No official fee for the sanctuary or for treks is published that we know of.",
+    "advance_booking_window": null,
+    "first_step": "Ask a Belagavi hotel or the Khanapur forest office if the sanctuary is open and which walks are allowed, then book your stay.",
+    "booking": {
+      "official_url": null,
+      "authority": "Karnataka Forest Department, Belagavi",
+      "note": "Walks and treks need permission from the Forest Department, so ask at the Khanapur forest office. The state-run Bhimgad Adventure Camp is near Belagavi, not in the sanctuary. Jungle Lodges and Resorts takes room bookings for it on 080-40554055. A room there does not give you entry to the sanctuary.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.thegoan.net/goa-news/karnataka-bans-tourist-entry-to-waterfalls-bordering-goa/150605.html",
+      "https://www.junglelodges.com/resort/bhimgad-adventure-camp/",
+      "https://www.thegoan.net/goa-news/vehicular-movement-to-belagavi-via-hemmadaga-allowed-only-during-day/32759.html",
+      "https://deccanchronicle.com/nation/current-affairs/100917/greens-ban-night-traffic-in-bhimgad.html",
+      "https://www.indianpanorama.in/experiences/nature-wildlife/wildlife/bhimgad-wildlife-sanctuary.php"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Welcomhotel by ITC Hotels, Belagavi",
+        "address": "Sy No 167, Plot No 20, Kakati Industrial Area, Belagavi, Karnataka 591113",
+        "phone": "+91 831 243 9999",
+        "website": "https://www.itchotels.com/in/en/welcomhotelbelagavi",
+        "note": "Modern hotel north of Belagavi city."
+      },
+      {
+        "name": "Fairfield by Marriott Belagavi",
+        "address": "Gogte Plaza, Belagavi, Karnataka 591113",
+        "phone": "+91 831 241 6977",
+        "website": "https://www.marriott.com/en-us/hotels/ixgfi-fairfield-belagavi",
+        "note": "International chain hotel on the edge of Belagavi."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Bhimgad Adventure Camp (Jungle Lodges and Resorts, Govt. of Karnataka)",
+        "address": "Katgali Road, Desur, Belagavi, Karnataka",
+        "phone": "080-40554055",
+        "website": "https://www.junglelodges.com/resort/bhimgad-adventure-camp/",
+        "note": "State-run camp near Belagavi, outside the sanctuary. Rooms for two start at about ₹2,756 with breakfast, and prices change. The number is the Bengaluru booking office."
+      }
+    ],
+    "sources": [
+      "https://www.marriott.com/en-us/hotels/ixgfi-fairfield-belagavi",
+      "https://www.itchotels.com/in/en/welcomhotelbelagavi",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Belagavi-India/Convention-Hotel/Welcomhotel-by-ITC-Hotels-Belagavi-p61487006",
+      "https://www.junglelodges.com/resort/bhimgad-adventure-camp/"
+    ]
+  },
+  "rules": [
+    "Respect every waterfall and forest ban. Police and forest staff do turn people back.",
+    "Never enter caves. It is dangerous, and it harms the bats that live there.",
+    "Do not trek without a guide. Groups have been lost here for days.",
+    "Drive slowly, do not stop to feed animals and be out before dark.",
+    "Wear leech socks and closed shoes in wet months."
+  ],
+  "confidence_notes": "The July 2026 tourist ban was meant to be temporary, but we could not confirm that it has been lifted. A safari drive has been planned since 2025, but it may not be running. The old Hemmadaga Nature Camp was handed back to the Forest Department in 2024, so do not pay anyone for it until the forest office confirms it is open.",
+  "research_notes": "Location of the bat cave deliberately not given. Ban report: The Goan, 5 July 2026; monsoon waterfall bans also reported in 2023, 2024 and 2025. Vajrapoha also closed for crowd trouble per The Goan 140844. Hemmadaga camp return order 11 March 2024 (indianmasterminds, inkl); a trek site still sells it. 18 km safari plan opposed Feb 2025 (The Goan 126126). One report says eight trek routes in Khanapur taluk are bookable on the forest department website, not confirmed, so no booking link given. 13 youths stuck in Khanapur forest rescued after two days (Hans India 1153926). Night closure: 18:00-06:00 per 2021 blog, relaxed to 21:00 per 2017 report. Bird total \"more than 285\" from 1998 study; another survey 184. BirdLife says no elephants in the wider forest while Wikipedia lists them, so rare. Giant squirrel and macaque chances are a judgement. Village relocation is under way. Station codes and NH 748 general knowledge. Gate coordinates are the towns. CHECK 2026-12-31: Room price taken out of the visit prices and put in the stay note, corrected from Rs 2,800 to Rs 2,756 (Jungle Lodges page opened today). Jungle Lodges links changed from ?p=2787 to the proper page. Alert reworded: The Goan, 5 July 2026, calls the ban temporary; no lifting notice found. Cave rule no longer speaks of rare bats. 080-40554055 confirmed on the Jungle Lodges page. State trek site aranyavihaara.karnataka.gov.in is official but was not shown to sell Bhimgad treks, so not linked. Map point, area and year match Wikipedia."
+}

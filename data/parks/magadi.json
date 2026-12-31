@@ -1,0 +1,280 @@
+{
+  "slug": "magadi",
+  "name": "Magadi Bird Conservation Reserve",
+  "type": "conservation_reserve",
+  "designations": [
+    "Ramsar Site",
+    "Conservation Reserve",
+    "Key Biodiversity Area"
+  ],
+  "state": "Karnataka",
+  "districts": [
+    "Gadag"
+  ],
+  "center": {
+    "lat": 15.22,
+    "lng": 75.51
+  },
+  "area_sq_km": 0.54,
+  "established": 2015,
+  "summary": "Magadi is a small village lake with a big winter guest list. Every year bar-headed geese fly over the Himalayas to rest here, sometimes in thousands. There is no safari and nothing to book. You stand on the lake bank at sunrise with binoculars and watch the geese come and go to the farm fields. Outside winter there is little to see.",
+  "forest_types": [
+    "wetland"
+  ],
+  "forest_notes": "An old irrigation lake of about 54 hectares, ringed by farmland and open country.",
+  "flagship_species": [
+    "Bar-headed Goose",
+    "Ruddy Shelduck",
+    "Painted Stork"
+  ],
+  "mammals": [],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Woolly-necked Stork",
+        "scientific": "Ciconia episcopus"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Knob-billed Duck",
+        "scientific": "Sarkidiornis melanotos"
+      },
+      {
+        "name": "Grey Heron",
+        "scientific": "Ardea cinerea"
+      },
+      {
+        "name": "Purple Heron",
+        "scientific": "Ardea purpurea"
+      },
+      {
+        "name": "Black-winged Stilt",
+        "scientific": "Himantopus himantopus"
+      },
+      {
+        "name": "White-breasted Waterhen",
+        "scientific": "Amaurornis phoenicurus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibet, Mongolia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Spoonbill",
+        "scientific": "Platalea leucorodia",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greater Flamingo",
+        "scientific": "Phoenicopterus roseus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://rsis.ramsar.org/ris/2536",
+      "https://en.wikipedia.org/wiki/Magadi_Bird_Sanctuary",
+      "https://www.deccanherald.com/india/karnataka/sinking-sanctuary-bar-headed-geese-leave-lake-near-karnatakas-gadag-earlier-than-usual-3852506"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "No official closure. The geese usually leave during March, and in some years much sooner. The lake is quiet once they go.",
+    "best_months": [
+      12,
+      1
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.deccanherald.com/india/karnataka/sinking-sanctuary-bar-headed-geese-leave-lake-near-karnatakas-gadag-earlier-than-usual-3852506",
+      "https://en.wikipedia.org/wiki/Magadi_Bird_Sanctuary"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Magadi lake, on the Gadag to Lakshmeshwar road",
+      "lat": 15.22,
+      "lng": 75.51,
+      "zones": [
+        "Lake bank"
+      ],
+      "nearest_railway": {
+        "name": "Gadag Junction",
+        "code": "GDG",
+        "distance_km": 26
+      },
+      "major_railway": {
+        "name": "Hubballi Junction",
+        "code": "UBL",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Hubballi Airport",
+        "iata": "HBX",
+        "distance_km": null
+      },
+      "highway": "Gadag to Bengaluru road through Shirhatti and Lakshmeshwar",
+      "nearest_town": "Shirhatti (about 8 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Sunrise birdwatching",
+        "time": "From first light",
+        "months": "November to March",
+        "in_months": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "note": "No opening hours are published. The geese often leave the lake to feed in the fields, so early morning is best."
+      },
+      {
+        "name": "Late afternoon birdwatching",
+        "time": "Until sunset",
+        "months": "November to March",
+        "in_months": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "note": "Good light for photographs from the bank."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "No entry fee is published.",
+    "advance_booking_window": null,
+    "first_step": "Ask at the forest office in Gadag where the geese are this week. They may be at Shettikeri lake nearby.",
+    "booking": {
+      "official_url": null,
+      "authority": "Karnataka Forest Department, Gadag Division",
+      "note": "There is nothing to book. The lake is beside the road and visitors watch from the bank. The Gadag forest office can tell you if the geese are at Magadi or at Shettikeri lake.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.deccanherald.com/india/karnataka/sinking-sanctuary-bar-headed-geese-leave-lake-near-karnatakas-gadag-earlier-than-usual-3852506",
+      "https://www.deccanherald.com/india/karnataka/drought-drives-birds-south-as-poachers-pose-threat-4268635",
+      "https://www.karnataka.com/gadag/magadi-bird-santuary",
+      "https://rsis.ramsar.org/ris/2536"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Keshav Clarks Inn",
+        "address": "Gadag-Betageri, Karnataka",
+        "phone": null,
+        "website": null,
+        "note": "One of the better town hotels in Gadag."
+      },
+      {
+        "name": "Durga Vihar",
+        "address": "Mahaveer Circle, Mulgund Road Naka, Gadag-Betageri, Karnataka 582103",
+        "phone": null,
+        "website": null,
+        "note": "Old, very basic lodge."
+      },
+      {
+        "name": "Prashant Hotel and Lodging",
+        "address": "Beside the KSRTC bus stand, Lakshmeshwar, Karnataka",
+        "phone": null,
+        "website": null,
+        "note": "Basic lodge about 11 km from the lake."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://www.expedia.com/es/Gadag-Betageri-Hoteles-Keshav-Clarks-Inn.h23581472.Informacion-Hotel",
+      "https://yappe.in/karnataka/gadag/durga-vihar/62788",
+      "https://ph.trip.com/hotels/gadag-hotel-detail-48552417/spot-on-49121-prashant-hotel-lodging"
+    ]
+  },
+  "rules": [
+    "Stay on the bank and never make the geese fly for a photo.",
+    "No drones, loud music or crackers.",
+    "Do not go into the water. The edge is deep mud and weed.",
+    "Ask farmers before you step into a field.",
+    "If you see nets, guns or traps, tell the Forest Department."
+  ],
+  "confidence_notes": "The geese are less certain than they used to be. In early January 2026 only about 700 to 1,200 were left, and many had moved to Shettikeri lake because of weeds and high water. In December 2026 a newspaper reported that dry weather and changing crops around the lake are affecting the birds in Gadag again. We have no count for this winter. We have no phone number for the forest office, so plan other sights nearby too.",
+  "research_notes": "Ramsar site 2536, designated 14 Feb 2023, area 54.38 ha. Older peak counts 5,000 to 8,000. Greenminute reports counts down 34.4% from 2024 to 2025. The 232 species often quoted are for the whole Gadag Forest Division 2025 survey, so species count left null. Demoiselle Crane is mentioned by some guides but not confirmed for Magadi, left out. Conservation reserve year not confirmed. DCF Gadag said in Jan 2026 the shift was no cause for concern. Durga Vihar mobile number seen in a directory only, left out. Station codes general knowledge; 26 km is the road distance from Gadag town. CHECK 2026-12-31: confidence_notes corrected: the Deccan Herald story of 27 December 2026 does not say more birds came to Magadi; it says drought, habitat loss, sugarcane replacing gram, and poaching are affecting Gadag. Year 2015 added (Wikipedia list; notification dated 25 June 2015). Leaving time changed from early March to during March (Deccan Herald, 6 January 2026: normally until the last week of March). Distance to Shettikeri removed because sources give 6 and about 12 km. Map point and area match Wikipedia."
+}

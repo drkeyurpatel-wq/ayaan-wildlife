@@ -1,0 +1,328 @@
+{
+  "slug": "shingba",
+  "name": "Shingba Rhododendron Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary (1984)",
+    "Important Bird Area (BirdLife), with Yumthang"
+  ],
+  "state": "Sikkim",
+  "districts": [
+    "Mangan"
+  ],
+  "center": {
+    "lat": 27.84,
+    "lng": 88.74
+  },
+  "area_sq_km": 43,
+  "established": 1984,
+  "summary": "A high valley forest on the way to Yumthang, just north of Lachung in north Sikkim. It is famous for about 40 kinds of rhododendron, which flower mostly in April and May. Visitors come on a guided car trip from Gangtok with two nights in Lachung, and stop to walk short stretches beside the river. There is no jeep safari, and everyone needs a permit.",
+  "forest_types": [
+    "alpine",
+    "montane_temperate"
+  ],
+  "forest_notes": "Silver fir and rhododendron along the Yumthang river, opening into alpine meadows. Sikkim's state tree, Rhododendron niveum, grows here.",
+  "flagship_species": [
+    "Red Panda"
+  ],
+  "mammals": [
+    {
+      "name": "Royle's Pika",
+      "scientific": "Ochotona roylei",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Yellow-throated Marten",
+      "scientific": "Martes flavigula",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Siberian Weasel",
+      "scientific": "Mustela sibirica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Red Panda",
+      "scientific": "Ailurus fulgens",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Alpine Musk Deer",
+      "scientific": "Moschus chrysogaster",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Blood Pheasant",
+        "scientific": "Ithaginis cruentus"
+      },
+      {
+        "name": "Himalayan Monal",
+        "scientific": "Lophophorus impejanus"
+      },
+      {
+        "name": "Hoary-throated Barwing",
+        "scientific": "Actinodura nipalensis"
+      },
+      {
+        "name": "Grandala",
+        "scientific": "Grandala coelicolor"
+      },
+      {
+        "name": "White-capped Redstart",
+        "scientific": "Phoenicurus leucocephalus"
+      },
+      {
+        "name": "Plumbeous Water Redstart",
+        "scientific": "Phoenicurus fuliginosus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Wood Snipe",
+        "scientific": "Gallinago nemoricola",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in the foothills and wet valleys of South Asia",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Ibisbill",
+        "scientific": "Ibidorhyncha struthersii",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters on lower Himalayan rivers",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Fire-tailed Sunbird",
+        "scientific": "Aethopyga ignicauda",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in lower forests of the eastern Himalaya",
+        "flyway": "Himalayan altitudinal"
+      }
+    ],
+    "best_birding_months": [
+      4,
+      5,
+      6,
+      10
+    ],
+    "sources": [
+      "https://www.keybiodiversityareas.org/site/factsheet/18379",
+      "https://datazone.birdlife.org/site/factsheet/yumthang--shingba-rhododendron-wildlife-sanctuary-iba-india/text",
+      "http://sikkimforest.gov.in/docs/IBA/sk11.pdf"
+    ]
+  },
+  "season": {
+    "open_months": [
+      3,
+      4,
+      5,
+      6,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No fixed closing dates. Snow often blocks the road in January and February. From July to September landslides are common, and north Sikkim was shut to tourists for months in 2025.",
+    "best_months": [
+      4,
+      5
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://discoverwithdheeraj.com/yumthang-valley-travel-guide/",
+      "https://en.wikipedia.org/wiki/Yumthang_Valley",
+      "https://www.newsonair.gov.in/tourism-in-north-sikkim-to-resume-tomorrow-after-four-month-closure",
+      "https://wanderon.in/blogs/north-sikkim-reopens-for-tourists"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Lachung (overnight base)",
+      "lat": 27.69,
+      "lng": 88.75,
+      "zones": [
+        "Yumthang road through the sanctuary"
+      ],
+      "nearest_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bagdogra (Siliguri)",
+        "iata": "IXB",
+        "distance_km": null
+      },
+      "highway": "North Sikkim Highway from Gangtok through Mangan and Chungthang",
+      "nearest_town": "Lachung (about 125 km from Gangtok)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Yumthang Valley morning trip",
+        "time": "Leave Lachung early in the morning",
+        "months": "Mar–Jun and Oct–Dec",
+        "in_months": [
+          3,
+          4,
+          5,
+          6,
+          10,
+          11,
+          12
+        ],
+        "note": "The sanctuary lies on the way up to Yumthang. Stop for short walks among the rhododendrons. Afternoons are often misty."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Permit through a tour operator, per person",
+        "indian_inr": 300,
+        "foreigner_inr": null,
+        "note": "The government does not charge for it. Operators ask about ₹200 to ₹300 for the paperwork.",
+        "as_of": "2026 travel guide"
+      },
+      {
+        "item": "Sanctuary entry, per person",
+        "indian_inr": 100,
+        "foreigner_inr": 500,
+        "note": "Children under 10 and students pay ₹50. Ask your operator whether this is charged for stops along the road or only for walks inside.",
+        "as_of": "State forest fee notice, September 2024"
+      },
+      {
+        "item": "Sikkim visitor entry fee, per person",
+        "indian_inr": 50,
+        "foreigner_inr": 50,
+        "note": "A separate state fee, usually collected by your hotel. It lasts up to 30 days. Children under five are free.",
+        "as_of": "Since March 2025"
+      },
+      {
+        "item": "Tourist vehicle entry fee, five-seat car above 1,000 cc",
+        "indian_inr": 1200,
+        "foreigner_inr": 1200,
+        "note": "₹1,500 for a vehicle with 6 to 10 seats. Ask your operator if this is in the price you were quoted.",
+        "as_of": "From 1 January 2027"
+      }
+    ],
+    "extra_costs": "The car, driver, hotel and meals are usually sold together as a package.",
+    "advance_booking_window": "At least one day before. Book weeks ahead for April and May",
+    "first_step": "Book a package of at least three days and two nights with a registered Gangtok tour operator, who also arranges the permit.",
+    "booking": {
+      "official_url": null,
+      "authority": "Government of Sikkim, through registered tour operators",
+      "note": "Everyone needs a Protected Area Permit, and only a registered tour operator can arrange it. You cannot go in a self-drive car or on your own. Trips must be at least two nights. Vehicles must pass the Toong check post by 4 pm. Foreign visitors should ask about their own rules first.",
+      "online": false,
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://discoverwithdheeraj.com/yumthang-valley-travel-guide/",
+      "https://www.sikkim.gov.in/department/departmentmenudetails?url=Menu%3Dtourism-civil-aviation-department%2Fgeneral-info",
+      "https://discoverwithdheeraj.com/sikkim-permits-rap-pap-ilp-guide/",
+      "https://www.outlooktraveller.com/News/sikkim-set-to-launch-qr-based-permits-for-high-altitude-areas-like-nathula-and-lachen",
+      "https://www.outlooktraveller.com/News/sikkim-to-increase-tourist-vehicle-entry-fees-from-january-1-2027-check-new-charges",
+      "https://www.sentinelassam.com/breakingnews/sikkim-revises-tourist-vehicle-entry-fees-from-1st-january-2027",
+      "http://www.sikkimforest.gov.in/docs/Forest%20Royalty%20Rates%20and%20Fees%20Sep%202024.pdf",
+      "https://theprint.in/india/sikkim-govt-starts-charging-rs-50-as-entry-fees-for-tourists/2548479",
+      "https://discoverwithdheeraj.com/sikkim-budget-route-planner-2026/",
+      "https://ddnews.gov.in/en/sikkim-to-introduce-integrated-online-permit-system-for-tourists-from-jan/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Yarlam Resort",
+        "address": "Near the army camp, Lachung 737135",
+        "phone": "+91 3592 281663",
+        "website": null,
+        "note": "The most comfortable hotel in Lachung."
+      },
+      {
+        "name": "Etho Metho by RightClique",
+        "address": "Lachung",
+        "phone": "+91 99714 96422",
+        "website": null,
+        "note": null
+      }
+    ],
+    "budget": [
+      {
+        "name": "Snow Lion Mountain Resort",
+        "address": "Lachung",
+        "phone": "+91 3592 204116",
+        "website": null,
+        "note": "Simple rooms looking over the village."
+      },
+      {
+        "name": "Le Coxy Resort",
+        "address": "Fakha, Lachung",
+        "phone": "+91 3592 201153",
+        "website": null,
+        "note": "A small, simple hotel."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://discoverwithdheeraj.com/north-sikkim-beyond-the-wall-into-alpine-wilderness/",
+      "https://www.darjeeling-tourism.com/darj_00018b.htm"
+    ]
+  },
+  "rules": [
+    "Carry your permit and photo ID",
+    "Do not pick rhododendrons or primulas",
+    "Give all birds and animals plenty of space",
+    "No plastic bottles, and bring back all litter",
+    "Do not walk off alone"
+  ],
+  "confidence_notes": "Roads in north Sikkim can shut with little warning, so check before you leave Gangtok and keep a spare day. Sources disagree on whether foreigners may visit Lachung and Yumthang, so foreign visitors should get a clear answer from a registered operator before paying. New vehicle fees apply from 1 January 2027 and permit steps may change too. The valley is above 3,500 metres, so go slowly and ask a doctor before taking very young children.",
+  "research_notes": "AREA: 43 sq km (BirdLife); Wikipedia's 43 hectares is wrong. SEASON: Wikipedia says Yumthang is shut December to March for snow; a 2026 guide reports no closure for Lachung or Yumthang from 29 November to late December 2026; reopened 9 March 2026 after an earlier closure; 2025 closure of four to five months ended 8-9 September 2025. January, February and July to September are left out for snow and landslides. PERMITS: Toong by 4 pm, 3 days/2 nights minimum, ₹200-300 from discoverwithdheeraj.com. FOREIGNERS: one 2026 page says up to Chopta only, another says Lachung and Yumthang are allowed with an agent. VEHICLE FEE: Mangan division beyond Sankalang-Toong; small-car rate not confirmed. RHODODENDRONS: about 40 species in most pages, over 24 in Wikipedia. BIRDS: state forest IBA page; no breeding sites given. Black bear is regional knowledge. LACHUNG coordinates approximate. STAYS: numbers from travel sites, some old; Yarlam has other numbers elsewhere. SECOND CHECK 2026-12-31: FEE NOTICE of 12 September 2024 opened and is clear: adult ₹100, child under 10 ₹50, student ₹50, foreigner ₹500, DSLR ₹200, video or GoPro ₹1,500, drone ₹2,500, tent ₹200 in sanctuaries (₹500 is for reserve forests), parking ₹100 for a light vehicle. Child and student rates added. Vehicle fee row added: Mangan beyond the Sankalang-Toong and Phedang check posts, ₹1,200 and ₹1,500 (notification 127/Home/2026), so the rate is now confirmed. Centre matches the Key Biodiversity Areas page (27.8412, 88.7392). A December 2026 guide reports no Lachung or Yumthang closure."
+}

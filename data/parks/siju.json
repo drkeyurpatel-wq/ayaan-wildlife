@@ -1,0 +1,309 @@
+{
+  "slug": "siju",
+  "name": "Siju Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary (1979)",
+    "Part of the Balphakram Important Bird Area (BirdLife)"
+  ],
+  "state": "Meghalaya",
+  "districts": [
+    "South Garo Hills"
+  ],
+  "center": {
+    "lat": 25.34,
+    "lng": 90.69
+  },
+  "area_sq_km": 5.18,
+  "established": 1979,
+  "summary": "A small forest beside the clear green Simsang River in the south Garo Hills. Visitors climb steps from near the Siju hanging bridge and walk about 2.5 km to a quiet pond, listening for hornbills and gibbons. Most people also visit Siju Cave close by, with a guide and good torches. There is no jeep safari. It is remote, so plan at least one night here.",
+  "forest_types": [
+    "moist_deciduous",
+    "semi_evergreen",
+    "wetland"
+  ],
+  "forest_notes": "Limestone hills with mixed evergreen and leaf-shedding forest, bamboo and a forest pond above the river.",
+  "flagship_species": [
+    "Asian Elephant",
+    "Western Hoolock Gibbon"
+  ],
+  "mammals": [
+    {
+      "name": "Pallas's Squirrel",
+      "scientific": "Callosciurus erythraeus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Capped Langur",
+      "scientific": "Trachypithecus pileatus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Western Hoolock Gibbon",
+      "scientific": "Hoolock hoolock",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Slow Loris",
+      "scientific": "Nycticebus bengalensis",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Python",
+    "Monitor lizards"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Grey Peacock-Pheasant",
+        "scientific": "Polyplectron bicalcaratum"
+      },
+      {
+        "name": "Crested Kingfisher",
+        "scientific": "Megaceryle lugubris"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "White-capped Redstart",
+        "scientific": "Phoenicurus leucocephalus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "High Himalayan streams",
+        "flyway": "Himalayan altitudinal"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://www.meghalayatourism.in/experiences/nature-&-wildlife/biodiversity-&-nature-trails/siju-wildlife-sanctuary/",
+      "https://www.keybiodiversityareas.org/en/site/factsheet/18283",
+      "https://en.wikipedia.org/wiki/Siju_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "closed_period": "No official closing dates are confirmed. From May to September heavy rain makes the trail slippery and fills parts of the cave with water.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://www.meghalayatourism.in/experiences/nature-&-wildlife/biodiversity-&-nature-trails/siju-wildlife-sanctuary/",
+      "https://www.meghalayatourism.in/explore/destinations/by-region/garo-hills/siju-cave/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Siju village and hanging bridge",
+      "lat": 25.35,
+      "lng": 90.68,
+      "zones": [
+        "Steps to the forest pond",
+        "Siju Cave",
+        "Simsang River"
+      ],
+      "nearest_railway": {
+        "name": "Mendipathar",
+        "code": "MNDP",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Guwahati",
+        "code": "GHY",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Guwahati (Lokpriya Gopinath Bordoloi International)",
+        "iata": "GAU",
+        "distance_km": 196
+      },
+      "highway": "NH 217 from Tura to Baghmara, then the Siju road",
+      "nearest_town": "Baghmara (about 33 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Walk to the forest pond",
+        "time": null,
+        "months": "Oct–Apr",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "note": "About 2.5 km each way, starting with steps from the riverbank. Go early for birds and take a local guide."
+      },
+      {
+        "name": "Siju Cave visit",
+        "time": null,
+        "months": "Oct–Apr",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "note": "Only with a guide, a helmet and spare torches. Keep to the first part of the cave with children."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "A hired car, a local guide and small village charges for the cave. Reports run from free to about ₹100, so carry cash in small notes.",
+    "advance_booking_window": null,
+    "first_step": "Phone the Tourist Officer in Baghmara on +91 90070 16897 to ask about local safety, a guide and a bed at the Siju lodge.",
+    "booking": {
+      "official_url": null,
+      "authority": "Meghalaya Forest Department, with the Tourism Office in Baghmara for guides and lodging",
+      "note": "There is no online booking. Arrange a guide and a bed through the government Tourist Officer in Baghmara on +91 90070 16897. Meghalaya has no Inner Line Permit, but it has been planning visitor registration, so ask about that too.",
+      "online": false,
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://www.meghalayatourism.in/experiences/nature-&-wildlife/biodiversity-&-nature-trails/siju-wildlife-sanctuary/",
+      "https://www.meghalayatourism.in/explore/destinations/by-region/garo-hills/siju-cave/",
+      "https://meghalayatourism.in/explore/destinations/by-region/garo-hills/siju-land-frozen-in-time/",
+      "https://southgarohills.gov.in/places-of-interest/",
+      "https://www.meghalayatourism.in/contacts/",
+      "https://en.wikipedia.org/wiki/Inner_Line_Permit",
+      "https://theprint.in/india/night-curfew-lifted-in-meghalayas-west-garo-hills-as-normalcy-returns/2894984",
+      "https://www.sentinelassam.com/north-east-india-news/meghalaya-news/meghalaya-ghadc-elections-scheduled-for-january-29-counting-on-february-1",
+      "https://newsarenaindia.com/states/meghalaya-to-verify-tourists-under-virtual-ilp-mechanism/82302",
+      "https://www.indiatodayne.in/meghalaya/story/meghalaya-tourism-infrastructure-worth-rs-910-crore-lies-in-ruins-at-siju-caves-1165257-2025-02-03"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Siju Tourist Lodge",
+        "address": "Beside the Simsang River, Siju village, South Garo Hills",
+        "phone": "+91 90070 16897",
+        "website": null,
+        "note": "Built by the Tourism Department and run with the village. The number is the government Tourist Officer in Baghmara, not the lodge desk."
+      },
+      {
+        "name": "Tourist Lodge, Baghmara",
+        "address": "Baghmara, South Garo Hills 794102",
+        "phone": "+91 90070 16897",
+        "website": null,
+        "note": "Basic rooms, about 33 km away. The number is the Tourist Officer."
+      }
+    ],
+    "sources": [
+      "https://meghalayatourism.in/explore/destinations/by-region/garo-hills/siju-land-frozen-in-time/",
+      "https://www.meghalayatourism.in/experiences/nature-&-wildlife/biodiversity-&-nature-trails/siju-wildlife-sanctuary/",
+      "https://www.meghalayatourism.in/contacts/",
+      "https://southgarohills.gov.in/places-of-interest/"
+    ]
+  },
+  "rules": [
+    "Take a local guide in the forest and the cave",
+    "Never touch or break the cave rocks",
+    "Do not climb the newer watch tower unless staff say it is safe",
+    "Do not disturb the bats, and keep lights low",
+    "Do not swim after rain, as the river rises fast",
+    "No plastic and no loud music"
+  ],
+  "confidence_notes": "No official fee or opening hours are published, so carry cash. Violence in the Garo Hills in March 2026 brought a curfew, later lifted. Council voting is on 29 January 2027 and counting on 1 February, so check local news before you travel. There is no mobile signal and few doctors nearby. Cracks were reported in the new watch tower and visitor buildings in 2025, so ask before using them. The cave is dark, wet and slippery.",
+  "research_notes": "FEES conflict: ₹20/₹10, ₹50, free, ₹100/₹400, all unofficial, so no price entry. SAFETY: The Print (April 2026) and The Sentinel for the election; no Siju-specific incident seen. TRAIL: steps built 2021-22 per Meghalaya Tourism. LODGE: the tourism site gives a private mobile for the villager who runs it; not used, Tourist Officer's number given. NEW WORKS: a travel site says an adventure park, bird tower and interpretation centre are planned; dates unclear, not mentioned to visitors. BIRDS: tourism pages name grey hornbills, peacock-pheasant, spoonbills and 'Siberian ducks'; hornbill species, kingfisher, drongo, junglefowl, Gadwall and redstart are regional knowledge; 77 species on eBird. TIGER named by tourism page, left out. BATS: no roost detail given. DISTANCES: 45 km Baghmara, about 160 km Tura. NH 217 is the renumbered NH 62; the last road to Siju was not confirmed. COORDINATES of the village approximate. Python and monitor from a tourism page. SECOND CHECK 2026-12-31: Baghmara distance changed from 45 to 33 km and Guwahati airport 196 km added, both from Meghalaya Tourism. Site point 25.35096, 90.68155 on the tourism site matches the gate. NEW WORKS: India Today NE (3 February 2025) reported cracks and leaks in the new park, bird tower and cave centre before opening; warning and rule added. No mobile signal per the tourism page. Election dates confirmed. State visitor registration was proposed in July 2026; no proof that it has started. No closure or new trouble found."
+}

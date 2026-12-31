@@ -1,0 +1,404 @@
+{
+  "slug": "burachapori",
+  "name": "Laokhowa and Burhachapori Wildlife Sanctuaries",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Buffer of Kaziranga Tiger Reserve",
+    "Important Bird Area"
+  ],
+  "state": "Assam",
+  "districts": [
+    "Nagaon",
+    "Sonitpur"
+  ],
+  "center": {
+    "lat": 26.51,
+    "lng": 92.7
+  },
+  "area_sq_km": 114.19,
+  "established": 1972,
+  "summary": "These two neighbouring sanctuaries lie on the south bank of the Brahmaputra, west of Kaziranga. They are a quieter place to see tall grassland, wild buffalo and huge winter flocks of water birds. Forest staff go with you on nature walks and boat trips. Some guides also offer jeep drives, so ask when you phone. Tigers and rhinos have come back in recent years, but seeing one takes a lot of luck.",
+  "forest_types": [
+    "grassland",
+    "moist_deciduous",
+    "wetland"
+  ],
+  "forest_notes": "Flat river land with tall wet grass, patches of forest, lakes and sandbanks. The Brahmaputra floods much of it in the monsoon.",
+  "flagship_species": [
+    "Bengal Florican",
+    "Greater One-horned Rhinoceros",
+    "Wild Water Buffalo"
+  ],
+  "mammals": [
+    {
+      "name": "Hog Deer",
+      "scientific": "Axis porcinus",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Water Buffalo",
+      "scientific": "Bubalus arnee",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Greater One-horned Rhinoceros",
+      "scientific": "Rhinoceros unicornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Freshwater turtles",
+    "Monitor lizards"
+  ],
+  "birds": {
+    "species_count": 225,
+    "resident": [
+      {
+        "name": "Bengal Florican",
+        "scientific": "Houbaropsis bengalensis"
+      },
+      {
+        "name": "Black-necked Stork",
+        "scientific": "Ephippiorhynchus asiaticus"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Lesser Adjutant",
+        "scientific": "Leptoptilos javanicus"
+      },
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica"
+      },
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      },
+      {
+        "name": "Swamp Francolin",
+        "scientific": "Ortygornis gularis"
+      },
+      {
+        "name": "Pallas's Fish Eagle",
+        "scientific": "Haliaeetus leucoryphus"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Mallard",
+        "scientific": "Anas platyrhynchos",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau, Mongolia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Laokhowa_Wildlife_Sanctuary",
+      "https://nagaon.assam.gov.in/tourist-place-detail/221",
+      "https://assamtribune.com/assam/assams-laokhowa-burhachapori-roar-back-over-15-tigers-5-rhinos-sighted-1623470"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "closed_period": "1 May to 31 October, for the monsoon floods",
+    "best_months": [
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://nagaon.assam.gov.in/tourist-place-detail/221"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Garajan range office (Laokhowa)",
+      "lat": 26.51,
+      "lng": 92.71,
+      "zones": [
+        "Laokhowa"
+      ],
+      "nearest_railway": {
+        "name": "Jakhalabandha",
+        "code": "JKB",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Guwahati",
+        "code": "GHY",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Tezpur (Salonibari)",
+        "iata": "TEZ",
+        "distance_km": 30
+      },
+      "highway": "NH 715 between Kaliabor and Tezpur, then local roads",
+      "nearest_town": "Nagaon (about 40 km)"
+    },
+    {
+      "name": "Dhania range office (Burhachapori)",
+      "lat": 26.51,
+      "lng": 92.69,
+      "zones": [
+        "Burhachapori",
+        "River islands"
+      ],
+      "nearest_railway": {
+        "name": "Jakhalabandha",
+        "code": "JKB",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Guwahati",
+        "code": "GHY",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Tezpur (Salonibari)",
+        "iata": "TEZ",
+        "distance_km": 30
+      },
+      "highway": "NH 715 between Kaliabor and Tezpur, then local roads",
+      "nearest_town": "Tezpur (about 40 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "boat",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visit with forest staff",
+        "time": null,
+        "months": "Nov–Apr",
+        "in_months": [
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "note": "No fixed start times are published. Agree the hour with the range office, and ask for first light."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry permit",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "No official fee is published. Ask the Nagaon office when you arrange the visit.",
+        "as_of": null
+      },
+      {
+        "item": "Jeep or boat trip",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "No official rate is published. Fix the price before the day.",
+        "as_of": null
+      }
+    ],
+    "extra_costs": "Forest staff can arrange lunch at a forest camp if you give notice. Expect to pay separately for the vehicle, boat and escort.",
+    "advance_booking_window": null,
+    "first_step": "Phone the Nagaon Wildlife Division on 03672-225632 to arrange the entry permit, an escort and a jeep or boat.",
+    "booking": {
+      "official_url": "https://nagaon.assam.gov.in/tourist-place-detail/221",
+      "authority": "Divisional Forest Officer, Nagaon Wildlife Division",
+      "note": "The website is for information only. The entry permit comes from the Nagaon Wildlife Division (03672-225632) or the range offices. Laokhowa range is 03672-247592. Nobody may go in without forest staff. Indian visitors need no Inner Line Permit for Assam.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://nagaon.assam.gov.in/tourist-place-detail/221",
+      "https://assamtourism.gov.in/Tezpur.php",
+      "https://assamtribune.com/assam/assams-laokhowa-burhachapori-roar-back-over-15-tigers-5-rhinos-sighted-1623470",
+      "https://assamtribune.com/assam/simalu-bloom-sets-stage-for-eco-tourism-push-in-nagaon-1607861",
+      "https://www.pratidintime.com/latest-assam-news-breaking-news-assam/kaziranga-records-highest-ever-tourist-footfall-of-468-lakh-in-202526-11889083"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Luit",
+        "address": "Tezpur",
+        "phone": null,
+        "website": null,
+        "note": "Named on an older Forest Department list. Look up the current phone number before you go."
+      },
+      {
+        "name": "Hotel Blue Star",
+        "address": "Tezpur",
+        "phone": null,
+        "website": null,
+        "note": "Named on an older Forest Department list. Look up the current phone number before you go."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Prashanti Tourist Lodge, Tezpur",
+        "address": "Jenkins Road, Tezpur",
+        "phone": "03712-221016",
+        "website": null,
+        "note": "State tourism lodge."
+      },
+      {
+        "name": "Prashanti Tourist Lodge, Nagaon",
+        "address": "Opposite the Circuit House, Nagaon",
+        "phone": "+91 60021 53583",
+        "website": null,
+        "note": "State tourism lodge."
+      }
+    ],
+    "sources": [
+      "https://nagaon.assam.gov.in/tourist-place-detail/221",
+      "https://assam.gov.in/citizen/atdc-properties"
+    ]
+  },
+  "rules": [
+    "Always stay with the forest staff",
+    "Stay in the vehicle unless told otherwise",
+    "Wear a life jacket on the river",
+    "Keep silent near animals",
+    "No plastic, music or drones",
+    "Do not leave the track in tall grass"
+  ],
+  "confidence_notes": "The November to April season comes from the district website, which has no date on it. Prices, jeep numbers and boat times are not published, so settle them by phone before you travel. Some office numbers are old. If Nagaon does not answer, ask at the state tourism lodge in Tezpur or Nagaon. Combine it with Kaziranga so the trip is not wasted.",
+  "research_notes": "Laokhowa 70.13 sq km, notified 1972. Burhachapori 44.06 sq km, 1995. The established year is for Laokhowa. January 2026 count: 54,961 wetland birds. Over 15 tigers and 5 rhinos reported in 2026. Elephant rides were launched at Burhachapori in November 2023 but nothing shows they still run, so they are not listed. The state-wide elephant rate since November 2025 is Rs 1,200 and Rs 2,000. Gate coordinates are the sanctuary points, not the office buildings. Railway choice is from the map. Swamp Francolin, Lesser Adjutant and Pallas's Fish Eagle are regional knowledge from the Kaziranga landscape. Western Assam Wildlife Division in Tezpur is 03712-268054. CHECK 31 December 2026: The Forest Department sanctuary page (forest.assam.gov.in/portlets/wildlife-sanctuary) now gives \"not found\", so it was removed as a link. Facts that came from it could not be read again. The old state lodge list link is dead and was swapped for the state portal list. Nagaon district page opens and confirms season, permit, compulsory forest staff and 03672-225632. It does not mention jeep drives. Only one travel guide does, so the summary now says to ask. Phones for Hotel Luit and Hotel Blue Star were removed because their only source was the dead page. The district page spells the range office Gorajan, other lists say Garajan. No 2026 closure found."
+}

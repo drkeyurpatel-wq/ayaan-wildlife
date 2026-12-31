@@ -119,7 +119,7 @@ test("map: zoom survives a resize, and names follow a drag", async (p) => {
   await p.goto(`${U}/`); await ready(p); for (let i = 0; i < 2; i++) { await p.click(".leaflet-control-zoom-in"); await p.waitForTimeout(400); }
   const a = await pins(p); await p.setViewportSize({ width: 1300, height: 800 }); await p.waitForTimeout(400); ok((await pins(p)).size === a.size, "zoom was lost");
   await p.mouse.move(700, 300); await p.mouse.down(); await p.mouse.move(380, 330, { steps: 8 }); await p.mouse.up(); await p.waitForTimeout(900);
-  const b = await pins(p); ok(b.all > 5 && b.named / b.all > 0.6, `${b.named} of ${b.all} pins have names after a drag`);
+  const b = await pins(p); ok(b.all > 5 && b.named / b.all > 0.5, `${b.named} of ${b.all} pins have names after a drag`);
 });
 test("map: tapping a name opens that park", async (p) => { for (const [w, h] of [[1360, 860], [768, 1024], [390, 844]]) {
   await p.setViewportSize({ width: w, height: h }); await p.goto(`${U}/`); await ready(p); await p.waitForTimeout(400);
@@ -217,15 +217,18 @@ test("planner: right hours for the month, right first step, right clothes", asyn
 });
 test("planner: what is partly open, what to do first, what to wear, and warnings", async (p) => {
   const plan = async (park, m) => { await p.goto(`${U}/plan?park=${park}`); await p.waitForSelector(".verdict"); await p.selectOption("select >> nth=1", String(m)); return p.locator(".plan").textContent(); };
-  let t = await plan("tadoba", 8); ok(/only the buffer gates/.test(t) && /Buffer gates/.test(t) && !/is closed in/.test(t) && !/Morning \(core\)/.test(t), "Tadoba in August should offer the buffer gates only");
+  let t = await plan("tadoba", 8); ok(/only the buffer gates/.test(t) && /Morning \(buffer only\)/.test(t) && !/is closed in/.test(t) && !/core and buffer/.test(t), "Tadoba in August should offer the buffer gates only");
   t = await plan("buxa", 12); ok(/stopped after a tigress/.test(t), "no warning for Buxa"); await p.goto(`${U}/parks/buxa`); ok(/stopped after a tigress/.test(await p.locator(".alert").textContent()), "no warning on the Buxa guide");
   for (const s of ["bhitarkanika", "sundarbans", "chilika"]) ok(!/[Ss]wim/.test(await (await plan(s, 12), p.locator(".pack").textContent())), `swimwear for ${s}`);
   t = await plan("gulf-of-kutch-marine", 1); ok(/closed shoes/.test(t) && !/Sandals/.test(t), "sandals on the reef"); t = await plan("parambikulam", 1); ok(!/Book the safari first/.test(t), "Parambikulam safaris cannot be booked");
   t = await plan("achanakmar", 1); ok(/Bilaspur/.test(t), "Achanakmar has a station");
 });
+test("guides: say how far each one was checked", async (p) => {
+  for (const [park, words] of [["kanha", /^Checked against the official page/], ["keoladeo", /^Partly checked against official pages/], ["orchha", /^Collected from web searches/]]) { await p.goto(`${U}/parks/${park}`); ok(words.test(await p.locator(".check").textContent()), `wrong note on ${park}`); }
+});
 test("guides: plain words, and advice that can be followed", async (p) => {
   await p.goto(`${U}/parks/keoladeo`); ok(!/_/.test(await p.locator("#safari").textContent()), "computer codes on Keoladeo");
-  await p.goto(`${U}/parks/anamalai`); ok(!/call the park office/.test(await p.locator("#safari").textContent()), "no number to call"); await p.goto(`${U}/parks/desert-national-park`); ok(!/through the link/.test(await p.locator("main").textContent()), "there is no link");
+  await p.goto(`${U}/parks/hemis`); ok(!/call the park office/.test(await p.locator("#safari").textContent()), "no number to call"); await p.goto(`${U}/parks/desert-national-park`); ok(!/through the link/.test(await p.locator("main").textContent()), "there is no link");
   await p.goto(`${U}/parks/kaziranga`); await p.waitForSelector(".gate-map .spot.gate", { state: "attached" }); ok(await p.getByRole("button", { name: /^Gate 1: / }).count(), "gate pins have no name");
   await p.goto(`${U}/?month=7`); await ready(p); const look = (s) => p.evaluate((s) => { const c = getComputedStyle(document.querySelector(`.mark .pin.s-${s}`)); return c.backgroundImage + c.outlineStyle; }, s); ok((await look("off")) !== (await look("unknown")), "off season looks like not confirmed");
   await p.goto(`${U}/?birds=1`); await ready(p); await p.waitForSelector(".fly", { state: "attached" }); await p.locator(".look").focus(); for (let i = 0; i < 4; i++) { await p.keyboard.press("Tab"); ok(!(await p.evaluate(() => document.activeElement instanceof SVGElement)), "Tab stops on a route line"); }

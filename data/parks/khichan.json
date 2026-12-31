@@ -1,0 +1,200 @@
+{
+  "slug": "khichan",
+  "name": "Khichan Demoiselle Crane Reserve",
+  "type": "conservation_reserve",
+  "designations": [
+    "Conservation Reserve (2023)",
+    "Ramsar Site (2025)",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Rajasthan",
+  "districts": [
+    "Phalodi"
+  ],
+  "center": {
+    "lat": 27.14,
+    "lng": 72.42
+  },
+  "area_sq_km": 2.92,
+  "established": 2023,
+  "alert": "This is a drought winter. The village ponds dried up in 2026 and were being refilled with canal water in December. Ask locally how many cranes are there before you make a long trip.",
+  "summary": "A desert village near Phalodi where people have fed wild cranes for generations. Most winters more than 20,000 Demoiselle Cranes come. At dawn they gather to eat grain at the village feeding ground, then move to the ponds. You watch on foot. There is no safari.",
+  "forest_types": [
+    "desert",
+    "wetland"
+  ],
+  "forest_notes": "Village ponds with sandy desert, scrub and salt pans around them.",
+  "flagship_species": [
+    "Demoiselle Crane"
+  ],
+  "mammals": [],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 159,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Demoiselle Crane",
+        "scientific": "Grus virgo",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia / Mongolia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://rsis.ramsar.org/ris/2568",
+      "https://indianwetlands.in/wp-content/uploads/briefdocuments/1749099521.pdf",
+      "https://en.wikipedia.org/wiki/Khichan"
+    ]
+  },
+  "season": {
+    "open_months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "The village is open all year, but the cranes are here only from about September to March.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Khichan",
+      "https://roundglasssustain.com/conservation/demoiselle-cranes-community-conservation",
+      "https://www.yorkshirecoastnature.co.uk/blog/561/spectacular-demoiselle-cranes-in-rajasthan"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Chugga Ghar, the village feeding ground",
+      "lat": 27.14,
+      "lng": 72.42,
+      "zones": [
+        "Feeding ground",
+        "Village ponds"
+      ],
+      "nearest_railway": {
+        "name": "Phalodi Junction",
+        "code": "PLCJ",
+        "distance_km": 5
+      },
+      "major_railway": {
+        "name": "Phalodi Junction",
+        "code": "PLCJ",
+        "distance_km": 5
+      },
+      "nearest_airport": {
+        "name": "Jodhpur Airport",
+        "iata": "JDH",
+        "distance_km": 139
+      },
+      "highway": null,
+      "nearest_town": "Phalodi (about 4 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Dawn feeding",
+        "time": "From first light, for about 90 minutes",
+        "months": "September to March",
+        "note": "Be in place before sunrise. The cranes come down only when it is quiet."
+      },
+      {
+        "name": "Cranes at the ponds",
+        "time": "Late morning to midday",
+        "months": "September to March",
+        "note": "The flocks drink and rest by the water. Watch from a distance."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "No entry fee is known. Villagers pay for the grain with donations, so a small gift is welcome.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Rajasthan Forest Department and the village of Khichan",
+      "note": "You do not need to book. Stay the night in Khichan or Phalodi so that you can arrive before sunrise. Ask your hotel about a local guide and an auto-rickshaw.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Ask your hotel how many cranes are coming, then book a night in Khichan or Phalodi.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Khichan",
+      "https://roundglasssustain.com/species/demoiselle-cranes-kheechan",
+      "https://www.yorkshirecoastnature.co.uk/blog/561/spectacular-demoiselle-cranes-in-rajasthan",
+      "https://www.onmanorama.com/lifestyle/news/2020/09/14/indian-village-protects-winged-visitors-himalayas.html",
+      "https://www.downtoearth.org.in/wildlife-biodiversity/drought-makes-demoiselle-crane-depart-rajasthan-in-days",
+      "https://www.patrika.com/jodhpur-news/jodhpur-khichan-lakes-will-get-canal-water-prt-21120213",
+      "https://www.patrika.com/jodhpur-news/jodhpur-ancient-heritage-comes-alive-amid-birdsong-prt-21330212"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Lal Niwas",
+        "address": "Dadha's Mohalla, Phalodi 342301",
+        "phone": null,
+        "website": null,
+        "note": "Heritage haveli hotel, about 5 km from Khichan."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Kurja Resort",
+        "address": "Bird View Point, Railway Station Road, Khichan 342301",
+        "phone": null,
+        "website": null,
+        "note": "In the village, close to the cranes."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://www.heritagehotelsofindia.com/rajasthan/lal-niwas-phalodi.html",
+      "https://www.bharatonline.com/hotels/jodhpur/welcomheritage-lal-niwas.php",
+      "https://www.booking.com/hotel/in/kurja-resort-khichan.en-gb.html"
+    ]
+  },
+  "rules": [
+    "Stay outside the feeding ground fence",
+    "Keep still and quiet, and never run at the birds",
+    "No drones and no flash",
+    "Do not feed the cranes yourself",
+    "Never touch a sick or dead bird. Tell the villagers or forest staff",
+    "Ask before you climb onto a family's roof"
+  ],
+  "confidence_notes": "Crane numbers change with water and weather, and many left nearby Jaisalmer early this season because of drought. Flocks were still flying over Khichan and resting at a village pond on 26 December 2026. No count has been published. Ask your hotel for the latest news before you travel. Exact feeding times are not published, so plan to arrive before sunrise.",
+  "research_notes": "Down To Earth, 2 December 2026: drought in Jaisalmer and Phalodi, ponds falling, tankers requested. Patrika, early December 2026: ponds had dried, canal water released two hours a day, tubewells planned. Patrika, 28 December 2026: cranes still seen at Khichan. No count found for this winter. Conservation reserve notified 26 April 2023. Ramsar site 2568; the RIS and BirdLife differ on dates and on 150 or 159 species. Kurjan festival ran 25 to 27 December 2026 (Patrika). Seven cranes died here in December 2024, bird flu or poison suspected (ETV Bharat). Phalodi is 3.4 to 5 km away. JDH code is general knowledge. Lal Niwas phone found was only a Delhi booking line. Mammal list left empty because no source named any for the village. CHECK 31 Dec 2026: Patrika report of 27 December 2026 added: flocks seen at the feeding ground and a pond the day before. Place, year and Ramsar status agree with Wikipedia and the Ramsar page. No bird flu or closure report found this winter."
+}

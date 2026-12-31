@@ -1,0 +1,342 @@
+{
+  "slug": "katepurna",
+  "name": "Katepurna Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife sanctuary"
+  ],
+  "state": "Maharashtra",
+  "districts": [
+    "Akola",
+    "Washim"
+  ],
+  "center": {
+    "lat": 20.43,
+    "lng": 77.14
+  },
+  "area_sq_km": 73.69,
+  "established": 1988,
+  "summary": "A quiet dry forest around the Katepurna reservoir, about 40 km south of Akola. It is known for the four-horned antelope and for ducks on the lake in winter. There is no regular jeep safari that you can book from home. You enter at the Wagha gate, use the watchtowers with a forest guard and watch birds from the lake shore.",
+  "forest_types": [
+    "dry_deciduous",
+    "wetland"
+  ],
+  "forest_notes": "Dry teak forest on low hills around a large irrigation lake. The trees are bare by March.",
+  "flagship_species": [
+    "Four-horned Antelope (Chousingha)",
+    "Northern Red Muntjac (Barking Deer)",
+    "Indian Peafowl"
+  ],
+  "mammals": [
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Bengal Monitor",
+    "Freshwater turtles"
+  ],
+  "birds": {
+    "species_count": 75,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Black-rumped Flameback",
+        "scientific": "Dinopium benghalense"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and the Tibetan Plateau",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Sandpiper",
+        "scientific": "Actitis hypoleucos",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "http://www.mahaecotourism.gov.in/ecotourism/sites/default/files/inline-files/Katepurna.pdf",
+      "https://akola.gov.in/en/tourist-place/katepurna/",
+      "https://moef.gov.in/uploads/2021/03/katepurna.pdf"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "The district office advises visits from October to June. From July to September forest tracks are muddy and the grass is tall.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://akola.gov.in/en/tourist-place/katepurna/",
+      "https://thelivenagpur.com/2026/05/24/wildlife-sanctuaries-to-stay-open-for-tourists-during-monsoon/",
+      "https://www.thehitavada.com//Encyc/2026/7/23/monsoon-tourism-in-wildlife-sanctuaries-challenged-.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Wagha gate",
+      "lat": 20.46,
+      "lng": 77.13,
+      "zones": [
+        "Watchtowers, children's park and forest rooms"
+      ],
+      "nearest_railway": {
+        "name": "Akola Junction",
+        "code": "AK",
+        "distance_km": 40
+      },
+      "major_railway": {
+        "name": "Akola Junction",
+        "code": "AK",
+        "distance_km": 40
+      },
+      "nearest_airport": {
+        "name": "Dr. Babasaheb Ambedkar International Airport, Nagpur",
+        "iata": "NAG",
+        "distance_km": 292
+      },
+      "highway": "Akola–Mangrulpir road (State Highway 69)",
+      "nearest_town": "Barshitakli; Akola (about 40 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "06:00–18:00",
+        "months": "Oct to Jun",
+        "note": "These hours come from a travel page, so check at the gate. A guard can take you to a watchtower.",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "prices": [],
+    "extra_costs": "Hire a car for the day from Akola. Carry food and water.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Divisional Forest Officer (Wildlife), Akola",
+      "note": "There is no online ticket for day visits, and fees are not published. Pay at the Wagha gate. The old website for rooms at the gate is no longer run by the reserve. To ask about rooms, call the Melghat Tiger Reserve office on 0721-2662792.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Hire a car in Akola and reach the Wagha gate early in the morning.",
+    "sources": [
+      "http://www.mahaecotourism.gov.in/ecotourism/en/katepurna-wildlife-sanctuary",
+      "http://www.mahaecotourism.gov.in/ecotourism/sites/default/files/inline-files/Katepurna.pdf",
+      "https://www.magicalmelghat.in/other-sanctuary",
+      "https://indiwildlife.blogspot.com/2026/01/katepurna-wildlife-sanctuary.html"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Jasnagra",
+        "address": "Near the railway station, Gaddam Plot, Ramdaspeth, Akola",
+        "phone": null,
+        "website": null,
+        "note": "City hotel a short walk from Akola station."
+      },
+      {
+        "name": "Hotel SR Executive",
+        "address": "Gaddam Plot Road, near the railway station, Ramdaspeth, Akola 444005",
+        "phone": null,
+        "website": null,
+        "note": "City hotel two minutes from the station."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Forest rooms and dormitory, Wagha gate",
+        "address": "Wagha gate, Katepurna Wildlife Sanctuary",
+        "phone": null,
+        "website": null,
+        "note": "Six rooms and dormitories run by the forest department. Call the Melghat Tiger Reserve office on 0721-2662792 to ask how to reserve."
+      }
+    ],
+    "sources": [
+      "https://www.magicalmelghat.in/other-sanctuary"
+    ]
+  },
+  "rules": [
+    "Do not walk in the forest without a guard.",
+    "Keep quiet and still on the watchtowers.",
+    "No swimming in the reservoir.",
+    "Take all litter home."
+  ],
+  "confidence_notes": "Entry fees and opening hours are not officially published, so carry cash and arrive early. The Akola district office says there is nowhere to stay nearby, while the Melghat reserve lists rooms at the Wagha gate. Reserve by phone before you travel, or stay in Akola. Do not count on hiring a jeep at the gate.",
+  "research_notes": "Centre and Wagha gate coordinates are approximate, from general knowledge of the reservoir at Mahan; one listing gives 20.65, 77.00, which is too close to Akola to match the 40 km distance. Established 1988 is general knowledge. Area 73.69 sq km from Vajiram and list sources; others say 38 to 105. A blog names a Fetra gate on the Washim side and access from the Mahan dam side. Timings 06:00-18:00 from travel pages only; others say 11:00-17:00. Blackbuck, wolf, hyena, leopard from mahaecotourism. Bird names beyond peafowl are typical of central Indian reservoirs, no site checklist seen; ruddy shelduck recorded at Upper Morna reservoir nearby. mahaecotourism office Nagpur +91-712-2978844 (old page). Station distance 37 or 40 km. Changes 2026-12-31: The reserve's old room booking address (magicalmelghat dot com) is for sale on a domain market today, so removed everywhere; the official magicalmelghat.in still points to it. Gazette of 12 March 2021 confirms Akola and Washim, 73.69 sq km and 75 bird species. Airport 292 km per the reserve site. Jasnagra number and hotel agent links removed. Dam is at 20.480, 77.157 (Wikipedia), which fits the centre given."
+}

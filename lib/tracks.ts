@@ -20,6 +20,7 @@ export const TRACK_SVG: Record<Track, string> = {
 export function trackFor(flagship: string[]): Track {
   for (const name of flagship) {
     const s = name.toLowerCase();
+    if (/dinosaur/.test(s)) return "bird"; // a three-toed print, like many dinosaurs left
     if (/flower|orchid|poppy|rhododendron|lotus/.test(s)) return "flower";
     if (/crocodile|gharial|mugger|turtle|terrapin|lizard|cobra|python/.test(s)) return "reptile";
     if (/dolphin|dugong|coral|reef|\bfish|whale|manta|octopus|puffer/.test(s)) return "fish";

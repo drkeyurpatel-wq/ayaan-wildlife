@@ -1,0 +1,395 @@
+{
+  "slug": "malabar",
+  "name": "Malabar Wildlife Sanctuary (Kakkayam)",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Part of the Nilgiri Biosphere Reserve",
+    "Part of Wayanad Elephant Reserve"
+  ],
+  "state": "Kerala",
+  "districts": [
+    "Kozhikode"
+  ],
+  "center": {
+    "lat": 11.55,
+    "lng": 75.92
+  },
+  "area_sq_km": 74.22,
+  "established": 2010,
+  "summary": "Steep rainforest above the Kakkayam reservoir, in the hills east of Kozhikode. There is no safari. You drive up a winding ghat road to the dam, take the forest path to Urakkuzhi waterfall, and can ride a speedboat on the lake when the water is high. It is a green day out, not a place to expect big animals.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen",
+    "moist_deciduous"
+  ],
+  "forest_notes": "Wet evergreen forest on steep slopes, with semi-evergreen and moist deciduous forest below.",
+  "flagship_species": [
+    "Malabar Grey Hornbill",
+    "Gaur",
+    "Indian Giant Squirrel"
+  ],
+  "mammals": [
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgiri Langur",
+      "scientific": "Semnopithecus johnii",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Muntjac (Barking Deer)",
+      "scientific": "Muntiacus muntjak",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Giant Flying Squirrel",
+      "scientific": "Petaurista philippensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Dhole",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "King Cobra",
+    "Malabar Pit Viper",
+    "Deccan Mahseer (fish)",
+    "Malabar Tree Nymph butterfly"
+  ],
+  "birds": {
+    "species_count": 179,
+    "resident": [
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "Malabar Parakeet",
+        "scientific": "Psittacula columboides"
+      },
+      {
+        "name": "White-bellied Treepie",
+        "scientific": "Dendrocitta leucogastra"
+      },
+      {
+        "name": "Malabar Whistling Thrush",
+        "scientific": "Myophonus horsfieldii"
+      },
+      {
+        "name": "White-cheeked Barbet",
+        "scientific": "Psilopogon viridis"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Red-whiskered Bulbul",
+        "scientific": "Pycnonotus jocosus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Brown-breasted Flycatcher",
+        "scientific": "Muscicapa muttui",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "North-east India and China",
+        "flyway": null
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayan foothills and central India",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://www.indianetzone.com/malabar_wildlife_sanctuary",
+      "https://keralatriptvm.blogspot.com/2012/07/malabar-wildlife-sanctuary-kerala-trip.html",
+      "https://ebird.org/india/hotspot/L3287344/media?yr=all&m="
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is announced. All forest and lake sites here shut on red-alert rain days. The boats also stop when the reservoir is low, as they did for two weeks before 6 July 2026.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.keralatourism.org/ecotourism/trekking-programs/urakkuzhi-trekking/39",
+      "https://www.onmanorama.com/travel/travel-news/2024/05/12/kakkayam-eco-tourism-centre-urakkuzhi-waterfalls.html",
+      "https://www.onmanorama.com/news/kerala/2026/07/06/rising-waters-revive-boating-at-kakkayam-dam0.html",
+      "https://keralakaumudi.com/en/kerala/general/tourist-destinations-closed-across-kerala-amid-heavy-rain-1786487"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Kakkayam dam and ecotourism centre",
+      "lat": 11.55,
+      "lng": 75.93,
+      "zones": [
+        "Urakkuzhi waterfall path",
+        "Dam viewpoint",
+        "Speedboats"
+      ],
+      "nearest_railway": {
+        "name": "Quilandy (Koyilandy)",
+        "code": "QLD",
+        "distance_km": 45
+      },
+      "major_railway": {
+        "name": "Kozhikode",
+        "code": "CLT",
+        "distance_km": 65
+      },
+      "nearest_airport": {
+        "name": "Calicut International",
+        "iata": "CCJ",
+        "distance_km": 80
+      },
+      "highway": "State road from Balussery through Kakkayam village, then the ghat road",
+      "nearest_town": "Balussery (about 30 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking",
+      "boat"
+    ],
+    "first_step": "Ring the Forest Range Officer on 8547602830 to ask if the waterfall path is open that day.",
+    "slots": [
+      {
+        "name": "Urakkuzhi waterfall walk",
+        "time": "10:00–17:00",
+        "months": "All year, best Sep–Jan",
+        "note": "Go with the forest staff. Start by early afternoon, as mist and rain build up later."
+      },
+      {
+        "name": "Speedboat on the reservoir",
+        "time": "Daytime, ask at the counter",
+        "months": "When the water is high enough",
+        "note": "Run by the electricity board’s tourism wing, with its own ticket."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Forest ecotourism entry, adult",
+        "indian_inr": 40,
+        "foreigner_inr": 60,
+        "note": "Child ₹20. One travel guide gives ₹300 for foreign visitors, so carry extra cash.",
+        "as_of": "Kerala Tourism page, December 2026 (page undated)"
+      },
+      {
+        "item": "Dam and boating area entry, per person",
+        "indian_inr": 20,
+        "foreigner_inr": null,
+        "note": "A separate ticket. The boat ride costs extra.",
+        "as_of": "Travel guides (undated)"
+      }
+    ],
+    "extra_costs": "There are two ticket counters, one for the forest and one for the dam. A car or jeep is easiest for the last climb.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Kerala Forest and Wildlife Department (Peruvannamuzhi range)",
+      "note": "No online booking was found for Kakkayam. The state forest department has an ecotourism website, but it is not confirmed that Kakkayam visits are sold there. Buy tickets at the counter. For help, ring the Range Officer on 8547602830 or the Section Forest Officer on 8547602835.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.keralatourism.org/ecotourism/trekking-programs/urakkuzhi-trekking/39",
+      "https://www.keralatourism.org/ecotourism/contact-us",
+      "https://www.onmanorama.com/travel/travel-news/2024/05/12/kakkayam-eco-tourism-centre-urakkuzhi-waterfalls.html",
+      "https://www.onmanorama.com/news/kerala/2026/07/06/rising-waters-revive-boating-at-kakkayam-dam0.html",
+      "https://keralahydeltourism.com/articles/view/Kakkayam-Reservoir/1",
+      "https://traveltriangle.com/kerala-tourism/kozhikode/things-to-do/kakkayam/entry-fees"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Vayalada Garden Resort",
+        "address": "Vayalada Viewpoint Road, Balussery, Koyilandy 673574",
+        "phone": null,
+        "website": null,
+        "note": "Hill resort on the Balussery side. No phone number listed."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "The Kakkayam Valley River View Homestay",
+        "address": "Kariyathumpara, Koorachundu, Kozhikode 673527",
+        "phone": "+91 94961 34813",
+        "website": "https://www.keralatourism.org/homestays/the-kakkayam-valley-river-view-homestay/3828",
+        "note": "Family homestay near the foot of the ghat road, on the Kerala Tourism homestay list."
+      }
+    ],
+    "sources": [
+      "https://www.keralatourism.org/homestays/the-kakkayam-valley-river-view-homestay/3828",
+      "https://be.hotels.com/ho3896772416"
+    ]
+  },
+  "rules": [
+    "Stay with the group and on the path",
+    "Never walk up to gaur, even if they look calm",
+    "Do not bathe at the top of the waterfall",
+    "Drive slowly on the ghat road and avoid it after dark",
+    "Carry leech socks in the rains"
+  ],
+  "confidence_notes": "A gaur attacked visitors here in January 2024 and the site stayed shut until May 2024, so follow the guards and keep children close. The forest and the dam have separate tickets, and one can be open when the other is shut. In the monsoon, check the district rain alert before you drive up.",
+  "research_notes": "CENTRE: Wikipedia's sanctuary point (11.44/75.69) is on the coast, so the Kakkayam dam point is used. ESTABLISHED about 2009-2010, but no page seen states the year, so null. SPECIES: 179 birds, 41 mammals, 143 butterflies and 52 fish come from tourism and blog pages, not a survey. FEES: ₹40/₹20 child/₹60 foreigner (Kerala Tourism); ₹300 foreigner (TravelTriangle). HYDEL charge about ₹20. RAIN CLOSURE article in Kerala Kaumudi names Kakkayam and Kariyathumpara, date not shown, probably 2026. No November-December 2026 news found. Peruvannamuzhi dam (11.58/75.82) is close by and was renovated in 2025, but fees and hours were not found. Mammal list is from general knowledge of these hills except gaur. Coordinates, road distances, station and airport codes, IUCN categories, sighting chances, migrant months and parts of the species lists are general reference details, approximate, and were not each confirmed on a page. Apart from Wikipedia and the pages named as read in the check below, web facts were read as summaries of the pages, not on the pages themselves.\nCHECK 2026-12-31:\n- Read the Kerala Tourism Urakkuzhi page: ₹40, child ₹20, foreigner ₹60, 10:00-17:00, both forest phone numbers. All match the record.\n- official_url set to null: the state portal showed only an error page and no source naming Kakkayam on it was found.\n- Established set to 2010: intention notification 5 June 2009 (CAG report), opened August 2010, and Wikipedia lists 2010. The final notification had not been issued by February 2018.\n- No closure found for November or December 2026."
+}

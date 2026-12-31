@@ -1,0 +1,328 @@
+{
+  "slug": "balaram-ambaji",
+  "name": "Balaram Ambaji Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Gujarat",
+  "districts": [
+    "Banaskantha"
+  ],
+  "center": {
+    "lat": 24.36,
+    "lng": 72.64
+  },
+  "area_sq_km": 542.08,
+  "established": 1989,
+  "summary": "Rugged Aravalli hills between the Balaram and Ambaji temples, on the Rajasthan border. Most visitors come for the temples and add a short daytime walk or a drive through the hills. There is no organised wildlife safari.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Dry Aravalli hill forest and thorn scrub, with about 480 kinds of plants.",
+  "flagship_species": [
+    "Sloth Bear"
+  ],
+  "mammals": [
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Small Indian Civet",
+      "scientific": "Viverricula indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Honey Badger (Ratel)",
+      "scientific": "Mellivora capensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Monitor lizard",
+    "Indian Star Tortoise"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Red-vented Bulbul",
+        "scientific": "Pycnonotus cafer"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://gujarattourism.com/north-zone/banaskantha/balaram-ambaji-wildlife-sanctuary.html",
+      "https://forests.gujarat.gov.in/balaram-sanctuary.htm"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Usually 16 June – 15 October (monsoon). In 2026 Gujarat's sanctuaries reopened early, on 9 October.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://deshgujarat.com/2026/10/07/all-wildlife-sanctuaries-and-national-parks-in-gujarat-to-reopen-for-tourists-on-october-9/",
+      "https://deshgujarat.com/2025/06/12/all-sanctuaries-national-parks-in-gujarat-to-remain-shut-for-tourists-during-monsoon/",
+      "https://forests.gujarat.gov.in/balaram-sanctuary.htm",
+      "https://gujarattourism.com/north-zone/banaskantha/balaram-ambaji-wildlife-sanctuary.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Balaram side, Chitrasani",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Balaram temple and river valley"
+      ],
+      "nearest_railway": {
+        "name": "Palanpur Junction",
+        "code": "PNU",
+        "distance_km": 20
+      },
+      "major_railway": {
+        "name": "Palanpur Junction",
+        "code": "PNU",
+        "distance_km": 20
+      },
+      "nearest_airport": {
+        "name": "Sardar Vallabhbhai Patel International, Ahmedabad",
+        "iata": "AMD",
+        "distance_km": 150
+      },
+      "highway": "Palanpur–Abu Road highway",
+      "nearest_town": "Palanpur"
+    },
+    {
+      "name": "Ambaji side",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Ambaji and Danta hills"
+      ],
+      "nearest_railway": {
+        "name": "Abu Road",
+        "code": "ABR",
+        "distance_km": 20
+      },
+      "major_railway": {
+        "name": "Palanpur Junction",
+        "code": "PNU",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Sardar Vallabhbhai Patel International, Ahmedabad",
+        "iata": "AMD",
+        "distance_km": 150
+      },
+      "highway": null,
+      "nearest_town": "Ambaji"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Daytime walks",
+        "time": "Early morning or late afternoon, in daylight only",
+        "months": "All open months",
+        "note": "There are no fixed departures. Arrange a guide through the forest office."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "No official fee is published, and travel guides disagree. Carry cash.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Gujarat Forest Department, Banaskantha Division, Palanpur",
+      "note": "No safari or permit is sold online. Phone the forest office in Palanpur on 02742-257084 to ask which walks are allowed and to arrange a guide.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Phone the Palanpur forest office on 02742-257084 to ask about a guided walk.",
+    "sources": [
+      "https://forests.gujarat.gov.in/balaram-sanctuary.htm",
+      "https://gujarattourism.com/north-zone/banaskantha/balaram-ambaji-wildlife-sanctuary.html",
+      "https://gujarattourism.com/tripplanner/details/1682",
+      "https://en.wikipedia.org/wiki/Balaram_Ambaji_Wildlife_Sanctuary"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Balaram Palace Resort",
+        "address": "Chitrasani village, off the Abu–Palanpur highway, Banaskantha",
+        "phone": "+91 2742 284278",
+        "website": null,
+        "note": "Heritage palace hotel. The phone comes from a local city website, so confirm it before you travel."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Lajwanti",
+        "address": "Highway Circle, Palanpur 385001",
+        "phone": "+91 2742 257200",
+        "website": null,
+        "note": "Phone comes from a local city website, so confirm it before you travel."
+      },
+      {
+        "name": "Lords Eco Inn Ambaji",
+        "address": "Plot 107, Ambaji Highway, opposite Ambaji Police Station, Ambaji 385110",
+        "phone": null,
+        "website": null,
+        "note": "Handy for the temple and the Ambaji hills."
+      },
+      {
+        "name": "Hotel Ambaji International",
+        "address": "Near Ambaji bus stop, Ambaji 385110",
+        "phone": null,
+        "website": null,
+        "note": "Simple hotel close to the bus stop."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://palanpuronline.com/where_to_stay.aspx",
+      "https://cvent.com/venues/palanpur/hotel/hotel-lajwanti/venue-7205d7fc-9769-412a-82e5-d9b4d6766b73",
+      "https://traveldhamaka.com/hotel/hotel/lords-eco-inn-ambaji-hotel",
+      "https://www.expedia.com/es/Danta-Hoteles-Hotel-Ambaji-International.h25010519.Informacion-Hotel"
+    ]
+  },
+  "rules": [
+    "Walk only in daylight, in a group and with a guide",
+    "Keep children close and make some noise on bends, so a bear hears you",
+    "Never approach a bear",
+    "Do not feed the monkeys at the temples",
+    "No littering"
+  ],
+  "confidence_notes": "Do not walk into the hills alone. A sloth bear killed three people near here in 2016. There is no organised safari, so phone the Palanpur forest office first and ask for a guide. No official entry fee is published, and travel guides disagree on the amount.",
+  "research_notes": "The Forest Department page says organised eco-tourism does not exist here. Fees in guides vary (₹10/₹100 or ₹20) and were left out. Highway is the old NH 14, number not confirmed. Honey badger from a Feb 2017 photo. Spoonbill and vultures are listed as rare visitors by Gujarat Tourism. Pride Resort Ambaji was left out because its two published numbers differ. No 2026 visitor news found. CHECK 31 Dec 2026: Ahmedabad airport 150 km and Abu Road 20 km added. Area, year, phone and animals agree with the Forest Department page; point agrees with Wikipedia. No closure or 2026 visitor news found."
+}

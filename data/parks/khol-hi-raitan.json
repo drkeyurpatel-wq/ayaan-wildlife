@@ -1,0 +1,284 @@
+{
+  "slug": "khol-hi-raitan",
+  "name": "Khol Hi-Raitan Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Haryana",
+  "districts": [
+    "Panchkula"
+  ],
+  "center": {
+    "lat": 30.76,
+    "lng": 76.9
+  },
+  "area_sq_km": 48.83,
+  "established": 2004,
+  "alert": null,
+  "summary": "Khol Hi-Raitan is a stretch of low Shivalik hills that begins right beside Panchkula. There is no safari. Families usually drive up the Morni road through the forest, stop for birds and views, and carry on to Morni village and the Tikkar Taal lakes. Morni's old fort has a small nature museum. Leopards live in these hills, but you are far more likely to see monkeys, langurs and forest birds.",
+  "forest_types": [
+    "dry_deciduous",
+    "subtropical_pine"
+  ],
+  "forest_notes": "Dry mixed forest and scrub on steep, crumbly hills. Pine trees appear higher up towards Morni.",
+  "flagship_species": [
+    "Indian Leopard",
+    "Sambar",
+    "Red Junglefowl"
+  ],
+  "mammals": [
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Grey Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://wildlife.haryanaforest.gov.in/places-centres/khol-hi-raitan-wildlife-sanctuary/",
+      "https://en.wikipedia.org/wiki/Morni",
+      "https://ebird.org/hotspot/L4959997"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "closed_period": "No official closing dates are published. In the monsoon the hill road is prone to landslides and the streams rise. Another Haryana park, Kalesar, closes from July to September, so check before a rainy season visit.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://wildlife.haryanaforest.gov.in/places-centres/khol-hi-raitan-wildlife-sanctuary/"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Panchkula side, Morni road",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Morni road",
+        "Lower hills"
+      ],
+      "nearest_railway": {
+        "name": "Chandigarh Junction",
+        "code": "CDG",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Chandigarh Junction",
+        "code": "CDG",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Shaheed Bhagat Singh International Airport, Chandigarh",
+        "iata": "IXC",
+        "distance_km": null
+      },
+      "highway": "Panchkula–Morni road",
+      "nearest_town": "Panchkula"
+    },
+    {
+      "name": "Morni village",
+      "lat": 30.7,
+      "lng": 77.08,
+      "zones": [
+        "Morni Fort nature museum",
+        "Tikkar Taal lakes nearby"
+      ],
+      "nearest_railway": {
+        "name": "Chandigarh Junction",
+        "code": "CDG",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Chandigarh Junction",
+        "code": "CDG",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Shaheed Bhagat Singh International Airport, Chandigarh",
+        "iata": "IXC",
+        "distance_km": null
+      },
+      "highway": "Panchkula–Morni road",
+      "nearest_town": "Morni"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [],
+    "prices": [],
+    "extra_costs": "You need your own car or a taxi. Morni is about 35 km from Panchkula.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Haryana Forest Department, Divisional Wildlife Officer, Panchkula",
+      "note": "There is no booking site or published ticket. To walk inside the sanctuary rather than drive past it, ask the Divisional Wildlife Officer, Morni Road T-point, Panchkula, on 01733-255000. Ask about permission, safe paths and recent leopard activity.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://wildlife.haryanaforest.gov.in/places-centres/khol-hi-raitan-wildlife-sanctuary/",
+      "https://haryanaforest.gov.in/contact-list-of-divisional-forest-officers/",
+      "https://haryanaforest.gov.in/en-us/Adoption-of-Animals-Birds"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null,
+    "first_step": "Call the wildlife office in Panchkula if you want to walk in the forest. For a drive to Morni, just set out early."
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Holiday Inn Chandigarh Panchkula",
+        "address": "City Centre, Sector 3, Panchkula, Haryana 134109",
+        "phone": "+91 172-396-6666",
+        "website": "https://www.ihg.com/holidayinn/hotels/us/en/panchkula/ixcpa/hoteldetail.html",
+        "note": "City hotel close to the start of the Morni road."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Mountain Quail Tourist Complex",
+        "address": "Morni, Panchkula district, Haryana 134205",
+        "phone": "9803770070",
+        "website": "https://haryanatourism.gov.in/?p=1813",
+        "note": "Haryana Tourism rooms in Morni village."
+      },
+      {
+        "name": "Tikkar Taal, Haryana Tourism",
+        "address": "Tikkar Taal, Morni, Panchkula district, Haryana 134205",
+        "phone": "9466636541",
+        "website": "https://haryanatourism.gov.in/?p=1827",
+        "note": "State tourism rooms beside the lakes."
+      },
+      {
+        "name": "Pinjore Gardens (Yadavindra Gardens)",
+        "address": "Kalka–Shimla Road, Pinjore, Haryana 134102",
+        "phone": "01733-231877",
+        "website": "https://haryanatourism.gov.in/wp-content/uploads/2024/09/Resortscontactdetails.pdf",
+        "note": "State tourism rooms at the historic gardens."
+      }
+    ],
+    "sources": [
+      "https://haryanatourism.gov.in/?p=1813",
+      "https://haryanatourism.gov.in/?p=1827",
+      "https://haryanatourism.gov.in/wp-content/uploads/2024/09/Resortscontactdetails.pdf",
+      "https://www.ihg.com/holidayinn/hotels/us/en/panchkula/ixcpa/hoteldetail.html"
+    ]
+  },
+  "rules": [
+    "Be out of the forest before dark",
+    "Keep small children close, as leopards live here",
+    "Do not feed monkeys",
+    "Do not leave the road without permission",
+    "No fires or loud music"
+  ],
+  "confidence_notes": "No official opening hours or entry fee are published. Some websites give hours or a Tuesday closing day, but we could not confirm them and they may belong to another park. Call the Panchkula wildlife office before planning a walk. The Morni drive does not depend on this. Elephants are named in some guides, but do not expect them.",
+  "research_notes": "Asian Elephant is listed on Wikipedia but doubtful as a resident, so left off the mammal list. Barking deer and goral come from an old census. First notified 10 Dec 2004, second notification 2007. Kalij Pheasant and Red Junglefowl: bred and released at the Morni pheasant centre per Wikipedia; not on an official list for the sanctuary itself. eBird Morni Hills hotspot has about 245 species, not used as the sanctuary count. A tourism page lists 2026 homestays, but the one near Tikkar is a private mobile, so left out. Tikkar Taal deluxe room ₹2,499 plus tax seen on state site. The Tikkar number also appears against Pinjore in a 2024 list. Landslide risk is general knowledge.\nSecond check 2026-12-31:\n- The cited contact page does not carry 01733-255000. Swapped for two forest department pages that do, one of which also gives the Morni Road T-point address.\n- Removed a travel agent page and an event booking page from the sources.\n- Centre, 48.83 sq km and 2004 match other sources. No 2026 closure found. The official page gives no hours or fee."
+}

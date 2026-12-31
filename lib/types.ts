@@ -41,7 +41,8 @@ export interface Park {
     /** The planner's first step, where the usual wording would be wrong for this park. */
     first_step?: string;
     booking: Booking;
-    sources: string[]; last_verified?: string | null; collected_on?: string | null;
+    /** compared_on: some details were compared with an official page that day, but not all could be confirmed. */
+    sources: string[]; last_verified?: string | null; compared_on?: string | null; collected_on?: string | null;
   };
   stays: { premium: Stay[]; budget: Stay[]; homestay_or_government: Stay[]; sources: string[] };
   rules: string[]; confidence_notes?: string | null;

@@ -1,0 +1,346 @@
+{
+  "slug": "rajgir",
+  "name": "Rajgir (Pant) Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Bihar",
+  "districts": [
+    "Nalanda"
+  ],
+  "center": {
+    "lat": 24.99,
+    "lng": 85.42
+  },
+  "area_sq_km": 35.84,
+  "established": 1978,
+  "alert": "For 31 December 2026 to 3 January 2027, safari and glass bridge tickets are online only and there are no group bookings. For later dates, check the official site for the current rules. Fog can also shorten winter opening hours, so look again on the morning of your visit.",
+  "summary": "This forest covers the five hills around the ancient town of Rajgir. Most families come for two ticketed parks inside it. At the Zoo Safari a closed bus takes you through large fenced areas with captive tigers, lions, bears and deer. The Nature Safari has forest walks, a glass bridge and rides. Truly wild animals here are mostly langurs, macaques, nilgai and birds. You can also cycle or take a horse cart to the quiet Ghora Katora lake.",
+  "forest_types": [
+    "dry_deciduous",
+    "moist_deciduous"
+  ],
+  "forest_notes": "Mixed deciduous forest and bamboo on five rocky hills. Hot springs and old stone walls lie among the trees.",
+  "flagship_species": [
+    "Nilgai",
+    "Chital (Spotted Deer)",
+    "Red Junglefowl"
+  ],
+  "mammals": [
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Grey Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian rock python",
+    "39 kinds of reptiles",
+    "51 kinds of butterflies"
+  ],
+  "birds": {
+    "species_count": 183,
+    "resident": [
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pant_Wildlife_Sanctuary",
+      "https://tourism.bihar.gov.in/en/destinations/nalanda/ghora-katora"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "The safari parks run all year, but hours are cut in extreme heat and rides stop in rain or strong wind. They have closed for a day or two around Holi and Dussehra.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": "Monday for the Zoo Safari. Some guides say the Nature Safari closes too, so check your date",
+    "sources": [
+      "https://rajgirsafari.bihar.gov.in/",
+      "https://rajgirsafari.bihar.gov.in/faq",
+      "https://patnapress.com/rajgir-safari-to-shut-for-two-days-amid-holi-celebrations/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Rajgir Zoo Safari and Nature Safari ticket gate",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Zoo Safari",
+        "Nature Safari",
+        "Glass bridge"
+      ],
+      "nearest_railway": {
+        "name": "Rajgir",
+        "code": "RGD",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Gaya Junction",
+        "code": "GAYA",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Gaya",
+        "iata": "GAY",
+        "distance_km": null
+      },
+      "highway": "Rajgir–Gaya road",
+      "nearest_town": "Rajgir"
+    },
+    {
+      "name": "Ghora Katora lake",
+      "lat": 25.02,
+      "lng": 85.5,
+      "zones": [
+        "Lake",
+        "Forest road from Rajgir"
+      ],
+      "nearest_railway": {
+        "name": "Rajgir",
+        "code": "RGD",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Gaya Junction",
+        "code": "GAYA",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Gaya",
+        "iata": "GAY",
+        "distance_km": null
+      },
+      "highway": "6.5 km forest road, closed to motor vehicles",
+      "nearest_town": "Rajgir"
+    }
+  ],
+  "safari": {
+    "types": [
+      "bus",
+      "walking",
+      "bicycle"
+    ],
+    "slots": [
+      {
+        "name": "Zoo Safari",
+        "time": "07:00–15:00",
+        "months": "All year",
+        "note": "Closed bus through fenced areas with captive animals. Hours may be shorter in summer heat and winter fog."
+      },
+      {
+        "name": "Nature Safari and glass bridge",
+        "time": "07:00–15:00",
+        "months": "All year",
+        "note": "Depends on the weather. One official page gives 09:00–17:00 for the glass bridge, so follow the time on your ticket."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Zoo Safari, per person",
+        "indian_inr": 250,
+        "foreigner_inr": null,
+        "note": "The same price is shown for children from age 2. No separate foreigner price is given.",
+        "as_of": "Official booking site, seen December 2026"
+      },
+      {
+        "item": "Nature Safari with glass bridge",
+        "indian_inr": 300,
+        "foreigner_inr": null,
+        "note": "For ages 4 and up who are at least 100 cm tall.",
+        "as_of": "Official booking site, seen December 2026"
+      },
+      {
+        "item": "Nature Safari for small children",
+        "indian_inr": 150,
+        "foreigner_inr": null,
+        "note": "Ages 2 to under 4, or under 100 cm. The glass bridge is not included. Under 2s are free.",
+        "as_of": "Official booking site, seen December 2026"
+      },
+      {
+        "item": "Zip line",
+        "indian_inr": 100,
+        "foreigner_inr": null,
+        "note": "Paid on top of the Nature Safari ticket. For ages 15 and up, weighing 40 to 80 kg.",
+        "as_of": "Official booking site, seen December 2026"
+      },
+      {
+        "item": "Sky biking, double",
+        "indian_inr": 100,
+        "foreigner_inr": null,
+        "note": "Paid on top of the Nature Safari ticket. For ages 10 and up.",
+        "as_of": "Official booking site, seen December 2026"
+      }
+    ],
+    "extra_costs": "At Ghora Katora, the bicycle or horse cart and the paddle boat cost extra. Agree the fare first.",
+    "advance_booking_window": "7 days on the official help page. The home page says 5 days",
+    "booking": {
+      "official_url": "https://rajgirsafari.bihar.gov.in/",
+      "authority": "Bihar Environment, Forest & Climate Change Department",
+      "note": "This is the only official site for the Zoo Safari, Nature Safari and glass bridge. Fake booking sites have appeared, so type the address yourself. Tickets cannot be moved or refunded, and ID is checked. On normal days some tickets are sold at Gate 5 from 07:00, up to four per person.",
+      "confirmed_official": true,
+      "online": true
+    },
+    "sources": [
+      "https://rajgirsafari.bihar.gov.in/",
+      "https://rajgirzoosafari.bihar.gov.in/ticketing/",
+      "https://rajgirsafari.bihar.gov.in/faq",
+      "https://rajgirsafari.bihar.gov.in/zoo-safari",
+      "https://rajgirsafari.bihar.gov.in/nature-safari",
+      "https://rajgirsafari.bihar.gov.in/attraction/glass-bridge",
+      "https://rajgirsafari.bihar.gov.in/group-booking",
+      "https://tourism.bihar.gov.in/en/destinations/nalanda/ghora-katora"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": "2026-12-31",
+    "first_step": "Book Zoo Safari and Nature Safari tickets on the official site as soon as your date opens."
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Indo Hokke Hotel",
+        "address": "Rajgir, Nalanda district, Bihar",
+        "phone": "06112-255245",
+        "website": null,
+        "note": "Large hotel on the state's approved list."
+      },
+      {
+        "name": "The Rajgir Residency",
+        "address": "Rajgir, Nalanda district, Bihar",
+        "phone": "06112-255404",
+        "website": null,
+        "note": "Hotel on the state's approved list."
+      },
+      {
+        "name": "Hotel Gargee Grand Resort",
+        "address": "Rajgir, Nalanda district, Bihar",
+        "phone": "9771420512",
+        "website": null,
+        "note": "Resort on the state's approved list."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Siddharth",
+        "address": "Rajgir, Nalanda district, Bihar",
+        "phone": "06112-255216",
+        "website": null,
+        "note": "Hotel on the state's approved list."
+      },
+      {
+        "name": "Mamta Hotel",
+        "address": "Dharamshala Road, Rajgir, Bihar",
+        "phone": "06112-255044",
+        "website": null,
+        "note": "Simple hotel on the state's approved list."
+      },
+      {
+        "name": "Rajgir Guest House",
+        "address": "College Road, Rajgir, Bihar",
+        "phone": "9334981100",
+        "website": null,
+        "note": "Guest house on the state's approved list."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Hotel Tathagat Ashok",
+        "address": "Veerayatan Road, near Pandu Pokhar, Rajgir, Bihar 803116",
+        "phone": null,
+        "website": null,
+        "note": "State tourism hotel. We have no confirmed phone number."
+      }
+    ],
+    "sources": [
+      "https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/updated-apporved-hotel-list-12-10-2023.pdf"
+    ]
+  },
+  "rules": [
+    "Stay inside the bus on the Zoo Safari",
+    "Do not feed monkeys or carry open food",
+    "Children need a height check for the glass bridge and rides",
+    "Use only the official booking site",
+    "No plastic in the forest"
+  ],
+  "confidence_notes": "The parks were crowded at New Year and fog had shortened hours, so check the site on the day. The official site closes the Zoo Safari on Mondays but does not say if the Nature Safari closes too. Official pages differ on glass bridge hours and on how early you can book. The Zoo Safari animals are captive, so do not expect tigers or lions in the wild forest.",
+  "research_notes": "Prices and hours seen on rajgirsafari.bihar.gov.in December 2026. Priority Package ₹2,000 and Rajgir Trek ₹100 also listed there. Timings were cut for heat from 15 April 2026. Trawell and egovtschemes say Monday closed; Patna Press ties a Monday 30 Dec 2024 closure to weekly maintenance. In past years the park shut on 1 January; the official notice says it is open on 1 January 2027. Hotel phones from a 2023 state list; Rajgir Residency number was printed as 0611-2255404/5. Premium and budget placing is our reading, not a star rating. Naturesafarirajgir.bihar.gov.in is an older site. Weekly bus and gate numbers: Zoo Safari Gates 4 and 5. Junglefowl from Wikipedia, peafowl and francolin from general knowledge of the area. Tathagat Ashok operator not rechecked.\nSecond check 2026-12-31:\n- Weekly closure corrected: the official home page now says the Zoo Safari is closed on Mondays. The older remark above that no day is stated is out of date.\n- Official site opened on 2026-12-31. Zoo Safari ₹250, Nature Safari ₹300 and ₹150, zip line and sky biking ₹100, 07:00 to 15:00 and the booking link all confirmed, so last_verified was set.\n- Added age and weight limits for the rides, and that tickets are not refunded.\n- The alert covers 31 Dec 2026 to 3 Jan 2027 and must be removed after that."
+}

@@ -1,0 +1,332 @@
+{
+  "slug": "nahargarh",
+  "name": "Nahargarh Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Rajasthan",
+  "districts": [
+    "Jaipur"
+  ],
+  "center": {
+    "lat": 26.98,
+    "lng": 75.87
+  },
+  "area_sq_km": 52.4,
+  "established": 1980,
+  "summary": "Dry Aravalli hills on the northern edge of Jaipur, where wild leopards live close to the city. You can take a jeep safari to look for them on the Maila Bagh and Beed Papad tracks. The Nahargarh Biological Park is separate. Its lions and tigers are captive animals in large fenced areas.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Dry Aravalli hill forest of dhok trees and thorn scrub, with small lakes such as Ram Sagar.",
+  "flagship_species": [
+    "Indian Leopard",
+    "White-naped Tit"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 285,
+    "resident": [
+      {
+        "name": "White-naped Tit",
+        "scientific": "Machlolophus nuchalis"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://obms-tourist.rajasthan.gov.in/place-details/Nahargarh-Biological-Park",
+      "https://www.incredibleindia.gov.in/en/rajasthan/jaipur/nahargarh-biological-park"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "Usually open all year. Heavy rain can stop safaris. The biological park lost 18 days to rain in the 2025 monsoon.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": "Biological park and its lion and tiger safaris: Tuesday",
+    "sources": [
+      "https://obms-tourist.rajasthan.gov.in/place-details/Nahargarh-Biological-Park",
+      "https://zeenews.india.com/hindi/india/rajasthan/jaipur/nahargarh-biological-park-reopens-lion-tiger-safari-for-wildlife-enthusiasts/1758523199548",
+      "https://www.trawell.in/rajasthan/jaipur/nahargarh-biological-park",
+      "https://rajyatri.com/nahargarh-leopard-safari/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Leopard safari gate, near the RTO office, Vidhyadhar Nagar",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Maila Bagh track",
+        "Beed Papad track"
+      ],
+      "nearest_railway": {
+        "name": "Jaipur Junction",
+        "code": "JP",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Jaipur Junction",
+        "code": "JP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Jaipur International Airport",
+        "iata": "JAI",
+        "distance_km": null
+      },
+      "highway": "VKI Road, Vidyadhar Nagar",
+      "nearest_town": "Jaipur (inside the city)"
+    },
+    {
+      "name": "Nahargarh Biological Park (captive animals)",
+      "lat": 26.98,
+      "lng": 75.87,
+      "zones": [
+        "Biological park",
+        "Lion safari",
+        "Tiger safari"
+      ],
+      "nearest_railway": {
+        "name": "Jaipur Junction",
+        "code": "JP",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Jaipur Junction",
+        "code": "JP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Jaipur International Airport",
+        "iata": "JAI",
+        "distance_km": null
+      },
+      "highway": "Jaipur–Delhi highway (NH 48)",
+      "nearest_town": "Jaipur"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep"
+    ],
+    "slots": [
+      {
+        "name": "Wild leopard safari, morning",
+        "time": "About 2.5 hours, from about 07:00 in winter",
+        "months": "All year",
+        "note": "Starts earlier in summer, at around 05:00 to 05:30. Follow the time on your ticket. Times come from private guides."
+      },
+      {
+        "name": "Wild leopard safari, afternoon",
+        "time": "About 2.5 hours, from about 15:15 in winter",
+        "months": "All year",
+        "note": "Starts later in summer. Follow the time on your ticket. Times come from private guides."
+      },
+      {
+        "name": "Biological park (summer)",
+        "time": "08:30–17:30",
+        "months": "15 March to 14 October",
+        "note": "Captive animals. Closed on Tuesdays. Lion and tiger safaris run inside these hours.",
+        "in_months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "name": "Biological park (winter)",
+        "time": "09:00–17:00",
+        "months": "15 October to 14 March",
+        "note": "Captive animals. Closed on Tuesdays. Lion and tiger safaris run inside these hours.",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Biological park entry, per person",
+        "indian_inr": 50,
+        "foreigner_inr": 300,
+        "note": "Captive animals. One guide gives ₹200 for foreigners. Students pay less.",
+        "as_of": "Travel guides, 2026"
+      },
+      {
+        "item": "Lion safari in the biological park, per person",
+        "indian_inr": 200,
+        "foreigner_inr": null,
+        "note": "Captive animals. Newer guides say ₹220. Pay park entry as well.",
+        "as_of": "News reports, October 2024"
+      },
+      {
+        "item": "Tiger safari in the biological park, per person",
+        "indian_inr": 200,
+        "foreigner_inr": null,
+        "note": "Captive animals. Newer guides say ₹220. Pay park entry as well.",
+        "as_of": "News reports, October 2024"
+      }
+    ],
+    "extra_costs": "Private sites quote ₹1,200 a seat for Indians and ₹2,500 for foreigners for the wild leopard safari. No official fare was shown on the government page, so check there before you pay an agent.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://obms-tourist.rajasthan.gov.in/place-details/Beed-Papad-Leopard-Safari",
+      "authority": "Rajasthan Forest Department",
+      "note": "This government page is for the wild leopard safari. It gives no price, so check that a ticket shows for your date before you pay anyone. The biological park has a separate page on the same website. For questions, phone the Jaipur wildlife office on 0141-2203068.",
+      "confirmed_official": true,
+      "online": true
+    },
+    "first_step": "Decide first which one you want: the wild leopard safari or the captive lions and tigers.",
+    "sources": [
+      "https://obms-tourist.rajasthan.gov.in/place-details/Beed-Papad-Leopard-Safari",
+      "https://obms-tourist.rajasthan.gov.in/place-details/Nahargarh-Biological-Park",
+      "https://forest.rajasthan.gov.in/content/raj/forest/en/contact-us0/district-and-division-wise--forest---wildlife--control-room-help.html",
+      "https://rajyatri.com/nahargarh-leopard-safari/",
+      "https://jhalanapanthersafari.in/2025/09/29/maila-bagh-safari-timings/",
+      "https://rajasthantourismbureau.com/tour/NAhargarh-leopard-safari-jaipur",
+      "https://theprint.in/india/rajasthan-chief-minister-inaugurates-tiger-safari-in-nahargarh/2301168/",
+      "https://www.etvbharat.com/hi/!state/cm-bhajanlal-sharma-to-inaugurate-jaipur-fifth-tiger-safari-at-nahargarh-biological-park-rajasthan-news-rjs24100700808",
+      "https://www.trawell.in/rajasthan/jaipur/nahargarh-biological-park",
+      "https://www.thejaipurvista.com/blog/nahargarh-biological-park-jaipur",
+      "https://airial.travel/attractions/india/kukas/nahargarh-biological-park-eMnfxx4R"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Hyatt Place Jaipur Malviya Nagar",
+        "address": "Apex Circle, Malviya Nagar, Jaipur 302017",
+        "phone": "+91 141 671 1234",
+        "website": "https://www.hyatt.com/hyatt-place/en-US/jaizm-hyatt-place-jaipur-malviya-nagar",
+        "note": "In south Jaipur, across the city from Nahargarh."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Red Fox by Lemon Tree Hotels, Jaipur",
+        "address": "Jawahar Lal Nehru Marg, opposite MNIT, Jaipur 302017",
+        "phone": "+91 141 412 0101",
+        "website": null,
+        "note": "In south Jaipur. Another number is also published, so check it on the hotel's own site."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://www.hyatt.com/hyatt-place/en-US/jaizm-hyatt-place-jaipur-malviya-nagar/hotel-info",
+      "https://www.northstarmeetingsgroup.com/Meeting-Event-Venues/Jaipur-India/Convention-Hotel/Red-Fox-Hotel-Jaipur-p52682182"
+    ]
+  },
+  "rules": [
+    "Stay in the jeep for the whole leopard safari",
+    "Do not walk forest trails alone or near dusk, as leopards live here",
+    "Keep quiet, and never ask the driver to go closer",
+    "Do not feed or tease the animals in the biological park",
+    "No littering"
+  ],
+  "confidence_notes": "The wild leopard safari and the biological park have different gates and tickets, so check which one you are booking. The leopard safari opened only in 2025, and its official fare is not clear. The government page says the biological park closes every Tuesday. Leopards are wild and may not show up. Safari times change through the year.",
+  "research_notes": "Leopard safari on Mayla (Maila) Bagh and Beed Papad opened 5 June 2025: 19 to 22 km of track, about 10 jeeps, six seats each. Timings are from private guides and vary. NH 48 number is from general knowledge. Tiger safari since October 2024 (30 ha), white tiger Bheem and golden tiger Skandi released there about April 2026 (ETV Bharat). 57,000 visitors in first 39 days of 2026 (ThePrint). Centre point is the biological park; Nahargarh Fort is 26.94, 75.82. Area is 52.40 sq km (Forest Department); others give 720 ha, which is the biological park. Sloth bear is listed by some sites but probably from the zoo animals, so left out. Hotels are reused from the Jhalana file and are not close to Nahargarh. CHECK 31 Dec 2026: Booking link changed: the government portal has its own Beed Papad Leopard Safari page, which the record said did not exist. The old link was only for the captive animal park. Tuesday closure and both sets of park hours confirmed on the government page; the Monday doubt removed. Gate name now follows the address on the government page (near the RTO office). Wikipedia link in bird sources replaced by the government page, which states 285 birds; the Wikipedia page could not be opened to check. Six mammals added from the government page. That page names a contact person with a mobile number; not published here. Lion and tiger safaris stopped for wet tracks on 30 October 2025 (Zee News) but were running in 2026. Centre is close to Amber and beside the park, good to about 0.05 degree."
+}

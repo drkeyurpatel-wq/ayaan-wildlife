@@ -1,0 +1,221 @@
+{
+  "slug": "shergarh",
+  "name": "Shergarh Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Rajasthan",
+  "districts": [
+    "Baran"
+  ],
+  "center": {
+    "lat": 24.71,
+    "lng": 76.49
+  },
+  "area_sq_km": 81.67,
+  "established": 1983,
+  "summary": "A little-visited forest on the Parvan river in south-east Rajasthan, beside the ruined Shergarh Fort. Most people come for the fort and add a daytime walk and some birdwatching by the river. There is no official jeep safari.",
+  "forest_types": [
+    "dry_deciduous"
+  ],
+  "forest_notes": "Dry forest of dhok, khair and tendu on the Vindhyan plateau.",
+  "flagship_species": [
+    "Indian Leopard",
+    "Sloth Bear"
+  ],
+  "mammals": [
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Rusty-spotted Cat",
+      "scientific": "Prionailurus rubiginosus",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 144,
+    "resident": [],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://ijisae.org/index.php/IJISAE/article/view/6965",
+      "https://ijisae.org/index.php/IJISAE/article/view/6964"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "Come between October and March. The river can rise fast in the monsoon, and summers are very hot.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://www.indianpanorama.in/experiences/nature-wildlife/wildlife/shergarh-wildlife-sanctuary.php",
+      "https://www.rajasthantourtrip.com/best-wildlife-sanctuaries-and-national-parks-of-rajasthan/shergarh-wildlife-sanctuary-baran.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Shergarh village and fort",
+      "lat": 24.71,
+      "lng": 76.54,
+      "zones": [
+        "Fort and Parvan riverside"
+      ],
+      "nearest_railway": {
+        "name": "Salpura",
+        "code": "SYL",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Baran",
+        "code": "BAZ",
+        "distance_km": 65
+      },
+      "nearest_airport": {
+        "name": "Jaipur International Airport",
+        "iata": "JAI",
+        "distance_km": null
+      },
+      "highway": "Road from Baran through Atru",
+      "nearest_town": "Baran (about 65 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Daytime visit",
+        "time": "Daylight hours",
+        "months": "October to March",
+        "note": "No official hours are published. Start early and be back on the main road before dark."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": 165,
+        "foreigner_inr": null,
+        "note": "Statewide rate for most parks and sanctuaries. It is not confirmed that a ticket is sold here. Students ₹65. Foreigners: reports range from about ₹605 to ₹1,010, so ask at the gate.",
+        "as_of": "From 1 April 2026, for two years"
+      }
+    ],
+    "extra_costs": "You need your own car or a taxi from Baran or Kota. Private sites quote ₹600 to ₹1,500 for a jeep, but no official page confirms such a service.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Rajasthan Forest Department, Baran",
+      "note": "No official online booking page is known. Phone the Baran forest office on 07453-294011 before you drive out. If you cannot reach them, the Kota wildlife office on 0744-2321263 may be able to direct you.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Phone the Baran forest office on 07453-294011 to ask if you may enter and if a guide is free.",
+    "sources": [
+      "https://forest.rajasthan.gov.in/content/raj/forest/en/aboutus/departmental-wings/wildlife/details-of-protected-area-/shergarh-sanctuary-.html",
+      "https://www.indianpanorama.in/experiences/nature-wildlife/wildlife/shergarh-wildlife-sanctuary.php",
+      "https://www.rajasthantourtrip.com/best-wildlife-sanctuaries-and-national-parks-of-rajasthan/shergarh-wildlife-sanctuary-baran.html",
+      "https://theprint.in/india/jungle-safari-in-rajasthan-to-become-costly-from-april-1/2893461/",
+      "https://forest.rajasthan.gov.in/content/raj/forest/en/contact-us0/district-and-division-wise--forest---wildlife--control-room-help.html",
+      "https://www.tourism.rajasthan.gov.in/baran.html",
+      "https://villageinfo.in/rajasthan/baran/atru/shergarh/",
+      "https://www.devdiscourse.com/article/entertainment/3857607-rajasthan-jungle-safari-set-to-become-pricier",
+      "https://www.etvbharat.com/en/state/rare-cat-species-spotted-in-rajasthans-baran-enn26012802576"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Shanti Vilas",
+        "address": "Panchavati Colony, Baran",
+        "phone": null,
+        "website": null,
+        "note": "Town hotel in Baran, about 65 km away."
+      },
+      {
+        "name": "Shubham Resort",
+        "address": "Sadar Bazar, Baran",
+        "phone": null,
+        "website": null,
+        "note": "Town hotel in Baran, about 65 km away."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "RTDC Hotel Chambal (state tourism hotel)",
+        "address": "Nayapura, near Chhatra Vilas Park, Kota",
+        "phone": "0744-2326527",
+        "website": "https://rtdc.tourism.rajasthan.gov.in/Client/HotelDetails.aspx?HotelID=KotaChambal",
+        "note": "In Kota, a long drive away."
+      }
+    ],
+    "sources": [
+      "https://www.cleartrip.com/hotels/hotels-in-baran-with-room-service",
+      "https://rtdc.tourism.rajasthan.gov.in/Client/HotelDetails.aspx?HotelID=KotaChambal"
+    ]
+  },
+  "rules": [
+    "Walk with a local guide and only in daylight",
+    "Stay away from the river edge",
+    "Take care on the fort walls, which are old and unfenced",
+    "Keep children close, as bears and leopards live here",
+    "No littering"
+  ],
+  "confidence_notes": "Visitor information for this sanctuary is thin. No gate hours and no official safari are published. Phone the Baran forest office before you drive the last 65 km, and carry food and water. Some websites promise tigers here. Do not come expecting one.",
+  "research_notes": "Weakest Rajasthan file. Area conflict: 81.67 sq km (Forest Department), others 98.71 and 118.28. Coordinates from Wikipedia (24°42'36\"N 76°29'13\"E); two other sites give points far to the north. 144 birds is from a July 2023 to June 2024 survey of the fort and surroundings; no names were readable, so bird lists are empty. Final ESZ reported for February 2025 but one later look found only the draft. Mammals come from general guides, not a survey. SYL and BAZ codes from a train route page. Baran distance is given as 38, 60, 65 and 67 km. Private jeep prices ₹800/₹1,500 and ₹600 to ₹1,200. A cheetah from Kuno moved through Baran district from 22 March 2026, not known in Shergarh. The \"unfenced walls\" rule is a common-sense caution. CHECK 31 Dec 2026: Price note now says it is not confirmed that the statewide ticket is collected here. The Rs 165, Rs 1,010 and Rs 65 rates were seen in a PTI report of 31 March 2026. Baran forest office landline 07453-294011 added from the official state contact page; the record wrongly said none was published. Officers' mobiles left out. Rusty-spotted cat added (camera trap, January 2026, ETV Bharat). Fort gate moved to 24.71, 76.54, from the Archaeological Survey page; the sanctuary centre agrees with a copy of the Wikipedia page. A published camera-trap record of pangolin exists but was left out because the paper was not read."
+}

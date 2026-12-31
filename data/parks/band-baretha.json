@@ -1,0 +1,261 @@
+{
+  "slug": "band-baretha",
+  "name": "Band Baretha Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Rajasthan",
+  "districts": [
+    "Bharatpur",
+    "Karauli"
+  ],
+  "center": {
+    "lat": 26.88,
+    "lng": 77.36
+  },
+  "area_sq_km": 368.5,
+  "established": 1985,
+  "summary": "A big old reservoir on the Kakund river, about 50 km south of Bharatpur, with dry forest and hills around it. People come to watch water birds from the dam and the shore. It makes a quiet extra day after Keoladeo. There is no official jeep safari.",
+  "forest_types": [
+    "wetland",
+    "dry_deciduous",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Reservoir and wet edges with dry scrub forest on low sandstone hills.",
+  "flagship_species": [
+    "Black Bittern"
+  ],
+  "mammals": [
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chinkara (Indian Gazelle)",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 200,
+    "resident": [
+      {
+        "name": "Black Bittern",
+        "scientific": "Ixobrychus flavicollis"
+      },
+      {
+        "name": "Grey Heron",
+        "scientific": "Ardea cinerea"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Pied Avocet",
+        "scientific": "Recurvirostra avosetta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and north-west India",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bandh_Baretha",
+      "https://www.indianpanorama.in/experiences/nature-wildlife/wildlife/bandh-baretha-wildlife-sanctuary.php"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "Come between October and March, when water birds gather. Summers are very hot.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bandh_Baretha",
+      "https://www.rajasthantourtrip.com/best-wildlife-sanctuaries-and-national-parks-of-rajasthan/band-baretha-bharatpur.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Baretha dam",
+      "lat": 26.88,
+      "lng": 77.36,
+      "zones": [
+        "Dam and lake shore"
+      ],
+      "nearest_railway": {
+        "name": "Bayana Junction",
+        "code": "BXN",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Bharatpur Junction",
+        "code": "BTE",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Agra (Kheria)",
+        "iata": "AGR",
+        "distance_km": null
+      },
+      "highway": "Bharatpur–Bayana road",
+      "nearest_town": "Bayana"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Birdwatching from the dam and shore",
+        "time": "Daylight hours, best soon after sunrise",
+        "months": "October to March",
+        "note": "No official gate hours are published. Ask the forest office in Bharatpur."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": 165,
+        "foreigner_inr": null,
+        "note": "Statewide rate for most parks and sanctuaries. It is not confirmed that a ticket is sold here. Students ₹65. Foreigners: reports range from about ₹605 to ₹1,010, so ask at the gate.",
+        "as_of": "From 1 April 2026, for two years"
+      }
+    ],
+    "extra_costs": "You need your own car or a taxi from Bharatpur or Bayana. Agree the waiting time with the driver.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Rajasthan Forest Department, Bharatpur (Wildlife)",
+      "note": "No official online booking page is known. Phone the Bharatpur wildlife office on 05644-222488 to ask about entry, tickets and a guide. Private sites offer jeep safaris here, but no government page confirms them.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Phone the Bharatpur wildlife office on 05644-222488, then hire a taxi for the day.",
+    "sources": [
+      "https://forest.rajasthan.gov.in/content/raj/forest/en/contact-us0/district-and-division-wise--forest---wildlife--control-room-help.html",
+      "https://forest.rajasthan.gov.in/content/raj/forest/en/aboutus/departmental-wings/wildlife/details-of-protected-area-.html",
+      "https://theprint.in/india/jungle-safari-in-rajasthan-to-become-costly-from-april-1/2893461/",
+      "https://en.wikipedia.org/wiki/Bandh_Baretha",
+      "https://www.tourism.rajasthan.gov.in/bharatpur.html",
+      "https://www.rajasthantourtrip.com/best-wildlife-sanctuaries-and-national-parks-of-rajasthan/band-baretha-bharatpur.html",
+      "https://www.devdiscourse.com/article/entertainment/3857607-rajasthan-jungle-safari-set-to-become-pricier"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Laxmi Vilas Palace",
+        "address": "Kakaji-ki-Kothi, old Agra–Jaipur Road, Bharatpur",
+        "phone": null,
+        "website": null,
+        "note": "Heritage hotel in Bharatpur, about 50 km away."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Sunbird",
+        "address": "Close to the Keoladeo park gate, Bharatpur",
+        "phone": null,
+        "website": null,
+        "note": "Simple hotel used by birdwatchers."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "RTDC Bharatpur Forest Lodge",
+        "address": "Inside Keoladeo National Park, Bharatpur 321001",
+        "phone": "05644-222760",
+        "website": "https://rtdc.tourism.rajasthan.gov.in/Client/HotelDetails.aspx?HotelID=BharatpurBharatpurForestLodge",
+        "note": "Government lodge in Bharatpur, handy if you visit both parks."
+      }
+    ],
+    "sources": [
+      "https://rtdc.tourism.rajasthan.gov.in/Client/HotelDetails.aspx?HotelID=BharatpurBharatpurForestLodge",
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/keoladeo-ghana-national-park/"
+    ]
+  },
+  "rules": [
+    "Keep children away from the edge of the dam",
+    "Do not swim",
+    "Kishan Mahal, the old palace, is private, so do not enter",
+    "Keep quiet near the birds",
+    "No littering"
+  ],
+  "confidence_notes": "Visitor facilities are basic, and opening hours are not published. Phone the Bharatpur wildlife office before you drive out, and carry food and water. Water levels change a lot from year to year, which changes the number of birds. Do not pay in advance for a jeep safari here unless the forest office confirms it.",
+  "research_notes": "Area conflict: Forest Department list 170.65 sq km plus 197.86 sq km extension in Karauli (2021), together about 368.5; an NGT filing says 204.16, others 199.7. ESZ notified December 2018. BXN code from a train route page only. 67 water bird species and 200+ birds in all. Pangolin and sloth bear are claimed but not confirmed; fishing cat, blackbuck and tiger claims looked doubtful. All left out. Slots 06:30 to 10:00 and 14:30 to 18:00 and a ₹50 fee appear on one commercial site only. No news from 2026 found. Whether the statewide ₹165 ticket is actually collected here is unknown. CHECK 31 Dec 2026: Price note now says it is not confirmed that the statewide ticket is collected here. The Rs 165, Rs 1,010 and Rs 65 rates were seen in a PTI report of 31 March 2026. Place and animals agree with Wikipedia and guides. No closure or 2026 news found. No government booking page exists on the state portal list."
+}

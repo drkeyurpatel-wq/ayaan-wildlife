@@ -392,7 +392,7 @@
     "types": [
       "walking"
     ],
-    "first_step": "Ring the Peppara forest office on 8547602951 to book the Vazhvanthol trek and guide.",
+    "first_step": "Ring the forest booking number, 8547602948, to check that the Vazhvanthol trek is running, then book.",
     "slots": [
       {
         "name": "Sanctuary visit",
@@ -416,20 +416,20 @@
         "as_of": "District tourism and travel pages (undated)"
       },
       {
-        "item": "Vazhvanthol trek, group of up to 10",
-        "indian_inr": 2500,
-        "foreigner_inr": 3000,
-        "note": "Appears to be for the whole group. Other pages give ₹1,000 or ₹1,500, so confirm by phone.",
-        "as_of": "Kerala Forest Ecotourism booking page, December 2026 (page undated)"
+        "item": "Vazhvanthol trek, group of 5",
+        "indian_inr": 1000,
+        "foreigner_inr": 2000,
+        "note": "Each extra person pays ₹200 (Indian) or ₹400 (foreign). Children up to 12 go free. Another forest page shows ₹2,500 for ten people.",
+        "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
       }
     ],
     "extra_costs": "A car or taxi to the start of the trek is extra. Ask if the entry fee is included in the trek price.",
-    "advance_booking_window": null,
+    "advance_booking_window": "Online bookings open 45 days ahead and close 24 hours before the start",
     "booking": {
-      "official_url": "https://ecotourism.forest.kerala.gov.in/",
+      "official_url": "https://ecotourism.forest.kerala.gov.in/propertydetail/74",
       "authority": "Thiruvananthapuram Wildlife Division, Kerala Forest and Wildlife Department",
       "online": true,
-      "note": "Peppara is on the state's forest tourism site, but the district tourism page says the trek is booked offline. Ring 8547602951 or 8547602948 first. An overnight nature programme at Pandipathu needs permission from the Assistant Wildlife Warden at Peppara.",
+      "note": "The trek is listed for booking on the state forest site and runs every day. The district tourism page says it is booked offline, so ring 8547602948 or 8547602951 first. An overnight nature programme at Pandipathu needs permission from the Assistant Wildlife Warden at Peppara.",
       "confirmed_official": true
     },
     "sources": [
@@ -439,10 +439,12 @@
       "https://www.keralatourism.org/ecotourism/destinations/peppara",
       "https://www.dtpcthiruvananthapuram.com/destination/peppara-wildlife-sanctuary",
       "https://www.visittnt.com/kerala-tours/peppara-wildlife-sanctuary.html",
-      "https://www.incredibleindia.gov.in/en/kerala/thiruvananthapuram/peppara-wildlife-sanctuary"
+      "https://www.incredibleindia.gov.in/en/kerala/thiruvananthapuram/peppara-wildlife-sanctuary",
+      "https://ecotourism.forest.kerala.gov.in/refund"
     ],
     "collected_on": "2026-12-31",
-    "last_verified": null
+    "last_verified": null,
+    "compared_on": "2026-12-31"
   },
   "stays": {
     "premium": [],
@@ -483,6 +485,6 @@
     "No plastic or alcohol in the forest",
     "Stay in the car if elephants are on the road"
   ],
-  "confidence_notes": "Entry and trek prices differ between pages, so confirm by phone. The trek is priced for a group of up to 10, which is costly for a small family. Ask about the road to Ponmudi before you go, because rain can close it. The Agasthyakoodam trek from nearby Bonacaud is separate and much harder.",
-  "research_notes": "AREA: 53 sq km (24 + 29 sq km reserves on Wikipedia, also the usual official figure); Wikipedia's lead says 75. BIRDS: 180 species on the 10–13 December 2026 survey, 224 in total; Wikipedia and Incredible India say 233. MAMMALS: January 2020 survey of Neyyar and Peppara recorded tiger, leopard, Nilgiri Tahr, elephant, gaur and bear. ENTRY: DTPC ₹50/₹35 and offline only (page several years old); foreigner ₹150, camera and car from a private travel page. TREK: ₹2,500/₹3,000 on the older department booking page; DTPC ₹1,500; Kerala Tourism ₹1,000. State portal page not opened directly. PHONES are Forest Department official mobiles on its own pages. Golden Peak phone came from a hotel listing; address from Kerala Tourism. PONMUDI: closed 20 July 2026, reopened about 28 July, landslides 1 August, a 12 August headline says it would open that day; later status not seen. COORDINATES: centre from Wikipedia; dam and Kanithadam estimated. No 2025 or 2026 closure of Peppara itself was found. Station and airport codes, road distances, gate coordinates, IUCN categories, sighting chances, migrant species and months, and parts of the bird and reptile lists are general reference details, approximate, and were not each confirmed on a page. Web facts other than Wikipedia and incredibleindia.gov.in were read as summaries of the pages, not on the pages themselves. CHECKED 31 Dec 2026: ₹2,500 for 10 people, ₹3,000 foreign adult, 09:00 to 13:00 and both phone numbers confirmed on the Forest Department booking page; another official page says from ₹1,500. Booking note now says the district page calls the trek offline only. 'One of the best places in southern Kerala' softened, as nobody official says it. Opening hours conflict added. Centre, dam, 53 sq km and 224 birds confirmed. No 2025 or 2026 closure found."
+  "confidence_notes": "Phone to confirm the entry fee and visiting hours, which come from older pages, and the trek price. The trek costs ₹1,000 for a group of 5 Indian visitors on the state booking site, but other pages show higher prices. Ask about the road to Ponmudi before you go, because rain can close it. The Agasthyakoodam trek from nearby Bonacaud is separate and much harder.",
+  "research_notes": "AREA: 53 sq km (24 + 29 sq km reserves on Wikipedia, also the usual official figure); Wikipedia's lead says 75. BIRDS: 180 species on the 10–13 December 2026 survey, 224 in total; Wikipedia and Incredible India say 233. MAMMALS: January 2020 survey of Neyyar and Peppara recorded tiger, leopard, Nilgiri Tahr, elephant, gaur and bear. ENTRY: DTPC ₹50/₹35 and offline only (page several years old); foreigner ₹150, camera and car from a private travel page. TREK: ₹2,500/₹3,000 on the older department booking page; DTPC ₹1,500; Kerala Tourism ₹1,000. State portal page not opened directly. PHONES are Forest Department official mobiles on its own pages. Golden Peak phone came from a hotel listing; address from Kerala Tourism. PONMUDI: closed 20 July 2026, reopened about 28 July, landslides 1 August, a 12 August headline says it would open that day; later status not seen. COORDINATES: centre from Wikipedia; dam and Kanithadam estimated. No 2025 or 2026 closure of Peppara itself was found. Station and airport codes, road distances, gate coordinates, IUCN categories, sighting chances, migrant species and months, and parts of the bird and reptile lists are general reference details, approximate, and were not each confirmed on a page. Web facts other than Wikipedia and incredibleindia.gov.in were read as summaries of the pages, not on the pages themselves. CHECKED 31 Dec 2026: ₹2,500 for 10 people, ₹3,000 foreign adult, 09:00 to 13:00 and both phone numbers confirmed on the Forest Department booking page; another official page says from ₹1,500. Booking note now says the district page calls the trek offline only. 'One of the best places in southern Kerala' softened, as nobody official says it. Opening hours conflict added. Centre, dam, 53 sq km and 224 birds confirmed. No 2025 or 2026 closure found. OFFICIAL PAGES OPENED 31 December 2026: Vazhvanthol ₹1,000 Indian and ₹2,000 foreign for 5 people, ₹200 and ₹400 for each extra person, all days working, charge for children above 12, phone 8547602948. ₹2,500/₹3,000 was on the older portal. SECOND CHECK 31 December 2026: Trek page read again: ₹1,000/₹2,000 for 5, ₹200/₹400 for each extra person, charged above age 12, all days, all agree. Not marked verified: entry fees and hours are not on it."
 }

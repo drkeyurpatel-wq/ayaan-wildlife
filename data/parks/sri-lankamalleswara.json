@@ -1,0 +1,247 @@
+{
+  "slug": "sri-lankamalleswara",
+  "name": "Sri Lankamalleswara Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area (BirdLife)",
+    "Key Biodiversity Area"
+  ],
+  "state": "Andhra Pradesh",
+  "districts": [
+    "YSR Kadapa"
+  ],
+  "center": {
+    "lat": 14.6,
+    "lng": 78.88
+  },
+  "area_sq_km": 464.42,
+  "established": 1988,
+  "summary": "These dry, rocky hills near Kadapa are the only known home of Jerdon's Courser, one of the rarest birds on Earth. There is no safari and no visitor centre. People come for forest temples, gorges and rainy-season waterfalls, and for quiet birdwatching with Forest Department permission. Do not expect to see the courser, as nobody has confirmed seeing one for more than ten years.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Dry forest and thorny scrub on steep hills with deep gorges. Red sanders, a tree found almost only in this part of India, grows here.",
+  "flagship_species": [
+    "Jerdon's Courser",
+    "Indian Leopard",
+    "Sloth Bear"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Chinkara (Indian Gazelle)",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Jerdon's Courser",
+        "scientific": "Rhinoptilus bitorquatus"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Asian Green Bee-eater",
+        "scientific": "Merops orientalis"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sri_Lankamalleswara_Wildlife_Sanctuary",
+      "https://threatenedtaxa.org/index.php/JoTT/article/view/2720",
+      "https://www.keybiodiversityareas.org/site/factsheet/18030",
+      "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/rare-jerdons-courser-call-detected-in-eastern-ghats-2018473",
+      "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/camera-traps-in-lankamala-for-census-reveal-biodiversity-in-sanctuary-1996128"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "The district recommends October to March. In July 2026 the Forest Department limited entry to some forests, including Badvel beside this sanctuary, for the tiger breeding season. Summers are very hot and streams can flood in the rains.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://kadapa.ap.gov.in/forest-tourism/",
+      "https://www.deccanchronicle.com/southern-states/andhra-pradesh/leopard-numbers-rise-in-lankamala-forest-region-1968612"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Siddavatam side",
+      "lat": 14.47,
+      "lng": 78.97,
+      "zones": [
+        "Lankamala hills and Nityapooja Kona temple path"
+      ],
+      "nearest_railway": {
+        "name": "Kadapa Junction",
+        "code": "HX",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Tirupati",
+        "code": "TPTY",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Kadapa Airport",
+        "iata": "CDP",
+        "distance_km": null
+      },
+      "highway": "State road from Kadapa to Badvel through Siddavatam",
+      "nearest_town": "Siddavatam"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Forest trail walk with permission",
+        "time": "05:00–15:00",
+        "months": "October to March",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "note": "The Forest Department lists short and long trails from Siddavatam and Badvel with these hours, such as the paths around the Lankamala temple. Ask first, and go with a guide."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "The Forest Department's trek list shows ₹0 for these trails, but the page looks unfinished. Ask the forest office about entry and guide charges.",
+    "advance_booking_window": null,
+    "first_step": "Visit or write to the forest office in Kadapa for permission before you plan any walk inside.",
+    "booking": {
+      "official_url": null,
+      "authority": "Andhra Pradesh Forest Department, Kadapa",
+      "note": "We know of no online booking. The Forest Department lists trails here but gives no way to book them. Ask at the forest office in Kadapa a few days ahead if you may walk inside. The department head office number is 0863-2377500.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://kadapa.ap.gov.in/forest-tourism/",
+      "https://forests.ap.gov.in/trekandhra",
+      "https://www.outlooktraveller.com/experiences/nature/dig-deeper-into-andhra-pradeshs-sri-lankamalleswara-wildlife-sanctuary-where-asi-unearthed-ancient-rock-art-inscriptions",
+      "https://www.thehansindia.com/andhra-pradesh/nityapooja-kona-pilgrimage-development-delayed-699197",
+      "https://www.deccanchronicle.com/southern-states/andhra-pradesh/leopard-numbers-rise-in-lankamala-forest-region-1968612"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Hotel Haritha, Kadapa (Andhra Pradesh Tourism)",
+        "address": "Kadapa, Andhra Pradesh",
+        "phone": "0891-2788820",
+        "website": null,
+        "note": "State tourism hotel about 3 km from Kadapa railway station. The number is the tourism central reservation office in Visakhapatnam."
+      },
+      {
+        "name": "Forest rest houses, Siddavatam and Kadapa",
+        "address": "Siddavatam and Kadapa, Andhra Pradesh",
+        "phone": null,
+        "website": null,
+        "note": "Ask the Forest Department in Kadapa if visitors can stay."
+      }
+    ],
+    "sources": [
+      "https://yatradham.org/kadapa-hotel-haritha-aptdc.html",
+      "https://visakhapatnam.ap.gov.in/?p=2813",
+      "https://srikakulam.ap.gov.in/where-to-stay/",
+      "https://kadapa.ap.gov.in/forest-tourism/"
+    ]
+  },
+  "rules": [
+    "Never play recorded bird calls, search at night or leave the path to look for Jerdon's Courser.",
+    "Do not go in without permission or a guide. People have lost their way on the temple walk.",
+    "Carry plenty of water, as there are no shops inside.",
+    "Stay out of gorges and streams after rain.",
+    "Do not touch or carry away red sanders wood. It is a serious crime."
+  ],
+  "confidence_notes": "Visitor rules here are not written down clearly. The Forest Department lists walking trails, while travellers say you need its permission first. Entry limits seen nearby in July 2026 may or may not have covered this sanctuary. Reports of the walk to the Nityapooja Kona temple range from about 2.5 km to 8 km each way. Ask the forest office in Kadapa, and avoid the temple during Maha Shivaratri, when huge crowds come.",
+  "research_notes": "Established 1988 per Wikipedia; another source gives 1998 legal notification. Suspected Jerdon's Courser calls: birders 24 Aug 2025; IISER Tirupati recorder March 2026, identified Dec 2026 (Hans India 1157410; Deccan Chronicle 2018473). Location deliberately not given anywhere. Journal of Threatened Taxa 2017 survey found 107 resident species in scrub but the full list was not seen, so the resident list is short (roller, bee-eater are common birds of this habitat by general knowledge). Camera traps 2026 recorded bears, leopards, wild boar, peafowl; tiger not confirmed so not listed. Third-party directories give 97051 73800 for Hotel Haritha Kadapa and 94408 10073 for the DFO; both unverified and left out. Station codes general knowledge; Siddavatam coordinates from Wikipedia. Distances conflict: 60 km from Kadapa by road, 15 km on foot. CHECK 2026-12-31: Trail hours 05:00-15:00 and Rs 0 added from the department's Trek Andhra page (forests.ap.gov.in/trekandhra), Badvel and Sidhout ranges; page has filler text and no booking, so not used as a booking link. no_official_closure removed: Deccan Chronicle 5 July 2026 reports entry restrictions at Badvel in the tiger breeding season; end date not found. Removed forests.ap.gov.in/lankamalleswara.php: the site was rebuilt and its sister pages open an error page. Removed aptourismhotels.in as a source, not shown to be official. 0863-2377500 confirmed on the AP Forest home page. Map point and area match Wikipedia."
+}

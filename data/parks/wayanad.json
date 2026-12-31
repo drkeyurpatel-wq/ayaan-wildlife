@@ -251,8 +251,7 @@
       11,
       12,
       1,
-      2,
-      3
+      2
     ],
     "weekly_closure": null,
     "sources": [
@@ -324,52 +323,53 @@
         "name": "Morning (Muthanga and Tholpetty)",
         "time": "06:00–10:00",
         "months": null,
-        "note": "One-hour trips leave through this window. Tickets stop once the day's vehicles are full. Older official pages say 07:00–10:00."
+        "note": "One-hour trips leave through this window. Tickets stop once the day's vehicles are full. Be there 20 minutes early for a jeep, 30 minutes early for the bus."
       },
       {
         "name": "Afternoon (Muthanga and Tholpetty)",
         "time": "15:00–18:00",
         "months": null,
-        "note": "Older official pages say 15:00–17:00. Arrive 20 minutes early for a jeep, 30 minutes early for the bus."
+        "note": "Be there 20 minutes early for a jeep, 30 minutes early for the bus."
       }
     ],
     "prices": [
       {
-        "item": "Tholpetty one-hour jeep safari, whole jeep (up to 6 people)",
-        "indian_inr": 2850,
-        "foreigner_inr": 4800,
-        "note": "Charged per group, not per person.",
+        "item": "Jeep safari, one hour, whole jeep with 4 people (Muthanga or Tholpetty)",
+        "indian_inr": 2300,
+        "foreigner_inr": 4650,
+        "note": "Charged per jeep, not per person.",
         "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
       },
       {
-        "item": "Jeep safari, whole jeep with 4 people (Muthanga or Tholpetty)",
-        "indian_inr": 2100,
-        "foreigner_inr": 4200,
-        "note": "District tourism council rate.",
-        "as_of": "DTPC Wayanad site, December 2026 (page undated)"
+        "item": "Jeep safari, one hour, whole jeep with 5 people (Muthanga or Tholpetty)",
+        "indian_inr": 2500,
+        "foreigner_inr": 5000,
+        "note": "Charged per jeep, not per person.",
+        "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
       },
       {
-        "item": "Jeep safari, whole jeep with 5 people (Muthanga or Tholpetty)",
-        "indian_inr": 2410,
-        "foreigner_inr": 4500,
-        "note": "District tourism council rate. The same page gives ₹2,725 for 6 Indian visitors.",
-        "as_of": "DTPC Wayanad site, December 2026 (page undated)"
+        "item": "Jeep safari, one hour, whole jeep with 6 people (Muthanga or Tholpetty)",
+        "indian_inr": 2850,
+        "foreigner_inr": 5300,
+        "note": "Charged per jeep, not per person.",
+        "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
       },
       {
         "item": "Muthanga one-hour bus safari, per adult",
         "indian_inr": 400,
         "foreigner_inr": 800,
-        "note": "Indian child under 15: ₹225. Online booking of this bus was shown as switched off; ask at the centre.",
+        "note": "Child under 15: ₹225 (Indian) or ₹800 (foreign). This bus cannot be booked online at the moment. Ask at the centre.",
         "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
       }
     ],
-    "extra_costs": "The district tourism council lists a camera fee of ₹700 and a video camera fee of ₹255, so confirm at the counter. An older official page describes a per-person ticket plus ₹900 to the jeep driver, so ask if your price includes the jeep.",
-    "advance_booking_window": "Online bookings on the Kerala Forest Ecotourism site open 45 days ahead, and walk-in packages close at 13:00",
+    "extra_costs": "A still camera costs ₹45 and a video camera ₹255. The state booking site sells jeeps as packages for 4, 5 or 6 people, so pick the one that fits your group.",
+    "advance_booking_window": "Online bookings open 45 days ahead. They close 12 hours before the 06:00 opening at Tholpetty, and 24 hours before it at Muthanga",
     "booking": {
       "official_url": "https://ecotourism.forest.kerala.gov.in/",
       "authority": "Wayanad Wildlife Division, Kerala Forest and Wildlife Department",
       "note": "Choose the Muthanga or Tholpetty safari on the state ecotourism site, or buy at the centre early in the morning. You can enter only on a Forest Department safari, not in your own car. Muthanga: +91 9947271015. Tholpetty: +91 7907543321.",
-      "confirmed_official": true
+      "confirmed_official": true,
+      "online": true
     },
     "sources": [
       "https://ecotourism.forest.kerala.gov.in/searchlistpage/66",
@@ -381,10 +381,15 @@
       "https://www.dtpcwayanad.com/destination/muthanga-wildlife-sanctuary-wayanad",
       "https://www.dtpcwayanad.com/destination/tholpetty-wildlife-sanctuary-wayanad",
       "https://keralaforestecotourism.com/app/booking/185/One-hour--jeep-safari--morning-schedule-(7am-to-10-am).html",
-      "https://www.onmanorama.com/news/kerala/2026/03/04/wayanad-safari-bus-seizure-court.html"
+      "https://www.onmanorama.com/news/kerala/2026/03/04/wayanad-safari-bus-seizure-court.html",
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/47",
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/293",
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/294",
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/295"
     ],
     "collected_on": "2026-12-30",
-    "last_verified": null
+    "last_verified": null,
+    "compared_on": "2026-12-31"
   },
   "stays": {
     "premium": [
@@ -460,6 +465,6 @@
     "No plastic or littering",
     "Do not stop or get out on the forest stretch of the Kozhikode–Mysuru road"
   ],
-  "confidence_notes": "The Muthanga bus safari may not be running after a court ordered safari buses seized in March 2026, so phone Muthanga first. Sources disagree on summer and monsoon closures, and the centres may close at short notice, so check before you travel. A jeep for six is ₹2,850 on one official site and ₹2,725 on another, and some pages allow only five people. Kerala Tourism still shows old rates of ₹110 and ₹300, so do not budget on those.",
-  "research_notes": "CHECK BEFORE YOU GO: the Muthanga bus safari was shown online as not bookable (\"slot maintenance\"), and in March 2026 a court ordered the seizure of safari buses over an unpaid compensation case. It is not clear whether the buses are running now, so phone Muthanga first; jeep safaris were still listed. Both centres were shut for about seven months in 2024 after fatal elephant attacks, so closures at short notice are possible. PRICES: the Forest Department site and the district tourism council differ slightly for six people (₹2,850 and ₹2,725). Kerala Tourism still shows old rates of ₹110 for Indians and ₹300 for foreigners, plus jeep hire; do not budget on those. JEEP SIZE: some pages allow 5 people, others 6 or 7. SEASON: sources disagree on summer and monsoon closures, so no open months are given. Coordinates, station and airport codes, some road distances, IUCN categories and migrant months are general reference details and approximate."
+  "confidence_notes": "Phone before you travel to confirm the safari hours at Tholpetty and whether the centres are open, because sources disagree on summer and monsoon closures and they may close at short notice. The Muthanga bus may not be running after a court ordered safari buses seized in March 2026, and it cannot be booked online, so plan on a jeep. The district tourism site shows lower jeep prices. Expect to pay the higher Forest Department price.",
+  "research_notes": "CHECK BEFORE YOU GO: the Muthanga bus safari was shown online as not bookable (\"slot maintenance\"), and in March 2026 a court ordered the seizure of safari buses over an unpaid compensation case. It is not clear whether the buses are running now, so phone Muthanga first; jeep safaris were still listed. Both centres were shut for about seven months in 2024 after fatal elephant attacks, so closures at short notice are possible. PRICES: the Forest Department site and the district tourism council differ slightly for six people (₹2,850 and ₹2,725). Kerala Tourism still shows old rates of ₹110 for Indians and ₹300 for foreigners, plus jeep hire; do not budget on those. JEEP SIZE: some pages allow 5 people, others 6 or 7. SEASON: sources disagree on summer and monsoon closures, so no open months are given. Coordinates, station and airport codes, some road distances, IUCN categories and migrant months are general reference details and approximate. OFFICIAL PAGES OPENED 31 December 2026: Jeep packages of 4, 5 and 6 people at both centres are ₹2,300/4,650, ₹2,500/5,000 and ₹2,850/5,300. These replace the district council rates of ₹2,100/4,200 and ₹2,410/4,500. Still camera is ₹45; the ₹700 camera fee is only on the district site. Hours 06:00-10:00 and 15:00-18:00 confirmed. The bus page says inactive, \"Slot maintenance\". SECOND CHECK 31 December 2026: Muthanga 4-person jeep page read again: ₹2,300/₹4,650 per package, cameras ₹45/₹255, 06:00-10:00 and 15:00-18:00, all agree. Not marked verified: no quote gives the Tholpetty afternoon hours, the bus page is inactive, and there are no open months."
 }

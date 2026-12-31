@@ -1,0 +1,335 @@
+{
+  "slug": "gudavi",
+  "name": "Gudavi Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "alert": "Kyasanur Forest Disease, also called monkey fever, was spreading in Shivamogga district in December 2026. Cases include Talaguppa, the nearest railway station to this lake. Ticks in the forest carry it. Use tick repellent, cover arms and legs, keep away from dead monkeys, and ask the forest or health office before any forest walk.",
+  "designations": [],
+  "state": "Karnataka",
+  "districts": [
+    "Shivamogga"
+  ],
+  "center": {
+    "lat": 14.44,
+    "lng": 75.01
+  },
+  "area_sq_km": 0.74,
+  "established": null,
+  "summary": "A small rain-fed lake near Sorab where herons, ibises, spoonbills and darters crowd the half-drowned trees in the monsoon. You walk a short path beside the water and watch from a platform, so it is easy with children. There is no safari. By winter the lake shrinks and most of the birds have gone.",
+  "forest_types": [
+    "wetland",
+    "moist_deciduous"
+  ],
+  "forest_notes": "A shallow seasonal lake with trees standing in the water, ringed by moist deciduous woodland and farmland.",
+  "flagship_species": [
+    "Black-headed Ibis",
+    "Eurasian Spoonbill",
+    "Oriental Darter"
+  ],
+  "mammals": [
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Black-footed Gray Langur",
+      "scientific": "Semnopithecus hypoleucos",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Black-naped Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Water snakes",
+    "Pond turtles",
+    "Indian Rat Snake",
+    "Monitor Lizard"
+  ],
+  "birds": {
+    "species_count": 217,
+    "resident": [
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Eurasian Spoonbill",
+        "scientific": "Platalea leucorodia"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Grey Heron",
+        "scientific": "Ardea cinerea"
+      },
+      {
+        "name": "Black-crowned Night Heron",
+        "scientific": "Nycticorax nycticorax"
+      },
+      {
+        "name": "Indian Pond Heron",
+        "scientific": "Ardeola grayii"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Indian Cormorant",
+        "scientific": "Phalacrocorax fuscicollis"
+      },
+      {
+        "name": "Little Grebe",
+        "scientific": "Tachybaptus ruficollis"
+      },
+      {
+        "name": "Brahminy Kite",
+        "scientific": "Haliastur indus"
+      },
+      {
+        "name": "Black Kite",
+        "scientific": "Milvus migrans"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Common Sandpiper",
+        "scientific": "Actitis hypoleucos",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Barn Swallow",
+        "scientific": "Hirundo rustica",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blyth's Reed Warbler",
+        "scientific": "Acrocephalus dumetorum",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gudavi_Bird_Sanctuary",
+      "https://www.enidhi.net/2021/04/gudavi-bird-sanctuary-season-visitor.html"
+    ]
+  },
+  "season": {
+    "open_months": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closing date is announced. The lake depends on the rain. The Forest Department gives June to November as the time to visit, and Karnataka Tourism says June to December. After that the water drops and there is little to see.",
+    "best_months": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://karnatakatourism.org/en/experiences/gudavi-bird-sanctuary/",
+      "https://aranya.gov.in/aranyacms/English/WildLifeSanctuary.aspx",
+      "https://www.enidhi.net/2021/04/gudavi-bird-sanctuary-season-visitor.html",
+      "https://www.thehansindia.com/news/cities/bengaluru/first-suspected-monkey-fever-death-reported-in-karnataka-26-cases-detected-in-shivamogga-1156007",
+      "https://newskarnataka.com/health/karnataka-reports-first-suspected-monkey-fever-death-this-season/26122026/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Sanctuary entrance, Gudavi",
+      "lat": 14.44,
+      "lng": 75.01,
+      "zones": [
+        "Lakeside path",
+        "Viewing platform"
+      ],
+      "nearest_railway": {
+        "name": "Talaguppa",
+        "code": "TLGP",
+        "distance_km": 42
+      },
+      "major_railway": {
+        "name": "Shivamogga Town",
+        "code": "SMET",
+        "distance_km": 105
+      },
+      "nearest_airport": {
+        "name": "Shivamogga (Rashtrakavi Kuvempu)",
+        "iata": "RQY",
+        "distance_km": 115
+      },
+      "highway": "State roads from Sorab (about 16 km) or Sirsi (about 40 km)",
+      "nearest_town": "Sorab (about 16 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Read the tick warning, then ask your hotel in Sirsi or the forest office in Sorab if the lake has water and birds.",
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "About 09:00–17:00",
+        "months": "Jun–Dec",
+        "note": "Published hours differ, from 06:00–18:00 to 10:00–17:00. The middle of the day is the safest time to find the gate open.",
+        "in_months": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": 50,
+        "foreigner_inr": null,
+        "note": "No separate rate for foreign visitors is shown.",
+        "as_of": "Travel guides (one from 2021, one undated)"
+      }
+    ],
+    "extra_costs": "There is no regular bus to the gate, so allow for a car or auto from Sorab, Banavasi or Sirsi.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Karnataka Forest Department (Shivamogga)",
+      "note": "There is no online booking. Pay at the entrance. Carry cash and download a map before you set out, because the phone signal is weak near the lake.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.trawell.in/karnataka/sirsi/gudavi-bird-sanctuary",
+      "https://www.enidhi.net/2021/04/gudavi-bird-sanctuary-season-visitor.html",
+      "https://www.indianpanorama.in/experiences/nature-wildlife/wildlife/gudavi-bird-sanctuary.php"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Supriya International",
+        "address": "Yellapur Road, Vinayak Colony, Sirsi 581401",
+        "phone": "+91 96110 37182",
+        "website": null,
+        "note": "Town hotel, about 40 km away. The number comes from a hotel site, so check it."
+      },
+      {
+        "name": "Hotel Panchavati",
+        "address": "Yellapur Road, Shantinagar, Sirsi 581402",
+        "phone": null,
+        "website": null,
+        "note": "Simple hotel in Sirsi. No phone number listed."
+      },
+      {
+        "name": "Ashwini Hotel and Lodging",
+        "address": "Sirsi–Kumta highway, 581315",
+        "phone": "+91 87629 93479",
+        "website": null,
+        "note": "Basic lodge west of Sirsi. The number comes from a hotel site, so check it."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://in.trip.com/hotels/uttara-kannada-hotel-detail-129344097/hotel-supriya-international-sirsi/",
+      "https://yatradham.org/sirsi-hotel-panchavati.html",
+      "https://ph.trip.com/hotels/uttara-kannada-hotel-detail-131745006/ashwini-hotel-and-lodging"
+    ]
+  },
+  "rules": [
+    "Keep to the path and the viewing platform",
+    "Speak softly near the water",
+    "Do not throw stones or play music to move the birds",
+    "Use tick repellent and check everyone for ticks after a walk",
+    "Never touch a dead or sick monkey, and tell forest staff about it"
+  ],
+  "confidence_notes": "The birds follow the rain, so the best weeks change every year. Opening hours differ from one guide to another. No recent phone number is published for the sanctuary. Ask in Sorab, Banavasi or Sirsi before you make a special trip, and do not expect much from January to May.",
+  "research_notes": "SEASON: Forest Department Shivamogga division page June-November; Karnataka Tourism June-December; 2021 blog June-October. HOURS: 09-18 (Trawell), 10-17 (eNidhi 2021), 06-18 (another guide). BIRD DEATHS: more than 30 waterbirds died here within a week, cause unclear; report appears to be from about November 2023, no closure reported, so not shown to visitors. AIRPORT: Wikipedia gives Hubballi 165 km; Shivamogga airport is nearer. ESTABLISHED year not found. SPECIES COUNT 217 is from a 2009 survey. Mammals and reptiles are inferred from the district, no site list was seen. KFD: cases in Sagara taluk and other parts of the district; none seen for Sorab taluk itself. Coordinates, road distances, station and airport codes, IUCN categories, sighting chances, migrant months and parts of the species lists are general reference details, approximate, and were not each confirmed on a page. Apart from Wikipedia and the pages named as read in the check below, web facts were read as summaries of the pages, not on the pages themselves.\nCHECK 2026-12-31:\n- Read the Karnataka Tourism page: about 0.75 sq km, June to December, no hours, fee or booking. Record agrees.\n- Alert: added Talaguppa, named in late December 2026 reports of the outbreak.\n- Fee of ₹50 agrees across guides but has no official source. Coordinates not confirmed by a second source."
+}

@@ -496,26 +496,27 @@
   "safari": {
     "types": [
       "jeep",
-      "elephant"
+      "elephant",
+      "boat"
     ],
     "slots": [
       {
         "name": "Jeep – morning",
-        "time": "07:30–10:00 (entry window)",
+        "time": "07:30–10:00",
         "months": "Oct–May",
-        "note": "Entry slots reported by PTI for the 2026-27 reopening; some guides say 07:00 start."
+        "note": "Trip 1 on the official booking site. Ask what time you will be back."
       },
       {
         "name": "Jeep – afternoon",
-        "time": "13:30–15:00 (entry window)",
+        "time": "13:30–15:00",
         "months": "Oct–May",
-        "note": "Official page: vehicles allowed inside only 07:30–15:00 (or dusk)."
+        "note": "Trip 2 on the official booking site. Ask what time you will be back."
       },
       {
         "name": "Elephant – early morning",
         "time": "05:30–07:30 (two one-hour rides: 05:30–06:30 and 06:30–07:30)",
         "months": "Nov–Apr",
-        "note": "Morning only, from Mihimukh (Kohora) and Bagori. Private sellers say foreign visitors are restricted to Kohora, but we could not confirm this."
+        "note": "Morning only. The official booking site lists elephant rides only for Kohora (Mihimukh). Older reports also mention Bagori, so ask there. The site does not show the ride times."
       }
     ],
     "prices": [
@@ -523,33 +524,58 @@
         "item": "Elephant safari, per seat per trip",
         "indian_inr": 1200,
         "foreigner_inr": 2000,
-        "note": "Raised from ₹750 / ₹1,250 by Assam government notification. Park entry is charged separately. Two sites (Guwahati Plus, Waytoindia) instead report ₹1,350 / ₹2,700; commercial sellers quote more.",
-        "as_of": "Effective 1 November 2025 (Sentinel Assam); still reported for 2026-27"
+        "note": "Park entry is charged separately.",
+        "as_of": "Official booking site; rate in force since 1 November 2025"
       },
       {
         "item": "Park entry fee, per person per trip",
         "indian_inr": 100,
         "foreigner_inr": 650,
-        "note": "From travel guides quoting the booking portal, not confirmed on a government page. One 2025-26 table shows ₹115 and ₹700, apparently with a service charge.",
-        "as_of": "2026 guides"
+        "note": "The same at all four ranges.",
+        "as_of": "Official booking site, undated"
       },
       {
-        "item": "Jeep hire, per vehicle (varies by range)",
-        "indian_inr": null,
-        "foreigner_inr": null,
-        "note": "One guide reports ₹2,200 for Kohora, ₹2,300 for Bagori, ₹2,700 for Agaratoli and ₹3,200 for Burapahar, the same for all nationalities. Another says the portal does not show which rate belongs to which range, so confirm before you pay.",
-        "as_of": "2026 guides"
+        "item": "Jeep hire at Kohora, per jeep",
+        "indian_inr": 2200,
+        "foreigner_inr": 2200,
+        "note": "The road toll and small jeep and seat fees are extra.",
+        "as_of": "Official booking site, undated"
+      },
+      {
+        "item": "Jeep hire at Bagori, per jeep",
+        "indian_inr": 2300,
+        "foreigner_inr": 2300,
+        "note": "The road toll and small jeep and seat fees are extra.",
+        "as_of": "Official booking site, undated"
+      },
+      {
+        "item": "Jeep hire at Agaratoli, per jeep",
+        "indian_inr": 2700,
+        "foreigner_inr": 2700,
+        "note": "The road toll and small jeep and seat fees are extra.",
+        "as_of": "Official booking site, undated"
+      },
+      {
+        "item": "Jeep hire at Burapahar, per jeep",
+        "indian_inr": 3200,
+        "foreigner_inr": 3200,
+        "note": "The road toll and small jeep and seat fees are extra.",
+        "as_of": "Official booking site, undated"
       }
     ],
-    "extra_costs": "Travel guides report a road toll of ₹300 and a welfare fee of ₹100 per jeep, plus a seat fee of ₹50 per person. Camera and video fees are extra. Resorts and agents add ₹500–1,500 or more per jeep.",
+    "extra_costs": "Road toll ₹300 per jeep, plus a welfare fee of ₹100 per jeep and ₹50 per person. Still camera ₹100 for Indians and ₹200 for foreigners. Video camera ₹1,000. Professional cameras cost much more. River cruises pay a toll of ₹1,000. Resorts and agents may add their own charge.",
     "advance_booking_window": null,
     "booking": {
-      "official_url": "https://sewasetu.assam.gov.in/site/service-apply/online-safari-booking-kaziranga-national-park",
+      "official_url": "https://kazirangasafari.in/",
       "authority": "Kaziranga National Park & Tiger Reserve Authority, Assam Forest Department (Director's office, Bokakhat)",
-      "note": "Book on Sewa Setu, the Assam government portal (helpline 1800-345-3574). The National Tiger Conservation Authority also lists kazirangasafari.in. A fuller online system was still being built in August 2026, so be ready to use range counters. Elephant tickets are sold the previous evening at Kohora. Information: http://kaziranga.assam.gov.in/wp/tourism-at-kaziranga/. Some private sites look official. No special entry permit is needed.",
+      "note": "Book on kazirangasafari.in. It says it is the only website for online safari tickets, and the state's Sewa Setu portal links to it. It covers jeeps, Kohora elephant rides, boat trips and birding trips. The state helpline was out of service in December 2026, so email kazirangabooking@gmail.com or call +91 70990 74675. No special entry permit is needed.",
       "confirmed_official": true
     },
     "sources": [
+      "https://kazirangasafari.in/",
+      "https://kazirangasafari.in/rateandtiming",
+      "https://kazirangasafari.in/safari",
+      "https://sewasetu.assam.gov.in/site/service-apply/online-safari-booking-kaziranga-national-park",
       "http://kaziranga.assam.gov.in/wp/tourism-at-kaziranga/",
       "https://theprint.in/india/kaziranga-reopens-for-tourists-after-annual-monsoon-closure/3061035/",
       "https://www.sentinelassam.com/topheadlines/assam-elephant-safari-fees-hiked-across-all-national-parks-and-sanctuaries-in-state",
@@ -561,7 +587,8 @@
       "https://www.journeyfork.com/kaziranga-safari-booking/"
     ],
     "last_verified": null,
-    "collected_on": "2026-12-30"
+    "collected_on": "2026-12-30",
+    "compared_on": "2026-12-31"
   },
   "stays": {
     "premium": [
@@ -642,11 +669,11 @@
     ]
   },
   "rules": [
-    "Vehicles are allowed inside only between 07:30 and 15:00 (or dusk)",
-    "Entry, vehicle and camera fees are paid per trip at the range counter",
-    "Elephant safari runs in the early morning only and seats are limited — arrange the ticket the evening before",
+    "Jeeps go in only for the two daily trips, one in the morning and one in the afternoon",
+    "Entry, vehicle and camera fees are charged for each trip, so ask which ones your ticket covers",
+    "Elephant safari runs in the early morning only and seats are limited, so book early",
     "Stay in the vehicle or on the elephant; no getting down inside the park"
   ],
-  "confidence_notes": "Most sources give the elephant safari as ₹1,200 for Indians and ₹2,000 for foreigners, but two say ₹1,350 and ₹2,700. Entry fees and jeep hire come from travel guides only, so confirm all prices at the counter. Reports disagreed on whether Burapahar would open for 2026-27, so ask before planning that range. A weekly closing day and a mobile phone ban were being considered in 2026, so check both before you go.",
-  "research_notes": "Gate coordinates, railway station names/codes, IATA codes, highway numbers, IUCN statuses and scientific names come from general reference knowledge and are approximate/unverified unless a source is named; distances are given only where a source excerpt stated them (otherwise null). Bird lists are representative species known for the area; the migrant origin/flyway attributions are general ornithological knowledge, not taken line-by-line from a checklist. Area: Wikipedia's main article says 378 sq km, the 1974 notification 429.93 sq km (used here as 430), and pages counting later additions give up to 1,090 sq km. Jeep timings differ slightly between sources (07:00 vs 07:30 start; afternoon 13:30–15:00 vs 14:00–15:30). Elephant fee: Sentinel Assam and most sources say ₹1,200/₹2,000 from 1 Nov 2025; Guwahati Plus and Waytoindia say ₹1,350/₹2,700. Entry fee and jeep hire figures are from travel guides only. Burapahar's 2026-27 opening status conflicted between reports. A weekly closure day and a mobile-phone ban were under consideration in 2026 (Assam Tribune headlines) but not confirmed. Jorhat distance to Kohora: 105 km from the airport (park page) vs 89 km from Jorhat town (forest department page); Guwahati airport 239–250 km. Furkating (commonly cited nearest railhead, roughly 75 km) and Jakhalabandha were not mentioned on any page seen, so distances are null. Elephant-safari start date conflicted (27 Oct vs 1 Nov 2026). Booking window not found. 'Well rated' could not be checked for the budget stays apart from Homestaytion."
+  "confidence_notes": "Prices match the official booking site, but its list has no date and the site still shows a 2025 notice, so check the total before you pay. Two news sites give higher elephant fares of ₹1,350 and ₹2,700. Reports disagreed on whether Burapahar would open in 2026-27, so ask first. Elephant ride times are not on the site. A weekly closing day and a phone ban were being considered in 2026, so check both.",
+  "research_notes": "Gate coordinates, railway station names/codes, IATA codes, highway numbers, IUCN statuses and scientific names come from general reference knowledge and are approximate/unverified unless a source is named; distances are given only where a source excerpt stated them (otherwise null). Bird lists are representative species known for the area; the migrant origin/flyway attributions are general ornithological knowledge, not taken line-by-line from a checklist. Area: Wikipedia's main article says 378 sq km, the 1974 notification 429.93 sq km (used here as 430), and pages counting later additions give up to 1,090 sq km. Jeep timings differ slightly between sources (07:00 vs 07:30 start; afternoon 13:30–15:00 vs 14:00–15:30). Elephant fee: Sentinel Assam and most sources say ₹1,200/₹2,000 from 1 Nov 2025; Guwahati Plus and Waytoindia say ₹1,350/₹2,700. Entry fee and jeep hire figures are from travel guides only. Burapahar's 2026-27 opening status conflicted between reports. A weekly closure day and a mobile-phone ban were under consideration in 2026 (Assam Tribune headlines) but not confirmed. Jorhat distance to Kohora: 105 km from the airport (park page) vs 89 km from Jorhat town (forest department page); Guwahati airport 239–250 km. Furkating (commonly cited nearest railhead, roughly 75 km) and Jakhalabandha were not mentioned on any page seen, so distances are null. Elephant-safari start date conflicted (27 Oct vs 1 Nov 2026). Booking window not found. 'Well rated' could not be checked for the budget stays apart from Homestaytion. OFFICIAL PAGES READ 31 Dec 2026: kazirangasafari.in confirms entry 100/650, elephant 1200/2000, jeep hire by range, trips 07:30-10:00 and 13:30-15:00. Sewa Setu 'Apply Now' leads there. Its home page also says 'open daily from 7 am'. kaziranga.assam.gov.in did not load. SECOND CHECK 31 Dec 2026: All prices and the two jeep trips match the rate page. It labels them Trip 1 and Trip 2, not entry windows. Its banner is still the September 2025 opening notice. Elephant ride times are not on the site, so last_verified stays null."
 }

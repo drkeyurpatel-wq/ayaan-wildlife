@@ -382,7 +382,7 @@
       "lat": 20.19,
       "lng": 79.34,
       "zones": [
-        "Moharli / Tadoba core"
+        "Moharli zone"
       ],
       "nearest_railway": {
         "name": "Chandrapur",
@@ -407,7 +407,7 @@
       "lat": 20.45,
       "lng": 79.4,
       "zones": [
-        "Tadoba core (north)"
+        "Kolara zone"
       ],
       "nearest_railway": {
         "name": "Nagpur Junction",
@@ -428,7 +428,7 @@
       "lat": 20.4,
       "lng": 79.27,
       "zones": [
-        "Tadoba core (north-west)"
+        "Navegaon zone"
       ],
       "nearest_railway": {
         "name": "Nagpur Junction",
@@ -449,7 +449,7 @@
       "lat": 20.26,
       "lng": 79.27,
       "zones": [
-        "Tadoba core (west)"
+        "Moharli zone"
       ],
       "nearest_railway": {
         "name": "Chandrapur",
@@ -474,7 +474,7 @@
       "lat": 20.1,
       "lng": 79.47,
       "zones": [
-        "Kolsa"
+        "Pangdi & Zari zone"
       ],
       "nearest_railway": {
         "name": "Chandrapur",
@@ -499,7 +499,7 @@
       "lat": 20.17,
       "lng": 79.6,
       "zones": [
-        "Kolsa"
+        "Pangdi & Zari zone"
       ],
       "nearest_railway": {
         "name": "Chandrapur",
@@ -526,40 +526,40 @@
     ],
     "slots": [
       {
-        "name": "Morning (core)",
+        "name": "Morning (core and buffer)",
         "time": "06:00–10:00",
-        "months": "1–31 Oct",
-        "note": "Entry time 06:00, exit 10:00. Field Director may change timings; no relaxation on exit time.",
+        "months": "October",
+        "note": "Core is closed on Tuesday and buffer on Wednesday. Exit times are strict.",
         "in_months": [
           10
         ]
       },
       {
-        "name": "Morning (core)",
+        "name": "Morning (core and buffer)",
         "time": "06:30–10:30",
-        "months": "1 Nov – 28/29 Feb",
-        "note": "The official entry time is 06:30. The 10:30 exit is our estimate from the 4-hour safari length.",
+        "months": "November to February",
+        "note": null,
         "in_months": [
-          1,
-          2,
           11,
-          12
+          12,
+          1,
+          2
         ]
       },
       {
-        "name": "Morning (core)",
+        "name": "Morning (core and buffer)",
         "time": "06:00–10:00",
-        "months": "1 Mar – 30 Apr",
-        "note": "The official entry time is 06:00. The exit time is our estimate from the 4-hour safari length.",
+        "months": "March and April",
+        "note": null,
         "in_months": [
           3,
           4
         ]
       },
       {
-        "name": "Morning (core)",
+        "name": "Morning (core and buffer)",
         "time": "05:30–09:30",
-        "months": "1 May – 30 Jun",
+        "months": "May and June",
         "note": null,
         "in_months": [
           5,
@@ -567,95 +567,187 @@
         ]
       },
       {
-        "name": "Afternoon (core)",
-        "time": "Entry between 14:00 and 15:00 depending on month; about 4 hours",
-        "months": "Oct–Jun",
-        "note": "Exact times for each month are not confirmed. One travel guide gives 14:30–18:30 in October and 14:00–18:00 from November to February.",
+        "name": "Morning (buffer only)",
+        "time": "06:00–10:00",
+        "months": "July to September",
+        "note": "Core gates are closed in these months.",
         "in_months": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          10,
-          11,
-          12
+          7,
+          8,
+          9
         ]
       },
       {
-        "name": "Buffer gates",
-        "time": "Morning and evening slots similar to core (evening entry 14:00–15:00, exit 18:00–19:00); some buffer gates also have a noon slot",
-        "months": "All year (buffer closed Wednesdays)",
-        "note": "Half-day buffer safaris were reported replaced by full-day rides in a 2025 news report; check the portal.",
+        "name": "Afternoon (core and buffer)",
+        "time": "14:30–18:30",
+        "months": "October",
+        "note": null,
         "in_months": [
+          10
+        ]
+      },
+      {
+        "name": "Afternoon (core and buffer)",
+        "time": "14:00–18:00",
+        "months": "November to February",
+        "note": null,
+        "in_months": [
+          11,
+          12,
           1,
-          2,
+          2
+        ]
+      },
+      {
+        "name": "Afternoon (core and buffer)",
+        "time": "14:30–18:30",
+        "months": "March and April",
+        "note": null,
+        "in_months": [
+          3,
+          4
+        ]
+      },
+      {
+        "name": "Afternoon (core and buffer)",
+        "time": "15:00–19:00",
+        "months": "May and June",
+        "note": null,
+        "in_months": [
+          5,
+          6
+        ]
+      },
+      {
+        "name": "Afternoon (buffer only)",
+        "time": "14:30–18:30",
+        "months": "July to September",
+        "note": "Core gates are closed in these months.",
+        "in_months": [
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "name": "Midday (buffer only)",
+        "time": "10:30–13:30",
+        "months": "October",
+        "note": "The official gate list marks only Palasgaon as a midday gate, so check which gates offer it.",
+        "in_months": [
+          10
+        ]
+      },
+      {
+        "name": "Midday (buffer only)",
+        "time": "10:35–13:45",
+        "months": "November to February",
+        "note": null,
+        "in_months": [
+          11,
+          12,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "Midday (buffer only)",
+        "time": "10:30–13:35",
+        "months": "March to June",
+        "note": null,
+        "in_months": [
           3,
           4,
           5,
-          6,
+          6
+        ]
+      },
+      {
+        "name": "Midday (buffer only)",
+        "time": "10:30–13:00",
+        "months": "July to September",
+        "note": null,
+        "in_months": [
           7,
           8,
-          9,
-          10,
-          11,
-          12
+          9
         ]
       }
     ],
     "prices": [
       {
-        "item": "Core safari, whole gypsy (up to 6 people), Mon–Fri, booked 1–59 days ahead",
+        "item": "Core safari, whole gypsy, Mon–Fri, booked 1–59 days ahead",
         "indian_inr": 5800,
         "foreigner_inr": null,
-        "note": "Entry ₹1,800 + guide ₹700 + gypsy ₹3,300. The official table shows one per-gypsy rate; no separate foreigner rate is listed for regular safaris.",
-        "as_of": "Rates effective 1 Oct 2025 (2025-26 season), as shown on the official booking page"
+        "note": "Entry ₹1,800 + guide ₹700 + gypsy ₹3,300. One rate per gypsy. No separate rate is listed for foreign visitors. Travel guides say a gypsy takes up to 6 people.",
+        "as_of": "Official booking page, December 2026 (rates since 1 October 2025)"
       },
       {
         "item": "Core safari, whole gypsy, Sat–Sun, booked 1–59 days ahead",
         "indian_inr": 6800,
         "foreigner_inr": null,
         "note": "Entry ₹2,800 + guide ₹700 + gypsy ₹3,300.",
-        "as_of": "Rates effective 1 Oct 2025 (2025-26 season)"
+        "as_of": "Official booking page, December 2026 (rates since 1 October 2025)"
       },
       {
         "item": "Core safari, whole gypsy, Mon–Fri, booked 60–120 days ahead",
         "indian_inr": 8800,
         "foreigner_inr": null,
         "note": "Entry ₹4,800 + guide ₹700 + gypsy ₹3,300.",
-        "as_of": "Rates effective 1 Oct 2025 (2025-26 season)"
+        "as_of": "Official booking page, December 2026 (rates since 1 October 2025)"
       },
       {
         "item": "Core safari, whole gypsy, Sat–Sun, booked 60–120 days ahead",
         "indian_inr": 12800,
         "foreigner_inr": null,
         "note": "Entry ₹8,800 + guide ₹700 + gypsy ₹3,300.",
-        "as_of": "Rates effective 1 Oct 2025 (2025-26 season)"
+        "as_of": "Official booking page, December 2026 (rates since 1 October 2025)"
       },
       {
-        "item": "Full-day safari, whole gypsy (as listed on the official booking page)",
+        "item": "Buffer safari, whole gypsy, Mon–Fri, booked 1–120 days ahead",
+        "indian_inr": 6000,
+        "foreigner_inr": null,
+        "note": "Entry ₹2,300 + guide ₹700 + vehicle ₹3,000. No separate rate is listed for foreign visitors.",
+        "as_of": "Official booking page, December 2026"
+      },
+      {
+        "item": "Buffer safari, whole gypsy, Sat–Sun, booked 1–120 days ahead",
+        "indian_inr": 7000,
+        "foreigner_inr": null,
+        "note": "Entry ₹3,300 + guide ₹700 + vehicle ₹3,000.",
+        "as_of": "Official booking page, December 2026"
+      },
+      {
+        "item": "Full-day photography safari in the core, whole gypsy (up to 4 people)",
         "indian_inr": 50000,
         "foreigner_inr": 70000,
-        "note": "Entry fee ₹38,900 (Indian) / ₹58,900 (foreigner) plus guide and gypsy. Another official page shows ₹37,200 / ₹52,200 for a core full day, which looks older. No refund on full-day safaris.",
-        "as_of": "2025-26 season"
+        "note": "You also need an online booking for that morning or evening, and must apply to the Field Director. Entry ₹38,000 (Indian) or ₹58,000 (foreigner) + guide ₹2,100 + gypsy ₹9,900. At most 3 gypsies a day. No refund.",
+        "as_of": "Official booking page, December 2026"
+      },
+      {
+        "item": "Full-day safari in the buffer, whole gypsy (up to 6 people)",
+        "indian_inr": 50000,
+        "foreigner_inr": 70000,
+        "note": "Entry ₹38,900 (Indian) or ₹58,900 (foreigner) + guide ₹2,100 + vehicle ₹9,000. No refund.",
+        "as_of": "Official booking page, December 2026"
       }
     ],
-    "extra_costs": "Guide fee is paid at the gate on the day of safari. Camera charge ₹250 paid on the spot (as listed on the official 'Where to Stay' page, which may be older than the booking page).",
-    "advance_booking_window": "Up to 120 days ahead; tatkal quota for core gates opens 3 days before (per travel guides)",
+    "extra_costs": "The online price includes the guide and the gypsy. An older official page lists a camera charge of ₹250, paid at the gate. Children under 8 go free, up to 2 in a gypsy. The ₹700 cruiser seats are only for people who live in Chandrapur district.",
+    "advance_booking_window": "Opens at midnight, 120 days before the visit. The rules also mention last-minute (tatkal) booking from 08:00, three days before, but the booking page does not list it now.",
     "booking": {
       "official_url": "https://mytadoba.mahaforest.gov.in/",
       "authority": "Tadoba-Andhari Tiger Reserve, Maharashtra Forest Department",
-      "note": "The site says it is the only government-authorised website for gypsy safari booking. Some private sites look official but are agents. If rates are revised after you book, the difference is collected at the gate. Booking helpline: 95791 60778 (Mon–Fri, 11:00–17:00)."
+      "note": "This is the only official site for gypsy (open jeep) safaris. Its Book Now button opens safaribooking.mahaforest.gov.in, where you log in. Bring your original photo ID, not a copy. Names cannot be changed. If you book 60 to 120 days ahead, you cannot cancel. If rates rise after you book, you pay the difference at the gate. Helpline: 95791 60778."
     },
     "sources": [
       "https://mytadoba.mahaforest.gov.in/touristhub-wildlifesafaris",
       "https://mytadoba.mahaforest.gov.in/wheretostay",
       "https://www.nagpurtoday.in/tadoba-tiger-safari-rates-hiked-from-oct-1-tourists-face-steep-costs/09250840",
       "https://thelivenagpur.com/2025/09/26/tadoba-tiger-safari-becomes-costlier-%E2%82%B912800-on-weekends-%E2%82%B98800-on-weekdays/",
-      "https://www.lokmattimes.com/nagpur/tadoba-andhari-tiger-reserve-scraps-half-day-buffer-safaris-introduces-costlier-full-day-rides-at-rs-50000-a517"
+      "https://www.lokmattimes.com/nagpur/tadoba-andhari-tiger-reserve-scraps-half-day-buffer-safaris-introduces-costlier-full-day-rides-at-rs-50000-a517",
+      "https://mytadoba.mahaforest.gov.in/contact"
     ],
-    "last_verified": null,
+    "last_verified": "2026-12-31",
     "collected_on": "2026-12-30"
   },
   "stays": {
@@ -679,7 +771,7 @@
         "address": "Near Kolara Gate (about 300 yards from the gate), Tadoba-Andhari Tiger Reserve",
         "phone": "+91 93700 08008",
         "website": null,
-        "note": "Long-running lodge at Kolara. Phone comes from an older Outlook Traveller article; confirm before use."
+        "note": "Long-running lodge at Kolara, on the reserve’s own list of approved resorts."
       }
     ],
     "budget": [
@@ -693,9 +785,9 @@
       {
         "name": "Tathastu Tadoba – The Tiger Village Resort",
         "address": "Near Moharli gate (Bhamdeli/Moharli area)",
-        "phone": "+91 8976828631",
+        "phone": "+91 97655 50612",
         "website": null,
-        "note": "Guest rating 8.0/10 from 12 reviews on one site. The phone number is not from the resort itself, so confirm it before paying."
+        "note": "On the reserve’s own list of approved resorts, which gives this phone number. Guest rating 8.0/10 from 12 reviews on one site."
       }
     ],
     "homestay_or_government": [
@@ -731,12 +823,14 @@
     ]
   },
   "rules": [
-    "Carry the same photo ID used for booking; it is checked at the gate",
-    "Do not get down from the vehicle inside the reserve",
-    "Mobile phone use on safari is restricted in the reserve; follow the guide's instructions",
-    "Exit time is strictly enforced",
-    "No plastic or littering, no loud noise, no feeding animals"
+    "Carry the original photo ID used for booking (a passport for foreign visitors). It is checked at the gate",
+    "Do not get down from the vehicle except at the marked places",
+    "Mobile phones are banned on safari. The fine is ₹5,000",
+    "Arrive well before gate time. Late entry is refused and exit time is strict",
+    "If you booked under 60 days ahead, cancel 16 or more days before the safari for a 50% refund. There is no refund in the last 3 days or if you do not turn up",
+    "No plastic, littering, smoking, alcohol or non-vegetarian food",
+    "No loud noise, and no feeding or chasing animals"
   ],
-  "confidence_notes": "Prices are for the 2025-26 season and we found no 2026-27 rates, so check the booking site. Buffer safaris are quoted at anything from ₹5,000 to ₹7,300, so they are not in the price table. Afternoon hours and some morning exit times are not confirmed, so follow your ticket. Distances vary widely: Moharli is given as 29 to 45 km from Chandrapur, and Nagpur airport as 130 to 190 km from the park.",
-  "research_notes": "PRICES: the official booking page table (₹5,800/6,800/8,800/12,800) matches the Oct 2025 hike in news reports; the official 'Where to Stay' page still shows an older table about ₹1,000 lower (and a 4–59 day window plus tatkal ₹7,800), and The Live Nagpur quoted ₹8,800/₹12,800 as plain weekday/weekend rates. No 2026-27 tariff was found. No separate foreigner rate for regular safaris was found. Buffer rates conflict (₹5,000–7,300) and are left out. TIMINGS: afternoon exits and some morning exits are inferred, not quoted. GATES: coordinates are approximate (not surveyed); highway numbers not found; distances vary widely between sources (Chandrapur–Moharli 29–45 km; Nagpur airport–park 130–190 km); Warora station distances not found. Only the six core gates are listed; the ~15 buffer gates (Agarzari, Devada, Junona, Kolara buffer, Madnapur, Alizanza, etc.) are not. AREA: 1,727 sq km is the commonly cited total (core ~625 sq km) and 1955 the national park year (tiger reserve 1995); neither was checked against an official page. BIRDS: 302 species is from the forest department's 2025 rapid survey; Red-crested Pochard, Lesser Whistling Duck, Oriental Darter and Bank Swallow are named in the reserve's reports, the other species and all months/origins are from general knowledge of central Indian birds. Bar-headed Goose and Ruddy Shelduck could not be confirmed and are omitted. STAYS: ratings were not verifiable; Bamboo Forest Safari Lodge (phone 9168666222 per Outlook Traveller) and Tiger Trails Jungle Lodge could not be confirmed with addresses; FDCM accommodation contact not found."
+  "confidence_notes": "Refund rules differ within the official page for safaris cancelled 4 to 15 days ahead: the table gives back 20%, but the written rules give nothing. Ask the helpline if this matters to you. The ₹250 camera charge appears only on an older official page, so confirm it at the gate. Distances vary widely: Moharli is given as 29 to 45 km from Chandrapur, and Nagpur airport as 130 to 190 km from the park.",
+  "research_notes": "CHECKED 31 Dec 2026 against mytadoba.mahaforest.gov.in/touristhub-wildlifesafaris (footer 'Last updated: 31/12/2026'): core, buffer and full-day tariffs, all entry and exit times, closures, booking window, ID and refund rules. The tariff carries no date of its own; it matches the October 2025 hike in news reports. The /wheretostay page still shows the older, lower table (core ₹4,800/5,800/7,800/11,800, tatkal ₹7,800, buffer ₹5,000/6,000, full day ₹37,200/52,200) and is the only visible place with the ₹250 camera charge. The tatkal card is hidden on the booking page although the written rules still describe tatkal. Refund conflict: table says 4-15 days = 20%, 16-59 days = 50%; written rules say 50% deducted if cancelled more than 15 days ahead and nothing after. GATES: coordinates are approximate (not surveyed); highway numbers not found; distances vary widely between sources (Chandrapur–Moharli 29–45 km; Nagpur airport–park 130–190 km); Warora station distances not found. Only the six core gates are listed; the ~15 buffer gates (Agarzari, Devada, Junona, Kolara buffer, Madnapur, Alizanza, etc.) are not. AREA: 1,727 sq km is the commonly cited total (core ~625 sq km) and 1955 the national park year (tiger reserve 1995); neither was checked against an official page. BIRDS: 302 species is from the forest department's 2025 rapid survey; Red-crested Pochard, Lesser Whistling Duck, Oriental Darter and Bank Swallow are named in the reserve's reports, the other species and all months/origins are from general knowledge of central Indian birds. Bar-headed Goose and Ruddy Shelduck could not be confirmed and are omitted. STAYS: ratings were not verifiable; Bamboo Forest Safari Lodge (phone 9168666222 per Outlook Traveller) and Tiger Trails Jungle Lodge could not be confirmed with addresses; FDCM accommodation contact not found. SECOND CHECK 31 Dec 2026: live page re-read with hidden HTML comments removed. All 14 slots, 8 prices and the closures match, and the home page says it is the only government authorised gypsy booking site. The ₹250 camera line is commented out on the current safari page, so it is worded as coming from an older page. The current page gives no passenger limit for an ordinary gypsy (only 4 for core full day and 6 for buffer full day), so \"up to 6\" is credited to guides."
 }

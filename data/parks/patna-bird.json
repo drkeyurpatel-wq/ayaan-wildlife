@@ -1,0 +1,338 @@
+{
+  "slug": "patna-bird",
+  "name": "Patna Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Ramsar Site (2025)",
+    "Important Bird Area"
+  ],
+  "state": "Uttar Pradesh",
+  "districts": [
+    "Etah"
+  ],
+  "center": {
+    "lat": 27.52,
+    "lng": 78.28
+  },
+  "area_sq_km": 1.09,
+  "established": 1991,
+  "alert": null,
+  "summary": "This is a small lake near Jalesar in Etah district. It is not in Patna, the capital of Bihar. It is the smallest bird sanctuary in Uttar Pradesh, but tens of thousands of ducks and geese can crowd onto it in December and January. There is no safari. You walk along the edge of the lake with binoculars. It is about 65 km from Agra, so it can be a day trip from there.",
+  "forest_types": [
+    "wetland"
+  ],
+  "forest_notes": "One shallow lake with date palms and farmland around it. Water plants cover much of it in summer.",
+  "flagship_species": [
+    "Greylag Goose",
+    "Northern Pintail",
+    "Sarus Crane"
+  ],
+  "mammals": [
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica"
+      },
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      },
+      {
+        "name": "Knob-billed Duck",
+        "scientific": "Sarkidiornis melanotos"
+      },
+      {
+        "name": "Sarus Crane",
+        "scientific": "Antigone antigone"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Woolly-necked Stork",
+        "scientific": "Ciconia episcopus"
+      },
+      {
+        "name": "Little Grebe",
+        "scientific": "Tachybaptus ruficollis"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Greylag Goose",
+        "scientific": "Anser anser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Wigeon",
+        "scientific": "Mareca penelope",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and northern Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Pochard",
+        "scientific": "Aythya ferina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Tufted Duck",
+        "scientific": "Aythya fuligula",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Coot",
+        "scientific": "Fulica atra",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia (some stay all year)",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Patna_Bird_Sanctuary",
+      "https://etah.nic.in/tourist-place/patna-bird-sanctuary/",
+      "https://www.keybiodiversityareas.org/site/factsheet/18429"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "No official closing dates are published. Most birds arrive by December and leave by March. In summer the lake shrinks and fills with weeds.",
+    "best_months": [
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://etah.nic.in/tourist-place/patna-bird-sanctuary/",
+      "https://upecotourism.in/PatnaWildlifeSanctuary.aspx",
+      "https://uptourism.gov.in/en/article/patna-bird-sanctuary"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Patna lake, Jalesar–Sikandra Rao road",
+      "lat": 27.52,
+      "lng": 78.28,
+      "zones": [
+        "Lake edge"
+      ],
+      "nearest_railway": {
+        "name": "Jalesar Road",
+        "code": null,
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Agra Fort",
+        "code": "AF",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Agra",
+        "iata": "AGR",
+        "distance_km": null
+      },
+      "highway": "Jalesar–Sikandra Rao road",
+      "nearest_town": "Jalesar"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Uttar Pradesh Forest Department, Divisional Forest Officer, Etah",
+      "note": "There is no online booking that we know of. Ask about hours, fees and bird numbers from the Etah forest office on Sahawar Road, by email at dfoetah@gmail.com, or call the free forest helpline on 1926.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://etah.nic.in/tourist-place/patna-bird-sanctuary/",
+      "https://upecotourism.in/PatnaWildlifeSanctuary.aspx",
+      "https://upecoboard.up.gov.in/en/article/patna-wildlife-sanctuary",
+      "http://upforest.gov.in/web/forestnew/FAQ.aspx",
+      "https://etah.nic.in/divisions/forest/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null,
+    "first_step": "Ask the Etah forest office about water and birds, then go early on a December or January morning."
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Rameshwaram Hotel & Restaurant",
+        "address": "GT Road, near the Roadways bus stand, Etah, Uttar Pradesh",
+        "phone": null,
+        "website": null,
+        "note": "Simple hotel in Etah, about 45 km away. We have no confirmed phone number."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://yappe.in/uttar-pradesh/etah/rameshwaram-hotel-restaurant/94433",
+      "https://upecoboard.up.gov.in/en/article/patna-wildlife-sanctuary"
+    ]
+  },
+  "rules": [
+    "Keep quiet and wear dull colours",
+    "Stay on firm paths, as lake edges can be soft and deep",
+    "Do not feed or chase birds",
+    "Take all litter back with you",
+    "Report sick or dead birds to staff and do not touch them"
+  ],
+  "confidence_notes": "No official opening hours or fee are published. Maps and ticket sites often mix this place up with Patna in Bihar, so look for Jalesar in Etah district. Bird numbers depend on the water, which can be low or full of weeds. Email or call the forest office before a long drive. Agra has far more places to stay than Jalesar or Etah.",
+  "research_notes": "Ramsar site 2589, dated 4 Dec 2025, announced 30 Jan 2026 (Amar Ujala 2026-01-31). Bird species totals conflict (106, 180, 300), so species_count is null. The bird list is from Wikipedia and needs a citation there. Baer's Pochard is on that list but critically endangered and not promised here. Station code for Jalesar Road not confirmed. Mammals are ordinary farmland animals of the area, not from an official list for this site. Rameshwaram phone comes from one business directory. Hours by a third-party guide: daylight, unverified. 64 km from Agra, 45 km from Etah.\nSecond check 2026-12-31:\n- Price row removed: it had no price, only the fee of another sanctuary.\n- Rameshwaram Hotel phone removed, a business directory was its only source.\n- Anaya Guest House removed, its only source was a hotel booking agent.\n- Driving time from Agra replaced with the distance, as the time was an estimate.\n- Forest office email and Sahawar Road address confirmed on the Etah district website. Ramsar date 4 Dec 2025 confirmed."
+}

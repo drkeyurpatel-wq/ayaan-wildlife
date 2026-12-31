@@ -1,0 +1,359 @@
+{
+  "slug": "gumti",
+  "name": "Gumti (Gomati) Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary (1988)",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Tripura",
+  "districts": [
+    "Gomati",
+    "Dhalai"
+  ],
+  "center": {
+    "lat": 23.43,
+    "lng": 91.8
+  },
+  "area_sq_km": 389.54,
+  "established": 1988,
+  "summary": "The largest sanctuary in Tripura, wrapped around the big Dumboor reservoir and its many small islands. Most visitors take a boat to the coconut island of Narikel Kunja and look for water birds in winter. Forest walks are possible with the forest office's help. There is no jeep safari, and monkeys and elephants in the hills are hard to see. It is a long day from Agartala, so stay a night nearby.",
+  "forest_types": [
+    "semi_evergreen",
+    "moist_deciduous",
+    "wetland"
+  ],
+  "forest_notes": "Hill forest with bamboo around a large lake with grassy islands.",
+  "flagship_species": [
+    "Phayre's Leaf Monkey"
+  ],
+  "mammals": [
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Phayre's Leaf Monkey",
+      "scientific": "Trachypithecus phayrei",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Capped Langur",
+      "scientific": "Trachypithecus pileatus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Northern Pig-tailed Macaque",
+      "scientific": "Macaca leonina",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Western Hoolock Gibbon",
+      "scientific": "Hoolock hoolock",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Slow Loris",
+      "scientific": "Nycticebus bengalensis",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Leopard Cat",
+      "scientific": "Prionailurus bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Clouded Leopard",
+      "scientific": "Neofelis nebulosa",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Python"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Lesser Adjutant",
+        "scientific": "Leptoptilos javanicus"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Brahminy Kite",
+        "scientific": "Haliastur indus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Tufted Duck",
+        "scientific": "Aythya fuligula",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/gumti-wildlife-sanctuary-iba-india/text",
+      "https://www.keybiodiversityareas.org/en/site/factsheet/18414",
+      "https://forest.tripura.gov.in/gumti-wls"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "No official closing dates are confirmed. From June to September storms make the lake rough and the hill roads slippery.",
+    "best_months": [
+      11,
+      12,
+      1
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://forest.tripura.gov.in/gumti-wls",
+      "https://dhalai.nic.in/tourist-place/dumboor-lake"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Dumboor Lake boat point (Jatanbari side)",
+      "lat": 23.43,
+      "lng": 91.8,
+      "zones": [
+        "Boats to Narikel Kunja",
+        "Lake and islands"
+      ],
+      "nearest_railway": {
+        "name": "Udaipur",
+        "code": "UDPU",
+        "distance_km": 63
+      },
+      "major_railway": {
+        "name": "Agartala",
+        "code": "AGTL",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Agartala (Maharaja Bir Bikram)",
+        "iata": "IXA",
+        "distance_km": null
+      },
+      "highway": "NH 8 to Udaipur, then local roads through Amarpur and Jatanbari",
+      "nearest_town": "Jatanbari (about 14 km)"
+    },
+    {
+      "name": "Gandacherra (wildlife office side)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Narikel Kunja",
+        "Forest walks"
+      ],
+      "nearest_railway": {
+        "name": "Ambassa",
+        "code": "ABSA",
+        "distance_km": 54
+      },
+      "major_railway": {
+        "name": "Agartala",
+        "code": "AGTL",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Agartala (Maharaja Bir Bikram)",
+        "iata": "IXA",
+        "distance_km": 119
+      },
+      "highway": "NH 8 to Ambassa, then the Gandacherra road",
+      "nearest_town": "Gandacherra"
+    }
+  ],
+  "safari": {
+    "types": [
+      "boat",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Boat ride on Dumboor Lake",
+        "time": null,
+        "months": "Oct–May",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "note": "A trip to Narikel Kunja and back takes about an hour and a half. Go in the morning, when the water is calm. Ask for life jackets."
+      },
+      {
+        "name": "Forest walk",
+        "time": null,
+        "months": "Oct–May",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "note": "Only with someone from the forest office or a local guide."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "A hired car and a private boat. One visitor paid about ₹3,500 for a whole boat in 2022. Agree the price for the boat, not per person, before you get in.",
+    "advance_booking_window": null,
+    "first_step": "Pick one side of the lake first. Jatanbari is easier from Udaipur, and Gandacherra is easier from Ambassa. Then hire a boat there in the morning.",
+    "booking": {
+      "official_url": "https://forest.tripura.gov.in/gumti-wls",
+      "authority": "Wildlife Warden, Gumti (Tripura Forest Department), Gandacherra",
+      "note": "No online booking. The forest website is for information only. Hire boats at the lake. For forest walks, ask at the Wildlife Warden's office in Gandacherra. Tripura does not ask Indian visitors for an Inner Line Permit.",
+      "online": false,
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://forest.tripura.gov.in/gumti-wls",
+      "https://forest.tripura.gov.in/wildlife-resources-tripura",
+      "https://dhalai.nic.in/tourist-place/dumboor-lake",
+      "https://ica.tripura.gov.in/sites/default/files/E-Sambad%20Master%20Copy-18-Oct-2022.pdf",
+      "https://en.wikipedia.org/wiki/Inner_Line_Permit",
+      "https://tripurainfo.com/EnglishNews.aspx?intnid=5858&title=NIT-Agartala-Student-from-Outside-State-Drowns-in-Dumboor-Lake-Calls-Grow-for-Stronger-Safety-Measures"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Gomati Yatri Niwas",
+        "address": "Udaipur, Gomati district, about 63 km from the lake",
+        "phone": "03821-223478",
+        "website": null,
+        "note": "Tripura Tourism lodge."
+      },
+      {
+        "name": "Sagarika Parjatan Niwas",
+        "address": "Amarpur, Gomati district, about 34 km from the lake",
+        "phone": null,
+        "website": null,
+        "note": "Tripura Tourism lodge and the closest on the Amarpur side."
+      },
+      {
+        "name": "Saima Tourist Lodge",
+        "address": "Gandacherra, Dhalai district",
+        "phone": null,
+        "website": null,
+        "note": "The nearest lodge named by the Forest Department on the Gandacherra side."
+      }
+    ],
+    "sources": [
+      "https://tripuratourism.gov.in/archaeological-sites",
+      "https://forest.tripura.gov.in/gumti-wls",
+      "https://tourism.tripura.gov.in/hotel/sagarika-parjatan-niwas"
+    ]
+  },
+  "rules": [
+    "Wear a life jacket on every boat",
+    "Do not swim or bathe in the lake",
+    "Do not chase birds with the boat",
+    "No plastic on the islands",
+    "Do not walk in the forest without a guide",
+    "Leave the lake before dark"
+  ],
+  "confidence_notes": "There are no official boat prices or timings, so agree the price first and skip any boat without life jackets. Do not swim or bathe in the lake: a student drowned there in April 2026. Some state lodges, and reportedly the log huts at Narikel Kunja, are now privately run, so phone ahead and do not arrive without a room. Fewer water birds have come in recent years. Phone signal can be weak.",
+  "research_notes": "NAME: state pages use both Gumti and Gomati. COORDINATES: Wikipedia's point is Sepahijala's; the point here is an estimate for Dumboor Lake; Gandacherra left null. WARDEN'S NUMBER on the official list is a mobile (94361 34206), kept out of the visitor text. ENTRY FEE: ₹20 on a third-party site; the forest page has only a blank field. BOAT ₹3,500 for 1.5 hours from a 2022 blog. LODGES: Gomati Yatri Niwas landline from an older tourism page; the lease-out list gives a mobile instead. LOG HUTS: opened October 2022 per state news sheet. SECURITY: no 2025-26 trouble or closure found, but the last lookup returned nothing useful. ELEPHANT: only an occasional visitor per BirdLife. Tourism page mentions bison, left out. BIRDS: 51 plus species in BirdLife; darter and adjutant named there; ducks, kite, cormorant and kingfisher are typical, not from a list; Wikipedia says birds declined in the late 2010s. Weak phone signal is general knowledge. UDPU distance 63 km is the road distance from Udaipur town. SECOND CHECK 2026-12-31: Old forest page gumti-WLS.html gives a 404; replaced everywhere with the live page gumti-wls (updated April 2024). Tripura Tourism pages id=23 (404) and id=50 (same dead address pattern, not opened) removed as sources. Gandacherra to Agartala airport 119 km added from the forest page; Ambassa 54 km confirmed. No-swimming rule and drowning warning added (Tripurainfo, April 2026). Log huts noted as privately run (2025 report). The forest page's fee field shows only '1', so no price. A ₹30 crore plan for Narikel Kunja was announced on 31 December 2026; nothing changed for visitors yet. No closure found."
+}

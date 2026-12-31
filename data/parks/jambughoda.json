@@ -1,0 +1,357 @@
+{
+  "slug": "jambughoda",
+  "name": "Jambughoda Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Gujarat",
+  "districts": [
+    "Panchmahal",
+    "Chhota Udepur"
+  ],
+  "center": {
+    "lat": 22.37,
+    "lng": 73.72
+  },
+  "area_sq_km": 130.38,
+  "established": 1990,
+  "summary": "Low hills of teak and bamboo east of Vadodara, with quiet reservoirs at Kada and Targol. Families come to walk forest trails, visit the Jhand Hanuman temple and stay at the eco-campsites. Leopards and a few sloth bears live here but are seldom seen.",
+  "forest_types": [
+    "dry_deciduous"
+  ],
+  "forest_notes": "Dry teak forest with bamboo and mahua, small streams and two reservoirs.",
+  "flagship_species": [
+    "Sloth Bear",
+    "Indian Leopard"
+  ],
+  "mammals": [
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Four-horned Antelope",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Flying Fox",
+      "scientific": "Pteropus medius",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Rusty-spotted Cat",
+      "scientific": "Prionailurus rubiginosus",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Rock Python",
+    "Mugger Crocodile"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Red-vented Bulbul",
+        "scientific": "Pycnonotus cafer"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://gujarattourism.com/central-zone/panchmahal/jambughoda-wildlife-sanctuary.html",
+      "https://en.wikipedia.org/wiki/Jambughoda_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Usually 16 June – 15 October (monsoon). In 2026 Gujarat's sanctuaries reopened early, on 9 October. The Dhanpuri eco-campsite had many visitors in July 2026.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "partly_open": {
+      "months": [
+        7,
+        8,
+        9
+      ],
+      "what": "the Dhanpuri eco-campsite"
+    },
+    "sources": [
+      "https://deshgujarat.com/2026/10/07/all-wildlife-sanctuaries-and-national-parks-in-gujarat-to-reopen-for-tourists-on-october-9/",
+      "https://deshgujarat.com/2025/06/12/all-sanctuaries-national-parks-in-gujarat-to-remain-shut-for-tourists-during-monsoon/",
+      "https://www.newkerala.com/news/a/gujarat-dhanpuri-eco-tourism-centre-panchmahal-emerges-as-tourist-197.htm",
+      "https://gujarattourism.com/central-zone/panchmahal/jambughoda-wildlife-sanctuary.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Dhanpuri eco-campsite",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Dhanpuri trails and campsite"
+      ],
+      "nearest_railway": {
+        "name": "Vadodara Junction",
+        "code": "BRC",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Vadodara Junction",
+        "code": "BRC",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Vadodara Airport",
+        "iata": "BDQ",
+        "distance_km": 90
+      },
+      "highway": "Vadodara–Halol–Shivrajpur–Jambughoda road",
+      "nearest_town": "Jambughoda"
+    },
+    {
+      "name": "Kada eco-campsite",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Kada reservoir",
+        "Forest rest house"
+      ],
+      "nearest_railway": {
+        "name": "Vadodara Junction",
+        "code": "BRC",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Vadodara Junction",
+        "code": "BRC",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Vadodara Airport",
+        "iata": "BDQ",
+        "distance_km": 90
+      },
+      "highway": "Vadodara–Halol–Shivrajpur–Jambughoda road",
+      "nearest_town": "Jambughoda"
+    },
+    {
+      "name": "Targol eco-campsite",
+      "lat": 22.34,
+      "lng": 73.65,
+      "zones": [
+        "Targol reservoir",
+        "Forest rest house"
+      ],
+      "nearest_railway": {
+        "name": "Vadodara Junction",
+        "code": "BRC",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Vadodara Junction",
+        "code": "BRC",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Vadodara Airport",
+        "iata": "BDQ",
+        "distance_km": 90
+      },
+      "highway": "Vadodara–Halol–Shivrajpur–Jambughoda road",
+      "nearest_town": "Jambughoda"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Dhanpuri campsite visiting hours",
+        "time": "10:30–17:00",
+        "months": "All open months",
+        "note": "From the state tourism site. Overnight guests follow camp timings."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "Entry, vehicle and guide fees are not officially published. Carry cash.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://ecotourismforest.gujarat.gov.in/",
+      "authority": "Gujarat Forest Department",
+      "note": "The official portal takes room bookings for the Forest Department campsites. It does not sell a safari or a day visit. For Dhanpuri or Kada, phone 97124 80161. For Targol, phone 93133 99029. Ask which trails are open and whether a guide is free.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "first_step": "Phone the Forest Department campsite on 97124 80161 to book a room or ask about a guided walk.",
+    "sources": [
+      "https://ecotourismforest.gujarat.gov.in/",
+      "https://ecotourismforest.gujarat.gov.in/Home/Abouts?strsiteid=HFG6Z7%2FSTmq4iDkwACVnPw%3D%3D",
+      "https://gujarattourism.com/central-zone/panchmahal/dhanpari-eco-campsite.html",
+      "https://gujarattourism.com/central-zone/panchmahal/jambughoda-wildlife-sanctuary.html",
+      "https://forests.gujarat.gov.in/public-oriented.htm",
+      "https://www.newkerala.com/news/a/gujarat-dhanpuri-eco-tourism-centre-panchmahal-emerges-as-tourist-197.htm"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Jambughoda Palace",
+        "address": "PO Jambughoda, Panchmahal district",
+        "phone": "07984482272",
+        "website": null,
+        "note": "Heritage home beside the forest. The number is from the state tourism site."
+      },
+      {
+        "name": "Champaner Heritage Resort",
+        "address": "Bhamariya village, Champaner–Jambughoda Road, Halol",
+        "phone": "079-30061111",
+        "website": null,
+        "note": "Heritage resort towards Champaner. The number is from a directory, so confirm it."
+      },
+      {
+        "name": "Bhanu The Fern Forest Resort & Spa, Jambughoda",
+        "address": "Jambughoda, Panchmahal district",
+        "phone": null,
+        "website": null,
+        "note": "Larger resort near the forest."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Dhanpuri Eco Campsite (Forest Department)",
+        "address": "Dhanpuri, Jambughoda taluka, Panchmahal 389390",
+        "phone": "97124 80161",
+        "website": "https://ecotourismforest.gujarat.gov.in/",
+        "note": "Three deluxe cottages, ten ordinary cottages and tents."
+      },
+      {
+        "name": "Kada Eco Campsite (Forest Department)",
+        "address": "Kada reservoir, Jambughoda taluka, Panchmahal",
+        "phone": "97124 80161",
+        "website": "https://ecotourismforest.gujarat.gov.in/",
+        "note": "Rooms and a rest house beside the reservoir."
+      },
+      {
+        "name": "Targol Eco Campsite (Forest Department)",
+        "address": "Targol reservoir, near Jambughoda",
+        "phone": "93133 99029",
+        "website": "https://ecotourismforest.gujarat.gov.in/",
+        "note": "Forest Department rooms. Book on the official site or phone."
+      }
+    ],
+    "sources": [
+      "https://gujarattourism.com/accommodation/heritage-hotel/jambughoda-palace--jambughoda.html",
+      "https://www.indiacustomercare.com/gujrat-hotal-contact-numbers",
+      "https://ecotourismforest.gujarat.gov.in/Home/Abouts?strsiteid=HFG6Z7%2FSTmq4iDkwACVnPw%3D%3D",
+      "https://gujarattourism.com/central-zone/panchmahal/dhanpari-eco-campsite.html"
+    ]
+  },
+  "rules": [
+    "Walk with a local guide and only in daylight",
+    "Keep children close, as bears and leopards live here",
+    "Do not swim in the reservoirs",
+    "No littering or loud music"
+  ],
+  "confidence_notes": "The sanctuary normally closes from mid June to mid October, yet the Dhanpuri campsite was busy in July 2026. Phone 97124 80161 before a monsoon trip. Fees for entry, vehicles and guides are not officially published, and prices on travel sites vary.",
+  "research_notes": "Established May 1990 and 130.38 sq km per Gujarat Tourism; the Wikipedia infobox (542 sq km, 1989) belongs to another sanctuary. Dhanpuri is also spelt Dhanpari. A portal page with room rates (AC room ₹2,400, bamboo hut ₹1,900) seems to be for Kevdi, not Kada, so no rate is given. Car entry of ₹400 to ₹500 appears only on an aggregator. Vadodara is 70 to 90 km by different sources. newkerala.com article is dated 31 July 2026. News reports mention \"jungle safaris\" at Dhanpuri without details. Rusty-spotted cat 2013 and giant squirrel 2016 are single published records. CHECK 31 Dec 2026: Targol campsite, gate and official phone added from the Forest Department portal; it was missing. Vadodara airport distance 90 km and jungle cat added from the Forest Department page. Booking note now says the portal sells rooms only, not a day visit. Portal also lists Navi Bhat (95861 82912), not added because its place was not checked. Some guides say Rs 50 entry and 06:00 to 19:00; unofficial, left out."
+}

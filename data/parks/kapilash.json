@@ -1,0 +1,260 @@
+{
+  "slug": "kapilash",
+  "name": "Kapilash Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary (2011)"
+  ],
+  "state": "Odisha",
+  "districts": [
+    "Dhenkanal"
+  ],
+  "center": {
+    "lat": 20.71,
+    "lng": 85.8
+  },
+  "area_sq_km": 125.6,
+  "established": 2011,
+  "alert": null,
+  "summary": "Kapilash is a forested hill near Dhenkanal, best known for the old Shiva temple near its top. You can climb 1,351 steps or drive up, and a guided jungle safari runs from Kapilash Zoo through the sanctuary to a watchtower. Elephants, giant squirrels, wild boar and many birds live here. The animals in the small zoo at the foot of the hill are captive, so do not count them as wild sightings. It makes an easy trip from Bhubaneswar or Cuttack.",
+  "forest_types": [
+    "moist_deciduous"
+  ],
+  "forest_notes": "Sal-led moist deciduous forest with teak, kendu, mahua, kusum and mango on hill slopes.",
+  "flagship_species": [
+    "Asian Elephant",
+    "Indian Giant Squirrel",
+    "Common Hill Myna"
+  ],
+  "mammals": [
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Common Hill Myna",
+        "scientific": "Gracula religiosa"
+      },
+      {
+        "name": "Black-hooded Oriole",
+        "scientific": "Oriolus xanthornus"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Rose-ringed Parakeet",
+        "scientific": "Psittacula krameri"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://entrytickets-wildlife.odisha.gov.in/view_details/7",
+      "https://en.wikipedia.org/wiki/Kapilasa_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "No official closing dates are published for the safari. The temple is open all year. October to March is the recommended time.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://odishatourism.gov.in/en/places/kapilash-temple",
+      "https://entrytickets-wildlife.odisha.gov.in/view_details/7"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Kapilash Zoo, safari start",
+      "lat": 20.71,
+      "lng": 85.8,
+      "zones": [
+        "Chilika watchtower",
+        "Sorisapada",
+        "Temple hill"
+      ],
+      "nearest_railway": {
+        "name": "Dhenkanal",
+        "code": "DNKL",
+        "distance_km": 26
+      },
+      "major_railway": {
+        "name": "Cuttack Junction",
+        "code": "CTC",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Biju Patnaik International, Bhubaneswar",
+        "iata": "BBI",
+        "distance_km": 106
+      },
+      "highway": null,
+      "nearest_town": "Dhenkanal"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "walking"
+    ],
+    "first_step": "Book the vehicle on the EcoTour Odisha website, then be at Kapilash Zoo 30 minutes before the start.",
+    "slots": [],
+    "prices": [
+      {
+        "item": "Jungle safari, whole vehicle",
+        "indian_inr": 3000,
+        "foreigner_inr": null,
+        "note": "For up to seven people, about two and a half hours. Taxes may be added.",
+        "as_of": "December 2026, EcoTour Odisha website"
+      },
+      {
+        "item": "Sanctuary entry, per person",
+        "indian_inr": 50,
+        "foreigner_inr": null,
+        "note": "Paid on top of the safari. Another official page shows ₹40.",
+        "as_of": "December 2026, EcoTour Odisha website"
+      }
+    ],
+    "extra_costs": "Zoo entry is separate.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://www.ecotourodisha.com/experiences/kapilash-wl-sanctuary/kapilash-wildlife-safari",
+      "authority": "Odisha Forest, Environment and Climate Change Department (EcoTour Odisha) / Dhenkanal Forest Division",
+      "note": "The safari is sold as a whole vehicle on the official site. Entry tickets are extra. Check the start time when you book. EcoTour Odisha helpline: +91 82496 40359. Dhenkanal forest office: 06762-226717.",
+      "confirmed_official": true,
+      "online": true
+    },
+    "sources": [
+      "https://www.ecotourodisha.com/jungle-safaris",
+      "https://www.ecotourodisha.com/experiences/kapilash-wl-sanctuary/kapilash-wildlife-safari",
+      "https://entrytickets-wildlife.odisha.gov.in/view_details/7",
+      "https://entrytickets-wildlife.odisha.gov.in/view_details/10",
+      "https://dhenkanal.odisha.gov.in/en/tourism/tourist-places/kapilash"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Kapilash Panthasala",
+        "address": "Kapilash, Dhenkanal district, Odisha",
+        "phone": null,
+        "website": "https://odisha.gov.in/odisha-tourism/templeskapilash",
+        "note": "State tourism lodge by the temple hill. Ask Odisha Tourism if it is taking guests."
+      }
+    ],
+    "sources": [
+      "https://odisha.gov.in/odisha-tourism/templeskapilash"
+    ]
+  },
+  "rules": [
+    "Do not feed the monkeys, and keep food in closed bags",
+    "Stay in the safari vehicle",
+    "Start the temple steps early and carry water",
+    "Do not walk the forest road after dark because of elephants",
+    "Dress modestly at the temple"
+  ],
+  "confidence_notes": "The safari starts at Kapilash Zoo. An older official paper says the zoo is closed on Tuesdays, so pick another day or ask first. We could not confirm the safari start times, or if it stops in the monsoon. Prices on official pages have changed, so agree the total before you pay. The temple gets very busy at Shivaratri. For wildlife, choose the first safari of the day and a weekday.",
+  "research_notes": "Except for Wikipedia pages, sources were read as summaries and not opened in full (their hosts are blocked here), so prices, times and phones need a direct check. Wikipedia was read directly: 20.7075, 85.8017, 125.5 sq km, 2 April 2011 (portal says 31 March 2011). Safari of 2.5 hours, route Kapilash Zoo, Chilika watchtower, Sorisapada, Zoo. The 26 km is from the Dhenkanal bus stand (district page), used for the station. Zoo page on the state portal is view_details/10; zoo hours 08:00-17:00 date from 2019, and a Monday closure is possible but unconfirmed. 2026: wildlife board cleared 4.68 ha for the Capital Region Ring Road. Central guides also list sloth bear and pangolin. Slot months are the recommended season, not a published operating season. Macaque from \"monkeys\". Hill myna and hornbill from the state portal. Second check, 31 December 2026: EcoTour Odisha safari pages opened: 3,000 rupees a vehicle (was 3,500), up to seven guests, two and a half hours, entry 50 rupees. The old booking page with 2,625 rupees now returns 404 and its link is removed. The three safari times are removed because no working official page shows them. Booking link now goes straight to the Kapilash safari page. Tuesday zoo closure is from an undated Central Zoo Authority sheet seen in summary only. Langur lowered from high to medium. Hotel Surya removed: known only from a hotel agent site and no phone."
+}

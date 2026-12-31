@@ -1,0 +1,223 @@
+{
+  "slug": "ralamandal",
+  "name": "Ralamandal Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary (1989)"
+  ],
+  "state": "Madhya Pradesh",
+  "districts": [
+    "Indore"
+  ],
+  "center": {
+    "lat": 22.65,
+    "lng": 75.92
+  },
+  "area_sq_km": 5,
+  "established": 1989,
+  "alert": null,
+  "summary": "Ralamandal is a small green hill on the edge of Indore, and an easy outing with children. You walk up the forest road to an old Holkar hunting lodge with wide views, or take a golf cart ride through the deer area. Deer, blackbuck and peafowl are the usual sights, though some of the deer are kept in a fenced area. Leopards live here but are almost never seen by day. The hill is at its greenest in the rains, when weekends get very crowded.",
+  "forest_types": [
+    "dry_deciduous"
+  ],
+  "forest_notes": "Planted and natural dry forest with teak, saja, sandalwood, babul and bamboo.",
+  "flagship_species": [
+    "Chital (Spotted Deer)",
+    "Blackbuck",
+    "Indian Leopard"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ralamandal_Wildlife_Sanctuary",
+      "https://indoretourism.in/ralamandal-wildlife-sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No monsoon closure. The hill was open and busy in July and August 2026.",
+    "best_months": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.amarujala.com/madhya-pradesh/indore/indore-news-ralamandal-wildlife-sanctuary-monsoon-tourism-trekking-places-to-visit-2026-07-11",
+      "https://www.amarujala.com/madhya-pradesh/indore/indore-news-ralamandal-wildlife-sanctuary-monsoon-tourist-footfall-record-2026-08-17"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Main gate, Ralamandal",
+      "lat": 22.65,
+      "lng": 75.92,
+      "zones": [
+        "Hill walk",
+        "Hunting lodge",
+        "Deer area"
+      ],
+      "nearest_railway": {
+        "name": "Indore Junction",
+        "code": "INDB",
+        "distance_km": 12
+      },
+      "major_railway": {
+        "name": "Indore Junction",
+        "code": "INDB",
+        "distance_km": 12
+      },
+      "nearest_airport": {
+        "name": "Devi Ahilya Bai Holkar Airport, Indore",
+        "iata": "IDR",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Indore"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking",
+      "canter"
+    ],
+    "first_step": "Go to the main gate in the morning, buy your ticket and ask there about the golf cart.",
+    "slots": [
+      {
+        "name": "Day visit",
+        "time": "09:00–18:00",
+        "months": "All year",
+        "note": "Start the climb early, before it gets hot."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Golf cart ride through the deer area, per person",
+        "indian_inr": 60,
+        "foreigner_inr": null,
+        "note": "Children aged 5 to 12 pay ₹40 and under-fives go free. About 3 km. Extra to the entry ticket.",
+        "as_of": "September 2025"
+      }
+    ],
+    "extra_costs": "You pay for entry at the gate, and parking is extra.",
+    "advance_booking_window": "No advance booking is needed.",
+    "booking": {
+      "official_url": null,
+      "authority": "Madhya Pradesh Forest Department, Indore Forest Division",
+      "note": "Buy tickets at the gate. We know of no official website that sells them. Go on a weekday if you can, because monsoon and holiday weekends draw thousands of people.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.amarujala.com/madhya-pradesh/indore/indore-news-ralamandal-wildlife-sanctuary-monsoon-tourism-trekking-places-to-visit-2026-07-11",
+      "https://www.amarujala.com/madhya-pradesh/indore/indore-deer-safari-will-be-done-by-golf-cart-in-ralamandal-of-indore-tourists-can-travel-for-60-rupees-2025-08-12",
+      "https://www.freepressjournal.in/indore/indore-news-ralamandal-sanctuary-sets-new-record-in-2025-earns-over-64-lakh",
+      "https://www.trawell.in/madhya-pradesh/indore/ralamandal-wildlife-sanctuary"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Indore Marriott Hotel",
+        "address": "Indore, Madhya Pradesh",
+        "phone": null,
+        "website": "https://www.marriott.com/en-us/hotels/idrmh-indore-marriott-hotel/",
+        "note": "City hotel."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": [
+      "https://www.marriott.com/en-us/hotels/idrmh-indore-marriott-hotel/reviews/"
+    ]
+  },
+  "rules": [
+    "Stay on the main path",
+    "Do not feed or chase the deer",
+    "Keep children close, as leopards live on the hill",
+    "Carry water and take your litter home",
+    "Be back at the gate before closing time"
+  ],
+  "confidence_notes": "The entry fee went up in late September 2025. One newspaper prints ₹25 a person on foot, while guides print anything from ₹10 to ₹60, so carry cash and check at the gate. One guide says the sanctuary is shut on Wednesdays, while others say it opens every day. If you can, choose another day. The hunting lodge itself may be closed to visitors even when the path is open.",
+  "research_notes": "Except for Wikipedia pages, sources were read as summaries and not opened in full (their hosts are blocked here), so prices, times and phones need a direct check. Free Press Journal (September 2025) reported higher fees at Van Vihar, Ralamandal and Mukundpur, but the amounts printed seem to be Van Vihar's, so no entry price is given. Guide prices seen: 10, 15, 20, 60, free. The 2019 state rule closes protected areas on Wednesday afternoon and on Holi and Diwali; not confirmed here. Golf cart 60 rupees in August 2025, the older deer safari was 50. Free Press Journal also mentions night safari at 300, likely Van Vihar. Fossil museum reopened July 2023 with a 10 rupee ticket (theprint.in); current state unknown. safari type \"canter\" stands in for the golf cart. The gate point is the sanctuary centre. Distance to Indore Junction is a rough estimate. Some deer are kept in a fenced deer area. A leopard sighting is rated rare. Bird list is thin. Second check, 31 December 2026: Golf cart 60 rupees now has two newspaper sources; child rate added from the Free Press Journal report of 30 September 2025. That report prints 25 rupees on foot but covers three sites together, so it is only a warning, not a price. Chital lowered from high to medium and the fenced deer area named in the summary, because some of the herd is enclosed. The Red Maple and Touchwood Resort removed: known only from hotel agent sites and no phone. Centre, area and year match Wikipedia. No night safari and no 2026 closure found."
+}

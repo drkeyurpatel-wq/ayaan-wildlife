@@ -290,9 +290,10 @@
       6,
       9,
       10,
-      11
+      11,
+      12
     ],
-    "closed_period": "No official closing dates found. The months shown as open are when operators run treks, so check your dates with one.",
+    "closed_period": "No official closing dates found. The state tourism department gives mid-March to mid-June and October to December as the trekking season. Some operators also start in September.",
     "best_months": [
       4,
       5,
@@ -367,21 +368,42 @@
       {
         "name": "Multi-day treks",
         "time": null,
-        "months": "Mar–Jun and Sep–Nov",
+        "months": "Mid-Mar–mid-Jun and Oct–Dec",
         "note": "No day safaris or timed slots; the standard Goechala trek takes about 7–11 days from Yuksom."
       }
     ],
     "prices": [
       {
-        "item": "KNP entry fee, per trekker",
-        "indian_inr": null,
-        "foreigner_inr": null,
-        "note": "Fees were revised by an official notice of 12 September 2024, but we could not confirm the new rates. Travel sites say ₹200 for Indians and ₹400 for foreigners, or ₹300 and ₹560 for the first 7 days plus a daily charge after that. An older rate was ₹180 for 7 days. Tents, guides, porters and pack animals cost extra.",
-        "as_of": "Official notification dated 12 Sep 2024 (rates not confirmed)"
+        "item": "Park entry, per person",
+        "indian_inr": 100,
+        "foreigner_inr": 500,
+        "note": "Children under 10 from India pay ₹50, and so do students. Travel sites show other amounts, so check what your agent includes.",
+        "as_of": "State forest notice, from 13 September 2024"
+      },
+      {
+        "item": "Still camera (DSLR), per entry",
+        "indian_inr": 200,
+        "foreigner_inr": 200,
+        "note": "A video camera or GoPro is ₹1,500.",
+        "as_of": "State forest notice, from 13 September 2024"
+      },
+      {
+        "item": "Tent, per tent per day",
+        "indian_inr": 200,
+        "foreigner_inr": 200,
+        "note": null,
+        "as_of": "State forest notice, from 13 September 2024"
+      },
+      {
+        "item": "Pack animal, per animal per day",
+        "indian_inr": 50,
+        "foreigner_inr": 50,
+        "note": "A park fee. Hiring the animal costs extra.",
+        "as_of": "State forest notice, from 13 September 2024"
       }
     ],
-    "extra_costs": "Registered guide (mandatory), porters/yaks, tent and camera charges, and the trekking permit arranged by the agent; amounts not confirmed.",
-    "advance_booking_window": "Allow 1–4 days for the trekking permit / PAP to be issued (per one operator)",
+    "extra_costs": "A registered guide is a must. Guides, porters, yaks, food and the agent's permit charges are extra. Beds in forest log huts are listed at ₹1,000 a day for Indians and ₹2,000 for foreigners.",
+    "advance_booking_window": "Allow 1 to 4 days for the trekking permits to be issued, according to one operator",
     "booking": {
       "official_url": "https://www.sikkimtourism.gov.in/",
       "authority": "Tourism & Civil Aviation Department, Government of Sikkim (Adventure Cell, Gangtok; District Tourism Office, Pelling) for trekking permits; Forest & Environment Department (KNP) for park entry at the Yuksom check post",
@@ -389,6 +411,7 @@
       "online": false
     },
     "sources": [
+      "https://www.sikkimtourism.gov.in/online-permit",
       "https://www.sikkim.gov.in/department/departmentmenudetails?url=Menu%3Dtourism-civil-aviation-department%2Fadventure-tourism",
       "https://www.sikkimtourism.gov.in/",
       "http://www.sikkimforest.gov.in/docs/Forest%20Royalty%20Rates%20and%20Fees%20Sep%202024.pdf",
@@ -397,7 +420,8 @@
       "https://sikkimadventuretourism.com/khangchendzonga-national-park"
     ],
     "last_verified": null,
-    "collected_on": "2026-12-30"
+    "collected_on": "2026-12-30",
+    "compared_on": "2026-12-31"
   },
   "stays": {
     "premium": [],
@@ -423,6 +447,6 @@
     "Respect sacred lakes, peaks and monasteries – the landscape is a place of worship",
     "Carry all waste out"
   ],
-  "confidence_notes": "Entry fees are unclear: travel sites disagree and we could not confirm the rates set in September 2024, so ask your trekking agent. We found no official dates for a monsoon or winter closure. The months shown are when operators run treks, so check your dates with one. We could not confirm whether foreigners can still get a Sikkim permit on arrival, so arrange it before you travel.",
-  "research_notes": "Coordinates are approximate (not surveyed). Established 1977 and 1,784 sq km are standard figures (area confirmed by Mongabay; the year was not confirmed in the pages seen). Bird count: Wikipedia says about 550 species, but the UNESCO nomination evaluation reports a revised 213 (from 300) – a major disagreement. ENTRY FEES ARE NULL: travel sites conflict and the 12 Sep 2024 Sikkim Forest notification could not be read; a 2001 notification (₹25/₹50 per day) is long superseded. One source says entry permits are also issued at the Ravangla wildlife check post. No official monsoon/winter closure dates were found – open_months lists the months operators run treks (one says the route is walkable all year). Whether Sikkim still issues foreigner permits on arrival is uncertain. Distances: NJP–Yuksom 145–163 km, Bagdogra–Yuksom 155–172 km; Pakyong (PYG) is nearer by air but no distance was found. NH 10 and the North Sikkim Highway are from general knowledge; Lachen gate has no verified distances. Takin and Tibetan wild ass are NOT in the park per the BirdLife profile. Mammal list follows UNESCO/Wikipedia; migrants other than osprey, shelduck and emerald cuckoo are regular Sikkim altitudinal migrants not confirmed at site level. Coordinates approximate. Stays: only one Yuksom hotel had details on a non-booking-site page; Hotel Red Palace, The Yuksum Residency (P.O. Yuksum 737113) and Lovism Homestay appeared only on booking sites and were left out. No premium or government stay verified."
+  "confidence_notes": "Entry, camera and tent prices come from the state forest notice of September 2024. It does not say if one entry ticket covers a whole trek, so ask your trekking agent. We found no official closing dates. An older forest page gives a shorter season, mid-March to mid-May and mid-October to mid-December, so check your dates. We could not confirm whether foreigners can still get a Sikkim permit on arrival, so arrange it before you travel.",
+  "research_notes": "Coordinates are approximate (not surveyed). Established 1977 and 1,784 sq km are standard figures (area confirmed by Mongabay; the year was not confirmed in the pages seen). Bird count: Wikipedia says about 550 species, but the UNESCO nomination evaluation reports a revised 213 (from 300) – a major disagreement. ENTRY FEES: travel sites conflict; the 12 Sep 2024 Sikkim Forest notification has since been read and is used; a 2001 notification (₹25/₹50 per day) is long superseded. One source says entry permits are also issued at the Ravangla wildlife check post. No official monsoon/winter closure dates were found – open_months lists the months operators run treks (one says the route is walkable all year). Whether Sikkim still issues foreigner permits on arrival is uncertain. Distances: NJP–Yuksom 145–163 km, Bagdogra–Yuksom 155–172 km; Pakyong (PYG) is nearer by air but no distance was found. NH 10 and the North Sikkim Highway are from general knowledge; Lachen gate has no verified distances. Takin and Tibetan wild ass are NOT in the park per the BirdLife profile. Mammal list follows UNESCO/Wikipedia; migrants other than osprey, shelduck and emerald cuckoo are regular Sikkim altitudinal migrants not confirmed at site level. Coordinates approximate. Stays: only one Yuksom hotel had details on a non-booking-site page; Hotel Red Palace, The Yuksum Residency (P.O. Yuksum 737113) and Lovism Homestay appeared only on booking sites and were left out. No premium or government stay verified. OFFICIAL PAGES READ 31 Dec 2026: Same Sikkim forest notification as Barsey: entry 100/500, DSLR 200, video 1500, tent 200, pack animal 50. sikkim.gov.in tourism page: season mid-March to mid-June and October to December. sikkimforest.gov.in/Ecotourism.htm (2010): mid-March to mid-May, mid-October to mid-December. sikkimtourism.gov.in/online-permit: permits are applied for by registered tour operators only. SECOND CHECK 31 Dec 2026: All prices match the notification. sikkim.gov.in season matches. No official page gives September."
 }

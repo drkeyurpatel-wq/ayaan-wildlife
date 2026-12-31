@@ -1,0 +1,372 @@
+{
+  "slug": "tawi",
+  "name": "Tawi Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Mizoram",
+  "districts": [
+    "Aizawl",
+    "Serchhip"
+  ],
+  "center": {
+    "lat": 23.54,
+    "lng": 92.95
+  },
+  "area_sq_km": 35.75,
+  "established": 2001,
+  "summary": "Tawi is a small, steep forest about 100 km from Aizawl, known for hornbills, pheasants and gibbons. Very few tourists come. You walk with forest staff on rough paths and stay in a simple forest hut at Hualtu. There is no jeep safari, no visitor centre and no shop. It is a good choice for keen walkers and birdwatchers who are happy to plan ahead.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen"
+  ],
+  "forest_notes": "Hill forest from about 400 to 1,300 metres, with cliffs, streams and bamboo.",
+  "flagship_species": [
+    "Western Hoolock Gibbon",
+    "Great Hornbill"
+  ],
+  "mammals": [
+    {
+      "name": "Western Hoolock Gibbon",
+      "scientific": "Hoolock hoolock",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Assamese Macaque",
+      "scientific": "Macaca assamensis",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Pig-tailed Macaque",
+      "scientific": "Macaca leonina",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Phayre's Leaf Monkey",
+      "scientific": "Trachypithecus phayrei",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Capped Langur",
+      "scientific": "Trachypithecus pileatus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Slow Loris",
+      "scientific": "Nycticebus bengalensis",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Yellow-throated Marten",
+      "scientific": "Martes flavigula",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Mainland Serow",
+      "scientific": "Capricornis sumatraensis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Golden Cat",
+      "scientific": "Catopuma temminckii",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Marbled Cat",
+      "scientific": "Pardofelis marmorata",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Leopard Cat",
+      "scientific": "Prionailurus bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "37 kinds of fern",
+    "Butterflies"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Wreathed Hornbill",
+        "scientific": "Rhyticeros undulatus"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Grey Peacock-Pheasant",
+        "scientific": "Polyplectron bicalcaratum"
+      },
+      {
+        "name": "White-cheeked Partridge",
+        "scientific": "Arborophila atrogularis"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Mountain Imperial Pigeon",
+        "scientific": "Ducula badia"
+      },
+      {
+        "name": "Great Barbet",
+        "scientific": "Psilopogon virens"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Taiga Flycatcher",
+        "scientific": "Ficedula albicilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and north-east Asia",
+        "flyway": null
+      },
+      {
+        "name": "White Wagtail",
+        "scientific": "Motacilla alba",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia, Siberia and the Himalaya",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://forest.mizoram.gov.in/page/tawi-wildlife-sanctuary",
+      "https://en.wikipedia.org/wiki/Tawi_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "closed_period": "May to September is very wet, with leeches and landslides. No official closing dates are published.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/mizoram/aizawl/tawi-wildlife-sanctuary",
+      "https://theprint.in/india/mizoram-govt-urges-tourists-to-defer-travel-as-heavy-rain-causes-inundation-landslides/2985037/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Hualtu (forest range headquarters and hut)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Inspection hut",
+        "Forest walks"
+      ],
+      "nearest_railway": {
+        "name": "Sairang (Aizawl)",
+        "code": "SANG",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Silchar",
+        "code": "SCL",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Lengpui (Aizawl)",
+        "iata": "AJL",
+        "distance_km": null
+      },
+      "highway": "NH 2 south from Aizawl, then hill roads",
+      "nearest_town": "Serchhip"
+    },
+    {
+      "name": "Serchhip (nearest larger town)",
+      "lat": 23.31,
+      "lng": 92.86,
+      "zones": [
+        "Shops and fuel"
+      ],
+      "nearest_railway": {
+        "name": "Sairang (Aizawl)",
+        "code": "SANG",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Silchar",
+        "code": "SCL",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Lengpui (Aizawl)",
+        "iata": "AJL",
+        "distance_km": null
+      },
+      "highway": "NH 2 from Aizawl",
+      "nearest_town": "Serchhip"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Walk with forest staff",
+        "time": null,
+        "months": "Oct–Apr",
+        "note": "No official hours are published. Agree a first-light start with the range staff."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Mizoram Inner Line Permit, applied online, up to 15 days",
+        "indian_inr": 350,
+        "foreigner_inr": null,
+        "note": "For Indian visitors from outside the state. An undated state tourism page gives a ₹20 form and a ₹200 fee instead, so check the amount on ilp.mizoram.gov.in.",
+        "as_of": "September 2026 travel magazine"
+      },
+      {
+        "item": "Sanctuary entry",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "No official fee is published. Ask when you apply for permission.",
+        "as_of": null
+      }
+    ],
+    "extra_costs": "A hired car from Aizawl, a guide and all your food are extra. Foreign visitors also pay for a Protected Area Permit. A news report in October 2026 gave the fee as ₹4,000.",
+    "advance_booking_window": null,
+    "first_step": "Get your Inner Line Permit, then visit the wildlife office in Aizawl to ask for permission, a guide and the forest hut at Hualtu.",
+    "booking": {
+      "official_url": "https://www.incredibleindia.gov.in/en/mizoram/aizawl/tawi-wildlife-sanctuary",
+      "authority": "Deputy Conservator of Forests (Wildlife), Aizawl, Mizoram Forest Department",
+      "note": "The national tourism website is for information only. The wildlife office in Aizawl must agree to your visit first. Indians from outside Mizoram need an Inner Line Permit. Apply on ilp.mizoram.gov.in before you travel. Foreigners need a Protected Area Permit, applied for on indianfrro.gov.in after reaching India.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://forest.mizoram.gov.in/page/tawi-wildlife-sanctuary",
+      "https://s3fc490ca45c00b1249bbe3554a4fdf6fb.s3waas.gov.in/tourist-place/tawi-wildlife-sanctuary/",
+      "https://www.incredibleindia.gov.in/en/mizoram/aizawl/tawi-wildlife-sanctuary",
+      "https://mizoramtourism.com/about/4",
+      "https://curlytales.com/india/travel/world-tourism-day-places-in-india-that-require-inner-line-permit-how-to-apply/",
+      "https://eastmojo.com/news/2026/10/06/eastmojo-exclusive-confusion-over-pap-is-ruining-foreigners-trips-to-mizoram/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Forest inspection hut, Hualtu",
+        "address": "Hualtu range headquarters",
+        "phone": null,
+        "website": null,
+        "note": "Two rooms with four beds. Ask the wildlife office in Aizawl. Carry food and bedding."
+      },
+      {
+        "name": "Tourist Lodge, Chaltlang",
+        "address": "M.G. Road, Chaltlang, Aizawl 796012",
+        "phone": "0389-2341083",
+        "website": "https://mizoramtourism.com/booking",
+        "note": "State tourism lodge, useful for the first and last night."
+      },
+      {
+        "name": "Tourist Lodge, Serchhip",
+        "address": "Serchhip",
+        "phone": null,
+        "website": null,
+        "note": "State tourism lodge. Meals must be ordered ahead."
+      }
+    ],
+    "sources": [
+      "https://forest.mizoram.gov.in/page/tawi-wildlife-sanctuary",
+      "https://aizawl.nic.in/accommodation/chaltlang-tourist-lodge/",
+      "https://mizoramtourism.com/booking",
+      "https://serchhip.nic.in/accommodation/"
+    ]
+  },
+  "rules": [
+    "Walk only with forest staff or a village guide",
+    "Carry your permit and photo ID",
+    "Bring your own food, water and torch",
+    "Wear shoes that grip and leech socks after rain",
+    "Plan around Sunday, when Mizoram rests and shops shut",
+    "No litter, fires or loud music"
+  ],
+  "confidence_notes": "No phone number, fee or opening hours are published for Tawi, so plan at least one working day in Aizawl to arrange it. Offices close on Sunday. Foreign visitors without the right permit were sent back in 2026, so sort that out first. Mizoram asked tourists to put off trips during heavy rain in July 2026. If plans fall through, Reiek hill near Aizawl is an easier day out.",
+  "research_notes": "Officer in charge is from the state forest page. Tiger and Sun Bear appear only on old lists and were left out. Capped Langur and Phayre's Leaf Monkey come from old lists with mixed names (leaf monkey, common langur). The two migrants and Great Barbet are regional knowledge. Hualtu coordinates were not found. Reiek is general knowledge. NH 2 is the new number for old NH 54. The Serchhip lodge has no published phone. The Directorate of Tourism in Aizawl is 0389-2335690. Distance about 101 km from Aizawl. CHECK 31 December 2026: Booking link moved to the Incredible India page, which opens and confirms area, height, distance and the hut at Hualtu. The Mizoram Forest Department page refused the reader, so it was not checked. It stays as a source. Some guides place Tawi in Lunglei district, which does not fit its position. No 2026 closure of the sanctuary found."
+}

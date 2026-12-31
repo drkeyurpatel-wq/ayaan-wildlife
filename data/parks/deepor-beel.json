@@ -1,0 +1,384 @@
+{
+  "slug": "deepor-beel",
+  "name": "Deepor Beel Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Ramsar wetland (2002)",
+    "Important Bird Area"
+  ],
+  "state": "Assam",
+  "districts": [
+    "Kamrup Metropolitan"
+  ],
+  "center": {
+    "lat": 26.13,
+    "lng": 91.66
+  },
+  "area_sq_km": 4.14,
+  "established": 1989,
+  "alert": "On 1 December 2026 a wild elephant killed one visitor and injured another near Bhimashankar temple at Pamohi, close to the wetland. Stay off forest paths and temple tracks at dawn and dusk, and leave before dark.",
+  "summary": "Deepor Beel is a big shallow lake on the edge of Guwahati and one of the best places in Assam for an easy morning of birdwatching. You watch from the bank or the watchtower, or hire a small country boat. Storks, jacanas and swamphens live here all year. Ducks and geese join them in winter. There is no jeep safari. Wild elephants sometimes come down from the hills to feed.",
+  "forest_types": [
+    "wetland",
+    "moist_deciduous"
+  ],
+  "forest_notes": "An old channel of the Brahmaputra, now a lake with lotus, water lilies and floating plants. The Rani and Garbhanga hill forests rise on the south side.",
+  "flagship_species": [
+    "Greater Adjutant",
+    "Asian Elephant",
+    "Lesser Adjutant"
+  ],
+  "mammals": [
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Freshwater turtles",
+    "Water snakes",
+    "More than 50 kinds of fish"
+  ],
+  "birds": {
+    "species_count": 219,
+    "resident": [
+      {
+        "name": "Greater Adjutant",
+        "scientific": "Leptoptilos dubius"
+      },
+      {
+        "name": "Lesser Adjutant",
+        "scientific": "Leptoptilos javanicus"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Spot-billed Pelican",
+        "scientific": "Pelecanus philippensis"
+      },
+      {
+        "name": "Pheasant-tailed Jacana",
+        "scientific": "Hydrophasianus chirurgus"
+      },
+      {
+        "name": "Bronze-winged Jacana",
+        "scientific": "Metopidius indicus"
+      },
+      {
+        "name": "Grey-headed Swamphen",
+        "scientific": "Porphyrio poliocephalus"
+      },
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica"
+      },
+      {
+        "name": "Purple Heron",
+        "scientific": "Ardea purpurea"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Pied Kingfisher",
+        "scientific": "Ceryle rudis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Pochard",
+        "scientific": "Aythya ferina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ferruginous Duck",
+        "scientific": "Aythya nyroca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau, Mongolia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "White Wagtail",
+        "scientific": "Motacilla alba",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia, Siberia and the Himalaya",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dipor_Bil",
+      "https://datazone.birdlife.org/site/factsheet/deepor-beel-bird-sanctuary-iba-india",
+      "https://nenews.in/assam/deepor-beel-records-over-26000-birds-of-97-species-during-a-recent-bird-count/1089"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": null,
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://assamtourism.gov.in/Dipor-Bil.php",
+      "https://www.trawell.in/assam/guwahati/deepor-beel-dipor-bil-bird-sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Deepor Beel lakeside and watchtower",
+      "lat": 26.13,
+      "lng": 91.66,
+      "zones": [
+        "Watchtower",
+        "Lake bank",
+        "Country boats"
+      ],
+      "nearest_railway": {
+        "name": "Kamakhya Junction",
+        "code": "KYQ",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Guwahati",
+        "code": "GHY",
+        "distance_km": 13
+      },
+      "nearest_airport": {
+        "name": "Guwahati (Lokpriya Gopinath Bordoloi International)",
+        "iata": "GAU",
+        "distance_km": 5
+      },
+      "highway": "NH 27 along the west side of Guwahati",
+      "nearest_town": "Guwahati"
+    }
+  ],
+  "safari": {
+    "types": [
+      "boat",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Daytime visit",
+        "time": "09:00–17:00",
+        "months": "All year",
+        "note": "Hours from a travel guide, not the Forest Department. Birds are most active early, so ask locally if you can start sooner."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Country boat ride",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "A travel guide gives ₹100 to ₹200 a ride. Agree the price before you get in.",
+        "as_of": "Undated travel guide"
+      },
+      {
+        "item": "Sanctuary entry",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "Websites disagree. They range from free to about ₹50. No official fee is published, so carry small notes.",
+        "as_of": null
+      }
+    ],
+    "extra_costs": "A taxi or auto from the city is extra. Ask the driver to wait, as it is hard to find one for the way back.",
+    "advance_booking_window": null,
+    "first_step": "Plan a winter morning visit by taxi, and phone the Guwahati Wildlife Division on 0361-2656771 to ask where visitors are safe from elephants.",
+    "booking": {
+      "official_url": "https://assamtourism.gov.in/Dipor-Bil.php",
+      "authority": "Guwahati Wildlife Division, Assam Forest Department",
+      "note": "No booking is needed for a day visit. The state tourism website is for information only. The division office is on A.T. Road, Santipur, Guwahati, phone 0361-2656771. Boats are hired on the spot from local people. Assam does not ask Indian visitors for an Inner Line Permit.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://www.trawell.in/assam/guwahati/deepor-beel-dipor-bil-bird-sanctuary",
+      "https://assamtourism.gov.in/Dipor-Bil.php",
+      "https://www.sentinelassam.com/topheadlines/assam-bhimashankar-temple-to-close-after-5-pm-amid-elephant-attack-concerns",
+      "https://www.cbsnews.com/news/elephant-kills-woman-injures-tourist-india/",
+      "https://nenow.in/north-east-news/assam/assam-centre-notifies-38-9-sq-km-eco-sensitive-zone-around-deepor-beel-restricts-mining-and-commercial-construction.html"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Radisson Blu Hotel Guwahati",
+        "address": "National Highway 37, Gotanagar, Guwahati 781033",
+        "phone": "+91 361 710 0100",
+        "website": null,
+        "note": "Large hotel on the west side of the city, close to Deepor Beel. Parts of it are being upgraded, so ask before you book."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Prashanti Tourist Lodge, Guwahati",
+        "address": "Station Road, Panbazar, Guwahati",
+        "phone": "0361-2544475",
+        "website": null,
+        "note": "State tourism lodge next to Guwahati railway station."
+      }
+    ],
+    "sources": [
+      "https://www.radissonhotels.com/en-us/hotels/radisson-blu-guwahati/contact",
+      "https://www.northstarmeetingsgroup.com/Meeting-Event-Venues/Guwahati-India/Convention-Hotel/Radisson-Blu-Hotel-Guwahati-p52687177",
+      "https://assam.gov.in/citizen/atdc-properties"
+    ]
+  },
+  "rules": [
+    "Never walk towards an elephant, and never follow one for a photo",
+    "Be back at the road before dusk",
+    "Wear a life jacket in the boat, or stay on the bank if there is none",
+    "Keep well away from the railway line beside the lake",
+    "Do not feed birds or play music",
+    "Take all your rubbish home"
+  ],
+  "confidence_notes": "No official opening hours or fees are published. Ask at the lakeside before you pay anyone. Sewage and rubbish harm the lake, so bird numbers change from year to year. Building work on a raised railway may block some roads. The way to Bhimashankar temple was shut after the December 2026 elephant attack, and rules near the hills may change. Phone the wildlife office first.",
+  "research_notes": "Protected area 4.14 sq km. The wetland itself is about 40 sq km and the final eco-sensitive zone of 38.9 sq km was notified in November 2026. Wikipedia gives 219 bird species, the Forest Department page about 170. The Siberian Crane claim on Wikipedia was left out as not credible. A few common birds (kingfishers, whistling duck, wagtail) are from general knowledge of the wetland. Birds given without months in the sources use normal Assam wintering months. Entry-fee claims seen: free, Rs 20 and Rs 10, about Rs 50 and Rs 100. NGT took up pollution in January 2026. Gate coordinates are the lake centre. Distance to airport varies between guides. A DFO mobile number was left out. CHECK 31 December 2026: The Forest Department sanctuary page (forest.assam.gov.in/portlets/wildlife-sanctuary) now gives \"not found\", so it was removed as a link. Facts that came from it could not be read again. The old state lodge list link is dead and was swapped for the state portal list. Booking link moved to the Assam Tourism page, which opens and says the lake can be visited all year. Office phone 0361-2656771 matches a second government listing. The 1 December attack is confirmed by several news reports. No reopening date for the temple entrance was found."
+}

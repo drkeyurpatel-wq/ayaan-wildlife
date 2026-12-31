@@ -1,0 +1,212 @@
+{
+  "slug": "badrama",
+  "name": "Badrama (Ushakothi) Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary",
+    "Part of Sambalpur Elephant Reserve"
+  ],
+  "state": "Odisha",
+  "districts": [
+    "Sambalpur"
+  ],
+  "center": {
+    "lat": 21.5,
+    "lng": 84.29
+  },
+  "area_sq_km": 304.03,
+  "established": 1962,
+  "alert": null,
+  "summary": "Badrama, also called Ushakothi, is a large sal forest beside the highway between Sambalpur and Deogarh. Elephants and gaur live here, but the forest is thick and sightings take luck. There is no regular jeep safari that we know of. You get permission from the forest range office at Badrama, then drive in with your own or a hired car and stop at the watchtowers. Come in the cool months, travel only by day, and treat it as a quiet forest outing.",
+  "forest_types": [
+    "dry_deciduous",
+    "moist_deciduous"
+  ],
+  "forest_notes": "Sal forest with arjun, neem, acacia and sandalwood.",
+  "flagship_species": [
+    "Asian Elephant",
+    "Gaur",
+    "Greater Racket-tailed Drongo"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Giant Flying Squirrel",
+      "scientific": "Petaurista philippensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ushakothi_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "closed_period": "No official closing dates are published. The forest department recommends October to April. Tracks can be impassable in the rains.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://entrytickets-wildlife.odisha.gov.in/view_details/3",
+      "https://dot.odishatourism.gov.in/?q=node/72"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Badrama village entry",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Forest drive",
+        "Watchtowers"
+      ],
+      "nearest_railway": {
+        "name": "Sambalpur Junction",
+        "code": "SBP",
+        "distance_km": 37
+      },
+      "major_railway": {
+        "name": "Sambalpur Junction",
+        "code": "SBP",
+        "distance_km": 37
+      },
+      "nearest_airport": {
+        "name": "Veer Surendra Sai Airport, Jharsuguda",
+        "iata": "JRG",
+        "distance_km": null
+      },
+      "highway": "NH 53 (Sambalpur to Deogarh)",
+      "nearest_town": "Sambalpur"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Call the Bamra Wildlife Division for permission, then report to the range office at Badrama village.",
+    "slots": [],
+    "prices": [],
+    "extra_costs": "You need your own or a hired car.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://entrytickets-wildlife.odisha.gov.in/view_details/3",
+      "authority": "Odisha Forest, Environment and Climate Change Department, Bamra Wildlife Division",
+      "note": "This official page gives the contact details. We could not confirm that it sells tickets for Badrama. Call the division on 06642-229211 or write to dfobmbwl004@gmail.com before you travel, and carry photo ID.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://entrytickets-wildlife.odisha.gov.in/view_details/3",
+      "https://sambalpur.odisha.gov.in/en/tourism/tourist-attractions",
+      "https://en.wikipedia.org/wiki/Ushakothi_Wildlife_Sanctuary"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Badrama Forest Rest House",
+        "address": "Badrama, Sambalpur district, Odisha",
+        "phone": "06642-229211",
+        "website": "https://entrytickets-wildlife.odisha.gov.in/view_details/3",
+        "note": "Very simple rest house. The number is the Bamra Wildlife Division, which gives permission."
+      },
+      {
+        "name": "Panthanivas Sambalpur (OTDC)",
+        "address": "Brooks Hills, Sambalpur, Odisha 768001",
+        "phone": null,
+        "website": null,
+        "note": "State tourism hotel in the city. Published phone numbers disagree, so none is given."
+      }
+    ],
+    "sources": [
+      "https://entrytickets-wildlife.odisha.gov.in/view_details/3",
+      "https://www.indiacustomercare.com/sambalpur-district-all-important-contact-no"
+    ]
+  },
+  "rules": [
+    "Travel only by day, and avoid forest roads at dawn and dusk because of elephants",
+    "Never stop close to elephants or block their path",
+    "Stay in your car except at watchtowers",
+    "Do not sound your horn or play music",
+    "Carry food and water"
+  ],
+  "confidence_notes": "We could not confirm the entry fee or gate hours. One private guide prints ₹20 for adults and ₹10 for children. Older guides describe night visits with spotlights. Do not plan on that, as the forest is for daytime visits. The sanctuary is about 37 km from Sambalpur by the official count, though other sources give shorter distances.",
+  "research_notes": "Except for Wikipedia pages, sources were read as summaries and not opened in full (their hosts are blocked here), so prices, times and phones need a direct check. Wikipedia was read directly: 21d29m50s N, 84d17m28s E, 304.03 sq km, established 1962 (other sources give 1987 as the notification year). It gives 15 tigers and 35 elephants with no date, not repeated. The 06:00-18:00 hours are travel advice, not a gate order. Elephant reserve from wildlife.odisha.gov.in. Jharsuguda airport name and NH 53 (old NH 6): highway from Wikipedia. No 2025-26 news found. No birds beyond the drongo were sourced. Watchtowers from the Sambalpur district page. Chital is listed as deer in the sources. Second check, 31 December 2026: Time slot 06:00 to 18:00 removed, it was advice and not a published gate time. Panthanivas Sambalpur phone and address differ between listings, so the number is removed. Wikipedia centre, area and 1962 match; the state portal gives 17 December 1987 as the notification date. The state portal page could not be opened directly in this check; its contents were seen only in summaries. No 2025-26 closure found."
+}

@@ -1,0 +1,309 @@
+{
+  "slug": "itanagar",
+  "name": "Itanagar Wildlife Sanctuary and Ganga Lake",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Arunachal Pradesh",
+  "districts": [
+    "Papum Pare"
+  ],
+  "center": {
+    "lat": 27.07,
+    "lng": 93.58
+  },
+  "area_sq_km": 140.3,
+  "established": 1978,
+  "summary": "This hill forest wraps around Itanagar, the capital of Arunachal Pradesh. Nearly everyone visits one part of it, Ganga Lake, also called Geker Sinying. It is a green lake about 6 km from the city, ringed by trees, ferns and orchids. You walk by the water, take a boat, picnic and look for birds and butterflies. There is no safari, and large wild animals are now very hard to find.",
+  "forest_types": [
+    "semi_evergreen",
+    "tropical_wet_evergreen"
+  ],
+  "forest_notes": "Wet hill forest with patches of bamboo and tree ferns. The growing city has eaten into the edges.",
+  "flagship_species": [
+    "Capped Langur",
+    "Hornbills"
+  ],
+  "mammals": [
+    {
+      "name": "Capped Langur",
+      "scientific": "Trachypithecus pileatus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Slow Loris",
+      "scientific": "Nycticebus bengalensis",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Clouded Leopard",
+      "scientific": "Neofelis nebulosa",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Marbled Cat",
+      "scientific": "Pardofelis marmorata",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "126 kinds of butterfly around Ganga Lake",
+    "Orchids and tree ferns"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "White-winged Duck",
+        "scientific": "Asarcornis scutulata"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Blue-throated Barbet",
+        "scientific": "Psilopogon asiaticus"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "White-capped Redstart",
+        "scientific": "Phoenicurus leucocephalus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Higher Himalayan streams",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Taiga Flycatcher",
+        "scientific": "Ficedula albicilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and north-east Asia",
+        "flyway": null
+      },
+      {
+        "name": "White Wagtail",
+        "scientific": "Motacilla alba",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia, Siberia and the Himalaya",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Itanagar_Wildlife_Sanctuary",
+      "https://papumpare.nic.in/tourist-place/geker-sinying/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "June to September is very wet, and landslides often block hill roads. No official closing dates are published.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://itanagar.nic.in/tourist-place/ganga-lake/",
+      "https://arunachaltourism.com/itanagar/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Ganga Lake (Geker Sinying)",
+      "lat": 27.08,
+      "lng": 93.57,
+      "zones": [
+        "Lake path",
+        "Boats",
+        "Picnic area"
+      ],
+      "nearest_railway": {
+        "name": "Naharlagun",
+        "code": "NHLN",
+        "distance_km": 15
+      },
+      "major_railway": {
+        "name": "Harmuti Junction",
+        "code": "HMY",
+        "distance_km": 34
+      },
+      "nearest_airport": {
+        "name": "Itanagar (Donyi Polo, Hollongi)",
+        "iata": "HGI",
+        "distance_km": null
+      },
+      "highway": "NH 415 from Banderdewa through Naharlagun to Itanagar",
+      "nearest_town": "Itanagar (about 6 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking",
+      "boat"
+    ],
+    "slots": [
+      {
+        "name": "Ganga Lake daytime visit",
+        "time": null,
+        "months": "Oct–May, best Oct–Mar",
+        "note": "Hours are unclear. An older state tourism page suggests 09:00 to 17:00 and closed at weekends. Newer travel guides say 06:00 to 18:00 every day."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Arunachal tourist Inner Line Permit, applied online",
+        "indian_inr": 300,
+        "foreigner_inr": null,
+        "note": "₹300 for up to 3 days, ₹500 for 4 to 14 days, for Indian visitors from outside the state. The fee page on the permit website still shows ₹100, so pay what the payment screen shows. Children under 14 are said to go on an adult's permit. The state tightened its permit rules in 2026, so check them on eilp.arunachal.gov.in.",
+        "as_of": "October 2026 travel guide"
+      },
+      {
+        "item": "Ganga Lake entry",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "An older state tourism page gives ₹10. Travel guides say free, or ₹20 to ₹30. Boats cost extra.",
+        "as_of": null
+      }
+    ],
+    "extra_costs": "Taxi from the city and boat hire are extra. Ask for the boat price before you get in.",
+    "advance_booking_window": null,
+    "first_step": "Get your Arunachal permit, then take a taxi from Itanagar to Ganga Lake on a weekday morning.",
+    "booking": {
+      "official_url": "https://itanagar.nic.in/tourist-place/ganga-lake/",
+      "authority": "Arunachal Pradesh Forest Department (lake visits: Itanagar district administration)",
+      "note": "The lake needs no booking. The website is for information only. Ask the Forest Department before you walk in the forest beyond the lake. Indians from outside Arunachal Pradesh need an Inner Line Permit from https://eilp.arunachal.gov.in/. Foreign nationals need a Protected Area Permit, normally through a registered tour operator.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://itanagar.nic.in/tourist-place/ganga-lake/",
+      "https://papumpare.nic.in/tourist-place/geker-sinying/",
+      "https://arunachaltourism.com/itanagar/",
+      "https://arunachaltourism.com/wp-content/uploads/2021/07/Top-10.pdf",
+      "https://arunachalobserver.org/2026/09/18/scientists-begin-detailed-study-of-ganga-lake-2nd-after-ex-guv-jj-singhs-2010/",
+      "https://eilp.arunachal.gov.in/ilpInfo",
+      "https://arunachaltourism.com/ilp/",
+      "https://discoverwithdheeraj.com/tawang-arunachal-pradesh-travel-guide-2026/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Cygnett Inn Trendz",
+        "address": "Plot 151, Chandranagar, Itanagar 791113",
+        "phone": "+91 70059 90602",
+        "website": null,
+        "note": "A modern city hotel, part of a hotel group."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Aane",
+        "address": "Bank Tinali, Itanagar 791111",
+        "phone": null,
+        "website": null,
+        "note": "A town hotel close to the main shops."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Itanagar-India/Convention-Hotel/Cygnett-Inn-Trendz-Trademark-by-Wyndham-p61598990",
+      "https://arunachaltourism.com/wp-content/uploads/2021/07/widlife.pdf"
+    ]
+  },
+  "rules": [
+    "Carry your permit and photo ID",
+    "Wear a life jacket in any boat",
+    "No swimming in the lake",
+    "Do not pick orchids or ferns",
+    "No litter, fires or loud music",
+    "Do not enter the deep forest without permission"
+  ],
+  "confidence_notes": "Opening hours and prices for the lake do not agree from one source to the next, so ask your hotel to phone ahead, above all at a weekend. The lake is slowly filling with mud and scientists began a study in 2026, so boats may not always run. Do not come for tigers or elephants. Older lists name them, but most wildlife has gone from the edges.",
+  "research_notes": "The state tourism line \"Entry Rs 10, 9.00am to 5.00pm, Photography Rs 200, closed weekends and holidays\" may describe a museum on the same page and not the lake, so it is given only as a doubt. Established year: 1978 in most sources, 1968 on Wikipedia. Tiger, gaur and sloth bear are on the old list and were left out as not credible today for a visitor page. A state brochure says urban growth has removed most wildlife. NH 415 is general knowledge. Hotel sources: a trade directory for the first, and a travel summary for the second, which was not tied to an exact page. Airport distance is quoted as 15, 22 and 25 km, so null. CHECK 31 December 2026: Harmuti distance changed from 40 to 34 km (Itanagar district page). District page opens, confirms boating and the lake position, and gives no hours or fee. The permit website fee page shows Rs 100, against Rs 300 and Rs 500 in guides, and the note now says so. No 2026 closure of the lake found."
+}

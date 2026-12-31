@@ -1,0 +1,260 @@
+{
+  "slug": "mahavir-harina-vanasthali",
+  "name": "Mahavir Harina Vanasthali National Park",
+  "type": "national_park",
+  "designations": [],
+  "state": "Telangana",
+  "districts": [
+    "Rangareddy"
+  ],
+  "center": {
+    "lat": 17.33,
+    "lng": 78.59
+  },
+  "area_sq_km": 14.59,
+  "established": 1975,
+  "summary": "This is a deer park on the edge of Hyderabad, where hundreds of blackbuck live between busy suburbs. Families come for a short ride in a park vehicle, a walk near the entrance and a picnic. It is not a tiger safari. Come early, and you have a good chance of seeing blackbuck, spotted deer and peafowl.",
+  "forest_types": [
+    "thorn_scrub",
+    "grassland",
+    "dry_deciduous"
+  ],
+  "forest_notes": "Dry scrub, open grass and patches of trees on what was once a hunting ground of the Nizam of Hyderabad.",
+  "flagship_species": [
+    "Blackbuck",
+    "Chital (Spotted Deer)",
+    "Indian Peafowl"
+  ],
+  "mammals": [
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Common Palm Civet",
+      "scientific": "Paradoxurus hermaphroditus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [
+    "Bengal Monitor",
+    "Fan-throated Lizard"
+  ],
+  "birds": {
+    "species_count": 120,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Short-toed Snake Eagle",
+        "scientific": "Circaetus gallicus"
+      },
+      {
+        "name": "White-naped Woodpecker",
+        "scientific": "Chrysocolaptes festivus"
+      },
+      {
+        "name": "Common Hawk-Cuckoo",
+        "scientific": "Hierococcyx varius"
+      },
+      {
+        "name": "Indian Pond Heron",
+        "scientific": "Ardeola grayii"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mahavir_Harina_Vanasthali_National_Park",
+      "https://deccanchronicle.com/southern-states/telangana/wildlife-day-celebrated-at-mahavir-harina-vanasthali-1941071"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is published. April and May are very hot, so go as soon as the gate opens.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": "Monday",
+    "sources": [
+      "https://www.hyderabadtourism.travel/mahavir-harina-vanasthali-national-park-hyderabad",
+      "https://www.thehansindia.com/posts/index/hans/2015-09-03/mahavir-harina-vanasthali-national-park/174036"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Main entrance, Vanasthalipuram",
+      "lat": 17.33,
+      "lng": 78.59,
+      "zones": [
+        "Park vehicle ride",
+        "Picnic and walking area"
+      ],
+      "nearest_railway": {
+        "name": "Kacheguda",
+        "code": "KCG",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Secunderabad Junction",
+        "code": "SC",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Rajiv Gandhi International, Hyderabad",
+        "iata": "HYD",
+        "distance_km": null
+      },
+      "highway": "NH 65 (Hyderabad to Vijayawada)",
+      "nearest_town": "Vanasthalipuram, Hyderabad"
+    }
+  ],
+  "safari": {
+    "types": [
+      "bus",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Park visit",
+        "time": "09:00–17:00",
+        "months": "All year, closed on Mondays",
+        "note": "One guide gives ride times as 09:00–12:00 and 15:00–17:00. Ask at the gate when the next ride leaves. Deer are easiest to see soon after opening."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per adult",
+        "indian_inr": 40,
+        "foreigner_inr": null,
+        "note": "Child ₹20.",
+        "as_of": "City tourism guide, undated, seen December 2026, not an official list"
+      }
+    ],
+    "extra_costs": "The ride in the park vehicle may cost extra. An old report gives ₹20 a person, and one visitor site gives ₹80 for entry and ride together. Private cars are not used for the ride.",
+    "advance_booking_window": null,
+    "first_step": "Ring 040 2428 6523 to check the ride is running, then reach the gate soon after 09:00.",
+    "booking": {
+      "official_url": null,
+      "authority": "Telangana Forest Department",
+      "note": "Tickets are sold at the gate. We know of no official online booking. The park number in a private city tourism guide is 040 2428 6523. The park is shut on Mondays.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.hyderabadtourism.travel/mahavir-harina-vanasthali-national-park-hyderabad",
+      "https://www.telangana360.com/2023/06/mahavir-harina-vanasthali-national-park.html",
+      "https://telanganatourism.gov.in/partials/destinations/wildlife/hyderabad/mahavir-harina-vanasthali-national-park.html",
+      "https://www.thehansindia.com/posts/index/hans/2015-09-03/mahavir-harina-vanasthali-national-park/174036",
+      "https://trawell.in/telangana/hyderabad/mahavir-harina-vanasthali-national-park"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Park Hyatt Hyderabad",
+        "address": "Road No. 2, Banjara Hills, Hyderabad, Telangana 500034",
+        "phone": "+91 40 4949 1234",
+        "website": null,
+        "note": "Luxury hotel on the other side of the city. Allow time for traffic."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Super Townhouse Vanasthalipuram",
+        "address": "Near Kamineni Hospitals, L.B. Nagar, Hyderabad, Telangana",
+        "phone": null,
+        "website": null,
+        "note": "Small hotel a few minutes from the park."
+      },
+      {
+        "name": "Lemon Tree Hotel, Banjara Hills",
+        "address": "6-3-248/1/1/B Bhaskara Plaza, Road No. 1, Banjara Hills, Hyderabad, Telangana 500034",
+        "phone": "+91 40 4612 1212",
+        "website": null,
+        "note": "Mid-range hotel in the city."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "The Plaza (Telangana Tourism)",
+        "address": "Tourism Plaza, Begumpet, Hyderabad, Telangana",
+        "phone": "040-4949 5959",
+        "website": "https://www.tourism.telangana.gov.in/plaza-hotel",
+        "note": "State tourism hotel in Begumpet."
+      }
+    ],
+    "sources": [
+      "https://www.oyorooms.com/46605/",
+      "https://www.travelweekly-asia.com/Hotels/Hyderabad-India/Park-Hyatt-Hyderabad-p8629071",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Hyderabad-India/Convention-Hotel/Lemon-Tree-Hotel-Banjara-Hills-p53086733",
+      "https://www.tourism.telangana.gov.in/plaza-hotel"
+    ]
+  },
+  "rules": [
+    "Stay inside the vehicle during the ride.",
+    "Do not feed or chase the deer. Blackbuck panic easily.",
+    "Carry food in boxes, not plastic bags, and take everything back.",
+    "No loud music, balls or bats near the animals.",
+    "No fires or smoking, as the grass is very dry."
+  ],
+  "confidence_notes": "Ticket prices differ from guide to guide, from ₹10 to ₹80, and none of them is a government source. The hours and Monday closure agree in most places. The ride may not run every day. Ring the park first, and have a second plan if you come only for the ride.",
+  "research_notes": "Wikipedia infobox coordinate 17.60, 78.78 looks wrong for a park in Vanasthalipuram, so centre and gate use the Wikipedia coordinate of the Vanasthalipuram suburb (17.332, 78.575). Safari Rs 20 from Hans India, 2015. MapsofIndia Rs 20/15, Trawell Rs 10. Leopard and Asian water monitor on Wikipedia list doubtful: leopard left out, monitor given as Bengal Monitor. World Wildlife Day 2026 event and a new bird book reported by Deccan Chronicle, so the park was active in March 2026. No 2026 closure found. \"bus\" type is used for the park van. District given as Rangareddy (general knowledge). Phone from hyderabadtourism.travel, not a government site. Station codes general knowledge. City hotel details reused from the KBR record with their sources. CHECK 2026-12-31: Map point moved slightly to 17.33, 78.59, as shown on the city guide page opened today. Ride windows added from Trawell. Price range widened to Rs 80 (Wanderlog, includes the ride); the guide with Rs 40 and Rs 20 is a private site and now labelled so. State tourism page would not load in two tries. No 2026 closure found."
+}

@@ -1,0 +1,373 @@
+{
+  "slug": "maenam",
+  "name": "Maenam Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary (1987)",
+    "Important Bird Area (BirdLife), with Tendong"
+  ],
+  "state": "Sikkim",
+  "districts": [
+    "Namchi"
+  ],
+  "center": {
+    "lat": 27.34,
+    "lng": 88.39
+  },
+  "area_sq_km": 35.34,
+  "established": 1987,
+  "summary": "A steep mountain forest above the town of Ravangla in south Sikkim. Fit visitors climb about 12 km through oak and rhododendron to Maenam peak at 3,263 metres, which takes around four hours up and two down. On clear days you see Kangchenjunga. There is no jeep safari. Families who cannot do the climb can ride the ropeway from Yangang to Bhaleydhunga instead.",
+  "forest_types": [
+    "montane_temperate",
+    "alpine"
+  ],
+  "forest_notes": "Oak, chestnut, magnolia and rhododendron, with conifers and bamboo near the top.",
+  "flagship_species": [
+    "Red Panda"
+  ],
+  "mammals": [
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Yellow-throated Marten",
+      "scientific": "Martes flavigula",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Assamese Macaque",
+      "scientific": "Macaca assamensis",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Royle's Pika",
+      "scientific": "Ochotona roylei",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Serow",
+      "scientific": "Capricornis sumatraensis thar",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Red Panda",
+      "scientific": "Ailurus fulgens",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Leopard Cat",
+      "scientific": "Prionailurus bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Satyr Tragopan",
+        "scientific": "Tragopan satyra"
+      },
+      {
+        "name": "Blood Pheasant",
+        "scientific": "Ithaginis cruentus"
+      },
+      {
+        "name": "Hill Partridge",
+        "scientific": "Arborophila torqueola"
+      },
+      {
+        "name": "Blue Whistling Thrush",
+        "scientific": "Myophonus caeruleus"
+      },
+      {
+        "name": "Green-backed Tit",
+        "scientific": "Parus monticolus"
+      },
+      {
+        "name": "Rufous Sibia",
+        "scientific": "Heterophasia capistrata"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Winters in the plains of India",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Large Hawk-Cuckoo",
+        "scientific": "Hierococcyx sparverioides",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Winters in southern India and South-east Asia",
+        "flyway": null
+      },
+      {
+        "name": "Blue-fronted Redstart",
+        "scientific": "Phoenicurus frontalis",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Higher Himalayan slopes",
+        "flyway": "Himalayan altitudinal"
+      }
+    ],
+    "best_birding_months": [
+      3,
+      4,
+      5,
+      10,
+      11
+    ],
+    "sources": [
+      "https://www.keybiodiversityareas.org/site/factsheet/18376",
+      "https://datazone.birdlife.org/site/factsheet/maenam-wildlife-sanctuary--tendong-reserve-forest-iba-india/text",
+      "https://en.wikipedia.org/wiki/Ravangla"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "No official closing dates are confirmed. June to September is very wet, with leeches, slippery trails and few views.",
+    "best_months": [
+      3,
+      4,
+      5,
+      10,
+      11
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "http://sikkimforest.gov.in/docs/Trekking/Maenam.doc",
+      "https://en.wikipedia.org/wiki/Ravangla"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Ravangla (wildlife check post and trailhead)",
+      "lat": 27.3,
+      "lng": 88.36,
+      "zones": [
+        "Trail to Maenam peak"
+      ],
+      "nearest_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bagdogra (Siliguri)",
+        "iata": "IXB",
+        "distance_km": null
+      },
+      "highway": "State highway from Singtam or Namchi",
+      "nearest_town": "Ravangla (Gangtok is about 65 km)"
+    },
+    {
+      "name": "Dhapper, Yangang (Bhaleydhunga ropeway)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Ropeway to Bhaleydhunga"
+      ],
+      "nearest_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bagdogra (Siliguri)",
+        "iata": "IXB",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Yangang"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Maenam peak trek",
+        "time": "Start by about 7:00 am",
+        "months": "Oct–May",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "note": "About 12 km to the top. Allow four hours up and two hours down, and turn back early if cloud comes in."
+      },
+      {
+        "name": "Bhaleydhunga ropeway",
+        "time": "08:00–15:00",
+        "months": "All year, weather permitting",
+        "note": "Times are from the opening in 2024. It can stop in wind, rain or for repairs."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Sanctuary entry, per person",
+        "indian_inr": 100,
+        "foreigner_inr": 500,
+        "note": "Children under 10 and students pay ₹50. Pay at the wildlife check post. Some guides still show ₹50 for Indians and ₹200 for foreigners.",
+        "as_of": "State forest fee notice, September 2024"
+      },
+      {
+        "item": "DSLR camera",
+        "indian_inr": 200,
+        "foreigner_inr": 200,
+        "note": "Video cameras and GoPros cost more, about ₹1,500.",
+        "as_of": "State forest fee notice, September 2024"
+      },
+      {
+        "item": "Bhaleydhunga ropeway return ticket, adult",
+        "indian_inr": 950,
+        "foreigner_inr": null,
+        "note": "Ask about child tickets at the counter.",
+        "as_of": "2024 opening price"
+      },
+      {
+        "item": "Sikkim visitor entry fee, per person",
+        "indian_inr": 50,
+        "foreigner_inr": 50,
+        "note": "A separate state fee, usually collected by your hotel. It lasts up to 30 days. Children under five are free.",
+        "as_of": "Since March 2025"
+      }
+    ],
+    "extra_costs": "A local guide, about ₹300 to ₹500 in a 2026 travel guide, and a taxi to the trailhead.",
+    "advance_booking_window": null,
+    "first_step": "Stay in Ravangla, ask your hotel to find a local guide, and get the entry permit at the wildlife check post before you start.",
+    "booking": {
+      "official_url": null,
+      "authority": "Forest and Environment Department, Government of Sikkim (wildlife check post, Ravangla)",
+      "note": "The entry permit is given at the wildlife check post in Ravangla, not online. Carry photo ID. Travel guides say a local guide is compulsory for the climb. Foreign visitors also need Sikkim's entry permit (Restricted Area Permit), which must be arranged online before entering Sikkim.",
+      "online": false,
+      "confirmed_official": false
+    },
+    "sources": [
+      "http://sikkimforest.gov.in/docs/Trekking/Maenam.doc",
+      "http://www.sikkimforest.gov.in/docs/Forest%20Royalty%20Rates%20and%20Fees%20Sep%202024.pdf",
+      "https://sikkimexpress.com/news-details/reach-for-the-skies-with-bhaleydhunga-ropeway-service",
+      "https://thesikkimtoday.com/travel-food/sikkims-longest-and-highest-ropeway-at-bhaleydhunga-now-operational/",
+      "https://www.sikkim.gov.in/uploads/SikkimHerald/aug_15_0_20260817.pdf",
+      "https://theprint.in/india/sikkim-govt-starts-charging-rs-50-as-entry-fees-for-tourists/2548479",
+      "https://discoverwithdheeraj.com/sikkim-permits-rap-pap-ilp-guide/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The Barfung Retreat",
+        "address": "Barfung village, about 3 km from Ravangla",
+        "phone": null,
+        "website": null,
+        "note": "Six cottages with mountain views."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Ravangla Star",
+        "address": "Kewzing Road, Ravangla",
+        "phone": "+91 73650 50630",
+        "website": null,
+        "note": "Will pack lunch for day trips."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://www.darjeeling-tourism.com/darj_0001cb.htm",
+      "https://northbengaltourism.com/hotel-details/nbth0340/"
+    ]
+  },
+  "rules": [
+    "Get the entry permit before you climb",
+    "Walk with a local guide",
+    "No plastic, and carry all litter down",
+    "Do not pick flowers",
+    "Carry warm clothes, water and a torch"
+  ],
+  "confidence_notes": "The climb is long and steep, so it does not suit small children. Forest fees are from the state's September 2024 notice, and some guides show lower prices, so ask at the check post. Ropeway times and price are from 2024. It was reported running in August 2026, but check with your hotel on the day. The Bhaleydhunga skywalk was still being built, so do not plan around it. Snow can lie on the top from December to February.",
+  "research_notes": "AREA: 35.34 or 36.34 sq km. ESTABLISHED: 1987; one infobox says 1969. FEES: the 2024 notice is a poor scan; read as adult ₹100, student ₹50, foreigner ₹500, DSLR ₹200, video ₹1,500, tent ₹500, drone ₹2,500; blog has ₹50/₹200. TREK: sikkimforest.gov.in document (old) for permit post and route; 12 km may be the full distance to the top. HOURS: 8-4 or 6-4:30 on travel sites only. ROPEWAY: opened 16 September 2024, 3.4-3.5 km, ₹950; Sikkim Herald August 2026 says operational. VEHICLE FEE of January 2027 is for Gangtok, Pakyong and Mangan divisions, so it does not apply. BIRDS: the IBA page adds Chestnut-breasted Partridge and Rusty-bellied Shortwing. RED PANDA: no locations given. STAYS: hotel numbers from trip sites; Mt Narsing Resort number doubtful so omitted; Barfung phone not found. NJP/Bagdogra distances not confirmed. Altitude lower limit 2,000 to 2,400 m. SECOND CHECK 2026-12-31: FEE NOTICE of 12 September 2024 opened and is clear: adult ₹100, child under 10 ₹50, student ₹50, foreigner ₹500, DSLR ₹200, video or GoPro ₹1,500, drone ₹2,500, tent ₹200 in sanctuaries (₹500 is for reserve forests), parking ₹100 for a light vehicle. Child and student rates added. Foreigner permit wording changed: a January 2026 report says it is applied for online, after arriving in India. Trek length and compulsory guide confirmed by a second guide. Ropeway: no closure report found. Centre not checked against a second map source."
+}

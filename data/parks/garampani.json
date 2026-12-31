@@ -1,0 +1,260 @@
+{
+  "slug": "garampani",
+  "name": "Garampani Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area (with Nambor)"
+  ],
+  "state": "Assam",
+  "districts": [
+    "Karbi Anglong"
+  ],
+  "center": {
+    "lat": 26.42,
+    "lng": 93.73
+  },
+  "area_sq_km": 6.05,
+  "established": 1952,
+  "summary": "Garampani is a tiny forest sanctuary with a natural hot spring, near Golaghat. Most visitors come for the warm pool, the short forest paths, the hanging bridge and a picnic stop, not for big animals. The forest joins the larger Nambor sanctuary, where gibbons and many orchids live. There is no jeep safari. It makes an easy break on the road between Kaziranga and Dimapur.",
+  "forest_types": [
+    "semi_evergreen"
+  ],
+  "forest_notes": "Lowland rainforest with streams, small waterfalls and a hot spring. The joined Nambor forest has 51 kinds of orchid.",
+  "flagship_species": [
+    "Western Hoolock Gibbon"
+  ],
+  "mammals": [
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Western Hoolock Gibbon",
+      "scientific": "Hoolock hoolock",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Capped Langur",
+      "scientific": "Trachypithecus pileatus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Butterflies",
+    "Orchids"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "Red-whiskered Bulbul",
+        "scientific": "Pycnonotus jocosus"
+      },
+      {
+        "name": "Blue-throated Barbet",
+        "scientific": "Psilopogon asiaticus"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Taiga Flycatcher",
+        "scientific": "Ficedula albicilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and north-east Asia",
+        "flyway": null
+      },
+      {
+        "name": "White Wagtail",
+        "scientific": "Motacilla alba",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia, Siberia and the Himalaya",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/garampani-nambor-and-doigrung-iba-india",
+      "https://en.wikipedia.org/wiki/Garampani_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": null,
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://assaminfo.com/tourist-places/garampani-wildlife-sanctuary",
+      "https://assamtourism.gov.in/garampani-wildlife-sanctuary.php"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Garampani hot spring and Langkar-Om Eco Tourism Park",
+      "lat": 26.42,
+      "lng": 93.73,
+      "zones": [
+        "Hot spring",
+        "Hanging bridge",
+        "Short forest paths"
+      ],
+      "nearest_railway": {
+        "name": "Furkating Junction",
+        "code": "FKG",
+        "distance_km": 20
+      },
+      "major_railway": {
+        "name": "Dimapur",
+        "code": "DMV",
+        "distance_km": 55
+      },
+      "nearest_airport": {
+        "name": "Jorhat (Rowriah)",
+        "iata": "JRH",
+        "distance_km": 85
+      },
+      "highway": "NH 129 between Golaghat and Dimapur",
+      "nearest_town": "Golaghat (25 to 35 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Daytime visit",
+        "time": null,
+        "months": "All year, best Nov–Mar",
+        "note": "No official hours are published. Go in the morning on a weekday, as weekends and holidays are crowded."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry to the hot spring area",
+        "indian_inr": 20,
+        "foreigner_inr": null,
+        "note": "Charged by the Karbi Anglong forest department. No separate rate for foreigners was given. The amount may have gone up.",
+        "as_of": "News report, about January 2023"
+      }
+    ],
+    "extra_costs": "Parking and food are extra. Bring snacks and drinking water, as there are few places to eat.",
+    "advance_booking_window": null,
+    "first_step": "Plan it as a half-day stop by car from Golaghat, and pay at the entrance.",
+    "booking": {
+      "official_url": "https://assamtourism.gov.in/garampani-wildlife-sanctuary.php",
+      "authority": "Karbi Anglong Autonomous Council forest department (Range Forest Office, Silonijan)",
+      "note": "No booking is needed. The website is for information only. A local guide gives the Karbi Anglong forest office in Diphu as 03671-272237. Indian visitors need no Inner Line Permit for Assam. You do need one if you go on to Dimapur or arrive through it.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://assamtourism.gov.in/garampani-wildlife-sanctuary.php",
+      "https://thehillstimes.in/assam/tourist-inflow-in-garampani-wildlife-sanctuary",
+      "https://thehillstimes.in/featured/a-visit-to-garampani-wildlife-sanctuary",
+      "https://assaminfo.com/tourist-places/garampani-wildlife-sanctuary",
+      "https://nenow.in/north-east-news/nagaland/nagaland-revised-ilp-guidelines-fee-structure-issued-for-dimapur.html",
+      "https://www.sentinelassam.com/breakingnews/karbi-anglong-closes-waterfall-picnic-spots-as-flood-situation-worsens-across-assam"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Prashanti Tourist Lodge, Golaghat",
+        "address": "PHG Path, near Government High School, Golaghat",
+        "phone": "03774-280611",
+        "website": null,
+        "note": "State tourism lodge, the nearest easy base."
+      }
+    ],
+    "sources": [
+      "https://assam.gov.in/citizen/atdc-properties"
+    ]
+  },
+  "rules": [
+    "Test the water with your hand first, and keep hold of small children",
+    "Watch your step, as the pool edge is slippery and uneven",
+    "No soap or shampoo in the spring",
+    "Do not go off the paths",
+    "Take all picnic rubbish away",
+    "No loud music"
+  ],
+  "confidence_notes": "Karbi Anglong shut its waterfall picnic spots in July 2026 because of floods. Garampani was not named, but ask in Golaghat before you go. Some guides say you can bathe in the warm pool and others warn against it, so ask staff. Opening hours are not published, and the ₹20 ticket is a few years old. Another Garampani hot spring is far away at Umrangso. Set your map for the one near Golaghat.",
+  "research_notes": "Wikipedia and several guides list golden langur here. That is far outside its range, so it was left out. Coordinates are from Wikipedia and rounded. The real hot spring may lie a few kilometres east on the highway, so the pin should be checked on a map. Gibbon is from the joined Nambor forest. Elephant, capped langur and all named birds are typical of the Nambor forest and not confirmed for these 6 sq km. NH 129 is the new number for old NH 39. The open-all-year claim is from a local guide, not the Forest Department. Second Diphu number seen was 273303. DFO Golaghat is 03774-284798. CHECK 31 December 2026: The Forest Department sanctuary page (forest.assam.gov.in/portlets/wildlife-sanctuary) now gives \"not found\", so it was removed as a link. Facts that came from it could not be read again. The old state lodge list link is dead and was swapped for the state portal list. Added the July 2026 waterfall spot closure. No reopening notice was found. Diphu phone comes from a local guide, not an official page, and is now worded that way. Centre matches the Key Biodiversity Area point (26.42, 93.73). Assam Tourism page opens but has only a short description."
+}

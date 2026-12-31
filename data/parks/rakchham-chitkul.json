@@ -1,0 +1,270 @@
+{
+  "slug": "rakchham-chitkul",
+  "name": "Rakchham Chitkul Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area (BirdLife)",
+    "Key Biodiversity Area"
+  ],
+  "state": "Himachal Pradesh",
+  "districts": [
+    "Kinnaur"
+  ],
+  "center": {
+    "lat": 31.35,
+    "lng": 78.41
+  },
+  "area_sq_km": 304,
+  "established": 1989,
+  "summary": "High valley of pine, birch and snow peaks along the Baspa river, around the villages of Rakchham and Chitkul. There is no safari. Families stay in the villages, walk by the river and through the fields, and look for mountain birds. Big mammals such as the snow leopard live here but are almost never seen.",
+  "forest_types": [
+    "montane_temperate",
+    "alpine"
+  ],
+  "forest_notes": "Blue pine, deodar and birch forest by the river, then dry alpine slopes, rock and glaciers.",
+  "flagship_species": [
+    "Himalayan Monal",
+    "Snow Leopard",
+    "Bharal (Blue Sheep)",
+    "Asiatic Black Bear"
+  ],
+  "mammals": [
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Brown Bear",
+      "scientific": "Ursus arctos isabellinus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bharal (Blue Sheep)",
+      "scientific": "Pseudois nayaur",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Himalayan Musk Deer",
+      "scientific": "Moschus leucogaster",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Serow",
+      "scientific": "Capricornis sumatraensis thar",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Snow Leopard",
+      "scientific": "Panthera uncia",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Himalayan Monal",
+        "scientific": "Lophophorus impejanus"
+      },
+      {
+        "name": "Himalayan Vulture",
+        "scientific": "Gyps himalayensis"
+      },
+      {
+        "name": "White-capped Redstart",
+        "scientific": "Phoenicurus leucocephalus"
+      },
+      {
+        "name": "Yellow-billed Chough",
+        "scientific": "Pyrrhocorax graculus"
+      },
+      {
+        "name": "Red-billed Chough",
+        "scientific": "Pyrrhocorax pyrrhocorax"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      5,
+      6,
+      9,
+      10
+    ],
+    "sources": [
+      "https://www.insightsonindia.com/2025/10/21/rakchham-chitkul-wildlife-sanctuary/",
+      "https://www.keybiodiversityareas.org/site/factsheet/18165",
+      "https://himachaltourism.gov.in/destination/sanctuaries/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "closed_period": "No official closing dates. Snow usually shuts the Sangla to Chitkul road from about mid-December to March, and most hotels close. In July and August rain can cause landslides.",
+    "best_months": [
+      5,
+      6,
+      9,
+      10
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://travelcoffee.in/blog/kinnaur-road-status",
+      "https://travelcoffee.in/blog/chitkul-in-december",
+      "https://discoverwithdheeraj.com/chitkul-detailed-travel-guide/",
+      "https://discoverwithdheeraj.com/trip-to-kinnaur-valley-in-winters-tips/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Chitkul village (no gate)",
+      "lat": 31.35,
+      "lng": 78.44,
+      "zones": [
+        "Riverside walk and meadows",
+        "Baspa valley up to the border police post, about 4 km"
+      ],
+      "nearest_railway": {
+        "name": "Shimla (narrow gauge)",
+        "code": "SML",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Kalka",
+        "code": "KLK",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Chandigarh",
+        "iata": "IXC",
+        "distance_km": null
+      },
+      "highway": "NH 5 to Karcham, then the Sangla to Chitkul road, about 40 km",
+      "nearest_town": "Sangla, 28 km from Chitkul"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Check that the Sangla to Chitkul road is open, then ask your hotel for a local guide for a bird walk.",
+    "slots": [
+      {
+        "name": "Village and river walks",
+        "time": null,
+        "months": "April to November",
+        "note": "Early morning is best for birds. Turn back at the border police post beyond Chitkul, as visitors are not allowed past it."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person per day (first 3 days)",
+        "indian_inr": 300,
+        "foreigner_inr": 600,
+        "note": "Statewide rate for Himachal's parks and sanctuaries. School students pay half and under-fives go free. Phone photos are included. It is not clear if anyone collects it in the villages, so carry cash.",
+        "as_of": "June 2026"
+      },
+      {
+        "item": "Entry, per person per day (after 3 days)",
+        "indian_inr": 500,
+        "foreigner_inr": 1000,
+        "note": "Same statewide rates.",
+        "as_of": "June 2026"
+      }
+    ],
+    "extra_costs": "The 2026 state rates also list ₹1,000 a day for a light vehicle and ₹2,000 for a heavy one. A professional still camera costs extra, so ask if yours counts. Treks need a guide and permission.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Himachal Pradesh Forest Department, Wildlife Wing",
+      "note": "There is no online booking and no main gate. Village walks need no booking. For treks into the high valley, ask the forest staff at Sangla first. The district's permit page for foreigners does not name Sangla or Chitkul, but foreign visitors should confirm with the district tourism office, 01786-222253.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.etvbharat.com/en/state/visiting-himachals-wildlife-sanctuaries-and-national-parks-gets-costlier-under-new-rules-enn26061103669",
+      "https://www.southasiatraveljournal.com/himachal-pradesh-doubles-entry-fees-for-wildlife-sanctuaries/",
+      "https://ianslive.in/himachal-congress-govts-decision-to-double-wildlife-parks-fee-sparks-political-storm--20260614160004",
+      "https://refuje.com/blog/himachal-pradesh-permits-2026-guide",
+      "https://travelcoffee.in/blog/kinnaur-permit-guide",
+      "https://discoverwithdheeraj.com/chitkul-detailed-travel-guide/",
+      "https://en.wikipedia.org/wiki/Chitkul",
+      "https://hpkinnaur.nic.in/tourism-guide/",
+      "https://spitiwildlifedivision.in/wp-content/uploads/2026/07/Permission-Proforma-1.pdf"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Banjara Camp and Retreat",
+        "address": "Batseri, Sangla valley, Kinnaur district",
+        "phone": null,
+        "website": null,
+        "note": "Riverside rooms and tents below the sanctuary. Usually shut in deep winter."
+      },
+      {
+        "name": "The Grand Lamkhaga by Mountain Bee",
+        "address": "Chitkul 172106, Kinnaur district",
+        "phone": null,
+        "website": null,
+        "note": null
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Chitkul",
+        "address": "Chitkul 172106, Kinnaur district",
+        "phone": null,
+        "website": null,
+        "note": null
+      },
+      {
+        "name": "Zostel Homes Rakchham",
+        "address": "Rakchham, Sangla valley",
+        "phone": null,
+        "website": "https://old.zostel.com/homes/zostelx/rakchham",
+        "note": "Simple rooms in Rakchham village."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "HPTDC The Kinner Kailash, Kalpa",
+        "address": "Kalpa, Kinnaur district",
+        "phone": "01786-226159",
+        "website": "https://hptdc.hp.gov.in/hotel-detail/30",
+        "note": "State hotel in Kalpa, a separate valley. Shut from December to March."
+      }
+    ],
+    "sources": [
+      "https://old.zostel.com/homes/zostelx/rakchham",
+      "https://hptdc.hp.gov.in/hotel-detail/30"
+    ]
+  },
+  "rules": [
+    "Turn back at the border police post",
+    "Carry photo ID",
+    "Ask before you photograph people, temples or police posts",
+    "Keep to paths beside fields",
+    "Take all plastic back with you"
+  ],
+  "confidence_notes": "We found no phone numbers for the Chitkul hotels, so book through the hotel itself before you travel and have a second choice in Sangla. Snow fell here on 5 December 2026. Ask the Kinnaur district police about the road before any trip between December and March. We could not confirm if the 2026 state entry fee is collected in the villages.",
+  "research_notes": "Area: 304 sq km (Wikipedia and others), BirdLife says 650, one source about 34. Centre from Wikipedia. Himachal tourism says 150 or more birds; an October 2025 programme with visitors from 15 countries recorded over 35 species. The tourism page also names red junglefowl and peafowl, which do not fit this height, so left out. Horned lark was recorded for the first time recently (Tribune). Brown bear with cubs photographed, May 2026 news. Serow is on the tourism page. Vulture, choughs and redstart are typical of the valley, not from a checked list. An older fee of Rs 50 and 25 is out of date. In July 2026 a stream cut the road for about 20 hours. Checked 2026-12-31: (1) Foreigner permit wording softened: the official Kinnaur page lists villages in the Pooh and Morang area only and does not name Sangla or Chitkul, while one local site says a permit is needed. (2) District tourism office number added from the official Kinnaur page. (3) Booking-agent link removed; Banjara Camp, Grand Lamkhaga and Hotel Chitkul now have no source link here. (4) 304 sq km and 1989 confirmed on the environment ministry list. (5) State fees confirmed on an official Himachal wildlife form, July 2026."
+}

@@ -1,0 +1,341 @@
+{
+  "slug": "mayureshwar-supe",
+  "name": "Mayureshwar (Supe) Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife sanctuary"
+  ],
+  "state": "Maharashtra",
+  "districts": [
+    "Pune"
+  ],
+  "center": {
+    "lat": 18.34,
+    "lng": 74.37
+  },
+  "area_sq_km": 5.14,
+  "established": 1997,
+  "summary": "One of India's smallest sanctuaries, a patch of dry grassland near Supe, about 75 km from Pune. It is the easiest place in the region to see chinkara, a shy little gazelle. There is no safari booking. You drive in with your own car, go slowly along the dirt tracks and may walk where the guards allow. Dawn is best.",
+  "forest_types": [
+    "thorn_scrub",
+    "grassland",
+    "dry_deciduous"
+  ],
+  "forest_notes": "Open grass with scattered thorn trees and a few small waterholes. It turns green after the first rains and golden by winter.",
+  "flagship_species": [
+    "Chinkara (Indian Gazelle)",
+    "Indian Fox",
+    "Indian Roller"
+  ],
+  "mammals": [
+    {
+      "name": "Chinkara (Indian Gazelle)",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Bengal Monitor",
+    "Fan-throated Lizard"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Yellow-wattled Lapwing",
+        "scientific": "Vanellus malabaricus"
+      },
+      {
+        "name": "Ashy-crowned Sparrow-Lark",
+        "scientific": "Eremopterix griseus"
+      },
+      {
+        "name": "Indian Bush Lark",
+        "scientific": "Mirafra erythroptera"
+      },
+      {
+        "name": "Bay-backed Shrike",
+        "scientific": "Lanius vittatus"
+      },
+      {
+        "name": "Rufous-fronted Prinia",
+        "scientific": "Prinia buchanani"
+      },
+      {
+        "name": "Black-winged Kite",
+        "scientific": "Elanus caeruleus"
+      },
+      {
+        "name": "Short-toed Snake Eagle",
+        "scientific": "Circaetus gallicus"
+      },
+      {
+        "name": "Bonelli's Eagle",
+        "scientific": "Aquila fasciata"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Montagu's Harrier",
+        "scientific": "Circus pygargus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "European Roller",
+        "scientific": "Coracias garrulus",
+        "kind": "passage_migrant",
+        "months_present": [
+          9,
+          10
+        ],
+        "comes_from": "Central Asia and Europe, on the way to Africa",
+        "flyway": null
+      },
+      {
+        "name": "Common Kestrel",
+        "scientific": "Falco tinnunculus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas and northern Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      1
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mayureshwar_Wildlife_Sanctuary",
+      "https://www.natureinfocus.in/guide/mayureshwar"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No fixed closure is announced. Tracks can be too muddy for small cars after heavy rain.",
+    "best_months": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      1
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://thelivenagpur.com/2026/05/24/wildlife-sanctuaries-to-stay-open-for-tourists-during-monsoon/",
+      "https://www.thehitavada.com//Encyc/2026/7/23/monsoon-tourism-in-wildlife-sanctuaries-challenged-.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Main gate, Supe",
+      "lat": 18.34,
+      "lng": 74.37,
+      "zones": [
+        "Dirt tracks for cars and short walks"
+      ],
+      "nearest_railway": {
+        "name": "Daund Junction",
+        "code": "DD",
+        "distance_km": 35
+      },
+      "major_railway": {
+        "name": "Pune Junction",
+        "code": "PUNE",
+        "distance_km": 74
+      },
+      "nearest_airport": {
+        "name": "Pune Airport",
+        "iata": "PNQ",
+        "distance_km": 72
+      },
+      "highway": "Local road from Pune by Morgaon, or from Daund",
+      "nearest_town": "Supe (1 km); Baramati (41 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Morning visit",
+        "time": "From sunrise",
+        "months": "All year",
+        "note": "The first two hours are best for chinkara and birds."
+      },
+      {
+        "name": "Late afternoon visit",
+        "time": "Until sunset",
+        "months": "All year",
+        "note": "Ask the guard what time the gate shuts."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": 30,
+        "foreigner_inr": null,
+        "note": "Foreign visitors should ask for their rate.",
+        "as_of": "Visitor guides, 2016–17; likely higher now"
+      },
+      {
+        "item": "Car",
+        "indian_inr": 100,
+        "foreigner_inr": null,
+        "note": "₹25 for a two-wheeler.",
+        "as_of": "Visitor guides, 2016–17; likely higher now"
+      },
+      {
+        "item": "Camera",
+        "indian_inr": 50,
+        "foreigner_inr": null,
+        "note": null,
+        "as_of": "Visitor guides, 2016–17; likely higher now"
+      },
+      {
+        "item": "Local guide",
+        "indian_inr": 200,
+        "foreigner_inr": null,
+        "note": "Optional, and good for finding wildlife.",
+        "as_of": "Visitor guides, 2016–17; likely higher now"
+      }
+    ],
+    "extra_costs": "You need your own car or a taxi. Carry water and breakfast, as there is no shop inside.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Deputy Conservator of Forests (Wildlife), Pune",
+      "note": "Pay at the gate in cash. No advance booking is needed. The online Pune Grassland Safari is a different trip, run in other grasslands near Indapur and Baramati, and its ticket does not cover this sanctuary.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Hire a car from Pune before dawn and pay at the Supe gate.",
+    "sources": [
+      "https://wildtrails.in/mayureswar-supe-wildlife-sanctuary",
+      "https://www.natureinfocus.in/guide/mayureshwar",
+      "https://whistlingtrails.com/2017/02/wildlife-at-mayureshwar-sanctuary-pune/",
+      "https://www.freepressjournal.in/amp/lifestyle/planning-to-visit-punes-grassland-safaris-here-are-the-details-you-need-to-know"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "City Inn, Baramati",
+        "address": "MIDC, Bhigwan Road, Baramati 413133",
+        "phone": null,
+        "website": null,
+        "note": "Business hotel about 40 km away."
+      },
+      {
+        "name": "Hotel Krishnasagar",
+        "address": "Bhigwan Road, opposite Corporation Bank, Baramati 413102",
+        "phone": "02112-220302",
+        "website": null,
+        "note": "The number is from a 2018 hotel list, so check it before you travel."
+      },
+      {
+        "name": "Hotel Amar Deep",
+        "address": "Bhigwan Road, Baramati 413102",
+        "phone": "02112-243461",
+        "website": null,
+        "note": "The number is from a 2018 hotel list, so check it before you travel."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://mbasso.in/webroot/tournamentuploads/1529304271List%20of%20Baramati%20Hotels%20BTBA.pdf"
+    ]
+  },
+  "rules": [
+    "Drive slowly and stay on the dirt tracks.",
+    "Do not chase chinkara for photos.",
+    "Walk only where the guard says you may.",
+    "Wear closed shoes and look out for thorns and snakes."
+  ],
+  "confidence_notes": "The ticket prices are about ten years old, so bring extra cash. Opening hours are not posted anywhere, so plan to arrive at sunrise and ask the guard about closing time. Wolves are named in many guides, but a guard told visitors they had not been seen for years. Come for chinkara and birds instead.",
+  "research_notes": "Established 1997 is general knowledge (Wikipedia shows a clearly wrong 1919). Wolf/hyena on Wikipedia list; blog quotes guard saying wolves long gone; 2026 Pune census recorded wolves and hyenas in Daund and Indapur ranges, not here. Office: New P.M.T. Building, Swargate, Pune 411042, number printed in an old format on mahaforest, so left out. mahaforest: no lodging inside, hotels in Supe 1 km; tents (2017) only through a private mobile, left out. Fan-throated lizard and monitor are typical of the habitat, not from a source. European Roller treated as passage migrant (Wikipedia calls it winter). mahaecotourism page exists: https://www.mahaecotourism.gov.in/ecotourism/en/mayureshwar-supe-wildlife-sanctuary. Trip.com has another number for City Inn, 78754 43042. Changes 2026-12-31: mahaforest sanctuary_detail pages now answer page not found, so removed as sources; details taken from them are unconfirmed. City Inn number removed, directories disagree, and travel trade link removed. 1997 confirmed on the Wikipedia page text. Centre checked. No newer fee than 2016-17 and no online booking found."
+}

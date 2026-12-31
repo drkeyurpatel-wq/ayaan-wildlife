@@ -1,0 +1,309 @@
+{
+  "slug": "vettangudi",
+  "name": "Vettangudi Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Tamil Nadu",
+  "districts": [
+    "Sivaganga"
+  ],
+  "center": {
+    "lat": 10.11,
+    "lng": 78.51
+  },
+  "area_sq_km": 0.38,
+  "established": 1977,
+  "summary": "Three small village tanks near Tiruppattur where storks, herons, ibises and spoonbills crowd the acacia trees after the rains. The villagers are known for giving up Diwali crackers so the birds are not scared. You walk along the tank banks and watch. There is no safari, and few facilities, so bring what you need.",
+  "forest_types": [
+    "wetland",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Shallow irrigation tanks with acacia trees standing in the water, surrounded by fields and dry scrub.",
+  "flagship_species": [
+    "Asian Openbill",
+    "Painted Stork",
+    "Black-headed Ibis"
+  ],
+  "mammals": [
+    {
+      "name": "Three-striped Palm Squirrel",
+      "scientific": "Funambulus palmarum",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Black-naped Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Flying Fox",
+      "scientific": "Pteropus medius",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Water snakes",
+    "Terrapins",
+    "Indian Cobra",
+    "Monitor Lizard"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Eurasian Spoonbill",
+        "scientific": "Platalea leucorodia"
+      },
+      {
+        "name": "Grey Heron",
+        "scientific": "Ardea cinerea"
+      },
+      {
+        "name": "Black-crowned Night Heron",
+        "scientific": "Nycticorax nycticorax"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Little Egret",
+        "scientific": "Egretta garzetta"
+      },
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Eurasian Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Garganey",
+        "scientific": "Spatula querquedula",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vettangudi_Bird_Sanctuary",
+      "https://www.thenewsminute.com/tamil-nadu/significant-increase-in-arrival-of-migratory-birds-at-tn-vettangudi-bird-sanctuary",
+      "https://www.dtnext.in/news/tamilnadu/multifold-increase-in-migratory-bird-population-at-tn-bird-sanctuary-812404",
+      "https://datazone.birdlife.org/site/factsheet/vettangudi-bird-sanctuary-iba-india/text"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "No yearly closing date is announced. Birds start to arrive in about September or October and most leave by March. In summer the tanks are often dry.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://sivaganga.nic.in/tourist-place/vettangudi-bird-sanctuary/",
+      "https://www.thenewsminute.com/tamil-nadu/significant-increase-in-arrival-of-migratory-birds-at-tn-vettangudi-bird-sanctuary",
+      "https://www.dtnext.in/news/tamilnadu/multifold-increase-in-migratory-bird-population-at-tn-bird-sanctuary-812404",
+      "https://datazone.birdlife.org/site/factsheet/vettangudi-bird-sanctuary-iba-india/text"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Kollukudipatti village tanks",
+      "lat": 10.11,
+      "lng": 78.51,
+      "zones": [
+        "Periya Kollukudipatti tank",
+        "Chinna Kollukudipatti tank",
+        "Vettangudipatti tank"
+      ],
+      "nearest_railway": {
+        "name": "Karaikkudi Junction",
+        "code": "KKDI",
+        "distance_km": 32
+      },
+      "major_railway": {
+        "name": "Madurai Junction",
+        "code": "MDU",
+        "distance_km": 51
+      },
+      "nearest_airport": {
+        "name": "Madurai",
+        "iata": "IXM",
+        "distance_km": 51
+      },
+      "highway": "Off the Madurai–Tiruppattur–Karaikudi road",
+      "nearest_town": "Tiruppattur (about 15 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Ring the Wildlife Warden's office on 04567-230079 to ask if the tanks have water and birds. There is nothing to book.",
+    "slots": [
+      {
+        "name": "Birdwatching from the tank banks",
+        "time": "Early morning or late afternoon",
+        "months": "Oct–Mar",
+        "note": "No official hours are published. Go in the first two hours of daylight, or from about 16:00.",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "prices": [],
+    "extra_costs": "No entry fee is published. Carry some cash in case one is asked for. You need a car or auto from Tiruppattur.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Wildlife Warden, Gulf of Mannar Biosphere Reserve, Ramanathapuram, Tamil Nadu Forest Department",
+      "note": "There is no online booking and no ticket site. For questions, ring the Wildlife Warden's office on 04567-230079. Go straight to Kollukudipatti village. If a forest watcher is there, ask where the birds are that day.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vettangudi_Bird_Sanctuary",
+      "https://sivaganga.nic.in/tourist-place/vettangudi-bird-sanctuary/",
+      "https://www.thenewsminute.com/tamil-nadu/significant-increase-in-arrival-of-migratory-birds-at-tn-vettangudi-bird-sanctuary",
+      "https://www.dtnext.in/news/tamilnadu/multifold-increase-in-migratory-bird-population-at-tn-bird-sanctuary-812404",
+      "https://datazone.birdlife.org/site/factsheet/vettangudi-bird-sanctuary-iba-india/text"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Visalam (CGH Earth)",
+        "address": "7/1-143 Local Fund Road, Kanadukathan, Karaikudi 630103",
+        "phone": "+91 4565 273301",
+        "website": "https://www.cghearth.com/visalam/factsheet",
+        "note": "Restored Chettinad mansion with 15 rooms, about an hour away. For bookings the hotel group also gives +91 484 4261711."
+      },
+      {
+        "name": "The Bangala",
+        "address": "Karaikudi",
+        "phone": null,
+        "website": null,
+        "note": "Heritage hotel known for Chettinad food. No phone number listed."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": [
+      "https://www.cghearth.com/visalam/factsheet",
+      "https://www.cghearth.com/uploads/FactsheetFile/20180507064303am_2_visalamfactsheet.pdf",
+      "https://www.audleytravel.com/ca/india/accommodation/the-bangala"
+    ]
+  },
+  "rules": [
+    "Stay on the banks and do not wade in",
+    "No crackers, horns or loud music, as the villagers ask",
+    "Do not go under the trees where birds are sitting",
+    "Ask before you photograph people in the village"
+  ],
+  "confidence_notes": "No official opening hours or fee are published. The phone number is for the Wildlife Warden's office, which is far from the lake. Bird numbers swing with the rain. Officials counted about 800 birds in 2023 and up to 4,000 in 2024. It is not known how good this winter is, so ring first, or ask in Tiruppattur, and pair the trip with the Chettinad villages.",
+  "research_notes": "COUNTS: 3,500-4,000 in 2024 against 800 in 2023 (The News Minute, DT Next). SPECIES: Wikipedia says 217 species and more than 8,000 birds; forest officials quoted in the press say about 20 species, so no count is given. PHONE: a page listed 04567-230079 for the sanctuary office (Ramanathapuram code), but which page was not clear, so left out. It may be run by the Ramanathapuram Wildlife Warden, not confirmed. Flamingos on Wikipedia left out as unlikely. No December 2026 report found. Distances from Karaikudi and Madurai are estimates. ONE BirdLife threat note: water is drained for farming during the season. Coordinates, road distances, station and airport codes, IUCN categories, sighting chances, migrant months and parts of the species lists are general reference details, approximate, and were not each confirmed on a page. Apart from Wikipedia and the pages named as read in the check below, web facts were read as summaries of the pages, not on the pages themselves.\nCHECK 2026-12-31:\n- Read the Sivaganga district page: contact is the Wildlife Warden, Gulf of Mannar Biosphere Reserve, phone 04567-230079. Phone and authority added, and the line saying no number is published was removed.\n- Distances to Karaikudi (32 km), Madurai and its airport (51 km) taken from that page. Its map point (10.110/78.510) agrees with the centre.\n- Source link changed to the full page address."
+}

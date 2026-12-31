@@ -1,0 +1,274 @@
+{
+  "slug": "rehekuri",
+  "name": "Rehekuri Blackbuck Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife sanctuary (1980)"
+  ],
+  "state": "Maharashtra",
+  "districts": [
+    "Ahilyanagar"
+  ],
+  "center": {
+    "lat": 18.61,
+    "lng": 74.94
+  },
+  "area_sq_km": 2.17,
+  "established": 1980,
+  "summary": "A tiny patch of grassland near Karjat, about 145 km east of Pune, set aside for about 400 blackbuck. Herds graze in the open, and the dark males with their spiral horns are easy to see. There is no jeep safari to book. You go in by car or on foot along the tracks, stay quiet and watch from a distance. Two hours is enough.",
+  "forest_types": [
+    "grassland",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Open grass with scattered acacia trees, ringed by farmland.",
+  "flagship_species": [
+    "Blackbuck",
+    "Indian Fox",
+    "Indian Roller"
+  ],
+  "mammals": [
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chinkara (Indian Gazelle)",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Bengal Monitor",
+    "Fan-throated Lizard"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Yellow-wattled Lapwing",
+        "scientific": "Vanellus malabaricus"
+      },
+      {
+        "name": "Ashy-crowned Sparrow-Lark",
+        "scientific": "Eremopterix griseus"
+      },
+      {
+        "name": "Black-winged Kite",
+        "scientific": "Elanus caeruleus"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Montagu's Harrier",
+        "scientific": "Circus pygargus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Pallid Harrier",
+        "scientific": "Circus macrourus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Kestrel",
+        "scientific": "Falco tinnunculus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas and northern Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://www.outlooktraveller.com/explore-maharashtra/rehekuri-maharashtras-quiet-sanctuary-for-the-majestic-blackbuck",
+      "https://maharashtratourism.gov.in/wildlife/rehekuri-blackbuck-sanctuary/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No fixed closure is announced. April and May are very hot.",
+    "best_months": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      1
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://www.outlooktraveller.com/explore-maharashtra/rehekuri-maharashtras-quiet-sanctuary-for-the-majestic-blackbuck",
+      "https://ahilyanagar.maharashtra.gov.in/en/tourist-place/rehkuri-black-buck-sanctuary/",
+      "https://thelivenagpur.com/2026/05/24/wildlife-sanctuaries-to-stay-open-for-tourists-during-monsoon/",
+      "https://www.thehitavada.com//Encyc/2026/7/23/monsoon-tourism-in-wildlife-sanctuaries-challenged-.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Rehekuri entrance",
+      "lat": 18.61,
+      "lng": 74.94,
+      "zones": [
+        "Grassland tracks and viewing points"
+      ],
+      "nearest_railway": {
+        "name": "Daund Junction",
+        "code": "DD",
+        "distance_km": 60
+      },
+      "major_railway": {
+        "name": "Pune Junction",
+        "code": "PUNE",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Pune Airport",
+        "iata": "PNQ",
+        "distance_km": 150
+      },
+      "highway": "Pune–Solapur highway to Bhigwan (100 km), then about 45 km by Karjat",
+      "nearest_town": "Karjat"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "07:00–15:00",
+        "months": "All year",
+        "note": "Go in as soon as it opens. Another guide says 08:00 to 18:00, so ask before an afternoon visit."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, adult",
+        "indian_inr": 60,
+        "foreigner_inr": null,
+        "note": "About ₹30 for a child. Foreign visitors should ask for their rate.",
+        "as_of": "Travel magazine, early 2026"
+      }
+    ],
+    "extra_costs": "Cameras and vehicles cost extra. You need your own car or a taxi from Karjat.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Maharashtra Forest Department, Wildlife Wing, Pune",
+      "note": "Pay at the entrance. No advance booking is needed for a day visit. The state tourism board says there is nowhere to stay in the sanctuary, so sleep in Karjat or Ahilyanagar.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Drive to Karjat the night before, or leave Pune before dawn, and enter when the gate opens at 07:00.",
+    "sources": [
+      "https://www.outlooktraveller.com/explore-maharashtra/rehekuri-maharashtras-quiet-sanctuary-for-the-majestic-blackbuck",
+      "https://maharashtratourism.gov.in/wildlife/rehekuri-blackbuck-sanctuary/",
+      "https://ahilyanagar.maharashtra.gov.in/en/tourist-place/rehkuri-black-buck-sanctuary/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": [
+      "https://maharashtratourism.gov.in/wildlife/rehekuri-blackbuck-sanctuary/"
+    ]
+  },
+  "rules": [
+    "Do not drive or walk towards the herd. Let it come to you.",
+    "Stay on the tracks.",
+    "Wear dull colours and keep voices low.",
+    "Carry water and take your litter home."
+  ],
+  "confidence_notes": "Guides do not agree on closing time or price. One says it shuts at 15:00 and charges about ₹60, and another says 18:00 and ₹200. A morning visit is safe either way. There are no hotels beside the sanctuary, so look in Karjat or Ahilyanagar.",
+  "research_notes": "Coordinates approximate, from general knowledge of Rehekuri village north-west of Karjat; one listing gives 18.7, 74.95. This Karjat is in Ahilyanagar district, not the Karjat near Mumbai. Area 2.17 sq km from the district site. Stations: Daund 60 km and Ahilyanagar 66 km (state tourism), others 70 and 75. District page says summer is best, others August to January. Birds and migrants are typical of Deccan grassland; no site checklist seen, species total null. The mahaforest page with four suites near Solapur is for Nannaj, not used. Pune distance: 100 plus 45 km by the state tourism route. Changes 2026-12-31: Forest rest house and number 020-26851143 removed: the district page opened today shows neither, and state tourism says there is no accommodation. District page moved to ahilyanagar.maharashtra.gov.in, link updated; it says open all year and 400 to 500 blackbuck. State tourism says about 400, 1980 and 2.17 sq km. Coordinates still unconfirmed."
+}

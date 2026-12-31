@@ -127,7 +127,7 @@
     "King Cobra (rare)"
   ],
   "birds": {
-    "species_count": 260,
+    "species_count": 283,
     "resident": [
       {
         "name": "Malabar Grey Hornbill",
@@ -345,7 +345,8 @@
     "sources": [
       "https://www.outlooktraveller.com/experiences/nature/tiger-reserves-of-tamil-nadu",
       "https://datazone.birdlife.org/site/factsheet/mudumalai-national-park-iba-india",
-      "https://en.wikipedia.org/wiki/Mudumalai_National_Park"
+      "https://en.wikipedia.org/wiki/Mudumalai_National_Park",
+      "https://mudumalaitigerreserve.tn.gov.in/about-us"
     ]
   },
   "season": {
@@ -392,12 +393,12 @@
       "nearest_railway": {
         "name": "Udhagamandalam (Ooty)",
         "code": "UAM",
-        "distance_km": 67
+        "distance_km": 68
       },
       "major_railway": {
         "name": "Mysuru Junction",
         "code": "MYS",
-        "distance_km": 90
+        "distance_km": 100
       },
       "nearest_airport": {
         "name": "Mysuru (Mandakalli)",
@@ -415,67 +416,99 @@
     ],
     "slots": [
       {
-        "name": "Morning batch",
-        "time": null,
+        "name": "Morning safari 1",
+        "time": "06:30",
         "months": "All year",
-        "note": "First gypsy leaves 06:30 and only once enough guests have boarded (older official page). Report at Theppakadu reception 30 minutes before the slot."
+        "note": "All times are start times. Report at Theppakadu reception 30 minutes before."
       },
       {
-        "name": "Afternoon batch",
-        "time": null,
+        "name": "Morning safari 2",
+        "time": "08:00",
         "months": "All year",
-        "note": "The last vehicle leaves at 17:00 (older official page). Exact slot times are shown on the booking site. One private guide gives 06:30, 08:00, 09:30, 14:00, 15:30 and 17:00."
+        "note": null
       },
       {
-        "name": "Elephant camp feeding",
-        "time": "08:30–09:00 and 17:30–18:00",
+        "name": "Morning safari 3",
+        "time": "09:30",
         "months": "All year",
-        "note": "Theppakadu Elephant Camp (official site)"
+        "note": null
+      },
+      {
+        "name": "Afternoon safari 1",
+        "time": "14:00",
+        "months": "All year",
+        "note": null
+      },
+      {
+        "name": "Afternoon safari 2",
+        "time": "15:30",
+        "months": "All year",
+        "note": null
+      },
+      {
+        "name": "Afternoon safari 3",
+        "time": "17:00",
+        "months": "All year",
+        "note": null
       }
     ],
     "prices": [
       {
-        "item": "Camper / Bolero safari - vehicle hire, whole vehicle (max 8 seats)",
+        "item": "Camper (Bolero) safari, whole vehicle (up to 8 people)",
         "indian_inr": 4000,
         "foreigner_inr": 4000,
-        "note": "Plus entry fee per person below. Example on the booking site: 2 Indian visitors + vehicle = ₹4,460 including GST.",
+        "note": "Add 5% GST and the entry fee for each person. For 2 Indian visitors the total is ₹4,460.",
         "as_of": "Official booking site, December 2026"
       },
       {
         "item": "Entry fee, per person (added to safari booking)",
         "indian_inr": 130,
         "foreigner_inr": 400,
-        "note": "Foreign nationals book with passport.",
+        "note": "No GST on this fee. Foreign visitors book with a passport or other valid document.",
         "as_of": "Official booking site, December 2026"
       },
       {
         "item": "Bus safari (2.5 hours, 30 seats)",
-        "indian_inr": 800,
+        "indian_inr": null,
         "foreigner_inr": null,
-        "note": "Shown as 'starting from ₹800'. It is not clear what this covers or what foreign visitors pay.",
-        "as_of": "Official booking site, December 2026"
+        "note": "The official site describes this ride but gives no price and does not sell it online now. Ask at Theppakadu reception whether it runs and what it costs.",
+        "as_of": null
       },
       {
-        "item": "Jeep safari (3 hours)",
-        "indian_inr": 2500,
+        "item": "Jeep safari (3 hours, up to 6 people)",
+        "indian_inr": null,
         "foreigner_inr": null,
-        "note": "Shown as 'starting from ₹2,500'. It is not clear what this covers.",
-        "as_of": "Official booking site, December 2026"
+        "note": "The official site describes this ride but gives no price and does not sell it online now. Ask at Theppakadu reception.",
+        "as_of": null
       },
       {
         "item": "Elephant camp visit (2 hours)",
-        "indian_inr": 500,
+        "indian_inr": null,
         "foreigner_inr": null,
-        "note": "Shown as 'starting from ₹500'. An older official page lists camp entry at ₹30 Indian / ₹300 foreigner.",
+        "note": "The official site gives no price or hours for this now. Older pages give feeding times of about 08:30 and 17:30, and entry at ₹30 for Indian and ₹300 for foreign visitors. Ask at Theppakadu reception.",
+        "as_of": null
+      },
+      {
+        "item": "Still camera permit",
+        "indian_inr": 53,
+        "foreigner_inr": 525,
+        "note": null,
+        "as_of": "Official booking site, December 2026"
+      },
+      {
+        "item": "Video camera permit",
+        "indian_inr": 315,
+        "foreigner_inr": 3150,
+        "note": null,
         "as_of": "Official booking site, December 2026"
       }
     ],
-    "extra_costs": "Camera permit: still ₹53, video ₹315 (official booking site).",
+    "extra_costs": "5% GST is added to the vehicle hire. Camera permits are optional and priced above.",
     "advance_booking_window": null,
     "booking": {
       "official_url": "https://mudumalaitigerreserve.tn.gov.in/",
       "authority": "Tamil Nadu Forest Department - Mudumalai Tiger Reserve ('MTR BookingHub')",
-      "note": "Tickets are also sold at the Theppakadu reception, about 100 m off the main road. The reserve warns about fake booking websites in its name. Private jeep 'safaris' sold around Masinagudi are not Forest Department safaris. If you cancel more than 7 days ahead you lose 10%. Nothing is refunded inside 24 hours or for no-shows."
+      "note": "Tickets are also sold at Theppakadu reception, about 100 m off the main road. If you are not at the counter within 15 minutes of your slot, the booking is void. Nothing is refunded inside 24 hours or for no-shows. Beware of fake booking websites. Private jeep “safaris” around Masinagudi are not Forest Department ones. Phone: +91 83009 18235."
     },
     "sources": [
       "https://mudumalaitigerreserve.tn.gov.in/",
@@ -484,9 +517,11 @@
       "https://mudumalaitigerreserve.tn.gov.in/policy",
       "https://www.mudumalaitigerreserve.com/",
       "https://nilgiris.nic.in/tourist-place/mudumalai-tiger-reserve/",
-      "https://www.forestopedia.com/tiger-reserves/mudumalai-tiger-reserve"
+      "https://www.forestopedia.com/tiger-reserves/mudumalai-tiger-reserve",
+      "https://mudumalaitigerreserve.tn.gov.in/news",
+      "https://mudumalaitigerreserve.tn.gov.in/about-us"
     ],
-    "last_verified": null,
+    "last_verified": "2026-12-31",
     "collected_on": "2026-12-30"
   },
   "stays": {
@@ -513,21 +548,21 @@
         "address": "Theppakadu, Mudumalai Tiger Reserve, The Nilgiris, Tamil Nadu",
         "phone": null,
         "website": "https://mudumalaitigerreserve.tn.gov.in/",
-        "note": "Elite Suite (Tectona) shown at ₹5,510 per night incl. GST and fees for 31 Dec 2026 (a peak date). Booked on the official site."
+        "note": "From ₹5,000 a night plus 5% GST and an entry fee of ₹130 a person. The Elite Suite (Tectona) comes to ₹5,510 for two. Booked on the official site."
       },
       {
         "name": "Sylvan Lodge (Forest Department)",
         "address": "Theppakadu, Mudumalai Tiger Reserve, The Nilgiris, Tamil Nadu",
         "phone": null,
         "website": "https://mudumalaitigerreserve.tn.gov.in/",
-        "note": "Listed with other Forest Department rooms; tariff not found."
+        "note": "₹2,750 a night for two, plus GST and entry fee (official site, December 2026)."
       },
       {
         "name": "Theppakadu dormitories, Abhayaranyam and Masinagudi rest houses (Forest Department)",
         "address": "Theppakadu / Abhayaranyam / Masinagudi, Mudumalai Tiger Reserve, The Nilgiris, Tamil Nadu",
         "phone": null,
         "website": "https://mudumalaitigerreserve.tn.gov.in/",
-        "note": "Bed counts are listed but no tariff was found."
+        "note": "Theppakadu dormitories from ₹2,875 for 8 beds, Abhayaranyam rooms from ₹4,250, and Masinagudi rooms from ₹2,750. GST and entry fee are extra (official site, December 2026)."
       }
     ],
     "sources": [
@@ -541,11 +576,13 @@
   "rules": [
     "Book only on the official site or at Theppakadu reception",
     "Report 30 minutes before the slot",
-    "Foreign nationals need a passport",
+    "Every visitor needs an original government photo ID. Foreign visitors should bring a passport",
+    "Mobile phones are not allowed on safari",
     "No private vehicles or private jeeps for safari inside the reserve",
-    "No stopping, feeding animals or getting out on the highway through the reserve",
-    "No plastic"
+    "No stopping, feeding animals or getting out on the highway through the reserve. Reserve roads are closed from 21:00 to 06:00",
+    "Going on to Ooty by the Kalhatty road needs its own e-pass. Entry is from 10:00 to 16:00, for up to 200 outside vehicles on weekdays and 500 at weekends",
+    "No single-use plastic"
   ],
-  "confidence_notes": "Safari start times and how far ahead you can book are not confirmed, so check the booking site. Three prices are 'starting from' rates, so ask what they cover before you pay. News reports describe closure notices to 55 homestays and resorts in the buffer zone, so confirm that your stay is operating. In September 2026 they also reported limits on tourist vehicles on the Kalhatty road from Ooty, so ask about it or plan the longer route through Gudalur.",
-  "research_notes": "Species lists, IUCN categories, sighting chances, migrant months/origins, coordinates, rail/air distances and highway names are from general reference knowledge, are approximate, and were not checked against a page. Mudumalai specifics: (1) Third-party fees conflict widely (vehicle ₹4,200 vs ₹4,000; bus ₹340/₹350/₹135; elephant items); only figures from the official booking-site excerpts are recorded, and three of them are 'starting from' prices whose unit is unclear. (2) Exact safari slot times were not confirmed from the official site. Booking window not found. (3) No reception phone number was found on an official page; numbers on aggregator pages were left out. (4) Tiger reserve area (about 688 sq km) and the bird count (260+ from a magazine guide) are not confirmed; 321 sq km and 'protected since 1940' were. (5) IMPORTANT for stays: news reports describe closure notices to 55 homestays and resorts in the buffer zone, earlier sealing of resorts in the Sigur elephant corridor, and (September 2026) court-ordered limits on tourist vehicles on the Kalhatty ghat road with a 200-vehicle quota and a protest shutdown in Masinagudi. Whether Jungle Hut and Jungle Retreat are affected was not checked - confirm they are operating before listing. No budget stay could be confirmed. (6) Coordinates and distances are approximate; Ooty station is about 36 km by the steep Kalhatty road (restricted) or about 67 km via Gudalur. Coimbatore (CJB) and Kozhikode (CCJ) airports are alternatives at roughly 130-150 km."
+  "confidence_notes": "Two official pages disagree on refunds. The booking page gives back 50% if you cancel over 48 hours ahead and 25% from 24 to 48 hours. The policy page gives back 90% over 7 days ahead. Expect the lower amount. We could not find how far ahead you can book. Ask at reception about bus and jeep rides and the elephant camp. News reports describe closure notices to 55 homestays and resorts nearby, so confirm that your stay is open.",
+  "research_notes": "Species lists, IUCN categories, sighting chances, migrant months/origins, coordinates, rail/air distances and highway names are from general reference knowledge, are approximate, and were not checked against a page. Mudumalai specifics: (1) Third-party fees conflict widely (vehicle ₹4,200 vs ₹4,000; bus ₹340/₹350/₹135; elephant items); only figures from the official booking-site excerpts are recorded, and three of them are 'starting from' prices whose unit is unclear. (2) CHECKED 31 Dec 2026 against mudumalaitigerreserve.tn.gov.in (/activities, /policy, /about-us, /news): six slot times, Camper hire, entry fee, camera permits, GST, ID, phones, Kalhatty e-pass notice. Only the Camper is on sale; the home page still describes jeep, bus and elephant camp visits but without prices. The /about-us page also gives broad timings of 06:00-10:00 and 14:00-18:00. Refund conflict: /policy table 90/75/50/0% against the checkbox on /activities (and the site's own Booking & Cancellation Policy text) 50/25/0%. Booking window: the date box has no upper limit, so none is recorded. (3) Reception phone: the numbers on the site are +91 8300918235 and +91 7598455177 (WhatsApp). (4) Tiger reserve area is 688.59 sq km (321 core + 367.59 buffer) and the bird count is 283, both from the official about page, which also gives 1940 as the sanctuary date. (5) IMPORTANT for stays: news reports describe closure notices to 55 homestays and resorts in the buffer zone, earlier sealing of resorts in the Sigur elephant corridor, and (September 2026) court-ordered limits on tourist vehicles on the Kalhatty ghat road with a 200-vehicle quota and a protest shutdown in Masinagudi. Whether Jungle Hut and Jungle Retreat are affected was not checked - confirm they are operating before listing. No budget stay could be confirmed. (6) Coordinates and distances are approximate; Ooty station is about 36 km by the steep Kalhatty road (restricted) or about 67 km via Gudalur. Coimbatore (CJB) and Kozhikode (CCJ) airports are alternatives at roughly 130-150 km. SECOND CHECK 31 Dec 2026: six start times, Camper hire, entry fee, GST, camera permits, refund rules, Kalhatty notice and room prices re-read live and match. REMOVED as unsupported: bus ₹800, jeep ₹2,500 and elephant camp ₹500 (\"starting from\" figures seen only in excerpts). The site's own vehicle list has Gypsies at ₹4,000 to ₹4,200, all switched off, which contradicts ₹2,500. Also removed the elephant feeding slot (08:30-09:00 and 17:30-18:00): it was credited to the official site, but the current Elephant Camp page gives no hours. Two Campers are on sale per slot."
 }

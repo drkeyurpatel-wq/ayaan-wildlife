@@ -1,0 +1,264 @@
+{
+  "slug": "bhensrodgarh",
+  "name": "Bhensrodgarh Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Linked with Mukundra Hills Tiger Reserve"
+  ],
+  "state": "Rajasthan",
+  "districts": [
+    "Chittorgarh"
+  ],
+  "center": {
+    "lat": 24.86,
+    "lng": 75.53
+  },
+  "area_sq_km": 201.4,
+  "established": 1983,
+  "summary": "Forest and cliffs along the Chambal river near Rawatbhata, below the clifftop Bhainsrorgarh Fort. The main draw is the crocodile point, where many muggers bask and a watchtower gives a safe view. There is no official jeep or boat safari.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Dry dhok forest and thorn scrub on rocky plateau above the Chambal river.",
+  "flagship_species": [
+    "Mugger Crocodile",
+    "Smooth-coated Otter"
+  ],
+  "mammals": [
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chinkara (Indian Gazelle)",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Four-horned Antelope",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile, seen on most sunny winter days at the crocodile point"
+  ],
+  "birds": {
+    "species_count": 200,
+    "resident": [
+      {
+        "name": "Painted Spurfowl",
+        "scientific": "Galloperdix lunulata"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/rajasthan/chittorgarh/bhainsrorgarh-wildlife-sanctuary",
+      "https://en.wikipedia.org/wiki/Bhensrodgarh_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "Come between October and March. In the monsoon, nearby tiger reserve areas shut from 1 July to 30 September, so ask before a rainy-season trip.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/rajasthan/chittorgarh/bhainsrorgarh-wildlife-sanctuary",
+      "https://udaipurtimes.com/wild-life/no-jungle-safari-in-udaipur-sanctuaries/cid17001759.htm"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Rawatbhata side",
+      "lat": 24.86,
+      "lng": 75.53,
+      "zones": [
+        "Crocodile point and watchtower",
+        "Chambal riverside"
+      ],
+      "nearest_railway": {
+        "name": "Kota Junction",
+        "code": "KOTA",
+        "distance_km": 50
+      },
+      "major_railway": {
+        "name": "Kota Junction",
+        "code": "KOTA",
+        "distance_km": 50
+      },
+      "nearest_airport": {
+        "name": "Jaipur International Airport",
+        "iata": "JAI",
+        "distance_km": null
+      },
+      "highway": "Kota–Rawatbhata road",
+      "nearest_town": "Rawatbhata (about 7 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "09:00–18:00",
+        "months": "October to March",
+        "note": "From a travel guide. Confirm with the wildlife office in Kota."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": 165,
+        "foreigner_inr": null,
+        "note": "Statewide rate for most parks and sanctuaries. It is not confirmed that a ticket is sold here. Students ₹65. Foreigners: reports range from about ₹605 to ₹1,010, so ask at the gate.",
+        "as_of": "From 1 April 2026, for two years"
+      }
+    ],
+    "extra_costs": "You need your own car or a taxi from Kota.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Rajasthan Forest Department, Kota (Wildlife)",
+      "note": "No official online booking page is known. Phone the Kota wildlife office on 0744-2321263 to ask about entry to the crocodile point, permission and a guide. Do not pay private sites for a boat or jeep safari that office does not confirm.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Phone the Kota wildlife office on 0744-2321263 before you drive out.",
+    "sources": [
+      "https://forest.rajasthan.gov.in/content/raj/forest/en/contact-us0/district-and-division-wise--forest---wildlife--control-room-help.html",
+      "https://forest.rajasthan.gov.in/content/raj/forest/en/contact-us0/telephone-list-of-forest-district-wise.html",
+      "https://theprint.in/india/jungle-safari-in-rajasthan-to-become-costly-from-april-1/2893461/",
+      "https://www.patrika.com/kota-news/bhesroadgarh-sanctuary-a-new-mission-for-tourism-and-wild-life-4920399",
+      "https://www.patrika.com/kota-news/kota-students-explore-nature-learn-wildlife-prt-21313094",
+      "https://www.incredibleindia.gov.in/en/rajasthan/chittorgarh/bhainsrorgarh-wildlife-sanctuary",
+      "https://www.indianpanorama.in/experiences/nature-wildlife/wildlife/bhainsrorgarh-wildlife-sanctuary.php",
+      "https://www.devdiscourse.com/article/entertainment/3857607-rajasthan-jungle-safari-set-to-become-pricier"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Bhainsrorgarh Fort",
+        "address": "The Palace, PO Bhainsrorgarh, via Kota 323304",
+        "phone": null,
+        "website": null,
+        "note": "Small heritage hotel in the fort above the river, inside this landscape."
+      },
+      {
+        "name": "Brijraj Bhawan Palace Hotel",
+        "address": "Civil Lines, Nayapura, Kota 324001",
+        "phone": "+91 744 245 0529",
+        "website": null,
+        "note": "Heritage hotel in part of the Kota royal family's riverside home."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Surya Royal",
+        "address": "11 Jhalawar Road, Kota",
+        "phone": "+91 744 239 0092",
+        "website": "https://www.thesuryahotels.com/",
+        "note": "City hotel in Kota."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "RTDC Hotel Chambal (state tourism hotel)",
+        "address": "Nayapura, near Chhatra Vilas Park, Kota",
+        "phone": "0744-2326527",
+        "website": "https://rtdc.tourism.rajasthan.gov.in/Client/HotelDetails.aspx?HotelID=KotaChambal",
+        "note": "Run by the Rajasthan Tourism Development Corporation."
+      }
+    ],
+    "sources": [
+      "https://www.hotelsrajasthan.net/bhainsrorgarhhotels/bhainsrorgarhfort.html",
+      "https://www.facebook.com/BrijrajBhawan/",
+      "https://www.thesuryahotels.com/contact-us.php",
+      "https://rtdc.tourism.rajasthan.gov.in/Client/HotelDetails.aspx?HotelID=KotaChambal"
+    ]
+  },
+  "rules": [
+    "Stay on the watchtower or behind the barriers at the crocodile point",
+    "Never go near the water, and never swim or wade",
+    "Keep children within reach",
+    "No littering"
+  ],
+  "confidence_notes": "This is a simple place with few facilities. Opening hours come from a travel guide, and it is not clear if every area is open to the public. Phone the Kota wildlife office before you drive out. No official boat trip is known here. The cheetahs talked about for this area have not been released here.",
+  "research_notes": "Spelt Bhainsrodgarh or Bhainsrorgarh elsewhere. Area conflict: 201.40 sq km (state list), 275.45 (zonal master plan), 273.54 (management plan table). Patrika, 26 December 2026, places it within Mukundra Hills Tiger Reserve and reports a student nature walk. Crocodile relocation centre at Saddle Dam: about 200 crocodiles, 36 ft tower, 2,500 to 3,000 visitors a year (Patrika). \"Seen on most sunny winter days\" is our judgement from those numbers. Otter and leopard about 10 each (older counts). 2024 plan named the area as a second cheetah home. Fort hotel phone not found. Bird count 200+ is from Incredible India. CHECK 31 Dec 2026: Price note now says it is not confirmed that the statewide ticket is collected here. The Rs 165, Rs 1,010 and Rs 65 rates were seen in a PTI report of 31 March 2026. Crocodile point and watchtower confirmed in Patrika; place agrees with Wikipedia. No government booking page exists on the state portal list. No 2026 closure found."
+}

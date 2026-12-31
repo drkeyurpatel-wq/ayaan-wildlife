@@ -356,7 +356,7 @@
       4,
       5
     ],
-    "closed_period": "Safari is reported as usually closed in the monsoon, June-September (travel guide, not an official notice)",
+    "closed_period": "The reserve's own site says it is open all year. A travel guide says safaris usually stop from June to September, so phone before a monsoon trip.",
     "best_months": [
       10,
       11,
@@ -367,8 +367,10 @@
     ],
     "weekly_closure": null,
     "sources": [
-      "https://www.trawell.in/karnataka/dandeli/jeep-safari-kulgi"
-    ]
+      "https://www.trawell.in/karnataka/dandeli/jeep-safari-kulgi",
+      "https://kalitigerreserve.org/"
+    ],
+    "no_official_closure": true
   },
   "gates": [
     {
@@ -471,9 +473,16 @@
       {
         "item": "Jeep safari, per person",
         "indian_inr": 600,
+        "foreigner_inr": 800,
+        "note": "Child 5–12: ₹300, or ₹400 for foreign visitors. Karnataka Tourism says ₹450 per person.",
+        "as_of": "Reserve's own site, page dated December 2023"
+      },
+      {
+        "item": "Camera lens, 70 to 200 mm",
+        "indian_inr": 500,
         "foreigner_inr": null,
-        "note": "'Starts from ₹600' on the reserve's site. Karnataka Tourism says ₹450 per person; older guides say ₹100 entry + ₹400 safari. No foreigner rate found.",
-        "as_of": "Undated page on kalitigerreserve.org (possibly several years old)"
+        "note": "₹1,000 for lenses of 200 mm and above.",
+        "as_of": "Reserve's own site, page dated December 2023"
       },
       {
         "item": "Castle Rock 50 km jungle ride (4 hours), per person",
@@ -495,7 +504,7 @@
     "booking": {
       "official_url": "https://kalitigerreserve.org/",
       "authority": "Karnataka Forest Department - Kali Tiger Reserve, Dandeli",
-      "note": "This is the reserve's own site, but it looks old, so phone to confirm prices and dates: 08284-231585 (Kali Tiger Reserve, near Govt. Timber Depot, Dandeli 581325). Pay in full in advance and bring photo ID for every guest. Safaris are limited each day, and a canter needs at least 6 seats. Tickets are also sold at Kulgi and Phansoli.",
+      "note": "This is the reserve's own site. Phone to confirm prices and dates: 08284-231585 or 08284-295973. Pay in full in advance and bring photo ID for every guest. A canter needs at least 6 seats. Cancel a safari more than 7 days ahead for a 50% refund; later gives none. The site lists safaris at Kulgi and Castle Rock.",
       "confirmed_official": true
     },
     "sources": [
@@ -506,10 +515,12 @@
       "https://kalitigerreserve.org/jungle-ride/",
       "https://kalitigerreserve.org/canopy-walk/",
       "https://karnatakatourism.org/en/experiences/kali-tiger-reserve",
-      "https://www.trawell.in/karnataka/dandeli/jeep-safari-kulgi"
+      "https://www.trawell.in/karnataka/dandeli/jeep-safari-kulgi",
+      "https://kalitigerreserve.org/wildlife-safari"
     ],
     "last_verified": null,
-    "collected_on": "2026-12-30"
+    "collected_on": "2026-12-30",
+    "compared_on": "2026-12-31"
   },
   "stays": {
     "premium": [
@@ -561,6 +572,6 @@
     "No getting down from the vehicle",
     "No plastic, no loud noise, no feeding animals"
   ],
-  "confidence_notes": "Safari prices differ: the reserve's site says from ₹600 per person, Karnataka Tourism says ₹450 and older guides give other figures. Safari times differ too, and we found no rate for foreign visitors. The June to September closure comes from one travel guide only. Phone the reserve office on 08284-231585 to confirm prices, times and dates before you pay.",
-  "research_notes": "Species lists, IUCN categories, sighting chances, migrant months/origins, coordinates, rail/air distances and highway names are from general reference knowledge, are approximate, and were not checked against a page. Kali specifics: (1) Safari price conflicts: ₹600 (reserve site) vs ₹450 (Karnataka Tourism) vs ₹100 + ₹400 (trawell) vs older ₹400 + guide ₹500 (Outlook). Timings conflict too (06:00-08:00/16:00-18:00 vs 06:00-09:00/15:00-18:00). No foreigner rate anywhere. (2) kalitigerreserve.org describes itself as the reserve's site and its phone matches the Director's office number quoted elsewhere, but it is not a government domain and some pages are 3+ years old; one search excerpt read it as a booking/tourism site. Its contact page shows '(+91) 82842-95973 | 82842-31585', read here as 08284-295973 / 08284-231585; another number, 9481995607, also appears. (3) Monsoon closure (June-September) is from one travel guide only. (4) Area: 1,345.6 sq km (Wikipedia infobox), 1,300 in its text, 1,425 on the Wildlife Institute page; core 814.88. Renamed Kali Tiger Reserve in December 2015. (5) Bird count 'about 200' is from a travel guide; the checklist is likely longer. Migrants other than Blue-capped Rock Thrush, Rusty-tailed Flycatcher and Blyth's Reed Warbler were not confirmed by a page. (6) Phansoli, Kulgi and Castle Rock coordinates and all distances are approximate; Castle Rock station code and highway numbers are from memory. Belagavi (IXG) and Goa airports are alternatives. (7) No well-rated budget stay could be confirmed, so the list is empty; other old phone numbers seen for JLR properties (94492-44567, 08383-256301) were left out."
+  "confidence_notes": "The safari price on the reserve's site dates from 2023, and Karnataka raised safari fees at some reserves in September 2026, so you may pay more. Karnataka Tourism shows ₹450, which looks older. The reserve says it is open all year, but a travel guide says safaris stop from June to September. Phone 08284-231585 to confirm prices, times and dates before you pay.",
+  "research_notes": "Species lists, IUCN categories, sighting chances, migrant months/origins, coordinates, rail/air distances and highway names are from general reference knowledge, are approximate, and were not checked against a page. Kali specifics: (1) Safari price conflicts: ₹600 (reserve site) vs ₹450 (Karnataka Tourism) vs ₹100 + ₹400 (trawell) vs older ₹400 + guide ₹500 (Outlook). Timings conflict too (06:00-08:00/16:00-18:00 vs 06:00-09:00/15:00-18:00). No foreigner rate anywhere. (2) kalitigerreserve.org describes itself as the reserve's site and its phone matches the Director's office number quoted elsewhere, but it is not a government domain and some pages are 3+ years old; one search excerpt read it as a booking/tourism site. Its contact page shows '(+91) 82842-95973 | 82842-31585', read here as 08284-295973 / 08284-231585; another number, 9481995607, also appears. (3) Monsoon closure (June-September) is from one travel guide only. (4) Area: 1,345.6 sq km (Wikipedia infobox), 1,300 in its text, 1,425 on the Wildlife Institute page; core 814.88. Renamed Kali Tiger Reserve in December 2015. (5) Bird count 'about 200' is from a travel guide; the checklist is likely longer. Migrants other than Blue-capped Rock Thrush, Rusty-tailed Flycatcher and Blyth's Reed Warbler were not confirmed by a page. (6) Phansoli, Kulgi and Castle Rock coordinates and all distances are approximate; Castle Rock station code and highway numbers are from memory. Belagavi (IXG) and Goa airports are alternatives. (7) No well-rated budget stay could be confirmed, so the list is empty; other old phone numbers seen for JLR properties (94492-44567, 08383-256301) were left out. 31 Dec 2026, official pages read: kalitigerreserve.org home (modified 31 March 2026), wildlife safari page (modified 19 December 2023), terms page (modified 18 September 2023). SECOND CHECK 31 Dec 2026: safari and terms pages re-read. Prices for Indian and foreign visitors, children and lenses, times, refund rule and 6-seat minimum match. The safari page was last changed in December 2023 and says both 2 hours and 3 to 4 hours for a drive, so last_verified stays null."
 }

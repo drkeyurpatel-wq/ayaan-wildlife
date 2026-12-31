@@ -1,0 +1,434 @@
+{
+  "slug": "shettihalli",
+  "name": "Shettihalli Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "alert": "Kyasanur Forest Disease, also called monkey fever, was spreading in Shivamogga district in December 2026. Ticks in the forest carry it. Use tick repellent, cover arms and legs, keep away from dead monkeys, and ask the forest or health office before any forest walk.",
+  "designations": [],
+  "state": "Karnataka",
+  "districts": [
+    "Shivamogga"
+  ],
+  "center": {
+    "lat": 13.85,
+    "lng": 75.44
+  },
+  "area_sq_km": 395.6,
+  "established": 1974,
+  "summary": "A large hill forest beside the Tunga river near Shivamogga. There is no regular jeep safari. Most families drive the forest road to Thirthahalli and stop at Mandagadde, where thousands of waterbirds crowd a tiny river island in the monsoon. The elephants at Sakrebailu camp on the same road are captive, not wild.",
+  "forest_types": [
+    "semi_evergreen",
+    "moist_deciduous",
+    "dry_deciduous"
+  ],
+  "forest_notes": "Semi-evergreen and moist deciduous forest in the wetter west, drier woodland and bamboo towards Shivamogga.",
+  "flagship_species": [
+    "Asian Elephant",
+    "Gaur",
+    "Indian Leopard"
+  ],
+  "mammals": [
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Black-footed Gray Langur",
+      "scientific": "Semnopithecus hypoleucos",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Muntjac (Barking Deer)",
+      "scientific": "Muntiacus muntjak",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Dhole",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "King Cobra",
+    "Indian Rock Python",
+    "Monitor Lizard",
+    "Freshwater turtles"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Little Egret",
+        "scientific": "Egretta garzetta"
+      },
+      {
+        "name": "Indian Cormorant",
+        "scientific": "Phalacrocorax fuscicollis"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Black-crowned Night Heron",
+        "scientific": "Nycticorax nycticorax"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Malabar Parakeet",
+        "scientific": "Psittacula columboides"
+      },
+      {
+        "name": "White-cheeked Barbet",
+        "scientific": "Psilopogon viridis"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Sandpiper",
+        "scientific": "Actitis hypoleucos",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blyth's Reed Warbler",
+        "scientific": "Acrocephalus dumetorum",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mandagadde_Bird_Sanctuary",
+      "https://www.trawell.in/karnataka/shimoga/mandagadde-bird-sanctuary",
+      "https://en.wikipedia.org/wiki/Shettihalli_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is announced. Karnataka Tourism gives November to May as the best time for the forest. The river birds are best from July to October. The road through the forest is open all year. Inside the forest you need an entry pass, and staff can refuse it in fire season or heavy rain.",
+    "best_months": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://karnatakatourism.org/en/experiences/shettihalli-wildlife-sanctuary-experience",
+      "https://en.wikipedia.org/wiki/Mandagadde_Bird_Sanctuary",
+      "https://www.trawell.in/karnataka/shimoga/mandagadde-bird-sanctuary",
+      "https://www.holidify.com/places/shimoga/mandagadde-bird-sanctuary-sightseeing-5858.html",
+      "https://www.thehansindia.com/news/cities/bengaluru/first-suspected-monkey-fever-death-reported-in-karnataka-26-cases-detected-in-shivamogga-1156007",
+      "https://newskarnataka.com/health/karnataka-reports-first-suspected-monkey-fever-death-this-season/26122026/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Sakrebailu, on the Shivamogga–Thirthahalli road",
+      "lat": 13.83,
+      "lng": 75.51,
+      "zones": [
+        "Forest road",
+        "Elephant camp, if open"
+      ],
+      "nearest_railway": {
+        "name": "Shivamogga Town",
+        "code": "SMET",
+        "distance_km": 14
+      },
+      "major_railway": {
+        "name": "Shivamogga Town",
+        "code": "SMET",
+        "distance_km": 14
+      },
+      "nearest_airport": {
+        "name": "Shivamogga (Rashtrakavi Kuvempu)",
+        "iata": "RQY",
+        "distance_km": 20
+      },
+      "highway": "NH 169",
+      "nearest_town": "Shivamogga (about 14 km)"
+    },
+    {
+      "name": "Mandagadde river island viewpoint",
+      "lat": 13.74,
+      "lng": 75.46,
+      "zones": [
+        "Riverside watchtower",
+        "Island birds"
+      ],
+      "nearest_railway": {
+        "name": "Shivamogga Town",
+        "code": "SMET",
+        "distance_km": 30
+      },
+      "major_railway": {
+        "name": "Shivamogga Town",
+        "code": "SMET",
+        "distance_km": 30
+      },
+      "nearest_airport": {
+        "name": "Shivamogga (Rashtrakavi Kuvempu)",
+        "iata": "RQY",
+        "distance_km": 35
+      },
+      "highway": "NH 169",
+      "nearest_town": "Thirthahalli (about 30 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Read the tick warning, then ring Jungle Lodges on 080-40554055 to ask if the Sakrebailu camp is taking day visitors.",
+    "slots": [
+      {
+        "name": "Mandagadde island birds",
+        "time": "07:00–18:00",
+        "months": "Best Jul–Oct, peak in August",
+        "note": "Watch from the bank or the watchtower. A boat trip is offered at times.",
+        "in_months": [
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "name": "Sakrebailu elephant camp (captive elephants)",
+        "time": "About 08:30–11:00, if open",
+        "months": "All year, if the camp is open",
+        "note": "Morning only. Stay at least 10 metres away. Touching, feeding and bathing the elephants have been banned since June 2026."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Mandagadde Bird Sanctuary entry",
+        "indian_inr": 0,
+        "foreigner_inr": 0,
+        "note": "Free. A boat, when running, costs extra.",
+        "as_of": "Travel guide (undated)"
+      },
+      {
+        "item": "Sakrebailu elephant camp entry, from",
+        "indian_inr": 30,
+        "foreigner_inr": 100,
+        "note": "Other guides say ₹50 for Indian visitors. The fee may have changed since the new rules.",
+        "as_of": "Travel guides (undated)"
+      }
+    ],
+    "extra_costs": "A car and driver for the day from Shivamogga is the easiest way to see both stops.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Karnataka Forest Department (Shivamogga Wildlife Division)",
+      "note": "Nothing here is booked online. Karnataka Tourism says you need a forest entry pass to go into the sanctuary. Ask for it at the forest office in Shivamogga. The main road and the Mandagadde viewpoint need no pass.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://karnatakatourism.org/en/experiences/shettihalli-wildlife-sanctuary-experience",
+      "https://www.trawell.in/karnataka/shimoga/mandagadde-bird-sanctuary",
+      "https://www.holidify.com/places/shimoga/mandagadde-bird-sanctuary-sightseeing-5858.html",
+      "https://www.deccanherald.com/india/karnataka/sakrebailu-jumbo-camp-shut-for-tourists-4011820",
+      "https://www.deccanherald.com/amp/story/india/karnataka/after-dubare-tragedy-forest-dept-issues-new-sops-for-3-elephant-tourist-camps-in-karnataka-4040333",
+      "https://www.deccanherald.com/amp/story/india/karnataka/forest-department-bars-visitors-from-feeding-bathing-captive-elephants-in-karnataka-4041820",
+      "https://www.trawell.in/karnataka/shimoga/sakrebyle-elephant-camp",
+      "https://www.enidhi.net/2021/04/sakrebailu-elephant-camp-2021-fees-and.html",
+      "https://www.junglelodges.com/?p=337"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Royal Orchid Central, Shivamogga",
+        "address": "B H Road, opposite Vinayaka Theatre, Shivamogga 577201",
+        "phone": null,
+        "website": null,
+        "note": "City hotel. Phone numbers differ between hotel sites, so none is given."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Sakrebyle Elephant Camp (Jungle Lodges and Resorts)",
+        "address": "Sakrebyle, Gajanur, Shivamogga 577202",
+        "phone": "080-40554055",
+        "website": "https://www.junglelodges.com/?p=337",
+        "note": "State-run stay by the river, next to the elephant camp. The number is the booking office in Bengaluru."
+      }
+    ],
+    "sources": [
+      "https://www.junglelodges.com/?p=337",
+      "https://www.trip.com/hotels/shimoga-hotel-detail-3442653/royal-orchid-central-shimoga/",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Shimoga-India/Convention-Hotel/Royal-Orchid-Central-Shimoga-p3565592"
+    ]
+  },
+  "rules": [
+    "Stay on the road or the marked viewpoints unless you have a forest pass",
+    "Do not stop the car near wild elephants",
+    "Keep at least 10 metres from the camp elephants and do not feed or touch them",
+    "Use tick repellent and check everyone for ticks after a walk",
+    "Never touch a dead or sick monkey, and tell forest staff about it"
+  ],
+  "confidence_notes": "The Sakrebailu elephant camp shut to visitors on 21 May 2026 after a death at another camp. It was due to reopen in late June with stricter rules, but this is not confirmed. Ring first. Some travel sites describe jeep safaris inside the sanctuary, but no official page offers one. Mandagadde is worth the stop only from about July to October.",
+  "research_notes": "SAFARI: one site lists 10:00-13:30 and 14:00-17:00 closed Tuesday, which looks like the Tyavarekoppa captive tiger and lion safari, so left out. SAKREBAILU: closed 21 May 2026 (Deccan Herald); 16 June report said reopening last week of June; no later report found. SOP of 11 June 2026: 10 m distance, maximum 10 elephants on show, no touching, feeding or bathing. Fee ₹30/₹100 (several sites), ₹50 (2021 blog and a lodge page). FAUNA: Wikipedia lists white-backed vulture and a 'white-bellied dingo'; vulture presence today is doubtful, so left out. Mandagadde hours 07-19 on one site; trimmed to 18:00 for daylight. Jungle Lodges page also shows a camp mobile, left out. Royal Orchid numbers conflict: 08182-401999 and 08182-409999. Gate coordinate for Sakrebailu is approximate. Coordinates, road distances, station and airport codes, IUCN categories, sighting chances, migrant months and parts of the species lists are general reference details, approximate, and were not each confirmed on a page. Apart from Wikipedia and the pages named as read in the check below, web facts were read as summaries of the pages, not on the pages themselves.\nCHECK 2026-12-31:\n- Read the Karnataka Tourism page: about 395 sq km, declared 1974, entry pass needed, best November to May, no jeep safari named.\n- Season text: added the official best months, because the months shown follow the Mandagadde birds.\n- Sakrebailu: searched for news from October to December 2026 and found none, so reopening is still not confirmed. Slot time now says 'if open'.\n- Fever cases were reported at Megaravalli in Thirthahalli taluk, so the alert stays.\n- Centre agrees with BirdLife (13.87/75.38)."
+}

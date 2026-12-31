@@ -285,9 +285,10 @@
       2,
       3
     ],
-    "weekly_closure": null,
+    "weekly_closure": "None. Open Monday to Sunday",
     "sources": [
-      "https://girlion.gujarat.gov.in/AboutVelavadarNationalPark.aspx"
+      "https://girlion.gujarat.gov.in/AboutVelavadarNationalPark.aspx",
+      "https://girlion.gujarat.gov.in/VelavadarBooking.aspx"
     ]
   },
   "gates": [
@@ -301,7 +302,7 @@
       "nearest_railway": {
         "name": "Bhavnagar Terminus",
         "code": "BVC",
-        "distance_km": 65
+        "distance_km": 54
       },
       "major_railway": null,
       "nearest_airport": {
@@ -310,7 +311,7 @@
         "distance_km": 58
       },
       "highway": "Off the Bhavnagar–Ahmedabad road (highway number not confirmed)",
-      "nearest_town": "Bhavnagar (64–72 km by different sources)"
+      "nearest_town": "Bhavnagar (about 54 km)"
     }
   ],
   "safari": {
@@ -322,7 +323,7 @@
         "name": "Morning (winter)",
         "time": "06:30–11:30",
         "months": "16 Oct – end Feb",
-        "note": "Treat these times as approximate.",
+        "note": null,
         "in_months": [
           1,
           2,
@@ -333,9 +334,9 @@
       },
       {
         "name": "Afternoon (winter)",
-        "time": "14:00–19:00",
+        "time": "14:00–18:00",
         "months": "16 Oct – end Feb",
-        "note": "Treat these times as approximate. In practice entry ends at dusk.",
+        "note": "Winter booking offers this trip. The park's timetable says 19:00, so check the time on your permit.",
         "in_months": [
           1,
           2,
@@ -374,39 +375,42 @@
         "item": "Entry, personal car or jeep (up to 6 people), weekday",
         "indian_inr": 400,
         "foreigner_inr": null,
-        "note": "Foreigners pay US$40 per car or jeep, charged in US dollars. 25% extra on weekends. Covers entry only. The Forest Department does not supply safari vehicles, so visitors drive in with their own or a lodge vehicle.",
-        "as_of": "Official Velavadar page on girlion.gujarat.gov.in, December 2026; page is undated"
+        "note": "Foreigners pay US$40 per car or jeep. 25% extra on weekends. Entry only. Drive in with your own or a lodge vehicle, and ask the park if you need to hire a gypsy.",
+        "as_of": "Official booking page, December 2026"
       },
       {
         "item": "Entry, matador / station wagon (up to 15 people), weekday",
         "indian_inr": 1000,
         "foreigner_inr": null,
         "note": "Foreigners US$100. 25% extra on weekends.",
-        "as_of": "Official Velavadar page on girlion.gujarat.gov.in, December 2026; page is undated"
+        "as_of": "Official booking page, December 2026"
       },
       {
         "item": "Entry, minibus / bus / heavy vehicle (up to 60 people), weekday",
         "indian_inr": 3500,
         "foreigner_inr": null,
         "note": "Foreigners US$350. 25% extra on weekends.",
-        "as_of": "Official Velavadar page on girlion.gujarat.gov.in, December 2026; page is undated"
+        "as_of": "Official booking page, December 2026"
       }
     ],
     "extra_costs": "A guide is compulsory, but we found no official guide fee. Travel sites quote ₹400 for the first three hours, ₹500 per car, or ₹100 per hour. They put the camera fee at ₹200 (Indians) and US$20 (foreigners).",
-    "advance_booking_window": "Same portal as Gir, which opens three months ahead and closes two hours before the slot; not confirmed specifically for Velavadar",
+    "advance_booking_window": "Dates open about 45 days ahead on the booking calendar",
     "booking": {
       "official_url": "https://girlion.gujarat.gov.in/VelavadarBooking.aspx",
       "authority": "Gujarat Forest Department",
-      "note": "Booked on the Gir Online Permit Booking System, the only official site. Permits can also be bought at the gate. Carry the photo ID used for booking."
+      "note": "This is the only official site. Book online, as we could not confirm that permits are sold at the gate. Carry the photo ID used for booking. Cancel 10 days ahead for 75% back, 5 days for half, or 2 days for a quarter. After that there is no refund. Park office: 063532 15151 or 093270 41859.",
+      "confirmed_official": true
     },
     "sources": [
       "https://girlion.gujarat.gov.in/AboutVelavadarNationalPark.aspx",
       "https://girlion.gujarat.gov.in/VelavadarBooking.aspx",
       "https://girlion.gujarat.gov.in/asset/gir-terms.pdf",
       "https://www.tripoto.com/gujarat/places-to-visit/velavadar-blackbuck-national-park",
-      "https://www.waytoindia.com/destinations/monuments/velavadar-black-buck-national-park"
+      "https://www.waytoindia.com/destinations/monuments/velavadar-black-buck-national-park",
+      "https://girlion.gujarat.gov.in/TermsConditions.aspx",
+      "https://girlion.gujarat.gov.in/ContactUs.aspx"
     ],
-    "last_verified": null,
+    "last_verified": "2026-12-31",
     "collected_on": "2026-12-30"
   },
   "stays": {
@@ -434,7 +438,7 @@
         "address": "Blackbuck National Park, Velavadar. Booking office: Assistant Conservator of Forests, Blackbuck National Park, Bahumali Bhavan, Block S-10 Annexe, Bhavnagar 364001",
         "phone": "0278-2426425",
         "website": null,
-        "note": "Official rates: room ₹3,000 a night for two (foreigners US$150), dormitory bed ₹500 A/C or ₹300 non-A/C. Only four rooms plus dormitories. A traveller gave the booking address and phone and says booking was by demand draft, so confirm first."
+        "note": "Official rates: room ₹3,000 a night for two (foreigners US$150), dormitory bed ₹500 A/C or ₹300 non-A/C, plus 25% at weekends. Only four rooms plus dormitories. A traveller gave the booking address and phone and says booking was by demand draft, so confirm first."
       }
     ],
     "sources": [
@@ -449,6 +453,6 @@
     "Do not drive close to or chase blackbuck herds",
     "No littering"
   ],
-  "confidence_notes": "Safari hours are approximate and the 19:00 and 19:30 finish times look late, so expect to leave by dusk and check your permit. We found no official guide or camera fee, so ask at the gate. How far ahead booking opens is not confirmed for Velavadar, so look at the portal early. Bhavnagar is given as 64 to 72 km away, and a smaller station may be closer.",
-  "research_notes": "PRICES: Indian and foreigner vehicle entry rates and guest house rates are from the official Velavadar page, which is undated; travel sites agree on ₹400 / US$40 per car, though one older listing says ₹200. Foreigner fees are in US dollars, so foreigner_inr is null. Guide and camera fees are not official. SLOT TIMES are from a summary of the official page that described them as 'roughly' these hours; the 19:00/19:30 end times look late and should be rechecked. HISTORY: Wikipedia says established 1976 with 18 sq km, expanded to 34 sq km in 1980; another site says 1972. Bird count: 186 (Forest Department) or 'over 185' (BirdLife). RAIL: no page gave the nearest station; Bhavnagar Terminus is entered at about 65 km because sources put Bhavnagar city 64–72 km away, but a smaller station (for example Dhola Junction) may be closer – not confirmed. Airport distance (57.8 km) is from a lodge listing measured from the lodge. Coordinates are approximate and not from a page. Station code BVC and IATA BHU are from general reference knowledge. STAYS: phone numbers for the private lodges were not found; no homestay and no verified well-rated budget stay were found. Lesser florican is present only in the monsoon, when the park is closed to visitors. Migrant months and origins are standard ornithological knowledge; the four harrier species, florican, sarus crane and bushchat are confirmed for the site by BirdLife/KBA pages, while common and demoiselle cranes and the two eagles were not confirmed by a page."
+  "confidence_notes": "The park's winter timetable ends at 19:00, but the booking form ends at 18:00. Plan to be out by 18:00. Summer hours come from the timetable, so check them when you book. We found no official guide or camera fee for this park, so ask the park office before you go. Bhavnagar is about 54 km away by the park's figure, though other guides say 64 to 72 km. A smaller station may be closer.",
+  "research_notes": "OFFICIAL SITE, 31 December 2026: fees (₹400 / 1,000 / 3,500 and US$40 / 100 / 350, plus 25% every weekend), season and timetable are on the Velavadar booking page. Winter evening conflict: table says 2:00 pm to 7:00 pm, booking dropdown says 2:00 pm to 6:00 pm. The calendar on 31 December 2026 opened dates up to 14 February 2027. PRICES: Indian and foreigner vehicle entry rates and guest house rates are from the official Velavadar page, which is undated; travel sites agree on ₹400 / US$40 per car, though one older listing says ₹200. Foreigner fees are in US dollars, so foreigner_inr is null. Guide and camera fees are not official. Sale of permits at the gate appears only on travel sites. HISTORY: Wikipedia says established 1976 with 18 sq km, expanded to 34 sq km in 1980; another site says 1972. Bird count: 186 (Forest Department) or 'over 185' (BirdLife). RAIL: no page gave the nearest station; Bhavnagar Terminus is entered at 54 km, the official page's distance from Bhavnagar city (other sources say 64–72 km), but a smaller station (for example Dhola Junction) may be closer – not confirmed. Airport distance (57.8 km) is from a lodge listing measured from the lodge. Coordinates are approximate and not from a page. Station code BVC and IATA BHU are from general reference knowledge. STAYS: phone numbers for the private lodges were not found; no homestay and no verified well-rated budget stay were found. Lesser florican is present only in the monsoon, when the park is closed to visitors. Migrant months and origins are standard ornithological knowledge; the four harrier species, florican, sarus crane and bushchat are confirmed for the site by BirdLife/KBA pages, while common and demoiselle cranes and the two eagles were not confirmed by a page."
 }

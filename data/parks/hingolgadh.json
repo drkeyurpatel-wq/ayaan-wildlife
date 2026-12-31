@@ -1,0 +1,320 @@
+{
+  "slug": "hingolgadh",
+  "name": "Hingolgadh Nature Education Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Nature Education Sanctuary (GEER Foundation)"
+  ],
+  "state": "Gujarat",
+  "districts": [
+    "Rajkot"
+  ],
+  "center": {
+    "lat": 22.15,
+    "lng": 71.32
+  },
+  "area_sq_km": 6.54,
+  "established": 1980,
+  "summary": "A small patch of hilly scrub forest near Jasdan, below the old Hingolgadh fort. It is run as an outdoor classroom, with nature camps for school and college groups. Visitors walk the trails and watch birds. There is no jeep safari.",
+  "forest_types": [
+    "thorn_scrub",
+    "dry_deciduous"
+  ],
+  "forest_notes": "Thorn scrub and dry forest on low hills, with a cactus house and a snake house at the camp site.",
+  "flagship_species": [
+    "Chinkara (Indian Gazelle)",
+    "Indian Pitta"
+  ],
+  "mammals": [
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chinkara (Indian Gazelle)",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Around 19 kinds of snake, three of them venomous"
+  ],
+  "birds": {
+    "species_count": 230,
+    "resident": [
+      {
+        "name": "Tickell's Blue Flycatcher",
+        "scientific": "Cyornis tickelliae"
+      },
+      {
+        "name": "Indian Silverbill",
+        "scientific": "Euodice malabarica"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Southern India and Sri Lanka",
+        "flyway": null
+      },
+      {
+        "name": "Indian Paradise Flycatcher",
+        "scientific": "Terpsiphone paradisi",
+        "kind": "summer_visitor",
+        "months_present": [
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Peninsular India",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://forests.gujarat.gov.in/hingolgadh-sanctuary.htm",
+      "https://geerfoundation.gujarat.gov.in/Home/Page/Hingolgadh-Sanctuary",
+      "https://sonalidalal.blogspot.com/2017/08/hingolgadh-in-search-of-indian-pita.html"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Usually 16 June – 15 October (monsoon). In 2026 Gujarat's sanctuaries reopened early, on 9 October. Nature education camps here are held mostly in the monsoon.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "partly_open": {
+      "months": [
+        7,
+        8,
+        9
+      ],
+      "what": "the nature education camps, by booked groups,"
+    },
+    "sources": [
+      "https://deshgujarat.com/2026/10/07/all-wildlife-sanctuaries-and-national-parks-in-gujarat-to-reopen-for-tourists-on-october-9/",
+      "https://deshgujarat.com/2025/06/12/all-sanctuaries-national-parks-in-gujarat-to-remain-shut-for-tourists-during-monsoon/",
+      "https://forests.gujarat.gov.in/hingolgadh-sanctuary.htm",
+      "https://geerfoundation.gujarat.gov.in/Home/Page/Hingolgadh-Sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Camp site, Hingolgadh",
+      "lat": 22.15,
+      "lng": 71.32,
+      "zones": [
+        "Walking trails",
+        "Camp site"
+      ],
+      "nearest_railway": {
+        "name": "Botad Junction",
+        "code": "BTD",
+        "distance_km": 45
+      },
+      "major_railway": {
+        "name": "Rajkot Junction",
+        "code": "RJT",
+        "distance_km": 77
+      },
+      "nearest_airport": {
+        "name": "Rajkot International Airport",
+        "iata": "HSR",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Vinchhiya (about 3 km), Jasdan (about 15 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "About 09:00–18:00",
+        "months": "All open months",
+        "note": "From travel guides, which differ on the opening time. Confirm by phone.",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per adult",
+        "indian_inr": 40,
+        "foreigner_inr": null,
+        "note": "Foreigners pay US$10.",
+        "as_of": "GEER Foundation page, undated"
+      },
+      {
+        "item": "Car or jeep",
+        "indian_inr": 20,
+        "foreigner_inr": null,
+        "note": "Per vehicle. US$5 for foreigners.",
+        "as_of": "GEER Foundation page, undated"
+      },
+      {
+        "item": "Minibus or tractor",
+        "indian_inr": 50,
+        "foreigner_inr": null,
+        "note": "Per vehicle. US$10 for foreigners.",
+        "as_of": "GEER Foundation page, undated"
+      },
+      {
+        "item": "Two-wheeler or three-wheeler",
+        "indian_inr": 10,
+        "foreigner_inr": null,
+        "note": "Per vehicle. US$2 for foreigners.",
+        "as_of": "GEER Foundation page, undated"
+      }
+    ],
+    "extra_costs": "Rooms and camps cost extra. Ask when you phone, and carry cash.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "GEER Foundation, Gandhinagar (Gujarat government)",
+      "note": "There is no online booking. Phone the GEER Foundation on 079-23977311 to ask about a day visit or a camp. Rooms are few and need permission from the Range Forest Officer at Hingolgadh.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Phone the GEER Foundation on 079-23977311 to ask for permission to visit.",
+    "sources": [
+      "https://forests.gujarat.gov.in/hingolgadh-sanctuary.htm",
+      "https://geerfoundation.gujarat.gov.in/Home/Page/Hingolgadh-Sanctuary",
+      "https://geerfoundation.gujarat.gov.in/home/Page/Contact",
+      "http://www.geerfoundation.gujarat.gov.in/parks_hingo.htm",
+      "https://gujarattourism.com/saurashtra/rajkot/hingolgadh-nature-education-sanctuary.html",
+      "https://www.gujaratexpert.com/hingolgadh-nature-education-sanctuary"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Orchard Palace",
+        "address": "Huzoor Palace complex, Gondal, Rajkot district",
+        "phone": null,
+        "website": "https://www.heritagepalacesgondal.com/stay",
+        "note": "Seven-room heritage hotel in Gondal, a drive away from the sanctuary."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Sunrise",
+        "address": "Opposite Vivekananda School, Jasdan 360040",
+        "phone": null,
+        "website": null,
+        "note": "Simple ten-room hotel in the nearest large town."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Hingolgadh camp site",
+        "address": "Hingolgadh, Jasdan taluka, Rajkot district",
+        "phone": "079-23977311",
+        "website": null,
+        "note": "Limited beds, mainly for nature camps. Prior permission is needed. The number is the GEER Foundation office in Gandhinagar."
+      }
+    ],
+    "sources": [
+      "https://gujarattourism.com/accommodation/heritage-hotel/orchard-palace.html",
+      "https://www.heritagepalacesgondal.com/stay",
+      "https://www.hotels.com/ho3888409664",
+      "https://forests.gujarat.gov.in/hingolgadh-sanctuary.htm",
+      "https://geerfoundation.gujarat.gov.in/home/Page/Contact"
+    ]
+  },
+  "rules": [
+    "Walk with camp staff and keep to the trails",
+    "Wear closed shoes and watch where you step, as snakes live here",
+    "Keep quiet near nesting birds",
+    "No littering"
+  ],
+  "confidence_notes": "The Forest Department recommends July to October here, but Gujarat also closes its sanctuaries in the monsoon. Phone the GEER Foundation before planning a visit in those months. Families without a group should ask whether day visitors are being let in. Entry fees are from an undated official page, so they may have changed. Opening hours come from travel guides.",
+  "research_notes": "Monsoon conflict: forests.gujarat.gov.in recommends July to October and says camps run mainly in the monsoon, while the statewide order closes all sanctuaries 16 June to 15 October. partly_open is our reading of that. An undated third-party fee (₹10 adult, ₹2 child, ₹20 car) was left out. GEER phone comes from its old contact page (079-23977300 / 311). Botad 45 km is from Gujarat Tourism; the district site names Rajkot as nearest station. Vinchhiya itself is on a line but no station code was seen. RJT and HSR codes are from general knowledge. Rajkot 70 to 77 km. Leopard is claimed by some sites but not confirmed, so left out. GEER camps: 50 to 75 a year, three days, 50 students and two teachers. CHECK 31 Dec 2026: Entry and vehicle fees added; the record wrongly said none was published (official GEER page). GEER phone changed from 079-23977300 to 079-23977311, the number on its current contact page. Mongoose added from the GEER page; species is assumed to be Indian Grey. Point agrees with Wikipedia (22.1475, 71.3225)."
+}

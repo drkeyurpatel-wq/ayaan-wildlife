@@ -1,0 +1,336 @@
+{
+  "slug": "lonar",
+  "name": "Lonar Wildlife Sanctuary and crater lake",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife sanctuary (2000)",
+    "Ramsar wetland (2020)",
+    "National Geological Monument"
+  ],
+  "state": "Maharashtra",
+  "districts": [
+    "Buldhana"
+  ],
+  "center": {
+    "lat": 19.98,
+    "lng": 76.51
+  },
+  "area_sq_km": 3.65,
+  "established": 2000,
+  "summary": "A salty, green lake at the bottom of a crater made by a meteorite long ago. The crater is 1.8 km wide and about 150 metres deep, with forest on its slopes and very old temples around it. There is no safari. Families look down from the rim and visit the Gomukh temple. Fit walkers can go down on foot when the path is open.",
+  "alert": "The lake has risen sharply since September 2025 and covered parts of the lakeside path and several temples, including Kamalja Devi. Ask the forest staff which paths are open before you walk down.",
+  "forest_types": [
+    "dry_deciduous",
+    "wetland"
+  ],
+  "forest_notes": "Dry teak and mixed forest on the crater walls, with a ring of trees around a very alkaline lake.",
+  "flagship_species": [
+    "Indian Peafowl",
+    "Northern Plains Gray Langur",
+    "Ruddy Shelduck"
+  ],
+  "mammals": [
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Bengal Monitor",
+    "46 kinds of reptile in all",
+    "Tiny algae and microbes that colour the lake. It turned pink in June 2020."
+  ],
+  "birds": {
+    "species_count": 160,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Black-winged Stilt",
+        "scientific": "Himantopus himantopus"
+      },
+      {
+        "name": "Asian Woolly-necked Stork",
+        "scientific": "Ciconia episcopus"
+      },
+      {
+        "name": "Baya Weaver",
+        "scientific": "Ploceus philippinus"
+      },
+      {
+        "name": "Rose-ringed Parakeet",
+        "scientific": "Psittacula krameri"
+      },
+      {
+        "name": "Little Grebe",
+        "scientific": "Tachybaptus ruficollis"
+      },
+      {
+        "name": "Indian Robin",
+        "scientific": "Copsychus fulicatus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and the Tibetan Plateau",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Pochard",
+        "scientific": "Aythya ferina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lonar_Wildlife_Sanctuary",
+      "https://rsis.ramsar.org/ris/2441",
+      "https://www.outlooktraveller.com/explore-maharashtra/lonar-crater-lake-maharashtras-meteor-born-saline-sanctuary-of-birdlife"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No fixed closure is announced. The path down is slippery in the rains, and May is very hot.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/maharashtra/nagpur/lonar-crater-lake",
+      "https://theprint.in/india/wildlife-dept-nod-to-be-sought-to-pump-out-water-from-lonar-lake-in-maharashtra-minister/2877039",
+      "https://www.freepressjournal.in/mumbai/maharashtra-government-seeks-approval-to-pump-excess-water-from-lonar-lake-after-temples-submerge",
+      "https://navbharatlive.com/maharashtra/buldhana/lonar-sarovar-water-level-high-bombay-court-pil-ancient-heritage-danger-1535476.html",
+      "https://thelivenagpur.com/2026/05/24/wildlife-sanctuaries-to-stay-open-for-tourists-during-monsoon/",
+      "https://www.thehitavada.com//Encyc/2026/7/23/monsoon-tourism-in-wildlife-sanctuaries-challenged-.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Gomukh (Dhara) temple, crater rim",
+      "lat": 19.98,
+      "lng": 76.52,
+      "zones": [
+        "Rim viewpoints, temple and the path down"
+      ],
+      "nearest_railway": {
+        "name": "Partur",
+        "code": null,
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Jalna",
+        "code": "J",
+        "distance_km": 90
+      },
+      "nearest_airport": {
+        "name": "Chhatrapati Sambhajinagar (Aurangabad) Airport",
+        "iata": "IXU",
+        "distance_km": 140
+      },
+      "highway": "State Highway 171 (Mantha road)",
+      "nearest_town": "Lonar"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Crater rim and temple",
+        "time": "07:00–17:00",
+        "months": "All year",
+        "note": "Some pages say 06:00 to 18:00. Early light over the crater is lovely."
+      },
+      {
+        "name": "Walk down to the lake",
+        "time": "Start by 08:00",
+        "months": "Dry months, when the path is open",
+        "note": "A steep walk of about four hours down and back. Take water, and go with a local guide."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Forest entry, adult",
+        "indian_inr": 40,
+        "foreigner_inr": null,
+        "note": "Foreign visitors should ask for their rate. The rim road is free.",
+        "as_of": "Visitor report, date not shown, seen December 2026"
+      }
+    ],
+    "extra_costs": "If you take a local guide, agree the fee before you start.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Maharashtra Forest Department",
+      "note": "There is no online ticket. Pay at the forest counter near the Gomukh temple. Ask there about water levels and which paths are open that day.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Ask at the forest counter by the Gomukh temple which paths are open.",
+    "sources": [
+      "https://www.tripadvisor.com/Attraction_Review-g2282866-d11708157-Reviews-Lonar_Lake-Lonar_Buldhana_District_Maharashtra.html",
+      "https://www.incredibleindia.gov.in/en/maharashtra/nagpur/lonar-crater-lake",
+      "https://buldhana.nic.in/en/tourist-place/lonar-crater/",
+      "https://maharashtratourism.gov.in/nature/lonar-crater/",
+      "https://en.wikipedia.org/wiki/Lonar_Lake"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "MTDC Lonar",
+        "address": "State Highway 171, Mantha Road, Patel Nagar, Lonar, Buldhana 443302",
+        "phone": "022-41580902",
+        "website": "https://www.mtdc.co/en/stays/mtdc-lonar",
+        "note": "State tourism resort about 2 km from the crater. The number is the main MTDC booking line."
+      }
+    ],
+    "sources": [
+      "https://www.mtdc.co/en/stays/mtdc-lonar",
+      "https://www.mtdc.co/en/about-us"
+    ]
+  },
+  "rules": [
+    "Do not enter the lake or drink the water.",
+    "Do not walk near the flooded temples.",
+    "Keep well back from the crater edge with children.",
+    "Do not take stones or carvings.",
+    "Do not feed the langurs."
+  ],
+  "confidence_notes": "The high water has changed the walk to the lake, and plans to pump water out were still being discussed in 2026. You may only be able to enjoy the crater from the rim. Opening hours and the ₹40 fee come from visitor pages, so carry cash. The lake can smell of rotten eggs, which is natural.",
+  "research_notes": "No order banning entry was seen. Lake rise about 20 ft (reports 20 to 25 ft), Bombay High Court Nagpur bench PIL January 2026, minister sought permission to pump in March 2026, IIT Bombay study, Navbharat report 13 July 2026. State Wildlife Week opened at Lonar on 3 October 2026. A November 2026 visitor viewed from the rim. Hours: Wikipedia 09:00-17:00, Incredible India 06:00-18:00, visitor site 07:00-17:00 for the temple. Partur station code not confirmed so null. Flamingos not confirmed. Peafowl and grebe are typical, not in a list seen. MTDC manager's mobile on the page left out. Chital, barking deer and sloth bear are on the Wikipedia list; for a 3.65 sq km crater a bear is most unlikely. Area is 365.16 hectares. Changes 2026-12-31: Office name cut to Maharashtra Forest Department, because the Melghat reserve lists Lonar among its sanctuaries. Wikipedia infobox says 2008, 2000 kept. Centre and 365.16 ha checked. High water confirmed to July 2026, nothing newer found and no sign that pumping began, so the alert stays. The ₹40 fee rests on one visitor report."
+}

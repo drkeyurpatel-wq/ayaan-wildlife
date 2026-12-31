@@ -1,0 +1,240 @@
+{
+  "slug": "saman",
+  "name": "Saman Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Ramsar Site (2019)",
+    "Important Bird Area"
+  ],
+  "state": "Uttar Pradesh",
+  "districts": [
+    "Mainpuri"
+  ],
+  "center": {
+    "lat": 27.02,
+    "lng": 79.18
+  },
+  "area_sq_km": 5.26,
+  "established": 1990,
+  "alert": null,
+  "summary": "Saman is a shallow lake that fills with rain each monsoon and draws ducks, geese and storks in winter. This corner of Uttar Pradesh is one of the best places in India for the tall Sarus crane, and some live here all year. There is no safari and few facilities. You walk quietly along the edge of the lake and fields with binoculars. Bring your own food and water, and combine it with other Sarus wetlands around Mainpuri and Etawah.",
+  "forest_types": [
+    "wetland"
+  ],
+  "forest_notes": "A curved, rain-fed lake on flat ground. Much of the sanctuary is private farmland, so fields and water sit side by side.",
+  "flagship_species": [
+    "Sarus Crane",
+    "Black-necked Stork",
+    "Greylag Goose"
+  ],
+  "mammals": [
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [
+    "Bengal monitor lizard"
+  ],
+  "birds": {
+    "species_count": 187,
+    "resident": [
+      {
+        "name": "Sarus Crane",
+        "scientific": "Antigone antigone"
+      },
+      {
+        "name": "Black-necked Stork",
+        "scientific": "Ephippiorhynchus asiaticus"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Indian Pond Heron",
+        "scientific": "Ardeola grayii"
+      },
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Lineated Barbet",
+        "scientific": "Psilopogon lineatus"
+      },
+      {
+        "name": "Black Kite",
+        "scientific": "Milvus migrans"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Greylag Goose",
+        "scientific": "Anser anser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://rsis.ramsar.org/ris/2413",
+      "https://en.wikipedia.org/wiki/Saman_Bird_Sanctuary",
+      "https://india.mongabay.com/2025/02/reviving-an-encroached-bird-haven/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "No official closing dates are published. Winter is the time to come. The lake is seasonal and can dry out by summer.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://upecoboard.up.gov.in/en/article/saman-wildlife-sanctuary",
+      "https://upecotourism.in/Samanwildlifesanctuary.aspx"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Saman village, Kishni–Karhal road",
+      "lat": 27.02,
+      "lng": 79.18,
+      "zones": [
+        "Lake edge"
+      ],
+      "nearest_railway": {
+        "name": "Mainpuri",
+        "code": "MNQ",
+        "distance_km": 35
+      },
+      "major_railway": {
+        "name": "Etawah Junction",
+        "code": "ETW",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Agra",
+        "iata": "AGR",
+        "distance_km": 135
+      },
+      "highway": "Kishni–Karhal road",
+      "nearest_town": "Kishni"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Uttar Pradesh Forest Department, Divisional Director, Social Forestry, Mainpuri",
+      "note": "There is no online booking that we know of. Call the forest office in Mainpuri on 05672-234503 to ask about hours, fees and water in the lake.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://upecoboard.up.gov.in/en/article/saman-wildlife-sanctuary",
+      "https://upecotourism.in/Samanwildlifesanctuary.aspx",
+      "https://mainpuri.nic.in/contact-directory/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null,
+    "first_step": "Call the Mainpuri forest office to check that the lake has water and birds before you drive out."
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Do not walk into farm fields without asking",
+    "Keep quiet and wear dull colours",
+    "Never go near nesting birds",
+    "Do not feed or chase birds",
+    "Take all litter back with you",
+    "Report sick or dead birds to staff and do not touch them"
+  ],
+  "confidence_notes": "No official opening hours or fee are published, and we cannot confirm a hotel close by. Mainpuri and Etawah are the nearest towns to ask in. Bird numbers fell in a recent winter because of warm weather and poor upkeep. Some websites say Mainpuri station is only 5 km away, but it is about 35 km.",
+  "research_notes": "Established year not confirmed (Wikipedia category starts 198-). 187 species from the Ramsar sheet; a 2024 paper on the wider Saman wetland complex has 126. Winter total over 50,000 per Ramsar, but a January 2020 one-day count was 8,210. State site names Tundla as the nearest rail station; Mainpuri used because it is the district town and about 35 km. Decline report is from Mongabay Feb 2025. mainpuri.nic.in has an accommodation page whose contents were not seen. Breeding details left out. Raptors named on Wikipedia left out.\nSecond check 2026-12-31:\n- Established set to 1990 (notification of 23 May 1990, named in the Ramsar sheet, and BirdLife).\n- Price row removed: it had no price, only the fee of another sanctuary.\n- 05672-234503 confirmed on the Mainpuri district directory. 526.3 ha and the 2019 Ramsar listing confirmed."
+}

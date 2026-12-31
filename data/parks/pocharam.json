@@ -1,0 +1,300 @@
+{
+  "slug": "pocharam",
+  "name": "Pocharam Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area (BirdLife)",
+    "Key Biodiversity Area"
+  ],
+  "state": "Telangana",
+  "districts": [
+    "Medak",
+    "Kamareddy"
+  ],
+  "center": {
+    "lat": 18.13,
+    "lng": 78.18
+  },
+  "area_sq_km": 130,
+  "established": 1952,
+  "summary": "Pocharam is an easy day out from Hyderabad, with an old lake on one side and a deer centre on the other. There is no jungle safari. Families walk or drive slowly through the deer centre, where sambar, nilgai, chinkara and spotted deer are kept behind a fence, then watch waterbirds at the lake. Wild deer in the forest are much harder to see. In winter bar-headed geese may drop in.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub",
+    "wetland"
+  ],
+  "forest_notes": "Dry forest and scrub around Pocharam lake, which was made by a dam finished in 1922. It was once a hunting ground of the Nizam of Hyderabad.",
+  "flagship_species": [
+    "Chital (Spotted Deer)",
+    "Sambar",
+    "Bar-headed Goose"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chinkara (Indian Gazelle)",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 70,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Little Egret",
+        "scientific": "Egretta garzetta"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Pochard",
+        "scientific": "Aythya ferina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://birdingplaces.eu/fr/birdingplaces/india/pocharam-wildlife-sanctuary",
+      "https://datazone.birdlife.org/site/factsheet/pocharam-wildlife-sanctuary-iba-india/text",
+      "https://en.wikipedia.org/wiki/Pocharam_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "The district recommends October to May. We know of no official closure in the rains. April and May are very hot.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://medak.telangana.gov.in/tourist-place/pocharam-wildlife-sanctuary/"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Deer centre and lake, on the Medak to Yellareddy road",
+      "lat": 18.13,
+      "lng": 78.18,
+      "zones": [
+        "Deer centre",
+        "Pocharam lake"
+      ],
+      "nearest_railway": {
+        "name": "Akkannapet",
+        "code": null,
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Kamareddy Junction",
+        "code": "KMC",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Rajiv Gandhi International, Hyderabad",
+        "iata": "HYD",
+        "distance_km": null
+      },
+      "highway": "NH 765D (Hyderabad to Medak and Yellareddy)",
+      "nearest_town": "Medak (about 15 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Deer centre visit",
+        "time": "08:30–17:30",
+        "months": "October to May",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "note": "Hours come from a travel guide, not a notice from the Forest Department. Go early or after 15:30, when deer come out."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "Guides list anything from ₹20 a head to ₹300, and about ₹100 for a car. None of these is official, so carry small cash and ask at the gate. The Medak page mentions boats to an island in the lake, but do not count on them.",
+    "advance_booking_window": null,
+    "first_step": "Drive from Medak early in the day and pay at the deer centre gate. No booking is needed.",
+    "booking": {
+      "official_url": null,
+      "authority": "Telangana Forest Department",
+      "note": "Tickets are sold at the gate and there is no official website for booking. If you have come a long way, ask your hotel in Medak to check that the deer centre is open that day.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://medak.telangana.gov.in/tourist-place/pocharam-wildlife-sanctuary/",
+      "https://medak.telangana.gov.in/tourist-place/pocharam-reservoir-lake/",
+      "https://telanganatourism.gov.in/blog/pocharam-sanctuary.html",
+      "https://traveltriangle.com/blog/pocharam-wildlife-sanctuary/",
+      "https://telanganatoday.com/mouse-deers-released-into-pocharam-wildlife-sanctuary"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Haritha Heritage Hotel, Medak Fort (Telangana Tourism)",
+        "address": "Medak Fort, Medak, Telangana",
+        "phone": "+91 83338 75695",
+        "website": null,
+        "note": "State tourism hotel beside the fort walls."
+      },
+      {
+        "name": "Haritha Hotel, Edupayala (Telangana Tourism)",
+        "address": "Near Edupayala temple, Medak district, Telangana 502110",
+        "phone": "1800-425-46464",
+        "website": null,
+        "note": "State tourism hotel south of Medak. The number is the state tourism helpline."
+      },
+      {
+        "name": "Inspection bungalow, Pocharam",
+        "address": "Pocharam, Medak district, Telangana",
+        "phone": null,
+        "website": null,
+        "note": "Government bungalow listed on the district page. Ask the district office in Medak if visitors can stay."
+      }
+    ],
+    "sources": [
+      "https://medak.telangana.gov.in/?p=28592",
+      "https://medak.telangana.gov.in/where-to-stay/",
+      "https://medak.telangana.gov.in/tourist-place/pocharam-wildlife-sanctuary/"
+    ]
+  },
+  "rules": [
+    "Do not feed the deer or put hands through the fence.",
+    "Stay in your vehicle or on the path inside the deer centre.",
+    "No swimming in the lake. Keep children away from the dam edge.",
+    "Watch birds from the shore and do not chase them into flight.",
+    "Carry water and take your rubbish home."
+  ],
+  "confidence_notes": "No current official price or timing list exists online. Travel guides disagree on the ticket, from ₹20 to ₹300, and the 08:30 to 17:30 hours come from one of them. We could not confirm that lake boats run. Reach the gate by mid-afternoon at the latest, and carry cash.",
+  "research_notes": "Centre and gate use the Wikipedia coordinate for Pocharam Lake (18.133, 78.181), as the sanctuary article has none. Deer are mostly seen in the fenced breeding centre set up in 1983, hence the high chance for chital. Mouse deer released Jan 2021 (Telangana Today). Mugger named by older guides, uncertain, left out. Species count of 70 is \"more than 70\" from BirdLife (2004 baseline). Black-bellied Tern reported by birders, threatened, not listed. Station: official page says Akkannapet 19.1 km and Kamareddy 60 km; Medak now has its own station but details not checked. Akkannapet code not confirmed so null. NH 765D general knowledge. Fees: the same travel site gives Rs 300 and also Rs 20 per person plus Rs 100 per car. No 2026 closure found. CHECK 2026-12-31: Chital lowered from high, sambar, nilgai and chinkara from medium, and chousingha from low: the easy sightings are of fenced animals, now stated in the summary. Medak district page opened: 130 sq km, October to May, map point 18.1165, 78.1947 (matches), no hours or prices. Inspection bungalow added from that page. No 2026 closure or flood damage found."
+}

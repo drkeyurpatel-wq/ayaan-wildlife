@@ -1,0 +1,352 @@
+{
+  "slug": "gautala-autramghat",
+  "name": "Gautala Autramghat Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife sanctuary (1986)"
+  ],
+  "state": "Maharashtra",
+  "districts": [
+    "Chhatrapati Sambhajinagar",
+    "Jalgaon"
+  ],
+  "center": {
+    "lat": 20.33,
+    "lng": 75.14
+  },
+  "area_sq_km": 260.61,
+  "established": 1986,
+  "summary": "Dry forested hills between Kannad and Chalisgaon, not far from the Ellora and Ajanta caves. There is no organised jeep safari. Visitors drive in with their own car, walk to viewpoints and seasonal waterfalls, and combine the trip with the old rock-cut Pitalkhora caves. Birds are the main reward. Bears and leopards live here but stay hidden.",
+  "forest_types": [
+    "dry_deciduous",
+    "grassland"
+  ],
+  "forest_notes": "Dry teak and mixed forest on the Satmala and Ajanta hills, with open grass on the tops. Leaves fall by March, which makes animals easier to see.",
+  "flagship_species": [
+    "Sloth Bear",
+    "Nilgai",
+    "Chinkara (Indian Gazelle)"
+  ],
+  "mammals": [
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chinkara (Indian Gazelle)",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Bengal Monitor",
+    "Indian Cobra",
+    "Common Krait",
+    "Indian Rat Snake"
+  ],
+  "birds": {
+    "species_count": 240,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "Jungle Bush Quail",
+        "scientific": "Perdicula asiatica"
+      },
+      {
+        "name": "Eurasian Spoonbill",
+        "scientific": "Platalea leucorodia"
+      },
+      {
+        "name": "Asian Woolly-necked Stork",
+        "scientific": "Ciconia episcopus"
+      },
+      {
+        "name": "Red-naped Ibis",
+        "scientific": "Pseudibis papillosa"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Indian Robin",
+        "scientific": "Copsychus fulicatus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Common Pochard",
+        "scientific": "Aythya ferina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Southern India and Sri Lanka",
+        "flyway": null
+      },
+      {
+        "name": "Barn Swallow",
+        "scientific": "Hirundo rustica",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and northern Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gautala_Autramghat_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "Closed from 1 July to 15 September in 2024 and 2025, including the Pitalkhora caves. It reopens in mid September.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://theprint.in/india/maharashtra-gautala-pench-sanctuaries-to-remain-shut-for-tourists-from-july-1/2670459",
+      "https://www.lokmattimes.com/aurangabad/gautala-sanctuary-closed-to-visitors-until-september-15",
+      "https://www.lokmattimes.com/aurangabad/dof-prohibits-entry-to-visitors-at-gautala-wildlife-sanctuary-from-july-1-to-sept-15",
+      "https://thelivenagpur.com/2026/05/24/wildlife-sanctuaries-to-stay-open-for-tourists-during-monsoon/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Kannad side",
+      "lat": 20.29,
+      "lng": 75.14,
+      "zones": [
+        "Forest road, lake and viewpoints"
+      ],
+      "nearest_railway": {
+        "name": "Chalisgaon Junction",
+        "code": "CSN",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Aurangabad (Chhatrapati Sambhajinagar)",
+        "code": "CPSN",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Chhatrapati Sambhajinagar (Aurangabad) Airport",
+        "iata": "IXU",
+        "distance_km": null
+      },
+      "highway": "Chhatrapati Sambhajinagar–Kannad–Chalisgaon road",
+      "nearest_town": "Kannad (3 km)"
+    },
+    {
+      "name": "Pitalkhora caves",
+      "lat": 20.31,
+      "lng": 74.99,
+      "zones": [
+        "Rock-cut caves and valley views"
+      ],
+      "nearest_railway": {
+        "name": "Chalisgaon Junction",
+        "code": "CSN",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Aurangabad (Chhatrapati Sambhajinagar)",
+        "code": "CPSN",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Chhatrapati Sambhajinagar (Aurangabad) Airport",
+        "iata": "IXU",
+        "distance_km": null
+      },
+      "highway": "Side road from the Kannad–Chalisgaon road",
+      "nearest_town": "Kannad"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "06:00–18:00",
+        "months": "Oct to Jun",
+        "note": "Drive in with your own car and stop for short walks.",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "prices": [],
+    "extra_costs": "You need your own car or a taxi. Only two or three buses a day run from Kannad.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Forest Department (Wildlife), Chhatrapati Sambhajinagar",
+      "note": "There is no online ticket, and fees are not published. The forest department wildlife office in Kannad is the place to ask about entry, a guide and forest rooms.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Check local news that the sanctuary is open, then ask at the Kannad wildlife office for a guide.",
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/maharashtra/chhatrapati-sambhaji-nagar/gautala-autramghat-sanctuary"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Forest department rooms",
+        "address": "Kannad side of the sanctuary",
+        "phone": null,
+        "website": null,
+        "note": "Basic rooms. Reserve through the Assistant Conservator of Forests (Wildlife), Kannad."
+      },
+      {
+        "name": "MTDC Resort, Chhatrapati Sambhajinagar",
+        "address": "Railway Station Road, Chhatrapati Sambhajinagar 431005",
+        "phone": "0240-2331513",
+        "website": "https://www.mtdc.co/stays/mtdc-chhatrapati-sambhaji-nagar",
+        "note": "State tourism resort in the city. A good base for Ellora as well."
+      }
+    ],
+    "sources": [
+      "https://www.mtdc.co/stays/mtdc-chhatrapati-sambhaji-nagar"
+    ]
+  },
+  "rules": [
+    "Do not walk off alone. Sloth bears can be dangerous.",
+    "Stay out of streams and waterfall pools in the rains.",
+    "Be out before dark.",
+    "Do not touch or mark the cave carvings."
+  ],
+  "confidence_notes": "In 2026 the state let many sanctuaries stay open in the rains, so the July to September closure may change. That decision was challenged in court. Check locally before a monsoon visit. Entry charges are not published, so carry cash. Some guides promise tigers, but do not come here expecting one.",
+  "research_notes": "No 2026 closure or opening order specific to Gautala seen. State circular of 4 May 2026 kept sanctuaries open; High Court outcome unknown. September left out of open_months because half the month was closed. mahaforest says Chalisgaon 12 km, Wikipedia about 40 km, so distance left null. Road is NH 52 by general knowledge; mahaforest calls it a state highway. Kannad gate coordinates approximate. Bird total 230 to 240. One guide names the forest owlet here, not confirmed, left out. A tiger was reported in this landscape in recent years (general knowledge), not listed. Migrants and months are typical regional ones; pitta is judgement. Jackal, wolf and chinkara from Wikipedia. Changes 2026-12-31: mahaforest sanctuary_detail pages now answer page not found, so removed as sources; details taken from them are unconfirmed. Wildlife office number 0240-2331027 and its address removed, source page gone and number not confirmed. Hours 06:00-18:00 confirmed on the Incredible India page, opened today; that page also promises tigers and has no word on the monsoon closure. Closure 1 July to 15 September confirmed for 2024 and 2025, no 2026 notice found. Centre checked with Wikipedia."
+}

@@ -1,0 +1,437 @@
+{
+  "slug": "vellode",
+  "name": "Vellode Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Ramsar wetland (No. 2475)"
+  ],
+  "state": "Tamil Nadu",
+  "districts": [
+    "Erode"
+  ],
+  "center": {
+    "lat": 11.25,
+    "lng": 77.65
+  },
+  "area_sq_km": 0.77,
+  "established": null,
+  "summary": "A village lake close to Erode where pelicans, ibises and painted storks share the water with ducks from the far north each winter. You walk along the bank, climb a watchtower and look through binoculars. It suits small children and takes an hour or two. There is no safari.",
+  "forest_types": [
+    "wetland",
+    "thorn_scrub"
+  ],
+  "forest_notes": "A shallow irrigation lake with acacia trees and bushes in and around the water, ringed by farmland.",
+  "flagship_species": [
+    "Spot-billed Pelican",
+    "Bar-headed Goose",
+    "Eurasian Spoonbill"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Black-naped Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Three-striped Palm Squirrel",
+      "scientific": "Funambulus palmarum",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Flying Fox",
+      "scientific": "Pteropus medius",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Common Palm Civet",
+      "scientific": "Paradoxurus hermaphroditus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Water snakes",
+    "Terrapins",
+    "Indian Cobra",
+    "Monitor Lizard"
+  ],
+  "birds": {
+    "species_count": 148,
+    "resident": [
+      {
+        "name": "Spot-billed Pelican",
+        "scientific": "Pelecanus philippensis"
+      },
+      {
+        "name": "Eurasian Spoonbill",
+        "scientific": "Platalea leucorodia"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Woolly-necked Stork",
+        "scientific": "Ciconia episcopus"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Grey Heron",
+        "scientific": "Ardea cinerea"
+      },
+      {
+        "name": "Grey-headed Swamphen",
+        "scientific": "Porphyrio poliocephalus"
+      },
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      },
+      {
+        "name": "Bonelli's Eagle",
+        "scientific": "Aquila fasciata"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Mongolia, Tibet and Ladakh",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black-tailed Godwit",
+        "scientific": "Limosa limosa",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Garganey",
+        "scientific": "Spatula querquedula",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Little Stint",
+        "scientific": "Calidris minuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Arctic Russia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Western Marsh Harrier",
+        "scientific": "Circus aeruginosus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Europe and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greater Spotted Eagle",
+        "scientific": "Clanga clanga",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Russia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Western Yellow Wagtail",
+        "scientific": "Motacilla flava",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blue-tailed Bee-eater",
+        "scientific": "Merops philippinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern India",
+        "flyway": null
+      },
+      {
+        "name": "Barn Swallow",
+        "scientific": "Hirundo rustica",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas and northern Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://tnswa.tn.gov.in/pdf/ris_document/Vellode%20Bird%20Sanctuary.pdf",
+      "https://rsis.ramsar.org/ris/2475",
+      "https://en.wikipedia.org/wiki/Vellode_Bird_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is announced. The birds are here mainly from November to March, when more than 20,000 can gather in a good year. The lake shrinks in summer and there is much less to see.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://tamilnadutourism.tn.gov.in/destinations/vellode-bird-sanctuary-erode",
+      "https://erode.nic.in/tourist-place/birds-sanctuary-vellode/",
+      "https://tnswa.tn.gov.in/pdf/ris_document/Vellode%20Bird%20Sanctuary.pdf",
+      "https://rsis.ramsar.org/ris/2475",
+      "https://en.wikipedia.org/wiki/Vellode_Bird_Sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Sanctuary entrance, Vellode",
+      "lat": 11.25,
+      "lng": 77.65,
+      "zones": [
+        "Lake bank walk",
+        "Watchtowers",
+        "Interpretation centre"
+      ],
+      "nearest_railway": {
+        "name": "Erode Junction",
+        "code": "ED",
+        "distance_km": 13
+      },
+      "major_railway": {
+        "name": "Erode Junction",
+        "code": "ED",
+        "distance_km": 13
+      },
+      "nearest_airport": {
+        "name": "Coimbatore",
+        "iata": "CJB",
+        "distance_km": 90
+      },
+      "highway": "State road from Erode towards Chennimalai",
+      "nearest_town": "Erode (about 15 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Ask your hotel in Erode if the lake has water and birds, then go at opening time with binoculars.",
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "About 08:00–18:00",
+        "months": "All year, best Nov–Feb",
+        "note": "Some guides say the gate opens at 06:00. Birds are busiest in the first two hours and again before sunset."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, adult",
+        "indian_inr": 10,
+        "foreigner_inr": null,
+        "note": "Students in a school group pay ₹1 each. Other guides say ₹25, or that entry is free, so carry change.",
+        "as_of": "Tamil Nadu Tourism page, December 2026 (page undated)"
+      }
+    ],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "District Forest Officer, Erode Forest Division, Tamil Nadu Forest Department",
+      "note": "There is no online booking. Pay at the entrance. The forest office is at Roja Nagar, Veerappan Chatiram, Erode 638004, if you want to ask about the birds or plan a school visit.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://tamilnadutourism.tn.gov.in/destinations/vellode-bird-sanctuary-erode",
+      "https://tnswa.tn.gov.in/pdf/ris_document/Vellode%20Bird%20Sanctuary.pdf",
+      "https://tamilnadutourisminfo.com/?p=6535",
+      "https://yappe.in/tamil-nadu/vadamugam-vellode/vellode-bird-sanctuary/128708"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Lemon Tree Hotel, Erode",
+        "address": "V.O.C. Main Gate, Erode 638003",
+        "phone": "+91 99449 59944",
+        "website": null,
+        "note": "Modern hotel in the city, with 65 rooms. The number comes from a hotel directory, so check it."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel J Maariot",
+        "address": "67 Vasuki 1st Street, Erode 638001",
+        "phone": "+91 424 2266666",
+        "website": null,
+        "note": "City hotel. The number comes from a hotel directory, so check it."
+      },
+      {
+        "name": "Hotel Rathna Residency",
+        "address": "5 and 7 VCTV Road, 3rd Street, Sathy Main Road, Erode 638003",
+        "phone": null,
+        "website": null,
+        "note": "City hotel. No phone number listed."
+      },
+      {
+        "name": "Hotel Sivaranjani",
+        "address": "177 Brough Road, Erode 638001",
+        "phone": null,
+        "website": null,
+        "note": "City hotel. No phone number listed."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Erode-India/Convention-Hotel/Lemon-Tree-Hotel-Erode-p60759215",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Erode-India/Convention-Hotel/Hotel-J-Maariot-p53870626",
+      "https://cvent.com/venues/erode/hotel/hotel-rathna-residency-erode/venue-59a26ef9-840c-4345-a94c-e6e4b1fa3c98",
+      "https://www.cvent.com/venues/ko-KR/erode/hotel/hotel-sivaranjani/venue-0c26e12f-b364-4082-ae54-8633ddd2739d"
+    ]
+  },
+  "rules": [
+    "Stay on the bank and the towers",
+    "Speak softly and keep children close to the water's edge",
+    "Do not play music or burst crackers",
+    "Take all plastic back with you"
+  ],
+  "confidence_notes": "Opening hours and the entry fee differ from one guide to another, and no official page gives the hours. Bird numbers depend on the rain, and it is not known how full the lake is this winter. Ask in Erode before you make a long trip.",
+  "research_notes": "ENTRY: ₹10 adult and ₹1 student in groups (Tamil Nadu Tourism); ₹25 on one site; some say free. HOURS: 08-18 or 06-18, none official. BIRDS: 148 in the Ramsar sheet, 191 on eBird. ESTABLISHED: declared in the mid 1990s, but no page seen gives the year, so null. SEASON: no December 2026 report on water or birds was found; Vedanthangal was dry but lies far away. Erode forest office phone not found. Painted Stork, Northern Pintail and Garganey are typical for the area. Mammals and reptiles are typical of village lakes here, no site list seen. Coordinates, road distances, station and airport codes, IUCN categories, sighting chances, migrant months and parts of the species lists are general reference details, approximate, and were not each confirmed on a page. Apart from Wikipedia and the pages named as read in the check below, web facts were read as summaries of the pages, not on the pages themselves.\nCHECK 2026-12-31:\n- Read the Erode district page: 0.772 sq km, about 15 km from Erode, Coimbatore airport 90 km, no hours or fee. Distances corrected.\n- Fee note now says some guides call entry free. The Tamil Nadu Tourism page behind the ₹10 fee did not open and was seen only as a summary.\n- Year of declaration still not proven, so it stays null. rsis.ramsar.org could not be opened from outside a few countries until 4 January 2027."
+}

@@ -1,0 +1,339 @@
+{
+  "slug": "doyang",
+  "name": "Doyang Reservoir and Pangti Amur Falcon Area",
+  "type": "conservation_reserve",
+  "designations": [
+    "Community protected falcon stopover"
+  ],
+  "state": "Nagaland",
+  "districts": [
+    "Wokha"
+  ],
+  "center": {
+    "lat": 26.26,
+    "lng": 94.32
+  },
+  "area_sq_km": null,
+  "established": null,
+  "summary": "For a few weeks each autumn, huge flocks of Amur falcons rest beside the Doyang reservoir on their way from Siberia to southern Africa. Villagers who once trapped them now guard them and guide visitors. You stand on a hillside with a village guide and watch the sky fill at dawn and dusk. The best time is from the second week of October to the first week of November. In other months the falcons are gone, and this is just a quiet lake in the hills.",
+  "forest_types": [
+    "semi_evergreen",
+    "moist_deciduous",
+    "wetland"
+  ],
+  "forest_notes": "A long hydropower lake among farmed hills, bamboo and patches of village forest.",
+  "flagship_species": [
+    "Amur Falcon"
+  ],
+  "mammals": [
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Lake fish",
+    "Flying termites, the falcons' main food here"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Red-whiskered Bulbul",
+        "scientific": "Pycnonotus jocosus"
+      },
+      {
+        "name": "Great Barbet",
+        "scientific": "Psilopogon virens"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Amur Falcon",
+        "scientific": "Falco amurensis",
+        "kind": "passage_migrant",
+        "months_present": [
+          10,
+          11
+        ],
+        "comes_from": "Eastern Siberia and northern China, on the way to southern Africa",
+        "flyway": "Asian–East African Flyway"
+      },
+      {
+        "name": "White Wagtail",
+        "scientific": "Motacilla alba",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia, Siberia and the Himalaya",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Taiga Flycatcher",
+        "scientific": "Ficedula albicilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and north-east Asia",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      10,
+      11
+    ],
+    "sources": [
+      "https://timeslife.com/pets-animals/how-nagalands-pangti-village-stopped-hunting-amur-falcons-and-became-their-protectors/articleshow/132880901.html",
+      "https://northeastindiaconnect.com/pangti-falcon-capital-nagaland/",
+      "https://en.wikipedia.org/wiki/Pangti",
+      "https://wokha.nic.in/places-of-interest/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "closed_period": "May to September is very wet and the village roads are rough. The falcons are seen only from about mid-October to late November. Villagers have closed the watching site for part of some seasons.",
+    "best_months": [
+      10,
+      11
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://timeslife.com/pets-animals/how-nagalands-pangti-village-stopped-hunting-amur-falcons-and-became-their-protectors/articleshow/132880901.html",
+      "https://northeastindiaconnect.com/pangti-falcon-capital-nagaland/",
+      "https://www.easternmirrornagaland.com/tourists-allowed-at-amur-falcon-roosting-site",
+      "https://easternmirrornagaland.com/after-2-years-tourists-return-to-pangti-village"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Pangti village",
+      "lat": 26.26,
+      "lng": 94.32,
+      "zones": [
+        "Falcon watching with village guides",
+        "Doyang reservoir"
+      ],
+      "nearest_railway": {
+        "name": "Dimapur",
+        "code": "DMV",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Furkating Junction",
+        "code": "FKG",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Dimapur",
+        "iata": "DMU",
+        "distance_km": null
+      },
+      "highway": "NH 2 from Kohima to Wokha, then rough village roads",
+      "nearest_town": "Wokha"
+    },
+    {
+      "name": "Wokha (nearest town)",
+      "lat": 26.1,
+      "lng": 94.27,
+      "zones": [
+        "Hotels, fuel and shops"
+      ],
+      "nearest_railway": {
+        "name": "Dimapur",
+        "code": "DMV",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Furkating Junction",
+        "code": "FKG",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Dimapur",
+        "iata": "DMU",
+        "distance_km": null
+      },
+      "highway": "NH 2 from Kohima",
+      "nearest_town": "Wokha"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Falcon watching with a village guide",
+        "time": null,
+        "months": "Mid-Oct–Nov",
+        "in_months": [
+          10,
+          11
+        ],
+        "note": "No set times. The flocks leave at first light and come back before dark. Be in place before sunrise or by mid-afternoon."
+      },
+      {
+        "name": "Doyang lake visit",
+        "time": null,
+        "months": "Oct–Apr",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "note": "A daytime stop for lake views."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Nagaland Inner Line Permit, tourist, 30 days",
+        "indian_inr": 200,
+        "foreigner_inr": null,
+        "note": "For Indian visitors from outside the state. For foreigners, the permit website shows the current amount.",
+        "as_of": "2025"
+      },
+      {
+        "item": "Village falcon guide",
+        "indian_inr": 500,
+        "foreigner_inr": null,
+        "note": "A standard rate at Old Aree in one season. Some guides asked for up to ₹1,500, so agree it first.",
+        "as_of": "Local news report, about 2024"
+      }
+    ],
+    "extra_costs": "A strong car with a driver from Dimapur or Kohima is the main cost. Village stays with meals were about ₹1,200 a night in an old report.",
+    "advance_booking_window": null,
+    "first_step": "Get your Nagaland permit, then phone the Doyang resort or a Wokha hotel in early October to ask where the falcons are and which village is taking visitors.",
+    "booking": {
+      "official_url": "https://wokha.nic.in/places-of-interest/",
+      "authority": "Village councils and the Amur Falcon union at Pangti, with the Doyang Wildlife Division",
+      "note": "The website is for information only. Guides are arranged in the villages on arrival. Indians from outside Nagaland need an Inner Line Permit from ilp.nagaland.gov.in, even for Dimapur. Foreigners need a Protected Area Permit from indianfrro.gov.in, except in a short yearly relaxation around the Hornbill Festival.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://wokha.nic.in/places-of-interest/",
+      "https://northeastindiaconnect.com/pangti-falcon-capital-nagaland/",
+      "https://easternmirrornagaland.com/amur-falcons-flock-to-new-roosting-site-in-wokha-district",
+      "https://timeslife.com/pets-animals/how-nagalands-pangti-village-stopped-hunting-amur-falcons-and-became-their-protectors/articleshow/132880901.html",
+      "https://www.easternmirrornagaland.com/tourists-allowed-at-amur-falcon-roosting-site",
+      "https://www.easternmirrornagaland.com/doyang-wildlife-division-reiterates-ban-on-hunting",
+      "https://ilp.nagaland.gov.in/about",
+      "https://nenow.in/north-east-news/nagaland/nagaland-revised-ilp-guidelines-fee-structure-issued-for-dimapur.html",
+      "https://www.morungexpress.com/nagaland-cm-reiterates-mandatory-ilp-for-tourists",
+      "https://www.newsonair.gov.in/mandatory-protected-area-permit-required-for-foreign-visitors-to-nagaland",
+      "https://www.uniindia.com/east-india/wildlife-nagaland-amur-falcon-ban/214117"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "The Hammock Resort",
+        "address": "Wokha village",
+        "phone": "+91 60097 04559",
+        "website": null,
+        "note": "Named on the Wokha district website."
+      },
+      {
+        "name": "Kyonlong Resort",
+        "address": "Vankhosung, Wokha",
+        "phone": "+91 93660 91162",
+        "website": null,
+        "note": "Named on the Wokha district website."
+      },
+      {
+        "name": "Hotel Hornbill",
+        "address": "Tsumang A, Wokha town",
+        "phone": "+91 70053 05627",
+        "website": null,
+        "note": "Named on the Wokha district website."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Tribal Circuit Doyang Resort",
+        "address": "Near Doyang reservoir",
+        "phone": "+91 84138 46839",
+        "website": null,
+        "note": "The closest place to the lake on the district website."
+      },
+      {
+        "name": "Neverland Homestay",
+        "address": "Wokha village, below The Hammock Resort",
+        "phone": "+91 70053 05634",
+        "website": null,
+        "note": "Named on the Wokha district website."
+      }
+    ],
+    "sources": [
+      "https://wokha.nic.in/tourism/accommodation/"
+    ]
+  },
+  "rules": [
+    "Always go with a village guide",
+    "No drones, flash, music or shouting near the birds",
+    "Do not walk under or into the trees where the falcons rest",
+    "Never buy wild meat or birds",
+    "Carry your permit and photo ID",
+    "Bring warm clothes and a torch for the early start"
+  ],
+  "confidence_notes": "The falcons do not use the same spot each year. The main flock has moved from Pangti to the Old Aree side in recent seasons. Villagers have also shut the site to visitors for some weeks. Phone in early October before you book flights. Dates shift with the weather, and the first and last weeks can be quiet. The last stretch of road is slow.",
+  "research_notes": "No 2026 arrival count or access rule was found. First arrivals have been reported around 7 October, with the peak in late October and early November. Estimates run from one to two million birds. The site was closed to visitors in 2019 and 2020 and once from 1 to 31 October. Amur Falcon is Least Concern, and the villages promote the site themselves, so naming the villages does not break the rule on threatened species. Not a legal reserve. Typed as conservation reserve because the schema has nothing closer. The dam was finished in 2000. Coordinates are for Pangti village (Wikipedia). Mammals and most resident birds are ordinary regional species, not from a local list. Hotel Morashen shares the Hotel Hornbill number. NH 2 is general knowledge. CHECK 31 December 2026: Best weeks changed to match the Wokha district website. Government Guest House was removed. Its number is not on the district list today, only in a private directory. The other five hotel phones match the district list. Falcons were reported arriving on 14 October 2026 (UNI), when the hunting ban was repeated. In 2025 a 3 km quiet zone was set round Pangti. No visitor closure found for 2026."
+}

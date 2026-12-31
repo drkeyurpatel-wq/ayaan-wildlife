@@ -215,7 +215,16 @@
     ]
   },
   "season": {
-    "open_months": [],
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
     "closed_period": "Closed every Tuesday. No official monsoon closing and reopening dates could be confirmed; if you plan to visit between July and October, ask the reserve first, as river level also stops boating.",
     "best_months": [
       11,
@@ -226,9 +235,10 @@
     ],
     "weekly_closure": "Tuesday",
     "sources": [
-      "https://www.satkosia.org/where-to-go.php",
+      "https://www.satkosia.org/",
       "https://odishatourism.gov.in/en/places/satkosia-gorge-tiger-reserve"
-    ]
+    ],
+    "no_official_closure": true
   },
   "gates": [
     {
@@ -322,19 +332,19 @@
         "name": "Day visit, Tikarpada",
         "time": "06:00–17:00",
         "months": "Every day except Tuesday",
-        "note": "Odisha Tourism and the reserve agree on a 17:00 close at Tikarpada. The Pampasar gate side closes at 18:00. Another Odisha Tourism page says 09:00–18:00."
+        "note": "Hours from Odisha Tourism for Tikarpada. For the reserve as a whole it gives 09:00–18:00, so plan to finish by 17:00."
       },
       {
         "name": "Evening forest safari",
         "time": "14:00–18:00",
         "months": "Every day except Tuesday",
-        "note": "Report at the entry point 30 minutes early. Arrive more than 1.5 hours late and the booking is cancelled with no refund. Morning hours were not confirmed."
+        "note": "Starts from Purunakote and takes about 2.5 hours. Report 30 minutes early. Arrive more than 1.5 hours late and the booking is cancelled with no refund. Morning hours are not published."
       },
       {
         "name": "Mahanadi boat ride",
         "time": "09:00–16:00",
         "months": "Depends on river level",
-        "note": "About 45 minutes; arranged on the spot."
+        "note": "Leaves from the river at Tikarpada. These are older hours, and the booking site shows no times, so ask before you go."
       }
     ],
     "prices": [
@@ -343,21 +353,21 @@
         "indian_inr": 40,
         "foreigner_inr": null,
         "note": "Nature camp guests usually pay this along with the room. Travel sites quote foreigner fees anywhere from ₹100 to ₹1,000; no official figure is confirmed.",
-        "as_of": "Odisha Tourism and EcoTour Odisha; year not stated"
+        "as_of": "Odisha Tourism and EcoTour Odisha, seen December 2026"
       },
       {
         "item": "Satkosia Wild Safari, whole vehicle",
-        "indian_inr": 4500,
+        "indian_inr": 4000,
         "foreigner_inr": null,
-        "note": "You book the full vehicle. Entry fee is paid separately at the gate. An Odisha Tourism page shows ₹4,000.",
+        "note": "From Purunakote, up to 13 people. You book the full vehicle. Taxes are extra and the entry fee is paid separately.",
         "as_of": "EcoTour Odisha, seen December 2026"
       },
       {
-        "item": "Mahanadi boat ride, per person, about 45 minutes",
-        "indian_inr": 150,
+        "item": "Satkosia gorge boat ride, whole boat",
+        "indian_inr": 1600,
         "foreigner_inr": null,
-        "note": "Older rate from the reserve website; needs a minimum group of about five. May have risen.",
-        "as_of": "Year not stated; page describes a service begun in 2015"
+        "note": "Up to 20 people. The separate ride from Badmul costs the same. Taxes are extra.",
+        "as_of": "EcoTour Odisha, seen December 2026"
       }
     ],
     "extra_costs": "Vehicle entry and camera fees may be charged at the gate; no current official amount is published.",
@@ -365,21 +375,25 @@
     "booking": {
       "official_url": "https://www.ecotourodisha.com/destination/satkosia-tiger-reserve",
       "authority": "Odisha Forest, Environment and Climate Change Department (EcoTour Odisha) / Satkosia Wildlife Division, Angul",
-      "note": "Nature camps and the forest safari are booked here. Day-visit permits are given at the Pampasar and Chhamundia gates: carry photo ID, or your passport if you are a foreign visitor. Boat rides are arranged at the river. EcoTour Odisha helpline: +91 82496 40359.",
+      "note": "Nature camps and the forest safari are booked here. Day-visit permits are given at the Pampasar and Chhamundia gates: carry photo ID, or your passport if you are a foreign visitor. The gorge boat ride is on the same site, so ask the helpline whether to book ahead or pay at the river. EcoTour Odisha helpline: +91 82496 40359.",
       "confirmed_official": true
     },
     "sources": [
       "https://www.ecotourodisha.com/destination/satkosia-tiger-reserve",
       "https://www.ecotourodisha.com/jungle-safaris",
-      "https://www.satkosia.org/where-to-go.php",
       "https://www.satkosia.org/mahanadi-river-cruisel.php",
-      "https://odishatourism.gov.in/content/tourism/en/discover/attractions/forest-wildlife/tikarapara.html",
       "https://odishatourism.gov.in/en/places/satkosia-gorge-tiger-reserve",
       "https://apps.odishatourism.gov.in/tour/8-days-and-7-nights-wild-life-nature-camp-tour",
-      "https://www.outlookindia.com/traveller/ot-getaway-guides/satkosia-tiger-reserve"
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/satkosia-tiger-reserve",
+      "https://www.satkosia.org/",
+      "https://ntca.gov.in/tiger-reserves/",
+      "https://odishatourism.gov.in/en/places/tikarpada-wildlife-sanctuary",
+      "https://www.ecotourodisha.com/cruise-boating",
+      "https://www.ecotourodisha.com/experiences/satkosia-tiger-reserve/satkosia-wild-safari"
     ],
     "collected_on": "2026-12-30",
-    "last_verified": null
+    "last_verified": null,
+    "compared_on": "2026-12-31"
   },
   "stays": {
     "premium": [],
@@ -398,14 +412,14 @@
         "address": "Tikarpada, Angul district 759132",
         "phone": "+91 82800 04360",
         "website": "https://www.ecotourodisha.com/stays-camps/satkosia-tiger-reserve/satkosia-nature-camps-tikarpada",
-        "note": "Tents and cottages by the gorge, from about ₹3,400 a night."
+        "note": "Tents and cottages by the gorge, from about ₹3,600 a night."
       },
       {
         "name": "Chhotkei Nature Camp (EcoTour Odisha)",
         "address": "Chhotkei, Satkosia Tiger Reserve, Angul district",
         "phone": "+91 79787 48566",
         "website": "https://www.ecotourodisha.com/destination/satkosia-tiger-reserve",
-        "note": "Forest cottages, from about ₹3,400; the reserve website shows ₹4,000 for two. Phone is the shared line for the Satkosia camps."
+        "note": "Forest cottages, from about ₹3,400 a night. Phone is the shared line for the Satkosia camps."
       },
       {
         "name": "Satkosia Sands Resort, Badmul (EcoTour Odisha)",
@@ -431,6 +445,6 @@
     "Do not walk on river sandbanks, which are used by rare birds and reptiles",
     "No plastic, loud music or campfires outside marked places"
   ],
-  "confidence_notes": "No official monsoon closing dates are published, so ask the reserve before a visit between July and October. Official pages give different hours, so plan to finish by 17:00. The safari is shown as ₹4,500 or ₹4,000 a vehicle, the ₹150 boat fare is old and no foreigner entry fee is confirmed, so ask before you go. Camp phone numbers change, so try the EcoTour Odisha helpline first.",
-  "research_notes": "TIGERS: there are none to see at present. An earlier attempt to bring them back, begun in 2018, failed; national approval to try again was given on 30 June 2026. Releases could bring sudden visitor restrictions, so check before you go. SEASON: Tuesday closing is stated by both the reserve and Odisha Tourism, but no monsoon dates are published, so months are not marked. HOURS: official pages differ (06:00–17:00, 06:00–18:00 and 09:00–18:00); plan to finish by 17:00. PRICES: the ₹40 entry is consistent; the safari is shown as ₹4,500 or ₹4,000 per vehicle on two official pages. The ₹150 boat rate is old. Foreign visitors should ask for their entry fee in advance. NEW WORK: six ecotourism hubs are planned in the reserve, so building work or changed facilities are possible. Camp phone numbers change with staff postings; the EcoTour Odisha helpline is the safest first call. Map points are approximate; use the place name when navigating."
+  "confidence_notes": "No official monsoon closing dates are published, so ask the reserve before a visit between July and October. Official pages give different hours, so plan to finish by 17:00. No foreigner entry fee is published, so ask before you go. Camp phone numbers can change, so try the EcoTour Odisha helpline if one does not answer.",
+  "research_notes": "TIGERS: there are none to see at present. An earlier attempt to bring them back, begun in 2018, failed; national approval to try again was given on 30 June 2026. Releases could bring sudden visitor restrictions, so check before you go. SEASON: Tuesday closing is stated by both the reserve and Odisha Tourism, but no monsoon dates are published, so November to June is shown as the main season and no month is marked closed. HOURS: official pages differ (06:00–17:00, 06:00–18:00 and 09:00–18:00); plan to finish by 17:00. PRICES: the ₹40 entry is consistent; the safari is shown as ₹4,500 or ₹4,000 per vehicle on two official pages. The ₹150 boat rate is old. Foreign visitors should ask for their entry fee in advance. NEW WORK: six ecotourism hubs are planned in the reserve, so building work or changed facilities are possible. Camp phone numbers change with staff postings; the EcoTour Odisha helpline is the safest first call. Map points are approximate; use the place name when navigating. OFFICIAL PAGES 31 Dec 2026: satkosia.org is the reserve's own site (Forest and Environment Department, listed by NTCA) and still carries the notice of closing every Tuesday, but its where-to-go and entry fee pages return 404, so the first was dropped as a source. The Pampasar 18:00 gate time came from that page and was taken out. Safari 4,500 corrected to 4,000; the old 150 boat fare replaced by 1,600 a boat. SECOND CHECK 31 Dec 2026: Prices match. Gorge ride has its own page (up to 20 people, no times), so wording on arranging it changed."
 }

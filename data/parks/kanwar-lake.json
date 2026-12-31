@@ -1,0 +1,206 @@
+{
+  "slug": "kanwar-lake",
+  "name": "Kanwar (Kabartal) Lake Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Ramsar Site (2020)",
+    "Important Bird Area"
+  ],
+  "state": "Bihar",
+  "districts": [
+    "Begusarai"
+  ],
+  "center": {
+    "lat": 25.61,
+    "lng": 86.14
+  },
+  "area_sq_km": 67.5,
+  "established": 1987,
+  "alert": "The local administration banned all boating on the lake over New Year for safety. No end date has been published, so ask if boats are running again. The lakeside and temple were not closed, but they get very crowded on 1 January.",
+  "summary": "Kanwar Lake, also called Kabar Taal, is a wide, shallow lake near Manjhaul in Begusarai. It was Bihar's first wetland of international importance. In normal times people hire a small country boat to look for ducks and waterbirds, then visit the old Jaimangla Garh temple beside the water. There is no jeep safari. The water level changes a lot, so ask locally before you go.",
+  "forest_types": [
+    "wetland"
+  ],
+  "forest_notes": "An old bend of the Burhi Gandak river. It floods in the monsoon and shrinks to marsh and fields by early summer.",
+  "flagship_species": [
+    "Migrating ducks",
+    "Eurasian Coot",
+    "Asian Openbill"
+  ],
+  "mammals": [
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [
+    "More than 50 kinds of fish"
+  ],
+  "birds": {
+    "species_count": 221,
+    "resident": [
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Indian Pond Heron",
+        "scientific": "Ardeola grayii"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Eurasian Coot",
+        "scientific": "Fulica atra",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia (some stay all year)",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://rsis.ramsar.org/ris/2436",
+      "https://en.wikipedia.org/wiki/Kanwar_Lake_Bird_Sanctuary",
+      "https://tourism.bihar.gov.in/en/destinations/begusarai/kanvar-lake"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "No official closing dates are published. Bihar Tourism pages suggest September to April or October to March. By summer the lake can be very low.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://tourism.bihar.gov.in/en/destinations/begusarai/kanvar-lake",
+      "https://tourism.bihar.gov.in/en/circuits/eco-circuit"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Jaimangla Garh, Manjhaul",
+      "lat": 25.59,
+      "lng": 86.16,
+      "zones": [
+        "Lake edge",
+        "Boat ghat",
+        "Jaimangla Garh temple"
+      ],
+      "nearest_railway": {
+        "name": "Begusarai",
+        "code": "BGS",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Barauni Junction",
+        "code": "BJU",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Jay Prakash Narayan Airport, Patna",
+        "iata": "PAT",
+        "distance_km": null
+      },
+      "highway": "Begusarai–Manjhaul road",
+      "nearest_town": "Manjhaul"
+    }
+  ],
+  "safari": {
+    "types": [
+      "boat",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Lake visit",
+        "time": "09:00–18:00",
+        "months": "Oct–Mar",
+        "note": "Hours from Bihar Tourism. Go early for birds and be off the water well before dark."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry",
+        "indian_inr": 0,
+        "foreigner_inr": null,
+        "note": "Bihar Tourism lists entry as free. No separate foreigner price is given.",
+        "as_of": "Bihar Tourism website, seen December 2026"
+      }
+    ],
+    "extra_costs": "Boat hire is extra when boats are allowed. There is no published fare, so agree the price and life jackets first.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Bihar Environment, Forest & Climate Change Department",
+      "note": "There is nothing to book. Boats are hired at the lake when they are allowed. Check with the local administration in Manjhaul that boating has started again before you make the trip for it.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://tourism.bihar.gov.in/en/destinations/begusarai/kanvar-lake",
+      "https://tourism.bihar.gov.in/en/circuits/eco-circuit",
+      "https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/ready-reckoner-2.pdf",
+      "https://www.prabhatkhabar.com/state/bihar/begusarai/watch-video-begusarai-jaymangalagarh-new-year-boating-ban-boatmen-reaction",
+      "https://www.prabhatkhabar.com/state/bihar/begusarai/begusarai-jaymanglagarh-temple-new-year-security-arrangements"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null,
+    "first_step": "Check that boating is allowed again. If not, watch birds from the bank near Jaimangla Garh."
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Never board a boat while the ban is in force",
+    "Life jackets for everyone on the water",
+    "Do not buy or handle wild birds",
+    "Keep quiet near the reeds",
+    "Take all litter back with you"
+  ],
+  "confidence_notes": "Boating was banned over New Year and no end date was given, so ask before you go. Bihar Tourism gives different opening hours on different pages. We use the shorter ones. Fewer migratory birds have been reported in recent years, and the lake nearly dried up in March 2025. We cannot confirm a hotel nearby. The temple area gets very crowded on 1 January.",
+  "research_notes": "Ban by the Manjhaul sub-divisional officer, Prabhat Khabar, one report dated 31 Dec 2026. Aaj Tak 28 Dec 2026 showed a foreign visitor boating a few days earlier. Hours conflict: 09:00–18:00, 06:00–18:00 and 06:00–21:00. Railway distance: 22 km town to lake, but ready reckoner says 37 km, so left null. Bird names: only coots and ducks are named by the sources seen; openbill, pond heron and kingfisher are common birds of the area and not from an official list; the Ramsar management plan has a full list not seen. Three critically endangered vultures and Baer's Pochard are on the Ramsar page but not promised. Mammals are typical of the area only. Sanctuary area 67.5 sq km, wetland 2,620 ha. NH 31 may have been renumbered.\nSecond check 2026-12-31:\n- Both hotels removed, as hotel booking agents were their only sources.\n- Free entry and 09:00 to 18:00 confirmed on the Bihar Tourism eco-circuit page.\n- Boating ban confirmed in Prabhat Khabar. End date still unknown: recheck the alert in January 2027.\n- Drying in March 2025 added to the warning (Down To Earth)."
+}

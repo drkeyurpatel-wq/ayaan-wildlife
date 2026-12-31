@@ -1,0 +1,452 @@
+{
+  "slug": "karaivetti",
+  "name": "Karaivetti Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Ramsar wetland (No. 2537)",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Tamil Nadu",
+  "districts": [
+    "Ariyalur"
+  ],
+  "center": {
+    "lat": 10.97,
+    "lng": 79.04
+  },
+  "area_sq_km": 4.54,
+  "established": 1999,
+  "summary": "One of the largest freshwater lakes for waterbirds in Tamil Nadu, set among rice and sugarcane fields north of Thanjavur. In a good winter, 20,000 or more ducks, geese, storks and pelicans gather here. You walk or drive along the long lake wall and stop at the watchtowers. There is no safari.",
+  "forest_types": [
+    "wetland"
+  ],
+  "forest_notes": "A large shallow irrigation lake fed by the Pullambadi canal, with acacia trees in the water and farmland all around.",
+  "flagship_species": [
+    "Bar-headed Goose",
+    "Spot-billed Pelican",
+    "Painted Stork"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Black-naped Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Three-striped Palm Squirrel",
+      "scientific": "Funambulus palmarum",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Flying Fox",
+      "scientific": "Pteropus medius",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Common Palm Civet",
+      "scientific": "Paradoxurus hermaphroditus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Water snakes",
+    "Terrapins",
+    "Indian Cobra",
+    "Monitor Lizard"
+  ],
+  "birds": {
+    "species_count": 188,
+    "resident": [
+      {
+        "name": "Spot-billed Pelican",
+        "scientific": "Pelecanus philippensis"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Eurasian Spoonbill",
+        "scientific": "Platalea leucorodia"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Grey Heron",
+        "scientific": "Ardea cinerea"
+      },
+      {
+        "name": "Little Egret",
+        "scientific": "Egretta garzetta"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      },
+      {
+        "name": "Grey-headed Swamphen",
+        "scientific": "Porphyrio poliocephalus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Mongolia, Tibet and Ladakh",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Garganey",
+        "scientific": "Spatula querquedula",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "White Stork",
+        "scientific": "Ciconia ciconia",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Europe and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greater Spotted Eagle",
+        "scientific": "Clanga clanga",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Russia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Sandpiper",
+        "scientific": "Actitis hypoleucos",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black-tailed Godwit",
+        "scientific": "Limosa limosa",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Whiskered Tern",
+        "scientific": "Chlidonias hybrida",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and northern India",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Karaivetti_Bird_Sanctuary",
+      "https://rsis.ramsar.org/ris/2537",
+      "https://tnswa.tn.gov.in/pdf/ris_document/Karaivetti%20Bird%20Sanctuary.pdf",
+      "https://datazone.birdlife.org/site/factsheet/karaivetti-wildlife-sanctuary-iba-india"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "closed_period": "No yearly closing date is announced. Birds build up after the rains from October. Numbers are often highest from January to April. Water is low from about May to August.",
+    "best_months": [
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://ariyalur.nic.in/tourist-place/karaivetti-bird-sanctuary/",
+      "https://tamilnadutourism.tn.gov.in/destinations/karaivetti-bird-sanctuary",
+      "https://rsis.ramsar.org/ris/2537",
+      "https://tnswa.tn.gov.in/pdf/ris_document/Karaivetti%20Bird%20Sanctuary.pdf",
+      "https://birdingplaces.eu/birdingplaces/india/karaivetti-bird-sanctuary",
+      "https://datazone.birdlife.org/site/factsheet/karaivetti-wildlife-sanctuary-iba-india",
+      "https://ariyalur.nic.in/departments/forest/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Lake wall and interpretation centre",
+      "lat": 10.97,
+      "lng": 79.04,
+      "zones": [
+        "Lake wall",
+        "Watchtowers",
+        "Interpretation centre"
+      ],
+      "nearest_railway": {
+        "name": "Ariyalur",
+        "code": "ALU",
+        "distance_km": 21
+      },
+      "major_railway": {
+        "name": "Thanjavur Junction",
+        "code": "TJ",
+        "distance_km": 35
+      },
+      "nearest_airport": {
+        "name": "Tiruchirappalli",
+        "iata": "TRZ",
+        "distance_km": 60
+      },
+      "highway": "NH 136 between Ariyalur and Thanjavur, then village roads",
+      "nearest_town": "Ariyalur (about 21 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Ask the forest office in Ariyalur if visitors are being let in and if the lake is full. Then go at sunrise with binoculars.",
+    "slots": [
+      {
+        "name": "Birdwatching from the lake wall",
+        "time": "Early morning or late afternoon",
+        "months": "Oct–Apr, best Dec–Mar",
+        "note": "No official hours are published. The middle of the day is hot and the birds sit far out.",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "prices": [],
+    "extra_costs": "An old guide from 2015 says entry was free. No newer fee is published. A car is the easiest way to reach the lake.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Tamil Nadu Forest Department (Ariyalur)",
+      "note": "There is no online booking and no ticket site. Drive to the lake wall and park near the interpretation centre. If staff are there, ask for the towers to be opened.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://ariyalur.nic.in/tourist-place/karaivetti-bird-sanctuary/",
+      "https://tamilnadutourism.tn.gov.in/destinations/karaivetti-bird-sanctuary",
+      "https://rsis.ramsar.org/ris/2537",
+      "https://tnswa.tn.gov.in/pdf/ris_document/Karaivetti%20Bird%20Sanctuary.pdf",
+      "https://birdingplaces.eu/birdingplaces/india/karaivetti-bird-sanctuary",
+      "https://tamilnadu-favtourism.blogspot.com/2015/10/karaivetti-bird-sanctuary-ariyalur.html"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Hotel Sangam",
+        "address": "Trichy Road, Thanjavur 613007",
+        "phone": "+91 4362 239451",
+        "website": null,
+        "note": "Comfortable hotel in Thanjavur, about 30 km away. The number comes from a hotel directory, so check it."
+      },
+      {
+        "name": "Hotel Svatma",
+        "address": "4/1116 Blake Higher Secondary School Road, Thanjavur 613001",
+        "phone": "+91 4362 273222",
+        "website": null,
+        "note": "Heritage hotel in a restored mansion. The number comes from a hotel directory, so check it."
+      },
+      {
+        "name": "Hotel Oriental Towers",
+        "address": "2889 Srinivasam Pillai Road, Thanjavur 613001",
+        "phone": "+91 4362 230450",
+        "website": null,
+        "note": "Large city hotel. The number comes from a hotel directory, so check it."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Lakshmi Hotel",
+        "address": "44P and 45P Trichy Road, Thanjavur 613007",
+        "phone": "+91 4362 278161",
+        "website": null,
+        "note": "Simple hotel. The number comes from a local directory, so check it."
+      },
+      {
+        "name": "Ashoka Lodge",
+        "address": "93 Abraham Pandithar Road, near the old bus stand, Thanjavur 613001",
+        "phone": "+91 4362 276940",
+        "website": null,
+        "note": "Basic lodge. The number comes from a local directory, so check it."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Hotel Tamil Nadu, Thanjavur (TTDC)",
+        "address": "Gandhiji Road, Graham Nagar, Thanjavur 613001",
+        "phone": null,
+        "website": null,
+        "note": "State tourism hotel in the centre. Book through Tamil Nadu Tourism."
+      }
+    ],
+    "sources": [
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Thanjavur-India/Convention-Hotel/Hotel-Sangam-p2334330",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Thanjavur-India/Convention-Hotel/Hotel-Svatma-p52987640",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Thanjavur-India/Convention-Hotel/Hotel-Oriental-Towers-p4380167",
+      "https://yappe.in/tamil-nadu/thanjavur/lakshmi-hotel/98634",
+      "https://yappe.in/tamil-nadu/thanjavur/ashoka-lodge/62588",
+      "https://ph.trip.com/hotels/thanjavur-hotel-detail-96141830/ttdc-hotel-tamilnadu-thanjavur"
+    ]
+  },
+  "rules": [
+    "Stay on the lake wall and the towers",
+    "Keep children away from the steep, wet edge",
+    "No loud music and no drones",
+    "Do not leave food or plastic at the lake"
+  ],
+  "confidence_notes": "No official opening hours, fee or phone number are published. One news report says entry is restricted, without giving the rule, so ask the forest office in Ariyalur before a long drive. The towers and the centre may be locked if no staff are there. Bird numbers depend on the rain and on canal water, and it is not known how full the lake is this winter.",
+  "research_notes": "AREA 453.7 ha. BIRDS: BirdLife 188 species including 101 migrants; Wikipedia and Ramsar about 200. SEASON: Ramsar and birding pages say January to April is best, Tamil Nadu Tourism October to March, the district forest page November-December. DISTANCES: Ramsar sheet says 12 km from Ariyalur, 35 from Thanjavur, 50 from Trichy; Wikipedia 21 and 25. Blue-winged Teal on Wikipedia is an American duck and was left out. ENTRY free per a 2015 blog. TTDC mobile on a booking page left out. No December 2026 report on water or birds found. Coordinates, road distances, station and airport codes, IUCN categories, sighting chances, migrant months and parts of the species lists are general reference details, approximate, and were not each confirmed on a page. Apart from Wikipedia and the pages named as read in the check below, web facts were read as summaries of the pages, not on the pages themselves.\nCHECK 2026-12-31:\n- Read the Ariyalur district page: 453.71 ha, G.O. 219 of 10 June 1997 (intention order), 188 species, best October to March, map point 10.983/79.045, about 20 km from Ariyalur.\n- Established kept as 1999 (BirdLife), with the 1997 order as the first step.\n- Centre agrees with the district page, the Ramsar point and Wikipedia.\n- Added a warning: a report in The Hindu, seen only as a summary, says entry is restricted to visitors.\n- Tamil Nadu Tourism mentions a boat ride. No other source confirms it, so it is not shown.\n- rsis.ramsar.org could not be opened from outside a few countries until 4 January 2027."
+}

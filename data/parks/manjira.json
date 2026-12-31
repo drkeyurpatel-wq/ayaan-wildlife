@@ -1,0 +1,320 @@
+{
+  "slug": "manjira",
+  "name": "Manjira Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Telangana",
+  "districts": [
+    "Sangareddy"
+  ],
+  "center": {
+    "lat": 17.69,
+    "lng": 78.01
+  },
+  "area_sq_km": 20,
+  "established": 1978,
+  "summary": "Manjira, also spelled Manjeera, is a stretch of river and reservoir near Sangareddy that supplies drinking water to Hyderabad. It is known for crocodiles and waterbirds, and it makes a good winter morning trip from the city. There is no jeep safari. You watch from the bank, visit the small nature centre and crocodile pond, and may find a boat running.",
+  "forest_types": [
+    "wetland"
+  ],
+  "forest_notes": "A reservoir with nine small islands, reed beds and marshy edges along about 36 km of the Manjira river.",
+  "flagship_species": [
+    "Mugger Crocodile",
+    "Painted Stork",
+    "Bar-headed Goose"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile",
+    "Freshwater turtles"
+  ],
+  "birds": {
+    "species_count": 303,
+    "resident": [
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Cotton Pygmy Goose",
+        "scientific": "Nettapus coromandelianus"
+      },
+      {
+        "name": "Eurasian Coot",
+        "scientific": "Fulica atra"
+      },
+      {
+        "name": "Black-crowned Night Heron",
+        "scientific": "Nycticorax nycticorax"
+      },
+      {
+        "name": "Little Egret",
+        "scientific": "Egretta garzetta"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Pochard",
+        "scientific": "Aythya ferina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Spoonbill",
+        "scientific": "Platalea leucorodia",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://telanganatoday.com/efforts-on-to-secure-ramsar-wetland-tag-for-manjeera-wildlife-sanctuary",
+      "https://en.wikipedia.org/wiki/Manjira_Wildlife_Sanctuary",
+      "https://sangareddy.telangana.gov.in/tourist-place/manjeera-wild-life-sanctuary/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is published, but one guide says it may close in heavy rain. Summers are hot and the water level drops. The river can rise fast in the rains.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://birdingplaces.eu/birdingplaces/india/manjeera-wildlife-sanctuary",
+      "https://sangareddy.telangana.gov.in/tourist-place/manjeera-wild-life-sanctuary/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Manjira reservoir, near Sangareddy",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Reservoir bank",
+        "Nature centre and crocodile pond"
+      ],
+      "nearest_railway": {
+        "name": "Shankarpalli",
+        "code": "SKP",
+        "distance_km": 50
+      },
+      "major_railway": {
+        "name": "Hyderabad Deccan",
+        "code": "HYB",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Rajiv Gandhi International, Hyderabad",
+        "iata": "HYD",
+        "distance_km": null
+      },
+      "highway": "NH 65 (Hyderabad to Zaheerabad) to Sangareddy",
+      "nearest_town": "Sangareddy (about 5 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking",
+      "boat"
+    ],
+    "slots": [
+      {
+        "name": "Birdwatching from the bank",
+        "time": "08:00–17:00",
+        "months": "All year, best November to March",
+        "note": "Travel guides give these or similar hours, and official pages give none. Morning light is best. There is no bird hide, so bring binoculars."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": 30,
+        "foreigner_inr": null,
+        "note": "Another guide gives ₹20, and ₹100 for foreign visitors.",
+        "as_of": "Travel blog, November 2025, not an official list"
+      }
+    ],
+    "extra_costs": "The same blog puts a boat ride at ₹100 to ₹150 a person when boats run.",
+    "advance_booking_window": null,
+    "first_step": "Go on a winter morning with your own car and binoculars, and ask at the gate if boats are running.",
+    "booking": {
+      "official_url": null,
+      "authority": "Telangana Forest Department",
+      "note": "There is no official online booking. Pay at the gate if a ticket is asked for. For boats, ring the state tourism helpline on 1800-425-46464 first, as boats do not always run.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://sangareddy.telangana.gov.in/tourist-place/manjeera-wild-life-sanctuary/",
+      "https://sangareddy.telangana.gov.in/tourist-place/manjeera-reservoir/",
+      "https://telanganatourism.gov.in/blog/Manjeera-wildlife.html",
+      "https://indiwildlife.blogspot.com/2025/11/manjeera-wildlife-sanctuary-telangana.html",
+      "https://tourism.telangana.gov.in/hotels/singoor"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Haritha Lake View Resort, Singur (Telangana Tourism)",
+        "address": "Singur dam, Sangareddy district, Telangana",
+        "phone": "1800-425-46464",
+        "website": "https://tourism.telangana.gov.in/hotels/singoor",
+        "note": "State tourism resort by Singur reservoir, about 35 km from Sangareddy. The number is the state tourism helpline, open 08:00 to 20:00."
+      }
+    ],
+    "sources": [
+      "https://tourism.telangana.gov.in/hotels/singoor",
+      "https://telanganatourism.gov.in/blog/singur-dam.html"
+    ]
+  },
+  "rules": [
+    "Never swim, wade or let children play at the water. Large crocodiles live here and people have been killed along this river.",
+    "Stay well back from the bank, above all where you see reeds or basking marks.",
+    "Do not throw anything into the water. It is drinking water for the city.",
+    "Do not feed or tease crocodiles, even in the pond.",
+    "Keep quiet so that resting birds are not scared."
+  ],
+  "confidence_notes": "Hours, tickets and boats here are not listed on any official page. Guides give closing times from 17:00 to 18:00 and tickets from ₹20 to ₹30. Boats may not be running when you visit, so plan to enjoy it from the bank. Crocodiles are not seen on every visit.",
+  "research_notes": "Crocodile estimates 300 to 500+ with no official count (Telangana Today). Fatal attacks in the river downstream reported (Telangana Today). Bird total: 303 species photographed incl. 117 migrants per Telangana Today Ramsar story; Wikipedia says 73. Distance from Sangareddy: 5 km state tourism, 7 km district reservoir page. District page gives Shankarpalli station at 50 km and airport 60 km from the dam, figures look rough. Ramsar listing was only a proposal; not confirmed. SKP and NH 65 general knowledge. Gate coordinates not found. CHECK 2026-12-31: Town distance changed from 7 to 5 km, as on the Sangareddy district page opened today; that page has no hours or prices. Added the heavy-rain closing from the November 2025 blog. Map point, area and year match Wikipedia. No 2026 closure found."
+}

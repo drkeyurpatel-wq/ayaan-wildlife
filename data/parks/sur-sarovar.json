@@ -320,28 +320,30 @@
         "item": "Entry, per person",
         "indian_inr": 30,
         "foreigner_inr": 350,
-        "note": "Pay at the gate counter.",
-        "as_of": "Agra district website, undated"
+        "note": "The district website calls these rates approximate. Pay at the gate counter.",
+        "as_of": "Agra district website, undated, seen December 2026"
       }
     ],
     "extra_costs": "Cars, two-wheelers and cameras may cost extra. Ask at the gate. A visit to the bear rescue centre is booked and paid for separately.",
     "advance_booking_window": null,
     "booking": {
-      "official_url": null,
+      "official_url": "https://ecotourism.up.gov.in/zoo/soorsarovar?category=4&destinationId=120",
       "authority": "Uttar Pradesh Forest Department (wildlife wing), Agra",
-      "note": "No booking is needed for the lake. Buy tickets at the gate. We could not confirm any online ticket site as official. Only the bear rescue centre must be booked ahead, with the charity Wildlife SOS on +91 96900 09792.",
-      "confirmed_official": false,
+      "note": "No booking is needed for the lake. Buy tickets at the gate: online tickets on the state wildlife site are still marked \"Coming Soon\". Only the bear rescue centre must be booked ahead, with the charity Wildlife SOS on +91 96900 09792.",
+      "confirmed_official": true,
       "online": false
     },
     "sources": [
       "https://agra.nic.in/tourist-place/sur-sarovar-keetham-bird-sanctuary/",
       "https://www.incredibleindia.gov.in/en/uttar-pradesh/agra/soor-sarovar-bird-sanctuary",
       "https://wildlifesos.org/volunteers-visitors-frequently-asked-questions/",
-      "https://wildlifesos.org/locations/agra-bear-rescue-facility/"
+      "https://wildlifesos.org/locations/agra-bear-rescue-facility/",
+      "https://ecotourism.up.gov.in/zoo/soorsarovar?category=4&destinationId=120"
     ],
     "collected_on": "2026-12-31",
     "last_verified": null,
-    "first_step": "No booking is needed for the lake. If you want to see the rescued bears, book that visit with Wildlife SOS first."
+    "first_step": "No booking is needed for the lake. If you want to see the rescued bears, book that visit with Wildlife SOS first.",
+    "compared_on": "2026-12-31"
   },
   "stays": {
     "premium": [
@@ -401,5 +403,5 @@
     "Do not play loud music"
   ],
   "confidence_notes": "Official websites give different hours, so arrive after 08:00 and leave by 17:30. Boat rides are mentioned in many guides, but in November 2026 boating was still only a plan, so do not count on it. The ticket prices have no date and may have gone up, so carry some extra cash. Building work to improve the site is planned. Bear centre visits cannot be arranged at the gate.",
-  "research_notes": "Written 2026-12-31. Area: 7.97 sq km from Incredible India, 7.13 sq km catchment on Wikipedia, Ramsar site 431 ha, original notified 403 ha with expansion to 804 ha in process (https://www.amarujala.com/uttar-pradesh/agra/major-boost-for-agra-ecology-sur-sarovar-bird-sanctuary-to-expand-to-804-hectares-2026-04-29). One travel site says open all year, another says 15 November to 30 June; the two UP pages give no season. Hours: agra.nic.in 07:00-17:30, Incredible India 08:00-18:00. An April 2026 blog gives ₹40 adult and ₹50 car parking. Boating and toy train planned: https://www.amarujala.com/uttar-pradesh/agra/agra-s-keetham-lake-to-be-developed-as-an-eco-tourism-spot-2026-11-03. Bird interpretation centre planned June 2026. Gate coordinates are the sanctuary's own (Wikipedia), not a surveyed gate. 2024 waterbird count: 59 species, 2,330 birds. Mammal list and chances are from general knowledge of the area, no official list seen. Holiday Inn number appears as +91-562-4233333 on two sites. Mango Hotels status in 2026 not confirmed. There is a small Keetham railway station near the lake, but its code and trains were not found. Python count (300+) is from Incredible India.\nChecked 2026-12-31: ubp.uplive.in/zoo/soorsarovar shows an online ticket page, but no government page was found naming it, so official_url stays null.\nChecked 2026-12-31: ₹30 and ₹350 and 07:00–17:30 confirmed on agra.nic.in. Wildlife SOS phone confirmed on its Get Involved page. Open with 28,000 to 30,000 birds on 22 December 2026 (Amar Ujala)."
+  "research_notes": "Written 2026-12-31. Area: 7.97 sq km from Incredible India, 7.13 sq km catchment on Wikipedia, Ramsar site 431 ha, original notified 403 ha with expansion to 804 ha in process (https://www.amarujala.com/uttar-pradesh/agra/major-boost-for-agra-ecology-sur-sarovar-bird-sanctuary-to-expand-to-804-hectares-2026-04-29). One travel site says open all year, another says 15 November to 30 June; the two UP pages give no season. Hours: agra.nic.in 07:00-17:30, Incredible India 08:00-18:00. An April 2026 blog gives ₹40 adult and ₹50 car parking. Boating and toy train planned: https://www.amarujala.com/uttar-pradesh/agra/agra-s-keetham-lake-to-be-developed-as-an-eco-tourism-spot-2026-11-03. Bird interpretation centre planned June 2026. Gate coordinates are the sanctuary's own (Wikipedia), not a surveyed gate. 2024 waterbird count: 59 species, 2,330 birds. Mammal list and chances are from general knowledge of the area, no official list seen. Holiday Inn number appears as +91-562-4233333 on two sites. Mango Hotels status in 2026 not confirmed. There is a small Keetham railway station near the lake, but its code and trains were not found. Python count (300+) is from Incredible India.\nChecked 2026-12-31: ubp.uplive.in/zoo/soorsarovar shows an online ticket page, but no government page was found naming it, so official_url stays null.\nChecked 2026-12-31: ₹30 and ₹350 and 07:00–17:30 confirmed on agra.nic.in. Wildlife SOS phone confirmed on its Get Involved page. Open with 28,000 to 30,000 birds on 22 December 2026 (Amar Ujala). CHECKED ON OFFICIAL PAGES 2026-12-31: district page confirms approx. 07:00 to 17:30, open all days, approx. 30 and 350, and that bear visits need booking with Wildlife SOS. Its online ticket link is the general ASI monument site, not used here. SECOND CHECK 2026-12-31: state page reread: online tickets marked Coming Soon."
 }

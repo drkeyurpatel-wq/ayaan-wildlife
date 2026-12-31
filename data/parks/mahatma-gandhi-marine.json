@@ -16,7 +16,7 @@
   },
   "area_sq_km": 281.5,
   "established": 1983,
-  "summary": "A 281.5 sq km marine park of about 15 forested islands (the Labyrinth and Twin groups) and the sea between them off the south-west coast of South Andaman, notified on 24 May 1983 to protect coral reefs and nesting sea turtles. Visitors go by permitted boat from Wandoor jetty to one island at a time, Jolly Buoy or Red Skin, for glass-bottom boat rides and snorkelling over fringing reefs. Mangrove creeks, seagrass beds and evergreen island forest complete the picture.",
+  "summary": "A 281.5 sq km marine park of about 15 forested islands (the Labyrinth and Twin groups) and the sea between them off the south-west coast of South Andaman, set up in 1983 to protect coral reefs and nesting sea turtles. Visitors need a permit and go by boat from Wandoor jetty to one island at a time, Jolly Buoy or Red Skin, for glass-bottom boat rides and snorkelling over fringing reefs. Mangrove creeks, seagrass beds and evergreen island forest complete the picture.",
   "forest_types": [
     "coastal_marine",
     "mangrove",
@@ -385,7 +385,8 @@
     "sources": [
       "https://www.andamantourism.gov.in/capital.php",
       "https://southandaman.nic.in/tourist-place/wandoor/",
-      "https://www.trawell.in/andaman-nicobar/andaman-islands/mahatma-gandhi-marine-national-park"
+      "https://www.trawell.in/andaman-nicobar/andaman-islands/mahatma-gandhi-marine-national-park",
+      "https://www.incredibleindia.gov.in/en/andaman-and-nicobar-islands/sri-vijaya-puram/mahatma-gandhi-marine-national-park"
     ]
   },
   "gates": [
@@ -417,31 +418,47 @@
         "name": "Day trip by boat from Wandoor",
         "time": "Boats leave about 08:30–10:30 and return by mid-afternoon",
         "months": "Jolly Buoy about Dec–May; Red Skin about May–Nov",
-        "note": "No jeep safari. The trip lasts about 4.5 hours in all, with a boat ride of around 45–60 minutes each way, a glass-bottom boat ride and snorkelling at the island. Not run on Mondays. Departure times are from travel guides."
+        "note": "The park is open 09:00 to 15:00 and closed on Mondays. The trip lasts about 4.5 hours, with a boat ride of around 45–60 minutes each way, a glass-bottom boat ride and snorkelling at the island. Departure times are from travel guides."
       }
     ],
     "prices": [
       {
-        "item": "Boat trip Wandoor to Jolly Buoy or Red Skin, per adult (boat fare ₹850 + entry ₹75 for Indians)",
-        "indian_inr": 925,
+        "item": "Park entry, per adult per day",
+        "indian_inr": 75,
         "foreigner_inr": 1000,
-        "note": "From the Andaman tourism tariff chart: boat fare ₹850 plus ₹75 entry; foreigners listed at ₹1,000 adult and ₹500 child. It is not clear whether the foreigner figure includes the boat fare. Chart is undated.",
+        "note": "The boat fare is extra.",
+        "as_of": "Forest Department fee list, undated, seen December 2026"
+      },
+      {
+        "item": "Park entry for a child, per day",
+        "indian_inr": 0,
+        "foreigner_inr": 500,
+        "note": "Free for Indian children aged 5 to 12.",
+        "as_of": "Forest Department fee list, undated, seen December 2026"
+      },
+      {
+        "item": "Boat from Wandoor to Jolly Buoy or Red Skin, per adult",
+        "indian_inr": 850,
+        "foreigner_inr": null,
+        "note": "With entry, an Indian adult pays about ₹925. No separate boat fare for foreign visitors is shown, so ask at the counter.",
         "as_of": "Andaman & Nicobar Tourism tariff chart, undated"
       },
       {
-        "item": "Forest Department park entry fee, per person per day",
-        "indian_inr": 50,
-        "foreigner_inr": null,
-        "note": "Indian child (5–12 years) ₹25. From Forest Department guidelines hosted on the tourism site; conflicts with the ₹75 in the tariff chart. Foreigner entry fee is given as ₹500 or ₹1,000 by different travel sites.",
-        "as_of": "A&N Forest Department guidelines PDF, undated"
+        "item": "Scuba diving in the park, per person per day",
+        "indian_inr": 500,
+        "foreigner_inr": 2000,
+        "note": "A Forest Department charge, on top of what the dive centre asks.",
+        "as_of": "Forest Department fee list, undated, seen December 2026"
       }
     ],
-    "extra_costs": "Operators usually charge separately for the glass-bottom boat ride and snorkelling (rates not found). Scuba diving inside the park is ₹500 per Indian and ₹1,000 per foreigner per day, according to Forest Department guidelines. Road transfer from Port Blair to Wandoor is extra.",
+    "extra_costs": "Operators usually charge separately for the glass-bottom boat ride and snorkelling. Road transfer from Port Blair to Wandoor is extra.",
     "advance_booking_window": "Permits are usually collected one to three days before the trip (sources differ); seats sell out in peak season.",
     "booking": {
-      "official_url": null,
+      "official_url": "https://forest.and.nic.in/WebPages/EntryPermit.html",
       "authority": "Department of Environment and Forests, Andaman and Nicobar Administration (permit) with the Directorate of Tourism single-window counter (permit and boat ticket)",
-      "note": "We found no official online booking. The Directorate of Tourism's single-window counter in Port Blair issues the forest permit and boat ticket together, before you go to Wandoor. Some guides also mention a counter at Wandoor. Carry photo ID. Plastic is not allowed on the islands. Closed on Mondays. Tourism department: https://www.andamantourism.gov.in/."
+      "note": "The link is the Forest Department's page on permits and fees. You cannot book online. The tourism office's single-window counter in Port Blair gives the forest permit and boat ticket together, before you go to Wandoor. Carry photo ID. Tourism office: 03192-232694.",
+      "confirmed_official": true,
+      "online": false
     },
     "sources": [
       "https://www.andamantourism.gov.in/capital.php",
@@ -449,10 +466,14 @@
       "https://www.andamantourism.gov.in/admin-pannel/whatsnew/1-58-TARIFF%20CHART%20FOR%20WATER%20SPORTS%20ACTIVITIES.pdf",
       "https://www.andamantourism.gov.in/Brochures/Annexure%20-%20III%20Scuba%20Diving%20Guidelines.pdf",
       "https://southandaman.nic.in/tourist-place/wandoor/",
-      "https://go2andaman.com/visit/jolly-buoy-island/"
+      "https://go2andaman.com/visit/jolly-buoy-island/",
+      "https://forest.and.nic.in/WebPages/EntryPermit.html",
+      "https://www.incredibleindia.gov.in/en/andaman-and-nicobar-islands/sri-vijaya-puram/mahatma-gandhi-marine-national-park",
+      "https://forest.and.nic.in/WebPages/Placesofinterest.html"
     ],
     "last_verified": null,
-    "collected_on": "2026-12-30"
+    "collected_on": "2026-12-30",
+    "compared_on": "2026-12-31"
   },
   "stays": {
     "premium": [
@@ -503,8 +524,8 @@
     "Closed on Mondays",
     "Follow boat crew instructions; trips are cancelled in rough weather"
   ],
-  "confidence_notes": "Prices are undated and sources disagree, even two government documents (₹50 or ₹75 for entry), so confirm them at the counter. Tourism pages say Jolly Buoy opens December to May and Red Skin May to November, but other guides differ, so ask which island is open. The Monday closure and boat times come from travel guides, not an official notice, so check both. Wandoor is quoted as 19 to 30 km from Port Blair, so leave early.",
-  "research_notes": "Coordinates, station/airport codes, highway numbers, IUCN categories and the species lists are from general reference knowledge and were not individually confirmed on a page. Marine park specifics: (1) Fees conflict even between two government documents (₹50 Forest entry vs ₹75 in the tourism tariff chart); both are undated, and travel sites quote foreigner fees of ₹500 or ₹1,000 and boat fares from ₹850 to ₹1,800+. Treat all prices as indicative. (2) No official online permit portal was found; official_url is null. (3) Island rotation: tourism pages say Jolly Buoy Dec–May and Red Skin May–Nov; other guides say mid-Nov to mid-May. Monday closure and boat departure times come from third-party guides, not an official notice. (4) Wandoor is 19–30 km from Port Blair depending on source (district site: about 29 km); airport distance 25 km is from one travel guide. Ship services to Haddo Wharf are general knowledge, not checked. (5) The 'mammals' list holds marine life as asked; species are those typical of South Andaman fringing reefs and were NOT confirmed species-by-species for this park in the search results. IUCN 'NE' marks groups rather than single assessed species. (6) Bird species count not found (a tourism-site figure of 271 is unsourced); the resident and migrant lists are general South Andaman coastal birds. (7) Island count is 15 (BirdLife, Incredible India) or about 20 (Wikipedia); coral types quoted as 50 or about 120. (8) No verifiable budget hotel, homestay or government rest house with address and phone was found near Wandoor.",
+  "confidence_notes": "The fee list and the boat tariff have no dates, so confirm the total at the counter. Tourism pages say Jolly Buoy opens December to May and Red Skin May to November, but other guides differ, so ask which island is open. Boat times come from travel guides. Wandoor is about 29 km from Port Blair, so leave early.",
+  "research_notes": "Coordinates, station/airport codes, highway numbers, IUCN categories and the species lists are from general reference knowledge and were not individually confirmed on a page. Marine park specifics: (1) Fees conflict even between two government documents (₹50 Forest entry vs ₹75 in the tourism tariff chart); both are undated, and travel sites quote foreigner fees of ₹500 or ₹1,000 and boat fares from ₹850 to ₹1,800+. Treat all prices as indicative. (2) No official online permit portal was found; official_url is null. (3) Island rotation: tourism pages say Jolly Buoy Dec–May and Red Skin May–Nov; other guides say mid-Nov to mid-May. Monday closure and boat departure times come from third-party guides, not an official notice. (4) Wandoor is 19–30 km from Port Blair depending on source (district site: about 29 km); airport distance 25 km is from one travel guide. Ship services to Haddo Wharf are general knowledge, not checked. (5) The 'mammals' list holds marine life as asked; species are those typical of South Andaman fringing reefs and were NOT confirmed species-by-species for this park in the search results. IUCN 'NE' marks groups rather than single assessed species. (6) Bird species count not found (a tourism-site figure of 271 is unsourced); the resident and migrant lists are general South Andaman coastal birds. (7) Island count is 15 (BirdLife, Incredible India) or about 20 (Wikipedia); coral types quoted as 50 or about 120. (8) No verifiable budget hotel, homestay or government rest house with address and phone was found near Wandoor. OFFICIAL PAGES 31 Dec 2026: Forest Department permit page settles entry at 75 and 1,000 (children free and 500) and scuba at 500 and 2,000, replacing the 50, 25 and 1,000 figures. National tourism site gives 09:00-15:00 and Mondays closed. The tourism department site would not open, so the 850 boat fare and the tourism office phone rest on earlier checks and search listings. SECOND CHECK 31 Dec 2026: Fees, scuba charge, 09:00 to 15:00 and Monday closing match official pages. Office phone 03192-232694 confirmed on the tourism department site.",
   "wet_kit": [
     "Swimwear and reef-safe sunscreen",
     "Sandals that can get wet"

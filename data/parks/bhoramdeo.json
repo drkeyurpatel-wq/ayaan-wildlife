@@ -16,7 +16,6 @@
   "area_sq_km": 352,
   "established": 2001,
   "summary": "Bhoramdeo is a hilly forest beside the old Bhoramdeo temple, on the wildlife corridor between Kanha and Achanakmar. A new jeep safari opened in May 2026 on a route of about 36 km, with local guides. A guided eco trail of about 6 km on foot runs at weekends. Expect forest views, deer and birds. Tigers do pass through, but few visitors will see one. Many families pair the safari with a temple visit.",
-  "alert": "The safari restarted in November 2026, but the official booking site has also shown a notice that bookings are paused. Get a confirmed slot before you travel.",
   "forest_types": [
     "moist_deciduous",
     "dry_deciduous"
@@ -132,7 +131,7 @@
       4,
       5
     ],
-    "closed_period": "The jeep safari stopped from 4 June to early November in 2026. Sanctuaries in Chhattisgarh close from mid-June to 1 October",
+    "closed_period": "The jeep safari stopped from 4 June to early November in 2026. Sanctuaries in Chhattisgarh close from mid-June to 1 October, but the weekend eco trail here ran in the rains in 2026.",
     "best_months": [
       11,
       12,
@@ -191,13 +190,26 @@
       "jeep",
       "walking"
     ],
-    "first_step": "Check that bookings are open on the sanctuary site, then phone to confirm your date.",
+    "first_step": "Phone the sanctuary to check that safaris are running, then book a date on its site.",
     "slots": [
       {
         "name": "Eco trail on foot",
         "time": "Arrive 08:00, back by 12:30",
         "months": "Saturday and Sunday, from July 2026",
-        "note": "Starts from the Eco Camp at the Kariyama gate. Phone first in the rains. Safari drive times are not published, so ask when you book."
+        "note": "Starts from the Eco Camp at the Kariyama gate. Phone first in the rains. Safari drive times are not published, so ask when you book.",
+        "in_months": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
       }
     ],
     "prices": [
@@ -214,7 +226,7 @@
     "booking": {
       "official_url": "https://bhoramdevwls.com/",
       "authority": "Kawardha Forest Division, Chhattisgarh Forest Department",
-      "note": "This is the site named by the state tourism board. It has shown a notice that bookings are paused, so check it first. Carry the same photo ID you booked with. Payments are not refunded. Sanctuary phone: +91 99937 03542. State tourism helpline: 1800 102 6415.",
+      "note": "The state tourism board names this site. It says bookings are open for visits from 5 November 2026, but the same page carries a message that bookings are paused. Phone before you pay: sanctuary +91 99937 03542, or state tourism helpline 1800 102 6415. Carry the photo ID you booked with. Payments are not refunded.",
       "confirmed_official": true
     },
     "sources": [
@@ -229,7 +241,8 @@
       "https://yuvachannel.com/eco-tourism-got-new-identity-in-bhoramdev-deputy-chief-minister-inaugurated-van-mahotsav-and-6-km-long-eco-trail/"
     ],
     "collected_on": "2026-12-31",
-    "last_verified": null
+    "last_verified": null,
+    "compared_on": "2026-12-31"
   },
   "stays": {
     "premium": [],
@@ -270,6 +283,6 @@
     "Keep quiet near animals",
     "No littering"
   ],
-  "confidence_notes": "News reports in November 2026 say the safari is running again, but the booking site has also shown a pause notice. Do not travel for the safari until you have a confirmed slot, price and time. Ignore older pages with fees from before the 2026 safari began. Raipur is the main airport and station, about 120 to 150 km away, so plan a night nearby. If the safari is off, the temple is still worth the trip.",
-  "research_notes": "Centre from Wikipedia ('Bhoramdev Wildlife Sanctuary'). Gate coordinates are those of the temple (22.12, 81.15), which reports place next to the gate; the exact gate point is not confirmed. Safari opened 2-3 May 2026, paused 4 June for rain, over 480 visitors in the first month. The booking site says visits from 5 November 2026, and Patrika and Haribhoomi report it reopened, but the same booking site also showed bookings paused; the date of that notice is not known. Statewide reopening was 2 October 2026, but this safari returned in November, so October and June are not listed as open. The site also names a Durduri zone. Tiger family seen February 2026 (ETV). Not a tiger reserve: the plan was discussed in 2025 and not notified. Bird totals conflict: 100+ (draft eco-sensitive zone notice), 150+, and 250+ (forest department survey notice), so left null. No migrant list found. Distances conflict: district site says about 150 km to Raipur airport and station from the sanctuary, Wikipedia says 134 km from the temple, another official page about 120 km for the station. Raipur road 116 km from Kawardha. Bilaspur (BSP) is a similar distance. Baiga Ethnic Resort: hut 2,400 and valley view 3,000 on the state site in 2026; a third-party page gives 94248 77975, not used. Older blog fees of 100 and 200 not used. CHECK 2026-12-31: Safari restart confirmed: report of 18 November 2026 quoting the forest officer. The pause notice on bhoramdevwls.com is undated and may be old, so the alert now says both. Eco trail: 6 km, Saturdays and Sundays from July 2026, 1,000 per person (several news reports); start given as 4 or 11 July. It was running while other sanctuaries were shut, so July to October are partly open; no end date found. Sanctuary phone, centre, area and year confirmed. Jeep fare and drive times still not found."
+  "confidence_notes": "The booking site says safaris are open from 5 November 2026, but the same page also carries a message that bookings are paused. It may be old. Do not travel for the safari until you have a confirmed slot, price and time. The jeep fare and drive times are not published. Raipur is the main airport and station, about 120 to 150 km away, so plan a night nearby.",
+  "research_notes": "Centre from Wikipedia ('Bhoramdev Wildlife Sanctuary'). Gate coordinates are those of the temple (22.12, 81.15), which reports place next to the gate; the exact gate point is not confirmed. Safari opened 2-3 May 2026, paused 4 June for rain, over 480 visitors in the first month. The booking site says visits from 5 November 2026, and Patrika and Haribhoomi report it reopened, but the same booking site also showed bookings paused; the date of that notice is not known. Statewide reopening was 2 October 2026, but this safari returned in November, so October and June are not listed as open. The site also names a Durduri zone. Tiger family seen February 2026 (ETV). Not a tiger reserve: the plan was discussed in 2025 and not notified. Bird totals conflict: 100+ (draft eco-sensitive zone notice), 150+, and 250+ (forest department survey notice), so left null. No migrant list found. Distances conflict: district site says about 150 km to Raipur airport and station from the sanctuary, Wikipedia says 134 km from the temple, another official page about 120 km for the station. Raipur road 116 km from Kawardha. Bilaspur (BSP) is a similar distance. Baiga Ethnic Resort: hut 2,400 and valley view 3,000 on the state site in 2026; a third-party page gives 94248 77975, not used. Older blog fees of 100 and 200 not used. CHECK 2026-12-31: Safari restart confirmed: report of 18 November 2026 quoting the forest officer. The pause notice on bhoramdevwls.com is undated and may be old, so the alert now says both. Eco trail: 6 km, Saturdays and Sundays from July 2026, 1,000 per person (several news reports); start given as 4 or 11 July. It was running while other sanctuaries were shut, so July to October are partly open; no end date found. Sanctuary phone, centre, area and year confirmed. Jeep fare and drive times still not found.\nOFFICIAL PAGES OPENED 2026-12-31: bhoramdevwls.com opened: banner says bookings are open for visits from 5 November 2026 and the calendar showed dates from 31 December to 19 February. The wording 'All bookings have been paused by the department' is still in the page, but among hidden pop-up messages (errors and so on), so it does not look live; the alert was taken out and a mild warning kept. No booking was tried. Phone, two-week advice and eco trail times (08:00 to 12:30) confirmed. No fare. The site names 'Durduri Zone / Kariyama Gate'. The department's booking list links to this site.\nSECOND CHECK 2026-12-31: site re-read. The open banner and calendar are there, and so is 'All bookings have been paused by the department!', next to an ID card error message that is clearly a pop-up. The pause text is probably a dormant pop-up, but this is not proven. The earlier claim that it was shown 'earlier' had no basis, because both are on the page today. Alert left out since news reports a November restart, but the text now says both and puts the phone call first. No fare or times, so last_verified stays null."
 }

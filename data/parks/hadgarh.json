@@ -1,0 +1,197 @@
+{
+  "slug": "hadgarh",
+  "name": "Hadagarh Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary (1978)",
+    "Part of Mayurbhanj Elephant Reserve"
+  ],
+  "state": "Odisha",
+  "districts": [
+    "Keonjhar",
+    "Mayurbhanj"
+  ],
+  "center": {
+    "lat": 21.29,
+    "lng": 86.32
+  },
+  "area_sq_km": 191.06,
+  "established": 1978,
+  "alert": "The top of Hadagarh dam was locked to visitors in 2024 until further notice, and we do not know if it has reopened. Ask the wildlife office in Anandapur before you go.",
+  "summary": "Hadagarh is a ring of forested hills around a big reservoir on the Salandi river, linked to the forests of Similipal and Kuldiha. Most people come for the lake views and a winter picnic near the dam. There is no jeep safari that we know of. Elephants, leopards and muggers live here, but casual visitors rarely see them. Pick a winter day, go with your own or a hired car, and keep to the reservoir side unless the forest staff say otherwise.",
+  "forest_types": [
+    "moist_deciduous",
+    "wetland"
+  ],
+  "forest_notes": "Mixed deciduous forest with sal on the Baula hills, around the Salandi reservoir.",
+  "flagship_species": [
+    "Asian Elephant",
+    "Mugger Crocodile",
+    "Indian Leopard"
+  ],
+  "mammals": [
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Fishing Cat",
+      "scientific": "Prionailurus viverrinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile"
+  ],
+  "birds": {
+    "species_count": 156,
+    "resident": [],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hadgarh_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "No official closing dates are published. The forest department recommends October to March.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://wildlife.odisha.gov.in/wildlife-unit-details?unitId=68740ffaadf3cfe6dae13fd7",
+      "https://dot.odishatourism.gov.in/?q=node/77"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Hadagarh dam and reservoir side",
+      "lat": 21.29,
+      "lng": 86.32,
+      "zones": [
+        "Reservoir viewpoints",
+        "Picnic area"
+      ],
+      "nearest_railway": {
+        "name": "Bhadrak",
+        "code": "BHC",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Jajpur Keonjhar Road",
+        "code": "JJKR",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Biju Patnaik International, Bhubaneswar",
+        "iata": "BBI",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Anandapur"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Call the wildlife office in Anandapur and ask if the dam and forest road are open to visitors.",
+    "slots": [],
+    "prices": [],
+    "extra_costs": "You need your own or a hired car. A small vehicle fee may be charged at the forest gate.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Odisha Forest, Environment and Climate Change Department, Keonjhar Wildlife Division (Anandapur)",
+      "note": "There is no online booking that we know of. Call the Keonjhar Wildlife Division in Anandapur on 06731-220322 before you travel, and ask about permission if you want to go beyond the reservoir.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://dot.odishatourism.gov.in/?q=node/77",
+      "https://wildlife.odisha.gov.in/wildlife-unit-details?unitId=68740ffaadf3cfe6dae13fd7",
+      "https://www.orissapost.com/hadagarh-dam-locked-for-tourists/",
+      "https://eodisha.in/hadagarh-reservoir-keonjhar/",
+      "https://kendujhar.odisha.gov.in/sites/default/files/2024-12/5949_0001.pdf"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Do not swim in the reservoir, as crocodiles live there",
+    "Leave before dusk, when elephants move",
+    "Do not climb locked gates at the dam",
+    "Take all picnic litter home",
+    "Never approach elephants for a photo"
+  ],
+  "confidence_notes": "Call before you set out, because the dam may still be locked. We could not confirm any fee, gate hours or boat ride. There is no good place to stay close by that we can recommend with a phone number, so treat this as a day trip from Bhadrak or Anandapur. The forest department names Jajpur Keonjhar Road as the nearest station, but Bhadrak looks nearer on the map.",
+  "research_notes": "Except for Wikipedia pages, sources were read as summaries and not opened in full (their hosts are blocked here), so prices, times and phones need a direct check. Wikipedia was read directly: 21.289, 86.320, 191.05 sq km, notified 3 or 6 December 1978, 156 bird species marked citation needed. The dam closure is from OrissaPOST and a report of 2 July 2024; no reopening news found. State page says Jajpur-Keonjhar Road is about 30 km away, but straight-line distance is near 49 km while Bhadrak is about 31 km, so distances are null. DFO phone from an old state tourism page. An inspection bungalow, Salandi Nilaya, is mentioned with booking through the Salandi irrigation engineer at Anandapur; no phone, so not listed. The sanctuary may now be under a different division (Anandapur). Tiger and wolf from Wikipedia and the state page. Name also spelt Hadgarh. Poaching deaths of elephants reported by OrissaPOST, undated. No named birds were sourced. Second check, 31 December 2026: State wildlife page opened: 191.06 sq km, notified 6 December 1978, run by the Keonjhar (Wildlife) Division. Phone changed to that division at Anandapur (06731-220322), read on its own letter of December 2024; the old number belongs to the territorial division in Keonjhar. Panthanivas Keonjhar removed: 119 km away and its number could not be confirmed. No news of the dam reopening found, so the alert stays."
+}

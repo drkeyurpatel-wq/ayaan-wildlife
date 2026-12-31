@@ -256,7 +256,7 @@
       "nearest_airport": {
         "name": "Swami Vivekananda, Raipur",
         "iata": "RPR",
-        "distance_km": 175
+        "distance_km": 199
       },
       "highway": "Bilaspur–Kota–Achanakmar road",
       "nearest_town": "Kota (15 km)"
@@ -311,25 +311,31 @@
         "item": "Gypsy, whole vehicle, one round",
         "indian_inr": 3500,
         "foreigner_inr": null,
-        "note": "Usually up to 6 people.",
-        "as_of": "2026-27 season (November 2026 news report)"
+        "note": "Up to 6 people. Sold from both gates.",
+        "as_of": "Reserve booking site, December 2026"
       },
       {
         "item": "Larger 'Maharani' safari vehicle, one round",
         "indian_inr": 5000,
         "foreigner_inr": null,
-        "note": "The more common vehicle on the Keonchi route.",
-        "as_of": "2026-27 season (November 2026 news report)"
+        "note": "Sold from both gates.",
+        "as_of": "Reserve booking site, December 2026"
+      },
+      {
+        "item": "'Yodha' mini truck, one round",
+        "indian_inr": 5500,
+        "foreigner_inr": null,
+        "note": "Sold from Shivtarai gate only.",
+        "as_of": "Reserve booking site, December 2026"
       }
     ],
-    "extra_costs": "Entry, guide and camera charges may be extra. Travel sites disagree on the entry fee, especially for foreign visitors, so ask for the full amount before you go.",
+    "extra_costs": "The booking site does not say if entry, guide or camera charges are included. Travel sites disagree on the entry fee, especially for foreign visitors, so ask for the full amount before you pay.",
     "advance_booking_window": null,
     "booking": {
       "official_url": "https://achanakmartigerreserve.com/booking/",
       "authority": "Achanakmar Tiger Reserve, Chhattisgarh Forest Department",
-      "note": "This is the booking site named by the National Tiger Conservation Authority, but it has shown a notice that online booking is temporarily closed. Book by phone instead: 81097 40012 or 70679 12356.",
-      "confirmed_official": true,
-      "online": false
+      "note": "This is the reserve's own booking site, named by the National Tiger Conservation Authority. It sells vehicles from the Shivtarai and Keonchi gates. Arrive at least 45 minutes before your slot, as latecomers can lose the booking. If the site does not work, phone 81097 40012.",
+      "confirmed_official": true
     },
     "sources": [
       "https://ntca.gov.in/tiger-reserves/",
@@ -340,10 +346,15 @@
       "https://www.inhnews.in/news/achanakmar-tiger-reserve-open-for-tourists-november-1-new-safari-facilities",
       "https://cgkhoj.com/achanakmar-wildlife-sanctuary-safari-booking-guide-time/",
       "https://gotirupati.com/achanakmar-jeep-safari/",
-      "https://india-guide.in/destinations/achanakmar/wildlife/"
+      "https://india-guide.in/destinations/achanakmar/wildlife/",
+      "https://achanakmartigerreserve.com/booking/product/jungle-safari-in-gypsy-entry-from-shivtarai-gate/",
+      "https://achanakmartigerreserve.com/tourist-zone/",
+      "https://ntca.gov.in/contact-us/",
+      "https://www.forest.cg.gov.in/posts/online-booking"
     ],
     "collected_on": "2026-12-30",
-    "last_verified": null
+    "last_verified": null,
+    "compared_on": "2026-12-31"
   },
   "stays": {
     "premium": [
@@ -384,8 +395,10 @@
     "No night safari is allowed",
     "Stay in the vehicle",
     "No plastic or litter",
-    "Do not stop or feed animals on the forest road"
+    "Do not stop or feed animals on the forest road",
+    "Take the official guide with you",
+    "No smoking, matches or lighters"
   ],
-  "confidence_notes": "We could not confirm the entry fee or any rate for foreign visitors, so ask for the full amount when you phone. Safari hours come from travel guides and shift with sunrise and sunset. The Forest Department says the season ends on 30 June, but some guides say safaris stop on 31 May, so check before a June trip. If the booking numbers do not answer, try the Field Director's office in Bilaspur on 07752-260070.",
-  "research_notes": "BOOKING: online booking was shown as temporarily closed, so phone before you travel. Field Director's office, Bilaspur: 07752-260070. PRICES: vehicle rates are from November 2026 news reports; the entry fee and any foreign visitor rate were not confirmed. TIMES: the reserve's official timetable was not confirmed; the hours shown are from travel guides and shift with sunrise and sunset. SEASON: the Forest Department page says 1 November – 30 June; some guides say safaris end on 31 May, so check before a June trip. TIGERS: about ten use the reserve according to a March 2026 report; higher numbers on some sites are not supported. AREA: 557.55 sq km is the wildlife sanctuary; the tiger reserve with its buffer is larger, but its size was not confirmed. AIR: Bilaspur has its own small airport with limited flights; Raipur is the dependable choice, and its distance here is from Raipur city. GATES: exact positions were not confirmed. The reserve is a BirdLife site for Indian peafowl and rain quail; the other birds, and all migrant months, are typical of central Indian sal forest rather than a confirmed site list."
+  "confidence_notes": "Safari hours come from travel guides and shift with sunrise and sunset, so follow the time on your booking. The entry fee and any foreign visitor rate are not confirmed, so ask for the full amount before you pay. The reserve says its season runs from November to June, but some guides say safaris stop on 31 May, so check before a June trip. If the booking number does not answer, try the Field Director's office in Bilaspur on 07752-260070.",
+  "research_notes": "BOOKING: online booking was shown as temporarily closed when first researched; see the last entry. Field Director's office, Bilaspur: 07752-260070. PRICES: vehicle rates are from November 2026 news reports; the entry fee and any foreign visitor rate were not confirmed. TIMES: the reserve's official timetable was not confirmed; the hours shown are from travel guides and shift with sunrise and sunset. SEASON: the Forest Department page says 1 November – 30 June; some guides say safaris end on 31 May, so check before a June trip. TIGERS: about ten use the reserve according to a March 2026 report; higher numbers on some sites are not supported. AREA: 557.55 sq km is the wildlife sanctuary; the tiger reserve with its buffer is larger, but its size was not confirmed. AIR: Bilaspur has its own small airport with limited flights; Raipur is the dependable choice, and its distance here is from Raipur city. GATES: exact positions were not confirmed. The reserve is a BirdLife site for Indian peafowl and rain quail; the other birds, and all migrant months, are typical of central Indian sal forest rather than a confirmed site list.\nOFFICIAL PAGES OPENED 2026-12-31: booking page lists Gypsy 3,500, Maharani 5,000 and Yodha mini truck 5,500 at Shivtarai, Gypsy and Maharani at Keonchi, all with a Book Now button and no pause notice, so online is no longer false. No booking was tried and slots were not visible. Product page: up to 6 persons, arrive 45 minutes early. Contact page shows only 81097 40012; 70679 12356 is gone, so removed. Tourist zone page: open November to June, closed July to October, Raipur airport 198.7 km from the gates (was 175 from the city), Bilaspur station 74.8 km there and about 60 km on the home page, against 50 here; left. NTCA contact page confirms 07752-260070.\nSECOND CHECK 2026-12-31: booking and product pages re-read. Gypsy 3,500, Maharani 5,000, Yodha 5,500 (Shivtarai only), up to 6 people, 45-minute arrival, guide and smoking rules match. Official pages give no safari hours or entry fee, so last_verified stays null."
 }

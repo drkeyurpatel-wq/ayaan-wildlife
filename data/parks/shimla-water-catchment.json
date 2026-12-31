@@ -1,0 +1,268 @@
+{
+  "slug": "shimla-water-catchment",
+  "name": "Shimla Water Catchment Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area (BirdLife)",
+    "Key Biodiversity Area"
+  ],
+  "state": "Himachal Pradesh",
+  "districts": [
+    "Shimla"
+  ],
+  "center": {
+    "lat": 31.1,
+    "lng": 77.24
+  },
+  "area_sq_km": 10.25,
+  "established": 1958,
+  "summary": "Quiet deodar and oak forest just outside Shimla, kept safe for over a century because the town drinks its water. There is no safari. Families walk or cycle a level forest road of about 7 to 8 km from the gate to the old Seog rest house, listening for pheasants and woodpeckers. An easy half day.",
+  "forest_types": [
+    "montane_temperate"
+  ],
+  "forest_notes": "Tall deodar, blue pine, spruce and oak at about 1,900 to 2,600 m.",
+  "flagship_species": [
+    "Koklass Pheasant",
+    "Kalij Pheasant",
+    "Himalayan Goral"
+  ],
+  "mammals": [
+    {
+      "name": "Central Himalayan Langur",
+      "scientific": "Semnopithecus schistaceus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Yellow-throated Marten",
+      "scientific": "Martes flavigula",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Koklass Pheasant",
+        "scientific": "Pucrasia macrolopha"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Himalayan Woodpecker",
+        "scientific": "Dendrocopos himalayensis"
+      },
+      {
+        "name": "Great Barbet",
+        "scientific": "Psilopogon virens"
+      },
+      {
+        "name": "Red-billed Blue Magpie",
+        "scientific": "Urocissa erythroryncha"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      3,
+      4,
+      5,
+      6,
+      10,
+      11
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/shimla-water-catchment-wildlife-sanctuary-iba-india/text",
+      "https://www.keybiodiversityareas.org/site/factsheet/18169",
+      "https://wildtrails.in/?p=3975"
+    ]
+  },
+  "season": {
+    "open_months": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No official closing dates. A local hotel gives the walking season as March to December. January and February can bring snow and ice.",
+    "best_months": [
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "weekly_closure": "Monday, according to visitor guides",
+    "no_official_closure": true,
+    "sources": [
+      "https://www.trawell.in/himachal/shimla/shimla-water-catchment-wildlife-sanctuary",
+      "https://chapslee.co.in/pages/day-trips.php",
+      "https://dailypioneer.com/exotica/forest-bathing-in-the-himalayas"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Forest check post on the Shimla to Kufri road",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Forest road to Seog rest house, about 7 to 8 km one way"
+      ],
+      "nearest_railway": {
+        "name": "Shimla (narrow gauge)",
+        "code": "SML",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Kalka",
+        "code": "KLK",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Chandigarh",
+        "iata": "IXC",
+        "distance_km": null
+      },
+      "highway": "NH 5, the Shimla to Kufri road",
+      "nearest_town": "Shimla"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking",
+      "bicycle"
+    ],
+    "first_step": "Ask your hotel to check the day before if you need a permit. Then go to the forest check post in the morning with photo ID.",
+    "slots": [
+      {
+        "name": "Forest walk or cycle ride",
+        "time": "10:00–16:00",
+        "months": "March to December",
+        "note": "Guides give these hours and say it is shut on Monday. Walk part of the way and turn back if children tire. Be out before closing."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person per day (first 3 days)",
+        "indian_inr": 300,
+        "foreigner_inr": 600,
+        "note": "Statewide rate for Himachal's parks and sanctuaries. School students pay half and under-fives go free. Phone photos are included. Older guides show ₹150 or less here.",
+        "as_of": "June 2026"
+      },
+      {
+        "item": "Entry, per person per day (after 3 days)",
+        "indian_inr": 500,
+        "foreigner_inr": 1000,
+        "note": "Same statewide rates.",
+        "as_of": "June 2026"
+      }
+    ],
+    "extra_costs": "The 2026 state rates also list ₹1,000 a day for a light vehicle and ₹2,000 for a heavy one. A professional still camera costs extra, so ask if yours counts. Cycle hire is separate, and we found no current price.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Himachal Pradesh Forest Department, Wildlife Wing",
+      "note": "There is no online booking that we could confirm. Tickets are given at the forest check post. One guide says visitor numbers are limited each day and a permit may be needed a day ahead, so ask your hotel to check with the forest office in Shimla.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.etvbharat.com/en/state/visiting-himachals-wildlife-sanctuaries-and-national-parks-gets-costlier-under-new-rules-enn26061103669",
+      "https://www.southasiatraveljournal.com/himachal-pradesh-doubles-entry-fees-for-wildlife-sanctuaries/",
+      "https://ianslive.in/himachal-congress-govts-decision-to-double-wildlife-parks-fee-sparks-political-storm--20260614160004",
+      "https://refuje.com/blog/himachal-pradesh-permits-2026-guide",
+      "https://www.trawell.in/himachal/shimla/shimla-water-catchment-wildlife-sanctuary",
+      "https://chapslee.co.in/pages/day-trips.php",
+      "https://praveenmusafir.com/himachal-pradesh/shimla/shimla-water-catchment-sanctuary/",
+      "https://dailypioneer.com/exotica/forest-bathing-in-the-himalayas",
+      "https://spitiwildlifedivision.in/wp-content/uploads/2026/07/Permission-Proforma-1.pdf",
+      "https://eiacp.moef.gov.in/file/PA_Information_WLS1764326529117658.pdf"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Wildflower Hall, An Oberoi Resort",
+        "address": "Chharabra, Shimla 171012",
+        "phone": "+91 177 264 8585",
+        "website": "https://www.oberoihotels.com/hotels-in-shimla-wfh/",
+        "note": "Luxury hotel close to the sanctuary."
+      },
+      {
+        "name": "Chapslee",
+        "address": "Shimla",
+        "phone": null,
+        "website": "https://chapslee.co.in/",
+        "note": "Heritage house in Shimla that arranges walks in the sanctuary."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "HPTDC The Peterhof",
+        "address": "Chaura Maidan, Shimla 171004",
+        "phone": "0177-2812236",
+        "website": "https://hptdc.hp.gov.in/hotel-detail/14",
+        "note": "State hotel in Shimla."
+      },
+      {
+        "name": "HPTDC Holiday Home",
+        "address": "Shimla 171001",
+        "phone": "0177-2812890",
+        "website": "https://hptdc.hp.gov.in/all-hotels",
+        "note": "State hotel in Shimla."
+      }
+    ],
+    "sources": [
+      "https://oberoihotels.com/hotels-in-shimla-wfh/restaurants/the-restaurant",
+      "https://chapslee.co.in/pages/day-trips.php",
+      "https://hptdc.hp.gov.in/hotel-detail/14",
+      "https://hptdc.hp.gov.in/all-hotels"
+    ]
+  },
+  "rules": [
+    "Stay on the forest road",
+    "Never swim in or dirty the streams, as this is drinking water",
+    "Do not feed or tease monkeys",
+    "No loud music",
+    "Take all rubbish home"
+  ],
+  "confidence_notes": "Guides disagree on the hours, the fee, the closing day and whether you need a permit a day before. Ask your hotel to phone the forest office the day before you go, avoid Monday, and carry cash for the higher 2026 state fee. After snow or a storm the forest road may be shut.",
+  "research_notes": "Centre is the KBA point 31.1000, 77.2417. Year of notification not confirmed, left null (sources give 1958 and later). Daily Pioneer says Rs 150 and open Monday to Sunday; Trawell says 10 to 4 and closed Monday; a 2023 guide gives Rs 150 Indian adult, 50 student, 300 foreigner. The June 2026 state rise was not confirmed for this gate. One old source asks for permission from the Municipal Commissioner. One source says cars can go to Seog on a permit. Seog is about 7 to 8 km from the gate, one source says 13. BirdLife: koklass density from a 1979 count and a list of only seven species. Woodpecker name on WildTrails is Himalayan Pied. Barbet and magpie are common Shimla birds, not from a checked list. Mammals from travel guides and range. Holiday Home phone range is 0177-2812890 to 95. Checked 2026-12-31: (1) Year set to 1958 (notified 29 July 1958; environment ministry list). (2) Asiatic black bear removed: only travel sites name a bear and they disagree on which one. (3) Hours conflict (10 to 4, or 9 to 5 with no closing day), now said in the visitor note. (4) Wildflower Hall: the state owns it and Oberoi won a 35-year licence in 2026, so recheck that it is running. (5) State fees confirmed on an official Himachal wildlife form, July 2026."
+}

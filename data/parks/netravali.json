@@ -1,0 +1,372 @@
+{
+  "slug": "netravali",
+  "name": "Netravali Wildlife Sanctuary, Goa",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife sanctuary (1999)",
+    "Important Bird Area"
+  ],
+  "state": "Goa",
+  "districts": [
+    "South Goa",
+    "Kushavati"
+  ],
+  "center": {
+    "lat": 15.09,
+    "lng": 74.22
+  },
+  "area_sq_km": 211,
+  "established": 1999,
+  "summary": "Tall green forest in the hills of south-east Goa, about 45 km from Margao. The main outing is to the Savari or Mainapi waterfall, by shared jeep with the Goa Forest Development Corporation or on foot. The jeep is a ride to a waterfall, not a big-animal safari. Come for birds, butterflies, giant squirrels and the bubbling temple pond in the village.",
+  "forest_types": [
+    "moist_deciduous",
+    "semi_evergreen",
+    "tropical_wet_evergreen"
+  ],
+  "forest_notes": "Moist forest on the slopes and evergreen forest in the valleys, with rare freshwater swamps of wild nutmeg trees.",
+  "flagship_species": [
+    "Indian Giant Squirrel",
+    "Gaur",
+    "Great Hornbill"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Black-footed Gray Langur",
+      "scientific": "Semnopithecus hypoleucos",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Malabar Pit Viper",
+    "King Cobra",
+    "Malabar Tree Nymph butterfly",
+    "Southern Birdwing butterfly",
+    "Many kinds of frog in the rains"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Nilgiri Wood Pigeon",
+        "scientific": "Columba elphinstonii"
+      },
+      {
+        "name": "Sri Lanka Frogmouth",
+        "scientific": "Batrachostomus moniliger"
+      },
+      {
+        "name": "Grey-headed Bulbul",
+        "scientific": "Brachypodius priocephalus"
+      },
+      {
+        "name": "White-bellied Blue Flycatcher",
+        "scientific": "Cyornis pallidipes"
+      },
+      {
+        "name": "White-bellied Treepie",
+        "scientific": "Dendrocitta leucogastra"
+      },
+      {
+        "name": "Rufous Babbler",
+        "scientific": "Argya subrufa"
+      },
+      {
+        "name": "Malayan Night Heron",
+        "scientific": "Gorsachius melanolophus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Southern India and Sri Lanka",
+        "flyway": null
+      },
+      {
+        "name": "Indian Paradise Flycatcher",
+        "scientific": "Terpsiphone paradisi",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern India and the Himalayan foothills",
+        "flyway": null
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas and northern Asia",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and northern Asia",
+        "flyway": "Himalayan altitudinal"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Netravali_Wildlife_Sanctuary",
+      "https://forest.goa.gov.in/node/1192"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No fixed closure is announced. In the rains, trips stop on bad days, and going into the water at waterfalls has been banned. In July 2023 Goa shut all its sanctuaries for a time after two people drowned at Mainapi.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://goafdc.goa.gov.in/nature-safari/",
+      "https://digitalgoa.com/south-goa-admin-cracks-down-on-risky-monsoon-water-activities-60-day-ban-imposed/",
+      "https://www.thestatesman.com/india/goa-prohibits-entry-to-wildlife-sanctuaries-waterfalls-1503199629.html",
+      "https://www.thegoan.net/goa-news/two-drown-at-waterfall-in-netravali/101229.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Netravali forest gate and Sylvan Canteen",
+      "lat": 15.09,
+      "lng": 74.21,
+      "zones": [
+        "Jeep rides and walks to Savari and Mainapi waterfalls"
+      ],
+      "nearest_railway": {
+        "name": "Madgaon Junction",
+        "code": "MAO",
+        "distance_km": 45
+      },
+      "major_railway": {
+        "name": "Madgaon Junction",
+        "code": "MAO",
+        "distance_km": 45
+      },
+      "nearest_airport": {
+        "name": "Goa International Airport (Dabolim)",
+        "iata": "GOI",
+        "distance_km": 65
+      },
+      "highway": "Margao–Quepem–Rivona road",
+      "nearest_town": "Sanguem; Margao (45 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Jeep to Savari or Mainapi waterfall",
+        "time": "07:00–16:30",
+        "months": "Best Oct to Mar",
+        "note": "One waterfall per ticket. There is a short walk at the end."
+      },
+      {
+        "name": "Walk to Savari waterfall",
+        "time": "08:00–16:00",
+        "months": "Best Oct to Mar",
+        "note": "A forest walk of several hours. Start in the morning."
+      },
+      {
+        "name": "Walk to Mainapi waterfall",
+        "time": "08:00–14:00",
+        "months": "Best Oct to Mar",
+        "note": "It closes earlier than Savari, so start first thing. Ask if it suits your children."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Jeep trip to one waterfall, per person",
+        "indian_inr": 570,
+        "foreigner_inr": null,
+        "note": "Covers the jeep at ₹400, forest entry at ₹100, a ₹50 fee and tax. Foreign visitors should ask for their rate.",
+        "as_of": "Goa Forest Development Corporation website, seen December 2026"
+      }
+    ],
+    "extra_costs": "A taxi from Margao or the beaches and back is extra. Carry water and snacks.",
+    "advance_booking_window": "A jeep takes up to six people and goes only when enough have booked, usually three or four.",
+    "booking": {
+      "official_url": "https://goafdc.goa.gov.in/nature-safari/",
+      "authority": "Goa Forest Development Corporation, with the Goa Forest Department",
+      "note": "Book the jeep on the corporation's website or at the Netravali Sylvan Canteen. Call +91 832 668 9067 to check that trips are running and how many people are needed. For forest permission, call the Margao wildlife office on 0832-2756980.",
+      "confirmed_official": true,
+      "online": true
+    },
+    "sources": [
+      "https://goafdc.goa.gov.in/nature-safari/",
+      "https://goafdc.goa.gov.in/?p=11476",
+      "https://forest.goa.gov.in/node/1188",
+      "https://goa-tourism.com/water-bodies/netravali-lake-budbudyanche-taley/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": "2026-12-31"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The Postcard Hideaway",
+        "address": "House No. 373, Jaquem, Netravali, Sanguem 403704",
+        "phone": null,
+        "website": "https://www.postcardresorts.com/hotels/the-postcard-hideaway-goa",
+        "note": "Small luxury hotel beside the forest. One listing says it is for adults only, so families should ask first."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Tanshikar Spice Farm cottages",
+        "address": "Netravali, Sanguem 403704",
+        "phone": null,
+        "website": null,
+        "note": "Family spice farm with about 15 cottages, farm tours and home-cooked Goan food."
+      }
+    ],
+    "sources": [
+      "https://www.postcardresorts.com/hotels/the-postcard-hideaway-goa",
+      "https://www.thegoan.net/brandgoa/tanshikar-spice-farm-a-package-for-rejuvenation/124986.html"
+    ]
+  },
+  "rules": [
+    "Do not swim at the waterfalls. People have drowned here.",
+    "Turn back at once if the stream rises or turns brown.",
+    "Wear shoes with grip and watch for snakes.",
+    "No plastic, alcohol or loud music.",
+    "Stay with your guide or group.",
+    "Skip the walk if you have breathing or other health problems."
+  ],
+  "confidence_notes": "A jeep needs a minimum number of people, and the website gives both three and four, so call first if you are a small family. Trips can be cancelled in heavy rain. The price and times can change each season, so check the website the week before. Tigers pass through very rarely.",
+  "research_notes": "Kushavati district (Sanguem, Quepem, Canacona talukas) since 31 December 2025, taken from the finished cotigao record; South Goa kept because most maps and addresses still use it. Goa tiger reserve case is in the Supreme Court; the CEC in November 2025 proposed Netravali and Cotigao in the core, nothing notified. South Goa magistrate's 60-day order from 26 June 2026 banned entering water at waterfalls but allowed visits and GFDC trips. In 2023, 14 low-risk waterfalls reopened, with Bhati the only one named in Netravali; Mainapi and Savari status then not clear, but GFDC now sells trips to both. 2017 charter fee ₹20 adult, not used, since GFDC shows ₹100 forest entry. Trek operator gives Savari walk 9.8 km, 6 to 6.5 hours. Madgaon distance is from Margao city. Coordinates of the gate approximate, from the village on Wikipedia. King cobra, pit viper, sambar, bonnet macaque and migrants are typical of Goa's forests. No phone for either stay was seen. Wayanad laughingthrush on the Wikipedia list left out of the short list. Changes 2026-12-31: Official GFDC page opened today (updated 30 December 2026) and confirms times, ₹400 + ₹100 + ₹50 + ₹20 tax = ₹570 and the Book Now link, so last_verified set. Distance from Margao corrected to 45 km. Proposed tiger reserve removed from designations, not an official status. Booking.com link replaced by the hotel's own page. Health rule added from the GFDC page. No refund within 48 hours, cancellations by email."
+}

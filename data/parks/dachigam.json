@@ -15,7 +15,7 @@
   },
   "area_sq_km": 141,
   "established": 1981,
-  "summary": "A mountain park on the edge of Srinagar, in the Zabarwan range, that holds almost the entire world population of the hangul (Kashmir stag). Lower Dachigam is an easy half-day walk through riverine and broadleaf forest; Upper Dachigam is a full-day or longer trek to alpine meadows. Entry is by online permit only and the park is shut on Tuesdays.",
+  "summary": "A mountain park on the edge of Srinagar, in the Zabarwan range, that holds almost the entire world population of the hangul (Kashmir stag). Lower Dachigam is an easy half-day walk through riverine and broadleaf forest; Upper Dachigam is a full-day or longer trek to alpine meadows. You need a permit to enter, and the park is said to shut on Tuesdays.",
   "forest_types": [
     "montane_temperate",
     "alpine",
@@ -313,14 +313,15 @@
       8,
       9
     ],
-    "weekly_closure": "Tuesday (park closed every Tuesday, per the official booking portal)",
+    "weekly_closure": "Tuesday (from the park's old booking pages)",
     "sources": [
-      "http://dachigambooking-front.jkwildlife.com/dachigam/portal/login_front/main.asp?client=dachigam",
       "https://holidify.com/places/dachigam-national-park/best-time-to-visit.html",
       "https://www.makemytrip.com/tripideas/attractions/dachigam-national-park",
       "https://kashmirlife.net/srinagars-dachigam-national-park-to-remain-closed-until-october-31-456129/",
       "https://thekashmirimages.com/2026/10/12/dachigam-closed-till-oct-31-for-hangul-rutting-season/",
-      "https://m.thewire.in/article/government/jammu-and-kashmir-30-tourist-destinations-shut-without-explanation"
+      "https://m.thewire.in/article/government/jammu-and-kashmir-30-tourist-destinations-shut-without-explanation",
+      "https://www.incredibleindia.gov.in/en/jammu-and-kashmir/srinagar/dachigam-national-park",
+      "https://srinagar.nic.in/tourist-place/dachigam-national-park/"
     ]
   },
   "gates": [
@@ -358,9 +359,22 @@
     "slots": [
       {
         "name": "Day visit on foot",
-        "time": null,
+        "time": "09:00–17:00",
         "months": "November to September, except Tuesdays",
-        "note": "Sources disagree on opening (07:00/08:00/09:00/10:00) and closing (16:00/17:00). Early morning is best for hangul. Lower Dachigam takes 4–5 hours on foot; Upper Dachigam is a full-day trek."
+        "note": "Hours from the national tourism site. Other guides give starts from 07:00 to 10:00. Early morning is best for hangul. Lower Dachigam takes 4 to 5 hours on foot. Upper Dachigam is a full-day trek.",
+        "in_months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12
+        ]
       }
     ],
     "prices": [
@@ -368,33 +382,34 @@
         "item": "Entry permit, per person",
         "indian_inr": 25,
         "foreigner_inr": 50,
-        "note": "Children under 10 free. Maximum 15 people per booking, one booking per applicant per day (schools up to 80 students). Indians and foreigners must be booked separately. No refund or date change.",
-        "as_of": "The official Dachigam booking portal, December 2026; no season stated"
+        "note": "Children under 10 free. Maximum 15 people per booking. Ask for the current fee, as the old booking website no longer works.",
+        "as_of": "Park's old booking website, which no longer works. Date not known"
       },
       {
         "item": "Still camera permit, per camera",
         "indian_inr": 100,
         "foreigner_inr": 200,
         "note": "Charged in addition to entry.",
-        "as_of": "The official Dachigam booking portal, December 2026"
+        "as_of": "Park's old booking website, which no longer works. Date not known"
       }
     ],
-    "extra_costs": "Guide charges (compulsory for Upper Dachigam) and any vehicle charges are not published on the portal; one blog quotes vehicle charges of ₹200–500.",
+    "extra_costs": "A guide is compulsory for Upper Dachigam. No official guide or vehicle charge is published. One blog quotes vehicle charges of ₹200 to ₹500.",
     "advance_booking_window": null,
     "booking": {
-      "official_url": "https://eunnat.jk.gov.in/pages/Home.aspx",
+      "official_url": null,
       "authority": "Department of Wildlife Protection, UT of Jammu & Kashmir",
-      "note": "There is no jeep safari; visits are on foot. You must book entry online: on this government services page, find the Department of Wildlife Protection and choose 'Dachigam Booking', which opens its booking site on jkwildlife.com. Upload photo ID for one group member (passport for foreigners). Upper Dachigam needs a separate special permit and a guide. Closed every Tuesday.",
-      "confirmed_official": true
+      "note": "The park's old booking website has been taken over and now opens an unsafe site. Do not follow links to it from other guides. Ask the Wildlife Department or tourist office in Srinagar, or your hotel, how to get a permit. Visits are on foot, with no jeep safari. Upper Dachigam needs a special permit and a guide.",
+      "confirmed_official": false,
+      "online": false
     },
     "sources": [
-      "http://dachigambooking-front.jkwildlife.com/dachigam/portal/login_front/main.asp?client=dachigam",
-      "https://jkwildlife.com/wild/Files/act.asp",
       "https://srinagar.nic.in/tourist-place/dachigam-national-park/",
-      "https://awaamkibaat.jk.gov.in/lt-governor-inaugurates-wildlife-week-2021-e-inaugurates-online-entry-permission-for-dachigam-hangul-eco-stop-near-parimahal/"
+      "https://awaamkibaat.jk.gov.in/lt-governor-inaugurates-wildlife-week-2021-e-inaugurates-online-entry-permission-for-dachigam-hangul-eco-stop-near-parimahal/",
+      "https://www.incredibleindia.gov.in/en/jammu-and-kashmir/srinagar/dachigam-national-park"
     ],
     "last_verified": null,
-    "collected_on": "2026-12-30"
+    "collected_on": "2026-12-30",
+    "first_step": "Ask the Wildlife Department in Srinagar if the park is open and how to get a permit now."
   },
   "stays": {
     "premium": [
@@ -422,14 +437,12 @@
     ]
   },
   "rules": [
-    "Entry only with an online permit; carry the ID uploaded at booking",
-    "Closed on Tuesdays",
-    "Maximum 15 people per group",
+    "Enter only with a permit, and carry photo ID",
+    "Avoid Tuesdays, when the park is said to shut",
     "Upper Dachigam only with a special permit and a guide",
-    "Filming and trekking need separate permission",
-    "No refund or date change once paid"
+    "Filming and trekking need separate permission"
   ],
-  "confidence_notes": "Opening hours differ between sources, with starts from 07:00 to 10:00 and closing at 16:00 or 17:00, so check when you book. One site says the park closes on Fridays, but the official booking site says Tuesdays. Travel blogs quote higher entry fees than the official ones shown here. We could not confirm how far ahead you can book, or any budget or government place to stay.",
-  "research_notes": "Coordinates are approximate (not surveyed). Area: Wikipedia 141 sq km, BirdLife IBA 171.25 sq km. Entry fees are from the official portal (₹25/₹50; camera ₹100/₹200); travel blogs quote higher figures (Indians ₹50–100, foreigners ₹100–500) and one names jkforest.gov.in with a 120-day window – not confirmed, so advance_booking_window is null. Opening hours conflict (start 07:00–10:00, end 16:00–17:00) so slot time is null; one site says closed Fridays, but the official portal says Tuesdays. Hangul numbers: ~237 in a 2019 count per press. Wikipedia also lists snow leopard for the park – not included as it is unconfirmed elsewhere. Bird count 201 is the eBird hotspot total; a 2018 study recorded 134 and tourism pages say 150+. Only golden eagle, lammergeier, monal, koklass, orange bullfinch, Kashmir flycatcher and Tytler's leaf warbler were confirmed for the site in the pages seen; the other residents/migrants are regular Kashmir-valley species not confirmed at site level. Station and airport distances (22 km / 25 km) come from a single travel site; Jammu Tawi distance not found. Gate coordinates approximate. No budget stay, JKTDC or forest rest house accommodation could be verified (a JKTDC Dachigam page exists but its content was not seen).",
-  "alert": "\"Dachigam\" was on a July 2026 government list of places closed until 31 December 2026. It did not say which part, and permits were still being sold online in October. Check with the Wildlife Department before you travel."
+  "confidence_notes": "It is not clear how permits are issued now, because the old booking website no longer works. Get the current steps, fee and hours from the Wildlife Department in Srinagar before you travel. The national tourism site gives 9 am to 5 pm every day, but the park's own pages said it shuts on Tuesdays, so avoid Tuesdays. The district website says it is open all year, but it was closed in October 2026.",
+  "research_notes": "Coordinates are approximate (not surveyed). Area: Wikipedia 141 sq km, BirdLife IBA 171.25 sq km. Entry fees are from the official portal (₹25/₹50; camera ₹100/₹200); travel blogs quote higher figures (Indians ₹50–100, foreigners ₹100–500) and one names jkforest.gov.in with a 120-day window – not confirmed, so advance_booking_window is null. Opening hours conflict (start 07:00–10:00, end 16:00–17:00) so slot time is null; one site says closed Fridays, but the official portal says Tuesdays. Hangul numbers: ~237 in a 2019 count per press. Wikipedia also lists snow leopard for the park – not included as it is unconfirmed elsewhere. Bird count 201 is the eBird hotspot total; a 2018 study recorded 134 and tourism pages say 150+. Only golden eagle, lammergeier, monal, koklass, orange bullfinch, Kashmir flycatcher and Tytler's leaf warbler were confirmed for the site in the pages seen; the other residents/migrants are regular Kashmir-valley species not confirmed at site level. Station and airport distances (22 km / 25 km) come from a single travel site; Jammu Tawi distance not found. Gate coordinates approximate. No budget stay, JKTDC or forest rest house accommodation could be verified (a JKTDC Dachigam page exists but its content was not seen). OFFICIAL PAGES READ 31 DEC 2026: the Wildlife Department domain (jkwildlife dot com) no longer serves the department. Its Dachigam booking address redirected to a pornographic site and the booking subdomain did not resolve, so every link to it was removed. The eunnat.jk.gov.in portal was also dropped because its Dachigam entry leads there. Restore a link only when a jk.gov.in page names a new one. Fees 25/50 and camera 100/200 come from the old portal, read earlier in December 2026. Second check, 2026-12-31: the fee and Tuesday closure had been dated December 2026, but the site they came from has been lost, so their date is not known. Two rules (15 people per group, no refund or date change) came from the old booking website that has been taken over, so they were removed.",
+  "alert": "Do not use the park's old online booking website. It has been taken over and opens an unsafe site. A July 2026 government list also had Dachigam closed until 31 December 2026, so ask the Wildlife Department in Srinagar if it has reopened before you travel."
 }

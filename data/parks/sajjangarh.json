@@ -1,0 +1,376 @@
+{
+  "slug": "sajjangarh",
+  "name": "Sajjangarh Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Rajasthan",
+  "districts": [
+    "Udaipur"
+  ],
+  "center": {
+    "lat": 24.6,
+    "lng": 73.64
+  },
+  "area_sq_km": 5.19,
+  "established": 1987,
+  "summary": "A small forested hill just west of Udaipur, topped by the Monsoon Palace. You drive or ride up through the sanctuary for the views and sunset, and there are nature trails for walkers. The Sajjangarh Biological Park at the foot of the hill is separate, and its lions and tigers are captive.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Dry hill forest and scrub on Bansdara hill, close to Badi lake.",
+  "flagship_species": [
+    "Indian Leopard",
+    "Indian Vulture"
+  ],
+  "mammals": [
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Rusty-spotted Cat",
+      "scientific": "Prionailurus rubiginosus",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Cobra",
+    "Indian Rock Python"
+  ],
+  "birds": {
+    "species_count": 129,
+    "resident": [
+      {
+        "name": "Indian Vulture",
+        "scientific": "Gyps indicus"
+      },
+      {
+        "name": "Egyptian Vulture",
+        "scientific": "Neophron percnopterus"
+      },
+      {
+        "name": "White-naped Tit",
+        "scientific": "Machlolophus nuchalis"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "Common Quail",
+        "scientific": "Coturnix coturnix"
+      },
+      {
+        "name": "Crested Lark",
+        "scientific": "Galerida cristata"
+      },
+      {
+        "name": "Crested Bunting",
+        "scientific": "Emberiza lathami"
+      },
+      {
+        "name": "Rose-ringed Parakeet",
+        "scientific": "Psittacula krameri"
+      },
+      {
+        "name": "Jungle Babbler",
+        "scientific": "Argya striata"
+      },
+      {
+        "name": "Coppersmith Barbet",
+        "scientific": "Psilopogon haemacephalus"
+      },
+      {
+        "name": "Common Myna",
+        "scientific": "Acridotheres tristis"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sajjangarh_Wildlife_Sanctuary",
+      "https://forest.rajasthan.gov.in/content/dam/raj/forest/ForestDepartment/PDFs/Department%20Wing/Wildlife/Managementplan/Sajjangarh_MP_new.pdf",
+      "https://obms-tourist.rajasthan.gov.in/place-details/Sajjangarh-Wildlife-Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "Open all year. No seasonal closure is announced for the palace road.",
+    "best_months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": "Biological park only: Tuesday",
+    "sources": [
+      "https://udaipurtimes.com/around-town/udaipur-tourist-attractions-timings/cid18250363.htm",
+      "https://obms-tourist.rajasthan.gov.in/place-details/Sajjangarh-Wildlife-Sanctuary",
+      "https://www.trawell.in/rajasthan/udaipur/sajjangarh-biological-park-sajjangarh-wildlife-s"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Sanctuary gate, foot of the hill",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Palace road",
+        "Nature trails"
+      ],
+      "nearest_railway": {
+        "name": "Udaipur City",
+        "code": "UDZ",
+        "distance_km": 7
+      },
+      "major_railway": {
+        "name": "Udaipur City",
+        "code": "UDZ",
+        "distance_km": 7
+      },
+      "nearest_airport": {
+        "name": "Maharana Pratap Airport, Udaipur",
+        "iata": "UDR",
+        "distance_km": 25
+      },
+      "highway": null,
+      "nearest_town": "Udaipur (about 5 km)"
+    },
+    {
+      "name": "Sajjangarh Biological Park (captive animals)",
+      "lat": 24.59,
+      "lng": 73.65,
+      "zones": [
+        "Biological park",
+        "Lion safari"
+      ],
+      "nearest_railway": {
+        "name": "Udaipur City",
+        "code": "UDZ",
+        "distance_km": 6
+      },
+      "major_railway": {
+        "name": "Udaipur City",
+        "code": "UDZ",
+        "distance_km": 6
+      },
+      "nearest_airport": {
+        "name": "Maharana Pratap Airport, Udaipur",
+        "iata": "UDR",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Udaipur"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Sanctuary and Monsoon Palace",
+        "time": "09:00–18:00",
+        "months": "All year",
+        "note": "Come up by 16:30 for the sunset view. Shared vehicles run from the lower gate for people without a car."
+      },
+      {
+        "name": "Biological park (captive animals)",
+        "time": "09:00–17:30",
+        "months": "All year",
+        "note": "A separate ticket. Most guides say it closes on Tuesdays."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Sanctuary and palace entry, per person",
+        "indian_inr": 165,
+        "foreigner_inr": null,
+        "note": "Statewide rate from April 2026. The government page still shows ₹150 for Indians, ₹500 for foreigners and ₹50 for students. Newer reports give foreigners ₹610 or ₹1,010. Under 5s free.",
+        "as_of": "From 1 April 2026"
+      },
+      {
+        "item": "Car",
+        "indian_inr": 300,
+        "foreigner_inr": null,
+        "note": "Per vehicle, on top of entry. A newer guide says ₹370.",
+        "as_of": "Government booking page, undated"
+      },
+      {
+        "item": "Two-wheeler",
+        "indian_inr": 60,
+        "foreigner_inr": null,
+        "note": "Per vehicle. A newer guide says ₹80.",
+        "as_of": "Government booking page, undated"
+      },
+      {
+        "item": "Biological park entry, per person",
+        "indian_inr": 40,
+        "foreigner_inr": 300,
+        "note": "Captive animals. Students ₹15. A still camera is ₹80 extra.",
+        "as_of": "Government booking page, undated"
+      }
+    ],
+    "extra_costs": "Shared vehicles from the lower gate to the palace cost about ₹100 to ₹130 a person for the round trip, according to one guide.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://obms-tourist.rajasthan.gov.in/place-details/Sajjangarh-Wildlife-Sanctuary",
+      "authority": "Rajasthan Forest Department, Udaipur (Wildlife)",
+      "note": "The government site sells sanctuary tickets, and the biological park has its own page there. For questions, phone the Udaipur wildlife office on 0294-2453903.",
+      "confirmed_official": true,
+      "online": true
+    },
+    "first_step": "Buy the sanctuary ticket for the palace and trails, and a separate one for the biological park.",
+    "sources": [
+      "https://obms-tourist.rajasthan.gov.in/place-details/Sajjangarh-Wildlife-Sanctuary",
+      "https://obms-tourist.rajasthan.gov.in/place-details/Sajjangarh-Biological-Park",
+      "https://udaipurtimes.com/around-town/udaipur-tourist-attractions-timings/cid18250363.htm",
+      "https://travelsa.ai/destinations/udaipur/planning-your-trip/udaipur-ticket-prices-timings",
+      "https://theprint.in/india/jungle-safari-in-rajasthan-to-become-costly-from-april-1/2893461/",
+      "https://forest.rajasthan.gov.in/content/raj/forest/en/contact-us0/district-and-division-wise--forest---wildlife--control-room-help.html",
+      "https://www.rajasthanconnect.in/places/monsoon-palace-sajjangarh-palace",
+      "https://udaipurtimes.com/news/new-proposal-for-sajjangarh-entry/cid17057971.htm",
+      "https://udaipurtimes.com/wild-life/lion-safari-inauguration-on-feb-16/cid18250467.htm",
+      "https://www.devdiscourse.com/article/entertainment/3857607-rajasthan-jungle-safari-set-to-become-pricier"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "jüSTa Sajjangarh Resort & Spa",
+        "address": "Opposite the Biological Park, Udaipur 313001",
+        "phone": null,
+        "website": null,
+        "note": "Right beside the hill. Two different phone numbers are published, so look on the hotel's own site."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Seasons Boutique Hotel",
+        "address": "Plot 2254, Sajjangarh Road, Udaipur 313001",
+        "phone": null,
+        "website": null,
+        "note": "Near the biological park."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "RTDC Hotel Kajri, Udaipur",
+        "address": "Shastri Circle, Udaipur 313001",
+        "phone": "0294-2410501",
+        "website": null,
+        "note": "State tourism hotel in Udaipur city."
+      }
+    ],
+    "sources": [
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Udaipur-India/Convention-Hotel/Justa-Sajjangarh-p54527868",
+      "https://www.booking.com/landmark/in/sajjangarh-fort.html",
+      "https://www.indiacustomercare.com/rajasthan-tourism-development-corporation-ltd-rtdc-contact-no",
+      "https://hotelsrajasthan.net/udaipurhotels/rtdchotelkajri.html"
+    ]
+  },
+  "rules": [
+    "Do not feed the langurs, and keep food in your bag",
+    "Keep to the marked trails and leave before dark",
+    "Drive slowly on the steep palace road",
+    "Do not tease the animals in the biological park",
+    "No littering"
+  ],
+  "confidence_notes": "Ticket prices differ between the government page and newer guides, so carry extra cash, above all for foreign visitors. The sanctuary and the biological park have separate tickets. A lion safari with captive lions opened in the biological park in February 2026. One report said it costs nothing extra, but ₹160 was announced earlier. Ask at the counter.",
+  "research_notes": "Langur high because the management plan describes many troops near the palace. OBMS page (undated): 150 Indian, 500 foreign, 50 student, 300 car; OBMS biological park 40/300. July 2025 proposal table: sanctuary 174.13/568.75, park 43/309.50; combined ticket not confirmed. Vulture breeding site mentioned in the plan was deliberately left out. Tuesday closure: most guides; one says Monday. Chital and sambar come from general guides (deer), possibly released animals. JüSTa numbers seen: 95907 77000 and 99990 51582. \"By 16:30\" is ordinary advice, not from a rule page. Hours from Udaipur Times, 15 February 2026. CHECK 31 Dec 2026: Prices rebuilt on the government pages: car 300 (was 370), two-wheeler 60 (was 80), biological park 40/300 (was 43/309.50, which came from a July 2025 proposal). Foreigner entry set to null: 500 (official, before the April 2026 rise), 610 (guide) and 1,010 (PTI) conflict. Chital lowered to low; the government page says only deer. Railway 7 km, airport 25 km and biological park railway 6 km added from the government pages. Sanctuary and park hours confirmed (Udaipur Times, 16 February 2026; the park page also shows 09:00 to 17:30)."
+}

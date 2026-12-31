@@ -1,0 +1,292 @@
+{
+  "slug": "ankasamudra",
+  "name": "Ankasamudra Bird Conservation Reserve",
+  "type": "conservation_reserve",
+  "designations": [
+    "Ramsar Site",
+    "Conservation Reserve"
+  ],
+  "state": "Karnataka",
+  "districts": [
+    "Vijayanagara"
+  ],
+  "center": {
+    "lat": 15.13,
+    "lng": 76.23
+  },
+  "area_sq_km": 0.99,
+  "established": 2017,
+  "summary": "Ankasamudra is a village lake dotted with half-drowned acacia trees, and in winter it draws thousands of ducks, storks, ibises, cormorants and egrets. It is an easy side trip from Hampi. There is no safari and no boating for visitors. You watch from the bank or a watchtower, best at sunrise or in the last hour before sunset, when flocks are on the move.",
+  "forest_types": [
+    "wetland"
+  ],
+  "forest_notes": "An irrigation lake of about 99 hectares, with acacia trees standing in the water.",
+  "flagship_species": [
+    "Painted Stork",
+    "Oriental Darter",
+    "Rosy Starling"
+  ],
+  "mammals": [],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 240,
+    "resident": [
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Glossy Ibis",
+        "scientific": "Plegadis falcinellus"
+      },
+      {
+        "name": "Knob-billed Duck",
+        "scientific": "Sarkidiornis melanotos"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Little Egret",
+        "scientific": "Egretta garzetta"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Garganey",
+        "scientific": "Spatula querquedula",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Rosy Starling",
+        "scientific": "Pastor roseus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Eastern Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Great White Pelican",
+        "scientific": "Pelecanus onocrotalus",
+        "kind": "winter_visitor",
+        "months_present": [
+          12,
+          1,
+          2
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://rsis.ramsar.org/ris/2535",
+      "https://www.deccanherald.com/india/karnataka/155-species-of-birds-spotted-at-karnatakas-ankasamudra-sanctuary-3850848",
+      "https://roundglasssustain.com/habitats/ankasamudra-bird-conservation-reserve",
+      "https://greenminute.in/2026/01/09/record-sightings-of-274-bird-species-ankasamudra-rs-21-crore-for-its-development/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is published. Summer is very hot and the lake can shrink before the rains.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.nativeplanet.com/travel-guide/ankasamudra-bird-sanctuary-a-pristine-haven-for-avian-delights-in-karnataka-008329.html",
+      "https://rsis.ramsar.org/ris/2535"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Ankasamudra lake bank",
+      "lat": 15.13,
+      "lng": 76.23,
+      "zones": [
+        "Lake bank and watchtower"
+      ],
+      "nearest_railway": {
+        "name": "Hosapete Junction",
+        "code": "HPT",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Hosapete Junction",
+        "code": "HPT",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Vidyanagar (Jindal) Airport",
+        "iata": "VDY",
+        "distance_km": null
+      },
+      "highway": "State roads from Hosapete to Hagaribommanahalli",
+      "nearest_town": "Hagaribommanahalli"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Sunrise birdwatching",
+        "time": "From first light",
+        "months": "All year, best November to March",
+        "note": "No opening hours are published. Bring binoculars and a flask of tea."
+      },
+      {
+        "name": "Evening birdwatching",
+        "time": "The last hour before sunset",
+        "months": "All year, best November to March",
+        "note": "Flocks fly in over the lake at this time. Watch quietly from the bank."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "No entry fee is published. A cab from Hampi or Hosapete is the main cost, so agree the return price first.",
+    "advance_booking_window": null,
+    "first_step": "Stay in Hampi or Hosapete, hire a cab, and reach the lake at first light.",
+    "booking": {
+      "official_url": null,
+      "authority": "Karnataka Forest Department",
+      "note": "There is nothing to book. Some private websites offer Ankasamudra trips, but they are not run by the Forest Department. Boats are only for research and care of the lake, not for tourists.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://rsis.ramsar.org/ris/2535",
+      "https://www.nativeplanet.com/travel-guide/ankasamudra-bird-sanctuary-a-pristine-haven-for-avian-delights-in-karnataka-008329.html",
+      "https://roundglasssustain.com/habitats/ankasamudra-bird-conservation-reserve",
+      "https://vijayanagara.nic.in/?p=30484",
+      "https://www.evolveback.com/blogs/amazing-ankasamudra.html",
+      "https://greenminute.in/2026/01/09/record-sightings-of-274-bird-species-ankasamudra-rs-21-crore-for-its-development/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Evolve Back, Hampi",
+        "address": "Hallikere Village, Kamalapura Post, Hosapete Taluk, Vijayanagara district, Karnataka",
+        "phone": "+91 63669 20434",
+        "website": "https://www.evolveback.com/evolve-back-hampi/contact/contact.html",
+        "note": "Palace-style luxury resort near Kamalapura."
+      },
+      {
+        "name": "Heritage Resort Hampi",
+        "address": "Hosamalapanagudi, Hampi Main Road, Hampi, Karnataka",
+        "phone": "+91 98456 02838",
+        "website": "https://www.thehrh.in/",
+        "note": "Resort close to the Hampi ruins."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Royal Orchid Central Kireeti",
+        "address": "Station Road, Hosapete, Karnataka",
+        "phone": "+91 8394 300 100",
+        "website": null,
+        "note": "Mid-range town hotel near Hosapete railway station."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Hampi Heritage & Wilderness Resort (Jungle Lodges & Resorts, Govt. of Karnataka)",
+        "address": "Near Kannada University, P.K. Halli Road, Kamalapura, Karnataka 583276",
+        "phone": "+91 94495 97874",
+        "website": "https://www.junglelodges.com/resort/hampi-heritage-wilderness-resort/",
+        "note": "Formerly Sloth Bear Resort. Cottage packages include a jeep safari to Daroji. Second number: +91 94814 28680."
+      },
+      {
+        "name": "Hotel Mayura Bhuvaneshwari (KSTDC, Govt. of Karnataka)",
+        "address": "Kamalapura, near Hampi, Karnataka 583221",
+        "phone": "+91 89706 50025",
+        "website": "https://www.kstdc.co/",
+        "note": "State tourism hotel within reach of the ruins. We found different phone numbers for it, so check with KSTDC if this one fails."
+      }
+    ],
+    "sources": [
+      "https://www.evolveback.com/evolve-back-hampi/contact/contact.html",
+      "https://www.thehrh.in/",
+      "https://www.justdial.com/Hampi/Heritage-Resort-Hampi-Hosamalapanagudi-Hampi-Main-Road/9999P8394-8394-150521135822-S5Y2_BZDET",
+      "https://www.hotelscombined.com/Hotel/Royal_Orchid_Central_Kireeti.htm",
+      "https://www.junglelodges.com/contact/",
+      "https://www.junglelodges.com/resort/hampi-heritage-wilderness-resort/",
+      "https://in.trip.com/hotels/bellary-hotel-detail-22796393/sloth-bear-resort-by-jungle-lodges-kamalapur/",
+      "https://wanderlog.com/place/details/2227786/hotel-mayura-bhuvaneshwari"
+    ]
+  },
+  "rules": [
+    "Stay on the bank or tower. Never walk or boat out to the trees.",
+    "Keep your voice low and phones silent, above all at dusk.",
+    "No drones, no paragliding and no flash. The Forest Department booked people for paragliding here in January 2026.",
+    "Do not leave food about, as it brings dogs to the lake.",
+    "Take all rubbish back to town."
+  ],
+  "confidence_notes": "We know of no official opening hours, fee or phone number for the lake. Guides give very different distances from Hosapete, from about 30 to 90 km, so trust your map and set out in the dark for sunrise. Toilets, drinking water and a nature centre were promised from 2026-27, so building work may be going on. Bird numbers rise and fall with the rain.",
+  "research_notes": "Ramsar site 2535, designated 10 March 2023, coordinates 15 07 40 N 76 14 01 E, 98.76 ha. 240 species and 35,000 birds per Ramsar page; 155 species in a one-day count about January 2026 (Deccan Herald); 141 in December 2020. Year 2017 from a blog on the conservation reserve order. Rs 21 crore sanctioned for protection and visitor facilities. Private site ankasamudra-landing.pages.dev offers pickups, not official. Pelican months a judgement. Watchtowers from Native Planet guide. Hampi hotel details reused from the finished Daroji record with their sources. Hagaribommanahalli has a railway station but its code and trains were not checked. CHECK 2026-12-31: Evening slot renamed and wording that pointed to roosting trees removed. Garganey and Northern Shoveler added: the most numerous winter ducks per Green Minute, 9 January 2026. Paragliding rule added after the January 2026 case. Green Minute quotes the forest officer on more than 274 species this season; 240 from Ramsar kept as the settled figure. Ramsar site is off line until 4 January 2027, so its figures were not re-read; other sources agree on 98.8 ha and 2017."
+}

@@ -1,0 +1,295 @@
+{
+  "slug": "parasnath",
+  "name": "Parasnath and Topchanchi Wildlife Sanctuaries",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Jharkhand",
+  "districts": [
+    "Giridih",
+    "Dhanbad"
+  ],
+  "center": {
+    "lat": 23.96,
+    "lng": 86.13
+  },
+  "area_sq_km": 58.08,
+  "established": null,
+  "alert": "Tourism and eco-tourism activities are banned on Parasnath Hill under a 2023 central government order, which the Jharkhand High Court told the state to enforce in May 2025. Only the respectful pilgrim walk continues, so use Topchanchi Lake for a nature outing.",
+  "summary": "These two small sanctuaries sit side by side. Parasnath is the highest hill in Jharkhand and the holiest place for Jains, who call it Shikharji. Pilgrims walk about 27 km up, around the shrines and down again from Madhuban. Tourism activities are banned on the hill, so go only as a respectful pilgrim. For a family nature outing, choose Topchanchi, a lake built in 1924 with wooded hills around it. There is no safari at either place.",
+  "forest_types": [
+    "dry_deciduous",
+    "moist_deciduous"
+  ],
+  "forest_notes": "Mixed sal and deciduous forest, thicker and greener near the top of the hill. Topchanchi has woods around a reservoir.",
+  "flagship_species": [
+    "Sloth Bear",
+    "Indian Leopard",
+    "Barking Deer"
+  ],
+  "mammals": [
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Grey Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 184,
+    "resident": [],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://www.ijsr.net/archive/v14i6/SR25622104431.pdf",
+      "https://forest.jharkhand.gov.in/wings_wildlife_protectedarea_topchachi.aspx"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "No official closing dates are published. The steep hill path is slippery and misty in the monsoon, and very hot in early summer.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.siddhachalam.org/about/shikharji-at-siddhachalam/shikharji-yatra/",
+      "https://dhanbad.nic.in/tourist-place/topchanchi-lake/"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Topchanchi Lake",
+      "lat": 23.9227,
+      "lng": 86.1799,
+      "zones": [
+        "Lakeside",
+        "Topchanchi Wildlife Sanctuary"
+      ],
+      "nearest_railway": {
+        "name": "Netaji Subhas Chandra Bose Junction Gomoh",
+        "code": "GMO",
+        "distance_km": 6
+      },
+      "major_railway": {
+        "name": "Dhanbad Junction",
+        "code": "DHN",
+        "distance_km": 37
+      },
+      "nearest_airport": {
+        "name": "Deoghar Airport",
+        "iata": "DGH",
+        "distance_km": null
+      },
+      "highway": "NH 19",
+      "nearest_town": "Topchanchi"
+    },
+    {
+      "name": "Madhuban, start of the Parasnath pilgrim path",
+      "lat": 24.0138,
+      "lng": 86.1463,
+      "zones": [
+        "Pilgrim path only"
+      ],
+      "nearest_railway": {
+        "name": "Parasnath",
+        "code": "PNME",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Dhanbad Junction",
+        "code": "DHN",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Deoghar Airport",
+        "iata": "DGH",
+        "distance_km": null
+      },
+      "highway": "Dumri–Giridih road",
+      "nearest_town": "Madhuban"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [],
+    "prices": [],
+    "extra_costs": "Pilgrims who cannot walk can hire a carried chair, called a doli, in Madhuban. Agree the fixed rate the evening before.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Jharkhand Forest Department, Hazaribagh Wildlife Division",
+      "note": "There is no booking site for either place. For forest questions, email the wildlife division at dfo-wlhaz@gov.in. For Topchanchi, the tourist centre in Dhanbad is on 0326-2311022. For the pilgrimage, ask at one of the trusts in Madhuban.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://forest.jharkhand.gov.in/know-your-division_hazaribaghwildlife.aspx",
+      "https://forest.jharkhand.gov.in/wings_wildlife_protectedarea_parasnath.aspx",
+      "https://forest.jharkhand.gov.in/wings_wildlife_protectedarea_topchachi.aspx",
+      "https://dhanbad.nic.in/tourist-place/topchanchi-lake/",
+      "https://www.livelaw.in/amp/high-court/jharkhand-high-court/jharkhand-high-court-orders-parasnath-hill-sacred-to-jain-ban-tourism-liquor-non-veg-food-291116",
+      "https://pib.gov.in/PressReleasePage.aspx?PRID=1888910",
+      "https://tourism.jharkhand.gov.in/tic",
+      "https://guides.travel.sygic.com/production/en/Parasnath_Hills"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null,
+    "first_step": "For a nature trip, visit Topchanchi Lake by day. Go up Parasnath only as a pilgrim, starting before dawn from Madhuban."
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The Grand Mirage",
+        "address": "Dhansar Chowk, Dhanbad, Jharkhand",
+        "phone": null,
+        "website": null,
+        "note": "City hotel registered with the district. We have no confirmed phone number."
+      },
+      {
+        "name": "Sonotel",
+        "address": "Ozone Galleria, Saraidhela, Dhanbad, Jharkhand",
+        "phone": null,
+        "website": null,
+        "note": "City hotel registered with the district. We have no confirmed phone number."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Sapna",
+        "address": "Madhuban, Giridih district, Jharkhand",
+        "phone": "06558-232234",
+        "website": null,
+        "note": "Simple hotel at the foot of the hill."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Hotel Ratan Vihar (Jharkhand Tourism)",
+        "address": "Near the SP office, Court More, Hirapur, Dhanbad, Jharkhand",
+        "phone": "0326-2311018",
+        "website": "https://tourism.jharkhand.gov.in/hotelBookingDetails/5",
+        "note": "State tourism hotel in Dhanbad."
+      },
+      {
+        "name": "Bispanthi Kothi",
+        "address": "Madhuban, Giridih district, Jharkhand",
+        "phone": "06558-232228",
+        "website": null,
+        "note": "Digambar Jain pilgrim rest house. Vegetarian food and temple rules."
+      },
+      {
+        "name": "Shwetambar Kothi",
+        "address": "Madhuban, Giridih district, Jharkhand",
+        "phone": "06558-232226",
+        "website": null,
+        "note": "Shwetambar Jain pilgrim rest house. Vegetarian food and temple rules."
+      }
+    ],
+    "sources": [
+      "https://dhanbad.nic.in/registered-units/",
+      "https://tourism.jharkhand.gov.in/hotelBookingDetails/5",
+      "https://www.siddhachalam.org/about/shikharji-at-siddhachalam/shikharji-yatra/",
+      "https://guides.travel.sygic.com/production/en/Parasnath_Hills"
+    ]
+  },
+  "rules": [
+    "No meat, eggs, alcohol or tobacco on Parasnath Hill",
+    "No loud music, camping or picnics on the hill",
+    "Do not harm or feed any animal",
+    "Dress modestly and follow temple rules",
+    "Come down before dark, as the path is not lit"
+  ],
+  "confidence_notes": "Court cases about Parasnath Hill were still running, so rules may tighten. Ask in Madhuban before you climb. The full walk is too long for small children. At Topchanchi, no official fee or hours are published. Guides promise boats, but boating had stopped when the water was low, so do not count on it. A large lakeside development is planned.",
+  "research_notes": "Union environment ministry memo of 5 Jan 2023 stayed tourism and eco-tourism on the hill; Jharkhand High Court, 2 May 2025 (Jyot v State), ordered it enforced. A December 2025 judgment was mentioned but its outcome was not seen. Areas: Parasnath 49.33 plus Topchanchi 8.75 sq km from the forest department; other state pages give 12.82 or 12.89 for Topchanchi. Established years not confirmed. 184 bird species is from a study of Topchanchi; no species names were seen, so bird lists are empty. Centre is the Parasnath summit from Wikipedia. Pilgrim-house phones from two travel or trust sites, not rechecked by call. The two Dhanbad city hotel numbers are mobiles on the district's registered units list. Topchanchi plan: ThePrint, Jan 2025. Terapanthi Kothi 06558-232231 also exists.\nSecond check 2026-12-31:\n- Coordinates added for Topchanchi Lake (district website) and Madhuban (Wikipedia). Gomoh station is 6 km from the lake.\n- Mobile numbers removed for The Grand Mirage and Sonotel. They come from a registration list and may be personal.\n- 0326-2311022 confirmed on the state tourist centre page, which is now the source. dfo-wlhaz@gov.in confirmed on the forest site.\n- May 2025 High Court order confirmed. No later order relaxing it was found, and no December 2025 judgment was found.\n- Officials said in September 2025 that armed Maoists had been cleared from the Parasnath area. No 2026 warning for pilgrims found."
+}

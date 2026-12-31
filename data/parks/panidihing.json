@@ -1,0 +1,379 @@
+{
+  "slug": "panidihing",
+  "name": "Panidihing Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Important Bird Area"
+  ],
+  "state": "Assam",
+  "districts": [
+    "Sivasagar"
+  ],
+  "center": {
+    "lat": 27.12,
+    "lng": 94.6
+  },
+  "area_sq_km": 33.93,
+  "established": 1996,
+  "summary": "Panidihing is a wide wetland of lakes and grass beside the Brahmaputra, about 22 km from Sivasagar. You come here to walk along the bank and watch birds. Ducks and geese arrive for the winter, and storks and other water birds stay all year. Facilities are very basic and the bird tower was reported to be in ruins. It suits patient birdwatchers more than families looking for a safari.",
+  "forest_types": [
+    "wetland",
+    "grassland"
+  ],
+  "forest_notes": "Shallow lakes, marsh and tall grass between the Disang and Demow rivers. The Brahmaputra floods it each summer.",
+  "flagship_species": [
+    "Bar-headed Goose",
+    "Greater Adjutant"
+  ],
+  "mammals": [
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Hog Deer",
+      "scientific": "Axis porcinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Freshwater fish",
+    "Otters, now seldom seen"
+  ],
+  "birds": {
+    "species_count": 165,
+    "resident": [
+      {
+        "name": "Lesser Adjutant",
+        "scientific": "Leptoptilos javanicus"
+      },
+      {
+        "name": "Greater Adjutant",
+        "scientific": "Leptoptilos dubius"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Woolly-necked Stork",
+        "scientific": "Ciconia episcopus"
+      },
+      {
+        "name": "Glossy Ibis",
+        "scientific": "Plegadis falcinellus"
+      },
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      },
+      {
+        "name": "Bank Myna",
+        "scientific": "Acridotheres ginginianus"
+      },
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau, Mongolia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greylag Goose",
+        "scientific": "Anser anser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Mallard",
+        "scientific": "Anas platyrhynchos",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Wigeon",
+        "scientific": "Mareca penelope",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Garganey",
+        "scientific": "Spatula querquedula",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Pochard",
+        "scientific": "Aythya ferina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Red-crested Pochard",
+        "scientific": "Netta rufina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ferruginous Duck",
+        "scientific": "Aythya nyroca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://sivasagar.assam.gov.in/tourist-place-detail/405",
+      "https://en.wikipedia.org/wiki/Pani_Dihing_Wildlife_Sanctuary",
+      "https://www.assaminfo.com/tourist-places/15/panidihing-bird-sanctuary.htm"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": null,
+    "best_months": [
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://sivasagar.assam.gov.in/tourist-place-detail/405"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Sivasagar (nearest town)",
+      "lat": 26.99,
+      "lng": 94.64,
+      "zones": [
+        "Base for the sanctuary"
+      ],
+      "nearest_railway": {
+        "name": "Sibsagar Town",
+        "code": "SRTN",
+        "distance_km": 22
+      },
+      "major_railway": {
+        "name": "Simaluguri Junction",
+        "code": "SLGR",
+        "distance_km": 38
+      },
+      "nearest_airport": {
+        "name": "Jorhat (Rowriah)",
+        "iata": "JRH",
+        "distance_km": 80
+      },
+      "highway": "The Sivasagar to Dibrugarh highway through Demow, then village roads",
+      "nearest_town": "Sivasagar (about 22 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Birdwatching on foot",
+        "time": null,
+        "months": "All year, best Dec–Mar",
+        "note": "No official hours are published. Early morning is best for birds."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Sanctuary entry",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "No official fee is published. Ask the forest office when you phone.",
+        "as_of": null
+      }
+    ],
+    "extra_costs": "A taxi from Sivasagar for the half day is extra. No boat hire is confirmed.",
+    "advance_booking_window": null,
+    "first_step": "Phone the Tourist Lodge in Sivasagar on 03772-222394 to ask about road access, water levels and a local guide.",
+    "booking": {
+      "official_url": "https://sivasagar.assam.gov.in/tourist-place-detail/405",
+      "authority": "Divisional Forest Officer, Sivasagar Division, Assam Forest Department",
+      "note": "The website is for information only and visits cannot be booked online. An older Forest Department list gives the Sivasagar forest office as 03772-220989, but it may not connect. The state Tourist Lodge in Sivasagar (03772-222394) may be able to help. Indian visitors need no Inner Line Permit for Assam.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://sivasagar.assam.gov.in/tourist-place-detail/405",
+      "https://nenow.in/environment/multiple-challenges-overwhelm-assams-avian-hotspot-panidehing-bird-sanctuary.html",
+      "https://assamtribune.com/assam/satellite-study-flags-rapid-loss-of-green-cover-in-assams-protected-areas-1603408",
+      "https://www.pratidintime.com/latest-assam-news-breaking-news-assam/sivasagar/the-silent-killing-of-panidehing-bird-sanctuary-10636424"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Brahmaputra",
+        "address": "B.G. Road, Sivasagar",
+        "phone": "03772-222200",
+        "website": null,
+        "note": "A well known town hotel."
+      },
+      {
+        "name": "Hotel Shiva Palace",
+        "address": "A.T. Road, Sivasagar",
+        "phone": "+91 99547 29782",
+        "website": null,
+        "note": "Town hotel. The number is from a district booklet."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Tourist Lodge, Sivasagar",
+        "address": "Tank Road, Sivasagar",
+        "phone": "03772-222394",
+        "website": null,
+        "note": "State tourism lodge near the old Ahom tanks and temples."
+      }
+    ],
+    "sources": [
+      "https://assam.gov.in/citizen/atdc-properties",
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/sivasagar-ahom-heart",
+      "https://sivasagar.assam.gov.in/sites/default/files/public_utility/Moidams%20at%20Charaideo.pdf"
+    ]
+  },
+  "rules": [
+    "No picnics, loud music or litter",
+    "Stay on the bank and paths",
+    "Do not climb the old bird tower",
+    "Keep back from nesting birds",
+    "Do not buy wild birds or eggs",
+    "Leave before dark"
+  ],
+  "confidence_notes": "Reports from 2026 say farming, grazing, fishing and poaching have shrunk the wetland, and fewer ducks come than before. Do not expect the huge flocks in older guides. Older official advice also praises June and July, but roads can flood then. Pair it with the monuments of Sivasagar so the day is worthwhile.",
+  "research_notes": "Forest Department page: \"throughout the year, best June to July and February to March\". Other guides say November to April. Bird totals: 267 on Wikipedia, 165 on a local site. The tower and shed were reported in ruins, year of report not certain. Simaluguri distance adds 22 km and 16 km. Dibrugarh airport is about 88 km. The highway number changed and sources disagree (old NH 37), so none is given. A district ban on picnics is on older reports. White-rumped Vulture and Himalayan Vulture are on the list but left out. A festival was held at Charagua in December 2024, with nothing found for 2025 or 2026. The Sivasagar railway distance is the distance to the town. CHECK 31 December 2026: The Forest Department sanctuary page (forest.assam.gov.in/portlets/wildlife-sanctuary) now gives \"not found\", so it was removed as a link. Facts that came from it could not be read again. The old state lodge list link is dead and was swapped for the state portal list. 03772-220989 was only on that dead page, so it is marked as old and is no longer the first step. Bird count changed from 267 (Wikipedia) to 165, the figure on the Sivasagar district page. Coordinates match Wikipedia (27.12, 94.60) and are close to the Key Biodiversity Area point (27.07, 94.58). No 2026 closure found."
+}

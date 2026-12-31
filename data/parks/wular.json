@@ -1,0 +1,366 @@
+{
+  "slug": "wular",
+  "name": "Wular Lake",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Ramsar Site",
+    "Important Bird Area (BirdLife)",
+    "Key Biodiversity Area"
+  ],
+  "state": "Jammu and Kashmir",
+  "districts": [
+    "Bandipora",
+    "Baramulla"
+  ],
+  "center": {
+    "lat": 34.37,
+    "lng": 74.56
+  },
+  "area_sq_km": 189,
+  "established": 1990,
+  "summary": "One of India's largest freshwater lakes, ringed by mountains, where hundreds of thousands of ducks and geese spend the winter. It is an open lake, not a fenced park. Families take a shikara boat ride in the warmer months, or watch birds from the shore and the Watlab and Garoora viewpoints.",
+  "forest_types": [
+    "wetland"
+  ],
+  "forest_notes": "Open water, reed beds and willow plantations at about 1,580 m. The lake grows and shrinks a lot with the season.",
+  "flagship_species": [
+    "Mallard",
+    "Northern Pintail",
+    "Greylag Goose",
+    "Common Teal"
+  ],
+  "mammals": [
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Red Fox",
+      "scientific": "Vulpes vulpes",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Eurasian Otter",
+      "scientific": "Lutra lutra",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 88,
+    "resident": [
+      {
+        "name": "Little Egret",
+        "scientific": "Egretta garzetta"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Mallard",
+        "scientific": "Anas platyrhynchos",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Pochard",
+        "scientific": "Aythya ferina",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greylag Goose",
+        "scientific": "Anser anser",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://kashmirlife.net/wular-lake-hosts-3-lakh-migratory-birds-highest-in-years-406422/",
+      "https://datazone.birdlife.org/site/factsheet/wular-lake-and-associated-marshes-iba-india/text",
+      "https://www.keybiodiversityareas.org/site/factsheet/18199",
+      "https://www.greaterkashmir.com/kashmir/kashmir-wetlands-turn-winter-haven-for-lakhs-of-migratory-birds-12905429",
+      "https://kashmirobserver.net/2026/11/17/migratory-birds-start-landing-in-kashmir-census-soon/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closing dates. The lake was shut to tourists for about ten months for security reasons and reopened on 16 February 2026. Wildlife staff can limit access in winter to protect the birds.",
+    "best_months": [
+      4,
+      5,
+      9,
+      10,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://kashmirdespatch.com/wular-lake-reopens-after-10-months-locals-hope-for-economic-revival/",
+      "https://www.dailyexcelsior.com/lg-orders-reopening-of-14-tourist-spots/",
+      "https://kashmirlife.net/tourism-resumes-at-wular-lake-locals-eye-economic-recovery-425719/",
+      "https://kashmirobserver.net/2026/11/17/migratory-birds-start-landing-in-kashmir-census-soon/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Watlab viewpoint and ghat (Sopore side)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Western shore, lake view and boats"
+      ],
+      "nearest_railway": {
+        "name": "Sopore",
+        "code": "SXZM",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Jammu Tawi",
+        "code": "JAT",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Srinagar International Airport (Sheikh ul-Alam)",
+        "iata": "SXR",
+        "distance_km": null
+      },
+      "highway": "NH 1 from Srinagar to Sopore, then the Bandipora road",
+      "nearest_town": "Sopore"
+    },
+    {
+      "name": "Wular Vantage Park, Garoora (Bandipora side)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "North-eastern shore and boat jetties"
+      ],
+      "nearest_railway": {
+        "name": "Sopore",
+        "code": "SXZM",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Jammu Tawi",
+        "code": "JAT",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Srinagar International Airport (Sheikh ul-Alam)",
+        "iata": "SXR",
+        "distance_km": null
+      },
+      "highway": "Srinagar to Bandipora road",
+      "nearest_town": "Bandipora"
+    }
+  ],
+  "safari": {
+    "types": [
+      "boat",
+      "walking"
+    ],
+    "first_step": "Ask locally in Bandipora which boat ghat (landing place) is working, then agree the price before you get in.",
+    "slots": [
+      {
+        "name": "Shikara boat ride",
+        "time": null,
+        "months": "April to October",
+        "note": "Boatmen work from the shore villages. Go early, before the afternoon wind raises waves on this very open lake.",
+        "in_months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "name": "Winter birdwatching from the shore",
+        "time": null,
+        "months": "November to February",
+        "note": "Numbers are usually highest in January. Stay on the shore and ask wildlife staff before going near feeding flocks.",
+        "in_months": [
+          11,
+          12,
+          1,
+          2
+        ]
+      }
+    ],
+    "prices": [],
+    "extra_costs": "No entry fee is known. Boat prices are agreed on the spot and no official rate was found.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Wular Conservation and Management Authority, with the Department of Wildlife Protection, UT of Jammu & Kashmir",
+      "note": "There is no online booking. Boats are hired at the shore. In winter the Wildlife Department can restrict access to protect birds, so ask its staff before going close to the flocks. Carry photo ID.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://risingkashmir.com/bangladesh-village-loses-tourism-lifeline-wular-lake-submerges-road",
+      "https://risingkashmir.com/wular-lakes-new-floating-jetty-draws-tourists-spurs-economic-growth",
+      "https://jkfilm.jk.gov.in/location-description/35/nocat",
+      "https://en.wikipedia.org/wiki/Sopore_railway_station",
+      "https://kashmirobserver.net/2026/11/17/migratory-birds-start-landing-in-kashmir-census-soon/",
+      "https://www.greaterkashmir.com/national/centre-revises-list-of-protected-areas-for-foreign-nationals-in-j-k-ladakh-and-uttarakhand-12935824"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Forest Rest House, Watlab",
+        "address": "Watlab, near Sopore, on the lake shore",
+        "phone": null,
+        "website": null,
+        "note": "A government rest house with a lake view. Ask the forest office in Sopore about booking."
+      }
+    ],
+    "sources": [
+      "https://jktdc.co.in/info.aspx?id=17"
+    ]
+  },
+  "rules": [
+    "Wear a life jacket on every boat",
+    "Do not go out in wind or fog",
+    "Keep away from feeding flocks of birds",
+    "Never buy wild birds or their meat",
+    "Take all rubbish home"
+  ],
+  "confidence_notes": "High water in May 2026 covered a road near Zurimanz and few boats were left there, so ask which ghat is working before you drive out. We found no current boat prices. Shikara rides in deep winter are not confirmed, and parts of the lake can freeze. Places in Bandipora and Baramulla districts, including the Sopore area, are on the list where foreign visitors need a permit, so foreigners should check first.",
+  "research_notes": "Type: the lake is a Ramsar site, not a notified sanctuary; bird_sanctuary is the closest existing type used. established is the Ramsar year (site 461, 23 March 1990). Area varies from 30 to 189 sq km by season and source; 189 is the Ramsar figure; the KBA lists 120.6. 2025 count passed 3 lakh birds; a December 2026 report gives Wular 24 percent of the Kashmir total, 2.96 lakh in an earlier census. Species count 88 is from an older study. Pallas’s Fish Eagle is in older BirdLife text but no recent record was found, left out. Otter is reported, not confirmed. Jackal and fox follow the Hokersar record. Four punt guns seized near Watlab, Dec 2026. Boat prices seen: Rs 700 to 1,500 in 2019 reviews and Rs 20 to 50 in one guide, too old and far apart to print. Next bird census is February 2027. Manasbal guest house numbers were conflicting mobiles, left out. Gurez avalanche of 31 Dec 2026 is in the same district but far away. Checked 2026-12-31: (1) Foreigner note widened to Bandipora and Sopore, from the December 2026 list (nine places in Bandipora, six in Sopore, 14 or 20 in Baramulla by source). (2) Freezing added to the visitor note (Greater Kashmir, December 2024). (3) Reopening on 16 Feb 2026, place and district confirmed. (4) No official boat rate found."
+}

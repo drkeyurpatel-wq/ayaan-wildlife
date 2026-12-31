@@ -1,0 +1,279 @@
+{
+  "slug": "orchha",
+  "name": "Orchha Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary (1994)"
+  ],
+  "state": "Madhya Pradesh",
+  "districts": [
+    "Niwari"
+  ],
+  "center": {
+    "lat": 25.35,
+    "lng": 78.64
+  },
+  "area_sq_km": 46,
+  "established": 1994,
+  "alert": null,
+  "summary": "Orchha is a small riverside forest between the Betwa and Jamni rivers, just across the bridge from the old palaces and temples. There is no regular jeep safari. You walk, cycle or drive slowly along the forest track to the place where the two rivers meet, and look for birds, deer and monkeys. It fits well into a half day alongside the forts. Outside the monsoon you can also raft on the Betwa.",
+  "forest_types": [
+    "dry_deciduous",
+    "wetland"
+  ],
+  "forest_notes": "Dry forest of teak, dhawda, haldu and arjun on land wrapped by two rivers.",
+  "flagship_species": [
+    "Indian Vulture",
+    "Indian Peafowl",
+    "Nilgai"
+  ],
+  "mammals": [
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 200,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Indian Vulture",
+        "scientific": "Gyps indicus"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Pied Kingfisher",
+        "scientific": "Ceryle rudis"
+      },
+      {
+        "name": "Collared Scops Owl",
+        "scientific": "Otus bakkamoena"
+      },
+      {
+        "name": "Jungle Bush Quail",
+        "scientific": "Perdicula asiatica"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Orchha_Wildlife_Sanctuary",
+      "https://www.incredibleindia.gov.in/en/madhya-pradesh/orchha/orchha-wildlife-sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Madhya Pradesh closes its parks and sanctuaries from 1 July to 30 September. Orchha has its own visitor rules, so ask the forest gate whether the track is open in those months.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.deccanchronicle.com/nation/madhya-pradesh-to-hike-entry-fees-for-tiger-reserves-and-national-parks-from-october-1-1889258",
+      "https://www.incredibleindia.gov.in/en/madhya-pradesh/orchha/orchha-wildlife-sanctuary",
+      "https://indiankanoon.org/doc/6678691/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Orchha forest entry, across the Betwa bridge",
+      "lat": 25.35,
+      "lng": 78.64,
+      "zones": [
+        "Forest track to the Betwa and Jamni meeting point"
+      ],
+      "nearest_railway": {
+        "name": "Virangana Lakshmibai Jhansi Junction",
+        "code": "VGLJ",
+        "distance_km": 16
+      },
+      "major_railway": {
+        "name": "Virangana Lakshmibai Jhansi Junction",
+        "code": "VGLJ",
+        "distance_km": 16
+      },
+      "nearest_airport": {
+        "name": "Gwalior Airport",
+        "iata": "GWL",
+        "distance_km": 113
+      },
+      "highway": null,
+      "nearest_town": "Orchha"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking",
+      "bicycle"
+    ],
+    "first_step": "Go to the forest entry across the Betwa bridge and buy your ticket there.",
+    "slots": [
+      {
+        "name": "Day visit",
+        "time": "07:00–18:00",
+        "months": "October to June",
+        "note": "Some guides give shorter hours, so do not arrive at the last minute.",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "prices": [],
+    "extra_costs": "Rafting on the Betwa is a separate trip run by the state tourism team. Ask at MPT Betwa Retreat or MPT Sheesh Mahal.",
+    "advance_booking_window": "No advance booking is needed for a day visit.",
+    "booking": {
+      "official_url": null,
+      "authority": "Madhya Pradesh Forest Department",
+      "note": "We know of no website that sells tickets for this sanctuary. Pay at the forest entry and carry cash and photo ID. For help, call Madhya Pradesh Tourism on 1800 233 7777.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/madhya-pradesh/orchha/orchha-wildlife-sanctuary",
+      "https://www.outlooktraveller.com/destinations/india/ot-travel-itinerary-your-two-day-guide-to-mps-orchha",
+      "https://praveenmusafir.com/?p=1679"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "MPT Sheesh Mahal",
+        "address": "Inside the fort complex, opposite the Ram Raja Temple, Orchha, Madhya Pradesh",
+        "phone": "07680-252624",
+        "website": "https://www.mptourism.com/accomodation.php?destination=Orchha",
+        "note": "State tourism hotel in the old palace."
+      },
+      {
+        "name": "Amar Mahal",
+        "address": "Orchha, Madhya Pradesh",
+        "phone": "07680-252102",
+        "website": null,
+        "note": "Heritage-style hotel in town. The number is from an older local listing."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Bundelkhand Riverside",
+        "address": "Kothi Ghat, Orchha, Madhya Pradesh 472001",
+        "phone": null,
+        "website": "https://www.bundelkhandriverside.com/",
+        "note": "Riverside hotel. Contact it through its own website."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "MPT Betwa Retreat",
+        "address": "Orchha Bypass Road, Orchha, Madhya Pradesh",
+        "phone": "07680-252618",
+        "website": "https://mpstdc.com/accommodation/Orchha/MPT-Betwa-Retreat-Orchha",
+        "note": "State tourism hotel beside the river."
+      },
+      {
+        "name": "Bundeli Farms",
+        "address": "Ladpura Khas village, near Orchha, Madhya Pradesh",
+        "phone": "94249 22056",
+        "website": "https://www.mptourism.com/homestays-near-orchha.html",
+        "note": "Village homestay promoted by the state tourism board."
+      },
+      {
+        "name": "Kamla Homestay",
+        "address": "Ladpura Khas village, near Orchha, Madhya Pradesh",
+        "phone": "79851 68811",
+        "website": "https://www.mptourism.com/homestays-near-orchha.html",
+        "note": "Village homestay promoted by the state tourism board."
+      }
+    ],
+    "sources": [
+      "https://mpstdc.com/accommodation/Orchha/MPT-Betwa-Retreat-Orchha",
+      "https://www.mptourism.com/accomodation.php?destination=Orchha",
+      "https://www.mptourism.com/homestays-near-orchha.html",
+      "https://bundelkhand.in/node/1222",
+      "https://www.bundelkhandriverside.com/"
+    ]
+  },
+  "rules": [
+    "Keep to the forest track",
+    "Do not swim where the rivers meet, as the current can be strong",
+    "Keep a good distance from vultures and other large birds",
+    "Do not feed the monkeys",
+    "Carry your litter back"
+  ],
+  "confidence_notes": "We could not confirm the entry fee. Guides print anything from ₹10 to ₹40 for Indian visitors and ₹150 to ₹350 for foreign visitors, so carry small notes. Opening hours also differ, from 07:00 to 09:00 for the start and 17:30 to 18:00 for the end. Ask your hotel the evening before. If you plan a visit between July and September, call first.",
+  "research_notes": "Except for Wikipedia pages, sources were read as summaries and not opened in full (their hosts are blocked here), so prices, times and phones need a direct check. Fees left out because sources conflict: Outlook Traveller 10/250, trawell and Holidify 40/350, Thrillophilia 15/150. Hours 07:00-18:00 are from the central government tourism site. The gate point is the sanctuary centre, not a surveyed gate. MP rules (Indian Kanoon 6678691, 167881380) place Orchha in a separate visitor-rate provision; whether the 1 July closure is applied at the gate is not confirmed. Wikipedia mentions a black swan, ignored. Area 44.9 or 46 sq km. Langur and macaque split is a general reading of \"monkeys\". Amar Mahal second number +91 95849 61023. Homestay numbers are those printed by MP Tourism. Highway number not sourced. No 2025-26 news on access found. Second check, 31 December 2026: Incredible India page opened: 07:00 to 18:00, 46 sq km and 1994 confirmed, no fee shown. MPT Sheesh Mahal number changed to the one on the MP Tourism page (07680-252624); the old one was only on a hotel agent site. Betwa Retreat, Bundeli Farms (listed there as FG-74) and Kamla numbers match that page. The Orchha Resort and Hotel Deep Regency removed, no reliable contact. Hotel agent links removed. Bundelkhand Riverside given its own website, address seen in results but not opened. Gwalior airport 113 km per MP Tourism (was 119). Rhesus Macaque lowered from high to medium, no evidence for daily sightings."
+}
