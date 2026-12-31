@@ -1,0 +1,394 @@
+{
+  "slug": "kumarakom",
+  "name": "Kumarakom Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Bird Sanctuary",
+    "Part of the Vembanad-Kol Ramsar Site"
+  ],
+  "state": "Kerala",
+  "districts": [
+    "Kottayam"
+  ],
+  "center": {
+    "lat": 9.63,
+    "lng": 76.43
+  },
+  "area_sq_km": 0.057,
+  "established": null,
+  "summary": "A small bird park on the shore of Vembanad Lake, about 14 km from Kottayam. It covers only 14 acres of old plantation, canals and trees, so a visit is a short walk on a level path, best at first light. Many people also take a boat on the lake to see ducks, terns and cormorants.",
+  "alert": "The sanctuary was closed for renovation in 2026 and may still be shut. No reopening date has been confirmed. Phone before you travel.",
+  "forest_types": [
+    "wetland",
+    "mangrove"
+  ],
+  "forest_notes": "An old rubber estate beside the lake, now a small wood with canals, bamboo and mangrove edges.",
+  "flagship_species": [
+    "Oriental Darter",
+    "Purple Heron",
+    "Brahminy Kite",
+    "Whiskered Tern"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Palm Squirrel",
+      "scientific": "Funambulus palmarum",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Indian Flying Fox",
+      "scientific": "Pteropus medius",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Bengal Monitor",
+    "Indian Rat Snake",
+    "Many butterflies and dragonflies"
+  ],
+  "birds": {
+    "species_count": 180,
+    "resident": [
+      {
+        "name": "Little Egret",
+        "scientific": "Egretta garzetta"
+      },
+      {
+        "name": "Great Egret",
+        "scientific": "Ardea alba"
+      },
+      {
+        "name": "Purple Heron",
+        "scientific": "Ardea purpurea"
+      },
+      {
+        "name": "Indian Pond Heron",
+        "scientific": "Ardeola grayii"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Common Moorhen",
+        "scientific": "Gallinula chloropus"
+      },
+      {
+        "name": "Brahminy Kite",
+        "scientific": "Haliastur indus"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Stork-billed Kingfisher",
+        "scientific": "Pelargopsis capensis"
+      },
+      {
+        "name": "Asian Koel",
+        "scientific": "Eudynamys scolopaceus"
+      },
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Whiskered Tern",
+        "scientific": "Chlidonias hybrida",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia and northern India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Garganey",
+        "scientific": "Spatula querquedula",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Sandpiper",
+        "scientific": "Actitis hypoleucos",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Barn Swallow",
+        "scientific": "Hirundo rustica",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blyth's Reed Warbler",
+        "scientific": "Acrocephalus dumetorum",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia and Russia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/kerala/kumarakom/kumarakom-bird-sanctuary",
+      "https://en.wikipedia.org/wiki/Kumarakom_Bird_Sanctuary",
+      "https://ebird.org/region/L8454587?yr=cur",
+      "https://datazone.birdlife.org/site/factsheet/vembanad-lake-iba-india"
+    ]
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": "In normal years it is open all year. It was reported closed for renovation from early 2026. Work was due to finish in September 2026, but it may still be shut.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/kerala/kumarakom/kumarakom-bird-sanctuary",
+      "https://kumarakom.com/news/suresh-gopi-visits-kumarakom-bird-sanctuary",
+      "https://kumarakom.com/news/kumarakom-bird-sanctuary-renovation-crore-tourism-upgrade",
+      "https://www.tripadvisor.in/Attraction_Review-g678552-d483024-Reviews-Kumarakom_Bird_Sanctuary-Kumarakom_Kottayam_District_Kerala.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Kavanattinkara entrance",
+      "lat": 9.63,
+      "lng": 76.43,
+      "zones": [
+        "Walking path",
+        "Lake shore"
+      ],
+      "nearest_railway": {
+        "name": "Kottayam",
+        "code": "KTYM",
+        "distance_km": 16
+      },
+      "major_railway": {
+        "name": "Ernakulam Junction",
+        "code": "ERS",
+        "distance_km": 60
+      },
+      "nearest_airport": {
+        "name": "Cochin International",
+        "iata": "COK",
+        "distance_km": 85
+      },
+      "highway": "Kottayam–Kumarakom–Cherthala road",
+      "nearest_town": "Kottayam (about 14 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking",
+      "boat"
+    ],
+    "first_step": "Ring KTDC Water Scapes next door on 0481-2525861 to ask if the bird sanctuary has reopened.",
+    "slots": [
+      {
+        "name": "Bird walk",
+        "time": "06:30–17:00",
+        "months": "All year when open, best Nov–Feb",
+        "note": "Be there at opening time. Some pages give 06:00–18:00."
+      },
+      {
+        "name": "Boat on Vembanad Lake",
+        "time": null,
+        "months": "All year, weather allowing",
+        "note": "Private boats leave from the canal near the entrance. Agree the price and the time before you board."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, adult",
+        "indian_inr": 150,
+        "foreigner_inr": 250,
+        "note": "Child up to 12 pays ₹75, including tax. Other guides give ₹50 or ₹100 for Indian adults. The foreign visitor price is from 2021 and may be higher now.",
+        "as_of": "Local tour operator, April 2026 to March 2027"
+      },
+      {
+        "item": "Car parking",
+        "indian_inr": 30,
+        "foreigner_inr": null,
+        "note": "Two-wheelers ₹20.",
+        "as_of": "2021 news report"
+      },
+      {
+        "item": "Public ferry, Muhamma to Kumarakom",
+        "indian_inr": 16,
+        "foreigner_inr": null,
+        "note": "A cheap way to see lake birds. It takes about 45 minutes.",
+        "as_of": "Onmanorama, December 2025"
+      }
+    ],
+    "extra_costs": "Boat rides are separate. Older reports give about ₹600 to ₹1,000 for a private boat.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Kerala Tourism Development Corporation (KTDC)",
+      "online": false,
+      "note": "Buy tickets at the gate. No official online booking is known. KTDC runs the park. Ask about opening at its Water Scapes resort beside the sanctuary, 0481-2525861, or on the KTDC helpline, 1800 425 0123.",
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/kerala/kumarakom/kumarakom-bird-sanctuary",
+      "https://www.trawell.in/kerala/kumarakom/kumarakom-bird-sanctuary",
+      "https://discoveralleppey.com/kumarakom/",
+      "https://www.onmanorama.com/travel/travel-news/2021/09/24/entry-fee-kumarakom-hike.html",
+      "https://www.onmanorama.com/travel/kerala/2025/12/08/how-to-explore-kumarakom-routes-fares.html",
+      "https://keralatourism.org/resorts/waterscapes-ktdc/2324",
+      "https://www.indiacustomercare.com/kerala-tourism-devp-corp"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Coconut Lagoon (CGH Earth)",
+        "address": "Kavanattinkara, Kumarakom, Kottayam 686563",
+        "phone": "+91 481 2526200",
+        "website": "https://cghearth.com/coconut-lagoon/factsheet",
+        "note": "Heritage-style resort by the lake, reached by boat."
+      },
+      {
+        "name": "Taj Kumarakom Resort and Spa",
+        "address": "1/404 Kavanattinkara, Kumarakom, Kottayam 686563",
+        "phone": "+91 481 2525711",
+        "website": "https://www.tajhotels.com/en-in/hotels/taj-kumarakom-kerala",
+        "note": "Resort around an old planter's bungalow, close to the sanctuary."
+      },
+      {
+        "name": "Kumarakom Lake Resort",
+        "address": "Kumarakom North, Kottayam 686563",
+        "phone": "+91 481 2524900",
+        "website": "https://kumarakomlakeresort.in/",
+        "note": "Large lakeside resort with traditional villas."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "KTDC Water Scapes",
+        "address": "Kumarakom North, Kumarakom, Kottayam 686563",
+        "phone": "+91 481 2525861",
+        "website": "https://keralatourism.org/resorts/waterscapes-ktdc/2324",
+        "note": "State tourism resort beside the sanctuary, with cottages on stilts."
+      },
+      {
+        "name": "Meenakshi Homestay",
+        "address": "Near Bird Sanctuary, Kavanattinkara, Kottayam 686563",
+        "phone": "9447358356",
+        "website": "https://keralatourism.org/homestays/meenakshi-homestay/356",
+        "note": "Listed by Kerala Tourism."
+      },
+      {
+        "name": "Garggi Kumarakom Village Homestay",
+        "address": "Saktheeshwaram Temple Road, Kavanattinkara, Kottayam 686563",
+        "phone": "9447139123",
+        "website": null,
+        "note": "On the Kerala Tourism approved homestay list until June 2027."
+      }
+    ],
+    "sources": [
+      "https://cghearth.com/coconut-lagoon/factsheet",
+      "https://www.keralatourism.org/hotels/taj-kumarakom-resort-spa/2197",
+      "https://kumarakomlakeresort.in/hideaways-at-kerala-contact.php",
+      "https://keralatourism.org/resorts/waterscapes-ktdc/2324",
+      "https://keralatourism.org/homestays/meenakshi-homestay/356",
+      "https://www.keralatourism.org/where-to-stay/download_approved_list/10"
+    ]
+  },
+  "rules": [
+    "Talk softly and stay on the path",
+    "Keep well away from nesting birds, and do not use flash or drones",
+    "Wear a life jacket on every boat",
+    "No plastic or food waste in the canals"
+  ],
+  "confidence_notes": "Check that the park is open before you travel. Ticket prices differ between guides and may change after the renovation. If it is still shut, a lake boat or the Muhamma ferry at sunrise is a good way to see birds. Boats near the gate are private and prices vary. Expect a short walk, not a big wildlife park. Bird numbers are much lower outside November to February.",
+  "research_notes": "STATUS: a Tripadvisor review (27 Jan 2026) says closed for renovation; Wanderlog shows temporarily closed; kumarakom.com (a travel agency site) reports a ₹13.5 crore Swadesh Darshan 2.0 upgrade, a minister's visit on 20 Aug 2026 and completion expected in September 2026. No reopening report found. HOURS: 06:00–18:00 (Incredible India) versus 06:30–17:00 (others). PRICE: ₹150/₹75 from one operator; KTDC September 2021 was ₹100/₹250. COORDINATES: Wikipedia gives 9.5, 76.52, which is well south-east of Kavanattinkara; corrected from general knowledge. COK is 106 km on Wikipedia, about 75–85 km by most maps. FERRY: ₹16 and 45 minutes (Onmanorama, Dec 2025); Wikipedia says ₹20 and 1.5 hours. Incredible India's Siberian crane claim is wrong and left out. SPECIES: ducks on the migrant list are typical of Vembanad Lake, not confirmed inside the park; mammals are general knowledge. 180 birds is Incredible India's figure. Year founded not found. A KTDC number 0481 2525864 appeared on one listing only and is left out. Station and airport codes, road distances, gate coordinates, IUCN categories, sighting chances, migrant species and months, and parts of the bird and reptile lists are general reference details, approximate, and were not each confirmed on a page. Web facts other than Wikipedia and incredibleindia.gov.in were read as summaries of the pages, not on the pages themselves. CHECKED 31 Dec 2026: No reopening report found in English or Malayalam; alert kept. Wikipedia's coordinate is wrong; village and entrance agree with 9.63/76.43. Fee conflict added to visitor notes: ₹50, ₹100 (KTDC 2021) and ₹150. Garggi and Meenakshi homestay numbers confirmed on Kerala Tourism. Two migrants moved to the Central Asian Flyway, which covers all of India. open_months emptied, because showing all twelve months as open went against the reported closure; put 1 to 12 back once a reopening is confirmed."
+}

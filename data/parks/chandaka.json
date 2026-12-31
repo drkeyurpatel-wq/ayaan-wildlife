@@ -1,0 +1,468 @@
+{
+  "slug": "chandaka",
+  "name": "Chandaka-Dampara Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Elephant reserve"
+  ],
+  "state": "Odisha",
+  "districts": [
+    "Khordha",
+    "Cuttack"
+  ],
+  "center": {
+    "lat": 20.35,
+    "lng": 85.67
+  },
+  "area_sq_km": 193.39,
+  "established": 1982,
+  "summary": "Chandaka is the forest on the edge of Bhubaneswar, about 20 km from the city centre. It was made for elephants, but only about 40 were counted in 2024 and visitors seldom see them. Chital, peafowl and forest birds are the usual sights. The forest department runs one-hour vehicle safaris from Godibari, Deras and Bharatpur, and an evening nature trail at Bharatpur. You can also stay beside the water at Deras. It works well as a half-day trip.",
+  "forest_types": [
+    "semi_evergreen",
+    "moist_deciduous"
+  ],
+  "forest_notes": "Mixed forest with coastal sal, bamboo and planted teak on low hills, with several reservoirs.",
+  "flagship_species": [
+    "Asian Elephant",
+    "Chital (Spotted Deer)",
+    "Indian Peafowl"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Grey Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Small Indian Civet",
+      "scientific": "Viverricula indica",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian rock python",
+    "Bengal monitor",
+    "Mugger Crocodile",
+    "Indian chameleon",
+    "Vipers",
+    "Indian flapshell turtle"
+  ],
+  "birds": {
+    "species_count": 167,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Black-hooded Oriole",
+        "scientific": "Oriolus xanthornus"
+      },
+      {
+        "name": "Bronze-winged Jacana",
+        "scientific": "Metopidius indicus"
+      },
+      {
+        "name": "Cotton Pygmy Goose",
+        "scientific": "Nettapus coromandelianus"
+      },
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Garganey",
+        "scientific": "Spatula querquedula",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chandaka_Elephant_Sanctuary",
+      "https://wildlife.odisha.gov.in/wildlife-unit-details?unitId=68740ffaadf3cfe6dae13fd4",
+      "https://odishatourism.gov.in/en/places/chandaka-wildlife-sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": null,
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://odishatourism.gov.in/en/places/chandaka-wildlife-sanctuary",
+      "https://www.ecotourodisha.com/destination/chandaka"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Godibari",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Godibari nature trail safari"
+      ],
+      "nearest_railway": {
+        "name": "Bhubaneswar",
+        "code": "BBS",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Cuttack Junction",
+        "code": "CTC",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Biju Patnaik International, Bhubaneswar",
+        "iata": "BBI",
+        "distance_km": 20
+      },
+      "highway": "City roads from NH 16 at Bhubaneswar",
+      "nearest_town": "Bhubaneswar"
+    },
+    {
+      "name": "Deras",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Deras jungle safari",
+        "Deras Nature Camp"
+      ],
+      "nearest_railway": {
+        "name": "Bhubaneswar",
+        "code": "BBS",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Cuttack Junction",
+        "code": "CTC",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Biju Patnaik International, Bhubaneswar",
+        "iata": "BBI",
+        "distance_km": null
+      },
+      "highway": "Through Chandaka Industrial Estate and Kantabada, off NH 16",
+      "nearest_town": "Bhubaneswar"
+    },
+    {
+      "name": "Bharatpur",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Bharatpur nature trail safari",
+        "Evening nature trail"
+      ],
+      "nearest_railway": {
+        "name": "Bhubaneswar",
+        "code": "BBS",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Cuttack Junction",
+        "code": "CTC",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Biju Patnaik International, Bhubaneswar",
+        "iata": "BBI",
+        "distance_km": null
+      },
+      "highway": "City roads from NH 16 at Bhubaneswar",
+      "nearest_town": "Bhubaneswar"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Day visit",
+        "time": "08:30–17:00",
+        "months": "All year",
+        "note": "Hours from Odisha Tourism. India's national tourism site says 10:00 to 17:00."
+      },
+      {
+        "name": "Forest safari, about one hour",
+        "time": "14:00–18:00",
+        "months": "All year",
+        "note": "Choose Godibari, Deras or Bharatpur when you book. Report 30 minutes early. If you are more than 1.5 hours late, the booking is cancelled with no refund."
+      },
+      {
+        "name": "Evening nature trail, Bharatpur",
+        "time": "18:00–21:00",
+        "months": "Check dates when you book",
+        "note": "Started in January 2024. Take a jacket and keep children quiet."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person per day",
+        "indian_inr": 40,
+        "foreigner_inr": null,
+        "note": "Paid separately from the safari. Children under 8 enter free. A news report gave ₹1,000 for foreign visitors, so ask before you go.",
+        "as_of": "EcoTour Odisha, seen December 2026"
+      },
+      {
+        "item": "Godibari safari, whole vehicle, up to 12 people",
+        "indian_inr": 2000,
+        "foreigner_inr": null,
+        "note": "About one hour. Tax is extra. Other pages on the same site show ₹1,800, or ₹1,500 for a 12-seat vehicle.",
+        "as_of": "EcoTour Odisha, seen December 2026"
+      },
+      {
+        "item": "Bharatpur safari, whole vehicle, up to 8 people",
+        "indian_inr": 2000,
+        "foreigner_inr": null,
+        "note": "About one hour. Tax is extra. Another page on the same site shows ₹1,000 for one hour.",
+        "as_of": "EcoTour Odisha, seen December 2026"
+      },
+      {
+        "item": "Deras safari, whole vehicle",
+        "indian_inr": 1800,
+        "foreigner_inr": null,
+        "note": "About one hour. Tax is extra. Other pages on the same site show ₹2,000, or ₹1,000 for one hour in an 8-seat vehicle.",
+        "as_of": "EcoTour Odisha, seen December 2026"
+      },
+      {
+        "item": "Evening nature trail, Bharatpur, whole vehicle",
+        "indian_inr": 3500,
+        "foreigner_inr": null,
+        "note": "Another page on the same site shows ₹4,000. Tax is extra.",
+        "as_of": "EcoTour Odisha, seen December 2026"
+      }
+    ],
+    "extra_costs": "Tax is added to safari fares. Entry is paid separately for each person, usually at the gate.",
+    "advance_booking_window": "Entry tickets up to 90 days ahead",
+    "booking": {
+      "official_url": "https://www.ecotourodisha.com/destination/chandaka",
+      "authority": "Odisha Forest, Environment and Climate Change Department (EcoTour Odisha) / Chandaka Wildlife Division",
+      "note": "Safaris are sold by the whole vehicle, not by the seat. Pick the right gate, because the three are far apart. Carry the original ID you booked with and your slip. EcoTour Odisha helpline: +91 82496 40359.",
+      "confirmed_official": true,
+      "online": true
+    },
+    "sources": [
+      "https://www.ecotourodisha.com/destination/chandaka",
+      "https://www.ecotourodisha.com/jungle-safaris",
+      "https://ecotourodisha.com/jungle-safaris/chandaka/chandaka-godibari-nature-trail",
+      "https://ecotourodisha.com/jungle-safaris/chandaka/bharatpur-nature-trail",
+      "https://entrytickets-wildlife.odisha.gov.in/terms-condition",
+      "https://odishatourism.gov.in/en/places/chandaka-wildlife-sanctuary",
+      "https://odishabytes.com/know-slots-charges-for-first-of-its-kind-night-trail-in-odishas-chandaka-forest/",
+      "https://odishatv.in/news/odisha/night-safari-in-chandaka-dampara-wildlife-sanctuary-launched-226412"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Mayfair Lagoon",
+        "address": "8-B Jaydev Vihar, Bhubaneswar, Odisha 751013",
+        "phone": "+91 674 666 0101",
+        "website": null,
+        "note": "Large luxury hotel in the city."
+      },
+      {
+        "name": "Trident Bhubaneswar",
+        "address": "CB-1 Nayapalli, Bhubaneswar, Odisha 751013",
+        "phone": "+91 674 230 1010",
+        "website": null,
+        "note": "Luxury hotel in the city."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Panthanivas Bhubaneswar",
+        "address": "Lewis Road, Bhubaneswar, Odisha 751014",
+        "phone": "0674-2432314",
+        "website": null,
+        "note": "State tourism hotel in the old part of the city."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Deras Nature Camp",
+        "address": "Deras, Chandaka Wildlife Sanctuary, near Kantabada, Khordha district, Odisha",
+        "phone": "+91 82496 40359",
+        "website": "https://ecotourodisha.com/stays-camps/chandaka/chandaka-nature-camps-deras",
+        "note": "Forest department camp with 8 rooms and cottages. Prices are shown from ₹4,000 on one page and ₹6,000 on another. Entry fee is extra. The number is the EcoTour Odisha helpline."
+      },
+      {
+        "name": "Chandaka Nature Camp, Kantabada",
+        "address": "Kantabada, Chandaka Wildlife Division, Khordha district, Odisha",
+        "phone": null,
+        "website": "https://www.ecotourodisha.com/destination/chandaka",
+        "note": "Small forest department stay with two rooms, from ₹2,500 a night."
+      }
+    ],
+    "sources": [
+      "https://ecotourodisha.com/stays-camps/chandaka/chandaka-nature-camps-deras",
+      "https://www.ecotourodisha.com/destination/chandaka",
+      "https://khordha.odisha.gov.in/en/tourism/accommodation",
+      "https://www.northstarmeetingsgroup.com/Meeting-Event-Venues/Bhubaneswar-India/Convention-Hotel/Mayfair-Lagoon-p52579617",
+      "https://www.mitmagazine.co.uk/Meeting-Event-Venues/Bhubaneswar-India/Convention-Hotel/Trident-Bhubaneswar-p57733625"
+    ]
+  },
+  "rules": [
+    "Stay in the vehicle unless your guide says otherwise",
+    "If an elephant is near, stay quiet and follow the guide",
+    "Do not use a flash or torch on the evening trail",
+    "No feeding, and no loud music",
+    "Do not bring single-use plastic",
+    "Take all your rubbish back with you"
+  ],
+  "confidence_notes": "The official site shows different safari prices on different pages, from ₹1,000 to ₹2,000 for about an hour, so check the total before you pay. The evening trail also has two prices, and you should ask if it is running. Heavy rain between June and September can stop safaris, so call the helpline first. Morning safari times are not clearly published. Foreign visitors should ask for their entry rate.",
+  "research_notes": "Area 193.39 sq km is the Odisha Wildlife figure (notified 29 Dec 1985); Wikipedia gives 175.79 sq km and the 1982 elephant reserve date, used for established. Monsoon closure specifically for Chandaka not found; not proven either way. The 14:00-18:00 window is EcoTour Odisha's general evening safari window; an older report gives 06:00-10:00 mornings at Bharatpur. Night trail end time reported as 20:00, 21:00 and 21:30. Still named in the Ekamra Walks 2026-27 programme. Chandaka is not a tiger reserve so the night safari ban does not apply. Foreigner entry Rs 1,000 comes from undated news about the night safari. Deras price also appears as from Rs 6,000 on the EcoTour district page. Elephants: an older report says only five left, but see below; a lone makhna wandered into Bhubaneswar in April-May 2026, and Shikharchandi hill was shut in December 2025. Reports of Baer's Pochard left out. Gate coordinates not sourced, left null. Airport 20 km is from an older Odisha Tourism page for the sanctuary generally. Indian chameleon is inferred from a general chameleon mention. Check on 31 Dec 2026: Centre matches Wikipedia. Elephants: 40 counted in the 2024 state census, down from 45 (Ommcom News), so the summary was corrected. EcoTour Odisha pages conflict on safari fares (1,000 for one hour in 8 seats, 1,500 for 12 seats, 1,800 and 2,000 flat); notes added. Deras number belonged to a named camp member, replaced with the helpline. EcoTour Odisha is named as the booking site by Odisha Tourism and is run by OFDC, the state nodal agency. Entry of 40 for Indians and 1,000 for foreigners also in a Sambad report. Official ticket portal page for the sanctuary: entrytickets-wildlife.odisha.gov.in/view_details/4, best time given as all year. No 2026 closure found; Shikharchandi hill nearby reopened."
+}

@@ -1,0 +1,456 @@
+{
+  "slug": "sukhna",
+  "name": "Sukhna Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Chandigarh",
+  "districts": [
+    "Chandigarh"
+  ],
+  "alert": "A forest department notice, seen with a trek planned for November 2025, says the sanctuary is closed until further order. No reopening is known, so check with the department before you plan a visit.",
+  "center": {
+    "lat": 30.75,
+    "lng": 76.82
+  },
+  "area_sq_km": 26,
+  "established": 1998,
+  "summary": "A forest in the Shivalik foothills just behind Sukhna Lake, planted to stop soil washing into the lake. When it is open, visitors walk forest trails between the Nepli and Kansal gates with an online permit. There is no jeep safari. Sambar are the animals to look for, along with peafowl and many small birds.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub",
+    "wetland"
+  ],
+  "forest_notes": "Khair, shisham and other dry forest trees on steep, sandy hills, with many small ponds and check dams.",
+  "flagship_species": [
+    "Sambar",
+    "Indian Leopard",
+    "Indian Peafowl"
+  ],
+  "mammals": [
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Small Indian Civet",
+      "scientific": "Viverricula indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Rock Python",
+    "Indian Cobra",
+    "Bengal Monitor"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Black Francolin",
+        "scientific": "Francolinus francolinus"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Greater Coucal",
+        "scientific": "Centropus sinensis"
+      },
+      {
+        "name": "Jungle Babbler",
+        "scientific": "Argya striata"
+      },
+      {
+        "name": "Black-rumped Flameback",
+        "scientific": "Dinopium benghalense"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Ladakh, Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Tufted Duck",
+        "scientific": "Aythya fuligula",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Coot",
+        "scientific": "Fulica atra",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia (some stay all year)",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black Redstart",
+        "scientific": "Phoenicurus ochruros",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Southern India and Sri Lanka",
+        "flyway": null
+      },
+      {
+        "name": "Indian Paradise Flycatcher",
+        "scientific": "Terpsiphone paradisi",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Peninsular India",
+        "flyway": null
+      },
+      {
+        "name": "Blue-tailed Bee-eater",
+        "scientific": "Merops philippinus",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Southern India and Sri Lanka",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sukhna_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "The official page gives a monsoon closure from 1 July to 20 August. In 2024 it stayed shut for four months, until October. A separate closure notice from late 2025 may still apply.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://chandigarhforest.gov.in/wildlife-sanctuary/",
+      "https://www.tribuneindia.com/news/chandigarh/four-months-on-sukhna-wildlife-sanctuary-reopens-to-public/",
+      "https://chandigarhforest.gov.in/register-nature-wildlife-trek/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Nepli Gate",
+      "lat": 30.75,
+      "lng": 76.84,
+      "zones": [
+        "Nepli",
+        "Nature trails"
+      ],
+      "nearest_railway": {
+        "name": "Chandigarh Junction",
+        "code": "CDG",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Chandigarh Junction",
+        "code": "CDG",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Shaheed Bhagat Singh International Airport, Chandigarh",
+        "iata": "IXC",
+        "distance_km": null
+      },
+      "highway": "Local road via Saketri village",
+      "nearest_town": "Chandigarh, about 3 km away"
+    },
+    {
+      "name": "Kansal Gate",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Kansal",
+        "Nature trails"
+      ],
+      "nearest_railway": {
+        "name": "Chandigarh Junction",
+        "code": "CDG",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Chandigarh Junction",
+        "code": "CDG",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Shaheed Bhagat Singh International Airport, Chandigarh",
+        "iata": "IXC",
+        "distance_km": null
+      },
+      "highway": "Local road via Khuda Alisher or Kaimbwala village",
+      "nearest_town": "Chandigarh, about 3 km away"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Forest walk with permit",
+        "time": "10:00–17:00",
+        "months": "October to May, when the sanctuary is open",
+        "note": "Up to 100 visitors a day at each gate. The longest trail runs about 8 km from Nepli to Kansal."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry permit, age 12 and above",
+        "indian_inr": 50,
+        "foreigner_inr": 100,
+        "note": "First come, first served, up to 200 people a day.",
+        "as_of": "Official fee page, no year given"
+      },
+      {
+        "item": "Entry permit, age 5 to 12",
+        "indian_inr": 30,
+        "foreigner_inr": null,
+        "note": "No child rate for foreign visitors is listed.",
+        "as_of": "Official fee page, no year given"
+      }
+    ],
+    "extra_costs": "You need your own vehicle to reach the gates. Carry water and food, and take your litter home.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://chandigarhforest.gov.in/book-a-ticket/",
+      "authority": "Department of Forest and Wildlife, Chandigarh Administration",
+      "note": "Permits are issued online only. Print the permit and the signed declaration form, and carry photo ID. Check for the closure notice before you pay. For help, email forestchandigarh@gmail.com or call the department on 0172-2700284. Its wildlife line is 0172-2700217.",
+      "confirmed_official": true,
+      "online": true
+    },
+    "first_step": "Check with the forest department that the sanctuary is open, then get the online permit.",
+    "sources": [
+      "https://chandigarhforest.gov.in/wildlife-sanctuary/?p=1942",
+      "https://chandigarhforest.gov.in/book-a-ticket/",
+      "https://chandigarh.gov.in/visiting-wild-life-sanctuary",
+      "https://chandigarhforest.gov.in/wildlife-sanctuary/",
+      "https://chandigarhforest.gov.in/wildlife-sanctuary/location/",
+      "https://www.tribuneindia.com/news/chandigarh/now-only-e-permit-for-those-visiting-nepli-kansal-440110/",
+      "https://chandigarhforest.gov.in/wp-content/uploads/2023/11/Citizen-charter-converted.pdf"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Taj Chandigarh",
+        "address": "Block 9, Sector 17A, Chandigarh 160017",
+        "phone": "+91 172 661 3000",
+        "website": null,
+        "note": "City hotel near the main shopping plaza."
+      },
+      {
+        "name": "The LaLiT Chandigarh",
+        "address": "Rajiv Gandhi IT Park, Chandigarh 160101",
+        "phone": "+91 172 676 7777",
+        "website": null,
+        "note": "Large hotel on the east side of the city."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Hotel Mountview",
+        "address": "Sector 10, Chandigarh 160011",
+        "phone": "0172-2740544",
+        "website": null,
+        "note": "Upmarket hotel run by the city’s tourism corporation."
+      },
+      {
+        "name": "Hotel Shivalikview",
+        "address": "Sector 17E, Chandigarh 160017",
+        "phone": "0172-2700001",
+        "website": null,
+        "note": "Run by the city’s tourism corporation."
+      },
+      {
+        "name": "Hotel Parkview",
+        "address": "Sector 24B, Chandigarh 160023",
+        "phone": "0172-2700050",
+        "website": null,
+        "note": "Run by the city’s tourism corporation. The simplest of the three."
+      }
+    ],
+    "sources": [
+      "https://www.tajhotels.com/",
+      "https://www.hotelassociationofindia.com/pdf/Chandigarh/The%20LaLiT%20Chandigarh.pdf",
+      "https://www.indiacustomercare.com/citco-limited-contact-no-0172-464-4430"
+    ]
+  },
+  "rules": [
+    "Carry your printed permit, declaration form and photo ID",
+    "Stay on the marked trails",
+    "Leave before closing time, as night stays are not allowed",
+    "No littering, loud music or feeding animals",
+    "Walk in a group and keep children close"
+  ],
+  "confidence_notes": "The closure notice is the big question. It gives no end date, and the permit page may still take bookings. Call or email first. If the sanctuary is shut, Sukhna Lake and the Chandigarh Bird Park are close by. Official pages also differ on hours. One says 10 am to 5 pm and another says sunrise to sunset. The monsoon closure can last longer than the dates published, so avoid June to September.",
+  "research_notes": "CLOSURE: the notice \"will remain closed until further order\", for administrative reasons, sits on the official trek registration page and is tied to an 8 November 2025 trek. No reopening or 2026 visit report found. The October 2026 Wildlife Week walk was held at the lake and Bird Park, not in the sanctuary. The permit page itself was not opened, so whether it takes bookings now is unknown. FEES: same figures in a 2022 Tribune report. CAP: 200 a day, 100 per gate. ECO BUS: the department describes a bus from Sukhna Lake, 9 am to 5 pm, visiting Nepli and Kansal on alternate days; no fare or current status, so left out. Another official page says the sanctuary shuts on Holi and Diwali. HOURS: Incredible India gives 05:00-22:00, which looks wrong. MONTHS: June left out because of the 2024 closure and because department treks skip June to September. BIRDS: Incredible India says 262 species, but the figure could not be checked. The summer birds are listed on the reference page; months are typical for the region. LEOPARD and jackal: December 2025 agency report. HOTELS: Mountview has other numbers on other sites; prices not checked. Kansal gate coordinates not found. Distances from station and airport not found. CHECKED 31 Dec 2026: CLOSURE: still no report of a reopening. The notice carries no date of its own; wording changed to say so. PHONE: 0172-2700217 is the 24-hour wildlife complaint line; office number 0172-2700284 added from the citizen charter. FEES and booking confirmed by the department page and the Tribune. MAMMALS: civet added; department counts give sambar 200 to 250, boar 200 to 250, chital 100, nilgai 40 to 50. AREA 25.98 sq km, rounded to 26. Eco bus dates from October 2022, status unknown. Nepli gate position is approximate."
+}

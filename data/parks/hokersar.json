@@ -1,0 +1,409 @@
+{
+  "slug": "hokersar",
+  "name": "Hokersar Wetland",
+  "type": "conservation_reserve",
+  "designations": [
+    "Ramsar Wetland (2005)",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Jammu and Kashmir",
+  "districts": [
+    "Srinagar",
+    "Budgam"
+  ],
+  "center": {
+    "lat": 34.095,
+    "lng": 74.7075
+  },
+  "area_sq_km": 13.75,
+  "established": null,
+  "summary": "A wide marsh on the edge of Srinagar where hundreds of thousands of ducks and geese spend the winter. There is no safari. You get permission from the Wildlife Department, then watch the birds on foot with binoculars. Come between December and mid-February for the biggest flocks.",
+  "alert": "You need permission from the Wildlife Department before you enter this wetland. Going in without it can lead to action under the Wildlife Protection Act.",
+  "forest_types": [
+    "wetland"
+  ],
+  "forest_notes": "Shallow lake, reed beds and marsh at about 1,580 m, fed by streams from the hills.",
+  "flagship_species": [
+    "Northern Pintail",
+    "Mallard",
+    "Greylag Goose",
+    "Common Teal"
+  ],
+  "mammals": [
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Red Fox",
+      "scientific": "Vulpes vulpes",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Eurasian Otter",
+      "scientific": "Lutra lutra",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 230,
+    "resident": [
+      {
+        "name": "Little Grebe",
+        "scientific": "Tachybaptus ruficollis"
+      },
+      {
+        "name": "Grey Heron",
+        "scientific": "Ardea cinerea"
+      },
+      {
+        "name": "Black-crowned Night Heron",
+        "scientific": "Nycticorax nycticorax"
+      },
+      {
+        "name": "Little Egret",
+        "scientific": "Egretta garzetta"
+      },
+      {
+        "name": "Indian Pond Heron",
+        "scientific": "Ardeola grayii"
+      },
+      {
+        "name": "Water Rail",
+        "scientific": "Rallus aquaticus"
+      },
+      {
+        "name": "Common Kingfisher",
+        "scientific": "Alcedo atthis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Mallard",
+        "scientific": "Anas platyrhynchos",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Wigeon",
+        "scientific": "Mareca penelope",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Pochard",
+        "scientific": "Aythya ferina",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Red-crested Pochard",
+        "scientific": "Netta rufina",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Coot",
+        "scientific": "Fulica atra",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greylag Goose",
+        "scientific": "Anser anser",
+        "kind": "winter_visitor",
+        "months_present": [
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hokersar",
+      "https://www.keybiodiversityareas.org/site/factsheet/18188",
+      "https://datazone.birdlife.org/site/factsheet/hokarsar-iba-india/text",
+      "https://ebird.org/region/L3823608/bird-list?%3Fyr=curM",
+      "https://www.greaterkashmir.com/kashmir/kashmir-wetlands-turn-winter-haven-for-lakhs-of-migratory-birds-12905429",
+      "https://thechenabtimes.com/2026/12/09/kashmir-wetlands-welcome-thousands-of-migratory-birds-for-winter-season/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No official closing dates. The Wildlife Department can limit entry when the birds are being disturbed.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hokersar",
+      "https://www.greaterkashmir.com/kashmir/kashmir-wetlands-turn-winter-haven-for-lakhs-of-migratory-birds-12905429"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Hokersar wetland, Zainakote",
+      "lat": 34.095,
+      "lng": 74.7075,
+      "zones": [
+        "Marsh edge and viewing points, with permission"
+      ],
+      "nearest_railway": {
+        "name": "Srinagar (Nowgam)",
+        "code": "SINA",
+        "distance_km": 19
+      },
+      "major_railway": {
+        "name": "Jammu Tawi",
+        "code": "JAT",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Srinagar International Airport (Sheikh ul-Alam)",
+        "iata": "SXR",
+        "distance_km": 18
+      },
+      "highway": "NH 1, the Srinagar to Baramulla road, to Zainakote",
+      "nearest_town": "Srinagar (about 10 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Get permission from the Wildlife Warden, Wetlands, in Srinagar before you go.",
+    "slots": [
+      {
+        "name": "Winter birdwatching",
+        "time": null,
+        "months": "October to March",
+        "note": "No fixed hours are published. Ask for them when you get permission. Guides and binoculars are said to be available. Early morning is usually best."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": 50,
+        "foreigner_inr": null,
+        "note": "The rate given by the Wetlands warden. Ask about the rate for foreign visitors.",
+        "as_of": "December 2026"
+      }
+    ],
+    "extra_costs": "Ask about camera and guide charges when you get permission.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Wildlife Warden, Wetlands Division, Kashmir (Department of Wildlife Protection, Jammu and Kashmir)",
+      "note": "There is no online booking. Ask the Wetlands Division of the Wildlife Department in Srinagar for permission, or ask your hotel to help. Take photo ID. Entry can be refused on days when the birds are being disturbed.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.greaterkashmir.com/kashmir/kashmir-wetlands-turn-winter-haven-for-lakhs-of-migratory-birds-12905429",
+      "https://m.greaterkashmir.com/article/visitors-must-obtain-proper-permission-before-entering-kashmir-wetlands-wildlife-department/352471",
+      "https://risingkashmir.com/wildlife-department-mandates-permission-for-access-to-kashmir-wetlands",
+      "https://kashmirobserver.net/2024/03/01/wildlife-reserves-out-of-bounds-for-public-in-kashmir/",
+      "https://risingkashmir.com/kashmirs-ecotourism-destination-hokarsar-wetland-to-be-inaugurated-soon",
+      "https://tripxl.com/blog/hokersar-wildlife-sanctuary/",
+      "https://thewire.in/government/jammu-and-kashmir-30-tourist-destinations-shut-without-explanation",
+      "https://newsonair.gov.in/protected-areas-in-jammu-and-kashmir-revised-through-immigration-and-foreigners-second-amendment-order-2026/",
+      "https://www.greaterkashmir.com/national/centre-revises-list-of-protected-areas-for-foreign-nationals-in-j-k-ladakh-and-uttarakhand-12935824"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Vivanta Dal View (Taj Dal View), Srinagar",
+        "address": "Kralsangri, Brein, Srinagar 191121",
+        "phone": "+91 194 246 1111",
+        "website": "https://www.vivantahotels.com/en-in/dal-view-srinagar/",
+        "note": "Hilltop hotel above Dal Lake, across the city from the wetland."
+      },
+      {
+        "name": "The LaLiT Grand Palace Srinagar",
+        "address": "Gupkar Road, Srinagar 190001",
+        "phone": "+91-194-2501001",
+        "website": null,
+        "note": "Former maharaja's palace above Dal Lake."
+      },
+      {
+        "name": "Radisson Srinagar",
+        "address": "11 Maulana Azad Road, Srinagar 190001",
+        "phone": "0194-248-4000",
+        "website": "https://www.radissonhotels.com/en-us/hotels/radisson-srinagar/contact",
+        "note": "City-centre hotel, handy for an early start."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": [
+      "https://www.vivantahotels.com/en-in/dal-view-srinagar/",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Srinagar-India/Convention-Hotel/Taj-Dal-View-Srinagar-p59977880",
+      "https://www.hotelassociationofindia.com/pdf/Srinagar/The LaLiT Grand Palace Srinagar.pdf",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Srinagar-India/Convention-Hotel/Radisson-Srinagar-p51804995",
+      "https://www.radissonhotels.com/en-us/hotels/radisson-srinagar/contact"
+    ]
+  },
+  "rules": [
+    "Carry your permission and photo ID",
+    "Keep quiet and stay well back from the flocks",
+    "Do not throw stones or clap to make birds fly",
+    "No drones",
+    "Carry out all litter"
+  ],
+  "confidence_notes": "A boardwalk and watchtowers were planned, but we could not confirm that they are open. Ask what visitors can use now. Hokersar was not named among the tourist places closed in July 2026, but Kashmir's security rules change quickly, so check just before you travel. Foreign visitors should ask the police or the Wildlife Department whether they need a Protected Area Permit, because parts of Budgam district are on the December 2026 list.",
+  "research_notes": "Permission rule: Greater Kashmir 13 Dec 2026 (warden quoted: prior permission, Rs 50 nominal fee), Nov 2024 and March 2024 notices. Foreigner Rs 200 and camera Rs 100 are blog figures only, left out. Hours of 9 to 18 and 24x7 both quoted on blogs, left out. Type: described as wetland conservation reserve; the year of notification was not found. Counts: 2 lakh plus (Greater Kashmir, Dec 2026) and about 4 lakh (Chenab Times, 9 Dec 2026). eBird 230 species is all-time; BirdLife 64 (1989). Otter called common in an old BirdLife text, treated as rare. Pallas's Fish Eagle is an old record, left out. Resident list is of breeding birds; little egret and night heron may be mainly summer birds in Kashmir. Migrant months are rounded from arrivals in Sept/Oct and departure by May. Range office mobiles found belong to individuals, left out. MHA order of 21 Dec 2026 lists protected locations in 13 districts including Budgam; village names not seen. Srinagar district is not listed. Second check, 31 Dec 2026: Centre set to the Wikipedia point 34.095, 74.7075 (small change). Rs 50 fee found again in the same Greater Kashmir report of December 2026. No report found that the planned ecotourism site or watchtowers opened. Wikipedia puts the wetland in Srinagar district only."
+}

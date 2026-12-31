@@ -1,0 +1,371 @@
+{
+  "slug": "trishna",
+  "name": "Trishna Wildlife Sanctuary (with Rajbari/Bison National Park)",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Includes Rajbari (Bison) National Park"
+  ],
+  "state": "Tripura",
+  "districts": [
+    "South Tripura"
+  ],
+  "center": {
+    "lat": 23.33,
+    "lng": 91.39
+  },
+  "area_sq_km": 194.7,
+  "established": 1988,
+  "summary": "Trishna is the best place in Tripura to look for wild gaur, the huge wild cattle often called Indian bison. You walk the nature trails, climb watchtowers, take a boat on the forest lake and visit a butterfly park. At the Eden of Bison area, small electric rickshaws carry visitors around. Monkeys and water birds are the other things to look for. Rajbari National Park, also called Bison National Park, lies inside the sanctuary.",
+  "forest_types": [
+    "semi_evergreen",
+    "moist_deciduous",
+    "wetland"
+  ],
+  "forest_notes": "Mixed semi-evergreen and moist deciduous forest with sal, bamboo, open grassy woodland and a lake.",
+  "flagship_species": [
+    "Gaur",
+    "Capped Langur"
+  ],
+  "mammals": [
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Capped Langur",
+      "scientific": "Trachypithecus pileatus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Phayre's Leaf Monkey",
+      "scientific": "Trachypithecus phayrei",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Pig-tailed Macaque",
+      "scientific": "Macaca leonina",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Western Hoolock Gibbon",
+      "scientific": "Hoolock hoolock",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Leopard Cat",
+      "scientific": "Prionailurus bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Butterflies",
+    "Lizards and snakes"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Pheasant-tailed Jacana",
+        "scientific": "Hydrophasianus chirurgus"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Black Drongo",
+        "scientific": "Dicrurus macrocercus"
+      },
+      {
+        "name": "Common Tailorbird",
+        "scientific": "Orthotomus sutorius"
+      },
+      {
+        "name": "Jungle Myna",
+        "scientific": "Acridotheres fuscus"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "White Wagtail",
+        "scientific": "Motacilla alba",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia, Siberia and the Himalaya",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Taiga Flycatcher",
+        "scientific": "Ficedula albicilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and north-east Asia",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Trishna_Wildlife_Sanctuary",
+      "https://en.wikipedia.org/wiki/Rajbari_National_Park",
+      "https://indianbirds.in/pdfs/Choudhury_Tripura.pdf",
+      "https://forest.tripura.gov.in/trishna-wls"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": null,
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": "Tuesday",
+    "sources": [
+      "https://forest.tripura.gov.in/trishna-wls",
+      "https://southtripura.nic.in/tourist-place/trishna-wild-life-sanctuary/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Joychandpur (sanctuary headquarters and visitor area)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Bison viewing",
+        "Boat ghat",
+        "Nature trails",
+        "Watchtowers"
+      ],
+      "nearest_railway": {
+        "name": "Belonia",
+        "code": "BENA",
+        "distance_km": 16
+      },
+      "major_railway": {
+        "name": "Agartala",
+        "code": "AGTL",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Agartala (Maharaja Bir Bikram)",
+        "iata": "IXA",
+        "distance_km": 120
+      },
+      "highway": "NH 8 from Agartala towards Udaipur, then smaller roads. Belonia is on NH 108A",
+      "nearest_town": "Belonia (16 to 19 km)"
+    },
+    {
+      "name": "Belonia (nearest town and railway station)",
+      "lat": 23.25,
+      "lng": 91.45,
+      "zones": [
+        "Town for hotels and taxis"
+      ],
+      "nearest_railway": {
+        "name": "Belonia",
+        "code": "BENA",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Agartala",
+        "code": "AGTL",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Agartala (Maharaja Bir Bikram)",
+        "iata": "IXA",
+        "distance_km": 120
+      },
+      "highway": "NH 108A from Jolaibari, which is on NH 8",
+      "nearest_town": "Belonia"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking",
+      "boat"
+    ],
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "09:00–17:00",
+        "months": "All year",
+        "note": "Hours from the South Tripura district site. Closed on Tuesdays. Some travel guides say 10:00 to 17:00 and closed on Fridays, so phone first."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Sanctuary entry, adult",
+        "indian_inr": 10,
+        "foreigner_inr": null,
+        "note": "From the Forest Department. No separate rate for foreign visitors is shown.",
+        "as_of": "Undated official page"
+      },
+      {
+        "item": "Sanctuary entry, child",
+        "indian_inr": 5,
+        "foreigner_inr": null,
+        "note": "From the same official page.",
+        "as_of": "Undated official page"
+      }
+    ],
+    "extra_costs": "Boats, bison viewing rides, cameras and parking cost extra. No official rates are published, so ask at the entrance. Hire a taxi in Belonia or Agartala for the day.",
+    "advance_booking_window": null,
+    "first_step": "Phone the wildlife office on 03823-267340 to check the day it is closed and whether the boats and bison rides are running.",
+    "booking": {
+      "official_url": "https://forest.tripura.gov.in/trishna-wls",
+      "authority": "Wildlife Warden, Trishna (Tripura Forest Department)",
+      "note": "No booking is needed for a day visit. Buy tickets at the entrance. The website is for information only. The office number is 03823-267340. Tripura does not ask Indian visitors for an Inner Line Permit.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://forest.tripura.gov.in/trishna-wls",
+      "https://forest.tripura.gov.in/trishna-WLS.html",
+      "https://southtripura.nic.in/tourist-place/trishna-wild-life-sanctuary/",
+      "https://tripuratourism.gov.in/images/documents/1731059514.pdf",
+      "https://tripuratourism.gov.in/single-tour.php?id=43",
+      "https://boroktimes.com/tripuras-trishna-wildlife-sanctuary-sees-rising-sightings-of-endangered-indian-gaur-near-villages/",
+      "https://northeastindiaconnect.com/trishna-wildlife-sanctuary-tripura/",
+      "https://www.railyatri.in/stations/belonia-bena",
+      "https://en.wikipedia.org/wiki/Inner_Line_Permit",
+      "https://forest.tripura.gov.in/node/75"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Trishna Forest Rest House",
+        "address": "Trishna Wildlife Sanctuary, South Tripura",
+        "phone": "+91 3823 267340",
+        "website": null,
+        "note": "Forest Department rest house. The number is also the wildlife office, so ask if visitors can book a room."
+      },
+      {
+        "name": "Muhuri Tourist Lodge",
+        "address": "Belonia, South Tripura",
+        "phone": "+91 3823 222032",
+        "website": null,
+        "note": "Tourist lodge in the nearest town. The number is from an official leaflet that may be old."
+      },
+      {
+        "name": "Banamahal",
+        "address": "Belonia, South Tripura",
+        "phone": null,
+        "website": null,
+        "note": "Run by the state tourism corporation. The Forest Department names it as the nearest tourist stay."
+      }
+    ],
+    "sources": [
+      "https://tripuratourism.gov.in/images/documents/1731059514.pdf",
+      "https://forest.tripura.gov.in/trishna-wls"
+    ]
+  },
+  "rules": [
+    "Stay well back from gaur, which are very strong and can charge",
+    "Keep to the trails and watchtowers",
+    "Do not feed the monkeys",
+    "Carry water and take all your rubbish back",
+    "Leave the forest before dark"
+  ],
+  "confidence_notes": "Websites disagree on the weekly closed day. The district site says Tuesday and some guides say Friday, so phone 03823-267340 before a long drive. The ₹10 ticket has no date and may have gone up. Some 2026 visitors went on a bison ride and saw none, so go early and allow a full day. Boats and rides may not run every day.",
+  "research_notes": "Forest Department page could only be read in part. Distances from Agartala: 95 km (forest), 111 km (tourism). Belonia: 16 km (forest), 19 km (tourism). Airport 120 km (tourism leaflet). Fees: Rs 10/5 forest department; private guides give Rs 6, 10, and 50/500 plus Rs 800-1,200 jeep safari, none backed by government, so jeep left out. Rajbari NP: 31.63 sq km, 2007, 23.28N 91.40E. No surveyed point for Joychandpur, so null.  Area 194.7 sq km (WII, Wikipedia); 163.08 is the forest department and district figure for the sanctuary without the 31.63 sq km national park, and the two add up to 194.7. Gaur: no census since 2013 per a district forest officer; 2024 PTI report says rising. May 2026 press reported gaur near villages, more surveillance and planned safari upgrades. No closure found for 2025-26. No official seasonal closure found; open all months is inferred from daily hours and a weekly closed day only. Golden Langur is on Wikipedia and Incredible India-type pages but does not occur in Tripura, so left out. Leopard and tiger left out: no recent record. The 2024 camera-trap study (JoTT, May 2026) found Trishna the most diverse of the Tripura sites, species table not seen. Hoolock gibbon, capped langur, pig-tailed macaque and gaur were studied here in a 2006 WII thesis. Barking deer, wild boar, leopard cat, capped and spectacled langur, pig-tailed macaque and gibbon are on the forest department list. Rhesus, plus junglefowl, hornbill species, whistling duck and all migrants are from general knowledge. An officer's mobile was left out. Banamahal and Muhuri lodge may be the same building. Scientific names, IUCN statuses, some common birds, migrant months and origins, station and airport codes and highway numbers come from general reference knowledge unless a source is named here. Second check, 31 Dec 2026: Centre moved south-east from the Wikipedia point (23.42, 91.31), because Rajbari park (23.28, 91.40), Belonia and a second listing (23.33, 91.39) all lie that way; not a surveyed point. Rhesus chance cut to low, as no source names it here. Fee of Rs 10 and 5 and the Tuesday closing day confirmed on government pages. The sanctuary is partly fenced (PTI, 2024) and the gaur are wild. No 2026 closure found."
+}

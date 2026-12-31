@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Track from "@/components/Track";
+import { knownRank } from "@/lib/known";
 import { ANIMALS, CHANCE, CHANCE_RANK } from "@/lib/labels";
 import { parkIndex } from "@/lib/parks";
 import { trackFor } from "@/lib/tracks";
@@ -11,7 +12,7 @@ export default function Animals() {
   const parks = parkIndex();
   const rows = ANIMALS.map((a) => ({
     ...a, track: trackFor([a.label]),
-    parks: parks.filter((p) => p.animals[a.key]).sort((x, y) => CHANCE_RANK[y.animals[a.key]] - CHANCE_RANK[x.animals[a.key]] || x.short.localeCompare(y.short)),
+    parks: parks.filter((p) => p.animals[a.key]).sort((x, y) => CHANCE_RANK[y.animals[a.key]] - CHANCE_RANK[x.animals[a.key]] || knownRank(x.slug) - knownRank(y.slug) || x.short.localeCompare(y.short)),
   })).filter((a) => a.parks.length);
   const item = (key: string, p: (typeof parks)[number]) => (
     <li key={p.slug}><Link href={`/parks/${p.slug}`} prefetch={false}>{p.short}<small>{p.state}</small></Link><span className={`chance c-${p.animals[key]}`}>{CHANCE[p.animals[key]]}</span></li>

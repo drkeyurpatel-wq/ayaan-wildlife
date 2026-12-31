@@ -1,0 +1,300 @@
+{
+  "slug": "sandi",
+  "name": "Sandi Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Ramsar Site (2019)",
+    "Important Bird Area"
+  ],
+  "state": "Uttar Pradesh",
+  "districts": [
+    "Hardoi"
+  ],
+  "center": {
+    "lat": 27.25,
+    "lng": 79.92
+  },
+  "area_sq_km": 3.09,
+  "established": 1990,
+  "summary": "A small shallow lake, also called Dahar Jheel, on the edge of Sandi town. You visit on foot with binoculars, walking by the water and using the watchtower. There is no jeep safari and no confirmed boat ride. From November to February migrating ducks join the resident storks and sarus cranes. The lake can run low in dry years, so bird numbers change a lot from one winter to the next.",
+  "forest_types": [
+    "wetland"
+  ],
+  "forest_notes": "A natural freshwater lake with marsh plants and open water, close to the Garra river. Water is pumped in by canal from the Garra when the lake runs low.",
+  "flagship_species": [
+    "Sarus Crane",
+    "Common Teal",
+    "Red-crested Pochard"
+  ],
+  "mammals": [
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile",
+    "Freshwater turtles"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Sarus Crane",
+        "scientific": "Antigone antigone"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Grey-headed Swamphen",
+        "scientific": "Porphyrio poliocephalus"
+      },
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      },
+      {
+        "name": "Lesser Whistling-duck",
+        "scientific": "Dendrocygna javanica"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Red-crested Pochard",
+        "scientific": "Netta rufina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ferruginous Duck",
+        "scientific": "Aythya nyroca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandi_Bird_Sanctuary",
+      "https://datazone.birdlife.org/site/factsheet/sandi-wildlife-sanctuary-iba-india",
+      "https://wildtrails.in/sandi-bird-wildlife-sanctuary/",
+      "https://hardoi.nic.in/tourist-place/sandi-bird-sanctuary/",
+      "https://rsis.ramsar.org/ris/2409"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "No official closing dates are published. The state eco-tourism page suggests October to March. The lake shrinks in the hot months.",
+    "best_months": [
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://upecotourism.in/SandiBirdSanctuary.aspx",
+      "https://hardoi.nic.in/tourist-place/sandi-bird-sanctuary/",
+      "https://uptourism.gov.in/en/article/sandi-bird-sanctuary"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Sandi Bird Sanctuary entrance",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Dahar Jheel lakeside",
+        "Watchtower"
+      ],
+      "nearest_railway": {
+        "name": "Hardoi",
+        "code": "HRI",
+        "distance_km": 19
+      },
+      "major_railway": {
+        "name": "Hardoi",
+        "code": "HRI",
+        "distance_km": 19
+      },
+      "nearest_airport": {
+        "name": "Chaudhary Charan Singh International Airport, Lucknow",
+        "iata": "LKO",
+        "distance_km": 110
+      },
+      "highway": "Hardoi–Sandi road",
+      "nearest_town": "Sandi"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "No official price is published for Sandi. A 2025 travel blog quotes ₹30 for Indians and ₹350 for foreigners, the same as the official fee at Nawabganj Bird Sanctuary. Ask at the gate.",
+        "as_of": "Travel blog, September 2025"
+      }
+    ],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://ecotourism.up.gov.in/zoo/SandiBirdsanctuary?category=4&destinationId=117",
+      "authority": "Uttar Pradesh Forest Department, Divisional Forest Officer, Hardoi",
+      "note": "Plan to pay at the gate. The state wildlife tourism site has a page for Sandi and mentions online tickets, but we could not confirm that a Sandi ticket is on sale there. The forest office in Hardoi is on 05852-234452.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://ecotourism.up.gov.in/zoo/SandiBirdsanctuary?category=4&destinationId=117",
+      "https://upecotourism.in/SandiBirdSanctuary.aspx",
+      "http://upforest.gov.in/web/forestnew/FAQ.aspx",
+      "https://www.etvbharat.com/hindi/uttar-pradesh/state/hardoi/know-all-about-sandi-bird-sanctuary/up20201202092309074",
+      "https://www.amarujala.com/uttar-pradesh/hardoi/the-appearance-of-sandi-bird-sanctuary-will-change-hardoi-news-c-213-1-hra1001-145942-2026-03-07",
+      "https://kolleruap.blogspot.com/2025/09/sandi-bird-sanctuary-hardoi-uttar.html"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null,
+    "first_step": "Call the Hardoi forest office to ask about water and birds, then go early on a winter morning."
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Siddhartha Palace",
+        "address": "20 Nagheta Road, Railway Ganj, Hardoi, Uttar Pradesh 241001",
+        "phone": null,
+        "website": "https://hardoi.nic.in/accommodation/hotel-siddhartha/",
+        "note": "Town hotel about 20 km from the lake. We have no confirmed phone number, so check that it is open."
+      },
+      {
+        "name": "Hotel Basant Leela",
+        "address": "Ghanta Ghar Road, Hardoi, Uttar Pradesh 241001",
+        "phone": null,
+        "website": "https://hardoi.nic.in/accommodation/hotel-basant-leela-hardoi/",
+        "note": "Town hotel on the district website. We have no confirmed phone number, so check that it is open."
+      },
+      {
+        "name": "Treat Garden",
+        "address": "Near DM Chauraha, Hardoi, Uttar Pradesh 241001",
+        "phone": null,
+        "website": "https://hardoi.nic.in/accommodation/treat-garden/",
+        "note": "Town hotel on the district website. We have no confirmed phone number, so check that it is open."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://hardoi.nic.in/accommodation-hotel-resort-dharamsala/",
+      "https://hardoi.nic.in/accommodation/hotel-basant-leela-hardoi/",
+      "https://hardoi.nic.in/accommodation/treat-garden/",
+      "https://hardoi.nic.in/accommodation/hotel-siddhartha/"
+    ]
+  },
+  "rules": [
+    "Wear dull colours: bright clothes are not allowed",
+    "Keep quiet near the water",
+    "Do not feed, chase or touch the birds, and report sick or dead ones",
+    "Keep children back from the lake edge: crocodiles have been recorded",
+    "Take all litter back with you"
+  ],
+  "confidence_notes": "No official opening hours or entry fee are published for Sandi, so carry cash and arrive in daylight. The lake has dried out in some years and bird numbers fall with it. Money for water supply and wetland repairs was approved in March 2026, so expect some work on site. Call the forest office about water levels before a long drive.",
+  "research_notes": "Written 2026-12-31. No bird flu closure seen for Hardoi in winter 2026-27; the last Hardoi alert found was May 2025. Rs 11.46 crore approved: amarujala.com/uttar-pradesh/hardoi/the-appearance-of-sandi-bird-sanctuary-will-change-hardoi-news-c-213-1-hra1001-145942-2026-03-07. Low water: patrika.com/hardoi-news/hardoi-sandi-bird-sanctuary-dahar-lake-update-news-2103682. The state portal page carries a 'Book your ticket online' heading but no price or product was seen, so online is false; worth opening by hand. Rs 30/350 comes from a state FAQ that does not name its sanctuary. No full bird list seen: Sarus Crane, Common Teal, Ferruginous Duck, Red-crested Pochard and Gadwall are sourced; the other residents and all the small mammals are typical of UP lakes and are not from a Sandi list. The bright clothes rule is from a 2020 ETV Bharat report. Other sources give 25 km to Hardoi station, area 3.08 or 3.76 sq km and founding year 1991. Hotel Siddhartha address is from trip.com; third-party mobile left out. The centre is Wikipedia's. Second check 2026-12-31: Booking link added: it is a .gov.in page about Sandi with a \"Book your ticket online\" heading, but no ticket or price seen, so online stays false; open by hand. The Rs 30/350 state FAQ is for Nawabganj Bird Sanctuary, not a general page, so the price note was corrected. Nilgai, mongoose, hare, jackal, jungle cat and mugger are all in the Ramsar summary for Sandi, so the mammal list is now sourced. In a 2022 High Court case the Hardoi officer said the lake is under the Conservator of Forest (Endangered Projects), so the Hardoi office may pass callers on. Ramsar gives 308.54 ha."
+}

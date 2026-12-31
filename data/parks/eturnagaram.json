@@ -1,0 +1,308 @@
+{
+  "slug": "eturnagaram",
+  "name": "Eturnagaram Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Telangana",
+  "districts": [
+    "Mulugu"
+  ],
+  "center": {
+    "lat": 18.34,
+    "lng": 80.33
+  },
+  "area_sq_km": 812,
+  "established": 1952,
+  "summary": "Eturnagaram is a large teak and bamboo forest beside the Godavari, and one of Telangana's oldest sanctuaries. Most visitors stay at the Tadvai forest huts or a tented camp near Pasra, then walk, cycle and take a forest drive. Gaur, deer and langurs are the main animals. Tigers do pass through, but you should not expect to see one. The main road to Eturnagaram also runs through the forest.",
+  "forest_types": [
+    "dry_deciduous"
+  ],
+  "forest_notes": "Dry deciduous forest of teak and bamboo, with streams that run to the Godavari. A storm in August 2024 felled about 50,000 trees.",
+  "flagship_species": [
+    "Gaur",
+    "Sloth Bear",
+    "Indian Leopard"
+  ],
+  "mammals": [
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Four-horned Antelope",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Dhole",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile",
+    "Indian python",
+    "Indian cobra",
+    "Common krait",
+    "More than 80 kinds of butterfly"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eturnagaram_Wildlife_Sanctuary",
+      "https://mulugu.telangana.gov.in/places-of-interest/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "No official closing dates are published. June to September is best avoided, because streams flood and forest tracks turn to mud.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/telangana/warangal/eturnagaram-wildlife-sanctuary",
+      "https://www.thehansindia.com/news/cities/warangal/seethakka-launches-blackberry-island-wilderness-camp-tourism-season-in-mulugu-forests-1153075"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Tadvai",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Forest huts",
+        "Walking and cycling trails",
+        "Forest drive"
+      ],
+      "nearest_railway": {
+        "name": "Warangal",
+        "code": "WL",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Kazipet Junction",
+        "code": "KZJ",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Rajiv Gandhi International, Hyderabad",
+        "iata": "HYD",
+        "distance_km": null
+      },
+      "highway": "NH 163 (Hyderabad–Warangal–Mulugu–Eturnagaram)",
+      "nearest_town": "Tadvai"
+    },
+    {
+      "name": "Pasra",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Blackberry Island camp"
+      ],
+      "nearest_railway": {
+        "name": "Warangal",
+        "code": "WL",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Kazipet Junction",
+        "code": "KZJ",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Rajiv Gandhi International, Hyderabad",
+        "iata": "HYD",
+        "distance_km": null
+      },
+      "highway": "NH 163 (Hyderabad–Warangal–Mulugu–Eturnagaram)",
+      "nearest_town": "Govindaraopet"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "walking",
+      "bicycle"
+    ],
+    "slots": [
+      {
+        "name": "Day visit",
+        "time": "07:00–18:00",
+        "months": "October to May",
+        "note": "Hours given by India's national tourism site. Some guides say 08:00 to 17:00."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "The forest department takes an environment charge from vehicles on the forest road, now often by FASTag. The older rate at Eturnagaram was ₹50 for a car, but charges have risen across Telangana's forests and some visitors have paid several hundred rupees. Ask for a receipt.",
+    "advance_booking_window": null,
+    "first_step": "Phone the Tadvai forest huts to book a room, and ask if the forest drive is running.",
+    "booking": {
+      "official_url": null,
+      "authority": "Telangana Forest Department (Mulugu district)",
+      "note": "There is no confirmed official website for visits. Two safari vehicles were launched at Tadvai for an 18 km forest route before the January 2026 Medaram festival, but no fare is published. Book the huts by phone and ask about the drive at the same time.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/telangana/warangal/eturnagaram-wildlife-sanctuary",
+      "https://www.deccanchronicle.com/southern-states/telangana/eco-tourism-projects-at-ooty-of-telangana-in-mulugu-ahead-of-medaram-jatara-1929675",
+      "https://www.thehansindia.com/news/cities/warangal/seethakka-launches-blackberry-island-wilderness-camp-tourism-season-in-mulugu-forests-1153075",
+      "https://telanganatoday.com/telangana-vehicles-passing-through-eturnagaram-wildlife-sanctuary-to-now-pay-emc-charges",
+      "https://telanganatoday.com/motorists-object-to-fastag-charges-at-telangana-forest-checkposts",
+      "https://www.deccanchronicle.com/lifestyle/travel/070117/eturnagaram-jungle-gets-cycling-walking-trails.html"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Blackberry Island Wilderness Camp",
+        "address": "Pasra–Tadvai Road, Pasra forest range, Mulugu district, Telangana",
+        "phone": null,
+        "website": null,
+        "note": "Forest camp with 16 tents, meals, cycling, bullock cart rides and stargazing. The 2026–27 season opened in December 2026."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Tadvai Forest Huts",
+        "address": "Tadvai, Mulugu district, Telangana",
+        "phone": "+91 73826 19363",
+        "website": "https://mulugu.telangana.gov.in/places-of-interest/",
+        "note": "Forest department huts among the trees. Published rates range from about ₹1,000 to ₹4,000, so ask what is included."
+      },
+      {
+        "name": "Haritha Lake View Resort, Laknavaram",
+        "address": "Warangal–Eturnagaram Road, Govindaraopet, Mulugu district, Telangana 506347",
+        "phone": "1800-425-46464",
+        "website": "https://tourism.telangana.gov.in",
+        "note": "State tourism lakeside resort on the way to the sanctuary. The lake was very low in December 2026 and boating had stopped, so ask first. The number is the state tourism helpline."
+      },
+      {
+        "name": "Haritha Lake View Resort, Ramappa",
+        "address": "Ramappa, Mulugu district, Telangana",
+        "phone": "1800-425-46464",
+        "website": "https://tourism.telangana.gov.in",
+        "note": "State tourism stay near the Ramappa temple. The number is the state tourism helpline."
+      }
+    ],
+    "sources": [
+      "https://mulugu.telangana.gov.in/places-of-interest/",
+      "https://amaravatitourisminfo.blogspot.com/2025/11/tadvai-forest-huts-eco-stay-trekking.html",
+      "https://www.siasat.com/must-visit-dussehra-holiday-spot-just-5-hours-from-hyderabad-3272365/",
+      "https://ffo.gov.in/locations/locationInformation/25",
+      "https://telanganatourism.gov.in/partials/stay/warangal/haritha-hotel-laknavaram.html",
+      "https://telanganatourism.gov.in/partials/stay/warangal/haritha-lake-view-resort-ramappa.html",
+      "https://www.thehansindia.com/news/cities/warangal/seethakka-launches-blackberry-island-wilderness-camp-tourism-season-in-mulugu-forests-1153075"
+    ]
+  },
+  "rules": [
+    "Do not stop, picnic or feed monkeys on the forest road",
+    "Drive slowly, because animals cross at dawn and dusk",
+    "Walk only on marked trails and with forest staff",
+    "Do not light fires",
+    "Respect the homes and shrines of forest villages",
+    "Take all your rubbish back with you"
+  ],
+  "confidence_notes": "The forest drive at Tadvai is new, and no fare or timetable is published. Call the huts before you travel. The number for the huts is not on a government page, so do not send money in advance until you are sure who you are paying. Room rates also vary widely. The small Medaram festival is on 17 to 20 February 2027, so expect crowds and full roads then. Avoid the rainy months, when streams can cut the tracks.",
+  "research_notes": "Entry fee figures (Rs 5-50) conflict and are unofficial, so left out. Tadvai huts phone is in a Nov 2025 travel blog and in a 2019 Deccan Chronicle article, not on a government page. Older Deccan Chronicle numbers 94934 37278 (safari) and 94408 10881 (stay, trek) not used because their current role is unclear; 94403 37315 belongs to Kawal. FASTag article: Rs 300 local and Rs 600 other-state vehicles in tiger reserves and protected areas; not certain this applies at Eturnagaram. Original rate there: Rs 50 light, Rs 200 heavy, Rs 20 two-wheeler (2022). NH 163 and station codes are general knowledge. Tadvai and Pasra coordinates not sourced, left null. Warangal roughly 90-100 km. Chinkara, blackbuck and hyena are listed for the sanctuary by general sources but left out as doubtful for this forest type. Bird information is thin: only one species is well sourced. Blackberry Island phone and price not found. The Cove at Laknavaram left out, phone numbers conflict. No tiger reserve notification found. Check on 31 Dec 2026: Centre matches Wikipedia. Medaram mini jatara dates 17-20 February 2027 added (Deccan Chronicle). Laknavaram nearly dry and boating suspended in December 2026 (Deccan Chronicle, Munsif Daily), added to the stay note. Advance payment warning added. Two safari vehicles and the 18 km route confirmed (Deccan Chronicle, January 2026). No tourist closure found; tiger alerts for villagers and a December 2026 arms find in the Karregutta forests elsewhere in the district are not visitor limits."
+}

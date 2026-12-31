@@ -1,0 +1,347 @@
+{
+  "slug": "porbandar",
+  "name": "Porbandar Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [],
+  "state": "Gujarat",
+  "districts": [
+    "Porbandar"
+  ],
+  "center": {
+    "lat": 21.635,
+    "lng": 69.619
+  },
+  "area_sq_km": 0.09,
+  "established": 1988,
+  "summary": "A tiny lake in the middle of Porbandar city, small enough to see in an hour on foot. In winter it can fill with flamingos, ducks, pelicans and waders that you can watch from very close. There is no safari and no boat. Bring binoculars, walk along the edge in the early morning, and join it with a visit to Gandhi's birthplace.",
+  "forest_types": [
+    "wetland"
+  ],
+  "forest_notes": "A shallow city lake of about nine hectares with a little cover around the edge. The amount of water, and so the number of birds, changes a lot from year to year.",
+  "flagship_species": [
+    "Lesser Flamingo",
+    "Greater Flamingo",
+    "Great White Pelican"
+  ],
+  "mammals": [],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 150,
+    "resident": [
+      {
+        "name": "Lesser Flamingo",
+        "scientific": "Phoeniconaias minor"
+      },
+      {
+        "name": "Greater Flamingo",
+        "scientific": "Phoenicopterus roseus"
+      },
+      {
+        "name": "Little Grebe",
+        "scientific": "Tachybaptus ruficollis"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Eurasian Spoonbill",
+        "scientific": "Platalea leucorodia"
+      },
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica"
+      },
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      },
+      {
+        "name": "Pheasant-tailed Jacana",
+        "scientific": "Hydrophasianus chirurgus"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Great White Pelican",
+        "scientific": "Pelecanus onocrotalus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia, Siberia and northern Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia, Siberia and northern Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia, Siberia and northern Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Coot",
+        "scientific": "Fulica atra",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia, Siberia and northern Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Pied Avocet",
+        "scientific": "Recurvirostra avosetta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia, Siberia and northern Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruff",
+        "scientific": "Calidris pugnax",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia, Siberia and northern Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Redshank",
+        "scientific": "Tringa totanus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia, Siberia and northern Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black-headed Gull",
+        "scientific": "Chroicocephalus ridibundus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia, Siberia and northern Europe",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://forests.gujarat.gov.in/porbandar-sanctuary.htm",
+      "https://en.wikipedia.org/wiki/Porbandar_Bird_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Usually 16 June – 15 October (monsoon). In 2026 Gujarat's sanctuaries reopened early, on 9 October.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://deshgujarat.com/2026/10/07/all-wildlife-sanctuaries-and-national-parks-in-gujarat-to-reopen-for-tourists-on-october-9/",
+      "https://deshgujarat.com/2025/06/12/all-sanctuaries-national-parks-in-gujarat-to-remain-shut-for-tourists-during-monsoon/",
+      "https://trawell.in/gujarat/porbandar/porbandar-bird-sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Porbandar city entrance",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Lake edge"
+      ],
+      "nearest_railway": {
+        "name": "Porbandar",
+        "code": "PBR",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Porbandar",
+        "code": "PBR",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Porbandar Airport",
+        "iata": "PBD",
+        "distance_km": null
+      },
+      "highway": "City roads in Porbandar",
+      "nearest_town": "Porbandar (the lake is in the city)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "08:00–18:00",
+        "months": "16 Oct – 15 Jun",
+        "note": "Go soon after opening, before the city gets busy."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "A June 2026 travel guide says entry is free. Older guides mention a very small fee, so carry some change.",
+    "advance_booking_window": "None needed. Just walk in.",
+    "booking": {
+      "official_url": null,
+      "authority": "Gujarat Forest Department, Porbandar",
+      "note": "No booking is needed for a normal visit. For groups, or to ask about water and bird numbers, call the forest office near Chaupati on 0286-2242551.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Call the Porbandar forest office to ask if the lake has water and birds, then walk in.",
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/gujarat/porbandar/porbandar-bird-sanctuary",
+      "https://forests.gujarat.gov.in/porbandar-sanctuary.htm",
+      "https://trawell.in/gujarat/porbandar/porbandar-bird-sanctuary",
+      "https://audiala.com/en/india/porbandar/porbandar-bird-sanctuary",
+      "https://blog.yatradham.org/?p=31255"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Lords Inn Porbandar",
+        "address": "Chaupati Road, near Circuit House, Porbandar, Gujarat 360575",
+        "phone": "+91 73777 34777",
+        "website": "https://www.lordshotels.com/inn-porbandar",
+        "note": "Near the seafront."
+      },
+      {
+        "name": "The Fern Leo Beach Resort, Madhavpur",
+        "address": "Somnath–Porbandar Highway, Madhavpur, Gujarat 362230",
+        "phone": "+91 99248 16900",
+        "website": "https://www.fernhotels.com/the-fern-leo-beach-resort",
+        "note": "A beach stay down the coast, not in the city."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Indraprasth",
+        "address": "Opposite Swaminarayan Temple, S.T. Cross Road, Porbandar, Gujarat 360575",
+        "phone": "+91 286 224 2681",
+        "website": null,
+        "note": null
+      },
+      {
+        "name": "Hotel Kuber",
+        "address": "Behind Rani Baug, near Swaminarayan Temple, Porbandar, Gujarat",
+        "phone": "+91 70698 41025",
+        "website": null,
+        "note": null
+      },
+      {
+        "name": "Hotel Sheetal",
+        "address": "Opposite the Head Post Office, near Arya Samaj, Porbandar, Gujarat 360575",
+        "phone": "+91 98253 55703",
+        "website": null,
+        "note": null
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://www.lordshotels.com/inn-porbandar/contact-us",
+      "https://www.fernhotels.com/the-fern-leo-beach-resort",
+      "https://www.travelweekly-asia.com/Hotels/Porbandar-India/Hotel-Indraprasth-p8643926",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Porbandar-India/Convention-Hotel/Hotel-Kuber-p58729904",
+      "https://yappe.in/gujarat/porbandar/hotel-sheetal/40712",
+      "https://www.travelweekly-asia.com/Hotels/Porbandar-India/Hotel-Kuber-p58731549"
+    ]
+  },
+  "rules": [
+    "Keep your voice low near the water",
+    "Do not feed the birds",
+    "Do not throw stones or clap to make them fly",
+    "Stay on the path",
+    "No litter"
+  ],
+  "confidence_notes": "Bird numbers depend on how much water is in the lake, and it has run low in some years. Call the forest office before a special trip. The state closes all its sanctuaries in the monsoon, but it is not clear how strictly that applies to this city lake. Check first if you plan a visit from mid-June to mid-October.",
+  "research_notes": "Area is about 9.33 ha. 1,561 birds in the 2015 waterbird count. March 2023 press: activists said the lake needs Narmada water. No news from 2025-26 found. Forest page names bird groups (ducks, storks, ibis); shoveler, pintail, common teal, coot, painted stork, black-headed ibis and pelican species are the usual ones on this coast. Closing time: Audiala says 17:00. No mammals listed: city lake. Porbandar airport had Mumbai flights in 2026 but airlines and days change. Station and airport distances not found. CHECKED 2026-12-31: Free entry: Yatradham guide, June 2026. Pelican origin cut to Central Asia; it does not breed in Siberia or northern Europe. Centre set to the Wikipedia point. 08:00-18:00 confirmed on Incredible India; one 2025 blog says open all year, but the state order covers all sanctuaries. Forest office number confirmed; it is shared with the Barda office. Hotel Kuber and Hotel Sheetal have other numbers on other sites; Lords Inn number confirmed on its own site."
+}

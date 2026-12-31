@@ -1,0 +1,488 @@
+{
+  "slug": "peppara",
+  "name": "Peppara Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary",
+    "Agasthyamala Biosphere Reserve",
+    "Important Bird Area"
+  ],
+  "state": "Kerala",
+  "districts": [
+    "Thiruvananthapuram"
+  ],
+  "center": {
+    "lat": 8.65,
+    "lng": 77.17
+  },
+  "area_sq_km": 53,
+  "established": 1983,
+  "summary": "Hill forest around the Peppara dam, about 50 km from Thiruvananthapuram. There is no jeep safari. Visitors see the dam and forest edge by car, or join a guided trek to Vazhvanthol waterfall near Vithura. It is a very good place for forest birds, and it pairs well with Ponmudi hill station.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen",
+    "moist_deciduous",
+    "shola_grassland",
+    "wetland"
+  ],
+  "forest_notes": "Evergreen, semi-evergreen and moist deciduous forest, with rare myristica swamps, high grassland and the Peppara reservoir. It rises from 100 m to 1,717 m.",
+  "flagship_species": [
+    "Asian Elephant",
+    "Nilgiri Langur",
+    "White-bellied Treepie",
+    "Malabar Trogon"
+  ],
+  "mammals": [
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgiri Langur",
+      "scientific": "Semnopithecus johnii",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Lion-tailed Macaque",
+      "scientific": "Macaca silenus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Nilgiri Tahr",
+      "scientific": "Nilgiritragus hylocrius",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "King Cobra",
+    "Malabar Pit Viper",
+    "Travancore Tortoise",
+    "Many butterflies"
+  ],
+  "birds": {
+    "species_count": 224,
+    "resident": [
+      {
+        "name": "White-bellied Treepie",
+        "scientific": "Dendrocitta leucogastra"
+      },
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Sri Lanka Frogmouth",
+        "scientific": "Batrachostomus moniliger"
+      },
+      {
+        "name": "Sri Lanka Bay Owl",
+        "scientific": "Phodilus assimilis"
+      },
+      {
+        "name": "Ashambu Laughingthrush",
+        "scientific": "Montecincla meridionalis"
+      },
+      {
+        "name": "Ashambu Sholakili",
+        "scientific": "Sholicola ashambuensis"
+      },
+      {
+        "name": "Black-and-orange Flycatcher",
+        "scientific": "Ficedula nigrorufa"
+      },
+      {
+        "name": "Broad-tailed Grassbird",
+        "scientific": "Schoenicola platyurus"
+      },
+      {
+        "name": "Malabar Parakeet",
+        "scientific": "Psittacula columboides"
+      },
+      {
+        "name": "Crimson-backed Sunbird",
+        "scientific": "Leptocoma minima"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Blue Robin",
+        "scientific": "Larvivora brunnea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayan foothills and central India",
+        "flyway": null
+      },
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Large-billed Leaf Warbler",
+        "scientific": "Phylloscopus magnirostris",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Brown-breasted Flycatcher",
+        "scientific": "Muscicapa muttui",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "North-east India and southern China",
+        "flyway": null
+      },
+      {
+        "name": "Forest Wagtail",
+        "scientific": "Dendronanthus indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "East Asia",
+        "flyway": null
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://www.gktoday.in/winter-bird-survey-records-180-species-at-peppara-wildlife-sanctuary/",
+      "https://www.incredibleindia.gov.in/en/kerala/thiruvananthapuram/peppara-wildlife-sanctuary",
+      "https://en.wikipedia.org/wiki/Peppara_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is announced. Treks can stop at short notice in heavy rain or when there is a fire risk. Ponmudi nearby was shut for some days in July and August 2026 after rain and landslips.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/kerala/thiruvananthapuram/peppara-wildlife-sanctuary",
+      "https://www.dtpcthiruvananthapuram.com/destination/peppara-wildlife-sanctuary",
+      "https://keralakaumudi.com/en/kerala/general/ponmudi-closed-for-tourists-after-landlside-reported-1786423"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Peppara dam road",
+      "lat": 8.62,
+      "lng": 77.14,
+      "zones": [
+        "Dam and forest edge"
+      ],
+      "nearest_railway": {
+        "name": "Thiruvananthapuram Central",
+        "code": "TVC",
+        "distance_km": 44
+      },
+      "major_railway": {
+        "name": "Thiruvananthapuram Central",
+        "code": "TVC",
+        "distance_km": 44
+      },
+      "nearest_airport": {
+        "name": "Thiruvananthapuram International",
+        "iata": "TRV",
+        "distance_km": 49
+      },
+      "highway": "State roads from Nedumangad and Vithura",
+      "nearest_town": "Vithura"
+    },
+    {
+      "name": "Kanithadam checkpost, near Vithura",
+      "lat": 8.68,
+      "lng": 77.14,
+      "zones": [
+        "Vazhvanthol waterfall trek"
+      ],
+      "nearest_railway": {
+        "name": "Thiruvananthapuram Central",
+        "code": "TVC",
+        "distance_km": 45
+      },
+      "major_railway": {
+        "name": "Thiruvananthapuram Central",
+        "code": "TVC",
+        "distance_km": 45
+      },
+      "nearest_airport": {
+        "name": "Thiruvananthapuram International",
+        "iata": "TRV",
+        "distance_km": 50
+      },
+      "highway": "Thiruvananthapuram–Ponmudi road to Vithura, then the Bonacaud road",
+      "nearest_town": "Vithura"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Ring the Peppara forest office on 8547602951 to book the Vazhvanthol trek and guide.",
+    "slots": [
+      {
+        "name": "Sanctuary visit",
+        "time": "10:00–18:00",
+        "months": "All year",
+        "note": "Some guides give 08:00–17:00. Ask at the forest office which roads are open to visitors that day, as parts of the forest are closed to the public."
+      },
+      {
+        "name": "Vazhvanthol waterfall trek",
+        "time": "09:00–13:00",
+        "months": "All year, best Nov–Mar",
+        "note": "About 5 km with a guide from Kanithadam. Get permission before you arrive."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, adult",
+        "indian_inr": 50,
+        "foreigner_inr": 150,
+        "note": "Child ₹35. The camera charge is ₹20 and a car ₹50.",
+        "as_of": "District tourism and travel pages (undated)"
+      },
+      {
+        "item": "Vazhvanthol trek, group of up to 10",
+        "indian_inr": 2500,
+        "foreigner_inr": 3000,
+        "note": "Appears to be for the whole group. Other pages give ₹1,000 or ₹1,500, so confirm by phone.",
+        "as_of": "Kerala Forest Ecotourism booking page, December 2026 (page undated)"
+      }
+    ],
+    "extra_costs": "A car or taxi to the start of the trek is extra. Ask if the entry fee is included in the trek price.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://ecotourism.forest.kerala.gov.in/",
+      "authority": "Thiruvananthapuram Wildlife Division, Kerala Forest and Wildlife Department",
+      "online": true,
+      "note": "Peppara is on the state's forest tourism site, but the district tourism page says the trek is booked offline. Ring 8547602951 or 8547602948 first. An overnight nature programme at Pandipathu needs permission from the Assistant Wildlife Warden at Peppara.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/74",
+      "https://keralaforestecotourism.com/app/booking/621/Vazhvanthol-trekking.html",
+      "https://www.keralatourism.org/ecotourism/trekking-programs/vazhvanthole-peppar-trek/25",
+      "https://www.keralatourism.org/ecotourism/destinations/peppara",
+      "https://www.dtpcthiruvananthapuram.com/destination/peppara-wildlife-sanctuary",
+      "https://www.visittnt.com/kerala-tours/peppara-wildlife-sanctuary.html",
+      "https://www.incredibleindia.gov.in/en/kerala/thiruvananthapuram/peppara-wildlife-sanctuary"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Eco-lodge, Peppara (Forest Department)",
+        "address": "Peppara Wildlife Sanctuary, near Vithura",
+        "phone": "8547602951",
+        "website": "https://keralaforestecotourism.com/pepparatvm",
+        "note": "Simple forest lodge. An undated page gives prices from ₹1,200."
+      },
+      {
+        "name": "KTDC Golden Peak",
+        "address": "Ponmudi, Thiruvananthapuram 695551",
+        "phone": "+91 472 2890225",
+        "website": "https://www.keralatourism.org/hotels/golden-peak-ktdc/3274",
+        "note": "State tourism hotel at Ponmudi hill station."
+      },
+      {
+        "name": "Government Guest House, Ponmudi",
+        "address": "Ponmudi, Thiruvananthapuram 695551",
+        "phone": null,
+        "website": null,
+        "note": "A new block with 22 rooms opened in 2025."
+      }
+    ],
+    "sources": [
+      "https://keralaforestecotourism.com/pepparatvm",
+      "https://www.keralatourism.org/hotels/golden-peak-ktdc/3274",
+      "https://www.keralatourism.org/newsletter/news/2025/minister-riyas-inaugurates-new-guest-house-at-ponmudi/2314"
+    ]
+  },
+  "rules": [
+    "Enter the forest only with permission and a guide",
+    "Do not bathe under the falls when the water is high",
+    "Do not swim in the reservoir, which supplies drinking water",
+    "No plastic or alcohol in the forest",
+    "Stay in the car if elephants are on the road"
+  ],
+  "confidence_notes": "Entry and trek prices differ between pages, so confirm by phone. The trek is priced for a group of up to 10, which is costly for a small family. Ask about the road to Ponmudi before you go, because rain can close it. The Agasthyakoodam trek from nearby Bonacaud is separate and much harder.",
+  "research_notes": "AREA: 53 sq km (24 + 29 sq km reserves on Wikipedia, also the usual official figure); Wikipedia's lead says 75. BIRDS: 180 species on the 10–13 December 2026 survey, 224 in total; Wikipedia and Incredible India say 233. MAMMALS: January 2020 survey of Neyyar and Peppara recorded tiger, leopard, Nilgiri Tahr, elephant, gaur and bear. ENTRY: DTPC ₹50/₹35 and offline only (page several years old); foreigner ₹150, camera and car from a private travel page. TREK: ₹2,500/₹3,000 on the older department booking page; DTPC ₹1,500; Kerala Tourism ₹1,000. State portal page not opened directly. PHONES are Forest Department official mobiles on its own pages. Golden Peak phone came from a hotel listing; address from Kerala Tourism. PONMUDI: closed 20 July 2026, reopened about 28 July, landslides 1 August, a 12 August headline says it would open that day; later status not seen. COORDINATES: centre from Wikipedia; dam and Kanithadam estimated. No 2025 or 2026 closure of Peppara itself was found. Station and airport codes, road distances, gate coordinates, IUCN categories, sighting chances, migrant species and months, and parts of the bird and reptile lists are general reference details, approximate, and were not each confirmed on a page. Web facts other than Wikipedia and incredibleindia.gov.in were read as summaries of the pages, not on the pages themselves. CHECKED 31 Dec 2026: ₹2,500 for 10 people, ₹3,000 foreign adult, 09:00 to 13:00 and both phone numbers confirmed on the Forest Department booking page; another official page says from ₹1,500. Booking note now says the district page calls the trek offline only. 'One of the best places in southern Kerala' softened, as nobody official says it. Opening hours conflict added. Centre, dam, 53 sq km and 224 birds confirmed. No 2025 or 2026 closure found."
+}

@@ -1,0 +1,334 @@
+{
+  "slug": "benog",
+  "name": "Benog Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Officially Mussoorie Wildlife Sanctuary",
+    "Important Bird Area"
+  ],
+  "state": "Uttarakhand",
+  "districts": [
+    "Dehradun"
+  ],
+  "center": {
+    "lat": 30.47,
+    "lng": 78.01
+  },
+  "area_sq_km": 10.82,
+  "established": 1993,
+  "summary": "A small, steep forest of deodar, oak and pine on the western edge of Mussoorie, about 11 km from Library Point. This is a walking place, not a jeep safari. Families can stroll the forest tracks near Cloud End, while fitter walkers climb to Benog hill for views of the snow peaks. Birds are the main draw. Leopards live here but are almost never seen.",
+  "forest_types": [
+    "montane_temperate",
+    "subtropical_pine"
+  ],
+  "forest_notes": "Deodar, oak, rhododendron and pine on steep hills facing the Himalayan peaks and the Yamuna valley.",
+  "flagship_species": [
+    "Red-billed Blue Magpie",
+    "Kalij Pheasant",
+    "Himalayan Goral",
+    "Indian Leopard"
+  ],
+  "mammals": [
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Himalayan Gray Langur",
+      "scientific": "Semnopithecus schistaceus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Yellow-throated Marten",
+      "scientific": "Martes flavigula",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Himalayan butterflies"
+  ],
+  "birds": {
+    "species_count": 227,
+    "resident": [
+      {
+        "name": "Red-billed Blue Magpie",
+        "scientific": "Urocissa erythroryncha"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "White-capped Redstart",
+        "scientific": "Phoenicurus leucocephalus"
+      },
+      {
+        "name": "Himalayan Bulbul",
+        "scientific": "Pycnonotus leucogenys"
+      },
+      {
+        "name": "Great Barbet",
+        "scientific": "Psilopogon virens"
+      },
+      {
+        "name": "Blue Whistling Thrush",
+        "scientific": "Myophonus caeruleus"
+      },
+      {
+        "name": "Rufous Sibia",
+        "scientific": "Heterophasia capistrata"
+      },
+      {
+        "name": "Himalayan Griffon",
+        "scientific": "Gyps himalayensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "summer_visitor",
+        "months_present": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Western Ghats and peninsular India",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Ultramarine Flycatcher",
+        "scientific": "Ficedula superciliaris",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Central and peninsular India",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Western Ghats",
+        "flyway": "Himalayan altitudinal"
+      }
+    ],
+    "best_birding_months": [
+      3,
+      4,
+      5,
+      10,
+      11
+    ],
+    "sources": [
+      "https://ebird.org/hotspot/L3944944/bird-list",
+      "https://www.incredibleindia.gov.in/en/uttarakhand/mussoorie/benog-wildlife-sanctuary",
+      "https://vajiramandravi.com/current-affairs/benog-wildlife-sanctuary/",
+      "https://www.keybiodiversityareas.org/site/factsheet/18443"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No official closure is published. Paths are slippery in July and August, and snow can fall from December to February.",
+    "best_months": [
+      3,
+      4,
+      5,
+      9,
+      10,
+      11
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/uttarakhand/mussoorie/benog-wildlife-sanctuary",
+      "https://wildtrails.in/benog-wildlife-sanctuary-mussoorie/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Cloud End side entrance",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Forest tracks",
+        "Benog hill trail"
+      ],
+      "nearest_railway": {
+        "name": "Dehradun",
+        "code": "DDN",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Dehradun",
+        "code": "DDN",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Dehradun (Jolly Grant)",
+        "iata": "DED",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Mussoorie"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "07:00–17:00",
+        "months": "All year",
+        "note": "From the national tourism site. Start early for birds and be out before dark."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "No official fee is published. Guides disagree: some say entry is free, others quote ₹150 or ₹200 for Indians and ₹600 for foreigners. Carry cash.",
+        "as_of": "Travel guides, undated"
+      }
+    ],
+    "extra_costs": "A taxi from Mussoorie and a bird guide cost extra. Agree the price before you start, and book the taxi both ways, as it is hard to find one for the trip back.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Mussoorie Forest Division, Uttarakhand Forest Department",
+      "note": "No booking is needed as far as we know. Ask at the forest check post when you arrive. George Everest Estate next door is a separate place with its own ticket.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/uttarakhand/mussoorie/benog-wildlife-sanctuary",
+      "https://wildtrails.in/benog-wildlife-sanctuary-mussoorie/",
+      "https://www.holidify.com/places/mussoorie/benog-wildlife-sanctuary-sightseeing-2929.html",
+      "https://wanderlog.com/place/details/556327/benog-wildlife-sanctuary",
+      "https://mussoorietourism.co.in/benog-wildlife-sanctuary-mussoorie",
+      "https://www.etvbharat.com/hi/state/people-have-received-great-relief-after-toll-collection-was-removed-on-mussoorie-george-everest-estate-road-uttarakhand-news-uts26010900830",
+      "https://www.jaypeehotels.com/blog/benog-wildlife-sanctuary-mussoorie"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null,
+    "first_step": "Take a taxi from Library Point early in the morning, wear good shoes, and ask at the check post before you walk in."
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "JW Marriott Mussoorie Walnut Grove Resort & Spa",
+        "address": "Village Siya, Kempty Fall Road, Mussoorie, Uttarakhand 248179",
+        "phone": "+91 135-2635700",
+        "website": "https://www.marriott.com/en-us/hotels/dedjw-jw-marriott-mussoorie-walnut-grove-resort-and-spa/overview/",
+        "note": "Large family resort outside Mussoorie."
+      },
+      {
+        "name": "Jaypee Residency Manor",
+        "address": "Barlowganj, Mussoorie, Uttarakhand 248122",
+        "phone": "0135-2631800",
+        "website": "https://jaypeehotels.com/residency-manor-mussoorie",
+        "note": "Large hotel on the other side of Mussoorie."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "GMVN Hotel Garhwal Terrace",
+        "address": "Mall Road, Mussoorie, Uttarakhand 248179",
+        "phone": "95680 06675",
+        "website": "https://gmvnonline.com/property/garhwal-terrace-mussoorie",
+        "note": "State tourism hotel on the Mall."
+      },
+      {
+        "name": "Cloud End Forest Resort",
+        "address": "Cloud End, Mussoorie, Uttarakhand 248179",
+        "phone": null,
+        "website": null,
+        "note": "A small forest resort close to the sanctuary. We have no confirmed phone number, so check that it is open."
+      }
+    ],
+    "sources": [
+      "https://www.marriott.com/en-us/hotels/dedjw-jw-marriott-mussoorie-walnut-grove-resort-and-spa/overview/",
+      "https://all.accor.com/hotel/C7P1/index.en.shtml",
+      "https://jaypeehotels.com/residency-manor-mussoorie",
+      "https://gmvnonline.com/property/garhwal-terrace-mussoorie",
+      "https://www.euttaranchal.com/hotels/cloud-end-forest-resort-mussoorie.php"
+    ]
+  },
+  "rules": [
+    "Walk in a group and be out before dark: leopards and bears live here",
+    "Stay on the paths, as slopes are steep",
+    "Do not feed or tease monkeys",
+    "Do not play music or call loudly",
+    "No fires, and take all litter back with you"
+  ],
+  "confidence_notes": "Guides disagree on the entry fee, and one says it is closed on Sundays. The national tourism site gives 07:00 to 17:00 and mentions no weekly closing day. If Sunday is your only day, ask your hotel to check first. Carry cash and water.",
+  "research_notes": "Written 2026-12-31. Official name is Mussoorie Wildlife Sanctuary, declared 2 September 1993. No official Mussoorie Forest Division page, phone or fee list was seen. Fee sources: wildtrails and holidify say none; wanderlog visitors say Rs 200; a figure of Rs 150 for three hours, Rs 600 foreigners and Rs 75 seniors came from one of the travel guides, and which one is not certain. The Sunday closing and 08:00-20:00 hours also come from an unnamed guide. Distances: 11 to 12 km from Library Point, national page says 15 km. Many sites say Benog is part of Rajaji; doubtful and left out. Himalayan Quail was last recorded near Mussoorie in the 1800s and is not promised. Wikipedia's lion-tailed macaque, tiger and elephant are left out as wrong or unlikely. Bird count is eBird's Benog WLS-Dhobhighat hotspot. Gate name is from general knowledge of the Cloud End approach. High Court order of January 2026 on the George Everest road toll does not affect the sanctuary. Second check 2026-12-31: Langur lowered from high to medium: no source for Benog names it. Important Bird Area added (Binog Sanctuary, Bhadraj and Jharipani). Return taxi advice added from a Mussoorie hotel guide updated May 2026, which says the fee is minimal. Hours 07:00-17:00 confirmed on the national tourism page. Centre matches Wikipedia. Hotel phones confirmed."
+}

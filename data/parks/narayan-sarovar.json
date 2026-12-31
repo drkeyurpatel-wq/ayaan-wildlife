@@ -1,0 +1,348 @@
+{
+  "slug": "narayan-sarovar",
+  "name": "Narayan Sarovar Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Gujarat",
+  "districts": [
+    "Kachchh"
+  ],
+  "center": {
+    "lat": 23.62,
+    "lng": 68.68
+  },
+  "area_sq_km": 444.23,
+  "established": 1981,
+  "summary": "Dry thorn scrub in the far west of Kutch, close to the sea and the holy lake of Narayan Sarovar. It is best known for chinkara, a small and graceful gazelle. There is no organised safari. You come with your own car and driver, look from the roads and tracks in the cool hours, and add the lake temples and Lakhpat fort to the day.",
+  "forest_types": [
+    "thorn_scrub",
+    "desert",
+    "grassland"
+  ],
+  "forest_notes": "Desert thorn forest and scrub of gorad and desi babul, with open grass and salty ground. The foreign mesquite shrub has spread through parts of it.",
+  "flagship_species": [
+    "Chinkara (Indian Gazelle)",
+    "Caracal",
+    "Black Francolin"
+  ],
+  "mammals": [
+    {
+      "name": "Chinkara (Indian Gazelle)",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Desert Fox (White-footed Fox)",
+      "scientific": "Vulpes vulpes pusilla",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Desert Cat (Asiatic Wildcat)",
+      "scientific": "Felis lybica ornata",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Caracal",
+      "scientific": "Caracal caracal",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Honey Badger (Ratel)",
+      "scientific": "Mellivora capensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 184,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Black Francolin",
+        "scientific": "Francolinus francolinus"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "White-naped Tit",
+        "scientific": "Machlolophus nuchalis"
+      },
+      {
+        "name": "Sirkeer Malkoha",
+        "scientific": "Taccocua leschenaultii"
+      },
+      {
+        "name": "Indian Robin",
+        "scientific": "Copsychus fulicatus"
+      },
+      {
+        "name": "Laughing Dove",
+        "scientific": "Spilopelia senegalensis"
+      },
+      {
+        "name": "Eurasian Collared Dove",
+        "scientific": "Streptopelia decaocto"
+      },
+      {
+        "name": "Common Babbler",
+        "scientific": "Argya caudata"
+      },
+      {
+        "name": "Yellow-crowned Woodpecker",
+        "scientific": "Leiopicus mahrattensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Asian Desert Warbler",
+        "scientific": "Curruca nana",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Wryneck",
+        "scientific": "Jynx torquilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greater Short-toed Lark",
+        "scientific": "Calandrella brachydactyla",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Narayan_Sarovar_Sanctuary",
+      "https://forests.gujarat.gov.in/narayan-sarovar-sanctuary.htm"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Usually 16 June – 15 October (monsoon). In 2026 Gujarat's sanctuaries reopened early, on 9 October.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://deshgujarat.com/2026/10/07/all-wildlife-sanctuaries-and-national-parks-in-gujarat-to-reopen-for-tourists-on-october-9/",
+      "https://deshgujarat.com/2025/06/12/all-sanctuaries-national-parks-in-gujarat-to-remain-shut-for-tourists-during-monsoon/",
+      "https://forests.gujarat.gov.in/narayan-sarovar-sanctuary.htm"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Narayan Sarovar side",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Roads and tracks near Narayan Sarovar and Lakhpat"
+      ],
+      "nearest_railway": {
+        "name": "Bhuj",
+        "code": "BHUJ",
+        "distance_km": 150
+      },
+      "major_railway": {
+        "name": "Bhuj",
+        "code": "BHUJ",
+        "distance_km": 150
+      },
+      "nearest_airport": {
+        "name": "Bhuj Airport",
+        "iata": "BHJ",
+        "distance_km": 150
+      },
+      "highway": "Naliya–Narayan Sarovar Road",
+      "nearest_town": "Narayan Sarovar village"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "07:00–18:00",
+        "months": "16 Oct – 15 Jun",
+        "note": "The first two hours of light are best for chinkara."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "No official fee list is published. You will need to hire a car and driver from Bhuj. Shops are far apart, so bring food and plenty of water.",
+    "advance_booking_window": "Call the forest office in Bhuj a few days before you go.",
+    "booking": {
+      "official_url": null,
+      "authority": "Gujarat Forest Department, Kutch West division, Bhuj",
+      "note": "There is no online booking for this sanctuary. Call the Kutch West forest office on College Road, Bhuj, on 02832-231500. Ask about permission, any fee and which tracks are open.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Call the Kutch West forest office in Bhuj for permission, then hire a car and driver.",
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/gujarat/kutch/narayan-sarovar-wildlife-sanctuary",
+      "https://forests.gujarat.gov.in/narayan-sarovar-sanctuary.htm",
+      "https://gujarattourism.com/kutch-zone/kutch/narayan-sarovar1.html"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The Fern Residency Bhuj",
+        "address": "Plot No. 14-15, Madhapar Highway, Bhuj–Anjar Road, Madhapar, Bhuj, Gujarat 370020",
+        "phone": "+91 98799 48053",
+        "website": "https://www.fernhotels.com/metro-getaway-cities/the-fern-residency-bhuj",
+        "note": "In Bhuj, so the sanctuary is a very long day trip."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Toran (Hotel Narayan Sarovar)",
+        "address": "Naliya–Narayan Sarovar Road, near the bus station, Narayan Sarovar, Gujarat 370601",
+        "phone": "+91 81282 34063",
+        "website": null,
+        "note": "The handiest place for an early start. The phone number comes from a hotel site, so confirm it first."
+      },
+      {
+        "name": "Valram Vishram Dham",
+        "address": "Naliya–Narayan Sarovar Road, Narayan Sarovar, Gujarat 370601",
+        "phone": null,
+        "website": null,
+        "note": "Simple pilgrim rest house. No food is served."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Centre for Desert & Ocean (CEDO)",
+        "address": "13 Umiya Nagar, Moti Virani, Nakhatrana taluka, Kutch, Gujarat",
+        "phone": null,
+        "website": null,
+        "note": "Homestay for birdwatchers, run by naturalists. It is inland near Nakhatrana, not next to the sanctuary."
+      }
+    ],
+    "sources": [
+      "https://www.fernhotels.com/metro-getaway-cities/the-fern-residency-bhuj",
+      "https://uk.trip.com/hotels/kutch-hotel-detail-22782262/hotel-toran",
+      "https://yatradham.org/narayan-sarovar-kutch-hotel-toran-gujarat-tourism.html",
+      "https://yatradham.org/narayan-sarovar-valram-vishram-dham.html",
+      "https://gujarattourism.com/kutch-zone/kutch/centre-for-desert---ocean.html"
+    ]
+  },
+  "rules": [
+    "Ask the forest office before you leave the main road",
+    "Do not chase animals with the car",
+    "Do not use the horn",
+    "Carry your own food and water",
+    "Take all litter back with you",
+    "This is a border district, so carry photo ID"
+  ],
+  "confidence_notes": "No official price or permit rule is published, so call the Bhuj forest office before you travel. Some guides say Bhuj is 115 km away, but the drive to Narayan Sarovar village is about 150 km. Allow at least three hours each way. The visitor centre has been reported without staff, so do not rely on it for a guide.",
+  "research_notes": "Area cut from 765.79 to 444.23 sq km in 1995. Official best season is Sept-Jan but the statewide closure covers September. Chinkara estimate 1,200-1,500 (old); rated high as it is the main animal, but no visitor sighting rate was found. Great Indian Bustard and Lesser Florican are on the bird list; left out because sightings are very unlikely and sensitive. Red fox given as desert fox subspecies. Blackbuck listed by Wikipedia, doubtful, left out. Spiny-tailed lizard: documented for neighbouring Abdasa scrub, inferred here. Golden jackal inferred as widespread in Kutch. Trawell says 07:00-18:30. Toran phone conflicts with an agent's 080 number. CEDO phone ambiguous in the tourism page and looks personal, so left null. Three-hour drive estimate is from distance. Named as a possible cheetah site; no visitor impact found. CHECKED 2026-12-31: Bhuj distances changed from 115 to 150 km: the straight line alone is about 125 km and a distance site gives 153 km by road. Chinkara lowered from high to medium: it is the most seen animal, but nothing shows visitors see it most days. Spiny-tailed lizard removed (was inferred). 'One of the best places in India' softened, no source. Golden jackal is named on the Forest Department list. 02832-231500 also appears in a 2017 state officer list. No 2026 tourist restriction found near the border."
+}

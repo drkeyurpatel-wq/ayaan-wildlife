@@ -1,0 +1,302 @@
+{
+  "slug": "purna",
+  "name": "Purna Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Gujarat",
+  "districts": [
+    "Dang"
+  ],
+  "center": {
+    "lat": 20.92,
+    "lng": 73.7
+  },
+  "area_sq_km": 160.84,
+  "established": 1990,
+  "summary": "A hilly teak and bamboo forest in the Dangs, one of the wettest corners of Gujarat. The Purna river runs through it. There is no jeep safari. You buy a permit at the gate near Mahal village, drive in with your own car and walk with a guide. Come for birds, giant spider webs, river views and the quiet, more than for big animals.",
+  "forest_types": [
+    "moist_deciduous"
+  ],
+  "forest_notes": "Mostly teak and bamboo. About 2,500 mm of rain falls in a year, so the forest is greenest just after the monsoon and dry and open by April.",
+  "flagship_species": [
+    "Indian Leopard",
+    "Four-horned Antelope (Chousingha)",
+    "Indian Grey Hornbill"
+  ],
+  "mammals": [
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Small Indian Civet",
+      "scientific": "Viverricula indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Large wood spiders and more than 100 other kinds of spider"
+  ],
+  "birds": {
+    "species_count": 139,
+    "resident": [
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Coppersmith Barbet",
+        "scientific": "Psilopogon haemacephalus"
+      },
+      {
+        "name": "Asian Green Bee-eater",
+        "scientific": "Merops orientalis"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Purna_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Usually 16 June – 15 October (monsoon). In 2026 Gujarat's sanctuaries reopened early, on 9 October.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://deshgujarat.com/2026/10/07/all-wildlife-sanctuaries-and-national-parks-in-gujarat-to-reopen-for-tourists-on-october-9/",
+      "https://deshgujarat.com/2025/06/12/all-sanctuaries-national-parks-in-gujarat-to-remain-shut-for-tourists-during-monsoon/",
+      "https://forests.gujarat.gov.in/purna-sanctuary.htm",
+      "https://roundglasssustain.com/travel/purna-wildlife-sanctuary-guide"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Mahal gate",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Forest road and guided walks around Mahal"
+      ],
+      "nearest_railway": {
+        "name": "Vyara",
+        "code": "VYA",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Surat",
+        "code": "ST",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Surat Airport",
+        "iata": "STV",
+        "distance_km": null
+      },
+      "highway": "Forest road between Vyara and Ahwa",
+      "nearest_town": "Ahwa (about 25 to 30 km from Mahal)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "08:00–18:00",
+        "months": "16 Oct – 15 Jun",
+        "note": "Each permit lasts three hours."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per car (three hours)",
+        "indian_inr": 200,
+        "foreigner_inr": null,
+        "note": "The starting price. Bigger vehicles pay more, up to ₹1,750 for a bus.",
+        "as_of": "Nature travel guide, about 2023"
+      },
+      {
+        "item": "Entry, per person",
+        "indian_inr": 20,
+        "foreigner_inr": null,
+        "note": "Quoted by travel sites. The nature travel guide mentions only the vehicle permit.",
+        "as_of": "Travel sites, date not given"
+      },
+      {
+        "item": "Guide",
+        "indian_inr": 300,
+        "foreigner_inr": null,
+        "note": "The starting price. A guide is compulsory.",
+        "as_of": "Nature travel guide, about 2023"
+      },
+      {
+        "item": "Still camera",
+        "indian_inr": 50,
+        "foreigner_inr": null,
+        "note": null,
+        "as_of": "Travel sites, date not given"
+      }
+    ],
+    "extra_costs": "Guides are few. They wait at the gate mostly on weekends from March to June. Take cash and ask for a receipt.",
+    "advance_booking_window": "Permits are bought at the gate. Call the forest office a few days ahead to ask for a guide.",
+    "booking": {
+      "official_url": "https://ecotourismforest.gujarat.gov.in/",
+      "authority": "Gujarat Forest Department, North Dangs division, Ahwa",
+      "note": "The official portal is for rooms at the Mahal forest campsite, not for sanctuary permits. Buy the permit at the gate near Mahal. For questions, call the North Dangs forest office in Ahwa on 02631-220203.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "first_step": "Call the North Dangs forest office to arrange a guide, then buy your permit at the Mahal gate.",
+    "sources": [
+      "https://roundglasssustain.com/travel/purna-wildlife-sanctuary-guide",
+      "https://forests.gujarat.gov.in/purna-sanctuary.htm",
+      "https://ecotourismforest.gujarat.gov.in/",
+      "https://trawell.in/gujarat/saputara/purna-wildlife-sanctuary",
+      "https://www.gujaratexpert.com/purna-wildlife-sanctuary/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Ice Spice Inn, Vyara",
+        "address": "Parishram Park, opposite the GEB office, Surat–Dhulia highway, Vyara, Gujarat 394650",
+        "phone": "+91 99133 58272",
+        "website": null,
+        "note": "In the railway town of Vyara, outside the forest."
+      },
+      {
+        "name": "Hotel Sahyog",
+        "address": "Vansda–Waghai road, Mahuvas village, Gujarat",
+        "phone": null,
+        "website": null,
+        "note": "Basic air-conditioned rooms and a restaurant, about 45 minutes from the sanctuary."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Mahal Eco Campsite (Forest Department)",
+        "address": "Savardakasad, PO Mahal, Subir taluka, Dang, Gujarat 394710",
+        "phone": "02631-299303",
+        "website": "https://ecotourismforest.gujarat.gov.in/",
+        "note": "Suites, log huts and Dangi huts by the river. It was shut in 2023, so make sure it is open before you plan on it. Order food ahead."
+      }
+    ],
+    "sources": [
+      "https://ecotourismforest.gujarat.gov.in/",
+      "https://mahalcampsite.com/contact-us/",
+      "https://mahalcampsite.com/accommodations/",
+      "https://dangs.nic.in/tourist-place/mahal-campsite/",
+      "https://roundglasssustain.com/travel/purna-wildlife-sanctuary-guide",
+      "https://ph.trip.com/hotels/tapi-hotel-detail-22798424/ice-spice-inn"
+    ]
+  },
+  "rules": [
+    "Buy a permit before you enter",
+    "Take a guide with you",
+    "Four-wheelers only",
+    "Leave before the permit runs out",
+    "Do not touch the large spider webs",
+    "Take all litter back with you"
+  ],
+  "confidence_notes": "The gate prices are a few years old and travel sites do not agree on them. Carry extra cash and ask at the gate. Vyara station is often given as 20 km away, but the drive to Mahal is a good deal longer, so check a map. Guides can be scarce on weekdays, so call the forest office first. Mahal campsite has closed for long spells before, so confirm your room.",
+  "research_notes": "Dates and prices: Roundglass guide about 2023; gujaratexpert/trawell list Rs 20 pp, car 200, mid-size 500, bus 1,750, guide 300, camera 50. A Tripadvisor review says Rs 200 was asked with a lower receipt. Roundglass gives closing 14 June; statewide order says 16 June. Tiger is locally extinct. Incredible India's claims of elephants and sloth bears look wrong and were left out. A threatened owlet is recorded in the Dangs; not listed, to avoid drawing visitors to it. Common Palm vs Small Indian Civet: source says only 'Indian civet'. Bird list: grey hornbill, grey junglefowl, barbets and bee-eaters are named by Wikipedia as groups; coppersmith, green bee-eater and peafowl are the usual species. Gate coordinates not found. Mahal campsite booking moved to the state portal; no 2026 tariff or opening notice seen. No winter migrant list with months found. CHECKED 2026-12-31: Vyara 20 km and Surat 100 km set to null: Vyara (21.12, 73.40) is about 38 km in a straight line from the sanctuary centre, so 20 km cannot be the drive to Mahal. Ahwa to Mahal is 24 km in one source and 30 km in another (villageinfo.in). Holidify gives 09:00-18:00; other sites 08:00-18:00, kept. Forest page confirms 02631-220203; page is about 11 years old. mahalcampsite.com itself sends bookings to the state portal, so the portal is confirmed for rooms only. No 2026 closure news found; 9 Oct 2026 reopening confirmed by two reports."
+}

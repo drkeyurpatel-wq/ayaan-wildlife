@@ -120,6 +120,9 @@ nav.tabs { display: none; }
 .mark b { display: none; position: absolute; top: -10px; font: 650 13px/20px var(--font), sans-serif; font-stretch: 88%; white-space: nowrap; color: var(--ink); text-shadow: 0 0 3px var(--halo), 0 0 3px var(--halo), 0 0 4px var(--halo), 0 0 5px var(--halo); }
 .mark.lab-r b { display: block; left: calc(var(--pin) / 2 + 5px); }
 .mark.lab-l b { display: block; right: calc(var(--pin) / 2 + 5px); }
+.mark:is(.lab-b, .lab-t):not(.on) b { display: block; left: 0; transform: translateX(-50%); }
+.mark.lab-b:not(.on) b { top: calc(var(--pin) / 2 + 1px); }
+.mark.lab-t:not(.on) b { top: auto; bottom: calc(var(--pin) / 2 + 1px); }
 .mark.on .pin { transform: translate(-50%, -50%) scale(1.4); box-shadow: 0 0 0 2px var(--card), 0 0 0 4px var(--ink); }
 .mark.on b { display: block; left: calc(var(--pin) * .7 + 8px); right: auto; padding: 0 .4rem; border-radius: .2rem; background: var(--ink); color: var(--paper); text-shadow: none; }
 .mark.on.lab-l b { left: auto; right: calc(var(--pin) * .7 + 8px); }

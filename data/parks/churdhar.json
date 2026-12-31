@@ -1,0 +1,263 @@
+{
+  "slug": "churdhar",
+  "name": "Churdhar Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Himachal Pradesh",
+  "districts": [
+    "Sirmaur",
+    "Shimla"
+  ],
+  "center": {
+    "lat": 30.842,
+    "lng": 77.4605
+  },
+  "area_sq_km": 56.16,
+  "established": 1985,
+  "summary": "Oak and fir forest below Churdhar, at 3,647 m the highest peak in the outer Himalayas of Himachal. There is no jeep safari. Visitors trek up to the Shirgul Maharaj temple near the top, from Nohradhar or from the shorter Sarain side. It is a hard climb, so it suits fit families with older children.",
+  "alert": "Treks to Churdhar are banned each winter, from 1 December until about mid-April, because of deep snow. The local administration can take legal action against anyone who goes.",
+  "forest_types": [
+    "montane_temperate",
+    "alpine"
+  ],
+  "forest_notes": "Kharsu oak forest with deodar, spruce and silver fir, opening to alpine pasture near the peak.",
+  "flagship_species": [
+    "Himalayan Monal",
+    "Asiatic Black Bear",
+    "Himalayan Musk Deer",
+    "Koklass Pheasant"
+  ],
+  "mammals": [
+    {
+      "name": "Central Himalayan Langur",
+      "scientific": "Semnopithecus schistaceus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Musk Deer",
+      "scientific": "Moschus leucogaster",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Himalayan Monal",
+        "scientific": "Lophophorus impejanus"
+      },
+      {
+        "name": "Koklass Pheasant",
+        "scientific": "Pucrasia macrolopha"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      5,
+      6,
+      9,
+      10
+    ],
+    "sources": [
+      "https://www.keybiodiversityareas.org/site/factsheet/18147",
+      "https://en.wikipedia.org/wiki/Churdhar_Sanctuary",
+      "https://vajiramandravi.com/current-affairs/churdhar-wildlife-sanctuary/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "closed_period": "Treks are banned from 1 December until Baisakhi, about 14 April. Snow can stay on the upper trail after that. July and August are wet and slippery.",
+    "best_months": [
+      5,
+      6,
+      9,
+      10
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.tribuneindia.com/news/himachal/winter-freeze-shuts-churdhar",
+      "https://thenewshimachal.com/2024/12/churdhar-temple-closed-for-winter-administration-warn-against-unauthorized-treks/",
+      "https://wisehimachal.com/news/travel/churdhar-temple-trek-prohibited-for-winter-months-december-to-april",
+      "https://thrillophilia.com/attractions/churdhar-peak"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Nohradhar trailhead (Sirmaur side)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Main trail to Churdhar peak and temple, about 18 km one way"
+      ],
+      "nearest_railway": {
+        "name": "Kalka",
+        "code": "KLK",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Kalka",
+        "code": "KLK",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Chandigarh",
+        "iata": "IXC",
+        "distance_km": null
+      },
+      "highway": "NH 5 to Solan, then about 66 km by the Rajgarh road to Nohradhar",
+      "nearest_town": "Nohradhar"
+    },
+    {
+      "name": "Sarain trailhead (Chopal side)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Shorter, steeper trail to the temple, about 8 km one way"
+      ],
+      "nearest_railway": {
+        "name": "Kalka",
+        "code": "KLK",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Kalka",
+        "code": "KLK",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Chandigarh",
+        "iata": "IXC",
+        "distance_km": null
+      },
+      "highway": "Hill roads from Shimla through Chopal to Sarain",
+      "nearest_town": "Chopal"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Check that the trail is open and ask if you need a fitness certificate, then register at Nohradhar before you start walking.",
+    "slots": [
+      {
+        "name": "Trek from Nohradhar",
+        "time": null,
+        "months": "May to November",
+        "note": "About 18 km each way, so most people take two days. Start early. Starting at night from Nohradhar is not allowed."
+      },
+      {
+        "name": "Trek from Sarain",
+        "time": null,
+        "months": "May to November",
+        "note": "About 8 km each way and steep. It is the shorter route."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person per day (first 3 days)",
+        "indian_inr": 300,
+        "foreigner_inr": 600,
+        "note": "Statewide rate for Himachal's parks and sanctuaries. School students pay half and under-fives go free. Phone photos are included. A separate Churdhar charge was put on hold in May 2025 after protests, so ask at the check post what you must pay.",
+        "as_of": "June 2026"
+      },
+      {
+        "item": "Entry, per person per day (after 3 days)",
+        "indian_inr": 500,
+        "foreigner_inr": 1000,
+        "note": "Same statewide rates.",
+        "as_of": "June 2026"
+      }
+    ],
+    "extra_costs": "The 2026 state rates also list ₹1,000 a day for a light vehicle and ₹2,000 for a heavy one. Cameras other than phones cost extra. A local guide or porter is separate.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Himachal Pradesh Forest Department, Wildlife Wing",
+      "note": "There is no online booking. Register at Nohradhar. A 2024 report says walkers need a fitness certificate from the Health Department at least 48 hours before the trek, so ask before you travel. Ask the forest staff about fees, weather and where to sleep. Never set out if the trail is closed.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.etvbharat.com/en/state/visiting-himachals-wildlife-sanctuaries-and-national-parks-gets-costlier-under-new-rules-enn26061103669",
+      "https://www.southasiatraveljournal.com/himachal-pradesh-doubles-entry-fees-for-wildlife-sanctuaries/",
+      "https://ianslive.in/himachal-congress-govts-decision-to-double-wildlife-parks-fee-sparks-political-storm--20260614160004",
+      "https://refuje.com/blog/himachal-pradesh-permits-2026-guide",
+      "https://www.tribuneindia.com/news/himachal/churdhar-alert-trekkers-will-have-to-prove-fitness-before-starting-out-622217",
+      "https://www.tribuneindia.com/news/himachal/forest-dept-suspends-user-charges-at-churdhar-temple",
+      "https://theprint.in/india/facing-flak-himachal-govt-puts-on-hold-order-imposing-user-charge-on-visitors-to-churdhar-sanctuary/2639254",
+      "https://newswav.com/article/travel-alert-13-things-every-traveller-must-know-before-trekking-to-himacha-A2605_jYaiPZ",
+      "https://en.wikipedia.org/wiki/Churdhar_Sanctuary",
+      "https://blog.decathlon.in/articles/churdhar-trek-trekking-guide",
+      "https://trekking.hp.gov.in/trekdetail/75",
+      "https://thenewshimachal.com/?p=57770"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Chureshwar Resort",
+        "address": "State Highway 6, Nohradhar, Sirmaur district 173104",
+        "phone": null,
+        "website": null,
+        "note": "Hotel at the start of the Nohradhar trail. We have no confirmed phone number."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Forest Inspection Hut, Bogdhar",
+        "address": "Bogdhar, about 10 km from Nohradhar, Sirmaur district",
+        "phone": null,
+        "website": "https://himachalecotourism.hp.gov.in/bogdhar",
+        "note": "Hilltop forest hut among deodars with food and a geyser. Booked through the state ecotourism site."
+      }
+    ],
+    "sources": [
+      "https://bedandbreakfast.eu/en/a/84XtPqqowwu5/hotel-chureshwar-resort-nohradhar",
+      "https://himachalecotourism.hp.gov.in/bogdhar"
+    ]
+  },
+  "rules": [
+    "Do not trek between December and mid-April",
+    "Register before you start",
+    "Do not start the climb at night",
+    "Stay on the marked trail and never walk alone",
+    "Carry warm clothes, rain cover, water and a torch",
+    "Bring all plastic back down"
+  ],
+  "confidence_notes": "This winter's own closure order is not confirmed, but the ban has been set in past winters too. Check with the Sirmaur or Shimla district administration before any trip near those dates. It is not clear whether the new state entry fee is collected here. Carry cash and ask at Nohradhar. Trail lengths differ between guides, from 16 to 20 km on the Nohradhar side, so plan for the longer one.",
+  "research_notes": "Area 56.16 sq km (Wikipedia); WII gives 55.52. Winter ban sources are reports of orders by the Chopal and Sangrah SDMs in earlier winters; a specific December 2026 order was not found. April left out of open months because the ban runs to mid-April. 2025 user charge (trekkers Rs 100, foreigners Rs 200, tent Rs 500, pilgrims exempt) suspended 27 May 2025. June 2026 state rates not confirmed for Churdhar. No bird study exists; the KBA page cites a 1990 list of 30 species, too old to show as a count. Monal is described as few; koklass from a general account only. Langur species name is a match for 'gray langur'. Trailhead coordinates not found. Shimla airport (Jubbarhatti) is nearest but its code and flights were not confirmed. Bogdhar hut lists a watchman's mobile, left out as personal. Sleeping at the temple (sarai, tents) is common in blogs but no current contact was found. The Mundah Laani route is called shortest and safest in a May 2026 article, not confirmed. Second check, 31 Dec 2026: Centre moved from the Wikipedia point (30.88, 77.40) to the Key Biodiversity Areas central point (30.842, 77.4605). Fitness certificate rule added from The News Himachal, about May 2024, undated in what was seen; not confirmed for 2026. No order for this winter found. No report found that the 2025 user charge was brought back."
+}

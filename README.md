@@ -41,7 +41,7 @@ came from in `sources`. If something cannot be found, leave it `null` and say so
 
 ## State of the data
 
-All 188 parks were researched from web search results, not from a full read of
+All 244 parks were researched from web search results, not from a full read of
 each official page, so prices, timings and phone numbers still need one check against
 the official source. Each park page lists what could not be confirmed.
 

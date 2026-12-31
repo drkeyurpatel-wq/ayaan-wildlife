@@ -1,0 +1,380 @@
+{
+  "slug": "cuthbert-bay",
+  "name": "Cuthbert Bay Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary",
+    "Important Bird Area (with Mount Diavalo)"
+  ],
+  "state": "Andaman and Nicobar Islands",
+  "districts": [
+    "North and Middle Andaman"
+  ],
+  "center": {
+    "lat": 12.71,
+    "lng": 92.97
+  },
+  "area_sq_km": 5.82,
+  "established": 1997,
+  "summary": "A small coastal sanctuary near Rangat in Middle Andaman, set up in 1997 to protect sea turtles that come ashore in the cool months. There is no safari. You can take a quiet daytime beach walk and look for birds in the coastal forest. Seeing a turtle at night is never certain, and should only be done with forest staff. The Dhaninallah mangrove boardwalk at Betapur is an easy family outing nearby.",
+  "forest_types": [
+    "coastal_marine",
+    "mangrove",
+    "tropical_wet_evergreen"
+  ],
+  "forest_notes": "A sandy beach backed by littoral forest, with mangrove creeks and evergreen forest behind.",
+  "flagship_species": [
+    "Olive Ridley Turtle",
+    "Green Turtle",
+    "Leatherback Turtle"
+  ],
+  "mammals": [
+    {
+      "name": "Olive Ridley Turtle",
+      "scientific": "Lepidochelys olivacea",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Green Turtle",
+      "scientific": "Chelonia mydas",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Leatherback Turtle",
+      "scientific": "Dermochelys coriacea",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Andaman Wild Pig",
+      "scientific": "Sus scrofa andamanensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Saltwater Crocodile",
+      "scientific": "Crocodylus porosus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Water Monitor",
+    "Mangrove crabs and mudskippers",
+    "Butterflies"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Andaman Coucal",
+        "scientific": "Centropus andamanensis"
+      },
+      {
+        "name": "Andaman Woodpecker",
+        "scientific": "Dryocopus hodgei"
+      },
+      {
+        "name": "Andaman Teal",
+        "scientific": "Anas albogularis"
+      },
+      {
+        "name": "Asian Glossy Starling",
+        "scientific": "Aplonis panayensis"
+      },
+      {
+        "name": "Red-whiskered Bulbul",
+        "scientific": "Pycnonotus jocosus"
+      },
+      {
+        "name": "Small Minivet",
+        "scientific": "Pericrocotus cinnamomeus"
+      },
+      {
+        "name": "White-bellied Sea Eagle",
+        "scientific": "Icthyophaga leucogaster"
+      },
+      {
+        "name": "Collared Kingfisher",
+        "scientific": "Todiramphus chloris"
+      },
+      {
+        "name": "Pacific Reef Heron",
+        "scientific": "Egretta sacra"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Whimbrel",
+        "scientific": "Numenius phaeopus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Common Sandpiper",
+        "scientific": "Actitis hypoleucos",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Northern Asia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Pacific Golden Plover",
+        "scientific": "Pluvialis fulva",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberian tundra",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Greater Sand Plover",
+        "scientific": "Anarhynchus leschenaultii",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia and Mongolia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Tibetan Sand Plover (Lesser Sand Plover)",
+        "scientific": "Anarhynchus atrifrons",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Tibetan plateau and Himalayas",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Brown Shrike",
+        "scientific": "Lanius cristatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and north-east Asia",
+        "flyway": "East Asian–Australasian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/species/factsheet/andaman-coucal-centropus-andamanensis",
+      "https://datazone.birdlife.org/species/factsheet/andaman-woodpecker-dryocopus-hodgei",
+      "https://tourism.andamannicobar.gov.in/userpages/admin/docuploads/1758531821_Bird%20watching%20trail%2019.09.2025.pdf",
+      "https://en.wikipedia.org/wiki/List_of_birds_of_the_Andaman_and_Nicobar_Islands"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "closed_period": "No official closing dates are published. The beach may be closed at night in the turtle season, from about November to April. Seas are rough and rain is heavy from May to September.",
+    "best_months": [
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://tourism.andamannicobar.gov.in/nature_details.php?data=9dq4JaLx4By673M8DF_r6a6OnFoI7w5ZPHLVvZ17MDSKigHk39K-idgq",
+      "https://www.andamantourism.gov.in/Rangat.php",
+      "https://tourism.andamannicobar.gov.in/userpages/admin/docuploads/1758531821_Bird%20watching%20trail%2019.09.2025.pdf",
+      "https://www.andamantourism.gov.in/admin-pannel/whatsnew/1-229-Draft%20Beach%20Tourism%20Guidelines.pdf",
+      "https://iotn.org/olive-ridley-mass-nesting-at-cuthbert-bay-wildlife-sanctuary-middle-andaman-island/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Cuthbert Bay, north of Rangat near Betapur",
+      "lat": 12.71,
+      "lng": 92.97,
+      "zones": [
+        "Beach and coastal forest"
+      ],
+      "nearest_railway": null,
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Veer Savarkar International, Sri Vijaya Puram (Port Blair)",
+        "iata": "IXZ",
+        "distance_km": null
+      },
+      "highway": "NH 4 (Andaman Trunk Road)",
+      "nearest_town": "Rangat, roughly 12 to 20 km away. Port Blair is 6 to 8 hours by road. Government boats also reach Rangat from Port Blair. There is no railway in the islands."
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Ask your hotel in Rangat to check with the forest staff if visitors may enter, and never go to the beach after dark on your own.",
+    "slots": [
+      {
+        "name": "Daytime beach and bird walk",
+        "time": null,
+        "months": "Oct–Apr",
+        "note": "No opening hours are published. Early morning is best for birds."
+      },
+      {
+        "name": "Evening with forest staff, if allowed",
+        "time": null,
+        "months": "About Nov–Apr",
+        "note": "Turtles come ashore at night, most often from January to March. Go only if the forest staff agree and come with you. A sighting is not promised."
+      }
+    ],
+    "prices": [
+      {
+        "item": "National park or sanctuary entry, per adult per day",
+        "indian_inr": 50,
+        "foreigner_inr": 500,
+        "note": "Paid at the forest office or the gate. This is the general rate for sanctuaries. One travel guide quotes ₹25 for this one.",
+        "as_of": "Forest Department fee list, undated"
+      },
+      {
+        "item": "Entry for a child, per day",
+        "indian_inr": 0,
+        "foreigner_inr": 200,
+        "note": "Free for Indian children aged 5 to 12. The foreign child rate is for children up to 12.",
+        "as_of": "Forest Department fee list, undated"
+      }
+    ],
+    "extra_costs": "A taxi or auto from Rangat costs extra.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://forest.and.nic.in/WebPages/EntryPermit.html",
+      "authority": "Department of Environment and Forests, Andaman and Nicobar Administration (Middle Andaman)",
+      "note": "The link is the Forest Department's page on permits and fees. You cannot book online. A forest plan says the local Range Officer gives the entry permit, while a tourism page says none is needed. Ask before you go, and carry photo ID.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://forest.and.nic.in/WebPages/EntryPermit.html",
+      "https://forest.and.nic.in/WebPages/MgmtPlan/ManagmentPlan_Cuthbertbay_WS.pdf",
+      "https://tourism.andamannicobar.gov.in/nature_details.php?data=9dq4JaLx4By673M8DF_r6a6OnFoI7w5ZPHLVvZ17MDSKigHk39K-idgq",
+      "https://www.andamantourism.gov.in/Rangat.php",
+      "https://northmiddle.andaman.nic.in/tourist-place/dhani-nallah/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "UK Nest",
+        "address": "Church Road, Rangat, Middle Andaman",
+        "phone": "+91 3192 274177",
+        "website": null,
+        "note": "Hotel in Rangat town. The number is from an older government list, so check it."
+      },
+      {
+        "name": "Sea Shore Lodge",
+        "address": "Near the jetty, Rangat Bay, Middle Andaman",
+        "phone": "+91 3192 269274",
+        "website": null,
+        "note": "Simple lodge by the jetty. The number is from an older government list, so check it."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Hawksbill Nest (ANIIDCO)",
+        "address": "Cuthbert Bay, near Betapur, Rangat, Middle Andaman",
+        "phone": "+91 3192 231664",
+        "website": "https://tourism.andamannicobar.gov.in/accommodation.php",
+        "note": "Government guest house close to the sanctuary. The number is the ANIIDCO booking office in Port Blair. Check that it is open."
+      },
+      {
+        "name": "APWD Guest House, Rangat",
+        "address": "Near the Tehsil office, Rangat, Middle Andaman",
+        "phone": "+91 3192 274233",
+        "website": null,
+        "note": "Government guest house in town. The number is from an older government list, so check it."
+      }
+    ],
+    "sources": [
+      "https://northmiddle.andaman.nic.in/accommodation/",
+      "https://tourism.andamannicobar.gov.in/accommodation.php",
+      "https://www.andamantourism.gov.in/govt_acco.php"
+    ]
+  },
+  "rules": [
+    "Do not go on the beach at night without forest staff",
+    "No torches, phone lights or flash near turtles",
+    "Keep well back from turtles and hatchlings, and never touch them or their eggs",
+    "Do not swim near creeks, because crocodiles live on this coast",
+    "Take all plastic and litter back with you",
+    "The road north passes through a tribal reserve in a convoy. Do not stop, take photos or give food there"
+  ],
+  "confidence_notes": "The rules for entry are not clear, and no night turtle visit for families is confirmed. Ask the forest staff or your hotel in Rangat before you travel this far for turtles. The fee list has no date. Many phone numbers in this area are old, so book your room before you leave Port Blair.",
+  "research_notes": "Coordinates, highway number, scientific names and IUCN categories are general reference knowledge, not read on a cited page. Permit conflict: tourism page 'Permit: nil'; Forest plan says permit from the Range Officer, Tugapur (plan for 2013–2023, may be out of date). Turtle season: Nov–Feb (2025 trail document), Dec–Feb (Rangat tourism page). A 2025 draft beach guideline says parts of nesting beaches may be shut at night, not known if adopted. Distances to Rangat differ (about 12 km for the beach, about 20 km for Dhaninallah); Wikipedia's centre point used for both centre and gate would put it further north. Port Blair–Rangat is 170 or 210 km depending on source, so airport distance is null. Green Turtle is LC following the IUCN change of October 2025 (the finished Wandoor record still says EN). The turtles are in the mammals list as in the finished marine record. Chital and crocodile are named in forest plan research priorities; pig, monitor, shorebirds and coastal birds are regional. Andaman Teal, starling and bulbul come from the Dhaninallah trail list, and sources disagree on the teal there. Hawksbill Nest also has a second number, 03192-215150, on the old district page. The convoy on the Andaman Trunk Road is general knowledge, not read on a cited page. Checked 31 Dec 2026: Turtle season widened to November to April, peak January to March (Indian Ocean Turtle Newsletter 21); tourism pages give shorter spans. March added to best months. Centre matches Wikipedia (12.709, 92.968). Rangat distance: tourism page says 12 km, the map suggests about 20 km, so the range stays. No 2026 closure or visitor rule found.",
+  "wet_kit": [
+    "Sandals that can get wet",
+    "Light raincoat"
+  ]
+}

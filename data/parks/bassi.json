@@ -1,0 +1,312 @@
+{
+  "slug": "bassi",
+  "name": "Bassi Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Rajasthan",
+  "districts": [
+    "Chittorgarh"
+  ],
+  "center": {
+    "lat": 25.03,
+    "lng": 74.86
+  },
+  "area_sq_km": 138.69,
+  "established": 1988,
+  "summary": "A dry forest of low hills and two reservoirs, about 25 km from Chittorgarh. Visitors go by jeep on forest tracks, when one can be arranged, and stop at the Orai and Bassi dams to look for crocodiles and water birds. It is a quiet half-day trip to add to a visit to Chittorgarh Fort.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub",
+    "wetland"
+  ],
+  "forest_notes": "Dhok, salar and flame of the forest trees on the western edge of the Vindhyan hills, with two dams inside.",
+  "flagship_species": [
+    "Mugger Crocodile",
+    "Indian Leopard",
+    "Chital (Spotted Deer)"
+  ],
+  "mammals": [
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chinkara (Indian Gazelle)",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Indian Eagle-Owl",
+        "scientific": "Bubo bengalensis"
+      },
+      {
+        "name": "Sarus Crane",
+        "scientific": "Antigone antigone"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://forest.rajasthan.gov.in/content/dam/raj/forest/ForestDepartment/PDFs/Department%20Wing/Wildlife/Sanction-Zonal-Master-Plan/ZMP_Bassi071223.pdf",
+      "https://en.wikipedia.org/wiki/Bassi_Wildlife_Sanctuary",
+      "https://rajras.in/bassi-wildlife-sanctuary/",
+      "https://www.indianetzone.com/71/bassi_wildlife_sanctuary.htm"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "Jeep safaris stop from 1 July to 30 September for the monsoon.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://udaipurtimes.com/wild-life/no-jungle-safari-in-udaipur-sanctuaries/cid17001759.htm",
+      "https://www.incredibleindia.gov.in/en/rajasthan/chittorgarh/bassi-wildlife-sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Bassi entrance, near Bassi village",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Bassi Dam",
+        "Orai Dam"
+      ],
+      "nearest_railway": {
+        "name": "Bassi Berisal",
+        "code": null,
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Chittaurgarh Junction",
+        "code": "COR",
+        "distance_km": 25
+      },
+      "nearest_airport": {
+        "name": "Maharana Pratap Airport, Udaipur",
+        "iata": "UDR",
+        "distance_km": 130
+      },
+      "highway": "NH 27 (Chittorgarh to Kota)",
+      "nearest_town": "Bassi, with Chittorgarh about 25 km away"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep"
+    ],
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "09:00–17:00",
+        "months": "October to June",
+        "note": "From the national tourism site. Some guides say the gate opens at 06:30, so ask the forest office if you want an early start."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": 165,
+        "foreigner_inr": null,
+        "note": "Statewide rate for parks and sanctuaries other than Ranthambore and Keoladeo. Foreigners: ₹1,010 is reported for other parks, but one guide gives ₹610 for ordinary sanctuaries, so ask at the gate. Students ₹65.",
+        "as_of": "From 1 April 2026, for two years"
+      }
+    ],
+    "extra_costs": "Jeep hire is extra. No official jeep price is published, so agree on it before you start.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Rajasthan Forest Department, Chittorgarh",
+      "note": "No official online booking page is known for Bassi. Ring the forest office in Chittorgarh on 01472-241049 about permission, a jeep and a guide before you drive out. Your hotel in Bassi or Chittorgarh may help. Carry photo ID.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Ring the forest office in Chittorgarh to arrange permission and a jeep.",
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/rajasthan/chittorgarh/bassi-wildlife-sanctuary",
+      "https://theprint.in/india/jungle-safari-in-rajasthan-to-become-costly-from-april-1/2893461/",
+      "https://udaipurtimes.com/wild-life/no-jungle-safari-in-udaipur-sanctuaries/cid17001759.htm",
+      "https://arked.in/bassi-wildlife-sanctuary-rajasthan.html",
+      "https://forest.rajasthan.gov.in/content/raj/forest/en/aboutus/departmental-wings/wildlife/details-of-protected-area-/bassi-sanctuary.html",
+      "https://forest.rajasthan.gov.in/content/raj/forest/en/contact-us0/district-and-division-wise--forest---wildlife--control-room-help.html"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Bassi Fort Palace",
+        "address": "Bassi, Chittorgarh district, Rajasthan 312022",
+        "phone": "+91 1472-225707",
+        "website": null,
+        "note": "Old fort hotel in Bassi, about 5 km from the sanctuary."
+      },
+      {
+        "name": "Castle Bijaipur",
+        "address": "P.O. Bijaipur, via Bassi, Chittorgarh district, Rajasthan 312001",
+        "phone": null,
+        "website": null,
+        "note": "Castle hotel about 16 km from the sanctuary."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Padmini",
+        "address": "Chanderiya Road, near Sainik School, Chittorgarh, Rajasthan 312001",
+        "phone": "01472-241711",
+        "website": null,
+        "note": "Simple hotel in Chittorgarh."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "RTDC Hotel Panna",
+        "address": "Pratap Nagar Road, near the railway station, Chittorgarh, Rajasthan",
+        "phone": "01472-241238",
+        "website": null,
+        "note": "State tourism hotel in Chittorgarh."
+      }
+    ],
+    "sources": [
+      "https://www.bharatonline.com/hotels/chittorgarh/welcomheritage-bassi-fort.php",
+      "https://www.bharatonline.com/hotels/chittorgarh/castle-bijaipur.php",
+      "https://tourmyindia.com/hotelsinindia/hotel_padmini.html",
+      "https://hotelsrajasthan.net/chittaurgarhhotels/rtdchotelpanna.html",
+      "https://www.indiacustomercare.com/rajasthan-tourism-development-corporation-ltd-rtdc-contact-no"
+    ]
+  },
+  "rules": [
+    "Stay in the jeep on the forest tracks",
+    "Keep well back from the water, as crocodiles live in the dams",
+    "Do not feed animals",
+    "Carry your litter out",
+    "Keep voices low"
+  ],
+  "confidence_notes": "Very little up-to-date visitor information is published for Bassi. Opening hours differ between sites, and some visitors say there was no safari or guide when they came. Ring the forest office in Chittorgarh first. Crocodile boat trips on Bassi Dam started in 2022, but it is not clear that they still run, so treat them as a bonus. Hotel phone numbers may be old, so ring before you rely on them.",
+  "research_notes": "AREA: 15,290 hectares (152.9 sq km) in the text of the reference page, while its infobox says 288 sq km; others say 150, 138 or 50. HOURS: Incredible India 09:00-17:00; others 06:30-17:00 or 10:00-17:00. FEES: old sites give ₹10/₹80, ₹100/₹400 and ₹190; the 2026 statewide ₹165 is used. JEEP: unofficial figures of ₹500 to ₹1,000 a person. BOAT: ETV Bharat, March 2022, crocodile safari; no later report. No 2026 news on Bassi was found. The jeep closure is from a July 2025 report that names Bassi. BIRDS: no reliable site checklist. Stork, owl and crane records come from travel sites. Cranes and pelicans are said to visit in winter without species names, so migrants are left empty. Incredible India mentions sloth bear and sambar; not confirmed, left out. MAMMALS: jackal, porcupine, hyena from travel sites. HOTELS: Bassi Fort Palace was a WelcomHeritage hotel; listings are several years old. Padmini listing from 2018. HIGHWAY: NH 27 from a Bassi Fort travel page. Gate coordinates and airport distance not found. CHECKED 31 Dec 2026: AREA changed from 152.9 to 138.69, the Forest Department's own figure (its other page says 138.50). PHONE 01472-241049 added from the department's control room list for the Chittorgarh office. STATION: the department names Bassi-Berisal as nearest and Dabok airport as 130 km away; station code not found, few trains likely. MAMMALS: chousingha and pangolin added from the 2025 plan; chital, chinkara, hyena, fox and jungle cat confirmed there. BIRDS: Sarus Crane and Painted Stork confirmed by the department's zonal plan. BOOKING: the state portal showed no page for Bassi. One review site says no safari and no guard; summary softened."
+}

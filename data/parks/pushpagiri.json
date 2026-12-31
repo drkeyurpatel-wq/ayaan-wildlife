@@ -1,0 +1,478 @@
+{
+  "slug": "pushpagiri",
+  "name": "Pushpagiri Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary",
+    "Important Bird Area"
+  ],
+  "state": "Karnataka",
+  "districts": [
+    "Kodagu"
+  ],
+  "center": {
+    "lat": 12.58,
+    "lng": 75.67
+  },
+  "area_sq_km": 102.96,
+  "established": 1987,
+  "summary": "A steep rainforest sanctuary in north Kodagu (Coorg), named after the 1,712 m Pushpagiri peak, also called Kumara Parvatha. There is no safari. Fit walkers climb the peak on a hard one-day trek with a forest permit and guide. Families with young children can visit Mallalli Falls on the edge of the forest instead.",
+  "alert": "You need an online permit for your exact route and date to climb Kumara Parvatha. The Beedahalli route has been open since October 2026. The Kukke Subrahmanya side was due to open on 5 December and has had few free dates. The trek is expected to close from February to May 2027.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen",
+    "shola_grassland"
+  ],
+  "forest_notes": "Evergreen and semi-evergreen forest on the slopes, with shola woods and open grassland near the peaks.",
+  "flagship_species": [
+    "Nilgiri Flycatcher",
+    "Asian Elephant",
+    "Malabar Trogon",
+    "King Cobra"
+  ],
+  "mammals": [
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Black-footed Gray Langur",
+      "scientific": "Semnopithecus hypoleucos",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Lion-tailed Macaque",
+      "scientific": "Macaca silenus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "King Cobra",
+    "Indian Rock Python",
+    "Bamboo Pit Viper",
+    "Leeches on wet trails"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Grey-breasted Laughingthrush",
+        "scientific": "Montecincla jerdoni"
+      },
+      {
+        "name": "Black-and-orange Flycatcher",
+        "scientific": "Ficedula nigrorufa"
+      },
+      {
+        "name": "Nilgiri Flycatcher",
+        "scientific": "Eumyias albicaudatus"
+      },
+      {
+        "name": "Nilgiri Wood Pigeon",
+        "scientific": "Columba elphinstonii"
+      },
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "Malabar Whistling Thrush",
+        "scientific": "Myophonus horsfieldii"
+      },
+      {
+        "name": "Malabar Parakeet",
+        "scientific": "Psittacula columboides"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Blue Robin",
+        "scientific": "Larvivora brunnea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayan foothills and central India",
+        "flyway": null
+      },
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Large-billed Leaf Warbler",
+        "scientific": "Phylloscopus magnirostris",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Brown-breasted Flycatcher",
+        "scientific": "Muscicapa muttui",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "North-east India and southern China",
+        "flyway": null
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pushpagiri_Wildlife_Sanctuary",
+      "https://datazone.birdlife.org/site/factsheet/pushpagiri-wildlife-sanctuary-iba-india"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1
+    ],
+    "closed_period": "The peak trek closes in the monsoon, from about June to September, and in the dry season because of fire risk. This season the Beedahalli route opened on 18 October 2026. Every date from 1 February to 31 May 2027 is reported to be blocked.",
+    "best_months": [
+      11,
+      12,
+      1
+    ],
+    "weekly_closure": null,
+    "partly_open": {
+      "months": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "what": "Mallalli Falls, on the edge of the sanctuary,"
+    },
+    "sources": [
+      "https://daijiworld.com/news/newsDisplay?newsID=1331710",
+      "https://www.goweekender.in/blogs/kumara-parvatha-trek",
+      "https://newsable.asianetnews.com/karnataka-news/kumara-parvatha-trek-from-kukke-subramanya-now-requires-online-booking-overnight-stays-banned-articleshow-cdgrnes",
+      "https://en.wikipedia.org/wiki/Pushpagiri_(mountain)",
+      "https://www.trawell.in/karnataka/coorg/mallali-falls",
+      "https://udayavani.com/karnataka/kumar-parvatha-trek-to-begin-via-devaragadde-route-from-december-5-885462?lang=en"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Beedahalli forest checkpost (trek start)",
+      "lat": 12.68,
+      "lng": 75.71,
+      "zones": [
+        "Kumara Parvatha trek"
+      ],
+      "nearest_railway": {
+        "name": "Subrahmanya Road",
+        "code": "SBHR",
+        "distance_km": 50
+      },
+      "major_railway": {
+        "name": "Mysuru Junction",
+        "code": "MYS",
+        "distance_km": 145
+      },
+      "nearest_airport": {
+        "name": "Mangaluru International Airport",
+        "iata": "IXE",
+        "distance_km": 150
+      },
+      "highway": "State roads from Somwarpet. NH 275 passes through Kushalnagar and Madikeri",
+      "nearest_town": "Somwarpet (about 25 km)"
+    },
+    {
+      "name": "Mallalli Falls",
+      "lat": 12.68,
+      "lng": 75.73,
+      "zones": [
+        "Waterfall viewpoint and steps"
+      ],
+      "nearest_railway": {
+        "name": "Subrahmanya Road",
+        "code": "SBHR",
+        "distance_km": 50
+      },
+      "major_railway": {
+        "name": "Mysuru Junction",
+        "code": "MYS",
+        "distance_km": 145
+      },
+      "nearest_airport": {
+        "name": "Mangaluru International Airport",
+        "iata": "IXE",
+        "distance_km": 150
+      },
+      "highway": "State roads from Somwarpet",
+      "nearest_town": "Somwarpet (about 25 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Check the Aranya Vihaara site for open dates on the Kumara Parvatha trek, then book the permit before you travel.",
+    "slots": [
+      {
+        "name": "Kumara Parvatha trek from Beedahalli",
+        "time": "Enter 06:00–09:00, back by 17:00",
+        "months": "Oct–Jan",
+        "note": "A hard day of about 12 km or more. Not for young children. Camping on the mountain is banned.",
+        "in_months": [
+          10,
+          11,
+          12,
+          1
+        ]
+      },
+      {
+        "name": "Trek from Kukke Subrahmanya",
+        "time": null,
+        "months": "From Dec, if the booking site shows dates",
+        "note": "A very long, hard day. It may go only as far as Shesha Parvatha, below the main peak. Check the route name on your permit.",
+        "in_months": [
+          12,
+          1
+        ]
+      },
+      {
+        "name": "Mallalli Falls",
+        "time": "09:00–17:00",
+        "months": "All year",
+        "note": "Several hundred steps lead down to the falls. They are slippery in the rain. Stay out of the water, as people have drowned here.",
+        "in_months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    ],
+    "prices": [],
+    "extra_costs": "The permit price shows only at the end of the booking. Travel guides quote about ₹350 per person plus tax. An auto from Somwarpet to the checkpost has been reported at ₹800 to ₹1,000. Some guides say Mallalli Falls is free and others give ₹50 per adult.",
+    "advance_booking_window": "1 to 30 days ahead",
+    "booking": {
+      "official_url": "https://aranyavihaara.karnataka.gov.in/login",
+      "authority": "Karnataka Forest Department",
+      "online": true,
+      "note": "The forest department issues trek permits only on this site. One person can book for up to 3 visitors, and numbers are limited each day. A certified nature guide goes with each group. Cancelling within 7 days gives no refund. In January 2027 only weekends may be open.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://newsable.asianetnews.com/karnataka-news/kumara-parvatha-trek-from-kukke-subramanya-now-requires-online-booking-overnight-stays-banned-articleshow-cdgrnes",
+      "https://daijiworld.com/news/newsDisplay?newsID=1331710",
+      "https://www.goweekender.in/blogs/kumara-parvatha-trek",
+      "https://tripunder.com/blog/kumara-parvatha-trek-booking/",
+      "https://www.outlooktraveller.com/News/karnataka-makes-certified-nature-guides-mandatory-for-all-official-trekking-routes",
+      "https://newskarnataka.com/mangaluru/karnataka-forest-department-revises-trekking-booking-rules/23072026/",
+      "https://kukkedevasthanam.org.in/kumara-parvatha-trek-kukke-subramanya/",
+      "https://www.trawell.in/karnataka/coorg/mallali-falls",
+      "https://elneeru.in/kukke-subramanya-shesha-parvatha-trek-open-or-closed/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "KSTDC Hotel Mayura Valley View",
+        "address": "Near Raja's Seat, Stuart Hill, Madikeri, Karnataka 571201",
+        "phone": null,
+        "website": "https://kstdc.co/hotels/hotel-mayura-valley-view-madikeri/",
+        "note": "State tourism hotel in Madikeri town, a long drive from the trek start."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Gowrikere Homestay",
+        "address": "Shanthalli village, Mallalli Falls road, Somwarpet, Kodagu",
+        "phone": null,
+        "website": null,
+        "note": "Village homestay on the road to the falls. No phone number is published."
+      },
+      {
+        "name": "Kukke Subrahmanya temple rooms",
+        "address": "Kukke Subrahmanya, Dakshina Kannada, Karnataka",
+        "phone": null,
+        "website": "https://kukkedevasthanam.org.in/accommodation",
+        "note": "Temple guest houses on the far side of the mountain, a long drive from Beedahalli."
+      }
+    ],
+    "sources": [
+      "https://kstdc.co/hotels/hotel-mayura-valley-view-madikeri/",
+      "https://karnatakatourism.org/accommodation/hotel-mayura-valley-view-madikeri",
+      "https://holidify.com/hotel/gowrikere-homestay-coorg-27933.html",
+      "https://kukkedevasthanam.org.in/accommodation"
+    ]
+  },
+  "rules": [
+    "Carry your trek permit and photo ID",
+    "Stay with the guide and turn back in time to finish by 17:00",
+    "No camping or fires on the mountain",
+    "No single-use plastic",
+    "Use leech socks in wet months and check for ticks after the walk",
+    "Keep out of the water at Mallalli Falls"
+  ],
+  "confidence_notes": "Trek dates change often, so trust only what the official booking site offers. Do not travel without a confirmed permit. A Beedahalli permit does not let you start from Kukke Subrahmanya. Treks from the Kukke side may stop at Shesha Parvatha, below the main peak, so check before you book. The permit price shows only when you pay.",
+  "research_notes": "STATUS: Daijiworld (Oct 2026) Beedahalli–KP–Beedahalli reopened 18 Oct 2026, Kukke route no date; goweekender (29 Nov 2026) Kukke route not on portal, weekdays 4–29 Jan 2027 blocked and 1 Feb–31 May 2027 blocked; bengalurutrekkers status page (about 26 Dec 2026) titled closed; Tripunder says December dates open. CAP: 150 a day (March 2026 report) or 300 a day on Beedahalli (Tripunder), so no number given. FEE: ₹300–₹355 or ₹450 in blogs; none official. Older reports: sanctuary entry ₹150 Indian/₹1,000 foreign and trekking ₹200 (Star of Mysore, about 2018), ₹200/₹300 (Deccan Herald, undated); not listed. REFUND: 50% 8+ days ahead; other reports 75%/50%. DISTANCE: 12 or 14 km. AREA and year 102.96 sq km, 1987 are general reference figures, not confirmed on a page. UNESCO: Wikipedia calls it proposed; it is widely described as part of the Western Ghats site, so left out of designations. No bird count found. KSTDC phone on booking pages (+91 804 334 4334) is a central line not confirmed by KSTDC, so null; temple guest-house phones only on third-party pages. Kannika Homestay near Mallalli was left out because no page could be tied to its address. Beedahalli and Mallalli coordinates estimated; Wikipedia's Mallalli point is Somwarpet town. Station and airport codes, road distances, gate coordinates, IUCN categories, sighting chances, migrant species and months, and parts of the bird and reptile lists are general reference details, approximate, and were not each confirmed on a page. Web facts other than Wikipedia and incredibleindia.gov.in were read as summaries of the pages, not on the pages themselves. CHECKED 31 Dec 2026: MAIN FIX: the record said the Kukke route was shut. Udayavani (about 2 Dec 2026) said the Devaragadde route would start on 5 Dec with headquarters approval, and elneeru (23 Dec) listed Subrahmanya-Sheshaparvatha-Subrahmanya as bookable with 2 of 30 dates free. Actual opening day not confirmed. Another guide says the Kukke side is now a one-day trek to Shesha Parvatha only, summit closed from that side since December 2025. BirdLife supports 1987, 10,292 ha, elephant, gaur and sambar; sambar added. Lion-tailed Macaque taken out of the headline animals: a hunting study found no viable population; kept as rare. Mallalli fee conflict (free or ₹50 adult, ₹20 child) and drownings added."
+}

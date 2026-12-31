@@ -1,0 +1,310 @@
+{
+  "slug": "kbr",
+  "name": "Kasu Brahmananda Reddy National Park",
+  "type": "national_park",
+  "designations": [],
+  "state": "Telangana",
+  "districts": [
+    "Hyderabad"
+  ],
+  "center": {
+    "lat": 17.42,
+    "lng": 78.42
+  },
+  "area_sq_km": 1.58,
+  "established": 1998,
+  "summary": "KBR is a small forest park in the middle of Hyderabad, between Banjara Hills and Jubilee Hills. There is no safari and no vehicle inside. You buy a ticket at the gate and walk. The main loop is about 4 km, and there are shorter paths for birdwatching and butterflies. Peafowl are easy to see. It is a good first nature walk for children, and it takes only a morning.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Dry deciduous trees and thorny scrub among old rocks, with about 600 kinds of plant.",
+  "flagship_species": [
+    "Indian Peafowl"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Small Indian Civet",
+      "scientific": "Viverricula indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Garden lizards",
+    "Snakes, seldom seen",
+    "About 30 kinds of butterfly"
+  ],
+  "birds": {
+    "species_count": 140,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Rose-ringed Parakeet",
+        "scientific": "Psittacula krameri"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Spotted Owlet",
+        "scientific": "Athene brama"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kasu_Brahmananda_Reddy_National_Park",
+      "https://inkl.com/news/kbr-national-park-in-hyderabad-is-home-to-565-peafowl-shows-bird-census",
+      "https://kbrnp.in/Default.aspx"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": null,
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://kbrnp.in/visit",
+      "https://kbrnp.in/Default.aspx"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Main visitor entrance, Banjara Hills Road No. 2",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Main walking loop",
+        "Birding trail",
+        "Butterfly garden path"
+      ],
+      "nearest_railway": {
+        "name": "Begumpet",
+        "code": "BMT",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Hyderabad Deccan",
+        "code": "HYB",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Rajiv Gandhi International, Hyderabad",
+        "iata": "HYD",
+        "distance_km": null
+      },
+      "highway": "City roads: Banjara Hills Road No. 2 or Road No. 10",
+      "nearest_town": "Banjara Hills, Hyderabad"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Morning walk",
+        "time": "05:00–09:00",
+        "months": "Summer",
+        "note": "The state tourism site says 05:00 to 09:30.",
+        "in_months": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "name": "Evening walk",
+        "time": "16:00–18:30",
+        "months": "Summer",
+        "note": null,
+        "in_months": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "name": "Morning walk",
+        "time": "05:30–09:30",
+        "months": "Rainy season and winter",
+        "note": "Best for birds. The main loop takes 45 to 60 minutes.",
+        "in_months": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "Evening walk",
+        "time": "16:00–18:00",
+        "months": "Rainy season and winter",
+        "note": null,
+        "in_months": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, adult, one day",
+        "indian_inr": 50,
+        "foreigner_inr": null,
+        "note": "The state tourism site still shows ₹40. No separate foreigner rate is shown.",
+        "as_of": "Park website, seen December 2026"
+      },
+      {
+        "item": "Entry, child, one day",
+        "indian_inr": 30,
+        "foreigner_inr": null,
+        "note": "The state tourism site still shows ₹20.",
+        "as_of": "Park website, seen December 2026"
+      },
+      {
+        "item": "Monthly walker card",
+        "indian_inr": 1000,
+        "foreigner_inr": null,
+        "note": "Only 500 cards are given.",
+        "as_of": "Park website, seen December 2026"
+      },
+      {
+        "item": "Annual walker card",
+        "indian_inr": 3700,
+        "foreigner_inr": null,
+        "note": "₹2,650 for senior citizens.",
+        "as_of": "2025 rates, park website"
+      }
+    ],
+    "extra_costs": "Roadside parking is limited. A metro ride to Jubilee Hills Check Post and a short auto ride is easier.",
+    "advance_booking_window": null,
+    "first_step": "Just arrive at the gate early in the morning and buy a day ticket.",
+    "booking": {
+      "official_url": null,
+      "authority": "Telangana Forest Department",
+      "note": "Buy tickets at the gate. Online permits are not open yet. The park is closed in the middle of the day, so plan for early morning or late afternoon. Park office: 040-2404 2464.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://kbrnp.in/visit",
+      "https://kbrnp.in/Default.aspx",
+      "http://kbrnp.in/trails",
+      "https://kbrnp.in/pages/Membership.aspx",
+      "https://www.tourism.telangana.gov.in/customized-kbr-park-detailed-view"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Park Hyatt Hyderabad",
+        "address": "Road No. 2, Banjara Hills, Hyderabad, Telangana 500034",
+        "phone": "+91 40 4949 1234",
+        "website": null,
+        "note": "Luxury hotel on the same road as the park."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Lemon Tree Hotel, Banjara Hills",
+        "address": "6-3-248/1/1/B Bhaskara Plaza, Road No. 1, Banjara Hills, Hyderabad, Telangana 500034",
+        "phone": "+91 40 4612 1212",
+        "website": null,
+        "note": "Mid-range hotel in Banjara Hills."
+      },
+      {
+        "name": "Tree Inn Jubilee",
+        "address": "Flat 1274, Road No. 63, Jubilee Hills, Hyderabad, Telangana 500033",
+        "phone": null,
+        "website": null,
+        "note": "Small hotel in Jubilee Hills."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "The Plaza (Telangana Tourism)",
+        "address": "Tourism Plaza, Begumpet, Hyderabad, Telangana",
+        "phone": "040-4949 5959",
+        "website": "https://www.tourism.telangana.gov.in/plaza-hotel",
+        "note": "State tourism hotel in Begumpet."
+      }
+    ],
+    "sources": [
+      "https://www.travelweekly-asia.com/Hotels/Hyderabad-India/Park-Hyatt-Hyderabad-p8629071",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Hyderabad-India/Convention-Hotel/Lemon-Tree-Hotel-Banjara-Hills-p53086733",
+      "https://www.hotels.com/ho4088561376/",
+      "https://www.tourism.telangana.gov.in/plaza-hotel"
+    ]
+  },
+  "rules": [
+    "Stay on the walking paths",
+    "Do not feed the peafowl or any other animal",
+    "Keep your voice low and leave speakers at home",
+    "Do not pick plants or feathers",
+    "Carry a water bottle and take it back with you",
+    "Keep children close near rocks and long grass"
+  ],
+  "confidence_notes": "Opening hours change with the season and differ a little between sources, so aim for 06:00 to 09:00 or 16:00 to 17:30. Some travel guides say the park shuts on Mondays, but the park website says it opens every day. Carry ₹50 per adult, even if you see less elsewhere. Traffic around the park now runs one way, and a new raised road is planned nearby, so allow extra time to reach the gate.",
+  "research_notes": "kbrnp.in reads as the park's own website, but no government page naming it was seen, so official_url is null and confirmed_official false; add it if that is confirmed. Area: about 390 acres (1.58 sq km); 1.43 sq km is also quoted. Season months for the summer hours (March to May) are an assumption; the park site only says summer, rainy and winter. The visit page gives 05:30-09:30 and 16:00-18:00 only. Incredible India gives slightly different hours. Some travel sites say closed Mondays; the park site says open every day. H-CITI plan of flyovers and underpasses, interim Supreme Court stay 18 May 2026 (Siasat, Deccan Chronicle, News Minute); no later ruling found, and no evidence that the inner park closed. Deer claims looked doubtful and were left out; the park site says there are no large wild animals. Bird count: 120+ and about 140 both quoted. Kingfisher and parakeet species inferred from group names. No migrants listed because none were well sourced. Gate coordinates and station codes: gate null, codes general knowledge. Plaza PIN conflicts (500013, 500016) so left out. Check on 31 Dec 2026: Centre matches Wikipedia (17.4206, 78.4193). Prices and hours match the park website; News Minute gave 45 for an adult in an earlier year. Flyover text replaced: in October 2026 the city dropped the planned flyovers and underpasses for one elevated corridor (Pioneer, Telangana Today, Siasat), and a permanent one-way system began in August 2026. Park website says permits cannot be booked online, so the link stays null; no government page naming kbrnp.in was found. No sign the park itself closed."
+}
