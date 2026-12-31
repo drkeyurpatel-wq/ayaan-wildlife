@@ -4,6 +4,7 @@ const http = require("node:http");
 const { chromium } = require("playwright");
 const U = process.env.SITE || "http://localhost:3000";
 const only = process.argv[2];
+const hasPhotos = require("node:fs").existsSync(require("node:path").join(__dirname, "../data/photos.json"));
 const results = [];
 const test = (name, fn) => { if (!only || name.includes(only)) results.push({ name, fn }); };
 const ok = (v, msg) => { if (!v) throw new Error(msg); };
@@ -64,6 +65,21 @@ test("after a site update, files that did not change are not downloaded again", 
   await p.goto(`${S}/parks/gir`, { timeout: 9000 }); ok(swapped && /dpl=next/.test(await p.content()), "the update was not shown"); ok(Date.now() - from < 3500, "waited for files that were already here");
   ok(await p.evaluate(() => getComputedStyle(document.querySelector(".bar")).backgroundColor === "rgb(43, 29, 18)"), "shown without its styles");
 }));
+test("photos: saving a guide keeps the small one, which stands in for the big one offline", async (p, c) => {
+  await p.goto(`${U}/about`); const parks = await p.locator(".credits li > a:first-child").evaluateAll((l) => l.map((a) => a.getAttribute("href"))); if (!hasPhotos) return ok(!parks.length, "credits without photos"); ok(parks.length, "no photos on the site"); await worker(p);
+  await p.evaluate((u) => navigator.serviceWorker.controller.postMessage({ type: "save-all", urls: [u] }), parks[0]); await kept(p, parks[0]);
+  const names = () => p.evaluate(async () => (await (await caches.open("wild-photos-v2")).keys()).map((r) => new URL(r.url).pathname));
+  await until(p, async () => (await (await caches.open("wild-photos-v2")).keys()).length > 0);
+  ok((await names()).every((n) => n.endsWith("-s.webp")), `saved the big photo too: ${await names()}`);
+  await c.setOffline(true); await p.setViewportSize({ width: 1400, height: 900 }); await p.goto(`${U}${parks[0]}`);
+  await p.waitForFunction(() => document.querySelector(".hero img")?.complete); ok(await p.evaluate(() => document.querySelector(".hero img").naturalWidth > 0), "the photo is broken offline");
+});
+test("photos: each has a credit, and all are listed on the About page", async (p) => {
+  await p.goto(`${U}/about`); const list = await p.locator(".credits li").evaluateAll((l) => l.map((x) => ({ href: x.querySelector("a").getAttribute("href"), text: x.textContent, links: x.querySelectorAll("a").length })));
+  if (!hasPhotos) return ok(!list.length, "credits without photos");
+  ok(list.length, "no photos on the site"); ok(list.every((x) => / by .+/.test(x.text) && x.links >= 2), "a credit is incomplete");
+  for (const x of list.slice(0, 6)) { await p.goto(`${U}${x.href}`); ok(/^Photo: .+/.test(await p.textContent(".hero figcaption")), `${x.href} has no credit`); }
+});
 test("the map opens offline after a first visit to a page without one", async (p, c) => {
   await p.goto(`${U}/parks/ranthambore`); await worker(p); await p.waitForTimeout(6000); await c.setOffline(true); await p.goto(`${U}/`); await ready(p);
 });

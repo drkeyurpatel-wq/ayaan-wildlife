@@ -28,7 +28,7 @@ real browser (it needs Playwright installed), including offline use. It deploys 
 | `app/globals.css` | Both looks, dry season and night. Every colour is set at the top. |
 | `public/map/` | The India map, drawn from public-domain outlines. See `docs/decisions/0001`. |
 | `lib/tracks.ts` | The animal tracks used as map markers, and which park gets which. |
-| `data/photos.json` | Optional: one photo per park, with the credit and licence. Not there yet. |
+| `data/photos.json` | Optional: one photo per park, with the credit and licence. |
 | `lib/flyways.ts` | Bird migration routes drawn on the map (indicative, hand-drawn). |
 | `public/sw.js` | Saves pages on the device so the guide works without signal. |
 
@@ -54,7 +54,9 @@ embedded data removed, location above all. Then add the park to `data/photos.jso
 { "gir": { "file": "gir", "alt": "A lioness on a forest track", "credit": "Ayaan Patel", "width": 1600, "height": 1067 } }
 ```
 
-Photos by anyone else also need `license`, `license_url` and `source`.
+Photos by anyone else also need `title`, `license`, `license_url` and `source`. `focus` (such as `"50% 20%"`)
+says what to keep in view when the picture is cropped. `npm run check-data` refuses a photo without its credit,
+or one that still holds its location.
 
 ## Planned next
 

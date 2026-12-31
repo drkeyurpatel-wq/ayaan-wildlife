@@ -131,7 +131,7 @@ export default function Explorer({ parks }: { parks: ParkIndex[] }) {
           <ParkMap pins={pins} month={month} flyways={flyways} active={active} hover={hover} focusKey={[f.animal, f.state, f.forest, f.type].join("")} onPick={pick} onHover={setHover} />
           {card && (
             <aside className="card" aria-label={`${card.short} at a glance`}>
-              {card.photo && <img src={`/photos/${card.photo}-s.webp`} alt="" width={480} height={320} />}
+              {card.photo && <img src={`/photos/${card.photo}-s.webp`} alt="" width={480} height={320} style={{ objectPosition: card.focus }} />}
               <div className="card-body">
                 <h2>{card.short}</h2>
                 <p>{card.state}. {card.flagship.join(", ")}</p>

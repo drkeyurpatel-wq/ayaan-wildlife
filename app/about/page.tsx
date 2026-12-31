@@ -1,9 +1,11 @@
-import { allParks, photoOf } from "@/lib/parks";
+import Link from "next/link";
+import { allParks, photoOf, shortOf } from "@/lib/parks";
 
 export const metadata = { title: "About the data", description: "Where the park details come from, how far to trust them, and how to use the guide without signal.", alternates: { canonical: "/about" } };
 
 export default function About() {
   const n = allParks().length;
+  const photos = allParks().flatMap((p) => { const photo = photoOf(p.slug); return photo ? [{ p, photo }] : []; });
   return (
     <main className="page prose">
       <h1>About this guide</h1>
@@ -17,9 +19,17 @@ export default function About() {
       <p>We link only to sites we believe the park or its forest department runs, and we say so when the address is not a .gov.in one. Many travel agents run sites that look official; if a site asks for a service fee on top of the permit price, it is probably one of them.</p>
       <h2>Places to stay</h2>
       <p>Stays are listed with a name and address, and a phone number where we found one, so you can book directly. This guide earns nothing from them.</p>
-      {allParks().some((p) => photoOf(p.slug)) && (<>
-      <h2>Photos</h2>
-      <p>Each photo names the person who took it and its licence. Photos of threatened animals are shown without the exact place they were taken.</p>
+      {photos.length > 0 && (<>
+      <h2 id="photos">Photos</h2>
+      <p>These photos are shared by the people who took them, under licences that let anyone use them with credit. We made each one smaller, and the page may show it cropped. The location stored inside the file has been removed.</p>
+      <details className="credits">
+        <summary>All {photos.length} photo credits</summary>
+        <ul>
+          {photos.map(({ p, photo }) => (
+            <li key={p.slug}><Link href={`/parks/${p.slug}`}>{shortOf(p)}</Link>: {photo.source ? <a href={photo.source} rel="noopener" target="_blank">{photo.title ?? photo.alt}</a> : photo.alt}, by {photo.credit}{photo.license && <>, {photo.license_url ? <a href={photo.license_url} rel="noopener license" target="_blank">{photo.license}</a> : photo.license}</>}</li>
+          ))}
+        </ul>
+      </details>
       </>)}
       <h2>Bird migration routes</h2>
       <p>The routes on the map show the general direction birds travel. They are drawn from published flyway descriptions and are not tracking data.</p>

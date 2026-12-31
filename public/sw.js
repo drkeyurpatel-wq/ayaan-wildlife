@@ -59,7 +59,7 @@ self.addEventListener("fetch", (e) => {
     return e.respondWith(tapped(e, url.pathname));
   }
   if (isStatic(req.url) || url.pathname.startsWith("/map/")) return e.respondWith(cacheFirst(req, STATIC));
-  if (url.pathname.startsWith("/photos/")) return e.respondWith(cacheFirst(req, PHOTOS));
+  if (url.pathname.startsWith("/photos/")) return e.respondWith(photo(req, url));
   e.respondWith(freshFirst(e, url));
 });
 
@@ -76,6 +76,16 @@ async function cacheFirst(req, name) {
   const res = await fetch(req);
   if (res.ok) { await c.put(key, res.clone()).catch(() => {}); trim(name); }
   return res;
+}
+
+/** Saving a guide keeps only the small photo, to spare the visitor's data. Without signal it stands in for the big one. */
+async function photo(req, url) {
+  const c = await caches.open(PHOTOS), small = await c.match(url.pathname.replace(/(-s)?\.webp$/, "-s.webp"));
+  if (!small || (await c.match(req))) return cacheFirst(req, PHOTOS);
+  if (Date.now() < weakUntil) return small;
+  const net = cacheFirst(req, PHOTOS).then((r) => (r.ok ? r : small), () => small);
+  // Not patient(): a big photo is slow on a fair connection too, and must not mark the signal as weak.
+  return Promise.race([net, new Promise((r) => setTimeout(r, PATIENCE, small))]);
 }
 
 /** Fresh data if it answers. If this page is saved and nothing comes back, fail quickly: the app
@@ -167,7 +177,7 @@ async function savePage(u) {
 async function storePage(u, res) {
   const html = await res.clone().text();
   const files = new Set(html.match(/\/_next\/static\/[^"'\\\s<>)]+/g) || []);
-  const photos = new Set(html.match(/\/photos\/[\w-]+\.webp/g) || []);
+  const photos = new Set(html.match(/\/photos\/[\w-]+-s\.webp/g) || []);
   await Promise.all([...files].map(async (f) => {
     await saveFile(f, STATIC);
     if (!f.includes(".css")) return;
