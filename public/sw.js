@@ -5,7 +5,7 @@
 // readable, and are fetched again before that version's store is deleted (see carryOver).
 const V = "v2";
 const PAGES = `wild-pages-${V}`, STATIC = `wild-static-${V}`, PHOTOS = `wild-photos-${V}`, TILES = `wild-tiles-${V}`;
-const SHELL = ["/", "/animals", "/plan", "/about", "/offline"];
+const SHELL = ["/", "/animals", "/plan", "/gallery", "/about", "/offline"];
 const EXTRAS = ["/map/india-1.json", "/species.json", "/manifest.webmanifest", "/icon.svg"];
 const LIMIT = { [STATIC]: 300, [TILES]: 400 };
 const DAY = 864e5, PATIENCE = 4000, STALL = 25000;

@@ -28,6 +28,7 @@ real browser (it needs Playwright installed), including offline use. It deploys 
 | `app/globals.css` | Both looks, dry season and night. Every colour is set at the top. |
 | `public/map/` | The India map, drawn from public-domain outlines. See `docs/decisions/0001`. |
 | `lib/tracks.ts` | The animal tracks used as map markers, and which park gets which. |
+| `data/gallery.json` | Ayaan's gallery: his best photos, grouped by place. |
 | `data/photos.json` | Optional: one photo per park, with the credit and licence. |
 | `lib/flyways.ts` | Bird migration routes drawn on the map (indicative, hand-drawn). |
 | `public/sw.js` | Saves pages on the device so the guide works without signal. |
@@ -59,10 +60,14 @@ Photos by anyone else also need `title`, `license`, `license_url` and `source`. 
 says what to keep in view when the picture is cropped. `npm run check-data` refuses a photo without its credit,
 or one that still holds its location.
 
+To add one to Ayaan's gallery, run the same command with a name such as `ayaan-hoopoe`, then list it in
+`data/gallery.json` under its place with a caption, a description and its size. The rows arrange themselves.
+Name a place or a date only when you are sure of it: the camera's clock was wrong on some trips.
+
 ## Planned next
 
 1. Accounts, visitor photo uploads with moderation (exact location removed from photos
    of endangered species), sighting reports, and a "check again now" button that
    re-reads the official site. These need a database.
-2. The remaining smaller parks and sanctuaries.
+2. More of the smaller sanctuaries.
 3. App Store and Play Store apps.
