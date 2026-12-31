@@ -1,0 +1,339 @@
+{
+  "slug": "malvan-marine",
+  "name": "Malvan Marine Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Marine sanctuary (1987)"
+  ],
+  "state": "Maharashtra",
+  "districts": [
+    "Sindhudurg"
+  ],
+  "center": {
+    "lat": 16.04,
+    "lng": 73.46
+  },
+  "area_sq_km": 29.12,
+  "established": 1987,
+  "summary": "Maharashtra's only marine sanctuary, in the clear sea around the island fort of Sindhudurg at Malvan. There is no gate and no jeep. You take a small ferry to the fort, look for dolphins, or try snorkelling or a first scuba dive over rocks and coral with a trained instructor. Everything stops for the monsoon from June to September.",
+  "forest_types": [
+    "coastal_marine"
+  ],
+  "forest_notes": "Rocky reefs with patches of coral, sandy bottom and seaweed beds, with sandy beaches and small creeks along the shore.",
+  "flagship_species": [
+    "Corals and reef fish",
+    "Indian Ocean Humpback Dolphin",
+    "Sea turtles"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Ocean Humpback Dolphin",
+      "scientific": "Sousa plumbea",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    }
+  ],
+  "reptiles_and_others": [
+    "Olive Ridley Turtle",
+    "Green Turtle",
+    "Hook-nosed Sea Snake",
+    "Plate and boulder corals",
+    "Sea fans and whip corals",
+    "Butterflyfish, damselfish and parrotfish",
+    "Groupers and snappers",
+    "Stingrays",
+    "Lobsters, crabs and squid"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Brahminy Kite",
+        "scientific": "Haliastur indus"
+      },
+      {
+        "name": "White-bellied Sea Eagle",
+        "scientific": "Icthyophaga leucogaster"
+      },
+      {
+        "name": "Western Reef Heron",
+        "scientific": "Egretta gularis"
+      },
+      {
+        "name": "Little Egret",
+        "scientific": "Egretta garzetta"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Brown-headed Gull",
+        "scientific": "Chroicocephalus brunnicephalus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Pallas's Gull",
+        "scientific": "Ichthyaetus ichthyaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Lesser Sand Plover",
+        "scientific": "Charadrius mongolus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://roundglasssustain.com/travel/malvan-marine-sanctuary",
+      "https://www.trawell.in/maharashtra/malvan-sindhudurg/achara-beach"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "Boats, snorkelling and diving stop for the monsoon, roughly June to September. In 2026 the fort ferry was due back after 31 August and scuba on 1 October.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.stayvista.com/blog/what-not-to-do-in-konkan-in-monsoon-scuba-ferries-forts-that-shut/",
+      "https://maharashtratourism.gov.in/fort/sindhudurg/",
+      "https://maharashtratourism.gov.in/beach/tarkarli/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Malvan jetty",
+      "lat": 16.06,
+      "lng": 73.46,
+      "zones": [
+        "Ferry to Sindhudurg fort",
+        "Boats for snorkelling and dolphin watching"
+      ],
+      "nearest_railway": {
+        "name": "Kudal",
+        "code": "KUDL",
+        "distance_km": 34
+      },
+      "major_railway": {
+        "name": "Sindhudurg",
+        "code": "SNDD",
+        "distance_km": 30
+      },
+      "nearest_airport": {
+        "name": "Sindhudurg Airport (Chipi)",
+        "iata": "SDW",
+        "distance_km": 25
+      },
+      "highway": "NH 66 (Mumbai–Goa) to Kasal or Kudal, then the Malvan road",
+      "nearest_town": "Malvan"
+    }
+  ],
+  "safari": {
+    "types": [
+      "boat",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Ferry to Sindhudurg fort",
+        "time": "09:30–17:30",
+        "months": "Oct to May",
+        "note": "The crossing takes about 15 minutes, with about an hour on the island. One guide says the fort is closed on Tuesdays, so ask first.",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "name": "Snorkelling and first scuba dives",
+        "time": "Mostly mornings",
+        "months": "Oct to May",
+        "note": "The sea is usually clearest from November to February. Children under 10 are normally not allowed to dive.",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Ferry to the fort, return",
+        "indian_inr": 100,
+        "foreigner_inr": null,
+        "note": "Other guides give ₹45 to ₹90.",
+        "as_of": "Travel guide, date not shown, seen December 2026"
+      },
+      {
+        "item": "Fort entry",
+        "indian_inr": 5,
+        "foreigner_inr": null,
+        "note": "Another guide says ₹50, and one says free.",
+        "as_of": "Travel guide, date not shown, seen December 2026"
+      },
+      {
+        "item": "First scuba dive with an instructor",
+        "indian_inr": 1500,
+        "foreigner_inr": null,
+        "note": "Quoted from ₹1,500 to ₹2,500 at better known centres. Very cheap offers often mean a few minutes in shallow water.",
+        "as_of": "Dive travel guide, seen December 2026"
+      },
+      {
+        "item": "Snorkelling trip",
+        "indian_inr": 1000,
+        "foreigner_inr": null,
+        "note": "Quoted from ₹1,000 to ₹2,500 by boat and time.",
+        "as_of": "Travel guide, seen December 2026"
+      }
+    ],
+    "extra_costs": "Photos and videos under water usually cost extra. Ask what is included.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Maharashtra Forest Department. Diving is run by MTDC and private operators",
+      "note": "No sanctuary ticket is needed. Buy ferry tickets at Malvan jetty. For diving, ask first at the state tourism dive school, IISDA, in Tarkarli on +91 90826 83308. Choose a centre whose instructors can show a current diving certificate.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Check the sea is calm, then buy a fort ferry ticket at Malvan jetty in the morning.",
+    "sources": [
+      "https://www.trawell.in/maharashtra/malvan-sindhudurg/sindhudurg-fort",
+      "https://www.trawell.in/maharashtra/malvan-sindhudurg/malvan-marine-sanctuary",
+      "https://tripxl.com/blog/snorkeling-in-tarkarli/",
+      "https://www.mtdc.co/stays/mtdc-tarkarli-iisda",
+      "https://www.tripoto.com/sindhudurg/places-to-visit/sindhudurg-fort"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Bhagwan Beach Resort",
+        "address": "MIDC, Tarkarli, Malvan",
+        "phone": null,
+        "website": null,
+        "note": "Small beach resort near Malvan."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "MTDC Tarkarli",
+        "address": "At Post Wairy Bhuthnath, Malvan 416606",
+        "phone": "02365-252390",
+        "website": "https://www.mtdc.co/stays/mtdc-tarkarli",
+        "note": "State tourism resort close to Tarkarli beach."
+      },
+      {
+        "name": "MTDC Tarkarli IISDA",
+        "address": "At Post Tarkarli, Malvan 416605",
+        "phone": "+91 90826 83308",
+        "website": "https://www.mtdc.co/stays/mtdc-tarkarli-iisda",
+        "note": "Rooms at the state dive school."
+      },
+      {
+        "name": "Chivarin Resorts homestay",
+        "address": "Talashil Beach, Tondavali village, Malvan taluka 416626",
+        "phone": null,
+        "website": null,
+        "note": "Village homestay on a quiet beach north of Malvan, on the national rural tourism list."
+      }
+    ],
+    "sources": [
+      "https://www.mtdc.co/stays/mtdc-tarkarli",
+      "https://www.mtdc.co/stays/mtdc-tarkarli-iisda",
+      "https://rural.tourism.gov.in/Chivarin-Resorts-homestay.html"
+    ]
+  },
+  "rules": [
+    "Wear a life jacket on every boat, even for the short ferry.",
+    "Never touch or stand on coral.",
+    "Do not collect shells, coral or starfish.",
+    "Do not ask boatmen to chase dolphins.",
+    "Tell the instructor about asthma, ear or heart trouble before a dive."
+  ],
+  "wet_kit": [
+    "Swimwear and a quick-dry top",
+    "Towel and dry clothes in a waterproof bag",
+    "Sandals that can get wet",
+    "Reef-safe sunscreen and a hat",
+    "Seasickness tablets if you need them"
+  ],
+  "confidence_notes": "Ferry and dive prices vary a lot between boats, so agree the full price first. The season start depends on the sea and can slip into October. Boats also stop on windy days at any time of year, so keep a spare day. Ask to see life jackets and the instructor's certificate before you pay.",
+  "research_notes": "State tourism page prints station code SWV for Sindhudurg, which is Sawantwadi Road; SNDD from Wikipedia. Centre from Sindhudurg Fort on Wikipedia; jetty coordinates approximate. Core zone 3.182 sq km is around the fort, buffer 25.95. Roundglass calls the dolphin Indo-Pacific humpback; the west coast form is Sousa plumbea, named as in the finished Gulf of Kutch record. Seabirds and gulls are typical of the Konkan coast, no sanctuary checklist seen. Try dives also advertised at ₹799. No source seen confirming that boats and dives actually restarted in October 2026; only the July forecast. The planned underwater ship museum near Nivati was not checked. Older Outlook guide hotels (Sai Sagar, Tarkarli Resort) left out as old. Chipi flights are limited and should be checked. trekgo is a private seller, used for price range only. Changes 2026-12-31: Trip.com link, Bhagwan resort number and the private dive seller link removed. Fort fee conflict and possible Tuesday closing added. 1987 notification confirms 13 April 1987, 29.122 sq km and the core zone near 16.045, 73.462. A tourist boat capsized off Tarkarli in May 2022 and two people died, so the life jacket rule matters. No report confirms that boats restarted after the 2026 monsoon."
+}

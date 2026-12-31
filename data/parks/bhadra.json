@@ -415,14 +415,35 @@
         "foreigner_inr": 700,
         "note": "Child 5–12: ₹250.",
         "as_of": "Tariff on the reserve's ticket site, undated, seen December 2026"
+      },
+      {
+        "item": "Hebbe Falls trip, per person",
+        "indian_inr": 708,
+        "foreigner_inr": 708,
+        "note": "Runs 08:00 to 16:00. One price is listed for everyone.",
+        "as_of": "Tariff on the reserve's ticket site, undated, seen December 2026"
+      },
+      {
+        "item": "Z Point trek, per person",
+        "indian_inr": 150,
+        "foreigner_inr": 150,
+        "note": "Runs 07:00 to 16:00. One price is listed for everyone.",
+        "as_of": "Tariff on the reserve's ticket site, undated, seen December 2026"
+      },
+      {
+        "item": "Camera, each",
+        "indian_inr": 708,
+        "foreigner_inr": 708,
+        "note": "₹600 plus 18% GST. One price is listed for everyone. Phone cameras are not allowed in the safari zone.",
+        "as_of": "Tariff on the reserve's ticket site, undated, seen December 2026"
       }
     ],
-    "extra_costs": "A camera fee of ₹708 is listed on the ticket site; ask which cameras it covers. School groups have separate weekday rates.",
+    "extra_costs": "School groups have separate rates and can come only on weekdays.",
     "advance_booking_window": null,
     "booking": {
       "official_url": "https://tickets.bhadratigerreserve.in/",
       "authority": "Karnataka Forest Department, Bhadra Tiger Reserve",
-      "note": "The National Tiger Conservation Authority lists this as the reserve's booking site. Register first (age 12 and over, with a working mobile number for the one-time code). Carry photo ID; foreign visitors must bring a passport. Check that Muthodi trips are open before you travel, as one guide says Muthodi tickets are sold only in person.",
+      "note": "The National Tiger Conservation Authority lists this as the reserve's booking site. Register first (age 12 and over, with a mobile number for the one-time code). Carry photo ID; foreign visitors must bring a passport. Help line: +91 94834 50200. Check that Muthodi trips are open before you travel, as one guide says its tickets are sold only in person.",
       "confirmed_official": true
     },
     "sources": [
@@ -432,10 +453,11 @@
       "https://ntca.gov.in/tiger-reserves/",
       "http://www.bhadratigerreserve.in/announcement.php",
       "https://karnatakatravelguide.in/destination-guides/bhadra-travel-guide.html",
-      "https://www.deccanherald.com/india/karnataka/karnataka-plans-new-wildlife-safaris-muthodi-among-proposed-locations-4229010"
+      "https://www.deccanherald.com/india/karnataka/karnataka-plans-new-wildlife-safaris-muthodi-among-proposed-locations-4229010",
+      "https://tickets.bhadratigerreserve.in/public/safari/10/"
     ],
     "collected_on": "2026-12-30",
-    "last_verified": null
+    "last_verified": "2026-12-31"
   },
   "stays": {
     "premium": [
@@ -485,8 +507,10 @@
     "Reach the reporting point 30 minutes before your slot",
     "Stay inside the vehicle and keep quiet near elephants",
     "Wear the life jacket on boats",
-    "No plastic and no littering"
+    "No plastic and no littering",
+    "Mobile phones and phone cameras are not allowed in the safari zone",
+    "Do not bring pets"
   ],
-  "confidence_notes": "The reserve's ticket site and its older visitor page show different trip times and prices, and the state raised safari fees on 1 September 2026, so check the amount on the ticket site before you travel. Road repairs were under way between Chikkamagaluru and Muthodi, so ask about the road first. The other routes, through Aldur or Kaimara, are longer. New safaris at Muthodi were still being studied in late 2026, so confirm what is running there.",
-  "research_notes": "PRICES AND TIMES: the reserve has two pages that disagree. The ticket site, used here because it is where you pay, shows four trips of about 1.5 hours a day; the older visitor page shows 06:00–09:00 and 15:00–18:00, with lower prices (bus ₹500, jeep ₹600, foreigners ₹700 and ₹900). The state also raised safari fees from 1 September 2026, so check the amount on the ticket site before you travel. MUTHODI: a notice on the ticket site says road repairs are under way between Chikkamagaluru and Muthodi, so ask about the road first; longer routes run through Aldur or Kaimara. In late 2026 the state was also still studying new safaris at Muthodi, so confirm what is running. SAFARI RULES: Bandipur and Nagarahole paused safaris in November 2025 and have since reopened; no such pause was found for Bhadra. AREA: 1,064 sq km is the core and buffer together (National Tiger Conservation Authority list); its brief note says 1,072. BIRDS: guides give 200 to more than 300 species. No budget hotel could be confirmed. Sighting chances, conservation categories, migrant months and origins, and map positions are general guidance and approximate."
+  "confidence_notes": "Prices and trip times are from the reserve's own ticket site, which shows no date. The reserve's older visitor page shows lower prices, so go by the ticket site. Trips can sell out on holidays. Road repairs were under way between Chikkamagaluru and Muthodi, so ask about the road first. The other routes, through Aldur or Kaimara, are longer. New safaris at Muthodi were still being studied in late 2026, so confirm what is running there.",
+  "research_notes": "PRICES AND TIMES: the reserve has two pages that disagree. The ticket site, used here because it is where you pay, shows four trips of about 1.5 hours a day; the older visitor page shows 06:00–09:00 and 15:00–18:00, with lower prices (bus ₹500, jeep ₹600, foreigners ₹700 and ₹900). The state also raised safari fees from 1 September 2026, so check the amount on the ticket site before you travel. MUTHODI: a notice on the ticket site says road repairs are under way between Chikkamagaluru and Muthodi, so ask about the road first; longer routes run through Aldur or Kaimara. In late 2026 the state was also still studying new safaris at Muthodi, so confirm what is running. SAFARI RULES: Bandipur and Nagarahole paused safaris in November 2025 and have since reopened; no such pause was found for Bhadra. AREA: 1,064 sq km is the core and buffer together (National Tiger Conservation Authority list); its brief note says 1,072. BIRDS: guides give 200 to more than 300 species. No budget hotel could be confirmed. Sighting chances, conservation categories, migrant months and origins, and map positions are general guidance and approximate. 31 Dec 2026, official pages read: public tariff and slots on the ticket site (no login), its jeep page, older visitor page. SECOND CHECK 31 Dec 2026: ticket site re-read. Every price, trip time and the booking site itself match the record, so last_verified is set. The tariff has no date, but it is on the page where tickets are sold. It does not say which trips run at which gate."
 }

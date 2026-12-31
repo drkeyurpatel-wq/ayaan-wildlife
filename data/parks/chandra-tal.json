@@ -1,0 +1,285 @@
+{
+  "slug": "chandra-tal",
+  "name": "Chandra Taal Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Ramsar Site (Chandertal Wetland, 2005)"
+  ],
+  "state": "Himachal Pradesh",
+  "districts": [
+    "Lahaul and Spiti"
+  ],
+  "center": {
+    "lat": 32.48,
+    "lng": 77.62
+  },
+  "area_sq_km": 38.56,
+  "established": 2007,
+  "summary": "A clear blue lake at about 4,300 m in the bare mountains between Lahaul and Spiti, open only in summer. There is no safari. Visitors drive a very rough road, walk the last part and stroll round the shore. The height can make people ill, so it suits older children who have had time to get used to it.",
+  "alert": "The lake and its road are closed for winter. It normally opens again around late May or June, once the snow is cleared.",
+  "forest_types": [
+    "alpine",
+    "wetland"
+  ],
+  "forest_notes": "No trees at all. Alpine meadow, bare rock and a glacial lake.",
+  "flagship_species": [
+    "Snow Leopard",
+    "Ruddy Shelduck",
+    "Bharal (Blue Sheep)",
+    "Himalayan Marmot"
+  ],
+  "mammals": [
+    {
+      "name": "Himalayan Marmot",
+      "scientific": "Marmota himalayana",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Bharal (Blue Sheep)",
+      "scientific": "Pseudois nayaur",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asiatic (Siberian) Ibex",
+      "scientific": "Capra sibirica",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Red Fox",
+      "scientific": "Vulpes vulpes",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Snow Leopard",
+      "scientific": "Panthera uncia",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Himalayan Snowcock",
+        "scientific": "Tetraogallus himalayensis"
+      },
+      {
+        "name": "Chukar Partridge",
+        "scientific": "Alectoris chukar"
+      },
+      {
+        "name": "Golden Eagle",
+        "scientific": "Aquila chrysaetos"
+      },
+      {
+        "name": "Horned Lark",
+        "scientific": "Eremophila alpestris"
+      },
+      {
+        "name": "Yellow-billed Chough",
+        "scientific": "Pyrrhocorax graculus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "summer_visitor",
+        "months_present": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": null,
+        "flyway": null
+      },
+      {
+        "name": "Black-winged Stilt",
+        "scientific": "Himantopus himantopus",
+        "kind": "passage_migrant",
+        "months_present": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": null,
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chandratal_Wildlife_Sanctuary",
+      "https://himcoste.hp.gov.in/Wetland%20Authority/Chandertal%20Wetland/CHANDERTAL_HOME.aspx",
+      "https://rsis.ramsar.org/ris/1569"
+    ]
+  },
+  "season": {
+    "open_months": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "closed_period": "Closed by snow and by order of the administration from about late October until late May or June. In 2026 it reopened around 30 May. October is risky, and most camps leave between 30 September and 15 October.",
+    "best_months": [
+      7,
+      8,
+      9
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.tribuneindia.com/news/himachal/chandertal-lake-reopens-for-tourists-after-winter-closure/",
+      "https://m.tribuneindia.com/news/himachal/chandratal-lake-closed-for-tourists-162936",
+      "https://www.tribuneindia.com/news/himachal/gramphu-losar-stretch-shut-for-winter-as-spiti-braces-for-isolation",
+      "https://travelcoffee.in/blog/when-will-chandratal-open-in-2026-best-time-to-visit",
+      "https://travelcoffee.in/blog/chandratal-road-status"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Chandratal parking and lake path (turn off near Batal)",
+      "lat": 32.48,
+      "lng": 77.62,
+      "zones": [
+        "Lake shore walk",
+        "Camping ground, about 3 km before the lake"
+      ],
+      "nearest_railway": {
+        "name": "Joginder Nagar (narrow gauge)",
+        "code": "JDNX",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Chandigarh",
+        "code": "CDG",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Kullu–Manali Airport, Bhuntar",
+        "iata": "KUU",
+        "distance_km": null
+      },
+      "highway": "NH 505, the Gramphu to Kaza road, then a rough side road to the lake",
+      "nearest_town": "Kaza or Manali"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Check that the road from Manali or Kaza is open, then spend a night or two getting used to the height before you go up.",
+    "slots": [
+      {
+        "name": "Lake walk",
+        "time": null,
+        "months": "June to early October",
+        "note": "Walk from the parking place to the shore. Go in the morning, as streams across the road rise in the afternoon.",
+        "in_months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person per day (first 3 days)",
+        "indian_inr": 300,
+        "foreigner_inr": 600,
+        "note": "From the Spiti Wildlife Division's permission form. School students pay half and under-fives go free. Some guides still show the older ₹150 for Indians and ₹500 for foreigners.",
+        "as_of": "July 2026"
+      },
+      {
+        "item": "Entry, per person per day (after 3 days)",
+        "indian_inr": 500,
+        "foreigner_inr": 1000,
+        "note": "From the same form.",
+        "as_of": "July 2026"
+      },
+      {
+        "item": "Light vehicle, per day",
+        "indian_inr": 1000,
+        "foreigner_inr": 1000,
+        "note": "From the Spiti Wildlife Division's permission form. A heavy vehicle is ₹2,000 a day.",
+        "as_of": "July 2026"
+      }
+    ],
+    "extra_costs": "Pitching your own tent costs ₹200 to ₹500 a day under the 2025 Spiti rules. Fixed camps near the lake quote from about ₹2,250 a person with meals.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Spiti Wildlife Division, Kaza (Himachal Pradesh Forest Department)",
+      "note": "There is no online booking for the lake. Ask the wildlife office in Kaza, 01906-299024, about fees and rules. Cars coming through the Atal Tunnel need a free state e-permit. Foreign visitors should ask in Kaza or Keylong if their route needs a Protected Area Permit.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.tribuneindia.com/news/himachal/forest-dept-imposes-entry-activity-fee-in-spitis-eco-sensitive-zones",
+      "https://spitiwildlifedivision.in/wp-content/uploads/2026/07/Permission-Proforma-1.pdf",
+      "https://spitiwildlifedivision.in/contact-us/",
+      "https://trekgo.in/blog/chandratal-lake-permit-guide",
+      "https://trekgo.in/blog/best-camps-at-chandratal-lake",
+      "https://refuje.com/blog/chandratal-lake-2026-kinnauri-guide",
+      "https://www.etvbharat.com/en/state/visiting-himachals-wildlife-sanctuaries-and-national-parks-gets-costlier-under-new-rules-enn26061103669",
+      "https://www.southasiatraveljournal.com/himachal-pradesh-doubles-entry-fees-for-wildlife-sanctuaries/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Parasol Camps",
+        "address": "Camping ground about 3 km before the lake",
+        "phone": null,
+        "website": null,
+        "note": "Summer tents only, about mid-June to early October."
+      },
+      {
+        "name": "Samsong Camps",
+        "address": "Camping ground about 3 km before the lake",
+        "phone": null,
+        "website": null,
+        "note": "Summer tents only, with meals."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "HPTDC The Spiti, Kaza",
+        "address": "Kaza, Spiti 172114",
+        "phone": null,
+        "website": "https://hptdc.in/index.php/the-spiti-kaza/",
+        "note": "State hotel in Kaza, a long half day from the lake."
+      }
+    ],
+    "sources": [
+      "https://trekgo.in/blog/best-camps-at-chandratal-lake",
+      "https://hptdc.in/index.php/the-spiti-kaza/"
+    ]
+  },
+  "rules": [
+    "Never swim or bathe in the lake",
+    "Camp only at the marked camping ground",
+    "Go down at once if anyone has a bad headache, sickness or confusion",
+    "Do not drive on the meadows",
+    "Carry all rubbish back down"
+  ],
+  "confidence_notes": "Older guides show a lower entry fee, so carry enough cash for the 2026 rate. Snow can block the road even in July, as it did in 2023 when hundreds were stuck for days. Keep two spare days, carry warm clothes and medicine, and ask a doctor before bringing small children or older relatives.",
+  "research_notes": "Area 38.56 sq km, first notified 14 May 2007 and finally June 2013 (Wikipedia, citing the Spiti Wildlife Division). Ramsar site is 49 ha. Opening about 30 May 2026 from The Tribune. Sources conflict on the foreigner permit: some say none on the Manali side, one says a Protected Area Permit from Kaza or Keylong. One travel site says no fee is charged. Height is 4,250 to 4,337 m by source. Horned lark and chough are typical birds of the area, not from the lake list. Black-winged stilt is on the state wetland page; its season is assumed. No phone found for the camps. Police post opens in summer since June 2025. Checked 2026-12-31: (1) Entry fee corrected to 300 and 600 (then 500 and 1,000) from the Spiti Wildlife Division form of July 2026; the 150 and 500 rate is June 2025. (2) The Spiti, Kaza phone removed: sources give three different mobiles (85807-44251, 93170-22752 on the hptdc.hp.gov.in listing, and one on a booking site). (3) Place, area and year match Wikipedia. (4) One guide says the 2026 opening was about 20 May; The Tribune's 30 May kept."
+}

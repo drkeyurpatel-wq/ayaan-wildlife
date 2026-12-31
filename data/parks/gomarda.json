@@ -1,0 +1,261 @@
+{
+  "slug": "gomarda",
+  "name": "Gomarda Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary (1975)",
+    "Important Bird Area"
+  ],
+  "state": "Chhattisgarh",
+  "districts": [
+    "Sarangarh-Bilaigarh"
+  ],
+  "center": {
+    "lat": 21.5,
+    "lng": 83.13
+  },
+  "area_sq_km": 277.8,
+  "established": 1975,
+  "alert": null,
+  "summary": "Gomarda is a hilly forest near Sarangarh in eastern Chhattisgarh, quiet and little visited. Gaur, deer, sloth bears and leopards live here, along with many forest birds. We know of no regular jeep safari, so a visit means asking the forest office for permission and driving in with your own or a hired car and a guide. The state plans to bring blackbuck back here from Barnawapara. Come between November and May and plan ahead, because facilities are few.",
+  "forest_types": [
+    "moist_deciduous",
+    "dry_deciduous"
+  ],
+  "forest_notes": "Mixed moist and dry deciduous forest over low hills.",
+  "flagship_species": [
+    "Gaur",
+    "Sloth Bear",
+    "Green Avadavat"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Dhole",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Monitor lizards",
+    "Softshell turtles"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Green Avadavat",
+        "scientific": "Amandava formosa"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "White-throated Fantail",
+        "scientific": "Rhipidura albicollis"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://www.keybiodiversityareas.org/site/factsheet/18121",
+      "https://en.wikipedia.org/wiki/Gomardha_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "All tiger reserves and sanctuaries in Chhattisgarh close for the monsoon. In 2026 the closure ran from 16 June to 1 October.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.amarujala.com/chhattisgarh/all-tiger-reserves-and-sanctuaries-in-chhattisgarh-closed-from-today-forest-safaris-banned-till-october-1-2026-06-16",
+      "https://raigarh.gov.in/en/tourist-place/gomarda-wildlife-sanctuary/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Sanctuary entry from Sarangarh",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Forest drive"
+      ],
+      "nearest_railway": {
+        "name": "Raigarh",
+        "code": "RIG",
+        "distance_km": 60
+      },
+      "major_railway": {
+        "name": "Raipur Junction",
+        "code": "R",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Swami Vivekananda Airport, Raipur",
+        "iata": "RPR",
+        "distance_km": 200
+      },
+      "highway": null,
+      "nearest_town": "Sarangarh"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Contact the forest office in Sarangarh for permission before you hire a car.",
+    "slots": [],
+    "prices": [],
+    "extra_costs": "You need your own or a hired car with good ground clearance.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Chhattisgarh Forest Department, Sarangarh-Bilaigarh Forest Division",
+      "note": "We know of no online booking for this sanctuary. Permission comes from the forest office in Sarangarh. If you cannot reach it, call the Chhattisgarh Tourism helpline on 1800 102 6415 and ask for the right number.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://raigarh.gov.in/en/tourist-place/gomarda-wildlife-sanctuary/",
+      "https://www.amarujala.com/chhattisgarh/all-tiger-reserves-and-sanctuaries-in-chhattisgarh-closed-from-today-forest-safaris-banned-till-october-1-2026-06-16"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Hotel Chakradhar Tourist Cottage",
+        "address": "Sarangarh Road, Raigarh, Chhattisgarh",
+        "phone": "07762-261830",
+        "website": null,
+        "note": "Tourist cottage named by the Raigarh district website. The details are some years old, so call first."
+      }
+    ],
+    "sources": [
+      "https://raigarh.gov.in/en/tourism/accommodation/"
+    ]
+  },
+  "rules": [
+    "Do not enter without permission from the forest office",
+    "Stay in or close to your car unless a guide says you may walk",
+    "Give gaur and bears plenty of space",
+    "Carry food, water and a full tank of fuel",
+    "Leave before dark"
+  ],
+  "confidence_notes": "We could not confirm entry fees, gate hours or whether a safari vehicle can be hired, so do not travel without speaking to the forest office first. Sleeping options close to the forest are not clear either. Raigarh, about 60 km away, is the safer base. The closing and opening dates can move a little with the rains.",
+  "research_notes": "Except for Wikipedia pages, sources were read as summaries and not opened in full (their hosts are blocked here), so prices, times and phones need a direct check. Species from the Key Biodiversity Areas page, Wikipedia and the Raigarh district page. Tiger is listed by those sources but no recent record was seen, so it is rated rare. Blackbuck move of 50 animals from Barnawapara approved by the State Wildlife Board in late 2026 (chronicleindia.in, vajiramandravi.com); no release confirmed. Station distance: district page gives Raigarh to Sarangarh 52-60 km, sanctuary 10-15 km further. Raigarh accommodation page is about eight years old. Green Avadavat was listed as Green Munia, VU. Tourism helpline taken from the Barnawapara record. safari.types is walking because no jeep safari is confirmed. Second check, 31 December 2026: Centre agrees with the Key Biodiversity Areas point (21.5067, 83.1130) and Wikipedia; area 277.82 sq km confirmed. 2026 monsoon closure to 1 October confirmed by two newspapers; no separate Gomarda reopening notice was seen. Nothing visible to visitors was changed."
+}

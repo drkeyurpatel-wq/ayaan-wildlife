@@ -378,7 +378,7 @@
         "item": "Entry fee, adult",
         "indian_inr": 140,
         "foreigner_inr": 360,
-        "note": "Child ₹40. The booking site still shows ₹130 for Indian adults, ₹10 for children under 15 and ₹40 for students. The foreigner rate is from that site.",
+        "note": "Child ₹40. The booking site still shows ₹130 for Indian adults, ₹10 for children under 15 and ₹40 for students. It sets a smallest charge of ₹500 and a group of at least 5. The foreigner rate is from that site and also covers children.",
         "as_of": "Indian rate: September 2026 news report. Foreigner rate: December 2026 (page undated)"
       },
       {
@@ -401,13 +401,12 @@
     "booking": {
       "official_url": "https://ecotourism.forest.kerala.gov.in/propertydetail/56",
       "authority": "Aralam Wildlife Division, Kerala Forest and Wildlife Department",
-      "note": "Phone to book. The state forest site shows a package for groups of at least 5, but the district tourism site says booking is only offline. Wildlife Warden, Iritty: +91 490 2493160 or 2413160. Ecotourism helpline: +91 8547603449.",
+      "note": "Phone to book. The state forest site shows a package for groups of at least 5, but the district tourism site says booking is only offline. Wildlife Warden, Iritty: +91 490 2493160 or 2413160. Ecotourism helpline: +91 8547603449 or 8547603440.",
       "confirmed_official": true,
       "online": false
     },
     "sources": [
       "https://ecotourism.forest.kerala.gov.in/propertydetail/56",
-      "https://ecotourism.forest.kerala.gov.in/packageslist/4",
       "https://keralaforestecotourism.com/app/booking/695/Aralam-ecotourism--trekking-and-off-road-drive.html",
       "https://www.dtpckannur.com/destination/aralam-wildlife-sanctuary",
       "https://www.keralatourism.org/ecotourism/contact-us",
@@ -419,7 +418,8 @@
       "https://www.etvbharat.com/en/state/aralam-becomes-indias-first-butterfly-sanctuary-enn26010905592"
     ],
     "collected_on": "2026-12-31",
-    "last_verified": null
+    "last_verified": null,
+    "compared_on": "2026-12-31"
   },
   "stays": {
     "premium": [
@@ -463,5 +463,5 @@
     "Overnight camping only with Forest Department permission"
   ],
   "confidence_notes": "Wild elephants have killed people in the farmland beside the entrance, and one overturned a forest jeep at Valayamchal in June 2026. That elephant was caught in October, but others remain. Travel in daylight and follow the forest staff. Adult entry is ₹140 in the newest report, ₹150 in one from January 2026 and less on older pages. Ask about jeep rates when you phone.",
-  "research_notes": "NAME: the State Wildlife Board agreed the change on 18 June 2025; notification is given as July 2025 by Wikipedia and as SRO 1407/2025 elsewhere. It is still the same protected area. FEES: portal ₹130/₹10/₹360 with students ₹40; older portal ₹115/₹40/₹360 with a ₹110 vehicle fee; district site ₹114/₹40; Onmanorama 28 September 2026 ₹140/₹40. Whether ₹140 includes any package charge is not known. Camera fees are not split by nationality on the page. HOURS: 08:00–15:00 on the forest portal and in the 2026 report; 08:00–16:00 on Kerala Tourism and the district site; 08:00–17:00 on the older portal. ELEPHANTS: at least 18 people were killed at Aralam Farm since 2012; no closure of the sanctuary to visitors was found in 2025 or 2026. The elephant-proof wall was due in December 2026 and its completion was not confirmed. BIRDS: 246 cumulative in 2019, about 240 in a later report. AIRPORT: given as 26 to 49 km; 35 is a middle figure. THALASSERY: 49 to 55 km. KANNUR station distance and Iritty distance are estimates. CENTRE: Wikipedia's point (11.88, 75.89) falls outside its own stated bounds, so a point inside them is used. Black-footed Gray Langur is the current name for the 'Hanuman langur' of older lists here. booking.online is left unset because official pages disagree. The Common Albatross migration is well known but its months were not checked. The second Pallivathukal Farm House listing had a broken phone number and was left out. Coordinates, station and airport codes, highway numbers, IUCN categories, some road distances, reptile lists, parts of the mammal and resident bird lists, sighting chances and migrant months are general reference details, approximate, and were not each confirmed on a page. All web facts except those from Wikipedia and incredibleindia.gov.in were read as summaries of the pages, not on the pages themselves. CHECKED 31 December 2026: booking.online set to false: district site says offline only. Indian Giant Squirrel lowered from high to medium: no evidence it is seen most days. Added guide fee of ₹500 and the other entry figure of ₹150 (ETV Bharat, January 2026) and the 14:30 last jeep (a 2024 guide). Entry ₹140/₹40 and 08:00-15:00 agree with Onmanorama, 28 September 2026. No closure found."
+  "research_notes": "NAME: the State Wildlife Board agreed the change on 18 June 2025; notification is given as July 2025 by Wikipedia and as SRO 1407/2025 elsewhere. It is still the same protected area. FEES: portal ₹130/₹10/₹360 with students ₹40; older portal ₹115/₹40/₹360 with a ₹110 vehicle fee; district site ₹114/₹40; Onmanorama 28 September 2026 ₹140/₹40. Whether ₹140 includes any package charge is not known. Camera fees are not split by nationality on the page. HOURS: 08:00–15:00 on the forest portal and in the 2026 report; 08:00–16:00 on Kerala Tourism and the district site; 08:00–17:00 on the older portal. ELEPHANTS: at least 18 people were killed at Aralam Farm since 2012; no closure of the sanctuary to visitors was found in 2025 or 2026. The elephant-proof wall was due in December 2026 and its completion was not confirmed. BIRDS: 246 cumulative in 2019, about 240 in a later report. AIRPORT: given as 26 to 49 km; 35 is a middle figure. THALASSERY: 49 to 55 km. KANNUR station distance and Iritty distance are estimates. CENTRE: Wikipedia's point (11.88, 75.89) falls outside its own stated bounds, so a point inside them is used. Black-footed Gray Langur is the current name for the 'Hanuman langur' of older lists here. booking.online is left unset because official pages disagree. The Common Albatross migration is well known but its months were not checked. The second Pallivathukal Farm House listing had a broken phone number and was left out. Coordinates, station and airport codes, highway numbers, IUCN categories, some road distances, reptile lists, parts of the mammal and resident bird lists, sighting chances and migrant months are general reference details, approximate, and were not each confirmed on a page. All web facts except those from Wikipedia and incredibleindia.gov.in were read as summaries of the pages, not on the pages themselves. CHECKED 31 December 2026: booking.online set to false: district site says offline only. Indian Giant Squirrel lowered from high to medium: no evidence it is seen most days. Added guide fee of ₹500 and the other entry figure of ₹150 (ETV Bharat, January 2026) and the 14:30 last jeep (a 2024 guide). Entry ₹140/₹40 and 08:00-15:00 agree with Onmanorama, 28 September 2026. No closure found. OFFICIAL PAGES OPENED 31 December 2026: ₹130 adult, ₹10 child under 15, ₹40 student, ₹360 foreign adult and child, ₹110 per vehicle, camera ₹40 and ₹240, minimum 5 people and ₹500. The newer ₹140 from September 2026 is kept. The page is not marked inactive, so groups of 5 may be able to book online. booking.online left false because smaller families cannot. packageslist/4 did not open and was removed. SECOND CHECK 31 December 2026: Forest page read again: ₹130/₹10/₹360/₹40, vehicle ₹110, cameras ₹40/₹240, smallest charge ₹500, minimum 5 people, all agree. It also says children below 13 pay ₹10. Not marked verified: the entry fee shown is from a newspaper and no opening hours are on the page."
 }

@@ -1,0 +1,282 @@
+{
+  "slug": "ballavpur",
+  "name": "Ballavpur Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary (1977)",
+    "Known locally as the Deer Park"
+  ],
+  "state": "West Bengal",
+  "districts": [
+    "Birbhum"
+  ],
+  "center": {
+    "lat": 23.69,
+    "lng": 87.65
+  },
+  "area_sq_km": 2,
+  "established": 1977,
+  "summary": "A small, flat forest beside Santiniketan, better known as the Deer Park. Families walk easy paths under sal trees, watch herds of spotted deer and look for ducks on three lakes from the watchtowers. An hour or two is enough. There is no jeep safari. It fits easily into a day at Santiniketan and the Sonajhuri market.",
+  "forest_types": [
+    "dry_deciduous",
+    "wetland"
+  ],
+  "forest_notes": "Sal, akashmoni and other trees on red laterite soil, with three small lakes.",
+  "flagship_species": [
+    "Chital (Spotted Deer)"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Rose-ringed Parakeet",
+        "scientific": "Psittacula krameri"
+      },
+      {
+        "name": "Black-rumped Flameback",
+        "scientific": "Dinopium benghalense"
+      },
+      {
+        "name": "Rufous Treepie",
+        "scientific": "Dendrocitta vagabunda"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Bronze-winged Jacana",
+        "scientific": "Metopidius indicus"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Gathers here from other wetlands in Bengal",
+        "flyway": null
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://www.bolpur-santiniketan.com/sightseeing/ballavpur-wildlife-sanctuary-deerpark/",
+      "https://en.wikipedia.org/wiki/Ballabhpur_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "16 June to 15 September every year (monsoon)",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": "Wednesday",
+    "sources": [
+      "https://www.millenniumpost.in/bengal/tourist-activities-in-natl-parks-wildlife-sanctuaries-suspended-for-3-months-568005",
+      "https://www.bolpur-santiniketan.com/sightseeing/ballavpur-wildlife-sanctuary-deerpark/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Main gate, Ballavpur",
+      "lat": 23.69,
+      "lng": 87.65,
+      "zones": [
+        "Deer park paths",
+        "Watchtowers and lakes"
+      ],
+      "nearest_railway": {
+        "name": "Prantik",
+        "code": "PNE",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Bolpur Shantiniketan",
+        "code": "BHP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Netaji Subhas Chandra Bose International Airport, Kolkata",
+        "iata": "CCU",
+        "distance_km": null
+      },
+      "highway": "NH 114 to Bolpur, then local roads through Santiniketan",
+      "nearest_town": "Santiniketan and Bolpur"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Deer park walk",
+        "time": "10:00–16:00",
+        "months": "Mid-Sep to mid-Jun",
+        "in_months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "note": "Closed on Wednesday. The ticket counter stops at about 3:30 pm, so arrive by 2:30 pm."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": 100,
+        "foreigner_inr": null,
+        "note": "Visitors also report paying ₹100. Carry a little extra for a camera.",
+        "as_of": "State list of 2023-24, charged again since September 2026"
+      }
+    ],
+    "extra_costs": "A small camera fee may apply. An e-rickshaw (toto) from Bolpur or Santiniketan.",
+    "advance_booking_window": null,
+    "first_step": "Just go to the gate on any day except Wednesday and buy a ticket. Aim to arrive by 2:30 pm.",
+    "booking": {
+      "official_url": null,
+      "authority": "West Bengal Forest Department, Birbhum Division (Suri)",
+      "note": "No booking is needed. Buy your ticket at the gate and carry photo ID. For questions, phone the Birbhum forest office in Suri on 03462-255262.",
+      "online": false,
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://www.millenniumpost.in/bengal/hike-in-rates-jungle-trips-to-cost-more-from-now-532779",
+      "https://www.millenniumpost.in/bengal/bengal-forests-reopen-for-tourists-after-monsoon-break-entry-fee-restored-676286",
+      "https://www.bolpur-santiniketan.com/sightseeing/ballavpur-wildlife-sanctuary-deerpark/",
+      "http://www.birbhum.gov.in/forest/forestdata.htm",
+      "https://wanderlog.com/place/details/319230/ballavpur-wildlife-sanctuary"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Rangabitan Tourism Property",
+        "address": "Village Ballavpur, Sriniketan, Birbhum 731236",
+        "phone": "03463-231200",
+        "website": null,
+        "note": "Run by the state tourism corporation. The closest government stay to the deer park."
+      },
+      {
+        "name": "Shantobitan Tourism Property",
+        "address": "Bhubandanga, Bolpur, Birbhum",
+        "phone": "+91 97321 00920",
+        "website": null,
+        "note": "Run by the state tourism corporation. It used to be called Santiniketan Tourist Lodge."
+      },
+      {
+        "name": "Sonajhuri Athiti Nibas",
+        "address": "Sonajhuri, Santiniketan",
+        "phone": "+91 96352 00496",
+        "website": null,
+        "note": null
+      }
+    ],
+    "sources": [
+      "https://birbhum.gov.in/where-to-stay",
+      "https://northbengaltourism.com/government-resorts/rangabitan-tourism-property",
+      "https://bengalweekend.com/?p=1578"
+    ]
+  },
+  "rules": [
+    "Do not feed or tease the deer",
+    "No plastic and no loud music",
+    "Stay on the paths",
+    "Keep quiet near the lakes"
+  ],
+  "confidence_notes": "The ₹100 ticket is from the state's 2023-24 list, which returned in September 2026. The state has said fees may be cut, so the price at the gate may differ. Hours come from travel guides and visitors. The number of winter ducks changes a lot from year to year. Hotels fill up and prices jump during Poush Mela in late December, Holi and weekends, so book early for those dates.",
+  "research_notes": "FEE: another report shows Kulik charging ₹120 where the same state list says about ₹100, so the gate may charge ₹120 here too; older reviews show ₹10-50 or free with ID; one guide has ₹100 for foreigners. HOURS and Wednesday: bolpur-santiniketan.com and a map listing agree. CLOSURE: statewide order; no notice naming Ballavpur was seen. BLACKBUCK: named by the state wildlife page; current numbers unknown, low chance is a guess and they may be few or gone. BIRDS: water birds named generally by the state page; the species listed are typical of Birbhum wetlands, not from a checklist. TREES: sal and akashmoni are typical, partly general knowledge. Lodge numbers from the Birbhum district site and a private tourism site. Prantik distance and airport distance not found; Durgapur RDP is nearer than Kolkata but its flights were not checked. SECOND CHECK 2026-12-31: State wildlife page (ballavpur-wls.php) gives a 404 with and without www, so it was removed as a source. Blackbuck changed from low to rare: guides still name it but no recent count was found. ₹100 fee confirmed in the 2023 state list; the local guide's ₹10 to ₹20 is older. 10 am to 4 pm and Wednesday closing confirmed on the local guide. Centre matches Wikipedia (23.685, 87.653). No special closure found."
+}

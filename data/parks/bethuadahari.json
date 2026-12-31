@@ -1,0 +1,300 @@
+{
+  "slug": "bethuadahari",
+  "name": "Bethuadahari Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary (1980)"
+  ],
+  "state": "West Bengal",
+  "districts": [
+    "Nadia"
+  ],
+  "center": {
+    "lat": 23.6,
+    "lng": 88.39
+  },
+  "area_sq_km": 0.67,
+  "established": 1980,
+  "summary": "A small woodland right beside the main road north of Krishnanagar. Families walk two shady nature trails, named after Brandis and Salim Ali, to look for spotted deer, langurs and forest birds. There is a nature centre too. It takes one to two hours. There is no jeep safari, and it is an easy stop on the drive between Kolkata and Murshidabad.",
+  "forest_types": [
+    "moist_deciduous"
+  ],
+  "forest_notes": "Planted and natural woodland of sal, teak, arjun, sissoo and bamboo on the Ganga plain.",
+  "flagship_species": [
+    "Chital (Spotted Deer)"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asian Palm Civet",
+      "scientific": "Paradoxurus hermaphroditus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Small Indian Civet",
+      "scientific": "Viverricula indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [
+    "Bengal Monitor",
+    "Indian Rat Snake",
+    "Spectacled Cobra",
+    "Russell's Viper",
+    "Gharial (kept in an enclosure)"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Rose-ringed Parakeet",
+        "scientific": "Psittacula krameri"
+      },
+      {
+        "name": "Plum-headed Parakeet",
+        "scientific": "Psittacula cyanocephala"
+      },
+      {
+        "name": "Alexandrine Parakeet",
+        "scientific": "Psittacula eupatria"
+      },
+      {
+        "name": "Red-breasted Parakeet",
+        "scientific": "Psittacula alexandri"
+      },
+      {
+        "name": "Spotted Owlet",
+        "scientific": "Athene brama"
+      },
+      {
+        "name": "Barn Owl",
+        "scientific": "Tyto alba"
+      },
+      {
+        "name": "Brown Fish Owl",
+        "scientific": "Ketupa zeylonensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Cuckoo",
+        "scientific": "Cuculus micropterus",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Winters in southern India and South-east Asia",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://www.wbtourism.gov.in/topDestination/details1?template_id=1&id=63f7315226aa768e5903e7f7",
+      "https://nadia.gov.in/tourist-place/bethuadahari/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "16 June to 15 September every year (monsoon)",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": "Wednesday (one guide says Thursday, so ask before a visit on either day)",
+    "sources": [
+      "https://www.millenniumpost.in/bengal/tourist-activities-in-natl-parks-wildlife-sanctuaries-suspended-for-3-months-568005",
+      "https://www.swarnabdutta.com/bethuadahari-wildlife-sanctuary-west-bengal/",
+      "https://tripxl.com/blog/bethuadahari-wildlife-sanctuary/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Main gate, Bethuadahari",
+      "lat": 23.6,
+      "lng": 88.39,
+      "zones": [
+        "Brandis trail",
+        "Salim Ali trail",
+        "Nature centre"
+      ],
+      "nearest_railway": {
+        "name": "Bethuadahari",
+        "code": "BTY",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Krishnanagar City",
+        "code": "KNJ",
+        "distance_km": 22
+      },
+      "nearest_airport": {
+        "name": "Netaji Subhas Chandra Bose International Airport, Kolkata",
+        "iata": "CCU",
+        "distance_km": null
+      },
+      "highway": "NH 12 (older signs say NH 34)",
+      "nearest_town": "Bethuadahari"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Nature trail walk",
+        "time": "09:00–17:00",
+        "months": "Mid-Sep to mid-Jun",
+        "in_months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "note": "Travel guides show slightly different hours. Mornings are best for deer and birds."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": 100,
+        "foreigner_inr": null,
+        "note": "Guides show ₹60 to ₹120, so carry a little extra.",
+        "as_of": "State list of 2023-24, charged again since September 2026"
+      }
+    ],
+    "extra_costs": "A camera fee may apply.",
+    "advance_booking_window": null,
+    "first_step": "Go in the morning and buy a ticket at the gate. Avoid Wednesday and Thursday unless you have checked which day it is shut.",
+    "booking": {
+      "official_url": null,
+      "authority": "West Bengal Forest Department, Nadia-Murshidabad Division",
+      "note": "No booking is needed for a day visit. Tickets are sold at the gate. The eco cottage inside is being repaired, and bookings will start again only after the forest division agrees.",
+      "online": false,
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://www.millenniumpost.in/bengal/hike-in-rates-jungle-trips-to-cost-more-from-now-532779",
+      "https://www.millenniumpost.in/bengal/bengal-forests-reopen-for-tourists-after-monsoon-break-entry-fee-restored-676286",
+      "https://www.swarnabdutta.com/bethuadahari-wildlife-sanctuary-west-bengal/",
+      "https://tripxl.com/blog/bethuadahari-wildlife-sanctuary/",
+      "https://nadia.gov.in/tourist-place/bethuadahari/",
+      "https://wbsfda.wb.gov.in/cms/information"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Jeushree Homestay",
+        "address": "Krishnanagar, Nadia 741101",
+        "phone": "+91 98300 17058",
+        "website": null,
+        "note": "On the district government list."
+      },
+      {
+        "name": "Raj Bhaban Homestay",
+        "address": "Bowbazar, Sarat Sarani, Krishnanagar, Nadia 741101",
+        "phone": "+91 93332 10566",
+        "website": null,
+        "note": "On the district government list."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Krishnanagar Municipal Tourist Lodge",
+        "address": "Near Sangeeta Cinema Hall, Krishnanagar, Nadia 741101",
+        "phone": "03472-223512",
+        "website": null,
+        "note": "About 22 km south of the sanctuary."
+      }
+    ],
+    "sources": [
+      "https://nadia.gov.in/where-to-stay/",
+      "https://nadia.gov.in/accommodation/krishnagar-municipal-tourist-lodge/"
+    ]
+  },
+  "rules": [
+    "Do not feed the deer or langurs",
+    "Stay on the marked trails, as there are snakes",
+    "No plastic and no loud music",
+    "Keep children close near the road"
+  ],
+  "confidence_notes": "The weekly closing day is not certain. Most guides say Wednesday and one says Thursday, so Friday to Tuesday is safest. Hours also differ between guides, so arrive between 10 am and 2 pm. The ₹100 ticket is from the state's 2023-24 list, which returned in September 2026, and the gate may charge a little more or less. Do not plan to sleep at the eco cottage until it reopens.",
+  "research_notes": "FEE: Millennium Post list ₹100; a travel platform ₹120; one guide ₹60 Indian and ₹100 foreign, camera ₹50, video ₹200. HOURS: 9-5 (two), 8-5, 10-5 and 10-3. CLOSED DAY: Wednesday in two, Thursday in one. CLOSURE: the state wildlife page carries the 2024 notice for 16 June to 15 September. ECO COTTAGE: per the forest development agency's information page, undated. A mobile number circulating for an eco centre is unofficial and was not used. AREA: 67 hectares. WILDLIFE: mammals and birds from the tourism, district and state wildlife pages; exact cobra and monitor species are typical ones. Homestay numbers from the Nadia district site; the two homestays are in Krishnanagar and listed under budget. Airport distance not found. SECOND CHECK 2026-12-31: State wildlife page (bethuadahari-wls.php) gives a 404 and was removed as a source. ₹100 fee confirmed in the 2023 state list; fees returned 18 September 2026 and a committee may cut some. Centre matches Wikipedia (23.5976, 88.3920). Wednesday closing is supported by another guide. Eco cottage still not reopened in the latest page seen. No special closure found."
+}

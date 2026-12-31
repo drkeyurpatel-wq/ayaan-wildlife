@@ -1,0 +1,257 @@
+{
+  "slug": "karlapat",
+  "name": "Karlapat Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary (1992)"
+  ],
+  "state": "Odisha",
+  "districts": [
+    "Kalahandi"
+  ],
+  "center": {
+    "lat": 19.69,
+    "lng": 83.06
+  },
+  "area_sq_km": 194,
+  "established": 1992,
+  "alert": null,
+  "summary": "Karlapat is a green, hilly forest near Bhawanipatna in south-west Odisha, with streams, waterfalls and very few tourists. There is no jeep safari. People come to walk, look for birds and visit Phulijharan waterfall, and many stay at the forest department's small Jakam nature camp. Leopards, gaur and sambar live here but keep out of sight. In early 2026 camera traps took the first photos of a wolf in this forest. It suits families who like calm forest stays.",
+  "forest_types": [
+    "moist_deciduous",
+    "dry_deciduous"
+  ],
+  "forest_notes": "Hill forest of sal, bija, asan, harida and amla with plenty of bamboo.",
+  "flagship_species": [
+    "Indian Leopard",
+    "Gaur",
+    "Green Avadavat"
+  ],
+  "mammals": [
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Green Avadavat",
+        "scientific": "Amandava formosa"
+      },
+      {
+        "name": "Great Eared-nightjar",
+        "scientific": "Lyncornis macrotis"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      4,
+      5,
+      6
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Karlapat_Wildlife_Sanctuary",
+      "https://odishatourism.gov.in/en/places/karlapat-wildlife-sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "No official closing dates are published. The state tourism site recommends November to February, and April to June for birds. Rain makes forest roads and waterfalls risky from July to September.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://odishatourism.gov.in/en/places/karlapat-wildlife-sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Jakam nature camp side",
+      "lat": 19.7417,
+      "lng": 83.1033,
+      "zones": [
+        "Jakam",
+        "Phulijharan waterfall"
+      ],
+      "nearest_railway": {
+        "name": "Bhawanipatna",
+        "code": "BWIP",
+        "distance_km": 25
+      },
+      "major_railway": {
+        "name": "Kesinga",
+        "code": "KSNG",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Utkela Airport",
+        "iata": "UKE",
+        "distance_km": 48
+      },
+      "highway": "SH 44 from Bhawanipatna",
+      "nearest_town": "Bhawanipatna"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Book a cottage at the Jakam nature camp, or call the helpline before a day visit.",
+    "slots": [
+      {
+        "name": "Day visit",
+        "time": "06:00–17:00",
+        "months": "October to June",
+        "note": "Ask at Jakam for permission and a guide before you walk.",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry",
+        "indian_inr": 0,
+        "foreigner_inr": null,
+        "note": "The state tourism site says there is no entry fee.",
+        "as_of": "2026, Odisha Tourism website"
+      }
+    ],
+    "extra_costs": "You need your own or a hired car from Bhawanipatna.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://www.ecotourodisha.com/destination/karlapat-wildlife-sanctuary",
+      "authority": "Odisha Forest, Environment and Climate Change Department (EcoTour Odisha) / Kalahandi South Forest Division",
+      "note": "The official site takes bookings for the Jakam nature camp only. A day visit needs no online ticket. Call the EcoTour Odisha helpline on +91 82496 40359 to check that the camp and forest roads are open.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://odishatourism.gov.in/en/places/karlapat-wildlife-sanctuary",
+      "https://www.ecotourodisha.com/destination/karlapat-wildlife-sanctuary",
+      "https://ecotourodisha.com/stays-camps/karlapat-wildlife-sanctuary/jakam-nature-camp-jakam"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Jakam Nature Camp (EcoTour Odisha)",
+        "address": "Jakam, Karlapat Wildlife Sanctuary, Kalahandi district, Odisha",
+        "phone": "+91 82496 40359",
+        "website": "https://ecotourodisha.com/stays-camps/karlapat-wildlife-sanctuary/jakam-nature-camp-jakam",
+        "note": "Six double cottages about 24 km from Bhawanipatna, ₹4,500 a night with meals. The number is the EcoTour Odisha helpline."
+      },
+      {
+        "name": "Circuit House, Bhawanipatna",
+        "address": "Bhawanipatna, Kalahandi district, Odisha 766001",
+        "phone": null,
+        "website": null,
+        "note": "Government rest house with 16 rooms. Ask the Collector's office for permission."
+      }
+    ],
+    "sources": [
+      "https://ecotourodisha.com/stays-camps/karlapat-wildlife-sanctuary/jakam-nature-camp-jakam",
+      "https://www.ecotourodisha.com/destination/karlapat-wildlife-sanctuary",
+      "https://kalahandi.odisha.gov.in/sites/default/files/2026-04/REQUEST%20FOR%20PROPOSAL%20%28RFP%29%202026%20CIRCUIT%20HOUSE%2C%20BHAWANIPATNA.pdf"
+    ]
+  },
+  "rules": [
+    "Walk only with a local guide or camp staff",
+    "Stay out of the water at waterfalls after rain",
+    "Leave the forest by 17:00",
+    "No plastic, fires or loud music",
+    "Ask before you photograph people in villages"
+  ],
+  "confidence_notes": "Call the helpline before you travel, because the camp is small and the area is remote. Phone signal can be weak inside the forest. Sightings of large animals are rare, so come for the forest, the waterfall and the birds. Flights to Utkela are few and can change, so the train to Bhawanipatna or Kesinga is a safer plan.",
+  "research_notes": "Except for Wikipedia pages, sources were read as summaries and not opened in full (their hosts are blocked here), so prices, times and phones need a direct check. Wikipedia was read directly: 15 km from Bhawanipatna, area 175 or 147.66 sq km. The 193.998 sq km figure is from the Journal of Threatened Taxa, July 2026 (https://threatenedtaxa.org/index.php/JoTT/article/download/10569/10928/77299?inline=1), which also reports the first photo of a grey wolf, January-February 2026. Tiger is on Wikipedia's list with no recent record. Several elephants died here in 2021. No 2026 news on security restrictions was found in Kalahandi; worth a call. An old office number (06670-30526) was not used. Kesinga code from Wikipedia, distance not sourced. Phone signal comment is general advice. Second check, 31 December 2026: Odisha Tourism page opened: 06:00 to 17:00, no entry fee and about 194 sq km confirmed; walking needs permission from local authorities. EcoTour Odisha page opened: Jakam camp 4,500 rupees all inclusive, so the 5,000 figure is dropped. Jakam map point added to the gate. Waterfall spelling changed to Phulijharan as on both official sites. No 2026 closure or security limit found."
+}

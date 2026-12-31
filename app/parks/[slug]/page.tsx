@@ -90,7 +90,7 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
 
       <section id="safari">
         <h2>Safari and booking</h2>
-        <p className="check">{p.safari.last_verified ? `Checked against the official page on ${fmt(p.safari.last_verified)}. ` : `Collected from web searches${p.safari.collected_on ? ` on ${fmt(p.safari.collected_on)}` : ""} and not yet checked against the official page. `}Confirm timings, prices and phone numbers before you travel or pay.</p>
+        <p className="check">{p.safari.last_verified ? `Checked against the official page on ${fmt(p.safari.last_verified)}. ` : p.safari.compared_on ? `Partly checked against official pages on ${fmt(p.safari.compared_on)}. Some details could not be confirmed. ` : `Collected from web searches${p.safari.collected_on ? ` on ${fmt(p.safari.collected_on)}` : ""} and not yet checked against the official page. `}Confirm timings, prices and phone numbers before you travel or pay.</p>
         <dl className="rows">
           <div><dt>{kind === "info" ? "Official site" : "Where to book"}</dt><dd>
             {bookUrl ? <><a href={bookUrl} rel="noopener" target="_blank">{host(bookUrl)}</a>{book.authority && kind !== "doubt" ? `, run by ${book.authority}` : ""}{!isGov(bookUrl) && <small>This is not a .gov.in address. {book.confirmed_official ? "We believe the park or its forest department runs it" : "We could not confirm who runs it"}, {officePhone(p) ? "so call the park office before you pay." : "and we found no phone number for the park office. Ask your hotel or the office itself before you pay."}</small>}</> : saysNone(book.note) ? book.note : "No official online booking found."}

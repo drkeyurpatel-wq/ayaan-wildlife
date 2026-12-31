@@ -1,0 +1,271 @@
+{
+  "slug": "thajiwas",
+  "name": "Thajwas (Baltal) Wildlife Sanctuary, Sonamarg",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Jammu and Kashmir",
+  "districts": [
+    "Ganderbal"
+  ],
+  "center": {
+    "lat": 34.3,
+    "lng": 75.29
+  },
+  "area_sq_km": 203,
+  "established": 1987,
+  "summary": "Mountain meadows, fir forest and glaciers above Sonamarg. There is no jeep safari. Families walk or ride a pony about 3 km up the Thajiwas valley to see the glacier, with alpine flowers along the way. It is easy in summer and can be dangerous in heavy snow.",
+  "alert": "More than 10 feet of snow and an avalanche hit Sonamarg at the end of December 2026, and more than 1,000 people were moved out. Officials asked people to avoid the Srinagar to Sonamarg road until they say it is safe.",
+  "forest_types": [
+    "montane_temperate",
+    "alpine"
+  ],
+  "forest_notes": "Fir and birch forest near Sonamarg, then alpine meadow, rock and ice. The sanctuary climbs from about 3,000 m to over 5,400 m.",
+  "flagship_species": [
+    "Himalayan Brown Bear",
+    "Kashmir Musk Deer",
+    "Asiatic (Siberian) Ibex"
+  ],
+  "mammals": [
+    {
+      "name": "Himalayan Brown Bear",
+      "scientific": "Ursus arctos isabellinus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Long-tailed Marmot",
+      "scientific": "Marmota caudata",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Red Fox",
+      "scientific": "Vulpes vulpes",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Kashmir Musk Deer",
+      "scientific": "Moschus cupreus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic (Siberian) Ibex",
+      "scientific": "Capra sibirica",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Leopard Cat",
+      "scientific": "Prionailurus bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Snow Leopard",
+      "scientific": "Panthera uncia",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Himalayan Vulture",
+        "scientific": "Gyps himalayensis"
+      },
+      {
+        "name": "Bearded Vulture",
+        "scientific": "Gypaetus barbatus"
+      },
+      {
+        "name": "Yellow-billed Chough",
+        "scientific": "Pyrrhocorax graculus"
+      },
+      {
+        "name": "White-capped Redstart",
+        "scientific": "Phoenicurus leucocephalus"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      5,
+      6,
+      7,
+      9
+    ],
+    "sources": []
+  },
+  "season": {
+    "open_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "closed_period": "No official closing dates for the sanctuary. Sonamarg is now reached all year through the tunnel opened in January 2025, but snow and avalanches can cut it off in winter. The glacier walk is not safe in deep snow.",
+    "best_months": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "partly_open": {
+      "months": [
+        12,
+        1,
+        2,
+        3
+      ],
+      "what": "Sonamarg village, on days when the road is declared safe,"
+    },
+    "sources": [
+      "https://www.outlookindia.com/national/j-k-500-stranded-people-rescued-from-snow-hit-sonamarg-300-more-to-be-evacuated",
+      "https://theprint.in/india/stranded-tourists-evacuated-from-avalanche-hit-sonamarg/3138779/",
+      "https://deccanherald.com/india/jammu-and-kashmir/after-snowfall-kashmir-battles-freezing-nights-highway-disruptions-and-flight-curbs-4271052",
+      "https://www.greaterkashmir.com/kashmir/over-10-feet-of-snow-brings-sonamarg-to-standstill-evacuation-of-stranded-tourists-begins-12955376/amp",
+      "https://www.aninews.in/news/national/general-news/jk-mughal-road-remains-closed-as-heavy-snow-blankets-route-bro-clears-snow20261231100601/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Sonamarg, start of the Thajiwas glacier trail",
+      "lat": 34.3,
+      "lng": 75.29,
+      "zones": [
+        "Thajiwas valley and glacier viewpoint, about 3 km each way"
+      ],
+      "nearest_railway": {
+        "name": "Srinagar (Nowgam)",
+        "code": "SINA",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Jammu Tawi",
+        "code": "JAT",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Srinagar International Airport (Sheikh ul-Alam)",
+        "iata": "SXR",
+        "distance_km": null
+      },
+      "highway": "NH 1 from Srinagar through the Sonamarg tunnel",
+      "nearest_town": "Sonamarg"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Check the road and avalanche advice from the Ganderbal district administration before you leave Srinagar.",
+    "slots": [
+      {
+        "name": "Glacier walk or pony ride",
+        "time": null,
+        "months": "May to October",
+        "note": "About 3 km each way. Start in the morning, as rain is more common later in the day. Agree the pony price before you ride.",
+        "in_months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    ],
+    "prices": [],
+    "extra_costs": "No entry fee is charged on the usual glacier trail, according to travel guides. Pony prices are not settled: guides quote from about ₹700 to ₹2,500 for the return ride. Ask for the government rate board at the pony stand and agree the price first. Snow boots, sledges and guides are paid for on the spot.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Department of Wildlife Protection, UT of Jammu & Kashmir. The Sonamarg Development Authority looks after the resort",
+      "note": "No booking is needed for the normal glacier trail. State rules ask for a Wildlife Department permit to go deeper into a sanctuary, so ask the wildlife staff in Sonamarg before any longer trek. Carry photo ID.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://rgp.jk.gov.in/pdf/SRO/SO-2024/S.%20O.%20%20320%20%20%20%202024%20%20%20%20PDF.pdf",
+      "https://www.dailyexcelsior.com/jk-govt-makes-wildlife-protection-rules-2024/",
+      "https://vargiskhan.com/log/?p=36017",
+      "https://www.indiawaterportal.org/climate-change/climate/how-thajiwas-glacier-tells-a-larger-story-of-kashmirs-climate",
+      "https://travelcoffee.in/places-to-visit/sonamarg",
+      "https://www.greaterkashmir.com/national/centre-revises-list-of-protected-areas-for-foreign-nationals-in-j-k-ladakh-and-uttarakhand-12935824"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Radisson Hotel Sonamarg",
+        "address": "Sonamarg, Ganderbal district",
+        "phone": "+91 88990 05266",
+        "website": "https://www.radissonhotels.com/en-us/hotels/radisson-sonamarg/contact",
+        "note": "Call to check it is open before any winter trip."
+      },
+      {
+        "name": "Country Inn & Suites by Radisson, Sonamarg",
+        "address": "Kargil Road, Sonamarg",
+        "phone": "+91 194 241 7225",
+        "website": "https://www.radissonhotels.com/en-us/hotels/country-inn-sonamarg/contact",
+        "note": null
+      },
+      {
+        "name": "Four Points by Sheraton Sonmarg Resort",
+        "address": "Sonamarg, Ganderbal district",
+        "phone": "+91 194 352 8800",
+        "website": "https://www.marriott.com/en-us/hotels/sxrsf-four-points-sonmarg-resort/overview/",
+        "note": null
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Snowland Sonmarg",
+        "address": "Sonamarg, Ganderbal district",
+        "phone": null,
+        "website": null,
+        "note": "We have no confirmed phone number."
+      },
+      {
+        "name": "Hotel Glacier Heights",
+        "address": "Sonamarg, Ganderbal district",
+        "phone": null,
+        "website": null,
+        "note": "We have no confirmed phone number."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://www.radissonhotels.com/en-us/hotels/radisson-sonamarg/contact",
+      "https://www.radissonhotels.com/en-us/hotels/country-inn-sonamarg/contact",
+      "https://www.marriott.com/en-us/hotels/sxrsf-four-points-sonmarg-resort/overview/"
+    ]
+  },
+  "rules": [
+    "Never go onto the glacier ice without a guide",
+    "Obey every avalanche warning",
+    "Do not leave food or rubbish out, as bears come to it",
+    "Keep well back from any bear",
+    "Do not pick alpine flowers"
+  ],
+  "confidence_notes": "Snow was still causing trouble at the very end of December 2026, so read the latest official advice before booking. Pony prices vary a lot, so settle the full return price first. The limits of the sanctuary are not marked on the trail, so ask wildlife staff before walking past the usual glacier viewpoint. Seven places in Ganderbal district are on the list where foreign visitors need a permit, so foreigners should check first.",
+  "research_notes": "Area 203 sq km from the 1987 notification quoted by Greater Kashmir; Wikipedia list and the management plan give about 210. Centre is the Sonamarg town point from Wikipedia, because no sanctuary point was confirmed. ETV Bharat about 30 Dec 2026 says the Srinagar-Sonamarg-Gumri road is closed. Long-tailed marmot and the four resident birds are common alpine species of this range, taken from general knowledge, not a checked list for this sanctuary. Brown bear sightings at rubbish near Sonamarg are well reported (NGT case 2024). Pony price of 900 is the low end of one 2026 guide. Pony rides were reported stopped in snow on 18 Dec. The Sheraton and Snowland numbers come from hotel booking pages. Pine Spring Resort left out as its number is the same type and less certain. Tunnel is 6.5 km, opened Jan 2025. Checked 2026-12-31: (1) Pony price of 900 removed: sources run from 700 to 2,500 and none is official. (2) partly_open wording fixed so the sentence reads properly; the glacier warning moved to closed_period. (3) Alert updated to over 1,000 people moved out (ANI, 31 Dec 2026). (4) Marmot lowered to low and taken out of the summary, as no checked list names it. (5) Asiatic black bear added: named in the wildlife department's affidavit. (6) Hotel Snowland mobile removed, found only on a booking site; Four Points number confirmed on marriott.com and link added. (7) Booking-agent links removed from sources. (8) Area also given as 210 (affidavit) and 219.19 with year 1990 (status report). (9) Foreigner note updated from the December 2026 list."
+}

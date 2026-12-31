@@ -1,0 +1,274 @@
+{
+  "slug": "lakh-bahosi",
+  "name": "Lakh Bahosi Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Important Bird Area"
+  ],
+  "state": "Uttar Pradesh",
+  "districts": [
+    "Kannauj"
+  ],
+  "center": {
+    "lat": 26.91,
+    "lng": 79.64
+  },
+  "area_sq_km": 80.24,
+  "established": 1989,
+  "alert": null,
+  "summary": "Lakh Bahosi is two shallow lakes near the villages of Lakh and Bahosi, a few kilometres apart, with a stretch of the Upper Ganga canal nearby. There are no jeeps. You walk quietly along the edge of the lakes and look for geese, ducks, storks and Sarus cranes. The state says around 50,000 waterbirds come in a good winter. It is a simple place with no food nearby, so pack a picnic and binoculars.",
+  "forest_types": [
+    "wetland"
+  ],
+  "forest_notes": "Two shallow lakes with reeds and water plants, surrounded by farmland and a few groves.",
+  "flagship_species": [
+    "Sarus Crane",
+    "Bar-headed Goose",
+    "Greater Spotted Eagle"
+  ],
+  "mammals": [
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Fishing Cat",
+      "scientific": "Prionailurus viverrinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 240,
+    "resident": [
+      {
+        "name": "Sarus Crane",
+        "scientific": "Antigone antigone"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Cotton Pygmy Goose",
+        "scientific": "Nettapus coromandelianus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibet, Mongolia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greylag Goose",
+        "scientific": "Anser anser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greater Spotted Eagle",
+        "scientific": "Clanga clanga",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/lakh-bahosi-bird-sanctuary-iba-india",
+      "https://roundglasssustain.com/habitats/lakh-bahosi-bird-sanctuary",
+      "https://www.keybiodiversityareas.org/site/factsheet/18424",
+      "https://www.outlooktraveller.com/explore/features/uttar-pradesh-lakh-bahosi-wildlife-sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "No official closing dates are published. Birds are here from November to March. The lakes shrink in summer.",
+    "best_months": [
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://kannauj.nic.in/tourist-place/lakhbahosi/",
+      "https://upecoboard.up.gov.in/en/article/lakh-bahosi-bird-sanctuary"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Bahosi lake entrance",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Bahosi lake",
+        "Lakh lake, a short drive away"
+      ],
+      "nearest_railway": {
+        "name": "Kannauj",
+        "code": "KJN",
+        "distance_km": 38
+      },
+      "major_railway": {
+        "name": "Kanpur Central",
+        "code": "CNB",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Kanpur",
+        "iata": "KNU",
+        "distance_km": 116
+      },
+      "highway": "Kannauj–Tirwa–Indergarh road",
+      "nearest_town": "Indergarh"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "10:00–16:00",
+        "months": "Nov–Mar",
+        "note": "From an independent nature guide, not the forest department. Check before a long drive, and bring lunch."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": 30,
+        "foreigner_inr": null,
+        "note": "From an independent nature guide. A 2025 visitor wrote of about ₹50, so carry small notes. No official price is published.",
+        "as_of": "2023"
+      },
+      {
+        "item": "Vehicle",
+        "indian_inr": 100,
+        "foreigner_inr": null,
+        "note": "From an independent nature guide. It may have changed.",
+        "as_of": "2023"
+      }
+    ],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Uttar Pradesh Forest Department, Divisional Forest Officer, Kannauj",
+      "note": "Pay at the gate. There is no online booking that we know of. For help, call the free forest helpline on 1926 and ask for the Kannauj forest office. Avoid ticket websites that are not run by the government.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://kannauj.nic.in/tourist-place/lakhbahosi/",
+      "https://roundglasssustain.com/habitats/lakh-bahosi-bird-sanctuary",
+      "https://upecotourism.in/LakhBahosiWildlifeSanctuary.aspx",
+      "https://upecoboard.up.gov.in/en/article/lakh-bahosi-bird-sanctuary",
+      "http://upforest.gov.in/web/forestnew/FAQ.aspx"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null,
+    "first_step": "Pay at the gate. Bring food, water, cash and binoculars, and go in the morning."
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Rahi Tourist Bungalow, Kannauj",
+        "address": "GT Road, Makrand Nagar, Kannauj, Uttar Pradesh 209726",
+        "phone": "05694-234275",
+        "website": "https://www.upstdc.co.in/hotels-in-kannauj",
+        "note": "State tourism hotel about 40 km from the lakes."
+      },
+      {
+        "name": "Forest Rest House, Lakh Bahosi",
+        "address": "Near the lakes, Kannauj district, Uttar Pradesh",
+        "phone": null,
+        "website": "https://upecotourism.in/LakhBahosiWildlifeSanctuary.aspx",
+        "note": "Three basic rooms that are often closed and may have no electricity. Do not rely on it."
+      }
+    ],
+    "sources": [
+      "https://uptourism.gov.in/en/article/contact",
+      "https://www.upstdc.co.in/hotels-in-kannauj",
+      "https://upecotourism.in/LakhBahosiWildlifeSanctuary.aspx"
+    ]
+  },
+  "rules": [
+    "Keep quiet near the water",
+    "Do not feed or chase birds",
+    "Leave by closing time",
+    "Take all litter back with you",
+    "Report sick or dead birds to staff and do not touch them"
+  ],
+  "confidence_notes": "The hours and fees come from an independent guide, not from an official page, so they may have changed. One local guide says birds have been few in some recent winters. Water and bird numbers change a lot, so ask before a long drive. The district website gives a much shorter distance from Kannauj station than other sources. Plan for about 38 km.",
+  "research_notes": "Established 1988 from Wikipedia. Bird count: BirdLife says more than 240, from a 1990s checklist. Asoulwindow guide says migrants absent for several years; undated. Roundglass guide updated Sept 2023: ₹30 person, ₹100 vehicle, 10 to 4 daily. Helpline 1926 is from the finished Nawabganj record. UPSTDC page also gives 8840811242 for the bungalow. DFO Kannauj phone not found. Kanpur airport 26.40,80.43. Greylag from Roundglass; not confirmed by a second source.\nSecond check 2026-12-31:\n- The ₹30 fee and the daily opening were credited to the district website. Both its English and Hindi pages were read and give no fee and no hours. They come from the Roundglass guide (2023), so the labels and warnings were changed.\n- Established changed from 1988 (Wikipedia) to 1989 (district website).\n- Kanpur airport distance 116 km added from the state eco-tourism board, which also confirms 38 km from Kannauj and names Greylag and Bar-headed Goose."
+}

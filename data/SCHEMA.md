@@ -114,6 +114,8 @@ If a fact could not be found on the web, the value is `null` — never a guess.
 ## Dates and trust
 
 - `collected_on` is the day the details were gathered, from any source.
+- `compared_on` is the date some details were compared with an official page, when not all of them could be
+  confirmed. Visitors then see "Partly checked". Leave it out once `last_verified` is set.
 - `last_verified` stays `null` until someone has opened the official page itself and
   compared timings and prices with it. A search-result excerpt does not count.
 - `booking.online` is `false` when the linked site is official but visits cannot be booked on it.

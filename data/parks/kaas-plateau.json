@@ -1,0 +1,300 @@
+{
+  "slug": "kaas-plateau",
+  "name": "Kaas Plateau of flowers, Satara",
+  "type": "conservation_reserve",
+  "designations": [
+    "Reserved forest",
+    "Part of the Western Ghats UNESCO World Heritage Site (2012)"
+  ],
+  "state": "Maharashtra",
+  "districts": [
+    "Satara"
+  ],
+  "center": {
+    "lat": 17.72,
+    "lng": 73.82
+  },
+  "area_sq_km": 10,
+  "established": null,
+  "summary": "A flat, rocky hilltop at about 1,200 metres that turns into a carpet of tiny wild flowers after the rains. It is 25 km from Satara. You walk along fenced paths in a timed slot during the short flower season, usually September to mid October. More than 850 kinds of flowering plant grow here, and some are found nowhere else. It is an easy walk for children.",
+  "forest_types": [
+    "grassland",
+    "semi_evergreen"
+  ],
+  "forest_notes": "Thin soil on hard red laterite rock, with small pools and seasonal grass. Patches of evergreen forest grow in the valleys around it.",
+  "flagship_species": [
+    "Wild balsams (Impatiens)",
+    "Topli karvi",
+    "Insect-eating sundews and bladderworts",
+    "Malabar Lark"
+  ],
+  "mammals": [
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Insect-eating plants (Drosera and Utricularia)",
+    "Ground orchids",
+    "Pipeworts (Eriocaulon)",
+    "Butterflies and bees",
+    "Frogs in the rock pools"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Malabar Lark",
+        "scientific": "Galerida malabarica"
+      },
+      {
+        "name": "Paddyfield Pipit",
+        "scientific": "Anthus rufulus"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Red-whiskered Bulbul",
+        "scientific": "Pycnonotus jocosus"
+      },
+      {
+        "name": "Indian Robin",
+        "scientific": "Copsychus fulicatus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Common Kestrel",
+        "scientific": "Falco tinnunculus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Barn Swallow",
+        "scientific": "Hirundo rustica",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and northern Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      9,
+      10,
+      11
+    ],
+    "sources": [
+      "https://roundglasssustain.com/habitats/kaas-plateau",
+      "https://iseeebirds.blogspot.com/2013/09/lark-among-wild-flowers.html",
+      "https://thebetterindia.com/8391/tbi-travel-conservation-kaas-maharashtras-very-own-valley-of-flowers/amp"
+    ]
+  },
+  "season": {
+    "open_months": [
+      9,
+      10
+    ],
+    "closed_period": "The flower fields open only for the flower season, usually from early or mid September to about 20 October. The exact dates are announced each August.",
+    "best_months": [
+      9,
+      10
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.punenow.com/kaas-plateau-to-open-for-2026-flowering-season-from-september-18-daily-visitor-limit-set-at-3000/",
+      "https://www.punenow.com/kaas-plateau-gets-ready-to-welcome-visitors-from-september-01-entry-fees-and-strict-daily-limits/",
+      "https://www.freepressjournal.in/lifestyle/kaas-plateau-to-reopen-on-september-1-check-registration-process-timings-visitor-guidelines-and-more-about-the-unesco-site",
+      "https://www.stayvista.com/blog/kaas-plateau-satara-2025-complete-guide/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Main ticket counter",
+      "lat": 17.72,
+      "lng": 73.82,
+      "zones": [
+        "Fenced flower fields",
+        "Kumudini lake (2 to 3 km walk)"
+      ],
+      "nearest_railway": {
+        "name": "Satara",
+        "code": "STR",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Pune Junction",
+        "code": "PUNE",
+        "distance_km": 125
+      },
+      "nearest_airport": {
+        "name": "Pune Airport",
+        "iata": "PNQ",
+        "distance_km": null
+      },
+      "highway": "NH 48 (Pune–Bengaluru) to Satara, then the Satara–Kaas road",
+      "nearest_town": "Satara (25 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Morning slot",
+        "time": "07:00–11:00",
+        "months": "Flower season, Sep and Oct",
+        "note": "Best light and the smallest crowds, but mist is common.",
+        "in_months": [
+          9,
+          10
+        ]
+      },
+      {
+        "name": "Midday slot",
+        "time": "11:00–15:00",
+        "months": "Flower season, Sep and Oct",
+        "note": "Flowers are fully open in the sun.",
+        "in_months": [
+          9,
+          10
+        ]
+      },
+      {
+        "name": "Afternoon slot",
+        "time": "15:00–18:00",
+        "months": "Flower season, Sep and Oct",
+        "note": "You must report between 15:00 and 16:00. Late arrivals are turned away.",
+        "in_months": [
+          9,
+          10
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person over 12",
+        "indian_inr": 200,
+        "foreigner_inr": null,
+        "note": "Said to include parking and the shuttle bus. Other reports give ₹50 to ₹150. Children under 12 were free in 2025. Foreign visitors should ask for their rate.",
+        "as_of": "News reports, 2026 season"
+      },
+      {
+        "item": "School pupil on a school trip",
+        "indian_inr": 40,
+        "foreigner_inr": null,
+        "note": "Weekdays only, with a letter from the principal.",
+        "as_of": "News reports, 2026 season"
+      },
+      {
+        "item": "Guide, up to 10 people, per hour",
+        "indian_inr": 200,
+        "foreigner_inr": null,
+        "note": null,
+        "as_of": "News reports, 2026 season"
+      }
+    ],
+    "extra_costs": "A taxi from Satara and back is extra. Take a rain jacket and shoes with good grip.",
+    "advance_booking_window": "Bookings usually open in late August. Only about 3,000 people are allowed each day, so weekend slots go fast.",
+    "booking": {
+      "official_url": null,
+      "authority": "Kaas joint forest management committee with the Satara Forest Department",
+      "note": "Weekend and holiday tickets have been sold only online. We give no web address, because we could not confirm a safe official site. Use only the address in that season's announcement from the Satara forest office. On weekdays you can pay at the counter.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Wait for the August announcement of the season dates, then book a weekday morning slot.",
+    "sources": [
+      "https://www.mypunepulse.com/kaas-plateau-flower-season-2026-dates-tickets-booking-and-travel-guide/",
+      "https://www.mypunepulse.com/kaas-plateau-2026-flower-season-dates-tickets-timings-and-rules-for-visitors/",
+      "https://www.freepressjournal.in/lifestyle/kaas-plateau-to-reopen-on-september-1-check-registration-process-timings-visitor-guidelines-and-more-about-the-unesco-site"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Kaas Hill Resort",
+        "address": "Jambhalmure, Yavateshwar, Satara 415002",
+        "phone": null,
+        "website": null,
+        "note": "On the road between Satara and the plateau."
+      },
+      {
+        "name": "Kaas Woods Resort",
+        "address": "Near Yavateshwar, Kaas–Satara Road, Satara",
+        "phone": null,
+        "website": null,
+        "note": "Hillside resort on the way up from Satara."
+      },
+      {
+        "name": "Kaas Holiday Resort",
+        "address": "Atali, Satara–Kaas Road",
+        "phone": null,
+        "website": null,
+        "note": "About 4 km from the plateau."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://site.outlookindia.com/traveller/?p=54263"
+    ]
+  },
+  "rules": [
+    "Stay on the marked path. One footstep can crush rare plants.",
+    "Never pick flowers or sit among them.",
+    "Carry no plastic, and take your litter back.",
+    "No drones without permission.",
+    "Hold small children's hands near the cliff edges."
+  ],
+  "confidence_notes": "The season moves with the rain. In 2026 one report said it would open on 1 September and another on 18 September, so check the dates before you book hotels. The peak lasts only two or three weeks. Fees reported for 2026 range from ₹50 to ₹200. Outside the season you will see bare rock and grass, not flowers.",
+  "research_notes": "Type: it is a reserved forest and World Heritage component, not a sanctuary; conservation_reserve chosen as the closest allowed value. kas.ind.in is named by several newspapers and guides, never by a government page seen, so official_url null and confirmed_official false. Online booking is compulsory on weekends. Fee: ₹200 mypunepulse 2026, others ₹150, and ₹50/₹100. Outlook Traveller's 'Kaas safari reopens' alert is about three years old and describes a sightseeing bus loop (Kaas Darshan), left out. kaas season close: 19 October 2026 (PuneNow), about 20 October (StayVista). Mammals are typical of the surrounding hills, no plateau checklist seen. 39 plants said to be found only here (Wikipedia). Malabar lark breeding notes left out. Kumudini lake opens later in the season in some years. Resort phones come from agent or old guide pages. Changes 2026-12-31: kas.ind.in opened today and says the 2026 season has officially ended, but its page also loads files with names like hello2.php and zz225.php from an upload folder, a strong sign of tampering. Address removed from visitor text; booking.online set false since no safe link can be given. Report-by time for the third slot corrected to 15:00-16:00. Alert added; take it out when 2027 dates are announced. Resort numbers removed (agent pages or an old guide) with the agent links. Centre checked with Wikipedia.",
+  "alert": "The 2026 flower season is over. The next one is expected around September 2027. Until then you will see bare rock and grass, not flowers."
+}

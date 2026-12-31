@@ -1,0 +1,381 @@
+{
+  "slug": "kambalakonda",
+  "name": "Kambalakonda Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Andhra Pradesh",
+  "districts": [
+    "Visakhapatnam"
+  ],
+  "center": {
+    "lat": 17.83,
+    "lng": 83.31
+  },
+  "area_sq_km": 70.7,
+  "established": 1970,
+  "summary": "Kambalakonda is a hilly green forest right on the edge of Visakhapatnam. It has no jeep safari. Families come to its eco park for shady walks, guided treks and birdwatching, close to the city zoo. Deer stay hidden and leopards have hardly been recorded for years. Birds, butterflies and lizards are what you will usually meet.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub",
+    "grassland"
+  ],
+  "forest_notes": "The Forest Department describes it as dry evergreen forest mixed with scrub and open meadows, growing on low hills near the sea.",
+  "flagship_species": [
+    "Indian Leopard",
+    "Indian Peafowl",
+    "Indian Paradise Flycatcher"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Ruddy Mongoose",
+      "scientific": "Urva smithii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Common Palm Civet",
+      "scientific": "Paradoxurus hermaphroditus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Rusty-spotted Cat",
+      "scientific": "Prionailurus rubiginosus",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Madras Treeshrew",
+      "scientific": "Anathana ellioti",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Rock Python",
+    "Indian Cobra",
+    "Russell's Viper",
+    "Indian Rat Snake",
+    "Bengal Monitor",
+    "Indian Chameleon"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Indian Paradise Flycatcher",
+        "scientific": "Terpsiphone paradisi"
+      },
+      {
+        "name": "Rufous Treepie",
+        "scientific": "Dendrocitta vagabunda"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Asian Green Bee-eater",
+        "scientific": "Merops orientalis"
+      },
+      {
+        "name": "Red-whiskered Bulbul",
+        "scientific": "Pycnonotus jocosus"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Painted Spurfowl",
+        "scientific": "Galloperdix lunulata"
+      },
+      {
+        "name": "White-bellied Sea Eagle",
+        "scientific": "Icthyophaga leucogaster"
+      },
+      {
+        "name": "Indian Golden Oriole",
+        "scientific": "Oriolus kundoo"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Pied Cuckoo",
+        "scientific": "Clamator jacobinus",
+        "kind": "summer_visitor",
+        "months_present": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Africa",
+        "flyway": "Asian–East African Flyway"
+      },
+      {
+        "name": "White Wagtail",
+        "scientific": "Motacilla alba",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kambalakonda_Wildlife_Sanctuary",
+      "https://indianbirds.in/pdfs/IB.4.5.157-159.pdf"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is published. April to June is hot, and paths get slippery in the rains.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://visakhapatnam.ap.gov.in/eco-tourism/",
+      "https://en.wikipedia.org/wiki/Kambalakonda_Wildlife_Sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Kambalakonda eco park entrance, opposite the zoo side of NH 16",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Eco park",
+        "Guided trekking trails"
+      ],
+      "nearest_railway": {
+        "name": "Simhachalam",
+        "code": "SCM",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Visakhapatnam Junction",
+        "code": "VSKP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Alluri Sitarama Raju International Airport, Bhogapuram",
+        "iata": "VTZ",
+        "distance_km": null
+      },
+      "highway": "NH 16 (Visakhapatnam to Srikakulam)",
+      "nearest_town": "Visakhapatnam"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Eco park visit",
+        "time": "09:00–16:30",
+        "months": "All year",
+        "note": "The district tourism page gives these hours. Arrive early, as mornings are cooler and better for birds."
+      },
+      {
+        "name": "Guided trek",
+        "time": "Starts about 06:00, takes about 3 hours",
+        "months": "All year",
+        "note": "Treks go with a guide in groups of up to 10. Arrange it with the ticket counter the day before, as the start is earlier than the eco park opening time."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": 10,
+        "foreigner_inr": null,
+        "note": "Child ₹5.",
+        "as_of": "District tourism page, undated, seen December 2026"
+      },
+      {
+        "item": "Guided trek, per group of up to 10",
+        "indian_inr": 150,
+        "foreigner_inr": null,
+        "note": "Includes a guide. The Forest Department's newer trek list shows trails near the zoo at ₹200, so the price may have changed.",
+        "as_of": "District tourism page, undated, seen December 2026"
+      }
+    ],
+    "extra_costs": "The district page puts a vehicle at ₹200, including entry for five people. A newspaper reports that the four-wheeler fee was raised to ₹1,000, so you may do better to park outside or come by cab. Zip lines and other rides cost extra.",
+    "advance_booking_window": null,
+    "first_step": "Ring the eco park counter on 0891-6452143 to check the fees and fix a trek time, then go early in the morning.",
+    "booking": {
+      "official_url": null,
+      "authority": "Andhra Pradesh Forest Department",
+      "note": "Buy tickets at the eco park counter. We know of no official website that takes bookings. The counter number on the district tourism page is 0891-6452143. Ask for a guide if you want to trek.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://visakhapatnam.ap.gov.in/eco-tourism/",
+      "https://www.hellovizag.in/place/kambalakonda-wildlife-sanctuary",
+      "https://thehansindia.com/news/cities/visakhapatnam/visakhapatnam-zoo-park-entry-fee-to-go-up-soon-780353",
+      "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/adventure-tourism-gains-more-ground-in-visakhapatnam-1917785",
+      "https://forests.ap.gov.in/trekandhra"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Radisson Blu Resort Visakhapatnam",
+        "address": "Survey No 106, Karthika Vanam, Rushikonda Beach Road, Visakhapatnam, Andhra Pradesh 530045",
+        "phone": "+91 891 667 7666",
+        "website": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-resort-visakhapatnam",
+        "note": "Beach resort at Rushikonda."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Treebo Trend Rushi Grand",
+        "address": "Pedda Rushikonda, BSR Nagar, Visakhapatnam, Andhra Pradesh 530045",
+        "phone": null,
+        "website": null,
+        "note": "Small hotel near Rushikonda beach."
+      },
+      {
+        "name": "Sai Priya Beach Resort",
+        "address": "Rushikonda, Visakhapatnam, Andhra Pradesh 530048",
+        "phone": null,
+        "website": null,
+        "note": "Simple resort by the beach."
+      },
+      {
+        "name": "The Bay Leaf Resort",
+        "address": "Sagar Nagar, Visakhapatnam, Andhra Pradesh",
+        "phone": null,
+        "website": null,
+        "note": "On the beach road between the city and Rushikonda."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Haritha Yatri Nivas (Andhra Pradesh Tourism)",
+        "address": "Opposite Appughar, Beach Road, Visakhapatnam, Andhra Pradesh",
+        "phone": "0891-2788820",
+        "website": null,
+        "note": "State tourism hotel. The number is the tourism central reservation office in the city."
+      }
+    ],
+    "sources": [
+      "https://www.radissonhotels.com/en-us/hotels/radisson-blu-resort-visakhapatnam",
+      "https://traveltriangle.com/blog/?p=782256",
+      "https://visakhapatnam.ap.gov.in/?p=2813",
+      "https://srikakulam.ap.gov.in/where-to-stay/"
+    ]
+  },
+  "rules": [
+    "Stay on the marked trails and go with a guide on longer treks.",
+    "Do not feed any animals.",
+    "Carry water and wear closed shoes, as snakes live here.",
+    "Take all plastic and rubbish home.",
+    "Leave before closing time."
+  ],
+  "confidence_notes": "Fees differ from place to place. The district page says ₹10 for an adult, while some visitors report ₹20 to ₹50, and the car fee may now be ₹1,000. The zoo across the road shuts on Mondays. The official page does not mention a weekly holiday for the eco park, but one guide does. Ring the counter before you go. Passenger flights moved from the old city airport to Bhogapuram in August 2026.",
+  "research_notes": "Fees and 09:00-16:30 hours from the district government page (undated). A Nov 2025 blog gives 09:00-17:00, closed Mondays, Rs 20-50; review site says Rs 30 adult and Rs 200 pp boating (boating not listed here because current status unclear; Nagaravanam upgrade with boating deck reported in Deccan Chronicle). Leopard absence for about ten years reported by Deccan Chronicle (1863092). Night-stay huts only planned. Airport move to Bhogapuram on 17 Aug 2026 with code VTZ: https://telanganatoday.com/commercial-flight-operation-begins-at-bhogapuram-airport and Air India press release. Haritha Beach Resort at Rushikonda was closed and replaced, so left out. Gate coordinates not found. Station codes and NH number are general knowledge. Dry evergreen forest is not in the allowed forest list, so mapped to dry_deciduous plus scrub and grassland. Dhole listed on Wikipedia but doubtful, left out. CHECK 2026-12-31: Trek slot corrected: district page says treks start about 06:00 and take 3 hours, not during eco park hours. Removed forests.ap.gov.in/kambalakonda.php, which now opens an error page. Removed aptourismhotels.in and a customer-care directory as sources because neither was shown to be official; the reservation number is on visakhapatnam and srikakulam district sites. Trek Andhra page (forests.ap.gov.in/trekandhra) lists Malludora, Gantanna-dora and Alluri trails near IGZP/Yendada, Rs 200, 05:00-15:00; not stated to be inside the sanctuary, no booking on it. Monday line reworded: the zoo is the one that shuts on Mondays (Hellovizag). District page read only through excerpts (certificate error), so last_verified stays null."
+}

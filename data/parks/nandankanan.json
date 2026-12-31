@@ -1,0 +1,329 @@
+{
+  "slug": "nandankanan",
+  "name": "Nandankanan Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary (1979)",
+    "Kanjia Lake is a Wetland of National Importance (2006)"
+  ],
+  "state": "Odisha",
+  "districts": [
+    "Khordha",
+    "Cuttack"
+  ],
+  "center": {
+    "lat": 20.4,
+    "lng": 85.81
+  },
+  "area_sq_km": 4.37,
+  "established": 1979,
+  "alert": null,
+  "summary": "Nandankanan is a small forest and lake on the edge of Bhubaneswar with a famous zoo inside it. The tigers, lions, bears, crocodiles and other big animals you see here are captive zoo animals, not wild ones. The truly wild part is the forest and Kanjia Lake, where birds, deer and other small animals live free. You walk around the zoo, ride a safari bus through large enclosures, and can take a boat, toy train or ropeway. It is a very easy day out with children.",
+  "forest_types": [
+    "moist_deciduous",
+    "wetland"
+  ],
+  "forest_notes": "A patch of natural moist deciduous forest around Kanjia Lake, next to the zoo and the botanical garden.",
+  "flagship_species": [
+    "Asian Openbill",
+    "Oriental Darter",
+    "Chital (Spotted Deer)"
+  ],
+  "mammals": [
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Common Palm Civet",
+      "scientific": "Paradoxurus hermaphroditus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "15 kinds of wild reptile and 20 kinds of frog and toad live free in the forest",
+    "96 kinds of butterfly"
+  ],
+  "birds": {
+    "species_count": 179,
+    "resident": [
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Black-crowned Night Heron",
+        "scientific": "Nycticorax nycticorax"
+      },
+      {
+        "name": "Common Myna",
+        "scientific": "Acridotheres tristis"
+      },
+      {
+        "name": "Red-vented Bulbul",
+        "scientific": "Pycnonotus cafer"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://www.nandankanan.org/free-living-animals.php",
+      "https://cza.nic.in/uploads/documents/reports/hindi/AR_nandankanan_2324.pdf"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No season closure. The park can shut at short notice for cyclones, as it did on 19 and 20 November 2026.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": "Monday",
+    "sources": [
+      "https://www.nandankanan.org/",
+      "https://nandankanan.org/LatestNewsDetails.php"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Main entrance, Nandankanan",
+      "lat": 20.4,
+      "lng": 85.81,
+      "zones": [
+        "Zoo",
+        "Safari buses",
+        "Kanjia Lake"
+      ],
+      "nearest_railway": {
+        "name": "Barang Junction",
+        "code": "BRAG",
+        "distance_km": 1
+      },
+      "major_railway": {
+        "name": "Bhubaneswar",
+        "code": "BBS",
+        "distance_km": 18
+      },
+      "nearest_airport": {
+        "name": "Biju Patnaik International, Bhubaneswar",
+        "iata": "BBI",
+        "distance_km": 20
+      },
+      "highway": null,
+      "nearest_town": "Bhubaneswar"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking",
+      "bus",
+      "boat"
+    ],
+    "first_step": "Buy your entry ticket on the official website, then pick any day except Monday.",
+    "slots": [
+      {
+        "name": "Summer hours",
+        "time": "07:30–17:30",
+        "months": "April to September",
+        "note": "Closed on Mondays.",
+        "in_months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "name": "Winter hours",
+        "time": "08:00–17:00",
+        "months": "October to March",
+        "note": "Closed on Mondays.",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, adult",
+        "indian_inr": 50,
+        "foreigner_inr": 100,
+        "note": "Adult means over 12.",
+        "as_of": "2026, park website"
+      },
+      {
+        "item": "Entry, child aged 3 to 12",
+        "indian_inr": 10,
+        "foreigner_inr": null,
+        "note": null,
+        "as_of": "2026, park website"
+      },
+      {
+        "item": "Safari bus, per person",
+        "indian_inr": 80,
+        "foreigner_inr": null,
+        "note": "Captive animals in large enclosures. About 45 minutes. An air-conditioned bus is ₹130.",
+        "as_of": "2026, park website"
+      },
+      {
+        "item": "Toy train, adult",
+        "indian_inr": 50,
+        "foreigner_inr": null,
+        "note": "Children pay ₹30. Trains run about every half hour from 09:30 to 16:30, with a break from 13:00 to 14:00.",
+        "as_of": "2026, park website"
+      },
+      {
+        "item": "Ropeway, adult",
+        "indian_inr": 135,
+        "foreigner_inr": null,
+        "note": "Children pay ₹85.",
+        "as_of": "2026, park website"
+      },
+      {
+        "item": "Family boat, up to six people",
+        "indian_inr": 150,
+        "foreigner_inr": null,
+        "note": "30 minutes.",
+        "as_of": "2026, park website"
+      }
+    ],
+    "extra_costs": "Parking is extra. For six hours, a two-wheeler pays ₹20 and a car pays ₹50.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://www.nandankanan.org/",
+      "authority": "Nandankanan Zoological Park, Odisha Forest, Environment and Climate Change Department",
+      "note": "Entry tickets are sold on the official website. You need to sign in there. Tickets are not refunded. Safari bus and ride tickets may only be sold at the counters inside, so go there soon after you arrive. Park office: 0674-2466075.",
+      "confirmed_official": true,
+      "online": true
+    },
+    "sources": [
+      "https://www.nandankanan.org/",
+      "https://www.nandankanan.org/tickets/",
+      "https://www.nandankanan.org/ticket.php",
+      "https://www.nandankanan.org/toy-train.php",
+      "https://www.nandankanan.org/ropeway.php",
+      "https://www.nandankanan.org/safari.php",
+      "https://nandankanan.org/mobile/locate-us.php",
+      "https://cza.nic.in/uploads/documents/zoos/information/hindi/212.pdf",
+      "https://odishabytes.com/nandankanan-zoo-near-bhubaneswar-reopens-know-how-to-book-tickets/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": "2026-12-31"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Mayfair Lagoon",
+        "address": "8-B Jaydev Vihar, Bhubaneswar, Odisha 751013",
+        "phone": "+91 92375 00101",
+        "website": "https://www.mayfairhotels.com/lagoon-bhubaneswar/",
+        "note": "Large luxury hotel in the city."
+      },
+      {
+        "name": "Trident Bhubaneswar",
+        "address": "CB-1 Nayapalli, Bhubaneswar, Odisha 751013",
+        "phone": "+91 674 230 1010",
+        "website": "https://www.tridenthotels.com/hotels-in-bhubaneswar/",
+        "note": "Luxury hotel in the city."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Panthanivas Bhubaneswar",
+        "address": "Lewis Road, Bhubaneswar, Odisha 751014",
+        "phone": "0674-2432314",
+        "website": null,
+        "note": "State tourism hotel in the old part of the city."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://khordha.odisha.gov.in/en/tourism/accommodation",
+      "https://www.mayfairhotels.com/lagoon-bhubaneswar/",
+      "https://www.tridenthotels.com/hotels-in-bhubaneswar/"
+    ]
+  },
+  "rules": [
+    "Do not feed or tease any animal",
+    "Do not tap on glass or lean over barriers",
+    "Leave food, polythene and large bags behind, as they are not allowed inside",
+    "Keep small children within reach near the lake",
+    "Watch your food around wild monkeys"
+  ],
+  "confidence_notes": "The park is closed on Mondays, so check your date first. Older notices show lower prices for the safari bus, so carry a little extra. Winter weekends and holidays are very crowded. Arrive at opening time if you want the safari bus, the train and the ropeway in one day. Rides can stop for repairs or bad weather.",
+  "research_notes": "Except for Wikipedia pages, sources were read as summaries and not opened in full (their hosts are blocked here), so prices, times and phones need a direct check. Mammals listed are only the free-living ones named on the park's own page, not zoo animals; ratel is also on that page but was left out as a doubtful visitor sighting. Zoo: 4,015 animals of 173 species in 2023-24. Bird count 179 from the 2023-24 report, older reports say 71. Safari bus was 65/100 in an older notice. Hours seen on a mirror of the official site and in a directory. Online ticketing from OdishaBytes and the refund note on the official site; WhatsApp ticket numbers conflict between sources and were left out. Whether safari tickets are sold online is unclear. Foreigner child rate not seen. Tourist cottages are day use only. Districts: the sanctuary sits on the Khordha and Cuttack border; Cuttack is included from map knowledge. Hotels reused from the Chandaka record. Second check, 31 December 2026: Official home page, ticket page and booking page opened: hours, Monday closure, all listed prices and the ticket link confirmed, so last_verified is set. Park phone changed to the one on the home page (0674-2466075). Car parking, safari length and the ban on food, polythene and baggage added from the ticket page. Mayfair and Trident numbers checked on the hotels' own sites; Mayfair changed. Venue directory links removed. Whether safari tickets are sold online stays unknown because the booking page needs a sign-in."
+}

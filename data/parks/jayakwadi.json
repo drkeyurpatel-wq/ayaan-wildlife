@@ -1,0 +1,343 @@
+{
+  "slug": "jayakwadi",
+  "name": "Jayakwadi Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Bird sanctuary (1986)",
+    "Important Bird Area"
+  ],
+  "state": "Maharashtra",
+  "districts": [
+    "Chhatrapati Sambhajinagar",
+    "Ahilyanagar"
+  ],
+  "center": {
+    "lat": 19.49,
+    "lng": 75.37
+  },
+  "area_sq_km": 341.05,
+  "established": 1986,
+  "summary": "A huge reservoir on the Godavari river at Paithan, about 50 km south of Chhatrapati Sambhajinagar. In winter its muddy edges and small islands fill with ducks, geese, waders and sometimes flamingos. There is no jeep safari. You watch from the dam and the shore, so bring binoculars.",
+  "forest_types": [
+    "wetland"
+  ],
+  "forest_notes": "Open shallow water, mudflats, about 30 small islands and farmland. There is very little forest.",
+  "flagship_species": [
+    "Bar-headed Goose",
+    "Greater Flamingo",
+    "Demoiselle Crane"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [
+    "Freshwater turtles",
+    "Many river fish"
+  ],
+  "birds": {
+    "species_count": 264,
+    "resident": [
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Eurasian Spoonbill",
+        "scientific": "Platalea leucorodia"
+      },
+      {
+        "name": "Red-naped Ibis",
+        "scientific": "Pseudibis papillosa"
+      },
+      {
+        "name": "Black-crowned Night Heron",
+        "scientific": "Nycticorax nycticorax"
+      },
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      },
+      {
+        "name": "Eurasian Coot",
+        "scientific": "Fulica atra"
+      },
+      {
+        "name": "Little Grebe",
+        "scientific": "Tachybaptus ruficollis"
+      },
+      {
+        "name": "Greater Flamingo",
+        "scientific": "Phoenicopterus roseus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau, Mongolia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and the Tibetan Plateau",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Pochard",
+        "scientific": "Aythya ferina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Demoiselle Crane",
+        "scientific": "Grus virgo",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "White Stork",
+        "scientific": "Ciconia ciconia",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Pin-tailed Snipe",
+        "scientific": "Gallinago stenura",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and northern Russia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jayakwadi_Bird_Sanctuary",
+      "https://www.keybiodiversityareas.org/en/site/factsheet/18267",
+      "https://www.lokmattimes.com/aurangabad/birds-from-russia-china-mongolia-and-kazakhstan-32745-waterbirds-of-79-species-recorded-at-jayakwadi",
+      "https://www.lokmattimes.com/aurangabad/250-bird-species-spotted-in-jayakwadi-sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No fixed closure is announced. The best birds are gone by April. Stay off the river below the dam when gates are opened in the rains.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/maharashtra/chhatrapati-sambhaji-nagar/jayakwadi-bird-sanctuary",
+      "https://thelivenagpur.com/2026/05/24/wildlife-sanctuaries-to-stay-open-for-tourists-during-monsoon/",
+      "https://www.thehitavada.com//Encyc/2026/7/23/monsoon-tourism-in-wildlife-sanctuaries-challenged-.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Paithan dam (Nath Sagar)",
+      "lat": 19.49,
+      "lng": 75.37,
+      "zones": [
+        "Dam wall and nearby shore"
+      ],
+      "nearest_railway": {
+        "name": "Aurangabad (Chhatrapati Sambhajinagar)",
+        "code": "CPSN",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Jalna",
+        "code": "J",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Chhatrapati Sambhajinagar (Aurangabad) Airport",
+        "iata": "IXU",
+        "distance_km": null
+      },
+      "highway": "Chhatrapati Sambhajinagar–Paithan road",
+      "nearest_town": "Paithan"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Birdwatching from the shore",
+        "time": "08:00–17:00",
+        "months": "All year, best Nov to Feb",
+        "note": "Some guides say sunrise to sunset. Early light is kindest for birds and photos."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "Hire a car for the day from Chhatrapati Sambhajinagar. Bring binoculars, as there are none to rent.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Forest Department (Wildlife), Chhatrapati Sambhajinagar",
+      "note": "There is no online ticket. Ask at the dam or in Paithan which bank has the most birds, and whether the dam wall is open to visitors that day.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Hire a car in Chhatrapati Sambhajinagar and reach the Paithan dam early in the morning.",
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/maharashtra/chhatrapati-sambhaji-nagar/jayakwadi-bird-sanctuary",
+      "https://trawell.in/maharashtra/aurangabad/jayakwadi-dam"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "MTDC Resort, Chhatrapati Sambhajinagar",
+        "address": "Railway Station Road, Chhatrapati Sambhajinagar 431005",
+        "phone": "0240-2331513",
+        "website": "https://www.mtdc.co/stays/mtdc-chhatrapati-sambhaji-nagar",
+        "note": "State tourism resort in the city, about an hour by car from the lake."
+      }
+    ],
+    "sources": [
+      "https://www.mtdc.co/stays/mtdc-chhatrapati-sambhaji-nagar"
+    ]
+  },
+  "rules": [
+    "Keep back from resting flocks and do not make them fly.",
+    "Watch out for deep mud at the edge.",
+    "No swimming.",
+    "Do not fly drones."
+  ],
+  "confidence_notes": "Bird numbers change with the water level. In a very full year the mudflats vanish and flamingos may stay away. Some tourism pages mention boat rides, but no operator is named, so do not plan on one. The Sant Dnyaneshwar garden beside the dam has been shut for repairs for years. Ask locally before you add it.",
+  "research_notes": "No entry fee seen; one page says the dam is free. January 2026 waterbird count: 32,745 birds of 79 species at 41 places. Species total 264 is the older forest department figure on the KBA page; Wikipedia says 300+. IBA survey in 2000 counted over 10,000 demoiselle cranes, current numbers unknown. Coordinates are those of the dam (Wikipedia). Aurangabad station code CPSN is on Wikipedia (old code AWB). MTDC phone conflicts: 0240-2331513 used, older page gives 0240-2343169. No hotels in Paithan with a source. Mammals and turtles are typical regional species, not from a checklist. Spoonbill, flamingo and coot numbers rise in winter. Dam record release on 28 September 2025. Garden: Free Press Journal, tender April 2026, reopening not confirmed. Distance of 50 km is general knowledge. Changes 2026-12-31: mahaforest sanctuary_detail pages now answer page not found, so removed as sources; details taken from them are unconfirmed. Wildlife office number 0240-2331027 removed: its source page is gone and an old listing prints 0240-331027. Area 34,105 ha confirmed by Lokmat Times. No late 2026 news on water level or birds."
+}

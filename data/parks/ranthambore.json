@@ -294,7 +294,7 @@
       5,
       6
     ],
-    "closed_period": "1 July – 30 September (monsoon). One travel source says some buffer zones may stay open depending on rain.",
+    "closed_period": "1 July – 30 September (monsoon). Zones 6 to 10 may stay open.",
     "best_months": [
       11,
       12,
@@ -303,8 +303,10 @@
       3,
       4
     ],
-    "weekly_closure": null,
+    "weekly_closure": "Zones 1 to 5 close every Wednesday, and zones 6 to 10 every Tuesday.",
     "sources": [
+      "https://forestrajasthan.com/safari-timings/",
+      "https://custom-pages.zipr.in/RTR/guidelines.html",
       "https://en.wikivoyage.org/wiki/Ranthambhore_National_Park",
       "https://www.tourism.rajasthan.gov.in/ranthambore.html",
       "https://www.tajhotels.com/en-in/hotels/taj-sawai-ranthambore/places-to-visit/ranthambore-tiger-safari"
@@ -372,7 +374,7 @@
         "name": "Morning",
         "time": "06:30–10:00",
         "months": "1–31 Oct and 1 Feb–31 Mar",
-        "note": "As listed on the Taj Sawai hotel page; not confirmed on a forest department page.",
+        "note": "The park calls these times approximate. Collect your boarding pass at least 45 minutes before.",
         "in_months": [
           2,
           3,
@@ -383,7 +385,7 @@
         "name": "Afternoon",
         "time": "14:30–18:00",
         "months": "1–31 Oct and 1 Feb–31 Mar",
-        "note": "Another travel site gives 07:00–10:30 for October mornings.",
+        "note": null,
         "in_months": [
           2,
           3,
@@ -426,7 +428,7 @@
       {
         "name": "Afternoon",
         "time": "15:00–18:30",
-        "months": "1 Apr–16 May",
+        "months": "1 Apr–15 May",
         "note": null,
         "in_months": [
           4,
@@ -436,7 +438,7 @@
       {
         "name": "Afternoon",
         "time": "15:30–19:00",
-        "months": "17 May–30 Jun",
+        "months": "16 May–30 Jun",
         "note": null,
         "in_months": [
           5,
@@ -468,25 +470,29 @@
       }
     ],
     "extra_costs": "Not confirmed. Agents and hotels add their own service charge on top of the official fare.",
-    "advance_booking_window": "Reported as opening 90 days ahead (Wikivoyage and travel guides); other sites say up to 365 days. Not confirmed on an official page.",
+    "advance_booking_window": "Up to 90 days ahead, in blocks that open at 12 noon: 1 February for April to June, 1 August for October to December, and 1 November for January to March. A full gypsy can be booked 7 days ahead at a higher rate (Tatkal, 11:00). Next-morning and same-afternoon seats go on sale daily at 10:00.",
     "booking": {
-      "official_url": "https://forest.rajasthan.gov.in/content/raj/forest/en/citizen-services/safari-zoo-ticket-booking.html",
+      "official_url": "https://booking.forestrajasthan.com/",
       "authority": "Rajasthan Forest Department",
-      "note": "Start from this Forest Department page. Booking may run on fmdss.forest.rajasthan.gov.in (Rajasthan SSO login), obms-tourist.rajasthan.gov.in or booking.forestrajasthan.com, which a September 2026 news report says police named as authorised. We could not confirm which is current. Some private sites look official. Every visitor must carry photo ID. Bookings are reported as non-refundable. Wildlife office: 07462-220105 (may be out of date)."
+      "note": "The Forest Department's website sends Ranthambore visitors to this booking site. Many look-alike sites take money, so use only this address. The code to log in comes by WhatsApp or SMS. Upload the full ID you will carry, not a masked Aadhaar or a DigiLocker screenshot. Foreign visitors need a passport. Tickets are non-refundable. The site's help number is +91 94614 12641.",
+      "confirmed_official": true
     },
     "sources": [
+      "https://booking.forestrajasthan.com/",
+      "https://forestrajasthan.com/safari-timings/",
+      "https://forestrajasthan.com/how-to-book/",
+      "https://custom-pages.zipr.in/RTR/guidelines.html",
       "https://www.patrika.com/en/sawai-madhopur-news/ranthambore-tiger-safari-gets-costlier-with-10-fee-hike-20465999",
       "https://www.etvbharat.com/en/state/rajasthan-forest-department-hikes-entry-fees-for-ranthambore-sariska-by-10-percent-enn26040104436",
       "https://theprint.in/india/jungle-safari-in-rajasthan-to-become-costly-from-april-1/2893461",
       "https://www.tajhotels.com/en-in/hotels/taj-sawai-ranthambore/places-to-visit/ranthambore-tiger-safari",
       "https://forest.rajasthan.gov.in/content/raj/forest/en/citizen-services/safari-zoo-ticket-booking.html",
-      "https://fmdss.forest.rajasthan.gov.in/",
-      "https://obms-tourist.rajasthan.gov.in/",
       "https://www.freepressjournal.in/india/ranthambore-tourism-season-rajasthan-police-launches-24x7-tourist-helpline-from-october-1",
       "https://en.wikivoyage.org/wiki/Ranthambhore_National_Park"
     ],
     "last_verified": null,
-    "collected_on": "2026-12-30"
+    "collected_on": "2026-12-30",
+    "compared_on": "2026-12-31"
   },
   "stays": {
     "premium": [
@@ -560,11 +566,12 @@
     ]
   },
   "rules": [
-    "Carry the original photo ID used for the booking for every visitor",
-    "Vehicle, guide and zone are allotted by the forest department",
-    "Reach the boarding/permit point well before entry time (the Taj page advises 45 minutes)",
-    "Confirmed bookings are reported as non-refundable"
+    "Carry the original photo ID you uploaded when booking, for every visitor",
+    "Mobile phones are not allowed in core zones 1 to 5",
+    "Vehicle, guide and seat are allotted by the forest department",
+    "Collect your boarding pass at least 45 minutes before entry",
+    "Tickets are non-refundable and cannot be passed to someone else"
   ],
-  "confidence_notes": "We could not confirm which government site takes Ranthambore bookings today, so start from the Forest Department page or phone the wildlife office. Some guides say booking opens 90 days ahead and others say up to 365 days, so check early. Safari timings come from a hotel's page, so follow the time on your ticket. One travel site says the park closes every Wednesday, so check before booking that day.",
-  "research_notes": "Area: Wikipedia gives 1,334 sq km for the reserve including Kailadevi and Sawai Man Singh sanctuaries (core about 275 sq km); an NTCA report gives 1,473 sq km (1,113 core + 360 buffer); the national park proper is about 274.5 sq km. Tiger reserve year is 1973 in most sources, 1974 on Wikipedia. Weekly closure: one travel site says the park is closed every Wednesday; not confirmed, so left null. Safari timings come from a hotel page, not the department. Gate names, gate coordinates, the Jaipur airport distance and the highway were not found on any page — left null (centre point is approximate). Advance-booking window conflicts (90 vs 365 days). Official booking system is uncertain between FMDSS, OBMS and booking.forestrajasthan.com — see booking.note. Mammal list and sighting chances, and all migrant birds except Black Stork (BirdLife: 30–40 winter here) and Sarus Crane (BirdLife: resident), are from general knowledge of the region rather than a park list; check against the eBird hotspot list. Bird count: eBird hotspot 342, BirdLife 272 (older). Budget hotels were not checked for ratings; no homestay with a verifiable address was found."
+  "confidence_notes": "The timings, weekly closures and booking dates are on the official booking site. It shows fares only while you book, so the fares here come from news reports of the April 2026 rise. Check the price on the booking site before you pay. Phones are not allowed in the core zones.",
+  "research_notes": "Area: Wikipedia gives 1,334 sq km for the reserve including Kailadevi and Sawai Man Singh sanctuaries (core about 275 sq km); an NTCA report gives 1,473 sq km (1,113 core + 360 buffer); the national park proper is about 274.5 sq km. Tiger reserve year is 1973 in most sources, 1974 on Wikipedia. Weekly closure: one travel site says the park is closed every Wednesday; not confirmed, so left null. Safari timings come from a hotel page, not the department. Gate names, gate coordinates, the Jaipur airport distance and the highway were not found on any page — left null (centre point is approximate). Advance-booking window conflicts (90 vs 365 days). Official booking system is uncertain between FMDSS, OBMS and booking.forestrajasthan.com — see booking.note. Mammal list and sighting chances, and all migrant birds except Black Stork (BirdLife: 30–40 winter here) and Sarus Crane (BirdLife: resident), are from general knowledge of the region rather than a park list; check against the eBird hotspot list. Bird count: eBird hotspot 342, BirdLife 272 (older). Budget hotels were not checked for ratings; no homestay with a verifiable address was found. Official check, 31 December 2026: the OBMS booking site was refusing visits, so nothing here has been compared with an official page. Second check, 31 December 2026: the booking site's home page was refused, and no Ranthambore page address was known, so still nothing official has been compared. Third check, 31 December 2026: forest.rajasthan.gov.in links Ranthambore bookings to forestrajasthan.com. Timings, weekly closures, booking calendar and ID rules read there. Fares are not published outside checkout, so last_verified stays null."
 }

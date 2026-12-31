@@ -1,0 +1,263 @@
+{
+  "slug": "koundinya",
+  "name": "Koundinya Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Elephant Reserve",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Andhra Pradesh",
+  "districts": [
+    "Chittoor"
+  ],
+  "center": {
+    "lat": 13.03,
+    "lng": 78.65
+  },
+  "area_sq_km": 357.6,
+  "established": 1990,
+  "summary": "Koundinya was set up to protect wild elephants, on dry hills where Andhra Pradesh meets Tamil Nadu and Karnataka. There is no jeep safari we can confirm. The best outing for families is the elephant camp at Musalimadugu near Palamaner, on the edge of the sanctuary, where trained elephants live with their keepers. Waterfalls such as Kaigal are a second reason to come in the rainy season.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Southern dry deciduous forest and thorn scrub on rugged hills, cut by the Koundinya and Kaigal streams.",
+  "flagship_species": [
+    "Asian Elephant",
+    "Sloth Bear",
+    "Yellow-throated Bulbul"
+  ],
+  "mammals": [
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Gray Slender Loris",
+      "scientific": "Loris lydekkerianus",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Star Tortoise"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Yellow-throated Bulbul",
+        "scientific": "Pycnonotus xantholaemus"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Koundinya_Wildlife_Sanctuary",
+      "https://www.keybiodiversityareas.org/site/factsheet/18021"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is published. March to May is hot and dry. The waterfalls run best during and just after the rains.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.trawell.in/andhra/horsley-hills/kaundinya-wildlife-sanctuary",
+      "https://chittoor.ap.gov.in/tourist-place/kaigal-waterfalls/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Palamaner, for the Musalimadugu elephant camp about 9 km away",
+      "lat": 13.2,
+      "lng": 78.75,
+      "zones": [
+        "Elephant camp"
+      ],
+      "nearest_railway": {
+        "name": "Kuppam",
+        "code": "KPN",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Katpadi Junction",
+        "code": "KPD",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Tirupati Airport",
+        "iata": "TIR",
+        "distance_km": null
+      },
+      "highway": "NH 69 or NH 42 to Palamaner",
+      "nearest_town": "Palamaner"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Elephant camp, morning session",
+        "time": "One hour in the morning",
+        "months": "All year",
+        "note": "One-hour sessions were the plan announced in May 2026. The real start times are not published. Ask in Palamaner the day before."
+      },
+      {
+        "name": "Elephant camp, evening session",
+        "time": "One hour in the evening",
+        "months": "All year",
+        "note": "One-hour sessions were the plan announced in May 2026. The real start times are not published. Ask in Palamaner the day before."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Elephant camp entry, per adult",
+        "indian_inr": 50,
+        "foreigner_inr": null,
+        "note": "Child ₹30. This is the fee proposed in May 2026. The price charged now may differ.",
+        "as_of": "Newspaper report, May 2026"
+      }
+    ],
+    "extra_costs": "In November 2026 a newspaper reported about ₹4.5 lakh earned from 9,784 visitors in two months, so tickets are cheap. No official price list is online.",
+    "advance_booking_window": null,
+    "first_step": "Ask at the forest office in Palamaner for the elephant camp session times, then plan the day around one of them.",
+    "booking": {
+      "official_url": null,
+      "authority": "Andhra Pradesh Forest Department, Chittoor",
+      "note": "Buy tickets at the elephant camp. There is no official online booking that we know of. Walking inside the forest is a different matter. Wild elephants are dangerous, so go only if the Forest Department agrees and sends a guide.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/musalimadugu-elephant-camp-draws-9784-visitors-in-2-months-2004931",
+      "https://www.deccanchronicle.com/southern-states/andhra-pradesh/kumkis-to-give-ecotourism-push-to-the-elephant-camp-near-palamaner-1957996"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Haritha Hill Resort, Horsley Hills (Andhra Pradesh Tourism)",
+        "address": "Horsley Hills, near Madanapalle, Andhra Pradesh",
+        "phone": "0891-2788820",
+        "website": null,
+        "note": "State tourism resort at a cool hill station north of Palamaner. The number is the tourism central reservation office in Visakhapatnam."
+      }
+    ],
+    "sources": [
+      "https://yatradham.org/horsley-hills-haritha-hill-resort-aptdc.html",
+      "https://visakhapatnam.ap.gov.in/?p=2813",
+      "https://srikakulam.ap.gov.in/where-to-stay/"
+    ]
+  },
+  "rules": [
+    "Never walk or picnic in the forest on your own. Wild elephant herds move here, mostly from dusk to dawn.",
+    "At the camp, stand where the keepers tell you and do not feed or touch an elephant unless they say so.",
+    "If you see a wild elephant on the road, stop far back and wait.",
+    "Do not swim below the waterfalls after rain.",
+    "No drones, loud music or flash near the elephants."
+  ],
+  "confidence_notes": "The elephant camp shut to the public for a while in its first year and reopened later in 2026. Its session times and final ticket price are not on an official website, and the ₹50 and ₹30 fees are what officials planned. Older guides list sanctuary hours, entry fees and a ₹500 jeep, but they disagree, so do not count on them. Check with the forest office in Palamaner first.",
+  "research_notes": "Musalimadugu camp inaugurated 9 Nov 2025; 9,784 visitors and Rs 4.5 lakh in two months per Deccan Chronicle (2026). Gate coordinates are those of Palamaner town (Wikipedia), not the camp itself. Unofficial sanctuary hours conflict: 06-18, 07-17, 07-18; fees Rs 20/10/80 foreigner vs none. Kaigal falls: 40 ft, 28 km from Palamaner, 80 km from Chittoor. Palamaner hotels HSM Grand and EV Royal Inn seen by name only, no address, so left out. Area 357.6 vs 360 sq km on two AP Forest Department pages. AP Forest page also lists nilgai. No detailed bird survey exists per BirdLife; peafowl and roller are general knowledge. Bengaluru airport is an alternative. Station codes and NH numbers general knowledge. Seasonal effect of elephants moving not documented. CHECK 2026-12-31: Fees and one-hour sessions dated to the plan of 20 May 2026 (Deccan Chronicle 1957996), which also says public entry had been stopped for lack of facilities. Visitor numbers dated to 16 November 2026 (Deccan Chronicle 2004931), when the camp was open again. A rogue wild elephant was caught near Palamaner in July 2026, so the safety rules stay. Removed forests.ap.gov.in/kaundinya.php: the site was rebuilt and its sister pages open an error page. Removed aptourismhotels.in as a source, not shown to be official. Map point, area and year match Wikipedia."
+}

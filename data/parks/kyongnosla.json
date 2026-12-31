@@ -1,0 +1,390 @@
+{
+  "slug": "kyongnosla",
+  "name": "Kyongnosla Alpine Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary (1977)",
+    "Important Bird Area (BirdLife), with Tsomgo"
+  ],
+  "state": "Sikkim",
+  "districts": [
+    "Gangtok"
+  ],
+  "center": {
+    "lat": 27.38,
+    "lng": 88.74
+  },
+  "area_sq_km": 31,
+  "established": 1977,
+  "summary": "High mountain slopes along the road from Gangtok to Tsomgo Lake and Nathu La, about 31 km from town. Most families see it from the car on a day trip to the lake, with stops at the Kyongnosla waterfall and viewpoints. From May to September the meadows fill with primulas, poppies and rhododendrons. Walking inside the sanctuary needs a separate forest permit. There is no jeep safari.",
+  "forest_types": [
+    "alpine",
+    "montane_temperate"
+  ],
+  "forest_notes": "Silver fir, juniper and rhododendron, opening into alpine meadows from about 3,300 to 4,100 metres.",
+  "flagship_species": [
+    "Red Panda",
+    "Himalayan Black Bear"
+  ],
+  "mammals": [
+    {
+      "name": "Siberian Weasel",
+      "scientific": "Mustela sibirica",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Royle's Pika",
+      "scientific": "Ochotona roylei",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Yellow-throated Marten",
+      "scientific": "Martes flavigula",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Red Fox",
+      "scientific": "Vulpes vulpes",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Red Panda",
+      "scientific": "Ailurus fulgens",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Takin",
+      "scientific": "Budorcas taxicolor",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Alpine Musk Deer",
+      "scientific": "Moschus chrysogaster",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 230,
+    "resident": [
+      {
+        "name": "Blood Pheasant",
+        "scientific": "Ithaginis cruentus"
+      },
+      {
+        "name": "Himalayan Monal",
+        "scientific": "Lophophorus impejanus"
+      },
+      {
+        "name": "Golden Eagle",
+        "scientific": "Aquila chrysaetos"
+      },
+      {
+        "name": "Himalayan Griffon",
+        "scientific": "Gyps himalayensis"
+      },
+      {
+        "name": "Yellow-billed Chough",
+        "scientific": "Pyrrhocorax graculus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "passage_migrant",
+        "months_present": [
+          10,
+          11,
+          3,
+          4
+        ],
+        "comes_from": "Tibetan Plateau and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Tufted Duck",
+        "scientific": "Aythya fuligula",
+        "kind": "passage_migrant",
+        "months_present": [
+          10,
+          11,
+          3,
+          4
+        ],
+        "comes_from": "Northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Fire-tailed Sunbird",
+        "scientific": "Aethopyga ignicauda",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in lower forests of the eastern Himalaya",
+        "flyway": "Himalayan altitudinal"
+      }
+    ],
+    "best_birding_months": [
+      4,
+      5,
+      6,
+      10,
+      11
+    ],
+    "sources": [
+      "https://www.keybiodiversityareas.org/site/factsheet/18373",
+      "https://datazone.birdlife.org/site/factsheet/kyongnosla-alpine-sanctuary--tsomgo--tamze--chola-complex-iba-india/text",
+      "http://sikkimforest.gov.in/docs/IBA/sk5.pdf"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No fixed closing dates. Heavy snow from December to March can shut the road for a day or two at a time, and landslides can block it from June to September.",
+    "best_months": [
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://discoverwithdheeraj.com/sikkim-in-winter-2026-27/",
+      "https://discoverwithdheeraj.com/gangtok-nathu-la-travel-guide/",
+      "https://gangtokdistrict.nic.in/secondary-attractions/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Gangtok (3rd Mile check post, start of the Tsomgo road)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Road to Kyongnosla, Tsomgo and Nathu La"
+      ],
+      "nearest_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bagdogra (Siliguri)",
+        "iata": "IXB",
+        "distance_km": null
+      },
+      "highway": "NH 310",
+      "nearest_town": "Gangtok"
+    },
+    {
+      "name": "Kyongnosla, on the Tsomgo road",
+      "lat": 27.38,
+      "lng": 88.73,
+      "zones": [
+        "Waterfall",
+        "Alpine meadows"
+      ],
+      "nearest_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bagdogra (Siliguri)",
+        "iata": "IXB",
+        "distance_km": null
+      },
+      "highway": "NH 310",
+      "nearest_town": "Gangtok (about 31 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Day trip from Gangtok to Kyongnosla and Tsomgo",
+        "time": "Leave Gangtok by about 7:30 or 8:00 am",
+        "months": "All year, when the road is open",
+        "note": "The drive to the lake takes about two hours. The weather often turns bad in the afternoon, so go early."
+      },
+      {
+        "name": "Walk inside the sanctuary",
+        "time": null,
+        "months": "May–Oct",
+        "in_months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "note": "Only with a Forest Department permit and a guide. The air is thin, so go slowly."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Sanctuary entry, per person",
+        "indian_inr": 100,
+        "foreigner_inr": 500,
+        "note": "Children under 10 and students pay ₹50. For walking inside the sanctuary, not for driving past.",
+        "as_of": "State forest fee notice, September 2024"
+      },
+      {
+        "item": "Shared vehicle to Tsomgo Lake, per person",
+        "indian_inr": 1000,
+        "foreigner_inr": null,
+        "note": "Quoted as ₹800 to ₹1,000 with the permit included.",
+        "as_of": "2026 travel guide"
+      },
+      {
+        "item": "Tourist vehicle entry fee, five-seat car above 1,000 cc",
+        "indian_inr": 1500,
+        "foreigner_inr": 1500,
+        "note": "₹2,500 for a vehicle with 6 to 10 seats. Ask your operator if this is in the price you were quoted.",
+        "as_of": "From 1 January 2027"
+      },
+      {
+        "item": "Sikkim visitor entry fee, per person",
+        "indian_inr": 50,
+        "foreigner_inr": 50,
+        "note": "A separate state fee, usually collected by your hotel. It lasts up to 30 days. Children under five are free.",
+        "as_of": "Since March 2025"
+      }
+    ],
+    "extra_costs": "Warm clothes and boots can be hired on the way to the lake.",
+    "advance_booking_window": "Apply at least one day before",
+    "first_step": "Give a registered Gangtok tour operator your photo ID and two photos at least a day ahead, so they can arrange the permit and vehicle.",
+    "booking": {
+      "official_url": null,
+      "authority": "Government of Sikkim. Road permits go through registered tour operators to the 3rd Mile check post, and the Forest Department permits walks in the sanctuary",
+      "note": "Everyone needs a Protected Area Permit for this road. A registered operator applies at least a day before, and you cannot get one on the spot. Foreign visitors may go as far as Tsomgo Lake, not Nathu La. A new online permit system for operators is planned from January 2027.",
+      "online": false,
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://www.sikkim.gov.in/department/departmentmenudetails?url=Menu%3Dtourism-civil-aviation-department%2Fgeneral-info",
+      "https://discoverwithdheeraj.com/gangtok-nathu-la-travel-guide/",
+      "https://discoverwithdheeraj.com/sikkim-in-winter-2026-27/",
+      "https://discoverwithdheeraj.com/sikkim-permits-rap-pap-ilp-guide/",
+      "https://www.darjeeling-tourism.com/darj_000103.htm",
+      "https://gangtokdistrict.nic.in/secondary-attractions/",
+      "http://www.sikkimforest.gov.in/docs/Forest%20Royalty%20Rates%20and%20Fees%20Sep%202024.pdf",
+      "https://www.outlooktraveller.com/News/sikkim-to-increase-tourist-vehicle-entry-fees-from-january-1-2027-check-new-charges",
+      "https://www.sentinelassam.com/breakingnews/sikkim-revises-tourist-vehicle-entry-fees-from-1st-january-2027",
+      "https://www.outlooktraveller.com/News/sikkim-set-to-launch-qr-based-permits-for-high-altitude-areas-like-nathula-and-lachen",
+      "https://theprint.in/india/sikkim-govt-starts-charging-rs-50-as-entry-fees-for-tourists/2548479",
+      "https://ddnews.gov.in/en/sikkim-to-introduce-integrated-online-permit-system-for-tourists-from-jan/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The Royal Plaza",
+        "address": "Upper Syari, Gangtok",
+        "phone": "+91 3592 280032",
+        "website": null,
+        "note": null
+      },
+      {
+        "name": "Sinclairs Gangtok",
+        "address": "Gangtok",
+        "phone": "+91 70032 07937",
+        "website": null,
+        "note": null
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Sagorika",
+        "address": "Upper Arithang Road, Gangtok",
+        "phone": "+91 3592 206958",
+        "website": null,
+        "note": null
+      },
+      {
+        "name": "Gangtok Drift",
+        "address": "Tadong, Gangtok",
+        "phone": "+91 3592 231324",
+        "website": null,
+        "note": null
+      },
+      {
+        "name": "Hotel Tashi Delek",
+        "address": "MG Marg, Gangtok",
+        "phone": "+91 3592 202991",
+        "website": null,
+        "note": "In the middle of town, and costs more than the other two."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://www.windhorsetours.com/hotels/hotel-tashi-delek",
+      "https://www.successfulmeetings.com/Meeting-Event-Venues/Gangtok-India/Convention-Hotel/Sinclairs-Gangtok-p56816948",
+      "https://www.northstarmeetingsgroup.com/Meeting-Event-Venues/Gangtok-India/Convention-Hotel/The-Royal-Plaza-p52548801",
+      "https://www.windhorsetours.com/hotels/gangtok-drift",
+      "https://www.darjeeling-tourism.com/darj_00011b.htm"
+    ]
+  },
+  "rules": [
+    "Carry your permit and photo ID",
+    "Do not leave the road without forest permission",
+    "Do not pick flowers or medicinal plants",
+    "Do not take photos of army posts",
+    "Bring back all your litter"
+  ],
+  "confidence_notes": "Vehicle charges change on 1 January 2027 and permit steps may too, so ask your operator for the full cost in writing. Snow can cancel your day, so keep a spare day and expect to apply again. The road climbs very quickly from Gangtok to over 3,700 metres. Rest a day in Gangtok first, and ask a doctor before taking babies or anyone with heart or breathing problems. Ask the Forest Department what is open before planning a walk.",
+  "research_notes": "ESTABLISHED: 1977; some pages say 1984. PERMIT AUTHORITY: applications go through the 3rd Mile check post per the state tourism information page; the issuing office was not confirmed. FOREST PERMIT: district and travel pages say a special permit is needed for the sanctuary; no page explains how a tourist books a walk. FEES: 2024 notice is a poor scan; another page has ₹50/₹100. VEHICLE FEE: Home Department notification 23 November 2026, seen in Outlook Traveller and The Sentinel. ROAD: closed by snow 21 March 2026 for example. HEIGHT 3,292-4,116 m; Tsomgo at about 3,750 m. BIRDS: 230 is for the whole Kyongnosla-Tsomgo-Tamze-Chola complex; ducks are now seldom seen at Tsomgo because of crowds. Himalayan Marmot was released in the area, so it is not listed. Chough, griffon and pika sighting chances are regional knowledge. COORDINATES of the roadside point approximate. Boots and warm clothing hire is general knowledge. Health line is general advice. SECOND CHECK 2026-12-31: FEE NOTICE of 12 September 2024 opened and is clear: adult ₹100, child under 10 ₹50, student ₹50, foreigner ₹500, DSLR ₹200, video or GoPro ₹1,500, drone ₹2,500, tent ₹200 in sanctuaries (₹500 is for reserve forests), parking ₹100 for a light vehicle. Child and student rates added. Vehicle fee ₹1,500 and ₹2,500 confirmed (notification 127/Home/2026, from 1 January 2027). Online permits: December 2026 reports say planned from January, for registered operators only, so the wording was softened. Centre not checked against a second map source."
+}

@@ -368,7 +368,7 @@
         "name": "Forest Department boat",
         "time": "09:00–17:00",
         "months": "All year",
-        "note": "About 30 minutes from Vellappara jetty, with views of the dams and the Vaishali cave. One boat with 18 seats."
+        "note": "About 30 minutes from Vellappara jetty, with views of the dams and the Vaishali cave. One boat with 18 seats. Runs every day, weather allowing."
       },
       {
         "name": "Bamboo rafting",
@@ -386,16 +386,9 @@
     "prices": [
       {
         "item": "Forest Department boat, adult",
-        "indian_inr": 170,
-        "foreigner_inr": 170,
-        "note": "Child under 12 ₹95. A May 2026 news report gave ₹178 for adults and ₹85 for children.",
-        "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
-      },
-      {
-        "item": "Entry fee, adult",
-        "indian_inr": 30,
-        "foreigner_inr": null,
-        "note": "Child under 15 ₹15. Ask if this is added to the boat fare.",
+        "indian_inr": 200,
+        "foreigner_inr": 340,
+        "note": "Child under 15 pays ₹110. A May 2026 news report gave ₹178 for adults.",
         "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
       },
       {
@@ -414,12 +407,12 @@
       }
     ],
     "extra_costs": "Trek prices and rates for foreign visitors on the raft and at the dam are not published clearly.",
-    "advance_booking_window": null,
+    "advance_booking_window": "Online boat bookings open 45 days ahead and close 24 hours before the 09:00 opening",
     "booking": {
       "official_url": "https://ecotourism.forest.kerala.gov.in/propertydetail/198",
       "authority": "Idukki Wildlife Division, Kerala Forest and Wildlife Department",
       "online": true,
-      "note": "The forest site lists boating and rafting here. If online booking is shut, buy tickets at the Vellappara centre. Be there half an hour early. Wildlife Warden, Idukki: +91 4862 232271. For the dam walk, book at https://www.keralahydeltourism.com/. Numbers are limited each day, so book that part ahead.",
+      "note": "Book the boat here at least a day ahead, or buy tickets at the Vellappara centre. Be there half an hour early. Boat booking: +91 8547603187. Wildlife Warden, Idukki: +91 4862 232271. For the dam walk, book at https://www.keralahydeltourism.com/. Numbers are limited each day, so book that part ahead.",
       "confirmed_official": true
     },
     "sources": [
@@ -430,10 +423,12 @@
       "https://www.onmanorama.com/travel/travel-news/2026/12/31/idukki-dam-tourism-holidays.html",
       "https://www.onmanorama.com/news/kerala/2026/12/29/idukki-dam-christmas-tourism-surge.html",
       "http://old.forest.kerala.gov.in/index.php?option=com_content&task=view&id=89&Itemid=282",
-      "https://www.dtpcidukki.com/destination/idukki-wildlife-sanctuary"
+      "https://www.dtpcidukki.com/destination/idukki-wildlife-sanctuary",
+      "https://ecotourism.forest.kerala.gov.in/refund"
     ],
     "collected_on": "2026-12-31",
-    "last_verified": null
+    "last_verified": null,
+    "compared_on": "2026-12-31"
   },
   "stays": {
     "premium": [
@@ -482,6 +477,6 @@
     "No phones or cameras where dam staff do not allow them",
     "No plastic or littering"
   ],
-  "confidence_notes": "The boat fare is ₹170 on the forest site and ₹178 in a 2026 news report, and entry may be extra, so carry a little more. There is only one boat, so expect a wait on holidays. Boats, rafts and the dam walk stop on heavy rain alert days, as happened in August 2026. Phone first from June to November.",
-  "research_notes": "FARES: a second forest site lists ₹155 Indian, ₹50 child and ₹305 foreign for a package under an Idukki page that mixes in Thattekad packages; not used because it may be a Thattekad trail. RAFTING: Onmanorama's text says 'forty rupees', Kerala Kaumudi says ₹400. DAM: Idukki Dam opening dates come from an Onmanorama report dated 31 December 2026; a daily cap of 1,248 people was reported on 29 December. AREA: 70, 77 or 105.36 sq km; the Forest Department total of 105.36 includes about 33 sq km of water. BIRDS: 219 is an old baseline; a 2025 survey added 14 species. KOTTAYAM is 84.6 km by the district site. The Vairamani islet is a bird breeding place and is left out on purpose. The warden's landline comes from an older Forest Department page. The advice about shutters and rain, and the phone and camera rule at the dam, are cautious general advice and not quotes from an official page. Season best months: sources say December to April; October and November were added for the wider hill season. Coordinates, station and airport codes, highway numbers, IUCN categories, some road distances, reptile lists, parts of the mammal and resident bird lists, sighting chances and migrant months are general reference details, approximate, and were not each confirmed on a page. All web facts except those from Wikipedia and incredibleindia.gov.in were read as summaries of the pages, not on the pages themselves. CHECKED 31 December 2026: Warden landline regrouped to STD code 04862 (same digits). Added that boats and dam visits stop on rain alert days (Onmanorama 3 December 2026; forest page says boating depends on weather alerts). Booking note softened: forest page describes boating and rafting and the package list has a Book Package button, but live boat booking was not seen and the older portal showed some activities closed. Centre, area, year, mammals and dam hours agree with other sources."
+  "confidence_notes": "Phone to confirm the boat closing time, the bamboo raft price and the trek prices. The raft price comes from a news report and the trek prices are not published. The boat fare was ₹178 in a May 2026 report and is ₹200 on the forest booking site, so expect the higher price. There is only one boat, so expect a wait on holidays. Boats, rafts and the dam walk stop on heavy rain alert days.",
+  "research_notes": "FARES: a second forest site lists ₹155 Indian, ₹50 child and ₹305 foreign for a package under an Idukki page that mixes in Thattekad packages; not used because it may be a Thattekad trail. RAFTING: Onmanorama's text says 'forty rupees', Kerala Kaumudi says ₹400. DAM: Idukki Dam opening dates come from an Onmanorama report dated 31 December 2026; a daily cap of 1,248 people was reported on 29 December. AREA: 70, 77 or 105.36 sq km; the Forest Department total of 105.36 includes about 33 sq km of water. BIRDS: 219 is an old baseline; a 2025 survey added 14 species. KOTTAYAM is 84.6 km by the district site. The Vairamani islet is a bird breeding place and is left out on purpose. The warden's landline comes from an older Forest Department page. The advice about shutters and rain, and the phone and camera rule at the dam, are cautious general advice and not quotes from an official page. Season best months: sources say December to April; October and November were added for the wider hill season. Coordinates, station and airport codes, highway numbers, IUCN categories, some road distances, reptile lists, parts of the mammal and resident bird lists, sighting chances and migrant months are general reference details, approximate, and were not each confirmed on a page. All web facts except those from Wikipedia and incredibleindia.gov.in were read as summaries of the pages, not on the pages themselves. CHECKED 31 December 2026: Warden landline regrouped to STD code 04862 (same digits). Added that boats and dam visits stop on rain alert days (Onmanorama 3 December 2026; forest page says boating depends on weather alerts). Booking note softened: forest page describes boating and rafting and the package list has a Book Package button, but live boat booking was not seen and the older portal showed some activities closed. Centre, area, year, mammals and dam hours agree with other sources. OFFICIAL PAGES OPENED 31 December 2026: Boat ₹200 Indian adult, ₹110 child under 15, ₹340 foreign. The page no longer shows ₹170 or a separate ₹30 entry fee, so that line was removed. Working all days, report half an hour before. SECOND CHECK 31 December 2026: Boat page read again: ₹200, child ₹110, foreign ₹340, all days, bookings stop 24 hours before 09:00, all agree. Its photos are dated November 2026, so the page is recent. Not marked verified: raft, trek and dam details are not on it."
 }

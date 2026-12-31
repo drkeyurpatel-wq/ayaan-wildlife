@@ -15,7 +15,7 @@
   },
   "area_sq_km": 1203.34,
   "established": 1955,
-  "summary": "A tiger reserve in the Aravalli hills, the world's oldest mountain range, a few hours from Delhi and Jaipur. Its tigers were wiped out around 2004 and brought back from 2008 — the first tiger reintroduction of its kind. Very high numbers of sambar and nilgai, old temples and Kankwari Fort sit inside the forest.",
+  "summary": "A tiger reserve in the Aravalli hills, the world's oldest mountain range, a few hours from Delhi and Jaipur. Its tigers were wiped out around 2004 and brought back from 2008, the first tiger reintroduction of its kind. Very high numbers of sambar and nilgai, old temples and Kankwari Fort sit inside the forest.",
   "forest_types": [
     "dry_deciduous",
     "thorn_scrub",
@@ -240,7 +240,7 @@
       2,
       3
     ],
-    "weekly_closure": "Wednesday (weekly holiday for tourism/safari, per the state OBMS booking page)",
+    "weekly_closure": "Wednesday, as reported for the state booking page. Check before you book",
     "sources": [
       "https://obms-tourist.rajasthan.gov.in/place-details/Sariska-Tiger-Reserve",
       "https://traveltriangle.com/blog/sariska-national-park/"
@@ -301,18 +301,40 @@
         "name": "Morning",
         "time": null,
         "months": "Oct–Jun",
-        "note": "Not confirmed on an official page. Travel sites disagree: 06:30–10:30 (winter) and 06:00–10:00 (summer) on one, 06:30–09:30 on another."
+        "note": "Not confirmed on an official page. Travel sites disagree: 06:30–10:30 (winter) and 06:00–10:00 (summer) on one, 06:30–09:30 on another.",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
       },
       {
         "name": "Evening",
         "time": null,
         "months": "Oct–Jun",
-        "note": "Not confirmed. One travel site gives 14:00–18:00 (winter) and 14:30–18:30 (summer). Each safari is about 3.5 hours."
+        "note": "Not confirmed. One travel site gives 14:00–18:00 (winter) and 14:30–18:30 (summer). Each safari is about 3.5 hours.",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
       }
     ],
     "prices": [
       {
-        "item": "Gypsy (6-seat jeep) safari, per person, advance booking — Sariska or Tehla gate",
+        "item": "Gypsy (6-seat jeep) safari, per person, advance booking, Sariska or Tehla gate",
         "indian_inr": null,
         "foreigner_inr": null,
         "note": "Sources disagree, so check the booking site. The state site has shown ₹1,152 Indian / ₹1,892 foreigner. A private page that checked it on 20 December 2026 gives ₹1,359 / ₹2,253. Agents quote ₹1,495 / ₹2,620 with their charges. Fares rose 10% on 2 April 2026.",
@@ -331,7 +353,7 @@
     "booking": {
       "official_url": "https://obms-tourist.rajasthan.gov.in/place-details/Sariska-Tiger-Reserve",
       "authority": "Rajasthan Forest Department (via the Government of Rajasthan OBMS booking portal)",
-      "note": "Book on the state government's OBMS portal. Prices are the same from both gates. No safaris on Wednesdays. Some private sites look official but are not run by the government. An older guide says you need a printed copy of the online ticket and a form at the gate."
+      "note": "Book on the state government's OBMS portal. Prices are the same from both gates. Safaris are reported closed on Wednesdays. Some private sites look official but are not run by the government. An older guide says you need a printed copy of the online ticket and a form at the gate."
     },
     "sources": [
       "https://obms-tourist.rajasthan.gov.in/place-details/Sariska-Tiger-Reserve",
@@ -340,7 +362,8 @@
       "https://theprint.in/india/jungle-safari-in-rajasthan-to-become-costly-from-april-1/2893461"
     ],
     "last_verified": null,
-    "collected_on": "2026-12-30"
+    "collected_on": "2026-12-30",
+    "compared_on": "2026-12-31"
   },
   "stays": {
     "premium": [
@@ -367,9 +390,9 @@
     ]
   },
   "rules": [
-    "No safaris on Wednesdays",
+    "No safaris on Wednesdays, as reported. Check your date when you book",
     "Core zones are closed in the monsoon (July–September)"
   ],
-  "confidence_notes": "Safari prices and start times are not confirmed because sources disagree, so go by what the government booking site shows for your date. We found no confirmed directions or distances for Tehla gate, so ask how to reach it before you book from there. Jaipur airport is given as 120 to 133 km away.",
-  "research_notes": "Area: NTCA brief note and Wikipedia give 1,203.34 sq km (881.11 core + 322.23 buffer); older documents say about 866 sq km. 'Established' is the 1955 wildlife reserve date; it became a tiger reserve in 1978 (Wikipedia's infobox says 1979). Centre point is the middle of the NTCA bounding box (27°05'–27°39'N, 76°14'–76°33'E). Safari prices and timings could not be settled — see the notes in each entry; both are null. Gate coordinates, highway numbers, the Tehla gate's nearest station and distances were not found. Jaipur airport distance varies by source (120–133 km). Tiger sighting chance is my own cautious estimate. Bird count 211 (120 resident, 73 migrant, 18 vagrant) is from Wikipedia; only six migrants and six residents could be tied to a source, so the lists are shorter than asked; months and origins for migrants are general species knowledge. Reptiles: none sourced. No budget stay or homestay with verifiable details was found; Amanbagh (luxury, Ajabgarh) could not be checked."
+  "confidence_notes": "We could not check these details with the official booking page. Safari prices and start times are left out because sources disagree, so go by what the government booking site shows for your date. Check the Wednesday closure and the July to September closure there too. We found no confirmed directions or distances for Tehla gate, so ask how to reach it before you book from there. Jaipur airport is given as 120 to 133 km away.",
+  "research_notes": "Area: NTCA brief note and Wikipedia give 1,203.34 sq km (881.11 core + 322.23 buffer); older documents say about 866 sq km. 'Established' is the 1955 wildlife reserve date; it became a tiger reserve in 1978 (Wikipedia's infobox says 1979). Centre point is the middle of the NTCA bounding box (27°05'–27°39'N, 76°14'–76°33'E). Safari prices and timings could not be settled — see the notes in each entry; both are null. Gate coordinates, highway numbers, the Tehla gate's nearest station and distances were not found. Jaipur airport distance varies by source (120–133 km). Tiger sighting chance is my own cautious estimate. Bird count 211 (120 resident, 73 migrant, 18 vagrant) is from Wikipedia; only six migrants and six residents could be tied to a source, so the lists are shorter than asked; months and origins for migrants are general species knowledge. Reptiles: none sourced. No budget stay or homestay with verifiable details was found; Amanbagh (luxury, Ajabgarh) could not be checked. Official check, 31 December 2026: the OBMS booking site refused the page, so nothing here has been compared with it. Second check, 31 December 2026: the Wednesday closure came from an excerpt of the booking page, not from the page itself, so it is now worded as reported."
 }

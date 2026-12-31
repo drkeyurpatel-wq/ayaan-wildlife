@@ -382,7 +382,7 @@
       5,
       6
     ],
-    "closed_period": "1 July – 30 September (monsoon); open 1 October – 30 June",
+    "closed_period": "1 July – 30 September (monsoon) for core zones. From 1 to 15 October only some areas may be open",
     "best_months": [
       12,
       1,
@@ -390,13 +390,23 @@
       3,
       4
     ],
-    "weekly_closure": "Wednesday afternoon (half-day closure in all MP tiger reserves)",
+    "weekly_closure": "Wednesday afternoon in the core zones. Buffer zones stay open. The whole reserve closes on Diwali and Holi",
     "sources": [
       "https://www.patrika.com/en/panna-news/panna-tiger-reserve-reopens-to-tourists-from-october-1-19961322",
-      "https://bigcatsindia.com/panna-safari-timings/",
       "https://forest.mponline.gov.in/SingleSeatSearch.aspx?park=3",
-      "https://www.deccanchronicle.com/nation/madhya-pradesh-to-hike-entry-fees-for-tiger-reserves-and-national-parks-from-october-1-1889258"
-    ]
+      "https://www.deccanchronicle.com/nation/madhya-pradesh-to-hike-entry-fees-for-tiger-reserves-and-national-parks-from-october-1-1889258",
+      "https://forest.mponline.gov.in/Search.aspx?park=3",
+      "https://forest.mponline.gov.in/Images/SafariBookingRules_Session_2022-23_English.pdf",
+      "https://forest.mponline.gov.in/Images/Tourism%20Rule_Amendment%20Eng_21Aug.pdf"
+    ],
+    "partly_open": {
+      "months": [
+        7,
+        8,
+        9
+      ],
+      "what": "the buffer zones and Pandav Falls"
+    }
   },
   "gates": [
     {
@@ -429,7 +439,8 @@
       "lat": 24.65,
       "lng": 80.08,
       "zones": [
-        "Hinauta (core)"
+        "Hinauta (core)",
+        "Akola core zone (through this gate)"
       ],
       "nearest_railway": {
         "name": "Khajuraho",
@@ -478,44 +489,129 @@
   "safari": {
     "types": [
       "jeep",
+      "canter",
       "boat",
       "walking"
     ],
     "slots": [
       {
         "name": "Morning",
-        "time": "Sunrise–11:00",
-        "months": "Oct–June",
-        "note": "Per the reserve's own (older) site."
+        "time": "06:00–11:30",
+        "months": "Oct–Nov",
+        "note": null,
+        "in_months": [
+          10,
+          11
+        ]
       },
       {
         "name": "Afternoon",
-        "time": "15:00–sunset (winter, Oct–Feb); 16:00–sunset (summer)",
-        "months": "Oct–June",
-        "note": "No afternoon safari on Wednesday."
+        "time": "15:00–18:00",
+        "months": "Oct–Nov",
+        "note": "No afternoon safari in the core zones on Wednesday.",
+        "in_months": [
+          10,
+          11
+        ]
+      },
+      {
+        "name": "Morning",
+        "time": "06:20–11:30",
+        "months": "Dec–Jan",
+        "note": null,
+        "in_months": [
+          12,
+          1
+        ]
+      },
+      {
+        "name": "Afternoon",
+        "time": "15:00–18:00",
+        "months": "Dec–Jan",
+        "note": "No afternoon safari in the core zones on Wednesday.",
+        "in_months": [
+          12,
+          1
+        ]
+      },
+      {
+        "name": "Morning",
+        "time": "06:10–11:30",
+        "months": "Feb–Mar",
+        "note": null,
+        "in_months": [
+          2,
+          3
+        ]
+      },
+      {
+        "name": "Afternoon",
+        "time": "15:00–18:30",
+        "months": "Feb–Mar",
+        "note": "No afternoon safari in the core zones on Wednesday.",
+        "in_months": [
+          2,
+          3
+        ]
+      },
+      {
+        "name": "Morning",
+        "time": "05:30–11:00",
+        "months": "Apr–Jun",
+        "note": null,
+        "in_months": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "name": "Afternoon",
+        "time": "15:30–19:00",
+        "months": "Apr–Jun",
+        "note": "No afternoon safari in the core zones on Wednesday.",
+        "in_months": [
+          4,
+          5,
+          6
+        ]
       }
     ],
     "prices": [
       {
-        "item": "Core-zone full-vehicle entry permit (up to 6 visitors), Monday–Friday",
+        "item": "Core zone, whole vehicle (up to 6 people), ordinary days",
         "indian_inr": 2640,
-        "foreigner_inr": null,
-        "note": "Entry permit only; safari vehicle (gypsy) hire and guide fee are paid separately at the gate. One news report says foreign tourists pay double; exact Panna figure not confirmed.",
-        "as_of": "2025-26 season (news reports, Sept–Oct 2025)"
+        "foreigner_inr": 5280,
+        "note": "Entry permit only. Vehicle hire and guide are extra. The portal adds a small fee.",
+        "as_of": "2026-27 season (1 October 2026 to 30 June 2027)"
       },
       {
-        "item": "Core-zone full-vehicle entry permit (up to 6 visitors), Saturday–Sunday / premium days",
+        "item": "Core zone, whole vehicle (up to 6 people), premium days",
         "indian_inr": 3300,
-        "foreigner_inr": null,
-        "note": "Entry permit only. Vehicle and guide are extra. We did not find the weekend rate for foreign visitors.",
-        "as_of": "2025-26 season (news reports, Sept–Oct 2025)"
+        "foreigner_inr": 6600,
+        "note": "Premium days are every Saturday and Sunday, plus 25 December 2026 to 1 January 2027.",
+        "as_of": "2026-27 season (1 October 2026 to 30 June 2027)"
       },
       {
-        "item": "Single-seat core permit, general / premium day",
-        "indian_inr": 400,
-        "foreigner_inr": 800,
-        "note": "Premium day Rs 500 Indian / Rs 1,000 foreigner; buffer Rs 200. From the reserve's own site, which is several years old.",
-        "as_of": "Undated official page, about 2021-22"
+        "item": "Core zone, one seat, ordinary days",
+        "indian_inr": 440,
+        "foreigner_inr": 880,
+        "note": "Vehicle hire and guide are shared between the passengers. Children under 5 go free and those aged 5 to 12 pay half.",
+        "as_of": "2026-27 season (1 October 2026 to 30 June 2027)"
+      },
+      {
+        "item": "Core zone, one seat, premium days",
+        "indian_inr": 550,
+        "foreigner_inr": 1100,
+        "note": "Same premium days as above.",
+        "as_of": "2026-27 season (1 October 2026 to 30 June 2027)"
+      },
+      {
+        "item": "Buffer zone, whole vehicle, any day",
+        "indian_inr": 1320,
+        "foreigner_inr": 1320,
+        "note": "Entry permit only. There are no premium days in the buffer.",
+        "as_of": "2026-27 season (1 October 2026 to 30 June 2027)"
       },
       {
         "item": "Pandav Fall entry, per person on foot or bicycle",
@@ -525,12 +621,13 @@
         "as_of": "Undated official page, about 2021-22"
       }
     ],
-    "extra_costs": "On the reserve's older page: guide Rs 480 per round in the core (Rs 400 buffer) and private gypsy Rs 2,500 including GST. 2025-26 news reports give gypsy hire of Rs 2,000–3,500 statewide. Boat-ride fee on the Ken not found.",
-    "advance_booking_window": "Online booking reported to open 120 days ahead; some quotas (e.g. Akola buffer) open one day before at 14:00, per the portal",
+    "extra_costs": "Vehicle hire and the guide are paid at the gate. Vehicle hire was reported at ₹2,000 to ₹3,500 a trip in 2025-26. The state guide rate was ₹480 to ₹600 in 2021 and may be higher now. The portal adds ₹50 for each booking. We found no price for boat rides on the Ken.",
+    "advance_booking_window": "Opens 120 days ahead at 11:00 and closes at 17:00 the day before. Premium Tatkal permits open 7 days ahead at 11:00. Some single seats can be booked early, and more single and canter seats go on sale at 14:00 the day before.",
     "booking": {
       "official_url": "https://forest.mponline.gov.in/",
       "authority": "Madhya Pradesh Forest Department (permits sold through the MPOnline portal)",
-      "note": "This portal is the main way to book. Park counters sell a small quota. Many travel agents' sites look official. A registered guide is compulsory. Pay guide and vehicle charges at the gate. Portal charge Rs 50, cancellation Rs 100. MPOnline help: 0755-6720266. Zones: Madla, Hinauta (core), Akola (buffer). Field Director, Civil Lines, Panna 488001: 07732-252135."
+      "note": "Permits open 120 days ahead. Cancel at least 30 days before to get the permit fee back, less the portal charge. Cancel 15 to 29 days before and you lose half. After that you lose three quarters. Carry the photo ID used for booking (passport for foreigners). Portal helpline: 0755-6720266. Reserve office: 07732-252135.",
+      "confirmed_official": true
     },
     "sources": [
       "https://www.pannatigerreserve.in/tourism/tourist_info.htm",
@@ -540,10 +637,15 @@
       "https://forest.mponline.gov.in/SingleSeatSearch.aspx?park=3",
       "https://www.deccanchronicle.com/nation/madhya-pradesh-to-hike-entry-fees-for-tiger-reserves-and-national-parks-from-october-1-1889258",
       "https://www.patrika.com/en/chhindwara-news/mp-tiger-safari-prices-increase-by-up-to-10-19974119",
-      "https://indianmasterminds.com/news/ifs-forest/mp-night-safari-ban-tiger-reserves-supreme-court-order-2025-164709/"
+      "https://indianmasterminds.com/news/ifs-forest/mp-night-safari-ban-tiger-reserves-supreme-court-order-2025-164709/",
+      "https://forest.mponline.gov.in/",
+      "https://forest.mponline.gov.in/Images/ForestNewRule2026-27.png",
+      "https://forest.mponline.gov.in/Search.aspx?park=3",
+      "https://forest.mponline.gov.in/Images/SafariBookingRules_Session_2022-23_English.pdf"
     ],
     "last_verified": null,
-    "collected_on": "2026-12-30"
+    "collected_on": "2026-12-30",
+    "compared_on": "2026-12-31"
   },
   "stays": {
     "premium": [
@@ -605,11 +707,13 @@
   "rules": [
     "A registered park guide must be hired for every safari",
     "Entry on foot and night driving inside the core are prohibited",
-    "Only registered light safari vehicles (6 visitors + guide + driver) are allowed in the core",
+    "Only registered safari vehicles may enter the core. A light vehicle takes 6 visitors, a guide and a driver",
     "Do not get down from the vehicle; no feeding or disturbing animals",
-    "Carry the photo ID used for the booking",
-    "No plastic litter, no loud music"
+    "Carry the photo ID used for the booking; foreigners must bring their passport",
+    "No plastic litter, no loud music",
+    "Do not use a mobile phone inside the reserve",
+    "With a single-seat permit, reach the gate 30 minutes early or you can lose your place"
   ],
-  "confidence_notes": "Permit prices are 2025-26 figures from news reports, and we found no 2026-27 rates, so the current price may be higher. Rates for foreign visitors are not confirmed, so check the portal before you book. The single-seat and waterfall fees and some guide fees come from an old official page and are probably out of date, so ask at the gate. Older pages still advertise a night safari here, but the Supreme Court ordered an end to night tourism in tiger reserves in November 2025, and news reports say Madhya Pradesh stopped it from 1 December 2025.",
-  "research_notes": "Station and airport codes are standard codes, not taken from a source page. Prices: the 2025-26 statewide figures (full-vehicle core permit Rs 2,640 weekday / Rs 3,300 weekend for up to 6 visitors, after a 10% rise from Rs 2,400 / Rs 3,000) come from news reports, not the official portal. No source read confirmed the foreigner weekend rate, and no 2026-27 rate sheet was found, so the current-season price may be higher. Bird lists: species counts come from the cited surveys/factsheets; the individual resident and migrant species, their months and origins are typical for this part of central India and have not been checked against a park checklist. Area 542.67 sq km is the national park (Wikipedia); the full tiger reserve with buffer is larger and was not confirmed. National park 1981; tiger reserve 1994 rests on one travel site. The UNESCO biosphere listing was mentioned by one source without a date. Centre coordinates differ between sources (Wikipedia 24.73, 80.01; KBA 24.43, 80.08). Bird counts: 247 in a three-day census, about 235 per BirdLife, 150 per a WII profile. Gate distances: Khajuraho–Madla 25 km, Satna–Madla 90 km, Khajuraho–Hinauta 63 km, Satna–Hinauta 90 km are from the MP forest e-brochure and are to towns; Panna town to Madla 19, Hinauta 20, Akola 13 km are from the reserve's site. The highway number NH 39 was not stated in any source read (the reserve's site says 'Jhansi–Satna Highway'). The reserve's own site is old (fees there predate two fee rises), so single-seat, guide and waterfall fees are likely out of date. No budget stay could be verified, so that list is empty. Sarai at Toria's PIN/district comes from a magazine listing. Sighting chances are editorial judgements."
+  "confidence_notes": "Core and buffer permit prices are the official 2026-27 rates, but a portal notice says they may rise. Before you go, confirm three things with the reserve office: vehicle hire, the guide fee, and the Pandav Fall and Raneh Fall fees, which are old. Park officers can change safari hours, so follow your permit. Night safaris stopped in December 2025 after a Supreme Court order, though older pages still advertise them.",
+  "research_notes": "OFFICIAL PORTAL, 31 December 2026: a second check read the live availability table for 12 to 15 January 2027. On Wednesday 13 January every core zone showed \"Close\" in the evening and every buffer zone was open, so the Wednesday rule is current. Single seats were already on sale two weeks ahead, so the 14:00 sale the day before is an extra release, not the only one. The state brochure lists both an online shared vehicle and a 2 pm shared vehicle. permit prices are from the 2026-27 rate notice on MPOnline (2640/3300 whole vehicle, 440/550 seat, foreigners double in the core, 1320 buffer). Safari times are the state table for safari dates from 1 October 2026. Refund, ID and closure rules are from the state gazette of 27 August 2021 on the portal. The Wednesday afternoon rule is on the portal and in the 2019 amendment, which keeps buffer zones open all week. Vehicle hire is from 2025-26 news reports. Vehicle limits, morning/evening: Madla 37/26, Hinauta 9/6, Akola core through Hinauta gate 9/6, Jinna buffer (Harsa gate) 10/10, Akola buffer 30/30. Tiger reserve: core 576.13 and buffer 1,021.97, total 1,598.1 sq km. The reserve's own older site gave 400/800 a seat, guide 480 and gypsy 2,500. Station and airport codes are standard codes, not taken from a source page. Bird lists: species counts come from the cited surveys/factsheets; the individual resident and migrant species, their months and origins are typical for this part of central India and have not been checked against a park checklist. Area 542.67 sq km is the national park (Wikipedia); the full tiger reserve with buffer is larger. National park 1981; tiger reserve 1994 rests on one travel site. The UNESCO biosphere listing was mentioned by one source without a date. Centre coordinates differ between sources (Wikipedia 24.73, 80.01; KBA 24.43, 80.08). Bird counts: 247 in a three-day census, about 235 per BirdLife, 150 per a WII profile. Gate distances: Khajuraho–Madla 25 km, Satna–Madla 90 km, Khajuraho–Hinauta 63 km, Satna–Hinauta 90 km are from the MP forest e-brochure and are to towns; Panna town to Madla 19, Hinauta 20, Akola 13 km are from the reserve's site. The highway number NH 39 was not stated in any source read (the reserve's site says 'Jhansi–Satna Highway'). The reserve's own site is old (fees there predate two fee rises), so its guide and waterfall fees are likely out of date. No budget stay could be verified, so that list is empty. Sarai at Toria's PIN/district comes from a magazine listing. Sighting chances are editorial judgements. last_verified is left empty because the waterfall fees come from the reserve's own old site, which did not open on 31 December 2026. Timings, core and buffer permit prices and the booking link were all confirmed on the state portal. The state brochure lists 1 canter a trip for Madla."
 }

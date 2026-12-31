@@ -1,0 +1,314 @@
+{
+  "slug": "parvati-arga",
+  "name": "Parvati Arga Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Ramsar Site (2019)",
+    "Important Bird Area"
+  ],
+  "state": "Uttar Pradesh",
+  "districts": [
+    "Gonda"
+  ],
+  "center": {
+    "lat": 26.93,
+    "lng": 82.15
+  },
+  "area_sq_km": 10.84,
+  "established": 1990,
+  "alert": null,
+  "summary": "Parvati and Arga are two old river-bend lakes about 1.5 km apart, close to the Tikri forest and less than an hour from Ayodhya. There is no jeep safari. You walk along the lakeside with binoculars and look for ducks, coots, storks and Sarus cranes. The government is adding visitor facilities, so expect some building work and changes. It is a peaceful nature stop for families already visiting Ayodhya.",
+  "forest_types": [
+    "wetland",
+    "terai_sal"
+  ],
+  "forest_notes": "Two shallow oxbow lakes with reeds and floating plants. The Tikri forest is about 1 km away.",
+  "flagship_species": [
+    "Sarus Crane",
+    "Painted Stork",
+    "Northern Pintail"
+  ],
+  "mammals": [
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 153,
+    "resident": [
+      {
+        "name": "Sarus Crane",
+        "scientific": "Antigone antigone"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Woolly-necked Stork",
+        "scientific": "Ciconia episcopus"
+      },
+      {
+        "name": "Grey-headed Swamphen",
+        "scientific": "Porphyrio poliocephalus"
+      },
+      {
+        "name": "Little Grebe",
+        "scientific": "Tachybaptus ruficollis"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Black Drongo",
+        "scientific": "Dicrurus macrocercus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Greylag Goose",
+        "scientific": "Anser anser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Red-crested Pochard",
+        "scientific": "Netta rufina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Mallard",
+        "scientific": "Anas platyrhynchos",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Coot",
+        "scientific": "Fulica atra",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia (some stay all year)",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://rsis.ramsar.org/ris/2416",
+      "https://upecoboard.up.gov.in/en/article/parvati-arga-bird-sanctuary",
+      "https://thebetterindia.com/476060/ramsar-site-parvati-arga-bird-sanctuary-uttar-pradesh-nature-walks-biodiversity",
+      "https://en.wikipedia.org/wiki/Parvati_Arga_Bird_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "No official closing dates are published for these lakes. November to March is the season for birds. The nearby Suhelwa sanctuary, run by the same office, closes from 16 June to 14 November, so ask before an early visit.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://upecotourism.in/ParwatiArgaWildlifeSanctuary.aspx",
+      "https://upecoboard.up.gov.in/en/article/parvati-arga-bird-sanctuary",
+      "https://balrampur.nic.in/places-of-interest/"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Parvati and Arga lakes",
+      "lat": 26.93,
+      "lng": 82.15,
+      "zones": [
+        "Parvati lake",
+        "Arga lake"
+      ],
+      "nearest_railway": {
+        "name": "Tikri",
+        "code": null,
+        "distance_km": 2
+      },
+      "major_railway": {
+        "name": "Gonda Junction",
+        "code": "GD",
+        "distance_km": 37
+      },
+      "nearest_airport": {
+        "name": "Maharishi Valmiki International Airport, Ayodhya",
+        "iata": "AYJ",
+        "distance_km": 36
+      },
+      "highway": "NH 330B",
+      "nearest_town": "Nawabganj (Gonda district)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Uttar Pradesh Forest Department, Divisional Forest Officer, Suhelwa Wildlife Division, Balrampur",
+      "note": "There is no online booking that we know of. Call the forest office in Balrampur on 05263-233842, or the wildlife office in Gonda on 05262-232248, to ask about hours, fees and building work.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://upecotourism.in/ParwatiArgaWildlifeSanctuary.aspx",
+      "https://upecoboard.up.gov.in/en/article/parvati-arga-bird-sanctuary",
+      "https://theprint.in/india/tikri-forest-parvati-arga-bird-sanctuary-near-ayodhya-being-developed-to-attract-tourists/2324477"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null,
+    "first_step": "Call the Balrampur forest office about hours and building work, then visit early from Ayodhya."
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Hotel Saryu (Saryu Atithi Grah), UPSTDC",
+        "address": "Saryu Ghat, near Ram Katha Park, Naya Ghat, Ayodhya, Uttar Pradesh 224123",
+        "phone": "05278-297776",
+        "website": "https://upstdc.co.in/Web/ContactAddress",
+        "note": "State tourism hotel in Ayodhya, about 25 km from the lakes. Book early around festivals."
+      }
+    ],
+    "sources": [
+      "https://upstdc.co.in/Web/ContactAddress"
+    ]
+  },
+  "rules": [
+    "Keep quiet and wear dull colours",
+    "Stay on firm paths, as lake edges can be soft and deep",
+    "Do not feed or chase birds",
+    "Take all litter back with you",
+    "Report sick or dead birds to staff and do not touch them"
+  ],
+  "confidence_notes": "No official opening hours, fee or boat service is published. Tourism works were announced for the lakes and Tikri forest, so paths and parking may be different from older reports. Do not mistake this Nawabganj in Gonda district for the Nawabganj Bird Sanctuary near Lucknow. Ayodhya gets very crowded at festivals, so allow extra travel time.",
+  "research_notes": "Officer mobile numbers on the state page were left out. Official distances: Gonda 37 km, Mankapur 15 km (code MUR), Tikri 2 km, Lucknow airport 130 km, Wazirganj 9 to 12 km, Ayodhya 22 to 25 km. Wikipedia gives about 40 to 45 km from Gonda. Eco-sensitive zone notified Dec 2025. 153 species from the Ramsar sheet or KBA data; Wikipedia says about 35. Nilgai, jackal, macaque and mongoose are typical of the area and not from an official list. Tikri forest is described as sal and teak in general reports. Works: ThePrint, Oct 2024.\nSecond check 2026-12-31:\n- Price row removed: it had no price, only the fee of another sanctuary.\n- Ayodhya airport distance 36 km added from the state eco-tourism site.\n- Both office phones, 1990, 1,084 ha and 153 bird species confirmed on that site. Another state page says 1997.\n- Jackal and nilgai are named on the state board page. Macaque and mongoose are still without an official source."
+}

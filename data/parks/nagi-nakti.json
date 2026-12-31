@@ -1,0 +1,355 @@
+{
+  "slug": "nagi-nakti",
+  "name": "Nagi and Nakti Dam Bird Sanctuaries",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Ramsar Sites (2024)",
+    "Important Bird Area"
+  ],
+  "state": "Bihar",
+  "districts": [
+    "Jamui"
+  ],
+  "center": {
+    "lat": 24.82,
+    "lng": 86.4
+  },
+  "area_sq_km": 5.43,
+  "established": 1984,
+  "alert": null,
+  "summary": "Nagi and Nakti are two small reservoirs a few kilometres apart near Jhajha, with clear water and strange piles of old rock around them. In winter, bar-headed geese that have flown over the Himalayas rest here in large flocks. There is no jeep safari. You walk along the shore, use the watchtowers and benches, and look for geese on the water and coursers and lapwings on the dry ground. Bihar held its first state bird festival here in 2021.",
+  "forest_types": [
+    "wetland",
+    "dry_deciduous"
+  ],
+  "forest_notes": "Two dam lakes in open, rocky country with scrub, fields and boulder hills.",
+  "flagship_species": [
+    "Bar-headed Goose",
+    "Red-crested Pochard",
+    "Indian Courser"
+  ],
+  "mammals": [
+    {
+      "name": "Bengal Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [
+    "Monitor lizard",
+    "Dragonflies and butterflies around the water"
+  ],
+  "birds": {
+    "species_count": 133,
+    "resident": [
+      {
+        "name": "Indian Courser",
+        "scientific": "Cursorius coromandelicus"
+      },
+      {
+        "name": "Chestnut-bellied Sandgrouse",
+        "scientific": "Pterocles exustus"
+      },
+      {
+        "name": "Yellow-wattled Lapwing",
+        "scientific": "Vanellus malabaricus"
+      },
+      {
+        "name": "Cotton Pygmy Goose",
+        "scientific": "Nettapus coromandelianus"
+      },
+      {
+        "name": "Bronze-winged Jacana",
+        "scientific": "Metopidius indicus"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Indian Robin",
+        "scientific": "Copsychus fulicatus"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibet, Mongolia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Red-crested Pochard",
+        "scientific": "Netta rufina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greylag Goose",
+        "scientific": "Anser anser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Pochard",
+        "scientific": "Aythya ferina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ferruginous Duck",
+        "scientific": "Aythya nyroca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Tufted Duck",
+        "scientific": "Aythya fuligula",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Coot",
+        "scientific": "Fulica atra",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia (some stay all year)",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nagi_Bird_Sanctuary",
+      "https://naginaktibirdsanctuary.bihar.gov.in/",
+      "https://en.wikipedia.org/wiki/Nakti_Dam_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "closed_period": "No official closing dates are published. The sanctuary website suggests October to April. Numbers peak from November to February.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://naginaktibirdsanctuary.bihar.gov.in/",
+      "https://en.wikipedia.org/wiki/Nagi_Bird_Sanctuary"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Nagi Bird Sanctuary",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Nagi dam",
+        "Walking trail",
+        "Watchtowers"
+      ],
+      "nearest_railway": {
+        "name": "Jhajha",
+        "code": "JAJ",
+        "distance_km": 10
+      },
+      "major_railway": {
+        "name": "Jasidih Junction",
+        "code": "JSME",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Deoghar Airport",
+        "iata": "DGH",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Jhajha"
+    },
+    {
+      "name": "Nakti Bird Sanctuary",
+      "lat": 24.82,
+      "lng": 86.4,
+      "zones": [
+        "Nakti dam"
+      ],
+      "nearest_railway": {
+        "name": "Jhajha",
+        "code": "JAJ",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Jasidih Junction",
+        "code": "JSME",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Deoghar Airport",
+        "iata": "DGH",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Jhajha"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [],
+    "prices": [],
+    "extra_costs": "You need your own vehicle or a hired car from Jhajha to see both lakes.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://naginaktibirdsanctuary.bihar.gov.in/",
+      "authority": "Bihar Environment, Forest & Climate Change Department, Divisional Forest Officer, Jamui",
+      "note": "This is the official sanctuary website, for information only. It does not take bookings. Email the forest office at jamuidfo@gmail.com to ask about hours, any fee and whether the eco huts can be used.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://naginaktibirdsanctuary.bihar.gov.in/",
+      "https://rsis.ramsar.org/RISapp/files/3851834/documents/IN2545_mgt240529.pdf"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null,
+    "first_step": "Email the Jamui forest office about hours, then hire a car in Jhajha and start at Nagi early in the morning."
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Keep well back from resting geese",
+    "No swimming in the dams",
+    "Do not climb the boulder piles with small children",
+    "Keep quiet and wear dull colours",
+    "Take all litter back with you"
+  ],
+  "confidence_notes": "The official website does not give opening hours, a fee or boat trips, so email the forest office first. We could not confirm a hotel in Jhajha. Deoghar, about 80 km away by road, has far more rooms. The two lakes are a few kilometres apart, so ask staff which one has more birds that day.",
+  "research_notes": "Combined area 2.1 plus 3.33 sq km from Wikipedia. Nagi declared 25 Feb 1984, Nakti 22 July 1987. Wikipedia gives the same coordinates for both; used for Nakti only, Nagi left null. Ramsar sites 2545 and 2546, June 2024. 133 species is Nagi's; Nakti about 136. Eco huts, benches and watchtowers are named on the official site; whether overnight stays are possible is unknown. About 1,600 bar-headed geese is an old count. Mammals are typical of the area, not from an official list. Site is on a gov.in address. Deoghar IATA from Wikipedia.\nSecond check 2026-12-31:\n- Mammal list replaced. The official site names only Bengal fox (and a monitor lizard). Jackal, mongoose and hare had no source and were removed.\n- Official site opened: jamuidfo@gmail.com, 1984, October to April and 10 km from Jhajha station confirmed. It gives no fee, hours or booking.\n- Another guide says 7 km from Jhajha. The official 10 km was kept."
+}

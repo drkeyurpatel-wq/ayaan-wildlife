@@ -1,0 +1,329 @@
+{
+  "slug": "kinnerasani",
+  "name": "Kinnerasani Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Telangana",
+  "districts": [
+    "Bhadradri Kothagudem"
+  ],
+  "center": {
+    "lat": 17.78,
+    "lng": 80.56
+  },
+  "area_sq_km": 635.4,
+  "established": 1977,
+  "summary": "Kinnerasani is a big forest around a lake with wooded islands, near Palvancha in eastern Telangana. A visit starts at the deer park, where spotted deer are kept behind a fence, then a boat ride by the dam. In June 2026 the state launched short safari drives from the deer park to forest watchtowers, plus walking trails and a butterfly garden. Gaur, bears and leopards live in the forest but are seldom seen.",
+  "forest_types": [
+    "dry_deciduous",
+    "moist_deciduous",
+    "wetland"
+  ],
+  "forest_notes": "Teak and bamboo country in the Godavari valley, with a reservoir on the Kinnerasani river in the middle.",
+  "flagship_species": [
+    "Chital (Spotted Deer)",
+    "Gaur",
+    "Mugger Crocodile"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Ruddy Mongoose",
+      "scientific": "Urva smithii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Knob-billed Duck",
+        "scientific": "Sarkidiornis melanotos"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Spoonbill",
+        "scientific": "Platalea leucorodia",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://indiatourismandhealth.blogspot.com/2015/09/kinnerasani-bird-sanctuary.html",
+      "https://www.incredibleindia.gov.in/en/telangana/khammam/kinnerasani-wildlife-sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is published. Forest tracks may be too wet for the safari in the rains, and boats stop in rough weather.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/telangana/khammam/kinnerasani-wildlife-sanctuary",
+      "https://www.trawell.in/telangana/khammam/kinnerasani-dam"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Kinnerasani deer park and dam",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Deer park",
+        "Boating point",
+        "Safari drives to the watchtowers"
+      ],
+      "nearest_railway": {
+        "name": "Bhadrachalam Road (Kothagudem)",
+        "code": "BDCR",
+        "distance_km": 23
+      },
+      "major_railway": {
+        "name": "Khammam",
+        "code": "KMT",
+        "distance_km": 95
+      },
+      "nearest_airport": {
+        "name": "Rajiv Gandhi International, Hyderabad",
+        "iata": "HYD",
+        "distance_km": 300
+      },
+      "highway": "NH 30 to Palvancha, then a local road",
+      "nearest_town": "Palvancha (about 12 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "boat",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Deer park visit",
+        "time": "09:00–18:00",
+        "months": "All year",
+        "note": "Hours come from travel guides."
+      },
+      {
+        "name": "Morning boats",
+        "time": "09:30–13:30",
+        "months": "All year, when the weather allows",
+        "note": "The boating point is reached through the deer park."
+      },
+      {
+        "name": "Afternoon boats",
+        "time": "14:30–17:30",
+        "months": "All year, when the weather allows",
+        "note": "The boating point is reached through the deer park."
+      },
+      {
+        "name": "Safari drive",
+        "time": "Ask at the deer park",
+        "months": "All year, when tracks are dry",
+        "note": "Launched in June 2026. Forest vehicles take visitors from the deer park to one of two watchtowers with a guide. Ask if it is running, as no timetable is published."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per adult",
+        "indian_inr": 20,
+        "foreigner_inr": null,
+        "note": "Child ₹10.",
+        "as_of": "Travel guide, seen December 2026, not an official list"
+      },
+      {
+        "item": "Boat ride, per person",
+        "indian_inr": 50,
+        "foreigner_inr": null,
+        "note": "The lowest fare. Bigger or private boats cost up to ₹400.",
+        "as_of": "Travel guide, undated, not an official list"
+      }
+    ],
+    "extra_costs": "Guides list ₹50 for a car and ₹50 for a camera. The fare for the new safari drive is not published.",
+    "advance_booking_window": null,
+    "first_step": "Go to the deer park gate in the morning and ask there for the next safari drive and boat.",
+    "booking": {
+      "official_url": null,
+      "authority": "Telangana Forest Department, Wildlife Division, Palvancha",
+      "note": "Buy tickets at the deer park gate. No official website takes bookings. The Forest Department runs the deer park and safari drive, and the tourism department runs the boats. Arrive early if you want the safari, as there are only two or three vehicles.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.deccanchronicle.com/southern-states/telangana/cm-revanth-virtually-launches-safari-butterfly-park-in-kinnerasani-sanctuary-1964607",
+      "https://telanganatoday.com/safari-tours-to-be-launched-in-kothagudems-kinnerasani-wildlife-sanctuary",
+      "https://www.trawell.in/telangana/khammam/kinnerasani-dam",
+      "https://traveltriangle.com/blog/kinnerasani-wildlife-sanctuary",
+      "https://telanganatourism.gov.in/partials/destinations/nature-discovery/khammam/kinnerasani-dam.html",
+      "https://deccanchronicle.com/southern-states/telangana/putti-theppa-major-attractions-at-kinnerasani-wildlife-sanctuary-1847057"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Haritha Hotel, Bhadrachalam (Telangana Tourism)",
+        "address": "Temple Road, opposite Sub Collector Office, Bhadrachalam, Telangana 507111",
+        "phone": "1800-425-46464",
+        "website": null,
+        "note": "State tourism hotel about 40 km away. The number is the state tourism helpline."
+      },
+      {
+        "name": "Singareni Glass Rest House, Kinnerasani",
+        "address": "Beside the dam, Kinnerasani, Telangana",
+        "phone": null,
+        "website": null,
+        "note": "Guest house of the Singareni coal company. Ask the company in Kothagudem if it takes visitors."
+      }
+    ],
+    "sources": [
+      "https://telanganatourism.gov.in/partials/stay/khammam/bhadrachalam-hotels-and-resorts.html",
+      "https://yatradham.org/bhadrachalam-hotel-haritha.html?p=2",
+      "https://telanganatoday.com/haritha-hotel-in-kothagudem-remains-unused-months-after-completion",
+      "https://telanganatourism.gov.in/partials/destinations/wildlife/khammam/kinnerasani-wildlife-sanctuary.html",
+      "https://tourism.telangana.gov.in/hotels/singoor"
+    ]
+  },
+  "rules": [
+    "Wear a life jacket on every boat, including the round coracles.",
+    "Do not swim in the lake. Crocodiles live here.",
+    "Feed the deer only where the staff allow it, and never feed the monkeys.",
+    "Stay inside the vehicle on the safari drive.",
+    "Do not carry plastic bags into the forest."
+  ],
+  "confidence_notes": "The safari drive is new and no fare or timetable is published. We have seen no report since the June 2026 launch, so treat it as a bonus and ask at the gate. Entry and boat fees come from travel guides and may have gone up. The state hotel beside the reservoir and the new one in Kothagudem were not open when last reported. Fix a room in Bhadrachalam or Kothagudem first.",
+  "research_notes": "Safari vehicles (Rs 45 lakh), trekking, butterfly park launched virtually by CM Revanth Reddy in 2026 (Deccan Chronicle). Telangana Today says three vehicles and an 8 km track. Unopened Haritha hotel: https://telanganatoday.com/haritha-hotel-in-kothagudem-remains-unused-months-after-completion . Chital high because of about 80 to 134 deer in the 14.5 ha deer park (cza.nic.in annual reports), wild ones are less easy. Rhesus macaque high is a judgement. Established year not confirmed. Distances: dam 24 km from Kothagudem, 12 km from Palvancha (state tourism), 21 km in another official page. Outlook lists 08743-231463/81 for the Bhadrachalam hotel (old). Bird list is weak: one travel blog plus common species. Station codes and NH 30 general knowledge. Vijayawada airport may be closer than Hyderabad. CHECK 2026-12-31: Safari launch dated to June 2026 and corrected to two routes, to the Kinnerasani and Harini watchtowers (Deccan Chronicle 18 June 2026). Chital lowered from high because the easy sightings are in the fenced deer park; rhesus macaque lowered to medium. Year 1977 added, first notification; one source gives 1999 for the final one. Hyderabad airport about 300 km per Telangana Today. Map point and area match Wikipedia. No later report on the safari found."
+}

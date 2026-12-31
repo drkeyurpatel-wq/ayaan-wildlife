@@ -1,0 +1,266 @@
+{
+  "slug": "daranghati",
+  "name": "Daranghati Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area (BirdLife)",
+    "Key Biodiversity Area"
+  ],
+  "state": "Himachal Pradesh",
+  "districts": [
+    "Shimla"
+  ],
+  "center": {
+    "lat": 31.39,
+    "lng": 77.8
+  },
+  "area_sq_km": 171.5,
+  "established": 1962,
+  "summary": "Thick old forest above the Sutlej valley near Rampur and Sarahan, known for its pheasants, including the rare Western Tragopan. There is no jeep safari. Visitors walk forest trails with a guide, with simple rest houses as a base. It suits patient birdwatchers and hill walkers more than small children.",
+  "forest_types": [
+    "montane_temperate",
+    "alpine"
+  ],
+  "forest_notes": "Deodar, blue pine, spruce, fir and oak forest, with alpine pasture on the high ridges.",
+  "flagship_species": [
+    "Western Tragopan",
+    "Himalayan Monal",
+    "Koklass Pheasant",
+    "Himalayan Musk Deer"
+  ],
+  "mammals": [
+    {
+      "name": "Central Himalayan Langur",
+      "scientific": "Semnopithecus schistaceus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Himalayan Tahr",
+      "scientific": "Hemitragus jemlahicus",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Musk Deer",
+      "scientific": "Moschus leucogaster",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Himalayan Monal",
+        "scientific": "Lophophorus impejanus"
+      },
+      {
+        "name": "Koklass Pheasant",
+        "scientific": "Pucrasia macrolopha"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Western Tragopan",
+        "scientific": "Tragopan melanocephalus"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      4,
+      5,
+      6,
+      10
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/daranghati-wildlife-sanctuary-iba-india",
+      "https://www.keybiodiversityareas.org/site/factsheet/18148",
+      "https://en.wikipedia.org/wiki/Daranghati_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "closed_period": "No official closing dates. Snow blocks the trails in winter. July and August are wet, with leeches and landslides.",
+    "best_months": [
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daranghati_Sanctuary",
+      "https://tripxl.com/blog/daranghati-wildlife-sanctuary/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Mashnoo and Daran village (no main gate)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Forest trails from Daran village"
+      ],
+      "nearest_railway": {
+        "name": "Shimla (narrow gauge)",
+        "code": "SML",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Kalka",
+        "code": "KLK",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Chandigarh",
+        "iata": "IXC",
+        "distance_km": null
+      },
+      "highway": "NH 5 to Rampur, then about 30 km to Mashnoo and 10 km on to Daran",
+      "nearest_town": "Rampur"
+    },
+    {
+      "name": "Sarahan side",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Forest office for permission",
+        "Trails above Sarahan"
+      ],
+      "nearest_railway": {
+        "name": "Shimla (narrow gauge)",
+        "code": "SML",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Kalka",
+        "code": "KLK",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Chandigarh",
+        "iata": "IXC",
+        "distance_km": null
+      },
+      "highway": "NH 5 to Jeori, then the Sarahan road",
+      "nearest_town": "Sarahan"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Get permission from the wildlife office in Sarahan before you go, and ask them for a guide.",
+    "slots": [
+      {
+        "name": "Guided forest walk",
+        "time": null,
+        "months": "April to November",
+        "note": "Start at first light for pheasants. Trails are steep, so plan short days."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person per day (first 3 days)",
+        "indian_inr": 300,
+        "foreigner_inr": 600,
+        "note": "Statewide rate for Himachal's parks and sanctuaries. School students pay half and under-fives go free. Phone photos are included.",
+        "as_of": "June 2026"
+      },
+      {
+        "item": "Entry, per person per day (after 3 days)",
+        "indian_inr": 500,
+        "foreigner_inr": 1000,
+        "note": "Same statewide rates.",
+        "as_of": "June 2026"
+      }
+    ],
+    "extra_costs": "The 2026 state rates also list ₹1,000 a day for a light vehicle and ₹2,000 for a heavy one. Cameras other than phones cost extra. Guides, porters and the rest house are separate.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Divisional Forest Officer (Wildlife), Sarahan, Himachal Pradesh Forest Department",
+      "note": "There is no online booking. You need written permission from the Divisional Forest Officer (Wildlife) at Sarahan before entering. Ask the same office about a guide, the forest rest house and the condition of the road.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.etvbharat.com/en/state/visiting-himachals-wildlife-sanctuaries-and-national-parks-gets-costlier-under-new-rules-enn26061103669",
+      "https://www.southasiatraveljournal.com/himachal-pradesh-doubles-entry-fees-for-wildlife-sanctuaries/",
+      "https://ianslive.in/himachal-congress-govts-decision-to-double-wildlife-parks-fee-sparks-political-storm--20260614160004",
+      "https://refuje.com/blog/himachal-pradesh-permits-2026-guide",
+      "https://en.wikipedia.org/wiki/Daranghati_Sanctuary",
+      "https://tripxl.com/blog/daranghati-wildlife-sanctuary/",
+      "https://spitiwildlifedivision.in/wp-content/uploads/2026/07/Permission-Proforma-1.pdf",
+      "https://eiacp.moef.gov.in/file/PA_Information_WLS1764326529117658.pdf"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "HPTDC The Shrikhand, Sarahan",
+        "address": "Sarahan, Rampur 172102, Shimla district",
+        "phone": "01782-292434",
+        "website": "https://hptdc.hp.gov.in/hotel-detail/29",
+        "note": "State hotel with snow views, the easiest family base."
+      },
+      {
+        "name": "Daranghati Forest Rest House",
+        "address": "Inside the sanctuary, Shimla district",
+        "phone": null,
+        "website": null,
+        "note": "Very simple. Ask the wildlife office in Sarahan to book it."
+      }
+    ],
+    "sources": [
+      "https://hptdc.hp.gov.in/hotel-detail/29",
+      "https://tripxl.com/blog/daranghati-wildlife-sanctuary/"
+    ]
+  },
+  "rules": [
+    "Carry your written permission",
+    "Walk with a guide",
+    "Do not play bird calls to bring pheasants out",
+    "No fires in the forest",
+    "Bring food and take rubbish back"
+  ],
+  "confidence_notes": "We found no phone number for the Sarahan wildlife office, so arrange permission in person or through your hotel, and allow a day for it. Roads beyond Rampur can break in the rains. The rest house may not be ready for guests, so keep a room in Sarahan or Rampur as a backup. Western Tragopan is very hard to see, even with a guide.",
+  "research_notes": "Area 167 sq km (BirdLife, Wikipedia); the KBA page lists 37 sq km, which looks like only part of it. KBA point is 31.43, 77.83; Wikipedia 31.39, 77.80 used. The sanctuary has two parts on either side of the Dhauladhar range. Tragopan estimate of 150 to 250 birds is from 1995. BirdLife names monal, koklass, kalij and tragopan. Cheer was looked for and not found. A 2024 survey paper exists (Ornis Hungarica) but its total was not seen. State of the Sarahan pheasantry was not confirmed. Langur, bear and leopard are expected by range. Staff posts are also named at Dofda. Rest house booking on the state ecotourism site was not confirmed. Checked 2026-12-31: (1) Area changed from 167 to 171.5 to match the environment ministry list; BirdLife and Wikipedia say 167. (2) Place and 1962 confirmed. (3) Need for permission from the wildlife office at Sarahan confirmed on Wikipedia only. (4) State fees confirmed on an official Himachal wildlife form, July 2026."
+}

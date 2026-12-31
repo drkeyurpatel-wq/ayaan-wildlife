@@ -1,0 +1,395 @@
+{
+  "slug": "chidiya-tapu",
+  "name": "Chidiya Tapu",
+  "type": "bird_sanctuary",
+  "alert": "Do not swim at Chidiya Tapu. Saltwater crocodiles live in these waters, and warnings are issued from time to time, so stay out of the sea and creeks and leave the beach before dark.",
+  "designations": [
+    "Reserve forest and birdwatching trail, not a declared sanctuary"
+  ],
+  "state": "Andaman and Nicobar Islands",
+  "districts": [
+    "South Andaman"
+  ],
+  "center": {
+    "lat": 11.5,
+    "lng": 92.7
+  },
+  "area_sq_km": null,
+  "established": null,
+  "summary": "The best easy birdwatching near Port Blair, at the southern tip of South Andaman. The name means bird island, though you reach it by road. Families stroll the forest road at dawn for birds found only in the Andamans, walk the Munda Pahar path to the headland, and stay for sunset. There is no safari.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen",
+    "mangrove",
+    "coastal_marine"
+  ],
+  "forest_notes": "Tall Andaman evergreen forest on low hills, with mangrove creeks and small beaches below.",
+  "flagship_species": [
+    "Andaman Woodpecker",
+    "Andaman Serpent Eagle",
+    "White-headed Starling"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Andaman Wild Pig",
+      "scientific": "Sus scrofa andamanensis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Black-eared Flying Fox",
+      "scientific": "Pteropus melanotus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Andaman Masked Palm Civet",
+      "scientific": "Paguma larvata tytleri",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Saltwater Crocodile",
+    "Andaman Day Gecko",
+    "Water Monitor",
+    "Andaman butterflies"
+  ],
+  "birds": {
+    "species_count": 184,
+    "resident": [
+      {
+        "name": "Andaman Woodpecker",
+        "scientific": "Dryocopus hodgei"
+      },
+      {
+        "name": "Andaman Serpent Eagle",
+        "scientific": "Spilornis elgini"
+      },
+      {
+        "name": "Andaman Drongo",
+        "scientific": "Dicrurus andamanensis"
+      },
+      {
+        "name": "Andaman Treepie",
+        "scientific": "Dendrocitta bayleii"
+      },
+      {
+        "name": "Andaman Green Pigeon",
+        "scientific": "Treron chloropterus"
+      },
+      {
+        "name": "Andaman Coucal",
+        "scientific": "Centropus andamanensis"
+      },
+      {
+        "name": "Andaman Bulbul",
+        "scientific": "Brachypodius fuscoflavescens"
+      },
+      {
+        "name": "Andaman Shama",
+        "scientific": "Copsychus albiventris"
+      },
+      {
+        "name": "Andaman Flowerpecker",
+        "scientific": "Dicaeum virescens"
+      },
+      {
+        "name": "White-headed Starling",
+        "scientific": "Sturnia erythropygia"
+      },
+      {
+        "name": "Red-breasted Parakeet",
+        "scientific": "Psittacula alexandri"
+      },
+      {
+        "name": "Long-tailed Parakeet",
+        "scientific": "Psittacula longicauda"
+      },
+      {
+        "name": "White-bellied Sea Eagle",
+        "scientific": "Icthyophaga leucogaster"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Brown Shrike",
+        "scientific": "Lanius cristatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and north-east Asia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Asian Brown Flycatcher",
+        "scientific": "Muscicapa dauurica",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and north-east Asia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Forest Wagtail",
+        "scientific": "Dendronanthus indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Eastern Asia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Arctic Warbler",
+        "scientific": "Phylloscopus borealis",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Northern Siberia",
+        "flyway": "East Asian–Australasian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "sources": [
+      "https://www.exoticbirding.com/india/chidiya-tapu/special-birds.html",
+      "https://tourism.andamannicobar.gov.in/userpages/admin/docuploads/1757400025_70-Final%20Bird%20Watching_compressed.pdf",
+      "https://tourism.andamannicobar.gov.in/userpages/admin/docuploads/1758531821_Bird%20watching%20trail%2019.09.2025.pdf",
+      "https://en.wikipedia.org/wiki/List_of_birds_of_the_Andaman_and_Nicobar_Islands"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is announced. The rains from about May to October make the path muddy, cloud often hides the sunset and the sea is rough.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/andaman-and-nicobar-islands/sri-vijaya-puram/chidiya-tapu",
+      "https://tourism.andamannicobar.gov.in/experience_details.php?data=988YfUGHgrhD1wPbi2jDPd4rYqnRgPC_RlvGm_HPjybQMtjP1LeH9wM",
+      "https://southandaman.nic.in/tourist-place/chidiyatappu/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Chidiya Tapu beach and sunset point",
+      "lat": 11.5,
+      "lng": 92.7,
+      "zones": [
+        "Birdwatching road",
+        "Munda Pahar path",
+        "Sunset point"
+      ],
+      "nearest_railway": null,
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Veer Savarkar International, Sri Vijaya Puram (Port Blair)",
+        "iata": "IXZ",
+        "distance_km": 27
+      },
+      "highway": "Port Blair–Chidiya Tapu road",
+      "nearest_town": "Sri Vijaya Puram (Port Blair), about 28 km. There is no railway in the islands."
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Book a taxi from Port Blair for a very early start, or a mid-afternoon start if you want the sunset.",
+    "slots": [
+      {
+        "name": "Birdwatching on the forest road",
+        "time": "From sunrise, about 05:00–08:00",
+        "months": "Best Nov–Apr",
+        "note": "This is when the Andaman birds are easiest to see. The Chidiya Tapu trail is on the official birding list, and no guide is required, though a local one helps a lot."
+      },
+      {
+        "name": "Munda Pahar walk",
+        "time": "Morning, or start before 15:00",
+        "months": "Best Nov–Apr",
+        "note": "A forest path to the headland, about 1.5 km each way. Allow 2 to 3 hours in all. Be back on the road before dark."
+      },
+      {
+        "name": "Chidiyatapu Biological Park (captive animals)",
+        "time": "About 09:00–16:00",
+        "months": "All year, but probably not on Mondays",
+        "note": "A small zoo run by the Forest Department. Most guides say it shuts on Mondays, and some say as early as 14:00, so go in the morning."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Beach, forest road and Munda Pahar walk",
+        "indian_inr": 0,
+        "foreigner_inr": 0,
+        "note": "Free.",
+        "as_of": "Travel guide, 2026"
+      },
+      {
+        "item": "Chidiyatapu Biological Park, adult",
+        "indian_inr": 20,
+        "foreigner_inr": 50,
+        "note": "Child ₹10. A 2026 guide says ₹50 for Indian adults and ₹20 for children. Cameras cost extra.",
+        "as_of": "Andaman tourism tariff chart (undated)"
+      }
+    ],
+    "extra_costs": "A taxi for the half day is the main cost. Buses also run from Port Blair.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Andaman and Nicobar Administration (Forest Department and Tourism)",
+      "note": "There is nothing to book. The tourism department says neither Indian nor foreign visitors need a special permit here. Carry photo ID. Foreign visitors should also carry their passport and island arrival papers.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/andaman-and-nicobar-islands/sri-vijaya-puram/chidiya-tapu",
+      "https://tourism.andamannicobar.gov.in/experience_details.php?data=988YfUGHgrhD1wPbi2jDPd4rYqnRgPC_RlvGm_HPjybQMtjP1LeH9wM",
+      "https://tourism.andamannicobar.gov.in/userpages/admin/docuploads/1757400025_70-Final%20Bird%20Watching_compressed.pdf",
+      "https://tourism.andamannicobar.gov.in/userpages/admin/docuploads/1758531821_Bird%20watching%20trail%2019.09.2025.pdf",
+      "https://www.andamantourism.gov.in/admin-pannel/whatsnew/1-58-TARIFF%20CHART%20FOR%20WATER%20SPORTS%20ACTIVITIES.pdf",
+      "https://forest.and.nic.in/WebPages/BiologicalPark.html",
+      "https://go2andaman.com/visit/chidiyatapu-biological-park/",
+      "https://go2andaman.com/visit/chidya-tapu-beach/",
+      "https://southandaman.nic.in/tourist-place/chidiyatappu/",
+      "https://thewaveandaman.com/how-port-blairs-pristine-beaches-have-lost-their-mojo/",
+      "https://www.tusktravel.com/blog/?p=53604"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Welcomhotel Bay Island",
+        "address": "Marine Hill, Port Blair 744101",
+        "phone": "+91 3192 234101",
+        "website": null,
+        "note": "Harbour-side hotel in the city. The number comes from a hotel directory, so check it."
+      },
+      {
+        "name": "Sinclairs Bayview",
+        "address": "South Point, Port Blair 744106",
+        "phone": "+91 3192 227937",
+        "website": null,
+        "note": "Sea-facing hotel in the city. The number comes from a hotel directory, so check it."
+      },
+      {
+        "name": "Peerless Sarovar Portico",
+        "address": "Corbyn's Cove Road, Port Blair 744101",
+        "phone": "+91 3192 229311",
+        "website": null,
+        "note": "Beach hotel at Corbyn's Cove. The number comes from a hotel directory, so check it."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Hari International",
+        "address": "Bhathu Basti, Garacharma, Port Blair 744105",
+        "phone": "+91 3192 251234",
+        "website": null,
+        "note": "Hotel on the south side of the city, nearer to Chidiya Tapu. The number comes from a hotel directory, so check it."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Big Tree Cottages",
+        "address": "Bada Balu Road, Chidiya Tapu, Port Blair 744105",
+        "phone": null,
+        "website": null,
+        "note": "Eight rooms on a farm beside the forest, the best base for a dawn walk. No phone number listed, and mobile signal is weak."
+      },
+      {
+        "name": "Forest Guest House, Chidiya Tapu",
+        "address": "Chidiya Tapu, South Andaman",
+        "phone": null,
+        "website": null,
+        "note": "Run by the Forest Department under the Chief Wildlife Warden, Haddo, Port Blair. Ask that office about a room, as it is not known if visitors can always stay."
+      },
+      {
+        "name": "Megapode Resort (ANIIDCO)",
+        "address": "Sri Vijaya Puram (Port Blair)",
+        "phone": "+91 3192 231664",
+        "website": "https://aniidco.and.nic.in/megapode-resort.php",
+        "note": "Government resort in the city. The number is the ANIIDCO reservation line."
+      }
+    ],
+    "sources": [
+      "https://www.northstarmeetingsgroup.com/Meeting-Event-Venues/Port-Blair-India/Convention-Hotel/Welcomhotel-Bay-Island-p56496756",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Port-Blair-India/Convention-Hotel/Sinclairs-Bay-View-p2539085",
+      "https://www.northstarmeetingsgroup.com/Meeting-Event-Venues/Port-Blair-India/Convention-Hotel/Peerless-Sarovar-Portico-Port-Blair-p52760590",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Port-Blair-India/Convention-Hotel/Hotel-Hari-International-p4390365",
+      "https://aniidco.and.nic.in/megapode-resort.php",
+      "https://go2andaman.com/hotel/big-tree-cottages-port-blair",
+      "https://booking.com/hotel/in/big-tree-resort.en-gb.html",
+      "https://southandaman.nic.in/tourist-place/chidiyatappu/"
+    ]
+  },
+  "rules": [
+    "Do not swim or wade, because saltwater crocodiles use these waters",
+    "Keep children well back from creeks and mangroves",
+    "Leave the beach and the path before dark",
+    "Do not take shells, coral or plants",
+    "Do not play bird calls from your phone"
+  ],
+  "confidence_notes": "Sources disagree about swimming. An old district page says it is allowed where safety boards are up, but newer local reports warn of crocodiles. Treat it as unsafe unless a lifeguard tells you otherwise on the day. Hours, fees and the weekly holiday of the Biological Park also differ, and no official page gives them. Most guides say it shuts on Mondays, so do not plan it for that day.",
+  "research_notes": "STATUS: not a notified sanctuary; it is reserve forest with an official birding trail and a Forest Department biological park. The nearest fitting type is bird_sanctuary, and designations says it is not a declared one. CENTRE is approximate, no page gave coordinates. BIRDS: 184 species and 18 endemics (exoticbirding). CROCODILES: travel guide says swimming is not allowed; local newspaper mentions advisories; an undated Governor's statement planned a netted swimming area at Chidiyatapu; fatal attack at Wandoor in 2017. BIOLOGICAL PARK: ₹20/₹10/₹50 foreigner (tariff chart, undated), ₹50/₹20 (Go2Andaman, 5 March 2026), hours 09-16, 08-14, 10-17; closed Mondays on two sites. MUNDA PAHAR: 1.5 km trek (Incredible India). Forest Department sanctuary fee does not clearly apply here. Birding hours are general advice based on sunrise. Stays reuse the Mount Manipur record with its sources. Sinclairs and other city hotels are 25 to 30 km away. Swim net status unknown. Coordinates, road distances, station and airport codes, IUCN categories, sighting chances, migrant months and parts of the species lists are general reference details, approximate, and were not each confirmed on a page. Apart from Wikipedia and the pages named as read in the check below, web facts were read as summaries of the pages, not on the pages themselves.\nCHECK 2026-12-31:\n- Read the South Andaman district page: 28 km from Port Blair, buses, a Forest Guest House, and an old line that swimming can be done where safety boards are up.\n- Swimming alert kept as the safer advice, and the conflict is now explained in confidence_notes.\n- Forest Guest House added to stays, with no phone as none was found.\n- Read the Forest Department Biological Park page: no hours or fee. Monday closure is given by most guides, so the wording is firmer.\n- No closure found for 2026."
+}

@@ -1,0 +1,232 @@
+{
+  "slug": "jorepokhri",
+  "name": "Jorepokhri Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary (1985)"
+  ],
+  "state": "West Bengal",
+  "districts": [
+    "Darjeeling"
+  ],
+  "center": {
+    "lat": 26.99,
+    "lng": 88.15
+  },
+  "area_sq_km": 0.04,
+  "established": 1985,
+  "summary": "A tiny hilltop spot above Sukhiapokhri, about 20 km from Darjeeling. Families come for the twin ponds, the pine trees, a short walk to a temple and views of Kangchenjunga. It was set up to protect the Himalayan salamander, but the marsh was turned into concrete ponds and the salamanders are gone from here. Come for a quiet hour and some hill birds, not a safari.",
+  "forest_types": [
+    "montane_temperate",
+    "wetland"
+  ],
+  "forest_notes": "Two ponds ringed by conifers and hill forest at about 2,200 metres. Clouds often drift through.",
+  "flagship_species": [],
+  "mammals": [
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Assamese Macaque",
+      "scientific": "Macaca assamensis",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Himalayan Bulbul",
+        "scientific": "Pycnonotus leucogenys"
+      },
+      {
+        "name": "Rufous Sibia",
+        "scientific": "Heterophasia capistrata"
+      },
+      {
+        "name": "Green-backed Tit",
+        "scientific": "Parus monticolus"
+      },
+      {
+        "name": "Grey Treepie",
+        "scientific": "Dendrocitta formosae"
+      },
+      {
+        "name": "Blue Whistling Thrush",
+        "scientific": "Myophonus caeruleus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Blue-fronted Redstart",
+        "scientific": "Phoenicurus frontalis",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Higher Himalayan slopes",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Winters in the plains of India",
+        "flyway": "Himalayan altitudinal"
+      }
+    ],
+    "best_birding_months": [
+      3,
+      4,
+      5,
+      10,
+      11
+    ],
+    "sources": [
+      "https://www.wbtourism.gov.in/topDestination/details1?template_id=1&id=63d810f5e4bbd858c20633db",
+      "https://offbeatpeak.com/destination/jorpokhri-guide/",
+      "https://www.keybiodiversityareas.org/site/factsheet/18369"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "No official closing dates are confirmed for Jorepokhri. June to September is wet and misty, with few mountain views. Most West Bengal sanctuaries close from 16 June to 15 September, so ask first.",
+    "best_months": [
+      10,
+      11,
+      12,
+      3,
+      4
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://www.wbtourism.gov.in/topDestination/details1?template_id=1&id=63d810f5e4bbd858c20633db",
+      "https://offbeatpeak.com/destination/jorpokhri-guide/",
+      "https://www.millenniumpost.in/bengal/tourist-activities-in-natl-parks-wildlife-sanctuaries-suspended-for-3-months-568005"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Jorepokhri ponds and tourist lodge",
+      "lat": 26.99,
+      "lng": 88.15,
+      "zones": [
+        "Twin ponds",
+        "Temple walk"
+      ],
+      "nearest_railway": {
+        "name": "Ghum (toy train)",
+        "code": null,
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bagdogra (Siliguri)",
+        "iata": "IXB",
+        "distance_km": null
+      },
+      "highway": "Hill road from Ghum through Sukhiapokhri, off NH 110",
+      "nearest_town": "Sukhiapokhri (about 2 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Pond and temple walk",
+        "time": null,
+        "months": "Oct–May",
+        "note": "Allow about 45 minutes. Come early in the morning for the clearest mountain views."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "A hired or shared taxi from Darjeeling or Ghum. Some guides mention a small local charge of ₹20 to ₹200, so carry change.",
+    "advance_booking_window": null,
+    "first_step": "Hire a taxi from Darjeeling for a half-day trip and set off early, while the mountains are clear.",
+    "booking": {
+      "official_url": null,
+      "authority": "West Bengal Forest Department, Darjeeling",
+      "note": "No booking is needed for a day visit. No official entry fee or permit is confirmed. Phone the government tourist lodge if you want to stay the night.",
+      "online": false,
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://www.wbtourism.gov.in/topDestination/details1?template_id=1&id=63d810f5e4bbd858c20633db",
+      "https://offbeatpeak.com/destination/jorpokhri-guide/",
+      "https://news.mongabay.com/short-article/2026/07/tourism-and-infrastructure-threaten-habitat-of-indias-himalayan-salamanders/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Jorepokhari Tourist Lodge",
+        "address": "Jorepokhri, Sukhiapokhri, Darjeeling 734221",
+        "phone": "0354-2254879",
+        "website": null,
+        "note": "Government lodge right beside the ponds. The district site shows this number for more than one lodge, so ask for Jorepokhari."
+      },
+      {
+        "name": "Jorpokhri Homestay",
+        "address": "Jorepokhri, near Sukhiapokhri, Darjeeling",
+        "phone": "+91 79081 12610",
+        "website": null,
+        "note": "Small homestay with four rooms."
+      }
+    ],
+    "sources": [
+      "https://darjeeling.gov.in/accommodation/jorepokhari-tourist-lodge/",
+      "https://offbeatpeak.com/destination/jorpokhri-guide/"
+    ]
+  },
+  "rules": [
+    "Do not feed the monkeys, ducks or fish",
+    "Do not step into the ponds or catch anything in them",
+    "Take all litter home",
+    "Keep voices low"
+  ],
+  "confidence_notes": "Travel guides disagree about a charge to enter and about opening hours, so carry small change and visit in daylight. You will not see the famous salamander here. Please do not go looking for it in other ponds nearby, because disturbance is one of the things harming it. Phone the lodge before a visit between June and September. If you come through Mirik, ask about the Dudhia bridge first, as floods have damaged that road.",
+  "research_notes": "AREA: the 2019 Telegraph report gives 10 acres (0.04 sq km) notified 14 March 1985 and says the land was never demarcated or handed to the wildlife wing; Wikipedia says 2 sq km, not used. COORDINATES: approximate, from Sukhiapokhri (26.9986, 88.1672) and the 2 km road; Wikipedia's 26.75, 88.26 is wrong. SALAMANDER: Mongabay July 2026 says Jorepokhri no longer harbours it; a new salamander sanctuary is planned elsewhere (The Week, September 2026), site deliberately not given. FEES: offbeatpeak and others quote ₹20/₹100 or ₹100-200 with no source, so none listed. Not named in the Sept 2026 fee restoration. HOURS: 6-6 or 8-5, unsourced. LODGE: 0354-2254879 is also shown for another lodge; another list has 0354-2256395. BIRDS and mammals: regional knowledge from Ghum, Singalila and Senchal; no checklist found. Ghum station code not confirmed. Ghum distance left out: road figures range from 13 to 18 km. Elevation taken from Sukhiapokhri (2,194 m). SECOND CHECK 2026-12-31: Mongabay (2026) confirms the salamanders are gone and the Telegraph (2019) the 1985 notice. Road warning added: the temporary Dudhia bridge washed away on 11 September 2026 and the Army bridge takes light vehicles only (offbeatpeak, October 2026). That guide found no official fee either. No closure found. Centre not checked against a second map source."
+}

@@ -258,9 +258,9 @@
       },
       {
         "name": "Gondola Phase 1 to Kongdori",
-        "time": "First ride 08:30, last ride up 16:00, last ride down 17:00",
+        "time": "First ride 08:30, last ride up 15:30, last ride down 17:00",
         "months": "From December 2026",
-        "note": "Closed on the second and fourth Monday of each month. The Cable Car Corporation's own site also shows 15:30 for the last ride up, so go early. Snow or a fault can stop it at any time."
+        "note": "Closed on the second and fourth Monday of each month. The last ride up is from the Cable Car Corporation's own site. A tourism notice of 1 December 2026 gives 16:00. Snow or a fault can stop it at any time."
       },
       {
         "name": "Gondola Phase 2 to Apharwat",
@@ -285,7 +285,7 @@
         "as_of": "2026, from travel guides"
       }
     ],
-    "extra_costs": "Travel sites disagree on any sanctuary entry fee, from free to ₹100, and no official fee is published. Guides, ponies, sledges, ski hire and winter snow-chain taxis from Tangmarg cost extra.",
+    "extra_costs": "Travel sites disagree on any sanctuary entry fee, from free to ₹100, and no official fee is published. Official 2025-26 rates were ₹1,100 a day for a tourist guide, ₹200 for a pony from the market to the gondola and ₹800 a day for ski equipment. New rates may be higher. Sledges and snow-chain taxis cost extra.",
     "advance_booking_window": "Gondola tickets open up to 60 days ahead",
     "booking": {
       "official_url": "https://etickets.jammukashmircablecar.com/",
@@ -305,12 +305,14 @@
       "https://kashmirlife.net/tourism-authorities-restrict-trekking-in-north-kashmir-404030/",
       "https://m.greaterkashmir.com/article/baramulla-police-issues-safety-advisory-restricts-trekking-in-tangmarg-forest-areas/464320",
       "https://kashmirlife.net/north-kashmir-police-restrict-tourist-movement-to-several-areas-over-safety-concerns-438899/",
-      "https://eunnat.jk.gov.in/pages/Home.aspx",
       "https://www.jammukashmircablecar.com/notifications.html",
-      "https://rgp.jk.gov.in/pdf/SRO/SO-2024/S.%20O.%20%20320%20%20%20%202024%20%20%20%20PDF.pdf"
+      "https://rgp.jk.gov.in/pdf/SRO/SO-2024/S.%20O.%20%20320%20%20%20%202024%20%20%20%20PDF.pdf",
+      "https://www.jammukashmircablecar.com/",
+      "https://www.jammukashmircablecar.com/pub/pdf/Gulmarg-Tourism-Ratelist.pdf"
     ],
     "last_verified": null,
-    "collected_on": "2026-12-31"
+    "collected_on": "2026-12-31",
+    "compared_on": "2026-12-31"
   },
   "stays": {
     "premium": [
@@ -363,6 +365,6 @@
     "Follow avalanche and weather warnings in winter",
     "Take your litter home"
   ],
-  "confidence_notes": "The gondola stopped for several days in December 2026 because of snow and a fault. Check that it is running on the day. Fares differ between guides, and the fare for foreign visitors is not confirmed. India changed its list of protected areas for foreign visitors on 21 December 2026, and parts of Baramulla district are on it. Foreign families should ask their hotel or the police if Gulmarg needs a permit.",
-  "research_notes": "BOOKING: the gondola site jammukashmircablecar.com is named by many guides and newspapers but no government page naming it was seen, so official_url is null. J&K tourism pages could not be opened. FARES: Rs 810 and Rs 1,010 in most 2026 guides, Rs 800 and Rs 1,000 in others, older Rs 740 and Rs 950. The new boarding hours are from the Assistant Director Tourism, Gulmarg, reported 1 Dec 2026. The gondola was shut 25 May to 25 June 2026 and then reopened. ENTRY FEE conflicts: free, Rs 100 and Rs 50, or Rs 100 Indians and Rs 300 foreigners. RESTRICTIONS: Gulmarg tourism order Sept 2025; Baramulla police orders Dec 2025 (Tangmarg) and June 2026 (Mulbangil, Batoo, Babareshi); not known if renewed. AREA: 180 sq km (Wikipedia) against 139.25 (BirdLife). BIRDS: 95 species is a department figure repeated by Wikipedia; KBA says no recent checklist, and the older list is Osmaston 1923 with 76. MAMMALS: 1979 survey cited by BirdLife. Wikipedia also lists impossible species (cougar, bald eagle, Tibetan antelope), ignored. STATION: Mazhom about 20 km is from one source; Wikipedia says Baramulla (BRML), 53 km. STAYS: Khyber has a second number (+91 195 425 4666). Grand Mumtaz shows only a mobile number, left null. JKTDC huts number 0194-2542011 unverified. PROTECTED AREA: Baramulla is one of 13 J&K districts with named places in the 21 Dec 2026 order (https://newsonair.gov.in/protected-areas-in-jammu-and-kashmir-revised-through-immigration-and-foreigners-second-amendment-order-2026/); the village list was not seen. CHECK 31 Dec 2026: Type value corrected to wildlife_sanctuary. Booking link added: the J&K government e-UNNAT portal lists gondola booking under the Tourism Department and sends users to the Cable Car Corporation, whose notices name etickets.jammukashmircablecar.com as its official ticket site. First rides and Monday closure are from the Corporation notices; last ride up to Kongdori conflicts (15:30 there, 16:00 in the 1 December 2026 tourism notice). Gondola shut about 8 to 11 December (fault) and from 25 December 2026 (snow), restarted by about 30 December. One guide says tickets open 120 days ahead, Rising Kashmir says 60. 2024 J&K rules also ask for a permit to enter a sanctuary; not known to be applied on resort paths."
+  "confidence_notes": "Two official sources give different times for the last Phase 1 ride up, 15:30 and 16:00, so be there by 15:30. Snow and a fault stopped the gondola for several days in December 2026, so check on the day. Fares come from guides, and the fare for foreign visitors is not confirmed. Parts of Baramulla district joined the protected list on 21 December 2026, so foreign families should ask their hotel or the police about permits.",
+  "research_notes": "BOOKING: the gondola site jammukashmircablecar.com is named by many guides and newspapers but no government page naming it was seen, so official_url is null. J&K tourism pages could not be opened. FARES: Rs 810 and Rs 1,010 in most 2026 guides, Rs 800 and Rs 1,000 in others, older Rs 740 and Rs 950. The new boarding hours are from the Assistant Director Tourism, Gulmarg, reported 1 Dec 2026. The gondola was shut 25 May to 25 June 2026 and then reopened. ENTRY FEE conflicts: free, Rs 100 and Rs 50, or Rs 100 Indians and Rs 300 foreigners. RESTRICTIONS: Gulmarg tourism order Sept 2025; Baramulla police orders Dec 2025 (Tangmarg) and June 2026 (Mulbangil, Batoo, Babareshi); not known if renewed. AREA: 180 sq km (Wikipedia) against 139.25 (BirdLife). BIRDS: 95 species is a department figure repeated by Wikipedia; KBA says no recent checklist, and the older list is Osmaston 1923 with 76. MAMMALS: 1979 survey cited by BirdLife. Wikipedia also lists impossible species (cougar, bald eagle, Tibetan antelope), ignored. STATION: Mazhom about 20 km is from one source; Wikipedia says Baramulla (BRML), 53 km. STAYS: Khyber has a second number (+91 195 425 4666). Grand Mumtaz shows only a mobile number, left null. JKTDC huts number 0194-2542011 unverified. PROTECTED AREA: Baramulla is one of 13 J&K districts with named places in the 21 Dec 2026 order (https://newsonair.gov.in/protected-areas-in-jammu-and-kashmir-revised-through-immigration-and-foreigners-second-amendment-order-2026/); the village list was not seen. CHECK 31 Dec 2026: Type value corrected to wildlife_sanctuary. Booking link added: the J&K government e-UNNAT portal lists gondola booking under the Tourism Department and sends users to the Cable Car Corporation, whose notices name etickets.jammukashmircablecar.com as its official ticket site. First rides and Monday closure are from the Corporation notices; last ride up to Kongdori conflicts (15:30 there, 16:00 in the 1 December 2026 tourism notice). Gondola shut about 8 to 11 December (fault) and from 25 December 2026 (snow), restarted by about 30 December. One guide says tickets open 120 days ahead, Rising Kashmir says 60. 2024 J&K rules also ask for a permit to enter a sanctuary; not known to be applied on resort paths. OFFICIAL PAGES READ 31 DEC 2026: the Cable Car Corporation names etickets.jammukashmircablecar.com as its new official address. Its notices give boarding from 8:30 and 9:15, last up 15:30 and 15:00, last down 17:00 and 16:00, and the two Monday closures. Fares sit behind a login, so they were not read. The guide, pony and ski list ran to 31 March 2026. Second check, 2026-12-31: Phase 1 last ride up set to the operator's live figure, 15:30. Link to the eunnat portal removed because it leads people to the lost Dachigam booking address. last_verified empty: fares sit behind a login."
 }

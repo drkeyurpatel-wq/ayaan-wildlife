@@ -1,0 +1,332 @@
+{
+  "slug": "amchang",
+  "name": "Amchang Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area"
+  ],
+  "state": "Assam",
+  "districts": [
+    "Kamrup Metropolitan"
+  ],
+  "center": {
+    "lat": 26.17,
+    "lng": 91.9
+  },
+  "area_sq_km": 78.64,
+  "established": 2004,
+  "summary": "Amchang is a forested range of hills on the eastern edge of Guwahati. It is a place for a guided morning walk with birds, butterflies and hill views, not for a jeep safari. Wild elephants live here and are often close to the edge of the city, so never walk in alone. Hornbills, barking deer and monkeys are also found here, but the forest is thick and sightings take luck.",
+  "forest_types": [
+    "moist_deciduous",
+    "semi_evergreen"
+  ],
+  "forest_notes": "Hill forest made from three older reserves: Amchang, South Amchang and Khanapara. The city, tea gardens and roads press in on all sides.",
+  "flagship_species": [
+    "Asian Elephant",
+    "Western Hoolock Gibbon"
+  ],
+  "mammals": [
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Malayan Giant Squirrel",
+      "scientific": "Ratufa bicolor",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Assamese Macaque",
+      "scientific": "Macaca assamensis",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Western Hoolock Gibbon",
+      "scientific": "Hoolock hoolock",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Leopard Cat",
+      "scientific": "Prionailurus bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Slow Loris",
+      "scientific": "Nycticebus bengalensis",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Mainland Serow",
+      "scientific": "Capricornis sumatraensis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Chinese Pangolin",
+      "scientific": "Manis pentadactyla",
+      "iucn": "CR",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Butterflies",
+    "Monitor lizards",
+    "Snakes, including king cobra"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Grey Peacock-Pheasant",
+        "scientific": "Polyplectron bicalcaratum"
+      },
+      {
+        "name": "White-cheeked Partridge",
+        "scientific": "Arborophila atrogularis"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Green Imperial Pigeon",
+        "scientific": "Ducula aenea"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "Blue-throated Barbet",
+        "scientific": "Psilopogon asiaticus"
+      },
+      {
+        "name": "Greater Adjutant",
+        "scientific": "Leptoptilos dubius"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Taiga Flycatcher",
+        "scientific": "Ficedula albicilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and north-east Asia",
+        "flyway": null
+      },
+      {
+        "name": "White Wagtail",
+        "scientific": "Motacilla alba",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia, Siberia and the Himalaya",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Amchang_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "April to September is hot, then very wet. October to March is the best time. No official closing dates are published.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/assam/guwahati/amchang-wildlife-sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Narangi (railway station on the western side)",
+      "lat": 26.18,
+      "lng": 91.83,
+      "zones": [
+        "Eastern Guwahati approach"
+      ],
+      "nearest_railway": {
+        "name": "Narangi",
+        "code": "NNGE",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Guwahati",
+        "code": "GHY",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Guwahati (Lokpriya Gopinath Bordoloi International)",
+        "iata": "GAU",
+        "distance_km": null
+      },
+      "highway": "NH 27 passes the southern side at Khanapara and Sonapur",
+      "nearest_town": "Guwahati"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Guided walk with permission",
+        "time": null,
+        "months": "Oct–Mar",
+        "note": "No official walking hours are published. Set off in the early morning and be out by mid-afternoon."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Sanctuary entry",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "No official fee is published. Travel sites say there is none. Ask when you call for permission.",
+        "as_of": null
+      }
+    ],
+    "extra_costs": "A local guide and the taxi from the city are extra.",
+    "advance_booking_window": null,
+    "first_step": "Phone the Guwahati Wildlife Division on 0361-2656771 to ask for permission, a guide and a safe route.",
+    "booking": {
+      "official_url": "https://www.incredibleindia.gov.in/en/assam/guwahati/amchang-wildlife-sanctuary",
+      "authority": "Guwahati Wildlife Division, Assam Forest Department",
+      "note": "There is no online booking. The national tourism website is for information only. Ask the division office on A.T. Road, Santipur, phone 0361-2656771, before you go into the forest. Nature groups in Guwahati sometimes run guided walks here. Indian visitors need no Inner Line Permit for Assam.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/assam/guwahati/amchang-wildlife-sanctuary",
+      "https://www.eastmojo.com/assam/2024/03/17/assam-aaranyaks-natures-wonderland-campaign-taught-150-youths/",
+      "https://assamtribune.com/guwahati/hill-cutting-continues-in-amchang-elephant-corridor-despite-injured-elephant-sighting-1621436",
+      "https://www.sentinelassam.com/north-east-india-news/assam-news/guwahati-ring-road-work-triggers-ecological-alarm-around-amchang-sanctuary"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Radisson Blu Hotel Guwahati",
+        "address": "National Highway 37, Gotanagar, Guwahati 781033",
+        "phone": "+91 361 710 0100",
+        "website": null,
+        "note": "Large hotel on the west side of the city, close to Deepor Beel. Parts of it are being upgraded, so ask before you book."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Prashanti Tourist Lodge, Guwahati",
+        "address": "Station Road, Panbazar, Guwahati",
+        "phone": "0361-2544475",
+        "website": null,
+        "note": "State tourism lodge next to Guwahati railway station."
+      }
+    ],
+    "sources": [
+      "https://www.radissonhotels.com/en-us/hotels/radisson-blu-guwahati/contact",
+      "https://assam.gov.in/citizen/atdc-properties"
+    ]
+  },
+  "rules": [
+    "Do not enter without a guide or forest staff",
+    "Give elephants a very wide berth and turn back if you hear them",
+    "No picnics, music or litter",
+    "Stay away from army land around Narangi",
+    "Wear long trousers and shoes that grip",
+    "Check for leeches after rain"
+  ],
+  "confidence_notes": "No official page explains how visitors get in, what it costs or which trails are open. One tourism site says the area is open all day and night, but that is not safe advice because of elephants. Work linked to the Guwahati Ring Road was in dispute in 2026 and may close some approaches. Phone the wildlife office before you set out.",
+  "research_notes": "No official fee, hours or permit rule found. Two forest offices are linked to the area (Guwahati Wildlife Division and Kamrup East Division at Basistha). The state sanctuary page gives the Guwahati Wildlife Division. One press piece cites over 250 birds and 44 mammals, but the piece was not identified, so no bird total is given. Old elephant counts range from about 50 to 90. White-rumped and Slender-billed Vultures are on older lists and were left out. Hoolock Gibbon and gaur are from the older BirdLife and Wikipedia lists. The state page has a jeep and elephant ride line that seems to belong to another sanctuary, so it was not used. Common birds such as barbets and drongos, the king cobra and the monitor lizard are general regional knowledge. Morengka hill and Bonda waterfall appear on travel sites but access rules are unknown, so they are not named. Brahmaputra Jungle Resort is from an old page. CHECK 31 December 2026: The Forest Department sanctuary page (forest.assam.gov.in/portlets/wildlife-sanctuary) now gives \"not found\", so it was removed as a link. Facts that came from it could not be read again. The old state lodge list link is dead and was swapped for the state portal list. Booking link moved to the Incredible India page, which opens. It gives no fee, permit rule or phone. Brahmaputra Jungle Resort was removed because its only source was the dead page. Office phone 0361-2656771 matches a second government listing, which does not name Amchang."
+}

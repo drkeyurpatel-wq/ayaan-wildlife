@@ -330,6 +330,12 @@
         "note": "First bus is due at 08:00 and leaves once enough people are on board; last bus is 14:00. The 53 km trip takes about three hours. It runs only with 12 people, or if you pay for the empty seats."
       },
       {
+        "name": "Pug Mark trek",
+        "time": "09:00–16:00",
+        "months": null,
+        "note": "A 12 km guided walk. Report before 09:00."
+      },
+      {
         "name": "Reserve gate hours",
         "time": "07:00–18:00",
         "months": null,
@@ -341,45 +347,47 @@
         "item": "Jungle Safari by reserve bus, per person",
         "indian_inr": 500,
         "foreigner_inr": 500,
-        "note": "Children pay the same. Check-post entry is extra. A February 2026 news report quoted ₹300, so confirm at the counter.",
+        "note": "Children pay the same. Weekdays and weekends cost the same. Check-post entry is extra.",
         "as_of": "parambikulam.org, December 2026 (page undated)"
       },
       {
         "item": "A Day in Parambikulam package, per person",
         "indian_inr": 970,
         "foreigner_inr": 970,
-        "note": "Minimum charge is for a group of ten. Check-post entry is extra.",
+        "note": "Minimum charge is for ten people. You need your own vehicle. Bookings were closed for maintenance in December 2026, so ask first.",
         "as_of": "parambikulam.org, December 2026 (page undated)"
       },
       {
         "item": "Pug Mark Trekking Trail, per person",
-        "indian_inr": null,
+        "indian_inr": 720,
         "foreigner_inr": 1200,
-        "note": "Minimum charge is for a group of five. The Indian rate was not found.",
+        "note": "Minimum charge is for a group of five, which is also the largest group.",
         "as_of": "parambikulam.org, December 2026 (page undated)"
       }
     ],
     "extra_costs": "Check-post entry and vehicle fees are separate and not confirmed. Guides quote ₹23 to ₹90 for Indians and about ₹300 for foreigners. The route passes the Tamil Nadu check post at Sethumadai, where Anamalai Tiger Reserve charges its own entry fee.",
-    "advance_booking_window": "Safari tickets are sold at the reserve on the day. Stays are booked online in advance.",
+    "advance_booking_window": "Safari tickets are sold only at the reserve, on the day. Stays and some programmes are booked online in advance",
     "booking": {
       "official_url": "https://www.parambikulam.org/",
       "authority": "Parambikulam Tiger Conservation Foundation, Kerala Forest and Wildlife Department",
-      "note": "There is no private jeep safari. Day visitors leave their car at Anappady and take the reserve bus; cars are allowed further only with a booked stay. Phone +91 9442201690 or 9442201691. Bookings cannot be changed, and cancelling costs 30% to 100% depending on how late you cancel.",
+      "note": "There is no private jeep safari. Leave your car at Anappady and take the reserve bus. Buy bus tickets there. Book stays on this site only. Phone +91 9442201690 or 9442201691. Bookings cannot be changed. Cancelling costs 30% up to 15 days before, 50% up to 7 days, and everything in the last 2 days. Bring original photo ID.",
       "confirmed_official": true
     },
     "sources": [
       "https://www.parambikulam.org/planyourvisit/programme/jungle-safari",
-      "https://parambikulam.org/planyourvisit/programme/a-day-in-parambikulam",
       "https://www.parambikulam.org/PlanYourVisit/Programme?type=604f21fde172acb83bb06270&category=undefined&name=Pug+Mark+Trekking+Trail",
       "https://www.parambikulam.org/TravelAndCAncellationPolicy",
       "https://www.keralatourism.org/ecotourism/trekking-programs/parambikulam-trekking/2",
       "https://www.onmanorama.com/travel/kerala/2026/02/12/kerala-tourism-parambikulam-tiger-reserve.html",
       "https://www.onmanorama.com/travel/kerala/2025/04/19/parambikkulam-sanctuary-visit-packages-routes-timings-what-to-see.html",
-      "https://en.wikivoyage.org/wiki/Parambikulam_Wildlife_Sanctuary"
+      "https://en.wikivoyage.org/wiki/Parambikulam_Wildlife_Sanctuary",
+      "https://www.parambikulam.org/planyourvisit/programme/pug-mark-trekking-trail",
+      "https://www.parambikulam.org/planyourvisit/programme/a-day-in-parambikulam"
     ],
     "collected_on": "2026-12-30",
     "last_verified": null,
-    "first_step": "Book your stay or trek first."
+    "first_step": "Book your stay or trek first.",
+    "compared_on": "2026-12-31"
   },
   "stays": {
     "premium": [
@@ -448,6 +456,6 @@
     "Walk only with a reserve guide",
     "Keep to the check-in and check-out times of booked stays"
   ],
-  "confidence_notes": "The safari to the Kannimara teak was due to stop from 30 October to 10 November 2026 for road work, and the reserve has not said that the route has reopened, so phone first if the teak matters to you. The reserve's page gives ₹500 for the safari but other pages say ₹200 to ₹300, so carry enough for the higher rate. Check-post entry fees are not confirmed, so ask when you phone.",
-  "research_notes": "RECENT CLOSURE: the reserve announced that the safari to the Kannimara teak would stop from 30 October to 10 November 2026 for road work. That period is over, but the reserve has not said that the route has reopened, so phone if the teak matters to you. SAFARI PRICE: the reserve's own page says ₹500; news and tourism pages say ₹200 to ₹300. Carry enough for the higher rate. ENTRY FEES at the check post could not be confirmed. ESTABLISHED: parts were protected in 1973 and 1984, and it became a tiger reserve in 2009–10. BIRDS: 297 species is the total given after the December survey; an earlier survey team gave 304 including stragglers. DISTANCES to Coimbatore airport range from 95 to 119 km depending on the source. Coordinates, station and airport codes, some road distances, IUCN categories and migrant months are general reference details and approximate."
+  "confidence_notes": "Phone first to confirm the gate hours, the check-post entry fee and the safari route. The gate hours here come from news and guides, and the entry fee is not published. The safari to the Kannimara teak was due to stop from 30 October to 10 November 2026 for road work, and the reserve has not said that it has reopened. The safari is ₹500 on the reserve's own site. Older reports say ₹200 to ₹300.",
+  "research_notes": "RECENT CLOSURE: the reserve announced that the safari to the Kannimara teak would stop from 30 October to 10 November 2026 for road work. That period is over, but the reserve has not said that the route has reopened, so phone if the teak matters to you. SAFARI PRICE: the reserve's own page says ₹500; news and tourism pages say ₹200 to ₹300. Carry enough for the higher rate. ENTRY FEES at the check post could not be confirmed. ESTABLISHED: parts were protected in 1973 and 1984, and it became a tiger reserve in 2009–10. BIRDS: 297 species is the total given after the December survey; an earlier survey team gave 304 including stragglers. DISTANCES to Coimbatore airport range from 95 to 119 km depending on the source. Coordinates, station and airport codes, some road distances, IUCN categories and migrant months are general reference details and approximate. OFFICIAL PAGES OPENED 31 December 2026: Safari ₹500 for all, first bus 08:00, last 14:00, at least 12 people, tickets offline. Pug Mark is ₹720 Indian and ₹1,200 foreigner. A Day in Parambikulam shows \"Booking is closed due to maintenance\". The policy page says the reserve runs no other website. SECOND CHECK 31 December 2026: Safari page read again: ₹500 for everyone on all days, 08:00 and 14:00 buses, 12 people, offline tickets, all agree. Not marked verified: gate hours and entry fees are not on official pages."
 }

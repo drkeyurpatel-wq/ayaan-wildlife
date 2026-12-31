@@ -446,28 +446,34 @@
     ],
     "slots": [
       {
-        "name": "Jeep – early morning",
-        "time": "06:00/06:30–09:00/09:30",
+        "name": "Jeep – morning entry",
+        "time": "07:00–11:00",
         "months": "Oct–May",
-        "note": "Three slots of about 3 hours each; start times differ by 30 minutes between sources."
+        "note": "This is when you may enter. Everyone must be out of the park before 17:00."
       },
       {
-        "name": "Jeep – late morning",
-        "time": "10:00–13:00",
+        "name": "Jeep – afternoon entry",
+        "time": "13:30–15:00",
         "months": "Oct–May",
-        "note": null
+        "note": "This is when you may enter. Leave before 17:00."
       },
       {
-        "name": "Jeep – afternoon",
-        "time": "14:00–17:00",
+        "name": "Premium jeep safari – entry",
+        "time": "06:00–11:30 and 13:30–15:00",
         "months": "Oct–May",
-        "note": "One lodge site instead says afternoon entry 14:00–15:00."
+        "note": "A dearer ticket with an earlier start. Leave before 17:00."
       },
       {
-        "name": "Elephant – morning",
-        "time": "06:00 and 07:00 (about 1 hour each)",
+        "name": "Elephant – first ride",
+        "time": "05:00–05:45",
         "months": "Nov–Apr",
-        "note": "Bansbari only, subject to availability; not on Tuesdays."
+        "note": "Bansbari only, and not on Tuesdays. It is still dark this early in winter, so ask for your exact start time."
+      },
+      {
+        "name": "Elephant – second ride",
+        "time": "06:00–06:45",
+        "months": "Nov–Apr",
+        "note": "Bansbari only, and not on Tuesdays."
       }
     ],
     "prices": [
@@ -475,33 +481,49 @@
         "item": "Elephant safari, per seat",
         "indian_inr": 1200,
         "foreigner_inr": 2000,
-        "note": "Indian adult ₹1,200 reported for Manas (₹600 for eligible students); foreigner figure is from the state-wide Assam revision reported for all national parks and sanctuaries.",
-        "as_of": "State-wide revision effective 1 November 2025; reported for 2026-27"
+        "note": "Children up to 12 and students pay half. Park entry is extra.",
+        "as_of": "Official website, November 2026"
       },
       {
-        "item": "Park entry fee, per person",
-        "indian_inr": null,
-        "foreigner_inr": null,
-        "note": "Not found on an official page. Travel sites disagree: ₹20 / ₹250 (older), or ₹50–200 Indians and ₹500–2,000 foreigners (half/full day).",
-        "as_of": null
+        "item": "Park entry, standard safari, per person per trip",
+        "indian_inr": 100,
+        "foreigner_inr": 600,
+        "note": "Children up to 12 and students pay half.",
+        "as_of": "Official website, November 2026"
+      },
+      {
+        "item": "Park entry, premium safari, full day, per person",
+        "indian_inr": 1000,
+        "foreigner_inr": 2000,
+        "note": "A half day costs ₹500 and ₹1,000. Children up to 12 and students pay half.",
+        "as_of": "Official website, November 2026"
+      },
+      {
+        "item": "River rafting, per seat",
+        "indian_inr": 1000,
+        "foreigner_inr": 1500,
+        "note": "For up to six people. The official list also shows a river toll of ₹4,000 a trip and ₹1,200 for the vehicle that brings the boat back, so ask for the full total.",
+        "as_of": "Official website, November 2026"
       },
       {
         "item": "Jeep safari, per vehicle",
         "indian_inr": null,
         "foreigner_inr": null,
-        "note": "No official rate found. Private operators quote all-in ₹4,250–5,200 (Indians) and ₹8,500–8,900 (foreigners) per jeep at Bansbari, more at Bhuyanpara.",
+        "note": "The official list does not give the jeep hire. Private operators quote ₹4,250–5,200 (Indians) and ₹8,500–8,900 (foreigners) for everything at Bansbari, more at Bhuyanpara.",
         "as_of": null
       }
     ],
-    "extra_costs": "Operator sites mention a jeep toll of about ₹400 and an optional forest guard at ₹400–500, paid separately; camera fees not found.",
+    "extra_costs": "Local guide ₹400 per vehicle, road toll ₹500 per jeep, jeep association fee ₹100, staff welfare ₹100 and a booking fee of ₹100. On a standard safari a simple camera costs ₹50 for Indians and ₹200 for foreigners, and a DSLR costs ₹200 and ₹500. Joining in with elephant care at Mahal Camp is a separate visit, at ₹100 and ₹300.",
     "advance_booking_window": null,
     "booking": {
       "official_url": "https://manasnptr.in/",
       "authority": "Field Director, Manas Tiger Reserve, Barpeta Road (Assam Forest Department)",
-      "note": "Book on manasnptr.in, the reserve's own site, or Assam's Sewa Setu portal (sewasetu.assam.gov.in). If that fails, get a permit at the range gates with photo ID and pay at the counter. The Manas Jeep Safari Association allots jeeps (manager +91 93657 34157). Field Director's office: +91 3666-261413 / 260288. Some private sites look official. Assam needs no special entry permit.",
+      "note": "Book on manasnptr.in, the reserve's website. You must register first. One ticket covers up to 5 jeep, 3 elephant or 8 rafting seats. Bring Aadhaar, a voter card or a driving licence. Private cars may not go on safari. The Manas Jeep Safari Association allots jeeps (+91 93657 34157). Reserve office: +91 70997 09955. No special entry permit is needed.",
       "confirmed_official": true
     },
     "sources": [
+      "https://manasnptr.in/faq",
+      "https://assamtourism.gov.in/Safari-packages.php",
       "https://manasnptr.in/",
       "https://whc.unesco.org/document/197290",
       "https://forest.assam.gov.in/how-to/reach-manas-national-park",
@@ -512,7 +534,7 @@
       "https://www.musa.co.in/manas-jeep-safari",
       "https://eaglenestecoretreat.com/safari"
     ],
-    "last_verified": null,
+    "last_verified": "2026-12-31",
     "collected_on": "2026-12-30"
   },
   "stays": {
@@ -583,6 +605,6 @@
     "Bansbari is closed on Tuesdays (Bhuyanpara reported closed on Thursdays)",
     "Safari booking amounts are non-refundable (operator sites)"
   ],
-  "confidence_notes": "We found no official entry fee or jeep price, and private sellers disagree, so confirm at the gate before you pay. Morning jeep safaris start at 06:00 or 06:30 depending on the source, so ask for your reporting time. In 2026 the park closed on either 5 or 25 June, so call before planning a June trip. We could not find weekly closing days for the Panbari and Kuklung ranges, so ask the Field Director's office on +91 3666-261413.",
-  "research_notes": "Gate coordinates, railway station names/codes, IATA codes, highway numbers, IUCN statuses and scientific names come from general reference knowledge and are approximate/unverified unless a source is named; distances are given only where a source excerpt stated them (otherwise null). Bird lists are representative species known for the area; the migrant origin/flyway attributions are general ornithological knowledge, not taken line-by-line from a checklist. Area: Wikipedia's infobox says 850 sq km (used), its text 950, and older figures 500 sq km for the original park. Bird total ranges from about 380 to 'over 450'. Nearest railhead: Barpeta Road 20 km (forest department and reserve site); Incredible India instead names Basugaon and Bijni. Guwahati airport: 137 km (reserve site) vs 145 km (forest department). No official entry-fee or jeep tariff was found — all jeep prices seen were from private sellers and disagree, so they are null. Jeep slot times differ by source (06:00 vs 06:30 start; older reports 09:00–12:00 and 14:00–17:00). 2026 monsoon closure start date conflicted (5 vs 25 June). Musa Jungle Retreat phone differs between its own site and the forest department page. Street addresses were not found for most stays; Panbari gate coordinates, highway and Bhuyanpara distances not found. Weekly closure days for Panbari/Kuklung not stated. The reserve contact +91-7099709955 / fd.manastr@gmail.com came from a cached copy several years old."
+  "confidence_notes": "Entry and elephant prices come from the reserve's own website, updated in November 2026. It does not give the jeep hire, so agree that before you pay. The website says the park is open all year, but news reports show it closing in June and reopening on 2 October 2026, so call before planning June to September. The weekly closing days are not on the website, so ask about your range on +91 70997 09955.",
+  "research_notes": "Gate coordinates, railway station names/codes, IATA codes, highway numbers, IUCN statuses and scientific names come from general reference knowledge and are approximate/unverified unless a source is named; distances are given only where a source excerpt stated them (otherwise null). Bird lists are representative species known for the area; the migrant origin/flyway attributions are general ornithological knowledge, not taken line-by-line from a checklist. Area: Wikipedia's infobox says 850 sq km (used), its text 950, and older figures 500 sq km for the original park. Bird total ranges from about 380 to 'over 450'. Nearest railhead: Barpeta Road 20 km (forest department and reserve site); Incredible India instead names Basugaon and Bijni. Guwahati airport: 137 km (reserve site) vs 145 km (forest department). No official entry-fee or jeep tariff was found — all jeep prices seen were from private sellers and disagree, so they are null. Jeep slot times differ by source (06:00 vs 06:30 start; older reports 09:00–12:00 and 14:00–17:00). 2026 monsoon closure start date conflicted (5 vs 25 June). Musa Jungle Retreat phone differs between its own site and the forest department page. Street addresses were not found for most stays; Panbari gate coordinates, highway and Bhuyanpara distances not found. Weekly closure days for Panbari/Kuklung not stated. The reserve contact +91-7099709955 / fd.manastr@gmail.com came from a cached copy several years old. OFFICIAL PAGES READ 31 Dec 2026: manasnptr.in/faq (last updated 11-11-2026) gives fees, entry windows, elephant times and booking limits. It is silent on jeep hire and weekly closure, and says 'open all year round'. The landline 03666-261413 is not on the page. SECOND CHECK 31 Dec 2026: FAQ page updated 11 Nov 2026 matches every time and official price here, and names manasnptr.in for booking. Added the missing river toll of 4000 a trip. Jeep hire and weekly closing days are not on the site."
 }

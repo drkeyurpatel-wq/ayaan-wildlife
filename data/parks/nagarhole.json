@@ -385,7 +385,7 @@
       11,
       12
     ],
-    "closed_period": "No fixed seasonal closure found. Safaris were suspended from about November 2025 after tiger-attack incidents, restarted in phases from 21 February 2026 and were reported fully reopened in June 2026; check for fresh suspensions.",
+    "closed_period": "No fixed seasonal closure found. Safaris were stopped from about November 2025 after tiger attacks and restarted in phases from 21 February 2026. All three safari points were running at the end of December 2026.",
     "best_months": [
       10,
       11,
@@ -399,7 +399,8 @@
     "weekly_closure": null,
     "sources": [
       "https://newsable.asianetnews.com/karnataka-news/karnataka-full-scale-jungle-safaris-resume-bandipur-nagarahole-tiger-reserves-articleshow-9lvszgl",
-      "https://udayavani.com/karnataka/safari-to-resume-in-nagarahole-and-bandipur-from-february-21-with-conditions-770634?lang=en"
+      "https://udayavani.com/karnataka/safari-to-resume-in-nagarahole-and-bandipur-from-february-21-with-conditions-770634?lang=en",
+      "https://ticket.nagaraholetigerreserve.com/booking/safari/"
     ]
   },
   "gates": [
@@ -413,7 +414,7 @@
       "nearest_railway": {
         "name": "Mysuru Junction",
         "code": "MYS",
-        "distance_km": 80
+        "distance_km": 61
       },
       "major_railway": null,
       "nearest_airport": {
@@ -422,14 +423,14 @@
         "distance_km": 75
       },
       "highway": "Mysuru-H.D. Kote-Manandavadi road (state highway)",
-      "nearest_town": "H.D. Kote (about 30 km)"
+      "nearest_town": "H.D. Kote (about 25 km)"
     },
     {
-      "name": "Veeranahosahalli Gate",
+      "name": "Veeranahosahally Gate",
       "lat": 12.2,
       "lng": 76.18,
       "zones": [
-        "Veeranahosahalli"
+        "Veeranahosahally"
       ],
       "nearest_railway": {
         "name": "Mysuru Junction",
@@ -447,7 +448,7 @@
     },
     {
       "name": "Nanachi Gate (Kutta side)",
-      "lat": 12.0,
+      "lat": 12,
       "lng": 76.07,
       "zones": [
         "Nanachi"
@@ -475,22 +476,22 @@
     ],
     "slots": [
       {
-        "name": "Morning - Nanachi and Veeranahosahalli",
+        "name": "Morning - Nanachi and Veeranahosahally",
         "time": "06:00–09:00",
         "months": "All year",
-        "note": "3-hour trip (official booking portal)"
+        "note": "Nanachi has bus and jeep trips. Veeranahosahally has jeeps only. Report 30 minutes early."
       },
       {
         "name": "Morning - Kakanakote (Kabini)",
         "time": "06:30–09:30",
         "months": "All year",
-        "note": "3-hour trip (official booking portal)"
+        "note": "Bus and jeep trips. Report 30 minutes early."
       },
       {
         "name": "Evening - all three gates",
         "time": "15:00–18:00",
         "months": "All year",
-        "note": "3-hour trip (official booking portal)"
+        "note": "Report 30 minutes early."
       }
     ],
     "prices": [
@@ -498,30 +499,30 @@
         "item": "Forest Department bus safari, per person above 12 years",
         "indian_inr": 1000,
         "foreigner_inr": null,
-        "note": "Child 3-12 years ₹500. Per seat. We saw no separate rate for foreign visitors on the booking portal, but could not confirm this either way. News reports say 18% GST applies.",
-        "as_of": "Rates in force from 1 September 2026; official portal, December 2026"
+        "note": "Child 3-12 years ₹500. Price per seat. Runs from Kakanakote and Nanachi. The official list gives no separate rate for foreign visitors. News reports say 18% GST applies.",
+        "as_of": "Official booking site, December 2026 (rates since 1 September 2026)"
       },
       {
         "item": "Forest Department jeep safari, per person above 12 years",
         "indian_inr": 1500,
         "foreigner_inr": null,
-        "note": "Child 3-12 years ₹750. Per seat. We saw no separate rate for foreign visitors on the booking portal.",
-        "as_of": "Rates in force from 1 September 2026; official portal, December 2026"
+        "note": "Child 3-12 years ₹750. Price per seat. Runs from all three gates. The official list gives no separate rate for foreign visitors. News reports say 18% GST applies.",
+        "as_of": "Official booking site, December 2026 (rates since 1 September 2026)"
       },
       {
         "item": "Camera with lens above 200 mm",
         "indian_inr": 1770,
         "foreigner_inr": null,
         "note": "Includes GST",
-        "as_of": "Official portal, December 2026"
+        "as_of": "Official booking site, December 2026"
       }
     ],
-    "extra_costs": "Parking and camera charges were also revised in September 2026 (amounts not confirmed). Boat safaris on the Kabini are run for Jungle Lodges guests as part of lodge packages; a separate boat ticket price was not found.",
-    "advance_booking_window": "Opens 15 days ahead and closes 48 hours before the visit (official portal)",
+    "extra_costs": "Parking charges were also revised in September 2026 (amounts not confirmed). Boat safaris on the Kabini are run for Jungle Lodges guests as part of lodge packages. We found no separate boat ticket price.",
+    "advance_booking_window": "Opens 15 days ahead and closes 48 hours before the visit",
     "booking": {
       "official_url": "https://www.nagaraholetigerreserve.com/",
       "authority": "Karnataka Forest Department - Nagarahole Tiger Reserve (ticketing at https://ticket.nagaraholetigerreserve.com/)",
-      "note": "You must register online. Visitors from outside India must give a passport as ID. There is no cancellation or exchange for no-shows. Mobile phones are banned in core safari zones, even for photos. The department has warned about fake booking sites, and several travel agents' sites look official. Director's office, Hunsur: 08222-252041.",
+      "note": "You must register online before you book. Visitors from outside India need a passport. Safari tickets cannot be cancelled or moved to another date. Mobile phones are banned in core safari zones, even for photos. The department has warned about fake booking sites. Booking help: +91 94482 12722. Director’s office, Hunsur: 08222-252041.",
       "confirmed_official": true
     },
     "sources": [
@@ -532,9 +533,14 @@
       "https://daijiworld.com/news/newsDisplay?newsID=1324690",
       "https://udayavani.com/karnataka/bandipur-nagarhole-entry-and-safari-fees-increased-784129?lang=en",
       "https://newsable.asianetnews.com/karnataka-news/karnataka-safari-rates-hiked-bandipur-nagarhole-jeep-safari-doubles-check-new-rates-articleshow-5pthgxu",
-      "https://newsfirstprime.com/karnataka/bandipur-nagarahole-safari-now-costlier-as-40-tariff-hike-takes-effect-12483594"
+      "https://newsfirstprime.com/karnataka/bandipur-nagarahole-safari-now-costlier-as-40-tariff-hike-takes-effect-12483594",
+      "https://ticket.nagaraholetigerreserve.com/booking/safari/",
+      "https://ticket.nagaraholetigerreserve.com/public/safari/3/",
+      "https://ticket.nagaraholetigerreserve.com/public/safari/18/",
+      "https://ticket.nagaraholetigerreserve.com/public/safari/19/",
+      "https://www.nagaraholetigerreserve.com/en/refund-cancellation-policy/"
     ],
-    "last_verified": null,
+    "last_verified": "2026-12-31",
     "collected_on": "2026-12-30"
   },
   "stays": {
@@ -605,13 +611,15 @@
     ]
   },
   "rules": [
-    "Book safaris only on the official portal; online registration is mandatory",
-    "Carry the ID used for booking (passport for non-Indian visitors)",
+    "Book safaris only on the official portal. You must register first",
+    "Carry the original ID used for booking (a passport for visitors from outside India)",
     "Mobile phones are not allowed in core safari zones, even for photos",
-    "No getting down from the vehicle",
-    "No plastic, no feeding animals, no loud noise",
-    "No refund or exchange for no-shows"
+    "Report at the safari point 30 minutes early",
+    "Safari tickets cannot be cancelled or rescheduled",
+    "A bus trip may not run with fewer than 10 seats booked",
+    "No getting down from the vehicle and no toilet stops",
+    "No plastic, no feeding animals, no loud noise, no smoking or alcohol"
   ],
-  "confidence_notes": "Older agent sites quote separate safari rates for foreign visitors, but we could not confirm any, so ask the reserve office before you book. Safaris were stopped from about November 2025 after tiger attacks and were reported fully reopened in June 2026, so check for new suspensions. Prices for stays are not confirmed, so ask when you call. Mysuru airport has few flights, so Bengaluru, about 220–250 km away, is the practical choice.",
-  "research_notes": "Species lists, IUCN categories, sighting chances, migrant months/origins, coordinates, rail/air distances and highway names are from general reference knowledge, are approximate, and were not checked against a page. Nagarhole specifics: (1) Foreigner safari rates were not found; older agent sites quote separate foreigner rates but the official portal excerpt shows only age-based rates. (2) Old pre-September-2026 fares disagree across news reports (bus ₹600 vs ₹650; jeep ₹750 vs ₹1,000) - only the new fares are recorded. (3) Year of national park status: 1988 on current Wikipedia, 1983 on a mirror; tiger reserve 1999 vs 2003. Area 643 sq km is the park; the tiger reserve is given as 847.98 sq km. (4) The portal appears under both ticket. and tickets. subdomains. (5) Gate coordinates are approximate (about 2 km accuracy) - check on a map before plotting. Mysuru airport has few flights; Bengaluru (BLR, about 220-250 km) is the practical airport. (6) Bar-headed Goose at Kabini was not confirmed by a page. (7) Budget stay rating and all stay tariffs are unverified."
+  "confidence_notes": "The official price list shows one rate per seat and says nothing about foreign visitors. Older agent sites quote higher foreign rates, so ask booking help before you pay. Safaris were stopped for some months after tiger attacks in late 2025, so check they are running before you travel. Prices for stays are not confirmed, so ask when you call. Mysuru airport has few flights, so Bengaluru, about 220–250 km away, is the practical choice.",
+  "research_notes": "Species lists, IUCN categories, sighting chances, migrant months/origins, coordinates, rail/air distances and highway names are from general reference knowledge, are approximate, and were not checked against a page. Nagarhole specifics: (1) CHECKED 31 Dec 2026 against ticket.nagaraholetigerreserve.com/booking/safari/ and the five safari pages: timings, fares, camera charge, 15-day/48-hour window, passport rule, phone ban, all three points 'RUNNING'. Foreigner safari rates are not mentioned there. The '10 seats per vehicle' rule is on /en/rules-regulations/, which still has COVID wording and may be old (jeep pages show capacity 9). (2) Old pre-September-2026 fares disagree across news reports (bus ₹600 vs ₹650; jeep ₹750 vs ₹1,000) - only the new fares are recorded. (3) Year of national park status: 1988 on current Wikipedia, 1983 on a mirror; tiger reserve 1999 vs 2003. Area 643 sq km is the park; the tiger reserve is given as 847.98 sq km. (4) The portal appears under both ticket. and tickets. subdomains. (5) Gate coordinates are approximate (about 2 km accuracy) - check on a map before plotting. Mysuru airport has few flights; Bengaluru (BLR, about 220-250 km) is the practical airport. (6) Bar-headed Goose at Kabini was not confirmed by a page. (7) Budget stay rating and all stay tariffs are unverified. SECOND CHECK 31 Dec 2026: live ticket site re-read: fares, camera charge, all three gates' times, booking window and running status match, and the Bookings link on the main site leads to the same ticket site. Mysuru to Kakanakote changed from 80 to 61 km, as the ticket site gives it. The site does not say whether the ₹1,000 and ₹1,500 fares include GST. The older rules page asks for phones on silent; the newer ticket site bans them."
 }

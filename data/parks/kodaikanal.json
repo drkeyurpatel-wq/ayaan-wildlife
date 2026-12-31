@@ -1,0 +1,465 @@
+{
+  "slug": "kodaikanal",
+  "name": "Kodaikanal Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Tamil Nadu",
+  "districts": [
+    "Dindigul",
+    "Theni"
+  ],
+  "center": {
+    "lat": 10.24,
+    "lng": 77.5
+  },
+  "area_sq_km": 608.95,
+  "established": 2013,
+  "summary": "Misty shola woods, pine forest and grassland around the hill town of Kodaikanal. Most families do the forest loop by car, with one ticket for Pillar Rocks, Guna Caves, the Pine Forest and Moir Point. A forest van also goes on to quiet Berijam Lake, where gaur often graze near the road.",
+  "forest_types": [
+    "montane_temperate",
+    "shola_grassland",
+    "semi_evergreen",
+    "dry_deciduous"
+  ],
+  "forest_notes": "Shola forest and grassland on the high plateau, with planted pine, wattle and eucalyptus, and dry deciduous forest on the lower slopes.",
+  "flagship_species": [
+    "Gaur",
+    "Nilgiri Flycatcher",
+    "Nilgiri Tahr"
+  ],
+  "mammals": [
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgiri Langur",
+      "scientific": "Semnopithecus johnii",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Grizzled Giant Squirrel",
+      "scientific": "Ratufa macroura",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Nilgiri Tahr",
+      "scientific": "Nilgiritragus hylocrius",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Nilgiri Marten",
+      "scientific": "Martes gwatkinsii",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Dhole",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Large-scaled Pit Viper",
+    "Monitor Lizard",
+    "Bush frogs"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Nilgiri Flycatcher",
+        "scientific": "Eumyias albicaudatus"
+      },
+      {
+        "name": "Black-and-orange Flycatcher",
+        "scientific": "Ficedula nigrorufa"
+      },
+      {
+        "name": "Nilgiri Wood Pigeon",
+        "scientific": "Columba elphinstonii"
+      },
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "Malabar Whistling Thrush",
+        "scientific": "Myophonus horsfieldii"
+      },
+      {
+        "name": "Red-whiskered Bulbul",
+        "scientific": "Pycnonotus jocosus"
+      },
+      {
+        "name": "Indian White-eye",
+        "scientific": "Zosterops palpebrosus"
+      },
+      {
+        "name": "Blue-faced Malkoha",
+        "scientific": "Phaenicophaeus viridirostris"
+      },
+      {
+        "name": "Black-rumped Flameback",
+        "scientific": "Dinopium benghalense"
+      },
+      {
+        "name": "Stork-billed Kingfisher",
+        "scientific": "Pelargopsis capensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Common Rosefinch",
+        "scientific": "Carpodacus erythrinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Blue Robin",
+        "scientific": "Larvivora brunnea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": null
+      },
+      {
+        "name": "Blyth's Reed Warbler",
+        "scientific": "Acrocephalus dumetorum",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kodaikanal_Wildlife_Sanctuary",
+      "https://en.wikipedia.org/wiki/Berijam_Lake"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "The forest sites are open all year. They can shut for a day or more when elephants are near, or for fire, heavy rain or repairs. Berijam Lake shuts most often.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://kodaikanalwildlifesanctuary.com/12-mile-road-ecotourism/",
+      "https://kodaikanalwildlifesanctuary.com/berijam-ecotourism/",
+      "https://outlookindia.com/traveller/kodaikanal-and-ooty-e-pass-extended-heres-all-you-need-to-know-about-it",
+      "https://www.dtnext.in/news/tamilnadu/e-pass-mandatory-for-tourists-visiting-kodaikanal-vehicles-being-checked-at-7-spots-811166",
+      "https://www.deccanchronicle.com/amp/southern-states/tamil-nadu/vehicles-over-12-metres-barred-from-kodaikanal-2010056",
+      "https://www.dtnext.in/news/tamilnadu/tourist-entry-banned-at-key-spots-in-kodaikanal-amid-elephant-movement-838401"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Moir Point ticket counter, Kodaikanal",
+      "lat": 10.21,
+      "lng": 77.46,
+      "zones": [
+        "Pillar Rocks",
+        "Guna Caves",
+        "Pine Forest",
+        "Moir Point"
+      ],
+      "nearest_railway": {
+        "name": "Kodaikanal Road",
+        "code": "KQN",
+        "distance_km": 85
+      },
+      "major_railway": {
+        "name": "Madurai Junction",
+        "code": "MDU",
+        "distance_km": 120
+      },
+      "nearest_airport": {
+        "name": "Madurai",
+        "iata": "IXM",
+        "distance_km": 125
+      },
+      "highway": "State ghat road from Batlagundu",
+      "nearest_town": "Kodaikanal"
+    },
+    {
+      "name": "Berijam Lake",
+      "lat": 10.18,
+      "lng": 77.4,
+      "zones": [
+        "Lake drive and viewpoints"
+      ],
+      "nearest_railway": {
+        "name": "Kodaikanal Road",
+        "code": "KQN",
+        "distance_km": 105
+      },
+      "major_railway": {
+        "name": "Madurai Junction",
+        "code": "MDU",
+        "distance_km": 140
+      },
+      "nearest_airport": {
+        "name": "Madurai",
+        "iata": "IXM",
+        "distance_km": 145
+      },
+      "highway": "Forest road from Moir Point (about 15 km), local vehicles and forest vans only",
+      "nearest_town": "Kodaikanal (about 23 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Get the free vehicle e-pass at epass.tnega.org if you are driving. Then buy the forest loop ticket for your date, online or at Moir Point.",
+    "slots": [
+      {
+        "name": "Forest loop from Moir Point",
+        "time": "09:00–16:00",
+        "months": "All year",
+        "note": "Open every day. Go before 10:00 on weekends and holidays. The ticket is good only for the day you choose."
+      },
+      {
+        "name": "Berijam Lake",
+        "time": "09:00–16:00",
+        "months": "All year, unless elephants are near",
+        "note": "Cars from outside Kodaikanal are not allowed on this road. Take the forest van from Moir Point, which runs between 09:00 and 14:00. It needs at least 12 people, or your money is returned. You cannot book it ahead."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Forest loop ticket, adult",
+        "indian_inr": 30,
+        "foreigner_inr": 300,
+        "note": "Ages 5 to 12 pay ₹20 (foreign child ₹200). Covers Pillar Rocks, Guna Caves, Pine Forest and Moir Point. A 2025 news report gave ₹1,000 for foreign visitors.",
+        "as_of": "Kodaikanal sanctuary website, December 2026 (rates set in 2018)"
+      },
+      {
+        "item": "Forest loop, car or van",
+        "indian_inr": 50,
+        "foreigner_inr": 500,
+        "note": "Two-wheeler ₹20 (foreign ₹200).",
+        "as_of": "Kodaikanal sanctuary website, December 2026 (rates set in 2018)"
+      },
+      {
+        "item": "Forest van to Berijam Lake, per person",
+        "indian_inr": 250,
+        "foreigner_inr": null,
+        "note": "Same price for children over 5. Pay at Moir Point. You also need the forest loop ticket. A small van for up to 7 people is ₹5,000.",
+        "as_of": "Kodaikanal sanctuary website, December 2026"
+      },
+      {
+        "item": "Kodaikanal–Vellagavi guided trek with camp stay, per person",
+        "indian_inr": 2999,
+        "foreigner_inr": null,
+        "note": "Plus 5% tax. This was a reduced price from ₹4,099. A moderate walk of 10 km in all, with a night in a tent. Tickets are sold from age 6, so ask first about young children.",
+        "as_of": "Trek Tamil Nadu site, December 2026"
+      }
+    ],
+    "extra_costs": "Still camera ₹50 and video camera ₹300 on the forest loop. Vehicles longer than 12 metres are not allowed up to Kodaikanal, so large coaches must stop below.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://kodaikanalwildlifesanctuary.com/",
+      "authority": "District Forest Officer, Kodaikanal, Tamil Nadu Forest Department",
+      "note": "Forest officials named this as their official website in October 2026. It sells the forest loop ticket, and you need a mobile number. You can also pay at Moir Point. The Berijam van is not sold online. Help: +91 88386 69358 or 04542-240287. Guided treks are on trektamilnadu.com.",
+      "confirmed_official": true,
+      "online": true
+    },
+    "sources": [
+      "https://kodaikanalwildlifesanctuary.com/",
+      "https://newstodaynet.com/2026/10/17/online-ticketing-introduced-for-kodaikanal-tourist-spots/",
+      "https://www.deccanchronicle.com/southern-states/tamil-nadu/forest-dept-introduces-online-ticketing-for-kodaikanal-tourist-spots-1996390",
+      "https://kodaikanalwildlifesanctuary.com/12-mile-road-ecotourism/",
+      "https://kodaikanalwildlifesanctuary.com/berijam-ecotourism/",
+      "https://en.wikipedia.org/wiki/Berijam_Lake",
+      "https://www.tamilnadutourism.tn.gov.in/destinations/berijam-lake",
+      "https://traveltriangle.com/blog/berijam-lake/",
+      "https://dindigul.nic.in/directory/district-forest-officer-kodaikanal/",
+      "https://www.dtnext.in/news/tamilnadu/free-entry-for-tourists-at-kodaikanal-forest-sites-till-may-31",
+      "https://www.onmanorama.com/travel/travel-news/2025/09/03/kodaikanal-one-time-fees-details-spots.html",
+      "https://epass.tnega.org",
+      "https://outlookindia.com/traveller/kodaikanal-and-ooty-e-pass-extended-heres-all-you-need-to-know-about-it",
+      "https://www.dtnext.in/news/tamilnadu/e-pass-mandatory-for-tourists-visiting-kodaikanal-vehicles-being-checked-at-7-spots-811166",
+      "https://www.deccanchronicle.com/amp/southern-states/tamil-nadu/vehicles-over-12-metres-barred-from-kodaikanal-2010056",
+      "https://www.dtnext.in/news/tamilnadu/tourist-entry-banned-at-key-spots-in-kodaikanal-amid-elephant-movement-838401",
+      "https://trektamilnadu.com/trail/vattakanal-vellagavi"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": "2026-12-31"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The Carlton",
+        "address": "Lake Road, Kodaikanal 624101",
+        "phone": "+91 4542 248555",
+        "website": null,
+        "note": "Large hotel beside the town lake. The number comes from a hotel directory, so check it."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Hotel Tamil Nadu, Kodaikanal (TTDC)",
+        "address": "47 Fern Hill Road, Kodaikanal 624101",
+        "phone": "04542-241336",
+        "website": null,
+        "note": "State tourism hotel. The number comes from a travel page, so check it."
+      }
+    ],
+    "sources": [
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Kodaikanal-India/Convention-Hotel/The-Carlton-p2015713",
+      "https://kochi2ladakh.com/ttdc-online-all-ttdc-hotels-tarif-contacts-tamil-nadu-tourism-hotels/",
+      "https://www.adanione.com/india-hotels/hotel-tamilnadu-kodaikanal-fern-hill-rd-kodaikanal-3951520"
+    ]
+  },
+  "rules": [
+    "Stay in the car if gaur or elephants are on the road",
+    "Never go past the railings at the caves and cliffs",
+    "Single-use plastic is banned in the hills",
+    "Do not feed the monkeys",
+    "No swimming in Berijam Lake"
+  ],
+  "confidence_notes": "Hours, prices and Berijam rules here follow the sanctuary's own website. Other guides give shorter Berijam hours, a Tuesday closure, or passes for visitors' own cars. Ring the day before, as elephants can shut the lake road. The vehicle e-pass was extended until further notice, but the rule can change, so check before you drive up. The foreign visitor ticket may be ₹300 or ₹1,000. Expect long queues on holidays.",
+  "research_notes": "TICKETS: free entry was given until 31 May 2026; online ticketing announced 17 October 2026 (News Today, Deccan Chronicle, The Federal). The site was described in press summaries as the department's own, but no .gov.in or .nic.in page naming it was seen, so official_url is null. G.O. 11 of 2018 rates. BERIJAM: sanctuary site says 09:00-16:00 all days, vehicle entry 09:00-14:00 with two trips; other guides 09:30-15:00, about 20 to 50 vehicles a day, office shut Tuesdays; permit ₹250 (Lonely Planet), ₹100, or free. A mobile listed as the sanctuary office was left out. E-PASS: no December 2026 confirmation. 12-metre rule from December 2026. CENTRE: Wikipedia's 10.38/77.80 is east of the main hills; a point near the town is used. Tahr are said to occur but not on the visitor loop. Moir Point coordinate approximate. Black-and-orange Flycatcher and Nilgiri Wood Pigeon added from general knowledge of the Palani hills. Theni is included because some sources place the southern part there. Coordinates, road distances, station and airport codes, IUCN categories, sighting chances, migrant months and parts of the species lists are general reference details, approximate, and were not each confirmed on a page. Apart from Wikipedia and the pages named as read in the check below, web facts were read as summaries of the pages, not on the pages themselves.\nCHECK 2026-12-31:\n- Read three pages of kodaikanalwildlifesanctuary.com (forest loop, Berijam, ticket page). The ticket page opened the 12 Mile Road entry ticket.\n- Booking link added: a PTI report in DT Next on 16 October 2026 quotes forest officials naming this address as the official website, and the site carries Forest Department branding and G.O. 11 of 2018 rates. It is not a gov.in address and no gov.in page naming it was found, so re-check it from time to time.\n- Berijam corrected: vehicles registered outside Kodaikanal are not allowed. Van ₹250, at least 12 people, no advance booking. Removed the claim that visitors can take their own car on a pass.\n- Vellagavi trek corrected: the old ₹1,499 day trek page now goes to the site's home page. The trek sold now is the ₹2,999 camp stay.\n- Added child, camera and foreign vehicle rates and the site's own phone number.\n- last_verified set, because these official pages confirm timings, prices and the booking link. The e-pass rule was not re-confirmed for December 2026."
+}

@@ -1,0 +1,322 @@
+{
+  "slug": "jhilmil-jheel",
+  "name": "Jhilmil Jheel Conservation Reserve",
+  "type": "conservation_reserve",
+  "designations": [
+    "Conservation Reserve",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Uttarakhand",
+  "districts": [
+    "Haridwar"
+  ],
+  "center": {
+    "lat": 29.8,
+    "lng": 78.22
+  },
+  "area_sq_km": 37.83,
+  "established": 2005,
+  "summary": "A marshy grassland beside the Ganga, about 20 km from Haridwar, and home to Uttarakhand's best-known herd of swamp deer, or barasingha. Visitors take a morning or afternoon jeep safari through forest to the edge of the wetland. It is quieter than the nearby Rajaji zones and very good for birds in winter.",
+  "forest_types": [
+    "wetland",
+    "grassland",
+    "moist_deciduous"
+  ],
+  "forest_notes": "A saucer-shaped marsh with tall grass on the left bank of the Ganga, ringed by mixed forest and plantations.",
+  "flagship_species": [
+    "Swamp Deer (Barasingha)",
+    "Asian Elephant",
+    "Indian Leopard"
+  ],
+  "mammals": [
+    {
+      "name": "Swamp Deer (Barasingha)",
+      "scientific": "Rucervus duvaucelii",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Hog Deer",
+      "scientific": "Axis porcinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 374,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Little Egret",
+        "scientific": "Egretta garzetta"
+      },
+      {
+        "name": "Jungle Babbler",
+        "scientific": "Argya striata"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://www.sacon.in/wp-content/uploads/2022/07/2022-PR227-ABRIDGED-REPORT_IBA-PROJECT.pdf",
+      "https://threatenedtaxa.org/index.php/JoTT/article/view/10073",
+      "https://ebird.org/region/L4289532?rank=hc"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Closed from 1 July to 14 October for the monsoon. The 2026 to 2027 season opened on 15 October 2026 and is due to run to 30 June.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.thehawk.in/news/local/jhilmil-jheel-conservation-reserve-opened-for-tourists-jungle-safari-begins",
+      "https://rajajijeepsafari.com/blog/jhilmil-jheel-safari-gates-open-2026/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Jhilmil Jheel gate, Haridwar to Laldhang road",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Jhilmil Jheel safari track"
+      ],
+      "nearest_railway": {
+        "name": "Haridwar Junction",
+        "code": "HW",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Haridwar Junction",
+        "code": "HW",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Dehradun (Jolly Grant)",
+        "iata": "DED",
+        "distance_km": null
+      },
+      "highway": "The Haridwar to Najibabad highway, then the Laldhang road",
+      "nearest_town": "Haridwar"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep"
+    ],
+    "first_step": "Ask the Haridwar Forest Division or the gate for the day’s fee and times before you pay any private agent.",
+    "slots": [
+      {
+        "name": "Morning jeep safari",
+        "time": null,
+        "months": "15 October to 30 June",
+        "note": "No official times are published. Safari operators quote starts between about 6 and 8 am, depending on the season."
+      },
+      {
+        "name": "Afternoon jeep safari",
+        "time": null,
+        "months": "15 October to 30 June",
+        "note": "Operators quote starts between about 1:30 and 3 pm. Swamp deer often come out to feed late in the day."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "No official fee for this reserve is published. Safari operators quote about ₹150 for Indians and ₹600 for foreigners as entry, with the vehicle fee, guide and jeep hire on top. A jeep takes up to 6 people.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Haridwar Forest Division, Uttarakhand Forest Department",
+      "note": "There is no official online booking. The forest division says visitors register in person at the reserve. It is not on the Rajaji Tiger Reserve booking page, although many private sites sell it as a Rajaji zone. Ask for a forest department receipt.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.thehawk.in/news/local/jhilmil-jheel-conservation-reserve-opened-for-tourists-jungle-safari-begins",
+      "https://rajajijeepsafari.com/blog/jhilmil-jheel-safari-gates-open-2026/",
+      "https://www.rishikeshtigersafari.com/blog/rajaji-national-park-ticket-price",
+      "https://v1.wii.gov.in/node/2932"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "GMVN Rahi Motel, Haridwar",
+        "address": "Near the bus stand, Haridwar 249408",
+        "phone": "01334-228686",
+        "website": "https://gmvnonline.com/property/rahi-motel-haridwar",
+        "note": "State-run hotel in Haridwar, handy for the station."
+      },
+      {
+        "name": "GMVN Tourist Rest House, Chilla",
+        "address": "Beside the Chilla gate of Rajaji, near Haridwar",
+        "phone": null,
+        "website": null,
+        "note": "State-run rest house. Good if you also want a Rajaji safari."
+      }
+    ],
+    "sources": [
+      "https://gmvnonline.com/property/rahi-motel-haridwar",
+      "https://gmvnonline.com/pro-offices",
+      "https://www.euttaranchal.com/hotels/gmvn-chilla-trh.php"
+    ]
+  },
+  "rules": [
+    "Stay in the jeep",
+    "Keep quiet near the marsh so the deer are not scared",
+    "No plastic, music or feeding animals",
+    "Do not wear bright colours",
+    "Ask for a receipt for every fee"
+  ],
+  "confidence_notes": "Many private websites look official and give different prices, dates and distances. Do not send a full payment in advance. Ask your hotel in Haridwar to check with the gate on the day before. Times are not officially published, so arrive early. The swamp deer can stay hidden in tall grass, so a sighting is likely only with patience.",
+  "research_notes": "Area 37.83 sq km, declared 14 August 2005 (Wildlife Institute of India). Centre is taken from a point given in a Cambridge paper on swamp deer habitat (about 29.80, 78.22); BirdLife gives 29.68, 78.12, which is only the middle of a wide map range, so not used. Opening on Thursday 15 October by DFO Swapnil Aniruddh is from The Hawk; the weekday fits both 2020 and 2026, and an operator blog citing ETV Bharat dates it 2026. The state directory names another DFO. Bird total 374 is from the 2022 SACON report; 170 were recorded in 2018 to 2020. Swamp deer: 35 in 2005, 214 in a later count. Mammals other than swamp deer, and all named birds, are from general knowledge of Haridwar forests, not a list checked for this reserve. The official Rajaji fee table has the same 150 and 600, which operators may simply be copying. GMVN Chilla mobile 9568006649 was seen on a private directory, left out. Checked 2026-12-31: (1) The Hawk article is dated 15 Oct 2026, so the doubt about 2020 or 2026 is settled; season 15 October to 30 June confirmed. (2) Booking note now says visitors register in person, as the forest officer said in that article. (3) Chital lowered from high to medium, as no checked list was found. (4) Two private safari sites removed from sources, one of which presents itself as official; two others stay only as the source of quoted prices and times. (5) Forest department directory page removed: it now shows only an under construction picture. (6) Area and year confirmed. No official fee found."
+}

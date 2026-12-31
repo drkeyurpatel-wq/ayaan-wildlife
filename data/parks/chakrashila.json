@@ -1,0 +1,280 @@
+{
+  "slug": "chakrashila",
+  "name": "Chakrashila Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area"
+  ],
+  "state": "Assam",
+  "districts": [
+    "Kokrajhar",
+    "Dhubri"
+  ],
+  "center": {
+    "lat": 26.34,
+    "lng": 90.33
+  },
+  "area_sq_km": 45.57,
+  "established": 1994,
+  "summary": "Chakrashila is a small hill forest near Kokrajhar and one of the best places in India to look for wild golden langurs. You walk the forest paths with a guide and look up for families of long-tailed, golden monkeys. Two lakes, Dheer Beel and Diplai Beel, lie at the foot of the hills and are good for water birds in winter. There is no jeep safari.",
+  "forest_types": [
+    "moist_deciduous",
+    "terai_sal",
+    "wetland"
+  ],
+  "forest_notes": "Low hills with sal at the bottom and mixed forest higher up, with streams and a lake on each side.",
+  "flagship_species": [
+    "Golden Langur"
+  ],
+  "mammals": [
+    {
+      "name": "Golden Langur",
+      "scientific": "Trachypithecus geei",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chinese Pangolin",
+      "scientific": "Manis pentadactyla",
+      "iucn": "CR",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "23 kinds of reptile",
+    "More than 40 kinds of butterfly"
+  ],
+  "birds": {
+    "species_count": 119,
+    "resident": [
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica"
+      },
+      {
+        "name": "Bronze-winged Jacana",
+        "scientific": "Metopidius indicus"
+      },
+      {
+        "name": "Purple Heron",
+        "scientific": "Ardea purpurea"
+      },
+      {
+        "name": "Indian Pond Heron",
+        "scientific": "Ardeola grayii"
+      },
+      {
+        "name": "Cattle Egret",
+        "scientific": "Bubulcus ibis"
+      },
+      {
+        "name": "Cinnamon Bittern",
+        "scientific": "Ixobrychus cinnamomeus"
+      },
+      {
+        "name": "Black Francolin",
+        "scientific": "Francolinus francolinus"
+      },
+      {
+        "name": "Jungle Bush Quail",
+        "scientific": "Perdicula asiatica"
+      },
+      {
+        "name": "Red-necked Falcon",
+        "scientific": "Falco chicquera"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Greater Spotted Eagle",
+        "scientific": "Clanga clanga",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "White Wagtail",
+        "scientific": "Motacilla alba",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia, Siberia and the Himalaya",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chakrashila_Wildlife_Sanctuary",
+      "https://kokrajhar.assam.gov.in/tourist-place-detail/251"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "closed_period": "May to October is hot and then very wet, and walking is hard. November to April is the best time. No official closing dates are published.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://www.tourism.bodoland.gov.in/discover-bodoland/attractions/chakrashila-wildlife-sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Kokrajhar (nearest town)",
+      "lat": 26.4,
+      "lng": 90.27,
+      "zones": [
+        "Base for the sanctuary",
+        "Dheer Beel and Diplai Beel nearby"
+      ],
+      "nearest_railway": {
+        "name": "Kokrajhar",
+        "code": "KOJ",
+        "distance_km": 10
+      },
+      "major_railway": {
+        "name": "New Bongaigaon Junction",
+        "code": "NBQ",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Rupsi (Dhubri)",
+        "iata": "RUP",
+        "distance_km": null
+      },
+      "highway": "NH 27 passes north of Kokrajhar",
+      "nearest_town": "Kokrajhar (6 to 7 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Guided forest walk",
+        "time": null,
+        "months": "Nov–Apr",
+        "note": "No official hours are published. Langurs are easiest to find in the early morning and late afternoon."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Sanctuary entry",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "No official fee is published. Ask the wildlife office when you call.",
+        "as_of": null
+      }
+    ],
+    "extra_costs": "A local guide and a car from Kokrajhar are extra.",
+    "advance_booking_window": null,
+    "first_step": "Phone the Bodoland tourism line on +91 95314 99788 to ask how to get permission from the wildlife office in Kokrajhar, and a guide who knows the langurs.",
+    "booking": {
+      "official_url": "https://www.tourism.bodoland.gov.in/discover-bodoland/attractions/chakrashila-wildlife-sanctuary",
+      "authority": "Divisional Forest Officer, Wildlife Division, Kokrajhar",
+      "note": "The website is for information only. Visits cannot be booked online. The Bodoland tourism travel line is +91 95314 99788. An older Forest Department list gives the wildlife office as 03661-270635, but it may not connect. Indian visitors need no Inner Line Permit for Assam.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://www.tourism.bodoland.gov.in/discover-bodoland/attractions/chakrashila-wildlife-sanctuary",
+      "https://kokrajhar.assam.gov.in/tourist-place-detail/251",
+      "https://dhubri.assam.gov.in/tourist-place-detail/271",
+      "https://www.deccanherald.com/india/assams-chakrashila-wildlife-sanctuary-continues-to-be-safe-haven-for-golden-langur-despite-conservation-threats-885516.html"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Seven Brothers",
+        "address": "Boro Bazar Road, Tengapara, Kokrajhar 783370",
+        "phone": "+91 3661 270 027",
+        "website": null,
+        "note": "A simple town hotel."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Forest Rest House, Choraikhola",
+        "address": "Choraikhola, near Kokrajhar",
+        "phone": null,
+        "website": null,
+        "note": "The district website says there is visitor accommodation here. Ask about a room when you phone."
+      }
+    ],
+    "sources": [
+      "https://kokrajhar.assam.gov.in/tourist-place-detail/251",
+      "https://www.assaminfo.com/districts/kokrajhar-district"
+    ]
+  },
+  "rules": [
+    "Walk with a guide",
+    "Do not feed the langurs or call to them",
+    "Keep quiet and stay on the path",
+    "No litter or plastic",
+    "Ask before you take photos of village people",
+    "Carry water, as there are no shops inside"
+  ],
+  "confidence_notes": "No official fee, opening hours or guide rate is published. Carry cash and agree the guide price first. Phone numbers on government pages are old, so try the tourism line if the forest office does not answer. Parts of this district have had unrest in past years, so ask your hotel about the local situation before you travel.",
+  "research_notes": "Golden langur count: 474 in 2006 and 558 in 2016-17 (Deccan Herald). Langur sighting chance of medium is a judgement for a guided walk, not a published figure. The Kokrajhar hotel phone came from a summary of local directories, and the exact directory page was not opened, so it should be rung before it is relied on. Another Kokrajhar district page gives 03661-270741. The Kokrajhar railway distance is the published town distance. Red-headed Vulture is on the old list and was left out. Jackal, teal and wagtail are ordinary for the area. The unrest warning is general knowledge about Bodoland, not a current report. Distance to Guwahati is about 219 km. CHECK 31 December 2026: The Forest Department sanctuary page (forest.assam.gov.in/portlets/wildlife-sanctuary) now gives \"not found\", so it was removed as a link. Facts that came from it could not be read again. 03661-270635 was only on that dead page, so it is now marked as old and is no longer the first step. Railway distance changed from 7 to 10 km (Bodoland tourism gives 9.7 km). Kokrajhar district page opens and confirms area, 1994, 119 birds and the Choraikhola lodging. Bodoland tourism also names leopard, elephant and barking deer, and gives about 250 birds and 800 langurs. These do not match other sources and were not used. No 2026 closure found."
+}

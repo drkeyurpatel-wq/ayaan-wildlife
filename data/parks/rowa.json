@@ -1,0 +1,266 @@
+{
+  "slug": "rowa",
+  "name": "Rowa Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary (1988, final notice 2009)"
+  ],
+  "state": "Tripura",
+  "districts": [
+    "North Tripura"
+  ],
+  "center": {
+    "lat": 24.2928,
+    "lng": 92.1665
+  },
+  "area_sq_km": 0.86,
+  "established": 1988,
+  "summary": "A pocket-sized forest beside the highway near Panisagar in north Tripura. Families walk a short nature trail and look for birds and monkeys. An hour or two is enough. There is no jeep safari and no boat. It is easy to reach by train and makes a good stop on the way to Unakoti or Jampui Hills.",
+  "forest_types": [
+    "semi_evergreen",
+    "moist_deciduous",
+    "wetland"
+  ],
+  "forest_notes": "Regrown mixed forest with bamboo and a wet, marshy patch.",
+  "flagship_species": [],
+  "mammals": [
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Northern Pig-tailed Macaque",
+      "scientific": "Macaca leonina",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Crab-eating Mongoose",
+      "scientific": "Urva urva",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Phayre's Leaf Monkey",
+      "scientific": "Trachypithecus phayrei",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asian Palm Civet",
+      "scientific": "Paradoxurus hermaphroditus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Python"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Rufous Treepie",
+        "scientific": "Dendrocitta vagabunda"
+      },
+      {
+        "name": "Jungle Myna",
+        "scientific": "Acridotheres fuscus"
+      },
+      {
+        "name": "Baya Weaver",
+        "scientific": "Ploceus philippinus"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Lineated Barbet",
+        "scientific": "Psilopogon lineatus"
+      },
+      {
+        "name": "Red-vented Bulbul",
+        "scientific": "Pycnonotus cafer"
+      },
+      {
+        "name": "Black-hooded Oriole",
+        "scientific": "Oriolus xanthornus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Taiga Flycatcher",
+        "scientific": "Ficedula albicilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and northern Asia",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rowa_Wildlife_Sanctuary",
+      "https://forest.tripura.gov.in/node/72",
+      "https://northtripura.nic.in/tourist-place/rowa-wildlife-sanctuary/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "None. It stays open all year, but June to September is hot, wet and full of leeches.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://forest.tripura.gov.in/node/72"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Main gate, Rowa",
+      "lat": 24.2928,
+      "lng": 92.1665,
+      "zones": [
+        "Nature trail"
+      ],
+      "nearest_railway": {
+        "name": "Panisagar",
+        "code": "PASG",
+        "distance_km": 4
+      },
+      "major_railway": {
+        "name": "Dharmanagar",
+        "code": "DMR",
+        "distance_km": 18
+      },
+      "nearest_airport": {
+        "name": "Agartala (Maharaja Bir Bikram)",
+        "iata": "IXA",
+        "distance_km": 147
+      },
+      "highway": "NH 8",
+      "nearest_town": "Panisagar"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Nature trail walk",
+        "time": "Morning, before it gets hot",
+        "months": "All year",
+        "note": "Allow one to two hours. Birds are easiest to see from October to February."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": 10,
+        "foreigner_inr": null,
+        "note": "The Forest Department page shows no separate price for foreign visitors.",
+        "as_of": "Tripura Forest Department website, page updated April 2024"
+      }
+    ],
+    "extra_costs": "An auto-rickshaw from Panisagar station, about 4 km away.",
+    "advance_booking_window": null,
+    "first_step": "Phone the forest office at Rowa on 03822-234044 to check that it is open on your day, then buy a ticket at the gate.",
+    "booking": {
+      "official_url": "https://forest.tripura.gov.in/node/72",
+      "authority": "Wildlife Warden, Rowa (Tripura Forest Department)",
+      "note": "No booking or permit is needed for a day visit. The forest website is for information only. The Rowa forest office is on 03822-234044. Tripura does not ask Indian visitors for an Inner Line Permit.",
+      "online": false,
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://forest.tripura.gov.in/node/72",
+      "https://northtripura.nic.in/tourist-place/rowa-wildlife-sanctuary/",
+      "https://forest.tripura.gov.in/wildlife-resources-tripura",
+      "https://en.wikipedia.org/wiki/Inner_Line_Permit"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Rowa Forest Rest House",
+        "address": "At the sanctuary, Rowa, Panisagar",
+        "phone": null,
+        "website": null,
+        "note": "Ask the Rowa forest office on 03822-234044 whether rooms are open."
+      },
+      {
+        "name": "Juri Tourist Lodge",
+        "address": "Dharmanagar, North Tripura, about 18 km away",
+        "phone": "03822-231921",
+        "website": null,
+        "note": "Tripura Tourism lodge."
+      }
+    ],
+    "sources": [
+      "https://forest.tripura.gov.in/node/72",
+      "http://www.tntr.tripura.gov.in/egy"
+    ]
+  },
+  "rules": [
+    "Stay on the nature trail",
+    "Do not feed the monkeys",
+    "No plastic and no loud music",
+    "Do not pick plants"
+  ],
+  "confidence_notes": "The Forest Department says the sanctuary is open all year, but it does not publish daily hours. Guides disagree, and one says it shuts on Thursday, so phone first or choose another day. The ₹10 ticket is from an official page last updated in April 2024 and may have gone up. The Dharmanagar lodge may now have a private operator, so phone before you travel. This is a very small forest, so do not travel far only for wildlife.",
+  "research_notes": "FEE: ₹10 on the Forest Department page; third parties give ₹20/₹10 or free. HOURS: 10-5 closed Thursday, 6-5 and 6-4:30, all unofficial. AREA: 0.858 sq km. PERMIT: district page says none needed. PHONE: a mobile on the official list has nine digits so was dropped. LODGE: lease-out list gives different mobiles for Juri lodge. 2025-26 NEWS: none found. MAMMALS: Wikipedia and state pages; other primates in some lists were not included; Rhesus Macaque is regional knowledge. BIRDS: Wikipedia names groups (barbets, bulbuls, orioles) plus treepie, myna, weaver and darter; exact species in the groups and the migrant are typical ones. AIRPORT 147 km per the forest page; Silchar (IXS) is another choice, distance not checked. SECOND CHECK 2026-12-31: Old forest page address gives a 404; replaced everywhere with the live page node/72. Tripura Tourism page id=24 gives a 404 and was removed. Centre and gate moved to 24.2928, 92.1665 from the district website. ₹10 fee and all-year opening confirmed on the forest page, updated 4 April 2024. Watch tower removed: the department's facilities list names only a nature trail and bird sighting. Porcupine removed because the species is not stated; leaf monkey, palm civet and jungle cat added from the forest page. Final notification: 7 May 2009 on one forest page, 17 May 2009 on another. Airport is 147 km (forest page) or about 155 km (district page). THURSDAY: another guide shows it open that day. No closure found."
+}

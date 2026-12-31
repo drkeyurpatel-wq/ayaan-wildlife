@@ -1,0 +1,243 @@
+{
+  "slug": "balukhand-konark",
+  "name": "Balukhand-Konark Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary"
+  ],
+  "state": "Odisha",
+  "districts": [
+    "Puri"
+  ],
+  "center": {
+    "lat": 19.86,
+    "lng": 86.05
+  },
+  "area_sq_km": 87,
+  "established": 1984,
+  "alert": null,
+  "summary": "Balukhand-Konark is a long strip of beach, sand dunes and casuarina trees along the sea road between Puri and Konark. There is no jeep safari. Most visitors drive through on Marine Drive and stop at the Nuanai nature camp, about 7 km from Puri, for a walk by the river mouth. Spotted deer are the animals you are most likely to see. Blackbuck vanished from here around 2012, and a small group was brought back in 2024. It pairs well with the Konark Sun Temple.",
+  "forest_types": [
+    "coastal_marine"
+  ],
+  "forest_notes": "Sandy coast with planted casuarina and cashew trees, dunes and small river mouths.",
+  "flagship_species": [
+    "Chital (Spotted Deer)",
+    "Olive Ridley Turtle",
+    "Blackbuck"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Olive Ridley Turtle (comes to this coast in winter and spring)"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Little Egret",
+        "scientific": "Egretta garzetta"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Pied Kingfisher",
+        "scientific": "Ceryle rudis"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/odisha/puri/balukhand-konark-sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "No official closing dates are published, and the coast road is open all year. The forest department recommends November to February.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://entrytickets-wildlife.odisha.gov.in/view_details/2",
+      "https://dot.odishatourism.gov.in/?q=node/73"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Nuanai nature camp entry, by Toshali Sands on Marine Drive",
+      "lat": 19.8367,
+      "lng": 85.855,
+      "zones": [
+        "Nuanai river mouth",
+        "Casuarina forest",
+        "Beach"
+      ],
+      "nearest_railway": {
+        "name": "Puri",
+        "code": "PURI",
+        "distance_km": 7
+      },
+      "major_railway": {
+        "name": "Puri",
+        "code": "PURI",
+        "distance_km": 7
+      },
+      "nearest_airport": {
+        "name": "Biju Patnaik International, Bhubaneswar",
+        "iata": "BBI",
+        "distance_km": 75
+      },
+      "highway": "Puri to Konark Marine Drive",
+      "nearest_town": "Puri"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Drive from Puri to the Nuanai nature camp entry on Marine Drive and pay the entry fee there.",
+    "slots": [],
+    "prices": [
+      {
+        "item": "Entry at Nuanai, per person per day",
+        "indian_inr": 40,
+        "foreigner_inr": null,
+        "note": null,
+        "as_of": "December 2026, EcoTour Odisha website"
+      }
+    ],
+    "extra_costs": "You need a car, auto-rickshaw or bicycle to get there. Boat rides, if running, cost extra.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://www.ecotourodisha.com/destination/nuanai-puri",
+      "authority": "Odisha Forest, Environment and Climate Change Department (EcoTour Odisha) / Puri Wildlife Division",
+      "note": "This official page takes bookings for overnight stays at the Nuanai camp. A day visit is paid at the entry. EcoTour Odisha helpline: +91 82496 40359. Puri Wildlife Division: 06752-228281.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://www.ecotourodisha.com/destination/nuanai-puri",
+      "https://entrytickets-wildlife.odisha.gov.in/view_details/2",
+      "https://www.incredibleindia.gov.in/en/odisha/puri/balukhand-konark-sanctuary"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Toshali Sands",
+        "address": "Konark Marine Drive, Puri, Odisha 752002",
+        "phone": null,
+        "website": null,
+        "note": "Resort on the sea road, beside the Nuanai entry. Published phone numbers disagree, so none is given."
+      },
+      {
+        "name": "Lotus Eco Beach Resort",
+        "address": "Konark, Puri district, Odisha",
+        "phone": null,
+        "website": "https://orchidhotel.com/lotus-eco-beach-resort-konark/",
+        "note": "Beach resort at the Konark end."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Nuanai Nature Camp (EcoTour Odisha)",
+        "address": "Nuanai, Marine Drive, Puri district, Odisha",
+        "phone": "+91 82496 40359",
+        "website": "https://www.ecotourodisha.com/destination/nuanai-puri",
+        "note": "Forest department tents from ₹5,000 a night, with meals. The number is the EcoTour Odisha helpline."
+      },
+      {
+        "name": "Panthanivas Puri (OTDC)",
+        "address": "Chakratirtha Road, Puri, Odisha 752001",
+        "phone": "90788 85530",
+        "website": null,
+        "note": "State tourism hotel in Puri. The number comes from a directory."
+      },
+      {
+        "name": "Yatrinivas Konark (OTDC)",
+        "address": "Konark, Puri district, Odisha 752111",
+        "phone": "90788 85526",
+        "website": null,
+        "note": "State tourism lodge near the Sun Temple. The number comes from a directory."
+      }
+    ],
+    "sources": [
+      "https://www.ecotourodisha.com/destination/nuanai-puri",
+      "https://www.indiacustomercare.com/node/13849",
+      "https://orchidhotel.com/lotus-eco-beach-resort-konark/blogs/balukhand-konark-wildlife-sanctuary.html"
+    ]
+  },
+  "rules": [
+    "Drive slowly, as deer cross the road",
+    "Do not leave litter. Fines of up to ₹2,000 have been announced",
+    "Never shine lights or use flash near turtles on the beach",
+    "Do not drive on the sand",
+    "Swim only where lifeguards say it is safe"
+  ],
+  "confidence_notes": "Do not come expecting blackbuck. Several of the animals released in 2024 died within months, and we have no current count. We could not confirm opening hours or boat rides at Nuanai, so call first. The strongest currents on this coast are near river mouths, so keep children out of the water there.",
+  "research_notes": "Except for Wikipedia pages, sources were read as summaries and not opened in full (their hosts are blocked here), so prices, times and phones need a direct check. Notification 1984 (Wikipedia) or 1 September 1987 (state portal). Area 87 sq km on the portal, about 72 on Incredible India. Blackbuck: 10 released June 2024, 13 in September 2024, nine dead by February 2025 (ETV Bharat), four more moved from Ganjam in the year to January 2026. Fine of 2,000 rupees for litter from Ommcom News 2026. High Court contempt case January 2026 and tribunal probe on tree felling February 2026 not shown to visitors. Turtle nesting beaches deliberately not located. Nuanai manager mobile numbers left out in favour of the helpline. Boating at Nuanai comes from an old OrissaPOST report. The airport distance is the Bhubaneswar city distance. Birds from Incredible India name only families (egrets, herons, kingfishers), so the species are typical coastal ones. The 40 rupee fee is from the EcoTour page, with no year. Second check, 31 December 2026: EcoTour Odisha Nuanai page opened: 40 rupees per person per day confirmed, tents 5,000 rupees all inclusive, passes checked at the Toshali Sands gate. Nuanai camp added as a stay and its map point added to the gate. Venue directory link for Toshali Sands removed. Puri and Konark tourism lodge numbers appear in one directory only; the notes say so. Centre, 87 sq km and 1984 match Wikipedia. No 2026 closure found."
+}

@@ -1,0 +1,274 @@
+{
+  "slug": "kugti",
+  "name": "Kugti Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area (BirdLife)",
+    "Key Biodiversity Area"
+  ],
+  "state": "Himachal Pradesh",
+  "districts": [
+    "Chamba"
+  ],
+  "center": {
+    "lat": 32.5,
+    "lng": 76.74
+  },
+  "area_sq_km": 405.49,
+  "established": 1962,
+  "summary": "Wild high valley beyond Bharmour in Chamba, one of the better places in Himachal for brown bear. There is no safari. Visitors reach Kugti village by road and on foot, then walk to the old Kartik Swami temple or trek on towards Kugti Pass. It suits fit walkers and older children.",
+  "alert": "The Kartik Swami temple above Kugti closed for winter on 30 November 2026 and opens again around mid-April. Heavy snow makes the valley hard and risky to reach until then.",
+  "forest_types": [
+    "montane_temperate",
+    "alpine"
+  ],
+  "forest_notes": "Deodar, blue pine and fir forest in the valley, then birch, alpine pasture and rock up to about 5,000 m.",
+  "flagship_species": [
+    "Himalayan Brown Bear",
+    "Himalayan Tahr",
+    "Asiatic (Siberian) Ibex",
+    "Himalayan Monal"
+  ],
+  "mammals": [
+    {
+      "name": "Himalayan Brown Bear",
+      "scientific": "Ursus arctos isabellinus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Tahr",
+      "scientific": "Hemitragus jemlahicus",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic (Siberian) Ibex",
+      "scientific": "Capra sibirica",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Serow",
+      "scientific": "Capricornis sumatraensis thar",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Snow Leopard",
+      "scientific": "Panthera uncia",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Himalayan Monal",
+        "scientific": "Lophophorus impejanus"
+      },
+      {
+        "name": "Himalayan Snowcock",
+        "scientific": "Tetraogallus himalayensis"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Great Barbet",
+        "scientific": "Psilopogon virens"
+      },
+      {
+        "name": "Black Bulbul",
+        "scientific": "Hypsipetes leucocephalus"
+      },
+      {
+        "name": "Himalayan Bulbul",
+        "scientific": "Pycnonotus leucogenys"
+      },
+      {
+        "name": "Crested Bunting",
+        "scientific": "Emberiza lathami"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      5,
+      6,
+      10
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kugti_Sanctuary",
+      "https://datazone.birdlife.org/site/factsheet/kugti-wildlife-sanctuary-iba-india/text",
+      "https://www.keybiodiversityareas.org/site/factsheet/18157"
+    ]
+  },
+  "season": {
+    "open_months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "closed_period": "No official closing dates for the sanctuary. The temple shuts from 30 November to about 14 April, and snow blocks the valley in winter. July and August can bring landslides.",
+    "best_months": [
+      5,
+      6,
+      9,
+      10
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://www.divyahimachal.com/2026/12/a-water-filled-vessel-placed-in-kugti-the-doors-of-the-kartikeya-swami-shrine-are-closed/",
+      "https://www.tribuneindia.com/news/himachal/kartik-swami-temple-in-chambas-bharmour-reopens-after-over-four-months/",
+      "https://en.wikipedia.org/wiki/Kugti_Sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Hadsar and Kugti village (no gate)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Kugti village",
+        "Kartik Swami temple trail",
+        "Kugti Pass trek"
+      ],
+      "nearest_railway": {
+        "name": "Pathankot Junction",
+        "code": "PTK",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Pathankot Cantt",
+        "code": "PTKC",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Kangra Airport, Gaggal",
+        "iata": "DHM",
+        "distance_km": null
+      },
+      "highway": "Pathankot to Chamba, about 122 km, then 65 km to Bharmour and 13 km to Hadsar",
+      "nearest_town": "Bharmour"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Ask in Bharmour about the road, the weather and permission before you go up to Kugti.",
+    "slots": [
+      {
+        "name": "Walk to Kartik Swami temple",
+        "time": null,
+        "months": "May to November",
+        "note": "Start from Kugti village in the morning with a local guide. Make noise on forest paths so you do not surprise a bear."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person per day (first 3 days)",
+        "indian_inr": 300,
+        "foreigner_inr": 600,
+        "note": "Statewide rate for Himachal's parks and sanctuaries. School students pay half and under-fives go free. Phone photos are included.",
+        "as_of": "June 2026"
+      },
+      {
+        "item": "Entry, per person per day (after 3 days)",
+        "indian_inr": 500,
+        "foreigner_inr": 1000,
+        "note": "Same statewide rates.",
+        "as_of": "June 2026"
+      }
+    ],
+    "extra_costs": "The 2026 state rates also list ₹1,000 a day for a light vehicle and ₹2,000 for a heavy one. Cameras other than phones cost extra. Guides, porters and local taxis are separate.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Divisional Forest Officer (Wildlife), Chamba, Himachal Pradesh Forest Department",
+      "note": "There is no online booking for visits. Ask the wildlife staff at Chamba or Bharmour about entry, fees and the forest rest house. Tell them your plan before any trek to Kugti Pass, and take a registered guide.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.etvbharat.com/en/state/visiting-himachals-wildlife-sanctuaries-and-national-parks-gets-costlier-under-new-rules-enn26061103669",
+      "https://www.southasiatraveljournal.com/himachal-pradesh-doubles-entry-fees-for-wildlife-sanctuaries/",
+      "https://ianslive.in/himachal-congress-govts-decision-to-double-wildlife-parks-fee-sparks-political-storm--20260614160004",
+      "https://refuje.com/blog/himachal-pradesh-permits-2026-guide",
+      "https://trekking.hp.gov.in/trekdetail/166",
+      "https://en.wikipedia.org/wiki/Kugti_Sanctuary",
+      "https://spitiwildlifedivision.in/wp-content/uploads/2026/07/Permission-Proforma-1.pdf",
+      "https://eiacp.moef.gov.in/file/PA_Information_WLS1764326529117658.pdf"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Bharmour View",
+        "address": "Above HDFC Bank, Bharmour, Chamba district",
+        "phone": "+91 98165 98130",
+        "website": "https://bharmourview.com/",
+        "note": "In Bharmour, before the last stretch of road to Kugti."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "HPTDC Hotel Gaurikund, Bharmour",
+        "address": "Bharmour, Chamba district",
+        "phone": "01895-225134",
+        "website": "https://hptdc.hp.gov.in/hotel-detail/8",
+        "note": "State hotel in Bharmour."
+      },
+      {
+        "name": "Forest Rest House, Kugti",
+        "address": "Kugti village, Chamba district",
+        "phone": null,
+        "website": null,
+        "note": "Simple rooms. Ask the forest office in Bharmour first."
+      }
+    ],
+    "sources": [
+      "https://bharmourview.com/",
+      "https://hptdc.hp.gov.in/hotel-detail/8",
+      "https://hpforest.gov.in/storage/files/1/pdf/List%20of%20Forest%20Rest%20Houses.pdf"
+    ]
+  },
+  "rules": [
+    "Never walk alone in bear country",
+    "Take shoes off and follow temple customs",
+    "Do not camp without permission",
+    "Turn back if snow or heavy rain starts",
+    "Carry all rubbish back to Bharmour"
+  ],
+  "confidence_notes": "We could not confirm how far the road to Kugti is open to cars, so ask in Bharmour and be ready to walk the last part. Fees at Kugti are not confirmed, so carry cash. A different Kartik Swami temple is in Uttarakhand, so check that any news or map you use is for Chamba.",
+  "research_notes": "Area 378 to 379 sq km, KBA 353.9. Centre is the Wikipedia point; KBA gives 32.50, 76.74, which is nearer Bharmour. Winter closing on 30 Nov 2026 from Divya Himachal, 1 Dec 2026, said to last 134 days. Wikipedia fauna list is loose; tahr, ibex, serow, goral and snow leopard kept. Brown bear is described as a stronghold in KBA text. State trekking portal starts the pass trek at Bharmour and Dharol with a 2 to 3 hour walk to Kugti, while other sources describe a bus to the village. Forest rest house is on an old state list (2015). Bird list includes babblers and bulbuls from Wikipedia; white-cheeked bulbul shown as Himalayan Bulbul. Checked 2026-12-31: (1) Centre moved from 32.60, 76.89 to the KBA point 32.50, 76.74: Kugti Pass is at about 32.47, 76.70 and the old point lay towards the Lahaul side. (2) Area changed from 379 to 405.49 to match the environment ministry list; Wikipedia and BirdLife say 378 to 379. (3) Bharmour View number confirmed on the hotel's own site. (4) Heavy snow and an avalanche hit Churah in Chamba on 29 Dec 2026, not Kugti. (5) State fees confirmed on an official Himachal wildlife form, July 2026."
+}

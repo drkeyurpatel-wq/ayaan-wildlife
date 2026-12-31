@@ -305,7 +305,7 @@
       2,
       3
     ],
-    "weekly_closure": null,
+    "weekly_closure": "Thursday at Chandoli. Ask about the other zones.",
     "sources": [
       "https://sahyadritr.org/",
       "https://www.lokmat.com/kolhapur/chandoli-national-park-open-for-tourists-forest-department-bus-facility-for-jungle-safari-a746/",
@@ -400,15 +400,15 @@
     "slots": [
       {
         "name": "Chandoli vehicle ride, morning",
-        "time": "07:00–10:00",
+        "time": "06:00–10:00",
         "months": "Oct–Jun",
-        "note": "About 3 hours."
+        "note": "Tickets are sold from 06:00 to 15:00. The government bus leaves only with at least 10 visitors."
       },
       {
         "name": "Chandoli vehicle ride, evening",
-        "time": "15:00–18:00",
+        "time": "14:00–18:00",
         "months": "Oct–Jun",
-        "note": "Listed by travel guides; the national tourism site lists the morning slot."
+        "note": "Buy your ticket before 15:00."
       },
       {
         "name": "Vasota Fort boat and trek",
@@ -422,14 +422,21 @@
         "item": "Chandoli forest vehicle ride, per adult",
         "indian_inr": 250,
         "foreigner_inr": null,
-        "note": "About ₹200 for children; includes entry and guide. Needs a minimum group for the larger vehicle.",
-        "as_of": "Older news reports, repeated on a local operator's page; year not confirmed"
+        "note": "Under 12: ₹200. The guide is included. The bus needs at least 10 visitors.",
+        "as_of": "Revised rates on the reserve's own site, undated, seen December 2026"
+      },
+      {
+        "item": "Chandoli camera fee, DSLR",
+        "indian_inr": 100,
+        "foreigner_inr": null,
+        "note": "Simple camera ₹50.",
+        "as_of": "Revised rates on the reserve's own site, undated, seen December 2026"
       },
       {
         "item": "Chandoli private open jeep, 1–6 people",
         "indian_inr": 3500,
         "foreigner_inr": null,
-        "note": "Extra: permit ₹250 a person, guide ₹300, road tax ₹500.",
+        "note": "Extra: entry ₹250 a person (₹125 under 12), guide ₹300, vehicle fee ₹500 and road tax ₹100. Private vehicles go in only when the government bus is not available.",
         "as_of": "Local operator's page, date not shown; seen December 2026"
       },
       {
@@ -445,7 +452,7 @@
     "booking": {
       "official_url": "https://www.sahyadritigers.org/booking.php",
       "authority": "Maharashtra Forest Department, Sahyadri Tiger Reserve, Kolhapur",
-      "note": "The national tiger authority lists this as the reserve's site. It gives a phone line for bookings: +91 77589 25301. Field Director's office, Kolhapur: 0231-2542766. Many visitors buy tickets at the zone counter. Bring government photo ID, which is needed for the Vasota permit.",
+      "note": "The national tiger authority lists this site. The booking phone line is +91 77589 25301. Field Director's office, Kolhapur: 0231-2542766. Newer notices, times and Chandoli rates are on the reserve's other site, sahyadritr.org. Many visitors buy tickets at the zone counter. Bring government photo ID, which is needed for the Vasota permit.",
       "confirmed_official": true
     },
     "sources": [
@@ -463,7 +470,8 @@
       "https://www.esakal.com/tourism/chandoli-sanctuary-open-for-tourists-from-today-forest-department-sangli-bam92"
     ],
     "collected_on": "2026-12-30",
-    "last_verified": null
+    "last_verified": null,
+    "compared_on": "2026-12-31"
   },
   "stays": {
     "premium": [
@@ -512,9 +520,10 @@
     "Take a guide; paths are steep and phone signal is poor",
     "No overnight camping in the forest or on Vasota Fort",
     "Wear a life jacket on the boats and start back in time for the last boat",
-    "Mobile phones are barred in the core tourism areas of tiger reserves by a November 2025 Supreme Court order",
+    "Do not carry or use a mobile phone on safari: the state forest department bans it in protected areas, and a November 2025 Supreme Court order bars phones in tiger reserve core areas",
     "Carry all plastic back with you"
   ],
-  "confidence_notes": "We could not confirm a current official price list. Some Chandoli rates are several years old and the Vasota fee comes from a visitor, so ask before you go. No separate rate for foreign visitors was found. A second website also presents itself as the reserve and says bookings are open for October 2026 to March 2027, so if the two disagree, phone the Kolhapur office.",
-  "research_notes": "WHAT TO EXPECT: this is a landscape and trekking trip, not a tiger safari. Local news in 2026 put the number of tigers at about ten in the whole reserve. PRICES: no current official rate card could be confirmed; Chandoli figures are partly several years old and the Vasota fee is from a visitor. No separate foreign visitor rate was found. TWO SITES: sahyadritigers.org is the one named by the national tiger authority; sahyadritr.org also presents itself as the reserve and says bookings are open for October 2026 to March 2027. If they disagree, phone the Kolhapur office. ZONES: the reserve also lists Kandat, Paneri–Bhosgaon, Kusawade–Karvat and Amba, where there may be no vehicle or guide on the spot. AREA: about 600 sq km is core and 565 sq km buffer. NIGHT SAFARI: not available; the Supreme Court ordered an end to night tourism in tiger reserves in November 2025. Resident birds, migrant months and origins, conservation status and sighting chances follow standard field knowledge for this region rather than an official park checklist. Coordinates and distances are approximate."
+  "confidence_notes": "Chandoli rates and times are from the reserve's own site, but the rate list has no date. The jeep hire price comes from a local operator. The Vasota fee, entry times and boat fares come from visitors and trek guides, so ask before you go. No separate rate for foreign visitors was found. The Thursday holiday is given for Chandoli only, so phone the Kolhapur office about the other zones.",
+  "research_notes": "WHAT TO EXPECT: this is a landscape and trekking trip, not a tiger safari. Local news in 2026 put the number of tigers at about ten in the whole reserve. PRICES: Chandoli rates are from the undated list on sahyadritr.org; the jeep hire is from an operator and the Vasota fee from a visitor. No separate foreign visitor rate was found. TWO SITES: sahyadritigers.org is the one named by the national tiger authority; sahyadritr.org also presents itself as the reserve and says bookings are open for October 2026 to March 2027. If they disagree, phone the Kolhapur office. ZONES: the reserve also lists Kandat, Paneri–Bhosgaon, Kusawade–Karvat and Amba, where there may be no vehicle or guide on the spot. AREA: about 600 sq km is core and 565 sq km buffer. NIGHT SAFARI: not available; the Supreme Court ordered an end to night tourism in tiger reserves in November 2025. Resident birds, migrant months and origins, conservation status and sighting chances follow standard field knowledge for this region rather than an official park checklist. Coordinates and distances are approximate. 31 Dec 2026, official pages read: sahyadritr.org (2026 notices, Marathi), its Chandoli and Bamnoli pages, sahyadritigers.org booking page. Both sites share the same phone, email and address. Remove the alert after 1 January 2027. SECOND CHECK 31 Dec 2026: sahyadritr.org re-read. Alert dates, Chandoli hours, Thursday closure, rates, 10-visitor minimum and the private vehicle rule all match. last_verified stays null because Vasota details and the jeep hire are not official.",
+  "alert": "All tourism in the Chandoli and Koyna parts of the reserve is closed on 31 December 2026 and 1 January 2027. Vasota Fort is in the Koyna part."
 }

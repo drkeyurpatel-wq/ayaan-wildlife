@@ -1,0 +1,440 @@
+{
+  "slug": "oussudu",
+  "name": "Oussudu Lake Bird Sanctuary (Ousteri)",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Puducherry",
+  "districts": [
+    "Puducherry"
+  ],
+  "center": {
+    "lat": 11.95,
+    "lng": 79.75
+  },
+  "area_sq_km": 3.9,
+  "established": 2008,
+  "summary": "The biggest lake near Puducherry, shared with Tamil Nadu, and a half-hour drive from the old French town. Ducks, storks and terns come in winter. Families stop at the small boat club for a ride and birdwatchers walk the bank at sunrise. There is no safari. It is an easy half day with children.",
+  "forest_types": [
+    "wetland",
+    "thorn_scrub"
+  ],
+  "forest_notes": "A large shallow lake made for irrigation, with reeds, scrub and scattered trees along the banks.",
+  "flagship_species": [
+    "Painted Stork",
+    "Asian Openbill",
+    "Northern Pintail"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Black-naped Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Three-striped Palm Squirrel",
+      "scientific": "Funambulus palmarum",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Flying Fox",
+      "scientific": "Pteropus medius",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Common Palm Civet",
+      "scientific": "Paradoxurus hermaphroditus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Water snakes",
+    "Terrapins",
+    "Indian Cobra",
+    "Monitor Lizard"
+  ],
+  "birds": {
+    "species_count": 200,
+    "resident": [
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "White-breasted Waterhen",
+        "scientific": "Amaurornis phoenicurus"
+      },
+      {
+        "name": "Grey-headed Swamphen",
+        "scientific": "Porphyrio poliocephalus"
+      },
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      },
+      {
+        "name": "Little Grebe",
+        "scientific": "Tachybaptus ruficollis"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Indian Pond Heron",
+        "scientific": "Ardeola grayii"
+      },
+      {
+        "name": "Spotted Owlet",
+        "scientific": "Athene brama"
+      },
+      {
+        "name": "Common Tailorbird",
+        "scientific": "Orthotomus sutorius"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Garganey",
+        "scientific": "Spatula querquedula",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Whiskered Tern",
+        "scientific": "Chlidonias hybrida",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and northern India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Golden Oriole",
+        "scientific": "Oriolus kundoo",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern India and Central Asia",
+        "flyway": null
+      },
+      {
+        "name": "Black-tailed Godwit",
+        "scientific": "Limosa limosa",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Barn Swallow",
+        "scientific": "Hirundo rustica",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas and northern Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oussudu_Bird_Sanctuary",
+      "https://datazone.birdlife.org/site/factsheet/ousteri-lake-iba-india/text",
+      "https://en.wikipedia.org/wiki/Ousteri_Lake"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is announced. About 40 kinds of migrant birds arrive after November and stay until about March. The lake can be low in summer and after a poor monsoon, and the boats then stop.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ousteri_Lake",
+      "https://en.wikipedia.org/wiki/Oussudu_Bird_Sanctuary",
+      "https://www.trawell.in/pondicherry/pondicherry/ousteri-lake-osudu-lake",
+      "https://www.trawell.in/pondicherry/pondicherry/ousteri-wetland-national-park-puducherry",
+      "https://doorwayspondy.com/destinations/ousteri-lake",
+      "https://datazone.birdlife.org/site/factsheet/ousteri-lake-iba-india/text",
+      "https://wanderlog.com/place/details/147563"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Boat club and lakeside, Oussudu",
+      "lat": 11.96,
+      "lng": 79.75,
+      "zones": [
+        "Boat club",
+        "Lakeside walk"
+      ],
+      "nearest_railway": {
+        "name": "Puducherry",
+        "code": "PDY",
+        "distance_km": 12
+      },
+      "major_railway": {
+        "name": "Villupuram Junction",
+        "code": "VM",
+        "distance_km": 35
+      },
+      "nearest_airport": {
+        "name": "Chennai International",
+        "iata": "MAA",
+        "distance_km": 145
+      },
+      "highway": "Off the Puducherry–Villupuram road (NH 332), through Villianur or Pathukannu",
+      "nearest_town": "Puducherry (about 10 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "boat",
+      "walking"
+    ],
+    "first_step": "Ask your hotel in Puducherry if the lake has enough water for boats before you go.",
+    "slots": [
+      {
+        "name": "Lakeside visit",
+        "time": "About 09:00–17:00",
+        "months": "All year, best Nov–Feb",
+        "note": "Published hours differ, from 06:00–18:00 to 09:00–17:00. Birdwatchers walk the public road along the bank at sunrise."
+      },
+      {
+        "name": "Boat ride",
+        "time": "Daytime, ask at the boat club",
+        "months": "When the water is high enough",
+        "note": "15 or 30 minutes. Only a few boats run, so expect a wait at weekends."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Lakeside entry",
+        "indian_inr": 0,
+        "foreigner_inr": 0,
+        "note": "Free. One blog mentions ₹30, so carry change.",
+        "as_of": "Travel guides (undated)"
+      },
+      {
+        "item": "Motor boat, 15 minutes, adult",
+        "indian_inr": 100,
+        "foreigner_inr": null,
+        "note": "Child aged 5 to 10 pays ₹60. A 30-minute ride is ₹180. Prices may have gone up, so ask before you board.",
+        "as_of": "Travel guide (undated)"
+      }
+    ],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Department of Forests and Wildlife, Puducherry. The boat club is run by the Puducherry tourism corporation.",
+      "note": "There is no online booking. Pay for the boat at the lake. Several private travel sites describe this lake, but none is the official one.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.trawell.in/pondicherry/pondicherry/ousteri-lake-osudu-lake",
+      "https://www.trawell.in/pondicherry/pondicherry/ousteri-wetland-national-park-puducherry",
+      "https://doorwayspondy.com/destinations/ousteri-lake",
+      "https://wanderlog.com/place/details/147563"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Accord Puducherry",
+        "address": "1 Thilagar Nagar, Ellaipillaichavady, Puducherry 605009",
+        "phone": "+91 413 2299000",
+        "website": null,
+        "note": "City hotel on the lake side of town. The number comes from a hotel directory, so check it."
+      },
+      {
+        "name": "The Promenade Hotel",
+        "address": "23 Goubert Avenue, Puducherry",
+        "phone": "+91 413 2227750",
+        "website": null,
+        "note": "Seafront hotel in the old French quarter. The number comes from a hotel directory, so check it."
+      },
+      {
+        "name": "Radisson Resort Pondicherry Bay",
+        "address": "198/1 Maraimalai Adigal Street, Puducherry",
+        "phone": "+91 413 2603200",
+        "website": null,
+        "note": "Resort hotel south of the town. The number comes from a hotel directory, so check it."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Annamalai",
+        "address": "479 Kamaraj Salai, Puducherry",
+        "phone": "+91 413 2247001",
+        "website": null,
+        "note": "City hotel. The number comes from a hotel directory, so check it."
+      },
+      {
+        "name": "Hotel Jayaram",
+        "address": "90 Kamaraj Salai, Puducherry",
+        "phone": "+91 413 2214311",
+        "website": null,
+        "note": "City hotel. The number comes from a hotel directory, so check it."
+      },
+      {
+        "name": "Hotel Atithi",
+        "address": "126 S V Patel Salai, Puducherry",
+        "phone": "+91 413 2207500",
+        "website": null,
+        "note": "City hotel near the old town. The number comes from a hotel directory, so check it."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://www.northstarmeetingsgroup.com/Meeting-Event-Venues/Puducherry-India/Convention-Hotel/Accord-Puducherry-p52561484",
+      "https://www.northstarmeetingsgroup.com/Meeting-Event-Venues/Puducherry-India/Convention-Hotel/The-Promenade-Hotel-p52610003",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Puducherry-India/Convention-Hotel/Radisson-Resort-Pondicherry-Bay-p56842891",
+      "https://www.northstarmeetingsgroup.com/Meeting-Event-Venues/Puducherry-India/Convention-Hotel/Hotel-Annamalai-p52659476",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Puducherry-India/Convention-Hotel/Hotel-Jayaram-p6692175",
+      "https://www.northstarmeetingsgroup.com/Meeting-Event-Venues/Puducherry-India/Convention-Hotel/Hotel-Atithi-p52643611"
+    ]
+  },
+  "rules": [
+    "Wear a life jacket on every boat ride",
+    "Ask the boatman to keep away from groups of birds",
+    "Do not buy wild birds or bird meat, and report anyone selling them",
+    "Take all plastic back with you"
+  ],
+  "confidence_notes": "Hours, boat prices and even the number of boats come from travel guides, not from an official page. Boats stop when the lake is low, and it is not known how full it is this winter. If boats matter to you, ask in Puducherry first. Binoculars help, as birds often sit far out.",
+  "research_notes": "AREA: 390 ha on the Puducherry side (Wikipedia Ousteri Lake); the sanctuary article says 390 acres, probably a unit slip. The Tamil Nadu side became a sanctuary in 2015. One copy of Wikipedia gives 2018 for the Puducherry side; 2008 is used. BIRDS: about 200 species is a round figure. POACHING: 57 carcasses seized in 2022. BOATS: 2018 coverage said motor boats would be banned in favour of pedal boats; a later travel guide still sells motor boats. No 2025-2026 notice found on boats, entry or permits. Forest department phone not found. Puducherry airport (PNY) has few flights, so Chennai is given. Migrant ducks are typical of this lake, partly from general knowledge. Coordinates, road distances, station and airport codes, IUCN categories, sighting chances, migrant months and parts of the species lists are general reference details, approximate, and were not each confirmed on a page. Apart from Wikipedia and the pages named as read in the check below, web facts were read as summaries of the pages, not on the pages themselves.\nCHECK 2026-12-31:\n- Removed pondicherrytourism.co.in from the sources: it is a private travel company with an official-looking name.\n- Entry, hours and boat prices have no official source. The record already says so, and a price warning was added.\n- No 2026 notice found on boats or entry."
+}

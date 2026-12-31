@@ -1,0 +1,353 @@
+{
+  "slug": "fambong-lho",
+  "name": "Fambong Lho Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary (1984)",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Sikkim",
+  "districts": [
+    "Gangtok"
+  ],
+  "center": {
+    "lat": 27.31,
+    "lng": 88.53
+  },
+  "area_sq_km": 51.76,
+  "established": 1984,
+  "summary": "A misty hill forest facing Gangtok, about 20 km from town by road. Visitors walk a trail of about 3 km from Pangthang through oaks, ferns and bamboo to the wooden tower on Tinjure, the highest point. It takes three to five hours there and back. Come for birds, orchids and mountain views. There is no jeep safari, and red pandas live here but are almost never seen.",
+  "forest_types": [
+    "montane_temperate"
+  ],
+  "forest_notes": "Oak, chestnut, magnolia and rhododendron with ferns, orchids and thick bamboo, from about 1,500 to 2,750 metres.",
+  "flagship_species": [
+    "Red Panda",
+    "Himalayan Black Bear"
+  ],
+  "mammals": [
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Yellow-throated Marten",
+      "scientific": "Martes flavigula",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Assamese Macaque",
+      "scientific": "Macaca assamensis",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Orange-bellied Himalayan Squirrel",
+      "scientific": "Dremomys lokriah",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Himalayan Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Red Panda",
+      "scientific": "Ailurus fulgens",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Leopard Cat",
+      "scientific": "Prionailurus bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Clouded Leopard",
+      "scientific": "Neofelis nebulosa",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Chinese Pangolin",
+      "scientific": "Manis pentadactyla",
+      "iucn": "CR",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Hoary-throated Barwing",
+        "scientific": "Actinodura nipalensis"
+      },
+      {
+        "name": "White-naped Yuhina",
+        "scientific": "Yuhina bakeri"
+      },
+      {
+        "name": "Fire-tailed Myzornis",
+        "scientific": "Myzornis pyrrhoura"
+      },
+      {
+        "name": "Satyr Tragopan",
+        "scientific": "Tragopan satyra"
+      },
+      {
+        "name": "Hill Partridge",
+        "scientific": "Arborophila torqueola"
+      },
+      {
+        "name": "Bar-throated Minla",
+        "scientific": "Actinodura strigula"
+      },
+      {
+        "name": "Red-headed Bullfinch",
+        "scientific": "Pyrrhula erythrocephala"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Winters in the plains of India",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Large Hawk-Cuckoo",
+        "scientific": "Hierococcyx sparverioides",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Winters in southern India and South-east Asia",
+        "flyway": null
+      },
+      {
+        "name": "Blue-fronted Redstart",
+        "scientific": "Phoenicurus frontalis",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Higher Himalayan slopes",
+        "flyway": "Himalayan altitudinal"
+      }
+    ],
+    "best_birding_months": [
+      3,
+      4,
+      5,
+      10,
+      11
+    ],
+    "sources": [
+      "https://www.keybiodiversityareas.org/site/factsheet/18371",
+      "https://www.darjeeling-tourism.com/darj_000231.htm",
+      "https://sikkimtourism.gov.in/Public/ExperienceSikkim/GetWildlifeDetailByID/24"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "No official closing dates are confirmed. June to September is very wet, with leeches, slippery trails and few views.",
+    "best_months": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://www.darjeeling-tourism.com/darj_000231.htm",
+      "https://sikkimtourism.gov.in/Public/ExperienceSikkim/GetWildlifeDetailByID/24"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Pangthang (trailhead)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Golitar log house",
+        "Trail to Tinjure tower"
+      ],
+      "nearest_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bagdogra (Siliguri)",
+        "iata": "IXB",
+        "distance_km": null
+      },
+      "highway": "North Sikkim Highway from Gangtok",
+      "nearest_town": "Gangtok (about 20 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Pangthang to Tinjure walk",
+        "time": "08:00–15:00",
+        "months": "Oct–May",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "note": "About 3 km each way. Allow three to five hours for the round trip and carry food and water."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Sanctuary entry, per person",
+        "indian_inr": 100,
+        "foreigner_inr": 500,
+        "note": "Children under 10 and students pay ₹50. Some guides still show ₹55 for Indians and ₹30 for students, so ask when you get the permit.",
+        "as_of": "State forest fee notice, September 2024"
+      },
+      {
+        "item": "DSLR camera",
+        "indian_inr": 200,
+        "foreigner_inr": 200,
+        "note": "Video cameras and GoPros cost more, about ₹1,500.",
+        "as_of": "State forest fee notice, September 2024"
+      },
+      {
+        "item": "Sikkim visitor entry fee, per person",
+        "indian_inr": 50,
+        "foreigner_inr": 50,
+        "note": "A separate state fee, usually collected by your hotel. It lasts up to 30 days. Children under five are free.",
+        "as_of": "Since March 2025"
+      }
+    ],
+    "extra_costs": "A taxi from Gangtok and a guide. A guided day trip is quoted at about ₹3,000.",
+    "advance_booking_window": "Arrange the permit at least a day before",
+    "first_step": "Ask your Gangtok hotel or a registered tour operator to arrange the Forest Department permit and a guide at least a day before.",
+    "booking": {
+      "official_url": null,
+      "authority": "Forest and Environment Department, Government of Sikkim (Gangtok)",
+      "note": "Everyone needs a Forest Department permit. Bring photo ID and two passport photos. Tour operators in Gangtok can arrange it, as it is not sold online. Foreign visitors also need Sikkim's entry permit (Restricted Area Permit), which must be arranged online before entering Sikkim.",
+      "online": false,
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://www.darjeeling-tourism.com/darj_000231.htm",
+      "https://gangtokdistrict.nic.in/secondary-attractions/",
+      "https://sikkimtourism.gov.in/Public/ExperienceSikkim/GetWildlifeDetailByID/24",
+      "http://www.sikkimforest.gov.in/docs/Forest%20Royalty%20Rates%20and%20Fees%20Sep%202024.pdf",
+      "https://theprint.in/india/sikkim-govt-starts-charging-rs-50-as-entry-fees-for-tourists/2548479",
+      "https://discoverwithdheeraj.com/sikkim-permits-rap-pap-ilp-guide/",
+      "https://www.outlooktraveller.com/News/sikkim-to-increase-tourist-vehicle-entry-fees-from-january-1-2027-check-new-charges"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The Royal Plaza",
+        "address": "Upper Syari, Gangtok",
+        "phone": "+91 3592 280032",
+        "website": null,
+        "note": null
+      },
+      {
+        "name": "Sinclairs Gangtok",
+        "address": "Gangtok",
+        "phone": "+91 70032 07937",
+        "website": null,
+        "note": null
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Sagorika",
+        "address": "Upper Arithang Road, Gangtok",
+        "phone": "+91 3592 206958",
+        "website": null,
+        "note": null
+      },
+      {
+        "name": "Gangtok Drift",
+        "address": "Tadong, Gangtok",
+        "phone": "+91 3592 231324",
+        "website": null,
+        "note": null
+      },
+      {
+        "name": "Hotel Tashi Delek",
+        "address": "MG Marg, Gangtok",
+        "phone": "+91 3592 202991",
+        "website": null,
+        "note": "In the middle of town, and costs more than the other two."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://www.windhorsetours.com/hotels/hotel-tashi-delek",
+      "https://www.successfulmeetings.com/Meeting-Event-Venues/Gangtok-India/Convention-Hotel/Sinclairs-Gangtok-p56816948",
+      "https://www.northstarmeetingsgroup.com/Meeting-Event-Venues/Gangtok-India/Convention-Hotel/The-Royal-Plaza-p52548801",
+      "https://www.windhorsetours.com/hotels/gangtok-drift",
+      "https://www.darjeeling-tourism.com/darj_00011b.htm"
+    ]
+  },
+  "rules": [
+    "Carry your forest permit",
+    "Walk with a guide, as mist hides the trail",
+    "No plastic and no loud noise",
+    "Do not pick orchids or other plants",
+    "Be off the trail before dark"
+  ],
+  "confidence_notes": "Get the permit in Gangtok first, because you may be turned back at the forest without it. Fees are from the state's September 2024 notice and may differ at the counter. From 1 January 2027 Sikkim charges tourist vehicles to enter some forest areas around Gangtok. It is not clear if the Pangthang road is included, so ask your driver. Older pages describe a log house for overnight stays at Golitar, so ask if it is open.",
+  "research_notes": "FEES: 2024 notice is a poor scan; read as ₹100 adult, ₹50 student, ₹500 foreigner; ₹55/₹30 older. HOURS: 8-3 on the district page and one guide; another says 8-5. BEST SEASON: one source says April to July for blooms, but monsoon starts in June, so June and July are not marked. VEHICLE FEE: applies to reserve forest areas in Gangtok division (Outlook Traveller); Pangthang not named. PANGTHANG coordinates not found, so null. MAMMALS: Key Biodiversity Areas page and a travel site; Wikipedia also lists takin and musk deer, left out as doubtful at this height; squirrel is regional knowledge. BIRDS: IBA page; Chestnut-breasted (Red-breasted) Hill Partridge not seen recently, Rufous-necked Hornbill named by one site and left out. STAYS: Gangtok hotels, numbers from travel and venue sites, Royal Plaza from northstarmeetingsgroup.com. SECOND CHECK 2026-12-31: FEE NOTICE of 12 September 2024 opened and is clear: adult ₹100, child under 10 ₹50, student ₹50, foreigner ₹500, DSLR ₹200, video or GoPro ₹1,500, drone ₹2,500, tent ₹200 in sanctuaries (₹500 is for reserve forests), parking ₹100 for a light vehicle. Child and student rates added. Foreigner permit wording changed: a January 2026 report says it is applied for online, after arriving in India. Centre and 51.76 sq km match the Key Biodiversity Areas page. Vehicle fee notice read; Pangthang is not named. No closure found."
+}

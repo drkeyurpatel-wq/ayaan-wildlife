@@ -1,0 +1,248 @@
+{
+  "slug": "bibhutibhushan",
+  "name": "Bibhutibhushan (Parmadan) Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary (1980)",
+    "Renamed in 1995 after the writer Bibhutibhushan Bandyopadhyay"
+  ],
+  "state": "West Bengal",
+  "districts": [
+    "North 24 Parganas"
+  ],
+  "center": {
+    "lat": 23.19,
+    "lng": 88.76
+  },
+  "area_sq_km": 0.68,
+  "established": 1980,
+  "summary": "A small riverside forest on the Ichamati, about 100 km from Kolkata, that most people still call Parmadan. It has more than 200 spotted deer. They come from deer released here years ago and are fed by staff, so they are not fully wild. Families walk the short paths, watch the feeding, and look for langurs and birds. There is a children's park and a forest rest house. There is no jeep safari.",
+  "forest_types": [
+    "moist_deciduous"
+  ],
+  "forest_notes": "Planted sissoo, arjun, mahogany and bamboo beside the Ichamati River.",
+  "flagship_species": [
+    "Chital (Spotted Deer)"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Rock Python",
+    "Many butterflies"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Rose-ringed Parakeet",
+        "scientific": "Psittacula krameri"
+      },
+      {
+        "name": "Black-rumped Flameback",
+        "scientific": "Dinopium benghalense"
+      },
+      {
+        "name": "Rufous Treepie",
+        "scientific": "Dendrocitta vagabunda"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Greater Coucal",
+        "scientific": "Centropus sinensis"
+      },
+      {
+        "name": "Lineated Barbet",
+        "scientific": "Psilopogon lineatus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Taiga Flycatcher",
+        "scientific": "Ficedula albicilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and northern Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bibhutibhushan_Wildlife_Sanctuary",
+      "https://en.wikivoyage.org/wiki/Bibhutibhushan_Wildlife_Sanctuary",
+      "https://tripxl.com/blog/bibhutibhushan-wildlife-sanctuary/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "16 June to 15 September every year (monsoon)",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.millenniumpost.in/bengal/tourist-activities-in-natl-parks-wildlife-sanctuaries-suspended-for-3-months-568005",
+      "https://www.swarnabdutta.com/bibhutibhushan-wildlife-sanctuary-west-bengal/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Main gate, Parmadan",
+      "lat": 23.19,
+      "lng": 88.76,
+      "zones": [
+        "Deer area",
+        "River path"
+      ],
+      "nearest_railway": {
+        "name": "Bangaon Junction",
+        "code": "BNJ",
+        "distance_km": 25
+      },
+      "major_railway": {
+        "name": "Sealdah (Kolkata)",
+        "code": "SDAH",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Netaji Subhas Chandra Bose International Airport, Kolkata",
+        "iata": "CCU",
+        "distance_km": null
+      },
+      "highway": "Jessore Road to Bangaon, then the Bagdah road to Naldugari",
+      "nearest_town": "Bangaon (about 25 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Forest and deer walk",
+        "time": "09:00–17:00",
+        "months": "Mid-Sep to mid-Jun",
+        "in_months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "note": "The deer are fed at about 9 am and again at about 3 to 4 pm, which is the best time to see them."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": 100,
+        "foreigner_inr": null,
+        "note": "Older guides show ₹50 to ₹60.",
+        "as_of": "State list of 2023-24, charged again since September 2026"
+      }
+    ],
+    "extra_costs": "A boat ride on the Ichamati is sometimes offered when there is enough water. Agree the price first.",
+    "advance_booking_window": null,
+    "first_step": "Plan to arrive before 9 am, in time for the morning deer feeding, and buy a ticket at the gate.",
+    "booking": {
+      "official_url": null,
+      "authority": "West Bengal Forest Department, North 24 Parganas Division, Barasat",
+      "note": "No booking is needed for a day visit. To sleep at the Parmadan Forest Rest House, book ahead with the Divisional Forest Officer in Barasat on 033-2552 0968.",
+      "online": false,
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://www.millenniumpost.in/bengal/hike-in-rates-jungle-trips-to-cost-more-from-now-532779",
+      "https://www.millenniumpost.in/bengal/bengal-forests-reopen-for-tourists-after-monsoon-break-entry-fee-restored-676286",
+      "https://www.swarnabdutta.com/bibhutibhushan-wildlife-sanctuary-west-bengal/",
+      "https://tripxl.com/blog/bibhutibhushan-wildlife-sanctuary/",
+      "https://en.wikivoyage.org/wiki/Bibhutibhushan_Wildlife_Sanctuary",
+      "https://www.holidayhotspot.info/bibhutibhusan-wildlife-sanctuary-also-known-as-parmadan-forest/",
+      "https://www.wildbengal.com/pdf/list_of_forest_rest_houses_under_wildlife_wing.pdf"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Parmadan Forest Rest House",
+        "address": "Inside the sanctuary, Parmadan, North 24 Parganas",
+        "phone": "033-2552 0968",
+        "website": null,
+        "note": "Run by the Forest Department. The number is the division office in Barasat, where you book."
+      }
+    ],
+    "sources": [
+      "https://www.wildbengal.com/pdf/list_of_forest_rest_houses_under_wildlife_wing.pdf",
+      "https://www.holidayhotspot.info/bibhutibhusan-wildlife-sanctuary-also-known-as-parmadan-forest/"
+    ]
+  },
+  "rules": [
+    "Do not feed the deer yourself",
+    "No loud music and no picnic fires inside the forest",
+    "Stay out of the river",
+    "Take your litter home"
+  ],
+  "confidence_notes": "The ₹100 ticket is from the state's 2023-24 list, which returned in September 2026, so the gate price may differ. Opening hours and deer feeding times come from travel guides. Phone the Barasat forest office before a long drive, and always before planning to stay the night. In December and January it is a busy picnic spot, so choose a weekday. The river border with Bangladesh is close, so carry photo ID.",
+  "research_notes": "FEE: Millennium Post list ₹100; travel guides ₹50, ₹60 and ₹10. HOURS: 9-5 and 9-5:30, open daily by one guide; no weekly closure found. FEEDING: 9 am and 3 pm or 4 pm. AREA: 0.68 or 0.64 sq km. CLOSURE: statewide order; no notice naming this sanctuary seen. REST HOUSE number from the state wildlife wing's list; current state of the rooms unknown; old room rates ₹250-600 not used. BIRDS: no checklist; typical woodland birds of the Bengal plain. FOREST: trees partly general knowledge. A small zoo or enclosure is mentioned by some guides. ROUTE: bus stop Naldugari on route 92; road name from general knowledge. BOATS: old traveller report, water often low or blocked by weed. SECOND CHECK 2026-12-31: Summary now says the deer come from released animals and are fed (14 released first, 26 more in 1996 per one guide; the first year is given as 1964 or 1984). Langur changed from high to medium: guides name it but none says it is seen most days. ₹100 fee confirmed in the 2023 state list; the guide's ₹60 is older. Guide shows 9 am to 5:30 pm every day; the earlier 5 pm finish is kept as the safer time. Centre matches Wikipedia (23.1862, 88.7621). No special closure found."
+}

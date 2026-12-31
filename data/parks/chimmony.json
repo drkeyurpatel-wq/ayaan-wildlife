@@ -1,0 +1,408 @@
+{
+  "slug": "chimmony",
+  "name": "Chimmony Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Kerala",
+  "districts": [
+    "Thrissur"
+  ],
+  "center": {
+    "lat": 10.44,
+    "lng": 76.46
+  },
+  "area_sq_km": 85.07,
+  "established": 1984,
+  "summary": "A quiet rainforest around the Chimmini reservoir, south-east of Thrissur. There is no jeep safari. You walk with a forest guide, look for birds and butterflies near the dam, and may get a short ride in a round basket boat. The forest joins Peechi and Parambikulam, so elephants and gaur wander through, but they are seldom seen.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen",
+    "moist_deciduous"
+  ],
+  "forest_notes": "Evergreen and semi-evergreen forest on the western slopes of the Nelliyampathi hills, with moist deciduous forest lower down.",
+  "flagship_species": [
+    "Asian Elephant",
+    "Gaur",
+    "Malabar Grey Hornbill"
+  ],
+  "mammals": [
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgiri Langur",
+      "scientific": "Semnopithecus johnii",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Muntjac (Barking Deer)",
+      "scientific": "Muntiacus muntjak",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Giant Flying Squirrel",
+      "scientific": "Petaurista philippensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Dhole",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "King Cobra",
+    "Malabar Pit Viper",
+    "Monitor Lizard",
+    "Southern Birdwing butterfly"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "Malabar Parakeet",
+        "scientific": "Psittacula columboides"
+      },
+      {
+        "name": "White-cheeked Barbet",
+        "scientific": "Psilopogon viridis"
+      },
+      {
+        "name": "White-bellied Treepie",
+        "scientific": "Dendrocitta leucogastra"
+      },
+      {
+        "name": "Malabar Whistling Thrush",
+        "scientific": "Myophonus horsfieldii"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Stork-billed Kingfisher",
+        "scientific": "Pelargopsis capensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayan foothills and central India",
+        "flyway": null
+      },
+      {
+        "name": "Brown-breasted Flycatcher",
+        "scientific": "Muscicapa muttui",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "North-east India and China",
+        "flyway": null
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chimmony_Wildlife_Sanctuary",
+      "https://datazone.birdlife.org/site/factsheet/chimmony-wildlife-sanctuary-iba-india/details",
+      "https://www.onmanorama.com/news/kerala/2026/10/17/peechi-wildlife-survey-records-395-species-adds-36-to-list.html"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is announced. Walks and boat rides can stop for some days in heavy monsoon rain, or when there is a fire risk in the dry months. Hill treks in Thrissur district were stopped for a time around 1 August 2026 because of rain.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.keralatourism.org/ecotourism/trekking-programs/chimmini-trekking/38",
+      "https://www.onmanorama.com/travel/travel-news/2026/08/01/heavy-rains-in-kerala-important-updates-for-tourists-control-room-numbers.html",
+      "https://newsable.asianetnews.com/kerala-news/kerala-chimmini-dam-to-be-opened-to-public-on-september-13-2024-anr-sjfh1t"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Echippara and Chimmini dam",
+      "lat": 10.44,
+      "lng": 76.46,
+      "zones": [
+        "Dam",
+        "Guided forest walks",
+        "Basket boat rides"
+      ],
+      "nearest_railway": {
+        "name": "Thrissur",
+        "code": "TCR",
+        "distance_km": 38
+      },
+      "major_railway": {
+        "name": "Ernakulam Junction",
+        "code": "ERS",
+        "distance_km": 80
+      },
+      "nearest_airport": {
+        "name": "Cochin International",
+        "iata": "COK",
+        "distance_km": 60
+      },
+      "highway": "Turn off NH 544 at Amballur",
+      "nearest_town": "Amballur (Pudukad)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking",
+      "boat"
+    ],
+    "first_step": "Ring the forest office on 0480-2766972 to ask which walks and boat rides are running.",
+    "slots": [
+      {
+        "name": "Guided forest walks",
+        "time": "08:00–17:00",
+        "months": "All year, best Oct–Feb",
+        "note": "Trek tickets are sold until 14:00. The Choorathala walk is about 5 km and takes around 3 hours."
+      },
+      {
+        "name": "Basket boat ride",
+        "time": "Daytime, ask at the counter",
+        "months": "All year, if water and weather allow",
+        "note": "About 20 minutes in a round boat called a kuttavanchi."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Sanctuary entry, per person",
+        "indian_inr": 15,
+        "foreigner_inr": 165,
+        "note": "Student ₹10. Other guides say ₹20 and ₹200, so the fee may have gone up.",
+        "as_of": "Kerala Tourism page, December 2026 (page undated)"
+      },
+      {
+        "item": "Guided trek, per person",
+        "indian_inr": 150,
+        "foreigner_inr": null,
+        "note": "At least 3 people are needed. Other pages give different trek prices, so ask for the full price.",
+        "as_of": "Kerala Tourism page, December 2026 (page undated)"
+      },
+      {
+        "item": "Basket boat, up to 4 people",
+        "indian_inr": 400,
+        "foreigner_inr": null,
+        "note": "Priced per boat.",
+        "as_of": "Travel guide (undated)"
+      }
+    ],
+    "extra_costs": "Still camera ₹55 and video camera ₹240. Vehicle entry may cost extra.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Peechi Wildlife Division, Kerala Forest and Wildlife Department",
+      "note": "No working online booking was found for Chimmony. The state forest department has an ecotourism website, but it is not confirmed that Chimmony visits are sold there. Buy tickets at Echippara. Ring first on 0480-2766972 or 85476 03451.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.keralatourism.org/ecotourism/trekking-programs/chimmini-trekking/38",
+      "https://www.keralatourism.org/ecotourism/contact-us",
+      "https://keralaforestecotourism.com/app/booking/650/Virakuthodu-to-choorathala-trekking-(group-of-3)-.html",
+      "https://keralaforestecotourism.com/chimmonythrissur",
+      "https://www.indianpanorama.in/experiences/nature-wildlife/wildlife/chimmony-wildlife-sanctuary.php"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Rayirath Heritage Ayur Resort",
+        "address": "Near Rayirath Garden, Pattikkad, Thrissur 680652",
+        "phone": "+91 487 2282916",
+        "website": "https://www.keralatourism.org/ayurveda-centres/rayirath-heritage-ayur-resort/57",
+        "note": "Ayurveda resort off the Thrissur–Palakkad highway, about an hour away."
+      }
+    ],
+    "budget": [
+      {
+        "name": "KTDC Tamarind Easy Hotel, Thrissur",
+        "address": "Near Indoor Stadium, Thrissur 680020",
+        "phone": "+91 487 2332333",
+        "website": "https://www.ktdc.com/tamarind/thrissur",
+        "note": "State tourism hotel in the city, about 40 km away."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Inspection Bungalow, Chimmini dam",
+        "address": "Near the dam, Echippara",
+        "phone": null,
+        "website": null,
+        "note": "Government rest house. Ask the forest office on 0480-2766972 how to apply."
+      }
+    ],
+    "sources": [
+      "https://www.keralatourism.org/ayurveda-centres/rayirath-heritage-ayur-resort/57",
+      "https://www.ktdc.com/tamarind/thrissur",
+      "https://en.wikipedia.org/wiki/Chimmony_Wildlife_Sanctuary"
+    ]
+  },
+  "rules": [
+    "Walk only with a forest guide",
+    "Do not swim in the reservoir",
+    "Leave at once if elephants are near, and follow the guard",
+    "Carry leech socks from June to November",
+    "Take all plastic back with you"
+  ],
+  "confidence_notes": "Fees, trek prices and boat rides differ between the official pages, and some of those pages are old. Ring before you travel, and most of all after heavy rain. The dam and the forest are run by two departments, so one can be shut while the other is open.",
+  "research_notes": "DAM opened to the public on 13 September 2024 with trekking, cycling and boats planned (Asianet). A Kerala Kaumudi headline of 11 October 2026 said 'Chimmini dam to open tomorrow'; unclear if this meant visitors or a water release. BOOKING: old state site has a Choorathala page with dates from December 2024; the base package price was not seen. The new portal's Chimmony page could not be opened. BIRDS: the October 2026 survey (165 bird species) covers Peechi-Vazhani, Chimmony and Chulannur together, so no count is given. Mammals: 2026 survey and an older butterfly survey report mention tiger, leopard, elephant, gaur and dhole for the division. PHONES are from the Kerala Tourism contact page and the forest booking page. Another source gives trek desk hours 08:00-13:30. Coordinates, road distances, station and airport codes, IUCN categories, sighting chances, migrant months and parts of the species lists are general reference details, approximate, and were not each confirmed on a page. Apart from Wikipedia and the pages named as read in the check below, web facts were read as summaries of the pages, not on the pages themselves.\nCHECK 2026-12-31:\n- Read the Kerala Tourism Chimmony page: entry ₹15/₹165/₹10 student, camera ₹55/₹240, trek ₹150 with at least 3 people, 08:00-17:00, trek tickets to 14:00, phones 0480-2766972 and 8547603451. All now match the record.\n- official_url set to null: the state portal showed only an error page and no source naming Chimmony on it was found. The older site keralaforestecotourism.com did not open.\n- Phones 8547603454 and 8547603457 replaced by 8547603451, which is on the Chimmony page itself.\n- Removed the package price for up to 4 people, as its page did not open and dates from 2024.\n- Added camera fees. Thrissur station distance set to 38 km from the same page.\n- Centre, area and year agree with Wikipedia (10.4388/76.4634, 85.067 sq km, 1984)."
+}

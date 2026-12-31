@@ -1,0 +1,317 @@
+{
+  "slug": "nongkhyllem",
+  "name": "Nongkhyllem Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary (1981)",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Meghalaya",
+  "districts": [
+    "Ri-Bhoi"
+  ],
+  "center": {
+    "lat": 25.94,
+    "lng": 91.79
+  },
+  "area_sq_km": 29,
+  "established": 1981,
+  "summary": "A thick lowland forest in the hills between Guwahati and Shillong, and one of the best birding places in Meghalaya. More than 300 kinds of birds live here, including three hornbills. Visitors get forest permission in Nongpoh, then walk quiet trails near Lailad with a local guide. There is no jeep safari, no gate counter and no café, so it suits keen birders and older children best.",
+  "forest_types": [
+    "moist_deciduous",
+    "semi_evergreen"
+  ],
+  "forest_notes": "Mixed sal, teak and evergreen forest with bamboo and patches of tall grass, crossed by small rivers.",
+  "flagship_species": [
+    "Western Hoolock Gibbon",
+    "Asian Elephant"
+  ],
+  "mammals": [
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Capped Langur",
+      "scientific": "Trachypithecus pileatus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Western Hoolock Gibbon",
+      "scientific": "Hoolock hoolock",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Slow Loris",
+      "scientific": "Nycticebus bengalensis",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Binturong",
+      "scientific": "Arctictis binturong",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Clouded Leopard",
+      "scientific": "Neofelis nebulosa",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 300,
+    "resident": [
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Wreathed Hornbill",
+        "scientific": "Rhyticeros undulatus"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "White-cheeked Partridge",
+        "scientific": "Arborophila atrogularis"
+      },
+      {
+        "name": "Hodgson's Frogmouth",
+        "scientific": "Batrachostomus hodgsoni"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Blue Whistling Thrush",
+        "scientific": "Myophonus caeruleus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Higher hills to the north",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Taiga Flycatcher",
+        "scientific": "Ficedula albicilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and northern Asia",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "sources": [
+      "https://www.keybiodiversityareas.org/site/factsheet/18286",
+      "https://datazone.birdlife.org/site/factsheet/nongkhyllem-and-adjacent-areas-iba-india/text",
+      "https://www.meghalayatourism.in/experiences/nature-&-wildlife/biodiversity-&-nature-trails/nongkhyllem-wildlife-sanctuary/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "closed_period": "No official closing dates are confirmed. May to September brings very heavy rain, leeches and rivers that can cut the tracks.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://www.meghalayatourism.in/experiences/nature-&-wildlife/biodiversity-&-nature-trails/nongkhyllem-wildlife-sanctuary/",
+      "https://kolleruap.blogspot.com/2025/09/nongkhyllem-wildlife-sanctuary.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Lailad (forest beat office)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Birding trails"
+      ],
+      "nearest_railway": {
+        "name": "Guwahati",
+        "code": "GHY",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Guwahati",
+        "code": "GHY",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Guwahati (Lokpriya Gopinath Bordoloi International)",
+        "iata": "GAU",
+        "distance_km": 61
+      },
+      "highway": "NH 6 to Umling, then about 17 km on the Umling to Patharkhmah road",
+      "nearest_town": "Nongpoh"
+    },
+    {
+      "name": "Nongpoh (forest office for permission)",
+      "lat": 25.9,
+      "lng": 91.88,
+      "zones": [],
+      "nearest_railway": {
+        "name": "Guwahati",
+        "code": "GHY",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Guwahati",
+        "code": "GHY",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Guwahati (Lokpriya Gopinath Bordoloi International)",
+        "iata": "GAU",
+        "distance_km": null
+      },
+      "highway": "NH 6",
+      "nearest_town": "Nongpoh"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Guided bird walk",
+        "time": "Start at first light",
+        "months": "Oct–Apr",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "note": "Birds are busiest in the first three hours after sunrise. Be out of the forest before dark, because elephants use the same tracks."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "A hired car, a local guide and a small forest entry charge. One travel blog gives about ₹50 to ₹100 per person.",
+    "advance_booking_window": "Ask for permission at least a day before",
+    "first_step": "Get permission from the forest range office in Nongpoh and ask for a local guide before you drive to Lailad.",
+    "booking": {
+      "official_url": null,
+      "authority": "Meghalaya Forest and Environment Department, range office in Nongpoh",
+      "note": "There is no online booking. Get permission in Nongpoh before you go. The government Tourist Officer for Ri-Bhoi on +91 70051 99957 can tell you whom to ask. Meghalaya has no Inner Line Permit, but it has been planning visitor registration, so ask about that too.",
+      "online": false,
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://www.meghalayatourism.in/experiences/nature-&-wildlife/biodiversity-&-nature-trails/nongkhyllem-wildlife-sanctuary/",
+      "https://patharkhmah.ribhoi.gov.in/pages/tourism.html",
+      "https://kolleruap.blogspot.com/2025/09/nongkhyllem-wildlife-sanctuary.html",
+      "https://www.meghalayatourism.in/contacts/",
+      "https://en.wikipedia.org/wiki/Inner_Line_Permit",
+      "https://nenow.in/north-east-news/meghalaya/meghalaya-hyc-opposes-eco-tourism-project-in-nongkhyllem-wildlife-sanctuary.html",
+      "https://newsarenaindia.com/states/meghalaya-to-verify-tourists-under-virtual-ilp-mechanism/82302"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Orchid Lake Resort",
+        "address": "Umiam Lake, Ri-Bhoi, on the Guwahati to Shillong road",
+        "phone": null,
+        "website": null,
+        "note": "Government-owned, about 34 km from Nongpoh. It was being handed to a new operator, so check with Meghalaya Tourism that it is open. Beware of false phone numbers online."
+      }
+    ],
+    "sources": [
+      "https://ribhoi.gov.in/tourist-place/umiam-lake/",
+      "https://www.meghalayatourism.in/notices"
+    ]
+  },
+  "rules": [
+    "Get forest permission first",
+    "Always walk with a local guide",
+    "Leave the forest before dark",
+    "Keep far away from elephants",
+    "No loud music, no litter and no fires"
+  ],
+  "confidence_notes": "No official fee or opening hours are published. The district website names a different office in Patharkhmah for permits, so confirm in Nongpoh first. There are few places to stay nearby. Most birders start very early from Guwahati or Umiam. A plan for skywalks and tourist huts here met strong opposition from villages in 2025, so facilities may change. Elephants do use this forest, so never walk without a guide.",
+  "research_notes": "PERMIT: Nongpoh range office per a travel guide and Meghalaya Tourism ('permits or local guide may be needed'); Patharkhmah civil subdivision page says SDO (Civil). FEE ₹50-100 and hours 8-5 only from a 2025 blog, so no price entry. PROJECT: ₹23.6 crore ecotourism plan, May 2025, needs National Board for Wildlife clearance; no 2026 update found. BIRDS: BirdLife gives over 400 for the wider area including Umiam and more than 300 for Nongkhyllem; three hornbills still present; Rufous-necked is very rare and Brown Hornbill seems gone; no sites given. TIGER: named by tourism and older lists, left out because no recent evidence was seen. Dhole and sloth bear also named by older lists. GATES: Lailad coordinates not found; Nongpoh from general knowledge. NEAREST RAIL Guwahati, general knowledge. RESORT phone from a third-party site not used because of fraud warnings; state asked for bids to run the resort in October 2025. Migrants are regional knowledge. SECOND CHECK 2026-12-31: Ri-Bhoi Tourist Officer's number added from Meghalaya Tourism's contacts page, in place of the general office number. State visitor registration was proposed in July 2026; no proof that it has started, so visitors are told to ask. Tourism page confirms October to April and that a permit or guide may be needed. Project: still no 2026 update. No closure found. Centre not checked against a second map source."
+}

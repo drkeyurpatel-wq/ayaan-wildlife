@@ -546,33 +546,54 @@
     ],
     "prices": [
       {
-        "item": "Entry permit, whole jeep (up to 6 people)",
-        "indian_inr": 1200,
-        "foreigner_inr": 5200,
-        "note": "Rounded figures from a travel site, which says to check them at booking.",
-        "as_of": "Travel site, date not shown; seen December 2026"
+        "item": "Entry, whole jeep, weekday",
+        "indian_inr": 1000,
+        "foreigner_inr": 2500,
+        "note": null,
+        "as_of": "Fee chart on the reserve's own site, undated, seen December 2026"
+      },
+      {
+        "item": "Entry, whole jeep, Saturday, Sunday or government holiday",
+        "indian_inr": 1500,
+        "foreigner_inr": 5000,
+        "note": null,
+        "as_of": "Fee chart on the reserve's own site, undated, seen December 2026"
       },
       {
         "item": "Jeep hire, whole vehicle",
-        "indian_inr": 2400,
-        "foreigner_inr": null,
-        "note": "Paid at the gate.",
-        "as_of": "Travel site, date not shown; seen December 2026"
+        "indian_inr": 2500,
+        "foreigner_inr": 2500,
+        "note": "Hired on the spot at the gate, not online. The reserve lists jeeps at the Pitezari, Chorkhamara, Mangezari, Chandrapur and Umarzari gates only.",
+        "as_of": "Fee chart on the reserve's own site, undated, seen December 2026"
       },
       {
         "item": "Guide, per trip",
         "indian_inr": 500,
-        "foreigner_inr": null,
-        "note": "Paid at the gate. Another page says ₹300.",
-        "as_of": "Travel site, date not shown; seen December 2026"
+        "foreigner_inr": 1000,
+        "note": null,
+        "as_of": "Fee chart on the reserve's own site, undated, seen December 2026"
+      },
+      {
+        "item": "Full-day safari, up to 6 people, all included",
+        "indian_inr": 20000,
+        "foreigner_inr": 27000,
+        "note": "Covers entry, jeep and guide.",
+        "as_of": "Fee chart on the reserve's own site, undated, seen December 2026"
+      },
+      {
+        "item": "Camera, per round",
+        "indian_inr": 300,
+        "foreigner_inr": 1000,
+        "note": "This is the chart's \"fixed\" camera rate. The \"moving\" camera rate is ₹550 for Indian and ₹1,250 for foreign visitors. Ask which one applies to yours.",
+        "as_of": "Fee chart on the reserve's own site, undated, seen December 2026"
       }
     ],
-    "extra_costs": "The three items add up to about ₹4,100 a jeep for Indian visitors. Safari operators quote about ₹5,200 on weekdays and ₹5,700 on weekends for the same trip with booking help included.",
+    "extra_costs": "Entry, jeep and guide add up to ₹4,000 a jeep on weekdays and ₹4,500 on weekends and holidays for Indian visitors. For foreign visitors it is ₹6,000 and ₹8,500. Safari operators quote about ₹5,200 and ₹5,700 with booking help included.",
     "advance_booking_window": "Travel sites say booking opens about 60 days ahead; confirm on the portal",
     "booking": {
       "official_url": "https://safaribooking.mahaforest.gov.in/",
       "authority": "Maharashtra Forest Department, Navegaon-Nagzira Tiger Reserve, Gondia",
-      "note": "The reserve's own site, nawegaonnagzira.com, sends visitors to this state portal. Register and finish the ID check well before you book. If online places are not available, the gates sell places first come, first served. Reserve office in Gondia: 07182-250122.",
+      "note": "The reserve's own site, nawegaonnagzira.com, sends visitors to this state portal. Register and finish the ID check well before you book. Empty places are sold at the gates, first come, first served. The portal names Bakki, Pitambartola and Umarzari for this. Reserve office in Gondia: 07182-250122.",
       "confirmed_official": true
     },
     "sources": [
@@ -582,10 +603,13 @@
       "https://bigcatsindia.com/nagzira-safari-timings/",
       "https://www.parksandwildlifeindia.com/parks/nawegaon-nagzira-tiger-reserve",
       "https://jungleyatra.com/nagzira-safari/",
-      "https://ntca.gov.in/tiger-reserves/"
+      "https://ntca.gov.in/tiger-reserves/",
+      "https://safaribooking.mahaforest.gov.in/",
+      "https://www.nawegaonnagzira.com/whats-new"
     ],
     "collected_on": "2026-12-30",
-    "last_verified": null
+    "last_verified": null,
+    "compared_on": "2026-12-31"
   },
   "stays": {
     "premium": [
@@ -655,9 +679,9 @@
     "A forest guide is compulsory in every jeep",
     "Carry the same photo ID used for booking",
     "Stay in the vehicle and on the forest road",
-    "Mobile phones are barred in the core tourism areas of tiger reserves by a November 2025 Supreme Court order",
+    "Do not carry or use a mobile phone on safari: the state forest department bans it in protected areas, and a November 2025 Supreme Court order bars phones in tiger reserve core areas",
     "No plastic litter, loud music or feeding of animals"
   ],
-  "confidence_notes": "Prices come from a travel site and may be out of date, so check them when you book. Sources give either 15 June or 30 June as the closing date, so check before booking late June. In 2025 some gates opened as late as 3 November after rain damage, so call the office if you travel in October. Four new gates (Pangdi, Jambhdi, Murdoli and Gadegaon Depot) were due to open from May 2026, so ask if they are running.",
-  "research_notes": "PRICES: no official rate sheet could be confirmed; the figures come from a travel site and may be out of date. CLOSING DATE: local news and the reserve point to 30 June, while a 2026 state notice for core areas said 15 June. GATES: four more gates (Pangdi, Jambhdi, Murdoli and Gadegaon Depot) were due to open from May 2026; ask whether they are running. In 2025 some gates opened as late as 3 November after rain damage, so call the office if you travel in October. BIRDS: the January 2023 survey found 217 kinds; older lists give 166 for Nagzira and 209 for Navegaon. NIGHT SAFARI: the Supreme Court ordered an end to night tourism in tiger reserves in November 2025. Resident birds, migrant months and origins, conservation status and sighting chances follow standard field knowledge for this region rather than an official park checklist. Gate coordinates and distances are approximate."
+  "confidence_notes": "Prices are from the reserve's own fee chart, which has no date, so check the total when you book. Drive times and the Thursday holiday come from other sites, so confirm both with the Gondia office. Sources give 15 June or 30 June as the closing date. In 2025 some gates opened as late as 3 November after rain damage. Murdoli is now listed as a buffer gate. Ask if the Pangdi, Jambhdi and Gadegaon Depot gates are running.",
+  "research_notes": "PRICES: from the undated fee chart on the reserve's own site. CLOSING DATE: local news and the reserve point to 30 June, while a 2026 state notice for core areas said 15 June. GATES: four more gates (Pangdi, Jambhdi, Murdoli and Gadegaon Depot) were due to open from May 2026; ask whether they are running. In 2025 some gates opened as late as 3 November after rain damage, so call the office if you travel in October. BIRDS: the January 2023 survey found 217 kinds; older lists give 166 for Nagzira and 209 for Navegaon. NIGHT SAFARI: the Supreme Court ordered an end to night tourism in tiger reserves in November 2025. Resident birds, migrant months and origins, conservation status and sighting chances follow standard field knowledge for this region rather than an official park checklist. Gate coordinates and distances are approximate. 31 Dec 2026, official pages read: nawegaonnagzira.com safari page (fee chart is an image), what's-new page, state portal. Hours, Thursday closure and closing dates not on the pages read. SECOND CHECK 31 Dec 2026: safari page re-read. Booking link, gate list, spot booking and jeep gates confirmed. The fee chart is an image and could not be opened again, so its figures rest on one earlier reading (the row totals add up). No drive times on the page, so last_verified stays null."
 }

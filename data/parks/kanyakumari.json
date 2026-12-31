@@ -1,0 +1,396 @@
+{
+  "slug": "kanyakumari",
+  "name": "Kanyakumari Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Tamil Nadu",
+  "districts": [
+    "Kanyakumari"
+  ],
+  "center": {
+    "lat": 8.39,
+    "lng": 77.37
+  },
+  "area_sq_km": 402.4,
+  "established": 2008,
+  "summary": "Rainforest hills at the southern tip of the Western Ghats, an hour from the sea at Kanyakumari. There is no safari. Families drive to Kalikesam for the clear river and forest temple. Fit walkers can book a guided forest trek. Tigers, elephants and tahr live in the high forest, but day visitors almost never see them.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen",
+    "moist_deciduous",
+    "shola_grassland"
+  ],
+  "forest_notes": "Wet evergreen and semi-evergreen forest rising to grassy hilltops, with rubber and clove estates along the lower edge.",
+  "flagship_species": [
+    "Lion-tailed Macaque",
+    "Nilgiri Tahr",
+    "Asian Elephant"
+  ],
+  "mammals": [
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Nilgiri Langur",
+      "scientific": "Semnopithecus johnii",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Lion-tailed Macaque",
+      "scientific": "Macaca silenus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Nilgiri Tahr",
+      "scientific": "Nilgiritragus hylocrius",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Rock Python",
+    "King Cobra",
+    "Malabar Pit Viper",
+    "Endemic frogs"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "Malabar Whistling Thrush",
+        "scientific": "Myophonus horsfieldii"
+      },
+      {
+        "name": "White-cheeked Barbet",
+        "scientific": "Psilopogon viridis"
+      },
+      {
+        "name": "White-bellied Treepie",
+        "scientific": "Dendrocitta leucogastra"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Brown-breasted Flycatcher",
+        "scientific": "Muscicapa muttui",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "North-east India and China",
+        "flyway": null
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayan foothills and central India",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kanyakumari_Wildlife_Sanctuary",
+      "https://datazone.birdlife.org/site/factsheet/kalakad-mundanthurai-tiger-reserve-iba-india"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is announced. The river at Kalikesam can rise fast, so entry may stop after heavy rain, mainly from June to August and October to December. Forest treks can also stop in fire season, from about mid-February to April.",
+    "best_months": [
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://kanniyakumari.nic.in/kalikesam/",
+      "https://kanniyakumari.nic.in/tspot_km/",
+      "https://tamilnadutourism.tn.gov.in/destinations/kalikesam",
+      "https://trektamilnadu.com/trail/kalikesam-balamore"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Kalikesam, through Keeriparai check post",
+      "lat": 8.41,
+      "lng": 77.39,
+      "zones": [
+        "River and temple",
+        "Start of the guided treks"
+      ],
+      "nearest_railway": {
+        "name": "Nagercoil Junction",
+        "code": "NCJ",
+        "distance_km": 27
+      },
+      "major_railway": {
+        "name": "Nagercoil Junction",
+        "code": "NCJ",
+        "distance_km": 27
+      },
+      "nearest_airport": {
+        "name": "Thiruvananthapuram International",
+        "iata": "TRV",
+        "distance_km": 76
+      },
+      "highway": "State roads from Nagercoil through Boothapandi and Keeriparai",
+      "nearest_town": "Nagercoil (about 27 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Ring the forest office in Nagercoil on 04652-225395 to ask if Kalikesam is open and if you need a letter to enter.",
+    "slots": [
+      {
+        "name": "Kalikesam river and temple",
+        "time": "09:00–15:00",
+        "months": "All year, if the river is safe",
+        "note": "These hours can change, so ring first. Buy the ticket at the check post near Keeriparai. Leave before the gate shuts."
+      },
+      {
+        "name": "Kalikesam–Balamore guided trek",
+        "time": "About 6 hours, morning start",
+        "months": "Best Dec–mid Feb",
+        "note": "A moderate walk of 14 km there and back, with a forest guide. Tickets are sold from age 6, but it is long and steep for young children, so ask first. Bathing is not allowed on the trek."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Kalikesam entry, adult",
+        "indian_inr": 30,
+        "foreigner_inr": null,
+        "note": "Child ₹20. Vehicle entry is extra.",
+        "as_of": "Tamil Nadu Tourism page, December 2026 (page undated)"
+      },
+      {
+        "item": "Kalikesam–Balamore guided trek, adult",
+        "indian_inr": 1249,
+        "foreigner_inr": null,
+        "note": "Ages 6 to 17 pay ₹899. Add 5% tax. Includes a guide and insurance. This was a reduced price from ₹1,899.",
+        "as_of": "Trek Tamil Nadu site, December 2026 (page undated)"
+      }
+    ],
+    "extra_costs": "Two other treks, to Maramalai and Injikadavu, are sold on the same trek site.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://trektamilnadu.com/",
+      "authority": "Tamil Nadu Forest Department (Kanyakumari Forest Division, Nagercoil)",
+      "note": "This is the Forest Department's trek site. Use it only for guided treks and pay before you travel. For questions, ring 74189 94333. For a day at Kalikesam, no online ticket is needed. Pay at the check post near Keeriparai.",
+      "confirmed_official": true,
+      "online": true
+    },
+    "sources": [
+      "https://kanniyakumari.nic.in/kalikesam/",
+      "https://kanniyakumari.nic.in/tspot_km/",
+      "https://tamilnadutourism.tn.gov.in/destinations/kalikesam",
+      "https://kanniyakumari.nic.in/eco-tourism-spots/",
+      "https://trektamilnadu.com/trail/kalikesam-balamore",
+      "https://trektamilnadu.com/location/kanniyakumari",
+      "https://www.forests.tn.gov.in/pages/view/online-services",
+      "https://en.wikipedia.org/wiki/Kalikesam"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Sparsa Resort, Kanyakumari",
+        "address": "6/112 B, Beach Road, near Sunset Point, Kanyakumari 629702",
+        "phone": "+91 4652 247041",
+        "website": null,
+        "note": "Resort on the west side of the seaside town, about 50 km away. The number comes from a hotel directory, so check it."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Samudra",
+        "address": "Kanyakumari",
+        "phone": "+91 4652 246161",
+        "website": null,
+        "note": "Hotel in the seaside town. The number comes from a hotel site, so check it."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Kalikesam Eco Hut (Forest Department)",
+        "address": "Keeriparai, Kanyakumari district",
+        "phone": "+91 75400 42229",
+        "website": null,
+        "note": "Three simple forest rooms close to Kalikesam. Book by phone, and ask for written confirmation before you pay. The number may have changed."
+      },
+      {
+        "name": "Hotel Tamil Nadu, Kanyakumari (TTDC)",
+        "address": "Near the beach, Kanyakumari",
+        "phone": null,
+        "website": null,
+        "note": "State tourism hotel. Book through Tamil Nadu Tourism."
+      }
+    ],
+    "sources": [
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Kanniyakumari-India/Convention-Hotel/Sparsa-Resorts-Kanyakumari-p4390644",
+      "https://uk.trip.com/hotels/kanyakumari-hotel-detail-23510487/hotel-samudra",
+      "https://tnfdsutrula.com/Web/eco_hut_view?hut_id=18&hut=kalikesam-eco-hut-keeriparai",
+      "https://wanderlog.com/place/details/7707892/ttdc-hotel-tamil-nadu-kanyakumari"
+    ]
+  },
+  "rules": [
+    "Do not bathe when the water is rising or muddy",
+    "Keep to the river and temple area unless you have a trek booking",
+    "No alcohol, glass or plastic in the forest",
+    "Leave the forest road before dark"
+  ],
+  "confidence_notes": "Some guides say Kalikesam needs permission from the forest officer in Nagercoil. Others say you just buy a ticket at the check post. Ring first, above all in the rains. The trek price was a special offer when listed, so check it before you pay. Do not confuse this forest with the beach town of Kanyakumari.",
+  "research_notes": "DECLARED February 2008 (Wikipedia); other pages say 2007. KALIKESAM: 09:00-15:00 (district site); ₹30/₹20 (Tamil Nadu Tourism); Wikipedia summary says permission from the Forest Officer in Nagercoil. FIRE SEASON: two other Trek Tamil Nadu areas shut for two months from 15 February; applied here with 'about' because no notice for these trails was seen. RAIN stops are general advice, no 2026 closure found. BIRDS: no site list found; the list is typical of the adjoining Kalakad-Mundanthurai hills. TTDC toll-free number on a booking agent's page left out. Wikipedia lists tiger, elephant, gaur, tahr, lion-tailed macaque, sambar and mouse deer. Coordinates, road distances, station and airport codes, IUCN categories, sighting chances, migrant months and parts of the species lists are general reference details, approximate, and were not each confirmed on a page. Apart from Wikipedia and the pages named as read in the check below, web facts were read as summaries of the pages, not on the pages themselves.\nCHECK 2026-12-31:\n- Read the Trek Tamil Nadu page for Kalikesam-Balamore: ₹1,249 plus 5% for adults, ₹899 for ages 6 to 17, 14 km, 6 hours, no bathing. Added the child price and corrected 'not for small children'.\n- Distances to Nagercoil and Thiruvananthapuram airport taken from that page.\n- The district tourist-spot page no longer shows timings. 09:00-15:00 comes from the district's Kalikesam page, seen only as a summary, so a warning was added.\n- Eco hut: tnfdsutrula.com did not open, and the Forest Department's online services page no longer lists it, so the website was removed from the stay.\n- No closure found for December 2026."
+}

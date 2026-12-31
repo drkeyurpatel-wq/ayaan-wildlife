@@ -284,19 +284,58 @@
         "name": "Parsons Valley to Mukurthi Hut trek",
         "time": "About 8 hours",
         "months": "Mid-Apr to mid-Feb",
-        "note": "Tough. About 20 km there and back."
+        "note": "Tough. About 20 km there and back.",
+        "in_months": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
       },
       {
         "name": "Avalanche to Kolaribetta trek",
         "time": "About 6 hours",
         "months": "Mid-Apr to mid-Feb",
-        "note": "Moderate. About 11 km there and back, after a local jeep ride."
+        "note": "Moderate. About 11 km there and back, after a local jeep ride.",
+        "in_months": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
       },
       {
         "name": "Avalanche to Devarbetta trek",
         "time": "About 6 to 8 hours",
         "months": "Mid-Apr to mid-Feb",
-        "note": "Tough. About 13 to 15 km."
+        "note": "Tough. About 13 to 15 km.",
+        "in_months": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
       }
     ],
     "prices": [
@@ -304,21 +343,21 @@
         "item": "Parsons Valley to Mukurthi Hut trek, per person",
         "indian_inr": 1599,
         "foreigner_inr": null,
-        "note": "Plus 5% GST. Reduced from ₹2,199. Guide and insurance included.",
+        "note": "Plus 5% GST. Reduced from ₹2,199. Ages 12 to 17 pay ₹1,199. Guide, permit and insurance included.",
         "as_of": "Trek Tamil Nadu site, December 2026 (page undated)"
       },
       {
         "item": "Avalanche to Kolaribetta trek, per person",
         "indian_inr": 1999,
         "foreigner_inr": null,
-        "note": "Plus 5% GST. Reduced from ₹2,699. Guide and insurance included.",
+        "note": "Plus 5% GST. Reduced from ₹2,699. Ages 6 to 17 pay ₹1,549. Guide, permit and insurance included.",
         "as_of": "Trek Tamil Nadu site, December 2026 (page undated)"
       },
       {
         "item": "Avalanche to Devarbetta trek, per person",
         "indian_inr": 2699,
         "foreigner_inr": null,
-        "note": "Plus 5% GST. Reduced from ₹3,699. Guide and insurance included.",
+        "note": "Plus 5% GST. Reduced from ₹3,699. Ages 12 to 17 pay ₹1,999. Guide, permit and insurance included.",
         "as_of": "Trek Tamil Nadu site, December 2026 (page undated)"
       }
     ],
@@ -327,7 +366,7 @@
     "booking": {
       "official_url": "https://trektamilnadu.com/",
       "authority": "Tamil Nadu Forest Department",
-      "note": "Trek Tamil Nadu is the Forest Department trek site. Phone 74189 94333 for questions. Children aged 9 and under may only join easy trails, so they cannot join these treks. Cancel more than 14 days ahead for a 90% refund. There is no refund in the last 72 hours.",
+      "note": "Trek Tamil Nadu is the Forest Department trek site. Phone 74189 94333 for questions. Parsons Valley and Devarbetta are for ages 12 and up. Kolaribetta has tickets from age 6, but the site also says children up to 9 may join only easy trails, so ask first. No solo treks. Read the cancellation rules before you pay.",
       "confirmed_official": true,
       "online": true
     },
@@ -343,7 +382,7 @@
       "https://trektamilnadu.com/page/cancellation-policy"
     ],
     "collected_on": "2026-12-31",
-    "last_verified": null
+    "last_verified": "2026-12-31"
   },
   "stays": {
     "premium": [
@@ -420,6 +459,6 @@
     "Carry warm and waterproof clothes",
     "Keep well back from tahr and elephants"
   ],
-  "confidence_notes": "Trek prices may be old, so check the price and open dates when you book. The Forest Department can cancel a trek for bad weather. Some travel sites list a ₹15 entry ticket and opening hours, but do not turn up expecting a gate. Rain and landslides stopped the toy train from Mettupalayam in October 2026. Check trains and roads before you travel.",
-  "research_notes": "Read from summaries of pages; Trek Tamil Nadu pages could not be opened directly and are about two years old, but all three trails are on the July 2026 list. Not confirmed: that the Avalanche trails (Kolaribetta, Devarbetta) cross the legal park boundary; they run along its edge. Devarbetta is 13 km one way on its page and 15 km / 8 h on a list. Wikipedia says the department also holds occasional controlled visits and that the Bangitappal rest house is for staff and researchers. trawell and ootytourism give Rs 15 adult / Rs 10 child, 9:00-17:30, closed Tuesday and permits from the Nilgiris Forest Division, Ooty: unofficial, left out. Established: sanctuary 1982, national park 1990 (one infobox also gives 2001). Road: Ooty-Mettupalayam highway reopened after 40 days in early December 2026, light vehicles single lane (onmanorama, 4 Dec 2026). Wikipedia puts Ooty station 45 km and Coimbatore airport 140 km from the park; the gate distances here are shorter because they are to the trailheads. Trailhead coordinates, station codes, trailhead distances, IUCN categories, sighting chances and migrant months are general reference details, approximate. Hotel phones come from directories, some old. CHECKED 31 December 2026: booking.online set to true: treks are booked on the site, which government pages name. Prices for Parsons Valley and Devarbetta agree with the trek site; Kolaribetta was not seen again. Landslide wording limited to the train stoppage of October 2026; nothing found on the line for December. The g.co short link in the stay sources could not be read; replace it with a proper page for the Savoy."
+  "confidence_notes": "Trek prices are offers and may change, so check the price and open dates when you book. The Forest Department can cancel a trek for bad weather. The two pages about children do not agree, so phone before booking Kolaribetta for a child under 10. Some travel sites list a ₹15 entry ticket and opening hours, but do not turn up expecting a gate. Check trains and roads before you travel in the rainy months.",
+  "research_notes": "Read from summaries of pages; Trek Tamil Nadu pages could not be opened directly and are about two years old, but all three trails are on the July 2026 list. Not confirmed: that the Avalanche trails (Kolaribetta, Devarbetta) cross the legal park boundary; they run along its edge. Devarbetta is 13 km one way on its page and 15 km / 8 h on a list. Wikipedia says the department also holds occasional controlled visits and that the Bangitappal rest house is for staff and researchers. trawell and ootytourism give Rs 15 adult / Rs 10 child, 9:00-17:30, closed Tuesday and permits from the Nilgiris Forest Division, Ooty: unofficial, left out. Established: sanctuary 1982, national park 1990 (one infobox also gives 2001). Road: Ooty-Mettupalayam highway reopened after 40 days in early December 2026, light vehicles single lane (onmanorama, 4 Dec 2026). Wikipedia puts Ooty station 45 km and Coimbatore airport 140 km from the park; the gate distances here are shorter because they are to the trailheads. Trailhead coordinates, station codes, trailhead distances, IUCN categories, sighting chances and migrant months are general reference details, approximate. Hotel phones come from directories, some old. CHECKED 31 December 2026: booking.online set to true: treks are booked on the site, which government pages name. Prices for Parsons Valley and Devarbetta agree with the trek site; Kolaribetta was not seen again. Landslide wording limited to the train stoppage of October 2026; nothing found on the line for December. The g.co short link in the stay sources could not be read; replace it with a proper page for the Savoy. OFFICIAL PAGES OPENED 31 December 2026: All three trek prices confirmed: ₹1,599, ₹1,999 and ₹2,699 plus GST. A visitor review of 15 December 2026 shows the Parsons Valley trek running. The FAQ says trails close for two months from 15 February and advises a group of at least 5. SECOND CHECK 31 December 2026: Kolaribetta page read again: ₹1,999, ages 6 to 17 ₹1,549, plus 5% GST, 11 km there and back, 6 hours, all agree. The other two trail pages were quoted in full by the first check. The 90% refund over 14 days ahead was not seen again, so it was taken out of the visitor note. Marked verified: lengths, prices and booking site are on the trek site."
 }

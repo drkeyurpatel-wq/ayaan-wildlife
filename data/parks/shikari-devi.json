@@ -1,0 +1,262 @@
+{
+  "slug": "shikari-devi",
+  "name": "Shikari Devi Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area (BirdLife)",
+    "Key Biodiversity Area"
+  ],
+  "state": "Himachal Pradesh",
+  "districts": [
+    "Mandi"
+  ],
+  "center": {
+    "lat": 31.52,
+    "lng": 77.18
+  },
+  "area_sq_km": 29.94,
+  "established": 1962,
+  "summary": "Oak, fir and meadow country around the highest peak in Mandi district, topped by the roofless Shikari Devi temple. There is no safari. Families drive a steep forest road from Janjehli or Karsog, climb several hundred steps to the temple and enjoy the wide views. Bears, goral and pheasants live in the forest.",
+  "alert": "The temple and the hill are closed. The local administration shut the temple from 20 November 2026 and in December banned all tourists from the area because of snow, until further orders.",
+  "forest_types": [
+    "montane_temperate",
+    "alpine"
+  ],
+  "forest_notes": "Oak, deodar, spruce and fir forest, with open grassy tops near the 3,359 m peak.",
+  "flagship_species": [
+    "Asiatic Black Bear",
+    "Himalayan Goral",
+    "Himalayan Monal"
+  ],
+  "mammals": [
+    {
+      "name": "Central Himalayan Langur",
+      "scientific": "Semnopithecus schistaceus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Musk Deer",
+      "scientific": "Moschus leucogaster",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Himalayan Monal",
+        "scientific": "Lophophorus impejanus"
+      },
+      {
+        "name": "Koklass Pheasant",
+        "scientific": "Pucrasia macrolopha"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Cheer Pheasant",
+        "scientific": "Catreus wallichii"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      4,
+      5,
+      6,
+      10
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/shikari-devi-wildlife-sanctuary-iba-india/text",
+      "https://www.keybiodiversityareas.org/site/factsheet/18168"
+    ]
+  },
+  "season": {
+    "open_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "closed_period": "Closed each winter by local order, from about 15 or 20 November until around March or April. This winter the closure began on 20 November 2026. July and August can bring landslides.",
+    "best_months": [
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.tribuneindia.com/news/himachal/as-winter-sets-in-himachals-shikari-mata-temple-to-close-from-nov-20",
+      "https://www.tribuneindia.com/news/himachal/himachal-mandi-tightens-tourist-safety-measures-amid-icy-conditions/",
+      "https://www.tribuneindia.com/news/himachal/trekking-to-shikari-devi-temple-hills-banned-566553",
+      "https://www.tribuneindia.com/news/himachal/road-to-shikari-devi-temple-restored"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Shikari Devi temple parking (from Janjehli or Karsog)",
+      "lat": 31.48,
+      "lng": 77.17,
+      "zones": [
+        "Steps to the temple",
+        "Forest and meadow walks"
+      ],
+      "nearest_railway": {
+        "name": "Joginder Nagar (narrow gauge)",
+        "code": "JDNX",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Chandigarh",
+        "code": "CDG",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Kullu–Manali Airport, Bhuntar",
+        "iata": "KUU",
+        "distance_km": null
+      },
+      "highway": "Mandi to Janjehli road, then about 18 km of steep forest road",
+      "nearest_town": "Janjehli"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Check with the Mandi district administration that the winter ban has been lifted before you plan a visit.",
+    "slots": [
+      {
+        "name": "Temple and forest walk",
+        "time": null,
+        "months": "April to October",
+        "note": "The road ends below the temple and about 600 to 700 steps lead up. Start down well before dark.",
+        "in_months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person per day (first 3 days)",
+        "indian_inr": 300,
+        "foreigner_inr": 600,
+        "note": "Statewide rate for Himachal's parks and sanctuaries. School students pay half and under-fives go free. Phone photos are included. It is not clear if it is charged to temple visitors.",
+        "as_of": "June 2026"
+      },
+      {
+        "item": "Entry, per person per day (after 3 days)",
+        "indian_inr": 500,
+        "foreigner_inr": 1000,
+        "note": "Same statewide rates.",
+        "as_of": "June 2026"
+      }
+    ],
+    "extra_costs": "The 2026 state rates also list ₹1,000 a day for a light vehicle and ₹2,000 for a heavy one. Cameras other than phones cost extra. Local taxis from Janjehli are separate.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Himachal Pradesh Forest Department, Wildlife Wing",
+      "note": "There is no booking for the temple road. In winter the sub-divisional office at Thunag, 01907-257666, decides when the hill is open. For walks away from the road, ask the forest staff at Janjehli first.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.etvbharat.com/en/state/visiting-himachals-wildlife-sanctuaries-and-national-parks-gets-costlier-under-new-rules-enn26061103669",
+      "https://www.southasiatraveljournal.com/himachal-pradesh-doubles-entry-fees-for-wildlife-sanctuaries/",
+      "https://ianslive.in/himachal-congress-govts-decision-to-double-wildlife-parks-fee-sparks-political-storm--20260614160004",
+      "https://refuje.com/blog/himachal-pradesh-permits-2026-guide",
+      "https://en.wikipedia.org/wiki/Shikari_Devi_Temple",
+      "https://www.tribuneindia.com/news/himachal/a-journey-to-shikari-devi-offers-divine-blessings-thrilling-roads-and-unforgettable-views/",
+      "https://spitiwildlifedivision.in/wp-content/uploads/2026/07/Permission-Proforma-1.pdf",
+      "https://eiacp.moef.gov.in/file/PA_Information_WLS1764326529117658.pdf"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "PWD Rest House, Thunag",
+        "address": "Thunag, Mandi district",
+        "phone": "01907-266245",
+        "website": "https://hppwd.hp.gov.in/mandi-0",
+        "note": "Booked through the Public Works Department office at Sundernagar."
+      },
+      {
+        "name": "PWD Rest House, Janjehli",
+        "address": "Janjehli, Mandi district",
+        "phone": null,
+        "website": "https://hppwd.hp.gov.in/mandi-0",
+        "note": "Closest government rooms to the temple road."
+      },
+      {
+        "name": "HPTDC Hotel Mamleshwar, Chindi",
+        "address": "Chindi, near Karsog, Mandi district",
+        "phone": "94594-10238",
+        "website": "https://hptdc.hp.gov.in/hotel-detail/47",
+        "note": "State hotel on the Karsog side."
+      }
+    ],
+    "sources": [
+      "https://hppwd.hp.gov.in/mandi-0",
+      "https://hptdc.hp.gov.in/hotel-detail/47"
+    ]
+  },
+  "rules": [
+    "Never go up during the winter ban",
+    "Drive slowly on the narrow forest road",
+    "Do not feed monkeys",
+    "Dress and behave with respect at the temple",
+    "Take all rubbish back down"
+  ],
+  "confidence_notes": "No end date was given for this winter’s ban, so wait for a clear notice that the hill is open. People who break the ban can face legal action. The 2025 floods damaged roads here, and in June 2026 parts of the Karsog road were still broken with loose rock. A high-clearance car and a calm local driver are safer. Ask in Janjehli about road damage after any heavy rain.",
+  "research_notes": "Area 72 sq km, KBA 69.4. Centre is the KBA point 31.5228, 77.1753; temple point from Wikipedia. Closure from 20 Nov 2026 and December ban on Shikari Devi, Shaitadhar, Tungasigarh and Sapehnidhar are from The Tribune, dated by age of the article. Devidarh to Shikari Devi route is also banned. In 2026 the temple was open by April. A blog reports buses resumed from Sundernagar, not confirmed. Monal, koklass and kalij are typical for the height; cheer and bear and goral are in BirdLife text. Musk deer, leopard, langur and macaque by range. Goldi Home Stay at Janjehli exists, no phone found. Checked 2026-12-31: (1) Area changed from 72 to 29.94, from the environment ministry list and the 2022 eco-sensitive zone notice. (2) Closure from 20 Nov 2026 until further orders confirmed in The Tribune, 18 Nov 2026; ban on tourists confirmed, 9 Dec 2026. (3) Thunag office number added, printed in the same Tribune report. Gohar office (01907-250262) registers visitors to high places in Gohar. (4) State fees confirmed on an official Himachal wildlife form, July 2026."
+}

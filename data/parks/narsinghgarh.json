@@ -1,0 +1,228 @@
+{
+  "slug": "narsinghgarh",
+  "name": "Narsinghgarh (Chidikho) Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary (1978)"
+  ],
+  "state": "Madhya Pradesh",
+  "districts": [
+    "Rajgarh"
+  ],
+  "center": {
+    "lat": 23.63,
+    "lng": 77.07
+  },
+  "area_sq_km": 57.2,
+  "established": 1978,
+  "alert": null,
+  "summary": "Narsinghgarh, known locally as Chidikho, is a dry teak forest wrapped around a quiet lake, about 90 km from Bhopal. Most people drive in to Chidikho lake and then walk, watch birds and look for deer coming to drink. Peafowl are everywhere. There is no regular jeep safari that we know of. It works well as a day trip from Bhopal, and the hills also hold old rock paintings.",
+  "forest_types": [
+    "dry_deciduous",
+    "wetland"
+  ],
+  "forest_notes": "Dry forest of teak, dhawda, saja, khair, tendu and bamboo on the edge of the Malwa plateau, with a lake in the middle.",
+  "flagship_species": [
+    "Indian Peafowl",
+    "Indian Paradise Flycatcher",
+    "Chital (Spotted Deer)"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 175,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Eurasian Hoopoe",
+        "scientific": "Upupa epops"
+      },
+      {
+        "name": "Woolly-necked Stork",
+        "scientific": "Ciconia episcopus"
+      },
+      {
+        "name": "Knob-billed Duck",
+        "scientific": "Sarkidiornis melanotos"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "White-capped Bunting",
+        "scientific": "Emberiza stewarti",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Western Himalaya and Central Asia",
+        "flyway": null
+      },
+      {
+        "name": "Indian Paradise Flycatcher",
+        "scientific": "Terpsiphone paradisi",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Peninsular India",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Narsinghgarh_Wildlife_Sanctuary",
+      "https://www.mptourism.com/birdwatching-in-madhya-pradesh.html"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Older state rules let Chidikho stay open all year, but most parks in Madhya Pradesh close from 1 July to 30 September. Ask before a monsoon trip.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://indiankanoon.org/doc/6678691/",
+      "https://en.wikipedia.org/wiki/Narsinghgarh_Wildlife_Sanctuary",
+      "https://www.deccanchronicle.com/nation/madhya-pradesh-to-hike-entry-fees-for-tiger-reserves-and-national-parks-from-october-1-1889258"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Chidikho entrance",
+      "lat": 23.63,
+      "lng": 77.07,
+      "zones": [
+        "Chidikho lake",
+        "Forest walks"
+      ],
+      "nearest_railway": {
+        "name": "Biyavra Rajgarh",
+        "code": "BRRG",
+        "distance_km": 30
+      },
+      "major_railway": {
+        "name": "Bhopal Junction",
+        "code": "BPL",
+        "distance_km": 90
+      },
+      "nearest_airport": {
+        "name": "Raja Bhoj Airport, Bhopal",
+        "iata": "BHO",
+        "distance_km": 90
+      },
+      "highway": "NH 46 (Bhopal to Biaora)",
+      "nearest_town": "Narsinghgarh"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Drive to the Chidikho entrance, get your entry ticket and ask staff where you may walk.",
+    "slots": [],
+    "prices": [],
+    "extra_costs": "You need your own or a hired car to reach the lake.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Madhya Pradesh Forest Department, Rajgarh Forest Division",
+      "note": "We know of no official website that sells tickets for this sanctuary. Pay at the entrance and carry cash and photo ID. For help before you travel, call Madhya Pradesh Tourism on 1800 233 7777.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://rajgarh.nic.in/en/tourist-place/chidikho-narsinghgarh/",
+      "https://en.wikipedia.org/wiki/Narsinghgarh_Wildlife_Sanctuary"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Kotra tourism village",
+        "address": "Kotra, near Narsinghgarh, Rajgarh district, Madhya Pradesh",
+        "phone": "1800 233 7777",
+        "website": "https://www.mptourism.com/rtm_village_detail.php/tourism-village-kotra",
+        "note": "Village in the state's rural tourism programme. Call the state tourism helpline to ask if homestays are taking guests."
+      }
+    ],
+    "sources": [
+      "https://www.mptourism.com/rtm_village_detail.php/tourism-village-kotra"
+    ]
+  },
+  "rules": [
+    "Ask staff before you leave the lake area on foot",
+    "Do not touch or wet the rock paintings",
+    "Keep quiet near the lake",
+    "Do not swim in the lake",
+    "Leave before dark"
+  ],
+  "confidence_notes": "We could not confirm the entry fee or the daily hours. Arrive in the morning on a day other than Wednesday, since many Madhya Pradesh parks shut on Wednesday afternoons. Places to stay near the forest are few, so a day trip from Bhopal is the safest plan. Fill up with fuel and carry food.",
+  "research_notes": "Except for Wikipedia pages, sources were read as summaries and not opened in full (their hosts are blocked here), so prices, times and phones need a direct check. Entry of about 50 rupees appears only on a travel blog (tripxl) and was left out. District site: NH 46, Bhopal 90 km, Indore 221 km, Biaora 35 km. An older page of the same site says NH 52 and 70 km. Sanctuary year 1974 or 1978. The no-closed-season reading is from the older rules on Indian Kanoon (doc 6678691) and may have been replaced. Wednesday afternoon is from the 2019 amendment (https://forest.mponline.gov.in/Images/Tourism%20Rule_Amendment%20Eng_21Aug.pdf), which lets the park officer choose another day. An eco jungle camp is sold by agents only and was not added. Gate point is the sanctuary centre. White-capped Bunting and Knob-billed Duck are from the state tourism birdwatching page. Paradise flycatcher months are typical for central India, not local data. Second check, 31 December 2026: District page opened: 57.197 sq km, 1978, NH 46, Bhopal 90 km, leopards, chital, sambar and nilgai confirmed. Station distance 30 km and airport 90 km taken from that page (were 35 and 85). Hotel Jyoti Palace removed: known only from a hotel agent site and no phone. Still no fee or hours in any official source."
+}

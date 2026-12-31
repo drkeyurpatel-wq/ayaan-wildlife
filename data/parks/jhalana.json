@@ -232,14 +232,23 @@
         "note": "Earliest in November to January and latest in May to July. Follow the time on your permit."
       }
     ],
-    "prices": [],
-    "extra_costs": "Travel sites quote from ₹784 to ₹1,350 a seat for Indians and ₹1,154 to ₹2,500 for foreigners. A whole jeep for six is quoted at ₹5,500 or more. Agents often add a guide or service charge, so compare with the government site first.",
+    "prices": [
+      {
+        "item": "Jeep safari, per person",
+        "indian_inr": 784,
+        "foreigner_inr": 1154,
+        "note": "Students ₹704. This is probably an old fare. It matches the entry fees of 2023, and those have gone up twice since, so expect to pay more.",
+        "as_of": "State booking site, undated, seen December 2026"
+      }
+    ],
+    "extra_costs": "Private sites quote ₹1,000 to ₹1,350 a seat for Indians and ₹1,650 to ₹2,500 for foreigners. A whole jeep for six is quoted at ₹5,500 or more. Agents often add a guide or service charge, so compare with the government site first.",
     "advance_booking_window": null,
     "booking": {
       "official_url": "https://obms-tourist.rajasthan.gov.in/place-details/Jhalana-Leopard-Reserve",
       "authority": "Rajasthan Forest Department",
       "note": "This is the Rajasthan government's booking site. Many private sites use the Jhalana name, look official and charge more. Jeeps take six people and seats are limited in each shift. Carry the photo ID you used to book.",
-      "confirmed_official": true
+      "confirmed_official": true,
+      "online": true
     },
     "sources": [
       "https://obms-tourist.rajasthan.gov.in/place-details/Jhalana-Leopard-Reserve",
@@ -249,10 +258,12 @@
       "https://jhalanasafari.in/",
       "https://www.rajasthantourtrip.com/best-wildlife-sanctuaries-and-national-parks-of-rajasthan/jhalana-leopard-safari-park-jaipur.html",
       "https://www.waytoindia.com/permits/jhalana-leopard-safari",
-      "https://theprint.in/india/after-multiple-sightings-in-residential-areas-leopards-of-jhalana-reserve-to-be-radio-collared/2881595"
+      "https://theprint.in/india/after-multiple-sightings-in-residential-areas-leopards-of-jhalana-reserve-to-be-radio-collared/2881595",
+      "https://www.legitquest.com/act/wildlife-protection-rajasthan-amendment-rules-2023/E1FC"
     ],
     "collected_on": "2026-12-31",
-    "last_verified": null
+    "last_verified": null,
+    "compared_on": "2026-12-31"
   },
   "stays": {
     "premium": [
@@ -286,6 +297,6 @@
     "No littering, smoking or food in the forest",
     "Carry the photo ID used for the booking"
   ],
-  "confidence_notes": "The official fare for 2026–27 is not clear, and private sites quote very different prices. Look at the government site first, and do not pay more until you know what is included. One website says the reserve shuts on Tuesdays and another says it shuts in the monsoon, while most say it is open every day. Check your date before you book. Shift times change through the year, so follow your permit.",
-  "research_notes": "BOOKING: OBMS page known only from search summaries (host refused by the network). It gives more than 40 leopards and 5 cubs. Older helpdesk numbers 0141-2921602 and 0141-2921311 are on blogs only, left out. PRICES: tourmyindia ₹784/₹1,154 shared, ₹5,500 full, looks like an older official rate; jhalanasafari.in ₹1,000/₹1,650 and ₹6,000/₹9,900 (\"2026-27\", private); rajasthantourtrip and rajasthantourismbureau ₹1,350/₹2,500 and ₹7,000/₹12,000+. No official list, so prices is empty. TIMES: jhalanaleopardreserve.com (private): Aug-Oct 06:45-09:15 and 15:45-18:15, May-Jul 05:45-08:15 and 16:45-19:15; blogs: Nov-Jan 07:00-09:30 and 15:15-17:45. SEASON: Udaipur Times wording says jeep safaris in all sanctuaries stop 1 July to 30 Sept, but that is about the Udaipur division. NAMES: same city also has Amagarh leopard reserve (2022), not covered. TYPE: conservation_reserve; no notification checked. AREA: 20 to 24 sq km quoted. BIRDS: 209 is one checklist; migrant months are typical for the region, not local data. MAP: position approximate, gate not confirmed. STATIONS: JP and GADJ codes seen on erail.in; Gandhinagar serves the south of the city, distance not checked, and Durgapura (DPA) may be as near. IUCN and sighting levels are judgement. SECOND CHECK (31 Dec 2026): leopard count changed: PTI March 2026 quotes over 30, PTI November 2025 over 40, and an older report gives 40 for Jhalana and Amagarh together. Area changed from 23 to about 20 sq km (Wikipedia, Sahapedia; others say 24; both forests together 35 sq km). Centre moved slightly to the point in a 2024 study. Conservation reserve status is on Wikipedia, citing the state forest site. The state OBMS home page lists Jhalana, so the link stays confirmed. Tuesday closure still unsupported."
+  "confidence_notes": "The fare on the government booking page has no date and looks like a 2023 price. Check the total there before you pay, because private sites charge much more. One website says the reserve shuts on Tuesdays and another says it shuts in the monsoon, while most say it is open every day. Check your date before you book. Shift times change through the year, so follow your permit.",
+  "research_notes": "BOOKING: OBMS page known only from search summaries (host refused by the network). It gives more than 40 leopards and 5 cubs. Older helpdesk numbers 0141-2921602 and 0141-2921311 are on blogs only, left out. PRICES: tourmyindia ₹784/₹1,154 shared, ₹5,500 full, looks like an older official rate; jhalanasafari.in ₹1,000/₹1,650 and ₹6,000/₹9,900 (\"2026-27\", private); rajasthantourtrip and rajasthantourismbureau ₹1,350/₹2,500 and ₹7,000/₹12,000+. No official list, so prices is empty. TIMES: jhalanaleopardreserve.com (private): Aug-Oct 06:45-09:15 and 15:45-18:15, May-Jul 05:45-08:15 and 16:45-19:15; blogs: Nov-Jan 07:00-09:30 and 15:15-17:45. SEASON: Udaipur Times wording says jeep safaris in all sanctuaries stop 1 July to 30 Sept, but that is about the Udaipur division. NAMES: same city also has Amagarh leopard reserve (2022), not covered. TYPE: conservation_reserve; no notification checked. AREA: 20 to 24 sq km quoted. BIRDS: 209 is one checklist; migrant months are typical for the region, not local data. MAP: position approximate, gate not confirmed. STATIONS: JP and GADJ codes seen on erail.in; Gandhinagar serves the south of the city, distance not checked, and Durgapura (DPA) may be as near. IUCN and sighting levels are judgement. SECOND CHECK (31 Dec 2026): leopard count changed: PTI March 2026 quotes over 30, PTI November 2025 over 40, and an older report gives 40 for Jhalana and Amagarh together. Area changed from 23 to about 20 sq km (Wikipedia, Sahapedia; others say 24; both forests together 35 sq km). Centre moved slightly to the point in a 2024 study. Conservation reserve status is on Wikipedia, citing the state forest site. The state OBMS home page lists Jhalana, so the link stays confirmed. Tuesday closure still unsupported. OFFICIAL PAGES (31 Dec 2026): State booking page read: \"Gypsy Amount (INR) 1 Indian 784, 2 Foreigner 1154, 3 Student 704\", 20 sq km. No hours or closed day. The gaps between the three fares match the 2023 fee rules (130, 500, 50), so the table probably predates the 2024 and 2026 rises. The earlier line that prices is empty is out of date. SCEPTIC CHECK (31 Dec 2026): fares re-read and correct as printed. 1154-784 = 370 = 500-130 and 784-704 = 80 = 130-50, exactly the April 2023 fees, so the table predates both the 2024 and 2026 rises."
 }

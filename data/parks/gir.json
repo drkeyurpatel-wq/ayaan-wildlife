@@ -289,18 +289,27 @@
       5,
       6
     ],
-    "closed_period": "16 June – 15 October every year (monsoon); Gir Jungle Trail safaris do not run",
+    "closed_period": "16 June – 15 October every year (monsoon) for the Gir Jungle Trail. Devalia Safari Park keeps a timetable for these months",
     "best_months": [
       12,
       1,
       2,
       3
     ],
-    "weekly_closure": "Gir Jungle Trail: none found. Devalia Safari Park is closed every Wednesday.",
+    "weekly_closure": "The Gir Jungle Trail runs every day. Devalia Safari Park is closed every Wednesday.",
     "sources": [
       "https://girlion.gujarat.gov.in/GirJungleTrailBooking.aspx",
-      "https://girlion.gujarat.gov.in/GIZDevaliaGypsyBooking.aspx"
-    ]
+      "https://girlion.gujarat.gov.in/GIZDevaliaGypsyBooking.aspx",
+      "https://girlion.gujarat.gov.in/GIZDevaliaBusBooking.aspx"
+    ],
+    "partly_open": {
+      "months": [
+        7,
+        8,
+        9
+      ],
+      "what": "Devalia Safari Park"
+    }
   },
   "gates": [
     {
@@ -318,12 +327,12 @@
       "major_railway": {
         "name": "Junagadh Junction",
         "code": "JND",
-        "distance_km": 52
+        "distance_km": 60
       },
       "nearest_airport": {
         "name": "Keshod Airport (limited flights)",
         "iata": "IXK",
-        "distance_km": 70
+        "distance_km": 60
       },
       "highway": "Junagadh–Mendarda–Sasan road; Sasan–Talala–Veraval road (highway numbers not confirmed)",
       "nearest_town": "Talala; Veraval about 40 km, Somnath about 40 km"
@@ -333,17 +342,17 @@
       "lat": 21.127,
       "lng": 70.51,
       "zones": [
-        "Devalia fenced safari park (bus and gypsy)"
+        "Devalia fenced safari park (buses start here; gypsies start from Sinh Sadan in Sasan)"
       ],
       "nearest_railway": {
         "name": "Sasan Gir",
         "code": "SASG",
-        "distance_km": null
+        "distance_km": 13
       },
       "major_railway": {
         "name": "Junagadh Junction",
         "code": "JND",
-        "distance_km": null
+        "distance_km": 56
       },
       "nearest_airport": {
         "name": "Keshod Airport (limited flights)",
@@ -351,7 +360,7 @@
         "distance_km": null
       },
       "highway": null,
-      "nearest_town": "Sasan"
+      "nearest_town": "Sasan (13 km)"
     }
   ],
   "safari": {
@@ -364,33 +373,58 @@
         "name": "Morning (winter)",
         "time": "06:30–09:30",
         "months": "16 Oct – end Feb",
-        "note": "Gir Jungle Trail. Travel sites describe three trips a day (about 6:30, 9:30 and 15:00); confirm the times while booking.",
+        "note": "Gir Jungle Trail.",
         "in_months": [
-          1,
-          2,
           10,
           11,
-          12
+          12,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "Late morning (winter)",
+        "time": "09:30–12:30",
+        "months": "16 Oct – end Feb",
+        "note": "Gir Jungle Trail. The timetable says 09:00–12:00, but the booking form offers 09:30–12:30. Follow your permit.",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2
         ]
       },
       {
         "name": "Evening (winter)",
         "time": "15:00–18:00",
         "months": "16 Oct – end Feb",
-        "note": null,
+        "note": "Gir Jungle Trail.",
         "in_months": [
-          1,
-          2,
           10,
           11,
-          12
+          12,
+          1,
+          2
         ]
       },
       {
         "name": "Morning (summer)",
         "time": "06:00–09:00",
         "months": "1 Mar – 15 Jun",
-        "note": null,
+        "note": "Gir Jungle Trail.",
+        "in_months": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "name": "Late morning (summer)",
+        "time": "09:00–12:00",
+        "months": "1 Mar – 15 Jun",
+        "note": "Gir Jungle Trail.",
         "in_months": [
           3,
           4,
@@ -402,7 +436,7 @@
         "name": "Evening (summer)",
         "time": "16:00–19:00",
         "months": "1 Mar – 15 Jun",
-        "note": null,
+        "note": "Gir Jungle Trail.",
         "in_months": [
           3,
           4,
@@ -411,50 +445,126 @@
         ]
       },
       {
-        "name": "Devalia Safari Park",
-        "time": null,
-        "months": "Closed Wednesdays",
-        "note": "Official timetable not found. Travel sites list hourly gypsy slots 07:00–10:55 and 15:00–17:55."
+        "name": "Devalia morning (winter and monsoon)",
+        "time": "07:00–10:55",
+        "months": "16 Jun – end Feb",
+        "note": "Four gypsy trips of 55 minutes, starting on the hour. Buses go every half hour, 07:30–11:00. Closed Wednesdays.",
+        "in_months": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "Devalia afternoon (winter and monsoon)",
+        "time": "15:00–17:55",
+        "months": "16 Jun – end Feb",
+        "note": "Three gypsy trips of 55 minutes, starting on the hour. Buses go every half hour, 15:00–17:00. Closed Wednesdays.",
+        "in_months": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "Devalia morning (summer)",
+        "time": "06:30–10:25",
+        "months": "1 Mar – 15 Jun",
+        "note": "Four gypsy trips of 55 minutes, starting at half past. Buses go every half hour, 07:00–10:30. Closed Wednesdays.",
+        "in_months": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "name": "Devalia afternoon (summer)",
+        "time": "15:45–18:40",
+        "months": "1 Mar – 15 Jun",
+        "note": "Three gypsy trips of 55 minutes, starting at quarter to. Buses go every half hour, 16:30–18:30. Closed Wednesdays.",
+        "in_months": [
+          3,
+          4,
+          5,
+          6
+        ]
       }
     ],
     "prices": [
       {
-        "item": "Gir Jungle Trail e-permit, up to 6 people, weekday",
+        "item": "Gir Jungle Trail permit, up to 6 people, Monday to Friday",
         "indian_inr": 800,
         "foreigner_inr": 7360,
-        "note": "Permit only. Guide and gypsy hire are paid separately. Extra child (3–12 yrs): ₹100 Indian / ₹1,840 foreigner.",
-        "as_of": "Official booking, December 2026; page itself is undated. An older official terms PDF shows foreigner ₹6,400."
+        "note": "Permit only. Guide and gypsy are extra. One extra child aged 3 to 12: ₹100 Indian, ₹1,840 foreign.",
+        "as_of": "Official booking page, December 2026"
       },
       {
-        "item": "Gir Jungle Trail e-permit, up to 6 people, Saturday/Sunday/festival days",
+        "item": "Gir Jungle Trail permit, up to 6 people, weekends and festival days",
         "indian_inr": 1000,
         "foreigner_inr": 9200,
-        "note": "Permit only. Extra child (3–12 yrs): ₹125 Indian / ₹2,300 foreigner.",
-        "as_of": "Official booking, December 2026; page itself is undated. An older official terms PDF shows foreigner ₹8,000."
+        "note": "Permit only. One extra child aged 3 to 12: ₹125 Indian, ₹2,300 foreign.",
+        "as_of": "Official booking page, December 2026"
       },
       {
-        "item": "Devalia Safari Park (bus or gypsy)",
-        "indian_inr": null,
-        "foreigner_inr": null,
-        "note": "We could not confirm the official fees.",
-        "as_of": null
+        "item": "Devalia gypsy permit, up to 6 people, weekdays",
+        "indian_inr": 800,
+        "foreigner_inr": 7360,
+        "note": "Permit only. Guide and gypsy are extra. One extra child aged 3 to 12: ₹100 Indian, ₹1,840 foreign.",
+        "as_of": "Official booking page, December 2026"
+      },
+      {
+        "item": "Devalia gypsy permit, up to 6 people, weekends and festival days",
+        "indian_inr": 1000,
+        "foreigner_inr": 9200,
+        "note": "Permit only. One extra child aged 3 to 12: ₹125 Indian, ₹2,300 foreign.",
+        "as_of": "Official booking page, December 2026"
+      },
+      {
+        "item": "Devalia bus, per person, weekdays",
+        "indian_inr": 150,
+        "foreigner_inr": 3680,
+        "note": "Bus tickets are not refunded.",
+        "as_of": "Official booking page, December 2026"
+      },
+      {
+        "item": "Devalia bus, per person, weekends and festival days",
+        "indian_inr": 190,
+        "foreigner_inr": 4600,
+        "note": "Bus tickets are not refunded.",
+        "as_of": "Official booking page, December 2026"
       }
     ],
-    "extra_costs": "Eco-guide ₹400 and safari gypsy ₹2,000 per trip, paid at the reception centre and not included in the e-permit (official terms PDF; an older official booklet says gypsy ₹1,700).",
-    "advance_booking_window": "Opens three months before the visit date and closes two hours before the slot",
+    "extra_costs": "Paid separately to the guide and driver. Guide ₹400 or ₹500, or ₹700 for a naturalist. Jungle Trail gypsy ₹2,500 (4 seats), ₹3,500 (6 seats) or ₹4,500 (8 seats). Devalia gypsy ₹2,000, ₹2,500 or ₹3,000. Camera ₹200 for Indians, or the rupee value of US$20 for foreigners.",
+    "advance_booking_window": "Dates open about 45 days ahead on the booking calendar, though the site's rules say three months. Booking closes two hours before the trip.",
     "booking": {
       "official_url": "https://girlion.gujarat.gov.in/",
       "authority": "Gujarat Forest Department (Wildlife Division, Sasan-Gir)",
-      "note": "This is the only official site; many agent sites use similar names. One e-permit covers up to 6 adults plus 1 child (3–12). Carry the original photo ID used for booking (foreigners: original passport) and report to the Sinh Sadan reception centre 30 minutes before the slot. One person can hold only one e-permit per slot per day."
+      "note": "This is the only official site. Jungle Trail permits are sold online only. Bring your original photo ID (passport for foreigners) and arrive 30 minutes early. Late arrivals lose the permit. Cancel 10 days ahead for half back, or 5 to 9 days for a quarter. After that there is no refund. Ask for a gypsy permit refund by email: gslcsgir@yahoo.com. Sasan office: 02877-285621.",
+      "confirmed_official": true
     },
     "sources": [
       "https://girlion.gujarat.gov.in/GirJungleTrailBooking.aspx",
       "https://girlion.gujarat.gov.in/asset/gir-terms.pdf",
       "https://girlion.gujarat.gov.in/TermsConditions.aspx",
       "https://girlion.gujarat.gov.in/GIZDevaliaGypsyBooking.aspx",
-      "https://girlion.gujarat.gov.in/Documents/Uploads/NewsUpdates/GirBooklet.pdf"
+      "https://girlion.gujarat.gov.in/GIZDevaliaBusBooking.aspx",
+      "https://girlion.gujarat.gov.in/AboutGir.aspx",
+      "https://girlion.gujarat.gov.in/FAQ.aspx",
+      "https://girlion.gujarat.gov.in/Services2.aspx",
+      "https://girlion.gujarat.gov.in/ContactUs.aspx"
     ],
-    "last_verified": null,
+    "last_verified": "2026-12-31",
     "collected_on": "2026-12-30"
   },
   "stays": {
@@ -510,7 +620,7 @@
         "address": "Sinh Sadan, Sasan Road, Sasan Gir 362135",
         "phone": "+91 2877 285540",
         "website": null,
-        "note": "The phone number is not from an official page, and we did not find how rooms are booked. Confirm with the Sasan forest office."
+        "note": "Rooms are not sold on the forest booking site. The phone number is not from an official page, so confirm with the Sasan forest office."
       },
       {
         "name": "Gir County Home Stay",
@@ -530,11 +640,11 @@
   },
   "rules": [
     "Carry the original photo ID used for the booking; foreigners must carry their original passport",
-    "Report to the reception centre 30 minutes before the slot",
+    "Reach the boarding point 30 minutes before your trip",
     "Do not get down from the vehicle",
     "Do not litter; carry your trash out",
     "Only a registered guide and a registered safari gypsy may enter on the Jungle Trail"
   ],
-  "confidence_notes": "The booking page is reported to show foreign visitor permits at ₹7,360 on weekdays and ₹9,200 at weekends, while an older official document gives ₹6,400 and ₹8,000, so check before you pay. Travel sites describe three trips a day but the booking page is reported to show two, so confirm the times there. We could not confirm fees or timings for Devalia Safari Park. Junagadh is given as 52 km or 70 km away.",
-  "research_notes": "PRICES: the official booking page is quoted as giving foreigner permits of ₹7,360 weekday / ₹9,200 weekend, while an older official terms PDF gives ₹6,400 / ₹8,000 and travel sites quote ₹4,800–5,000; Indian rates (₹800 / ₹1,000) agree everywhere. Check girlion.gujarat.gov.in before you book. SLOTS: official page is quoted as showing two slots per season; travel sites say three trips a day. Devalia fees and timings were not readable (null). AREA: national park 258.71 sq km plus sanctuary 1,151.59 sq km (about 1,410–1,412 total). Sanctuary dates from 1965, national park from 1975. Lion count inside Gir in the 2025 census is reported as 394 by most sources and 384 by Down To Earth. DISTANCES: Junagadh is given as 52 km and 70 km by different sources; Sasan Gir station distance (1 km) and the Rajkot airport distance (about 160 km, probably measured to the old airport, not Hirasar) were not confirmed. Diu airport is about 97 km by road. All coordinates are approximate and were not taken from a page. Station code JND and IATA code IXK are from general reference knowledge. Bird migrant months and origins are standard ornithological knowledge, not from a Gir-specific checklist; no eBird count was found. Budget-stay ratings were verified only for Gir Birding Lodge. Aramness Gir and other lodges were searched but no contact details surfaced."
+  "confidence_notes": "The site gives two start times for the winter late-morning trip, 09:00 and 09:30, so follow your permit. Its rules say booking opens three months ahead, but the calendar shows only about 45 days. If your date is missing, look again closer to the trip. An older leaflet on the same site shows lower foreign fees and older vehicle rates. Pay what the booking page shows. In the monsoon, phone Sasan before you travel to Devalia.",
+  "research_notes": "OFFICIAL SITE, 31 December 2026: timings, permits, guide and vehicle charges, Devalia timetable and fees come from the girlion booking pages. Winter late-morning trip: table says 9:00 AM to 12:00 PM, booking dropdown says 9:30 am to 12:30 pm. Booking window: terms page says three months, FAQ says 45 days, and the calendar on 31 December 2026 opened dates up to 14 February 2027 (45 days). The older terms PDF gives foreigner ₹6,400 / ₹8,000 and other timings. The Devalia page heads its winter table \"16th June to 28th/29th February\", so it covers the monsoon. AREA: national park 258.71 sq km plus sanctuary 1,151.59 sq km (about 1,410–1,412 total). Sanctuary dates from 1965, national park from 1975. Lion count inside Gir in the 2025 census is reported as 394 by most sources and 384 by Down To Earth. DEVALIA: the official About Devalia page gives 13 km from Sasan and its station, about 56 km from Junagadh, gypsies from the Sinh Sadan campus and buses from the Devalia reception. It also calls monsoon a season to visit. Camera fee is from the Services page. DISTANCES: The official page gives Junagadh 60 km, Veraval 45 km, Keshod airport 60 km, Diu 100 km, Rajkot 160 km and Ahmedabad 370 km from Sasan; Sasan Gir station distance (1 km) and the Rajkot airport distance (about 160 km, probably measured to the old airport, not Hirasar) were not confirmed. Diu airport is about 97 km by road. All coordinates are approximate and were not taken from a page. Station code JND and IATA code IXK are from general reference knowledge. Bird migrant months and origins are standard ornithological knowledge, not from a Gir-specific checklist; no eBird count was found. Budget-stay ratings were verified only for Gir Birding Lodge. Aramness Gir and other lodges were searched but no contact details surfaced."
 }

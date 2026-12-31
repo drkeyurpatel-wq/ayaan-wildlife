@@ -304,7 +304,7 @@
       11,
       12
     ],
-    "closed_period": "The reserve as a whole, and Dhikala, are open 15 November – 15 June. Bijrani is closed for day visits 30 June – 14 October. Durgadevi is closed in the monsoon and reopens on 15 Oct or 15 Nov (official pages give both). Jhirna stays open for day safaris all year when roads and weather are safe, and so does Dhela, according to the official tariff notes.",
+    "closed_period": "Jhirna and Dhela are open all year when roads and weather are safe. Bijrani is closed from 1 July to 14 October on the price page, but its own page says it reopens later, in November. Durgadevi, Sonanadi, Pakhro and Dhikala are closed from 16 June to 14 November. Garjiya is listed as 15 October to 30 June on one official page and all year on another.",
     "best_months": [
       11,
       12,
@@ -316,10 +316,9 @@
     ],
     "weekly_closure": null,
     "sources": [
-      "https://corbettonline.uk.gov.in/crbt_junglesafari.aspx",
-      "https://corbettonline.uk.gov.in/crbt_jhirnaZone.aspx",
-      "https://corbettonline.uk.gov.in/crbt_DurgadeviZone.aspx",
-      "https://www.corbettonline.uk.gov.in/crbt_BijraniZonenew.aspx"
+      "https://corbettgov.org/",
+      "https://corbettgov.org/pricing.html",
+      "https://corbettgov.org/bijrani.html"
     ]
   },
   "gates": [
@@ -424,6 +423,40 @@
       "nearest_airport": null,
       "highway": null,
       "nearest_town": "Kotdwar"
+    },
+    {
+      "name": "Garjiya Gate",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Garjiya"
+      ],
+      "nearest_railway": {
+        "name": "Ramnagar",
+        "code": "RMR",
+        "distance_km": null
+      },
+      "major_railway": null,
+      "nearest_airport": null,
+      "highway": null,
+      "nearest_town": "Ramnagar"
+    },
+    {
+      "name": "Pakhro Gate (Kotdwar side)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Pakhro"
+      ],
+      "nearest_railway": {
+        "name": "Kotdwar",
+        "code": "KTW",
+        "distance_km": null
+      },
+      "major_railway": null,
+      "nearest_airport": null,
+      "highway": null,
+      "nearest_town": "Kotdwar"
     }
   ],
   "safari": {
@@ -436,7 +469,7 @@
         "name": "Morning",
         "time": "07:00–10:00",
         "months": "Winter (15 Nov–15 Feb)",
-        "note": "Bijrani, Durgadevi and Jhirna, per the official zone pages; subject to change by season.",
+        "note": "From the park's older pages for Bijrani, Durgadevi and Jhirna. The current Bijrani page gives 06:30–09:30 without naming a season, so go by the time on your permit.",
         "in_months": [
           1,
           2,
@@ -448,7 +481,7 @@
         "name": "Evening",
         "time": "14:00–17:30",
         "months": "Winter (15 Nov–15 Feb)",
-        "note": null,
+        "note": "The current Bijrani page gives 15:00–18:00 without naming a season.",
         "in_months": [
           1,
           2,
@@ -460,7 +493,7 @@
         "name": "Morning",
         "time": "06:00–09:30",
         "months": "Summer",
-        "note": "Official pages; exact changeover dates between winter and summer timings were not found.",
+        "note": "From the park's older pages. The exact changeover dates are not published, so go by the time on your permit.",
         "in_months": [
           2,
           3,
@@ -496,7 +529,7 @@
         "name": "Dhikala entry at Dhangarhi Gate",
         "time": "10:00–16:00",
         "months": "15 Nov–15 Jun",
-        "note": "Gate entry window from the official FAQ. Day visits to Dhikala are only by the department's conducted bus (canter) tour.",
+        "note": "Gate times from the park's older pages. Day visits to Dhikala are only by the shared canter bus. Jeep day permits are not sold for this zone.",
         "in_months": [
           1,
           2,
@@ -511,60 +544,62 @@
     ],
     "prices": [
       {
-        "item": "Day-visit entry fee per person (Bijrani, Durgadevi, Pakhro, Dhela, Jhirna, Sonanadi, Garjiya)",
-        "indian_inr": 100,
-        "foreigner_inr": 450,
-        "note": "Indian rate also applies to SAARC visitors. Covers the person's entry only. From the official tariff page.",
-        "as_of": "Official tariff page, undated — season not stated"
+        "item": "Jeep safari permit, per jeep (up to 6 people, including 2 children under 12)",
+        "indian_inr": 3380,
+        "foreigner_inr": 6680,
+        "note": "Same for Jhirna, Dhela, Garjiya, Durgadevi, Bijrani, Sonanadi and Pakhro. Covers entry, vehicle permit, waste and website fees. If one person is foreign, the whole jeep pays the foreign rate. SAARC and OCI visitors pay the Indian rate.",
+        "as_of": "Official price page, no date given, seen December 2026"
       },
       {
-        "item": "Vehicle entry fee per jeep, day visit",
-        "indian_inr": 250,
-        "foreigner_inr": 500,
-        "note": "Plus ₹100 driver entry fee. Does not include hiring the jeep.",
-        "as_of": "Official tariff page, undated"
+        "item": "Jeep with driver, per safari",
+        "indian_inr": 3000,
+        "foreigner_inr": 3000,
+        "note": "Paid separately from the permit. ₹3,000 for Jhirna, Dhela, Garjiya and Durgadevi, ₹2,700 for Bijrani, ₹2,800 for Pakhro and ₹2,800 to ₹4,500 for Sonanadi.",
+        "as_of": "Official price page, no date given, seen December 2026"
       },
       {
-        "item": "Online booking fee",
-        "indian_inr": 50,
-        "foreigner_inr": 100,
-        "note": "Per booking, per the official tariff page.",
-        "as_of": "Official tariff page, undated"
-      },
-      {
-        "item": "Dhikala conducted (canter) day tour, per person",
+        "item": "Guide, per jeep",
         "indian_inr": 1000,
-        "foreigner_inr": 2000,
-        "note": "Plus GST. Listed as the 'Ramganga Conducted Tour'.",
-        "as_of": "Official tariff page, undated"
+        "foreigner_inr": 1000,
+        "note": "Paid separately from the permit.",
+        "as_of": "Official price page, no date given, seen December 2026"
       },
       {
-        "item": "Night-stay entry fee per person (visitors staying in forest rest houses)",
-        "indian_inr": 200,
-        "foreigner_inr": 900,
-        "note": "Vehicle entry for night stay ₹500 / ₹1,500. Room tariff is extra, e.g. Jhirna FRH ₹1,000 / ₹2,000 and Dhela FRH ₹750 / ₹1,500.",
-        "as_of": "Official tariff page, undated"
+        "item": "Dhikala canter safari, per person",
+        "indian_inr": 1500,
+        "foreigner_inr": 3000,
+        "note": "Plus 18% GST and small waste and website fees. A 16-seat bus from Ramnagar and Dhangarhi, 15 November to 15 June.",
+        "as_of": "Official price page, no date given, seen December 2026"
+      },
+      {
+        "item": "Night stay in a forest rest house, one room for 2 people",
+        "indian_inr": 3500,
+        "foreigner_inr": 10450,
+        "note": "Indian rates run from ₹3,500 to ₹5,050 by rest house. The safari permit is included. Jeep and driver cost ₹5,750 to ₹7,750 more, and the guide ₹1,000.",
+        "as_of": "Official price page, no date given, seen December 2026"
       }
     ],
-    "extra_costs": "Jeep (gypsy) hire and the guide are extra; pay the guide directly at the end. We found no official amounts. An unofficial site quotes about ₹3,000 for the vehicle and ₹900 for the guide. Children up to 5 pay no entry fee.",
-    "advance_booking_window": "Forest rest houses: up to 45 days ahead for Indians and 90 days for foreign nationals (the Dhikala page says 46/91). Day visits open at 10 AM on dates announced on the booking site; one travel guide says 45 days ahead. Jhirna has no advance booking in the monsoon, when permits are issued on the day.",
+    "extra_costs": "Pay the driver and guide separately from the permit. On a jeep permit, seniors get ₹250 off each and students aged 12 to 18 get ₹375 off. On the canter the discounts are ₹750 and ₹1,125.",
+    "advance_booking_window": "Jeep safaris: up to 45 days ahead, with a new date added each day. Forest rest houses: up to 45 days ahead, with new dates every Monday at 10 am.",
     "booking": {
-      "official_url": "https://corbettonline.uk.gov.in/",
+      "official_url": "https://booking.corbettgov.org/",
       "authority": "Corbett Tiger Reserve, Uttarakhand Forest Department (Ramnagar)",
-      "note": "The official site ends in .uk.gov.in. Some private sites look official. A permit covers one named zone only. Private vehicles cannot go in with tourists: hire a registered jeep at the gate or in Ramnagar, not on this site. A registered guide is compulsory. Sonanadi day permits come from the Kotdwar reception centre or the Ramnagar office, not online."
+      "note": "NTCA, India's tiger authority, names this park's website, corbettgov.org. Older guides name corbettonline.uk.gov.in, which may not open. A permit covers one named zone. A jeep is allotted, and you may be able to choose another soon after booking. Pay the driver and guide separately. No refunds or transfers. Many private sites look official, so check the address. Help: 1800 309 6260 or +91 97593 63344.",
+      "confirmed_official": true,
+      "online": true
     },
     "sources": [
-      "https://corbettonline.uk.gov.in/crbt_Tariff.aspx",
-      "https://www.corbettonline.uk.gov.in/crbt_faqs.aspx",
-      "https://corbettonline.uk.gov.in/crbt_junglesafari.aspx",
-      "https://corbettonline.uk.gov.in/crbt_jhirnaZone.aspx",
-      "https://corbettonline.uk.gov.in/crbt_DhikalaZone.aspx",
-      "https://corbettonline.uk.gov.in/crbt_DurgadeviZone.aspx",
-      "https://www.corbettonline.uk.gov.in/corbettdefaultnew.aspx"
+      "https://corbettgov.org/pricing.html",
+      "https://corbettgov.org/process.html",
+      "https://corbettgov.org/",
+      "https://booking.corbettgov.org/",
+      "https://corbettgov.org/bijrani.html",
+      "https://ntca.gov.in/tiger-reserves/"
     ],
     "last_verified": null,
     "collected_on": "2026-12-30",
-    "first_step": "Book the permit first, then hire a jeep."
+    "first_step": "Book the permit first. A jeep is allotted with it.",
+    "compared_on": "2026-12-31"
   },
   "stays": {
     "premium": [
@@ -602,26 +637,28 @@
     "homestay_or_government": [
       {
         "name": "Forest Rest Houses inside the reserve (Dhikala, Jhirna, Dhela and others)",
-        "address": "Inside Corbett Tiger Reserve — reached through the zone's gate",
-        "phone": null,
-        "website": "https://corbettonline.uk.gov.in/",
-        "note": "Forest department rooms booked only on the official portal, 45 days ahead (90 for foreigners). Listed tariffs: Jhirna FRH ₹1,000 Indian / ₹2,000 foreigner, Dhela FRH ₹750 / ₹1,500 (undated)."
+        "address": "Inside Corbett Tiger Reserve, reached through the zone's gate",
+        "phone": "1800 309 6260",
+        "website": "https://booking.corbettgov.org/",
+        "note": "Forest department rooms, booked on the park's site up to 45 days ahead. A room for 2 costs ₹3,500 to ₹5,050 for Indians and ₹10,450 for foreigners, with the safari permit included."
       }
     ],
     "sources": [
       "https://www.tajhotels.com/en-in/hotels/taj-corbett-uttarakhand",
       "http://www.corbettkingdom.com/contact-us.html",
       "https://thecorbettcottage.com/contact/",
-      "https://corbettonline.uk.gov.in/crbt_Tariff.aspx",
-      "https://www.corbettonline.uk.gov.in/crbt_faqs.aspx"
+      "https://corbettgov.org/pricing.html"
     ]
   },
   "rules": [
     "A registered guide/naturalist is compulsory on every visit",
     "Private vehicles are not allowed in with tourists",
     "The permit is valid only for the zone booked",
-    "Day visits to Dhikala are only by the department's conducted bus tour"
+    "Day visits to Dhikala are only by the department's conducted bus tour",
+    "Mobile phones are banned in every safari zone. Leave them in the lockers at the gate",
+    "Carry a printed permit and the original photo ID",
+    "No meat or alcohol in the forest rest houses"
   ],
-  "confidence_notes": "The official fees are undated and look low next to one unofficial site, which shows ₹3,380 for Indians and ₹6,680 for foreigners at Jhirna and Dhela, so check the full cost with the park. Official pages give both 15 October and 15 November as the Durgadevi opening date. Safari times differ slightly between sources, so confirm yours when you book. We found no official phone number for the Ramnagar office.",
-  "research_notes": "Bird count: Wikipedia says 580 in one place and 'more than 586' in another. The official tariff page is undated and its fees look low next to what agents quote (one unofficial mirror lists a ₹3,380 Indian / ₹6,680 foreigner permit for Jhirna/Dhela) — the official figures may be per-person components only, or out of date; check with the park. Safari timings differ slightly between sources (a tourism portal gives 06:00–09:30 and 14:30–18:00). Durgadevi opening date conflicts on official pages (15 Oct vs 15 Nov). Amdanda gate distance from Ramnagar varies from 1–2 km to 6 km, so left null. Pantnagar airport: 77–82 km (Wikipedia) or 80–90 km (park site). Gate coordinates, a 'major' railway station, highway numbers for the Dhela and Durgadevi roads, and any official phone number for the Ramnagar office were not found. Mammal list, sighting chances, reptiles and all named birds (residents and migrants, with months and origins) are general knowledge of the park, not taken from a park list. Stays: KMVN Ramnagar rest house and homestays could not be verified; ratings not checked."
+  "confidence_notes": "Confirm three things before you pay. First, the total price, as the price page has no date. Second, your safari time, as official pages differ by up to an hour. Third, the zone's dates, as official pages disagree on Garjiya and on when Bijrani opens. Ring 1800 309 6260 to check the booking address too. The canter page allows 4 people in a booking and another page says 6. Buy travel tickets only once your permit is confirmed.",
+  "research_notes": "Bird count: Wikipedia says 580 in one place and 'more than 586' in another. The official tariff page is undated and its fees look low next to what agents quote (one unofficial mirror lists a ₹3,380 Indian / ₹6,680 foreigner permit for Jhirna/Dhela) — the official figures may be per-person components only, or out of date; check with the park. Safari timings differ slightly between sources (a tourism portal gives 06:00–09:30 and 14:30–18:00). Durgadevi opening date conflicts on official pages (15 Oct vs 15 Nov). Amdanda gate distance from Ramnagar varies from 1–2 km to 6 km, so left null. Pantnagar airport: 77–82 km (Wikipedia) or 80–90 km (park site). Gate coordinates, a 'major' railway station, highway numbers for the Dhela and Durgadevi roads, and any official phone number for the Ramnagar office were not found. Mammal list, sighting chances, reptiles and all named birds (residents and migrants, with months and origins) are general knowledge of the park, not taken from a park list. Stays: KMVN Ramnagar rest house and homestays could not be verified; ratings not checked. OFFICIAL PAGES READ 31 DEC 2026: corbettonline.uk.gov.in zone and tariff pages return 404 and its home page would not load. ntca.gov.in names corbettgov.org for Corbett, and that site calls itself the official website, so the link and all prices were moved there. NTCA's list is not perfect (its Rajaji entry looks private), so keep an eye on this. Old tariff replaced: entry 100/450, vehicle 250/500, online 50/100, canter 1000/2000, night stay 200/900. The booking page source also holds a line saying bookings are paused by the department, which looked like an unused pop-up. Second check, 2026-12-31: last_verified left empty: slot times rest on older pages, and two addresses have been called official. For corbettgov.org: the NTCA list, and a footer naming the Tiger Conservation Foundation for CTR, Ramnagar. For corbettonline.uk.gov.in (did not load): a 2023 press article and a travel guide. Changing the allotted jeep: process page says within 8 hours of booking, booking page says until 3 days before. Booking page also holds an \"All bookings have been paused\" text in a pop-up template; not proven live."
 }

@@ -1,0 +1,351 @@
+{
+  "slug": "ramadevara-betta",
+  "name": "Ramadevara Betta Vulture Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Karnataka",
+  "districts": [
+    "Bengaluru South"
+  ],
+  "center": {
+    "lat": 12.75,
+    "lng": 77.3
+  },
+  "area_sq_km": 3.46,
+  "established": 2012,
+  "summary": "Granite hills an hour from Bengaluru, made India's first vulture sanctuary in 2012. Film fans know the rocks from Sholay. Families climb stone steps to a hilltop Rama temple and scan the sky. There is no safari. Only a few vultures live here, so seeing one is a lucky bonus. Kites and eagles are more likely.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Dry deciduous scrub among bare granite domes and boulders.",
+  "flagship_species": [
+    "Indian Vulture",
+    "Egyptian Vulture",
+    "Yellow-throated Bulbul"
+  ],
+  "mammals": [
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Three-striped Palm Squirrel",
+      "scientific": "Funambulus palmarum",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Black-naped Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Tufted Gray Langur",
+      "scientific": "Semnopithecus priam",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Rock Agama",
+    "Monitor Lizard",
+    "Russell's Viper",
+    "Indian Cobra"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Egyptian Vulture",
+        "scientific": "Neophron percnopterus"
+      },
+      {
+        "name": "Indian Vulture",
+        "scientific": "Gyps indicus"
+      },
+      {
+        "name": "Bonelli's Eagle",
+        "scientific": "Aquila fasciata"
+      },
+      {
+        "name": "Yellow-throated Bulbul",
+        "scientific": "Pycnonotus xantholaemus"
+      },
+      {
+        "name": "Black Kite",
+        "scientific": "Milvus migrans"
+      },
+      {
+        "name": "Brahminy Kite",
+        "scientific": "Haliastur indus"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Spotted Owlet",
+        "scientific": "Athene brama"
+      },
+      {
+        "name": "Red-whiskered Bulbul",
+        "scientific": "Pycnonotus jocosus"
+      },
+      {
+        "name": "Black-rumped Flameback",
+        "scientific": "Dinopium benghalense"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Western Yellow Wagtail",
+        "scientific": "Motacilla flava",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blyth's Reed Warbler",
+        "scientific": "Acrocephalus dumetorum",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Barn Swallow",
+        "scientific": "Hirundo rustica",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas and northern Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ramadevarabetta_Vulture_Sanctuary",
+      "https://threatenedtaxa.org/index.php/JoTT/article/view/8627",
+      "https://www.deccanherald.com/state/ramadevara-betta-fails-long-billed-vultures-759846.html",
+      "https://roundglasssustain.com/habitats/ramadevarabetta-vulture-sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is announced. The hill is open all year. The rocks are very hot from March to May and slippery in the rains.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.trawell.in/karnataka/bangalore/ramadevara-betta",
+      "https://kishusworld.blogspot.com/2024/08/ramadevara-betta-vulture-sanctuary.html",
+      "https://karnatakatourism.org/en/experiences/sri-ramadevarabetta-vulture-sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Entrance below the hill",
+      "lat": 12.75,
+      "lng": 77.3,
+      "zones": [
+        "Steps to the temple",
+        "Hilltop viewpoint"
+      ],
+      "nearest_railway": {
+        "name": "Ramanagaram",
+        "code": "RMGM",
+        "distance_km": 5
+      },
+      "major_railway": {
+        "name": "KSR Bengaluru",
+        "code": "SBC",
+        "distance_km": 48
+      },
+      "nearest_airport": {
+        "name": "Kempegowda International, Bengaluru",
+        "iata": "BLR",
+        "distance_km": 90
+      },
+      "highway": "NH 275 (Bengaluru–Mysuru road)",
+      "nearest_town": "Ramanagara (about 5 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Plan to reach the gate at 09:00 with water, hats and binoculars. There is nothing to book.",
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "09:00–17:00",
+        "months": "All year",
+        "note": "The state tourism page says sunrise to sunset, but visitors report a 09:00 start. Go early for shade and for birds rising on the warm air. A queue can form before the gate opens at weekends."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": 25,
+        "foreigner_inr": null,
+        "note": "Another guide says ₹20. No separate rate for foreign visitors is shown.",
+        "as_of": "Visitor blog, August 2024"
+      },
+      {
+        "item": "Motorcycle parking",
+        "indian_inr": 20,
+        "foreigner_inr": null,
+        "note": "Car parking costs more.",
+        "as_of": "Visitor blog, August 2024"
+      }
+    ],
+    "extra_costs": "An auto from Ramanagara town is extra. Agree a return fare before you start.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Karnataka Forest Department (Ramanagara)",
+      "note": "There is no online booking. Buy tickets at the entrance. Carry cash, as a visitor reported that cards and phone payments were not taken.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.trawell.in/karnataka/bangalore/ramadevara-betta",
+      "https://kishusworld.blogspot.com/2024/08/ramadevara-betta-vulture-sanctuary.html",
+      "https://karnatakatourism.org/en/experiences/sri-ramadevarabetta-vulture-sanctuary",
+      "https://yappe.in/karnataka/ramanagara/ramanagara-ramadevarabetta-vulture-sanctuary/15524"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Eagleton, The Golf Resort",
+        "address": "30th km, Bengaluru–Mysuru Highway, Shyanamangala Cross, Bidadi 562109",
+        "phone": "+91 80 2263 2222",
+        "website": null,
+        "note": "Golf resort about 14 km towards Bengaluru. The number comes from golf and hotel sites, so check it."
+      },
+      {
+        "name": "Shilhaandara Resort",
+        "address": "Ramanagara",
+        "phone": null,
+        "website": null,
+        "note": "Adventure resort about 8 km from the hill. No phone number listed."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": [
+      "https://golftoday.co.uk/course/eagleton-the-golf-resort/",
+      "https://ph.trip.com/hotels/bangalore-hotel-detail-22779706/eagleton-the-golf-resort",
+      "https://ae.makemytrip.global/hotels-international/en-ae/india/ramanagara-hotels/shilhaandara-details.html"
+    ]
+  },
+  "rules": [
+    "Stay on the steps and the marked path",
+    "Never climb the rock faces or try to get close to vultures",
+    "Do not fly drones",
+    "No loud music or shouting",
+    "Hide food from the monkeys",
+    "Leave before closing time, as leopards and bears live in these hills"
+  ],
+  "confidence_notes": "Bengaluru South district was called Ramanagara until 2025, so older maps and signs may use that name. Vulture numbers are very low, so come for the climb and the views. Hours and fees come from visitor reports, so carry some extra cash. The climb has many steps and little shade. It can be hard for small children and grandparents.",
+  "research_notes": "VULTURES: 5 Indian (Long-billed) and 25 Egyptian in 2020; JoTT 2023 says low or decreasing; one undated page says nearly 50 Egyptian. No 2025-2026 count found. No breeding or roost sites are described, on purpose. FEES: ₹25 plus ₹20 bike (Trawell, 2024 blog); ₹20 (Yappe review); car parking ₹30 in one place. AREA 346 ha. A mobile number on a directory site was left out as unverified. The Wikipedia page would not open. Centre coordinate approximate. Mammals and reptiles from general knowledge of the Ramanagara hills. No 2025-2026 closure found. Coordinates, road distances, station and airport codes, IUCN categories, sighting chances, migrant months and parts of the species lists are general reference details, approximate, and were not each confirmed on a page. Apart from Wikipedia and the pages named as read in the check below, web facts were read as summaries of the pages, not on the pages themselves.\nCHECK 2026-12-31:\n- District changed from Ramanagara to Bengaluru South, renamed by notification of 23 May 2025 (Deccan Herald, The News Minute). The town keeps its name.\n- Read the Karnataka Tourism page: 346 ha, declared 2012, 'sunrise to sunset', best November to March. This conflicts with visitor reports of 09:00-17:00, so both are shown.\n- Added that a visitor could not pay by card or online."
+}

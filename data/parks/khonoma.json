@@ -1,0 +1,335 @@
+{
+  "slug": "khonoma",
+  "name": "Khonoma Nature Conservation and Tragopan Sanctuary",
+  "type": "conservation_reserve",
+  "designations": [
+    "Community conserved area",
+    "Important Bird Area"
+  ],
+  "state": "Nagaland",
+  "districts": [
+    "Kohima"
+  ],
+  "center": {
+    "lat": 25.63,
+    "lng": 94.0
+  },
+  "area_sq_km": 20,
+  "established": 1998,
+  "summary": "Khonoma is a hill village near Kohima whose people gave up hunting and set aside their own forest in 1998. You register at the village office, take a local guide and walk through stone lanes, rice terraces and forest edges full of birds. Blyth's tragopan, the shy pheasant the sanctuary is named after, is very hard to see. Most families enjoy the village walk, the views and a night in a homestay.",
+  "forest_types": [
+    "montane_temperate",
+    "semi_evergreen"
+  ],
+  "forest_notes": "Cool, mossy hill forest above terraced fields and alder trees. The hunting ban covers a much wider area of village land.",
+  "flagship_species": [
+    "Blyth's Tragopan"
+  ],
+  "mammals": [
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Clouded Leopard",
+      "scientific": "Neofelis nebulosa",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Western Hoolock Gibbon",
+      "scientific": "Hoolock hoolock",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Mainland Serow",
+      "scientific": "Capricornis sumatraensis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Binturong",
+      "scientific": "Arctictis binturong",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Butterflies",
+    "Orchids and lilies",
+    "Frogs"
+  ],
+  "birds": {
+    "species_count": 300,
+    "resident": [
+      {
+        "name": "Blyth's Tragopan",
+        "scientific": "Tragopan blythii"
+      },
+      {
+        "name": "Mountain Bamboo Partridge",
+        "scientific": "Bambusicola fytchii"
+      },
+      {
+        "name": "Crested Finchbill",
+        "scientific": "Spizixos canifrons"
+      },
+      {
+        "name": "Assam Laughingthrush",
+        "scientific": "Trochalopteron chrysopterum"
+      },
+      {
+        "name": "Striped Laughingthrush",
+        "scientific": "Trochalopteron virgatum"
+      },
+      {
+        "name": "Spot-breasted Scimitar Babbler",
+        "scientific": "Erythrogenys mcclellandi"
+      },
+      {
+        "name": "Naga Wren-Babbler",
+        "scientific": "Spelaeornis chocolatinus"
+      },
+      {
+        "name": "Flavescent Bulbul",
+        "scientific": "Pycnonotus flavescens"
+      },
+      {
+        "name": "Rusty-capped Fulvetta",
+        "scientific": "Schoeniparus dubius"
+      },
+      {
+        "name": "Green Cochoa",
+        "scientific": "Cochoa viridis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Amur Falcon",
+        "scientific": "Falco amurensis",
+        "kind": "passage_migrant",
+        "months_present": [
+          10,
+          11
+        ],
+        "comes_from": "Eastern Siberia and northern China, on the way to southern Africa",
+        "flyway": "Asian–East African Flyway"
+      },
+      {
+        "name": "Taiga Flycatcher",
+        "scientific": "Ficedula albicilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and north-east Asia",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Khonoma_Nature_Conservation_and_Tragopan_Sanctuary",
+      "https://datazone.birdlife.org/site/factsheet/khonoma-nature-conservation-and-tragopan-sanctuary-iba-india"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "June to September is very wet, with cloud, leeches and landslides. No official closing dates are published.",
+    "best_months": [
+      10,
+      11,
+      12,
+      3,
+      4
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://tourism.nagaland.gov.in/khonoma-village/",
+      "https://www.viacation.com/khonoma-green-village"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Khonoma village",
+      "lat": 25.65,
+      "lng": 94.03,
+      "zones": [
+        "Village office",
+        "Village walk",
+        "Guided forest walks"
+      ],
+      "nearest_railway": {
+        "name": "Dimapur",
+        "code": "DMV",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Guwahati",
+        "code": "GHY",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Dimapur",
+        "iata": "DMU",
+        "distance_km": null
+      },
+      "highway": "NH 29 from Dimapur to Kohima, then a hill road",
+      "nearest_town": "Kohima (16 to 20 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Village and forest walk with a guide",
+        "time": null,
+        "months": "Oct–May",
+        "note": "One travel guide gives 08:00 to 16:00. Birdwatchers start at first light, so agree this with your guide the evening before."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Nagaland Inner Line Permit, tourist, 30 days",
+        "indian_inr": 200,
+        "foreigner_inr": null,
+        "note": "For Indian visitors from outside the state. For foreigners, the permit website shows the current amount.",
+        "as_of": "2025"
+      },
+      {
+        "item": "Village guide",
+        "indian_inr": 500,
+        "foreigner_inr": null,
+        "note": "Said to be required, and paid at the village tourism office. Longer bird walks cost more.",
+        "as_of": "Undated travel guide"
+      },
+      {
+        "item": "Village entry and cleaning fee, per person",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "Guides give ₹30 to ₹50. No official rate is published.",
+        "as_of": null
+      }
+    ],
+    "extra_costs": "A taxi from Kohima, homestay meals and longer walks are extra. Carry cash.",
+    "advance_booking_window": null,
+    "first_step": "Get your Nagaland permit, then phone a Khonoma homestay and ask them to arrange the guide and village registration.",
+    "booking": {
+      "official_url": "https://tourism.nagaland.gov.in/khonoma-village/",
+      "authority": "Khonoma Eco-Tourism Management Committee and village council",
+      "note": "The website is for information only. Register at the village tourism office when you arrive. Indians from outside Nagaland need an Inner Line Permit from ilp.nagaland.gov.in, even for Dimapur. Foreigners need a Protected Area Permit from indianfrro.gov.in, except in a short yearly relaxation around the Hornbill Festival.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://tourism.nagaland.gov.in/khonoma-village/",
+      "https://www.viacation.com/attractions/khonoma-green-village-in-north-east",
+      "https://www.tripoto.com/kohima/places-to-visit/khonoma-village",
+      "https://eastmojo.com/nagaland/2025/12/13/nagaland-massive-wildfire-at-western-dzukou-valley-4-rescued/",
+      "https://www.easternmirrornagaland.com/it-will-take-years-to-heal-flames-in-dzkou-anguish-in-khonoma",
+      "https://www.indiatodayne.in/nagaland/story/nagaland-trekking-to-dzukou-valley-reopens-after-wildfire-contained-1348710-2026-02-19",
+      "https://ilp.nagaland.gov.in/about",
+      "https://nenow.in/north-east-news/nagaland/nagaland-revised-ilp-guidelines-fee-structure-issued-for-dimapur.html",
+      "https://www.morungexpress.com/nagaland-cm-reiterates-mandatory-ilp-for-tourists",
+      "https://www.newsonair.gov.in/mandatory-protected-area-permit-required-for-foreign-visitors-to-nagaland"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Dovipie Inn",
+        "address": "T. Khel, Khonoma",
+        "phone": "+91 70858 96732",
+        "website": null,
+        "note": "A small inn in the village."
+      },
+      {
+        "name": "Alder Cottage",
+        "address": "Khonoma village",
+        "phone": "+91 94360 77721",
+        "website": null,
+        "note": "Named by Nagaland Tourism."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Meru's Cottage",
+        "address": "Khonoma village",
+        "phone": "+91 70858 52227",
+        "website": null,
+        "note": "Homestay named by Nagaland Tourism."
+      },
+      {
+        "name": "Savino Homestay",
+        "address": "Khonoma village",
+        "phone": "+91 96126 39455",
+        "website": null,
+        "note": "Homestay named by Nagaland Tourism."
+      },
+      {
+        "name": "Megoki Homestay",
+        "address": "Khonoma village",
+        "phone": "+91 84138 20777",
+        "website": null,
+        "note": "Homestay named by Nagaland Tourism."
+      }
+    ],
+    "sources": [
+      "https://tourism.nagaland.gov.in/homestay/",
+      "https://tourism.nagaland.gov.in/hotels/",
+      "https://www.outlookindia.com/traveller/destinations/from-great-hunters-to-a-green-village-khonomas-story"
+    ]
+  },
+  "rules": [
+    "Register and take a village guide",
+    "No fires of any kind",
+    "Do not play bird calls",
+    "Ask before you photograph people or enter a home",
+    "Keep to the paths on the rice terraces",
+    "Take your plastic home"
+  ],
+  "confidence_notes": "A wildfire in December 2025, lit by trekkers who had not registered, led the village to stop the Dzükou trek from Khonoma. The main Dzükou route from the other side reopened in February 2026 with registered guides, but it is not clear if the Khonoma side did. Ask before you plan it. Fees differ between guides, so confirm them with your homestay.",
+  "research_notes": "The area is given as about 20 to 25 sq km. The hunting ban is said to cover 123 sq km. Rs 500 guide and Rs 50 sanitation fee for non-Naga visitors come from one travel listing whose exact page was not pinned down. The viacation address is the most likely one. Other fee claims: Rs 20 and Rs 10, Rs 50 and Rs 500. The BirdLife page could not be opened, so its bird facts come second hand. No tragopan location is given. Taiga Flycatcher and Amur Falcon passing over are regional knowledge. Typed as conservation reserve because the schema has no community reserve type. Nagaland homestay helpline 8132062853. CHECK 31 December 2026: Nagaland Tourism pages open and confirm the 1998 start and the phones for Alder Cottage, Meru, Savino and Megoki. Wikipedia gives 25 sq km in its table and 20 sq km set aside in 1998, so 20 was kept. Village fees have no official source. No 2026 rule for the Khonoma side of Dzukou was found."
+}

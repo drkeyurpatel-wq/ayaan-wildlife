@@ -1,0 +1,349 @@
+{
+  "slug": "barail",
+  "name": "Barail (Borail) Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area"
+  ],
+  "state": "Assam",
+  "districts": [
+    "Cachar"
+  ],
+  "center": {
+    "lat": 25.01,
+    "lng": 92.77
+  },
+  "area_sq_km": 326.24,
+  "established": 2004,
+  "summary": "Barail, also spelt Borail, is a large and steep rainforest range in southern Assam, north of Silchar. It is known for gibbons, several kinds of monkey and hornbills. There are few visitor facilities and no jeep safari. You go on foot with forest staff or a village guide, mostly along the edge of the hills. Most families will find it easiest as a day trip from Silchar.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen"
+  ],
+  "forest_notes": "Wet hill forest from about 55 to 1,500 metres, with bamboo, streams and steep slopes.",
+  "flagship_species": [
+    "Western Hoolock Gibbon",
+    "Great Hornbill"
+  ],
+  "mammals": [
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Western Hoolock Gibbon",
+      "scientific": "Hoolock hoolock",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Capped Langur",
+      "scientific": "Trachypithecus pileatus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Assamese Macaque",
+      "scientific": "Macaca assamensis",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Pig-tailed Macaque",
+      "scientific": "Macaca leonina",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Stump-tailed Macaque",
+      "scientific": "Macaca arctoides",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Slow Loris",
+      "scientific": "Nycticebus bengalensis",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Mainland Serow",
+      "scientific": "Capricornis sumatraensis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Clouded Leopard",
+      "scientific": "Neofelis nebulosa",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Golden Cat",
+      "scientific": "Catopuma temminckii",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Leopard Cat",
+      "scientific": "Prionailurus bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Burmese python",
+    "King cobra",
+    "Butterflies"
+  ],
+  "birds": {
+    "species_count": 300,
+    "resident": [
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Wreathed Hornbill",
+        "scientific": "Rhyticeros undulatus"
+      },
+      {
+        "name": "Rufous-necked Hornbill",
+        "scientific": "Aceros nipalensis"
+      },
+      {
+        "name": "Austen's Brown Hornbill",
+        "scientific": "Anorrhinus austeni"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Grey Peacock-Pheasant",
+        "scientific": "Polyplectron bicalcaratum"
+      },
+      {
+        "name": "White-cheeked Partridge",
+        "scientific": "Arborophila atrogularis"
+      },
+      {
+        "name": "Rufous-throated Partridge",
+        "scientific": "Arborophila rufogularis"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Taiga Flycatcher",
+        "scientific": "Ficedula albicilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and north-east Asia",
+        "flyway": null
+      },
+      {
+        "name": "White Wagtail",
+        "scientific": "Motacilla alba",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia, Siberia and the Himalaya",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Borail_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "April to September is very wet, with leeches and slippery slopes. The best months are October to March. No official closing dates are published.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Borail_Wildlife_Sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Silchar (base city)",
+      "lat": 24.83,
+      "lng": 92.78,
+      "zones": [
+        "Udharbond range",
+        "Kalain range",
+        "Borail Eco Camp at Indranagar"
+      ],
+      "nearest_railway": {
+        "name": "Silchar",
+        "code": "SCL",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Badarpur Junction",
+        "code": "BPB",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Silchar",
+        "iata": "IXS",
+        "distance_km": null
+      },
+      "highway": "NH 27 and NH 6 meet the Silchar area",
+      "nearest_town": "Silchar (about 40 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Walk with forest staff or a village guide",
+        "time": null,
+        "months": "Oct–Mar",
+        "note": "No official hours are published. Start early and be back in Silchar before dark."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Sanctuary entry",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "No official fee is published. Ask the Cachar forest office.",
+        "as_of": null
+      }
+    ],
+    "extra_costs": "A guide, a hired car from Silchar and any stay at the eco camp are extra.",
+    "advance_booking_window": null,
+    "first_step": "Ask the Cachar forest office in Silchar for permission, a guide and news of the Borail Eco Camp. Email dfo.t.cachar@gmail.com first, or go in person.",
+    "booking": {
+      "official_url": null,
+      "authority": "Divisional Forest Officer, Cachar Division, Silchar",
+      "note": "No official web page for visits is working now, so there is no link here. An older official list gives the Cachar forest office email as dfo.t.cachar@gmail.com and the Kalain range office as 03845-283535. Either may be out of date. The office is at Sadarghat, Silchar. Indian visitors need no Inner Line Permit for Assam.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://barakbulletin.com/cachar-forest-division-declares-borail-eco-camp-open-offers-campsites-with-night-stay-authentic-eco-experience/",
+      "https://www.indiatodayne.in/assam/story/assam-borail-eco-camp-opens-tourists-barak-river-valley-469596-2022-11-12",
+      "https://assaminfo.com/tourist-places/borail-wildlife-sanctuary-assam-travel-guide",
+      "https://assamtribune.com/assam/no-borail-sanctuary-land-diversion-for-assam-meghalaya-corridor-mallabaruah-1623545"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Borailview",
+        "address": "Park Road, Silchar",
+        "phone": "03842-248561",
+        "website": null,
+        "note": "Named on the Cachar district website."
+      },
+      {
+        "name": "Hotel Kalpataru",
+        "address": "Circuit House Road, near the bus stand, Silchar",
+        "phone": "03842-245672",
+        "website": null,
+        "note": "Named on the Cachar district website."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Prashanti Tourist Lodge, Silchar",
+        "address": "Park Road, Tarapur, Silchar",
+        "phone": "03842-232376",
+        "website": null,
+        "note": "State tourism lodge."
+      },
+      {
+        "name": "Borail Eco Camp",
+        "address": "Indranagar village, at the foot of the hills",
+        "phone": null,
+        "website": null,
+        "note": "Tents and day visits, opened in 2022. Ask the forest office whether it is open before you plan a night here."
+      }
+    ],
+    "sources": [
+      "https://assam.gov.in/citizen/atdc-properties",
+      "https://cachar.gov.in/information-services/how-to-reach",
+      "https://barakbulletin.com/cachar-forest-division-declares-borail-eco-camp-open-offers-campsites-with-night-stay-authentic-eco-experience/"
+    ]
+  },
+  "rules": [
+    "Do not enter without permission and a guide",
+    "Return to town before dark",
+    "Wear leech socks and shoes that grip",
+    "Do not copy gibbon calls or play recordings",
+    "No litter, fires or loud music",
+    "Ask village elders before you walk through a village"
+  ],
+  "confidence_notes": "Older official advice was not to stay beside the sanctuary, as facilities and security are poor. Sleep in Silchar. No fee or opening hours are published. The Borail Eco Camp may have closed since its 2022 opening, so do not travel for it without a phone call. If the forest office does not reply to your email, visit it in Silchar the day before.",
+  "research_notes": "PHONES: the state page and a travel guide print the DFO Cachar numbers as 03842-2262647 and 03842-2245648 and the Udharbond range as 03842-2281472. These have one digit more than every other Silchar number, so they look wrong and were left out. The email is from the state key officials page, which is about two years old. The eco camp used visitborail.org in 2022, burgled and due to reopen January 2023, no later news. A planned highway corridor avoids sanctuary land (December 2026). Dima Hasao is not part of the sanctuary. The Barak Bhuban sanctuary is a different place. Centre is the middle of the published lat and long range. Sun Bear is on old lists, left out. Bird total is the \"over 300\" figure. Highway wording is general map knowledge. CHECK 31 December 2026: The Forest Department sanctuary page (forest.assam.gov.in/portlets/wildlife-sanctuary) now gives \"not found\", so it was removed as a link. Facts that came from it could not be read again. The old state lodge list link is dead and was swapped for the state portal list. The key officials page that gave the email is also gone, so both contacts are marked as old. No other official page for visits was found, so the booking link is null. Centre fits the published range of 24.93 to 25.10 N and 92.46 to 93.08 E. No news of the eco camp or of visitor access was found for 2025 or 2026."
+}

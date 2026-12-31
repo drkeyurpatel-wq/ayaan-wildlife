@@ -1,0 +1,225 @@
+{
+  "slug": "beas",
+  "name": "Beas Conservation Reserve",
+  "type": "conservation_reserve",
+  "designations": [
+    "Ramsar Site (2019)"
+  ],
+  "state": "Punjab",
+  "districts": [
+    "Hoshiarpur",
+    "Gurdaspur",
+    "Amritsar",
+    "Tarn Taran",
+    "Kapurthala",
+    "Jalandhar"
+  ],
+  "center": {
+    "lat": 31.38,
+    "lng": 75.18
+  },
+  "area_sq_km": 64.29,
+  "established": 2017,
+  "alert": null,
+  "summary": "This reserve is a 185 km stretch of the Beas river, from Talwara down to Harike. It is home to India's last few Indus river dolphins. There is no gate, ticket or regular boat trip. Most visitors stop at a safe public riverbank near Beas town in winter to watch ducks, geese and waders. Dolphins are so few that you should not expect one. For an easier day of birdwatching, combine it with Harike at the southern end.",
+  "forest_types": [
+    "wetland",
+    "grassland"
+  ],
+  "forest_notes": "A wide, slow river with islands, sandbars and pools. Tall reeds and grass grow along the banks, with farmland behind.",
+  "flagship_species": [
+    "Indus River Dolphin",
+    "Gharial",
+    "Smooth-coated Otter"
+  ],
+  "mammals": [
+    {
+      "name": "Indus River Dolphin",
+      "scientific": "Platanista minor",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Hog Deer",
+      "scientific": "Axis porcinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Fishing Cat",
+      "scientific": "Prionailurus viverrinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [
+    "Gharial, brought back to the river from 2017",
+    "Golden mahseer",
+    "More than 90 kinds of fish"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibet, Mongolia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://rsis.ramsar.org/ris/2408",
+      "https://en.wikipedia.org/wiki/Beas_Conservation_Reserve",
+      "https://wwfindia.org/news_facts/feature_stories/annual_bird_census"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "No official closing dates are published. The river can rise fast and flood in the monsoon, so stay away from the banks from July to September.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://wildlife.punjab.gov.in/protected-area-detail/10020",
+      "https://www.tribuneindia.com/news/punjab/as-beas-overflows-wildlife-department-ensures-safety-of-aquatic-species"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Riverbank near Beas town (no gate)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "River Beas"
+      ],
+      "nearest_railway": {
+        "name": "Beas Junction",
+        "code": "BEAS",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Amritsar Junction",
+        "code": "ASR",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Sri Guru Ram Dass Jee International Airport, Amritsar",
+        "iata": "ATQ",
+        "distance_km": null
+      },
+      "highway": "Grand Trunk Road (Amritsar–Jalandhar)",
+      "nearest_town": "Beas"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Punjab Department of Forests and Wildlife Preservation",
+      "note": "There is no ticket, boat booking or visitor centre that we know of. Call the state wildlife office in Mohali on 0172-2298010. Ask where the public may stop by the river and if a guide can meet you.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://wildlife.punjab.gov.in/protected-area-detail/10020",
+      "https://wildlife.punjab.gov.in/protected-wetland-detail/150006",
+      "https://rsis.ramsar.org/ris/2408",
+      "https://www.wildlife.punjab.gov.in/index"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null,
+    "first_step": "Call the state wildlife office and ask for a safe public viewing spot before you set out."
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Taj Swarna, Amritsar",
+        "address": "Plot C-3, Outer Circular Road, Amritsar, Punjab 143001",
+        "phone": "+91 183 665 8000",
+        "website": "https://www.tajhotels.com/en-in/hotels/taj-amritsar",
+        "note": "City hotel in Amritsar, the easiest base for the Beas town side."
+      },
+      {
+        "name": "Hyatt Regency Amritsar",
+        "address": "Grand Trunk Road, adjoining Nexus Mall, Amritsar, Punjab 143001",
+        "phone": "+91 183 525 1234",
+        "website": "https://www.hyatt.com/hyatt-regency/en-US/atqhy-hyatt-regency-amritsar-hotel-and-spa",
+        "note": "City hotel on the Grand Trunk Road."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": [
+      "https://tajhotels.com/en-in/hotels/taj-amritsar",
+      "https://www.hyatt.com/hyatt-regency/en-US/atqhy-hyatt-regency-amritsar-hotel-and-spa/faqs"
+    ]
+  },
+  "rules": [
+    "Keep children well back from the water, as banks can collapse",
+    "Never swim or wade in the river",
+    "Do not pay a boatman to chase dolphins",
+    "Do not disturb sandbars where animals rest",
+    "Take all plastic and fishing line away"
+  ],
+  "confidence_notes": "Do not travel only for the dolphins. Recent reports say about three are left in the whole river. No official visiting hours, fee or boat service is published. The river flooded badly in 2025, so tracks and banks may have changed. Ask the wildlife office for a safe spot, and keep Harike as your backup plan.",
+  "research_notes": "Ramsar: Beas Conservation Reserve, declared 29 Aug 2017. Dolphin counts: up to 11 in 2018 press reports, three in the later survey and a July 2026 feature. A court affidavit of the Chief Wildlife Warden says a new estimation was planned for 2026; no result seen. Gharial totals differ (47 released 2017, 94 on state page). Exact release and sighting villages deliberately left out. Districts: a study says seven, five named here from general knowledge of the river, so check. Area not published clearly, so null. Geese and shelduck from a 2014 census that included the Beas. A PAU thesis counted 245 bird species, Ramsar and Wikipedia say 500+, so species_count is null. DFO in charge not confirmed. GT Road is NH 3 or NH 1 depending on source. Hotels copied from the finished Harike record and its sources.\nSecond check 2026-12-31:\n- Area set to 64.29 sq km and Jalandhar added to the districts, both from the Ramsar sheet (6,428.9 ha, six districts).\n- Office days and hours removed from the booking note, no source confirmed them.\n- 0172-2298010 confirmed on the Punjab wildlife site. A 2026 tribunal affidavit gives 0172-2298036 for the Chief Wildlife Warden.\n- Fishing has been banned in the reserve since July 2023. No 2026 closure to visitors found."
+}

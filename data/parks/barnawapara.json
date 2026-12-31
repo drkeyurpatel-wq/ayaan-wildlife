@@ -326,14 +326,100 @@
       "canter"
     ],
     "first_step": "Phone the forest office or your resort to check that safaris are running, then arrange a jeep and guide at the gate.",
-    "slots": [],
-    "prices": [],
-    "extra_costs": "There is no confirmed official fare. Quoted prices run from about ₹1,000 to ₹2,800 for a jeep, with the guide and entry extra. Agree the full price before you start.",
+    "slots": [
+      {
+        "name": "Morning, first round",
+        "time": "06:00–08:00",
+        "months": "Nov–Jun",
+        "note": "The page is undated. Winter starts may be later, so ask first.",
+        "in_months": [
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "name": "Morning, second round",
+        "time": "08:00–10:00",
+        "months": "Nov–Jun",
+        "note": null,
+        "in_months": [
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "name": "Afternoon",
+        "time": "15:00–17:00",
+        "months": "Nov–Feb",
+        "note": null,
+        "in_months": [
+          11,
+          12,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "Afternoon",
+        "time": "16:00–18:00",
+        "months": "Mar–Jun",
+        "note": null,
+        "in_months": [
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": 30,
+        "foreigner_inr": 200,
+        "note": "May have gone up since the page was written.",
+        "as_of": "Forest Department sanctuary page, undated"
+      },
+      {
+        "item": "Safari fee, per person",
+        "indian_inr": 25,
+        "foreigner_inr": null,
+        "note": "Children up to 12 pay ₹15. This is not the price of a jeep. The jeep and guide are charged separately.",
+        "as_of": "Forest Department sanctuary page, undated"
+      },
+      {
+        "item": "Car or gypsy entry, per vehicle",
+        "indian_inr": 60,
+        "foreigner_inr": null,
+        "note": "Motorcycle ₹30, bus ₹300.",
+        "as_of": "Forest Department sanctuary page, undated"
+      },
+      {
+        "item": "Still camera",
+        "indian_inr": 30,
+        "foreigner_inr": null,
+        "note": "Video camera ₹300.",
+        "as_of": "Forest Department sanctuary page, undated"
+      }
+    ],
+    "extra_costs": "A guide is compulsory. There is no confirmed official fare for hiring a jeep. Quoted prices run from about ₹1,000 to ₹2,800, with the guide and entry extra. Agree the full price before you start.",
     "advance_booking_window": null,
     "booking": {
-      "official_url": "https://www.forest.cg.gov.in/posts/online-booking",
+      "official_url": "https://www.forest.cg.gov.in/barnawapara/",
       "authority": "Chhattisgarh Forest Department (Baloda Bazar Forest Division)",
-      "note": "The Forest Department page links to online tickets for this sanctuary, but the ticket site has shown a notice that bookings are paused. Plan to arrange the jeep and guide at the gate. Forest office, Baloda Bazar: 07727-223526. For the resort inside the sanctuary, call state tourism: 1800 102 6415.",
+      "note": "This Forest Department page gives fees and timings. Its booking link leads to a separate ticket site that has shown a notice that bookings are paused, so plan to arrange the jeep and guide at the gate. Forest office, Baloda Bazar: 07727-223526. For the resort inside the sanctuary, call state tourism: 1800 102 6415.",
       "confirmed_official": true,
       "online": false
     },
@@ -347,10 +433,12 @@
       "https://www.patrika.com/baloda-bazar-news/barnawapara-jungle-safari-closed-for-18-days-21062606",
       "https://india-guide.in/destinations/barnawapara/timings/",
       "https://india-guide.in/destinations/barnawapara/wildlife/",
-      "https://tourism.cgstate.gov.in/"
+      "https://tourism.cgstate.gov.in/",
+      "https://www.forest.cg.gov.in/barnawapara/"
     ],
     "collected_on": "2026-12-31",
-    "last_verified": null
+    "last_verified": null,
+    "compared_on": "2026-12-31"
   },
   "stays": {
     "premium": [],
@@ -385,6 +473,6 @@
     "No plastic or litter",
     "No loud music"
   ],
-  "confidence_notes": "We could not confirm whether the village protest started again after 11 December 2026, so call the forest office or your resort first. Jeep fares are not fixed, and villagers have asked for a set price, so agree it in advance. Published safari hours differ. Mornings start between about 06:00 and 07:00 and afternoons between 14:30 and 15:00, so ask for the exact time.",
-  "research_notes": "Online tickets: Wikipedia names bwsanctuary.com, whose page says all bookings are paused by the department. The state forest page has a 'Book Online Ticket for Barnawapara Sanctuary' link whose target could not be seen, so the forest page is used as the official link. Fares seen: 1,500 small and 2,000 big gypsy plus 500 guide (Wanderlog), 1,000/2,500 Indian/foreign per jeep (India Guide), 1,300-2,800 elsewhere; old Outlook page has entry 30/200. Hours elsewhere: 06:00-10:00 and 15:00-18:00. The third gate is spelt Bakrid in an English report and Pakrid in Hindi. The statewide order reopened reserves on 1 October 2026 but local reports say the season starts 1 November, so October is left out. Sanctuary office numbers were only in an unofficial directory (not shown). Hareli Eco Resort contact numbers on a private travel site differ; the state helpline is used. Muba's Machaan phones in an old Outlook article were a named person's mobiles, so left out. The state services page mentions forest cottages with online booking, now paused. Mahasamund station code not sourced; 45 and 100 km are distances to the towns from Wikipedia. Highway number not sourced (probably NH 53). Blackbuck: about 190 in 2025, 200 in April 2026; two or three died in November 2026. Wild buffalo kept for reintroduction are not listed as visitors cannot count on them. Tiger status not checked with a source. No gate coordinates.\nChecked 2026-12-31: safari slots removed. Three travel guides give three different sets of hours and no official one was found.\nChecked 2026-12-31: forest division office 07727-223526 added from the Baloda Bazar district website (balodabazar.gov.in). The listing is about two years old.\nChecked 2026-12-31: booking link confirmed: forest.cg.gov.in and services.india.gov.in both list tickets for this sanctuary, and the ticket site says all bookings are paused.\nChecked 2026-12-31: protest dates confirmed (ETV, Patrika). Nothing found after 11 December 2026, so the alert stays."
+  "confidence_notes": "We could not confirm whether the village protest started again after 11 December 2026, so call the forest office or your resort first. The fees and hours come from a Forest Department page with no date and may have changed, so confirm both. Other guides give later morning starts. The page gives no jeep price, and villagers have asked for a set fare, so agree it in advance.",
+  "research_notes": "Online tickets: Wikipedia names bwsanctuary.com, whose page says all bookings are paused by the department. The state forest page has a 'Book Online Ticket for Barnawapara Sanctuary' link whose target could not be seen, so the forest page is used as the official link. Fares seen: 1,500 small and 2,000 big gypsy plus 500 guide (Wanderlog), 1,000/2,500 Indian/foreign per jeep (India Guide), 1,300-2,800 elsewhere; old Outlook page has entry 30/200. Hours elsewhere: 06:00-10:00 and 15:00-18:00. The third gate is spelt Bakrid in an English report and Pakrid in Hindi. The statewide order reopened reserves on 1 October 2026 but local reports say the season starts 1 November, so October is left out. Sanctuary office numbers were only in an unofficial directory (not shown). Hareli Eco Resort contact numbers on a private travel site differ; the state helpline is used. Muba's Machaan phones in an old Outlook article were a named person's mobiles, so left out. The state services page mentions forest cottages with online booking, now paused. Mahasamund station code not sourced; 45 and 100 km are distances to the towns from Wikipedia. Highway number not sourced (probably NH 53). Blackbuck: about 190 in 2025, 200 in April 2026; two or three died in November 2026. Wild buffalo kept for reintroduction are not listed as visitors cannot count on them. Tiger status not checked with a source. No gate coordinates.\nChecked 2026-12-31: safari slots removed. Three travel guides give three different sets of hours and no official one was found.\nChecked 2026-12-31: forest division office 07727-223526 added from the Baloda Bazar district website (balodabazar.gov.in). The listing is about two years old.\nChecked 2026-12-31: booking link confirmed: forest.cg.gov.in and services.india.gov.in both list tickets for this sanctuary, and the ticket site says all bookings are paused.\nChecked 2026-12-31: protest dates confirmed (ETV, Patrika). Nothing found after 11 December 2026, so the alert stays.\nOFFICIAL PAGES OPENED 2026-12-31: forest.cg.gov.in/barnawapara opened. It gives the tariff and timings now shown (content looks about 2022): 1 November to 30 June, two morning rounds, one evening round, entry 30/200, safari 25 per person, guide compulsory, no gypsy hire price, rooms 250 to 6,000. June is cut short by the state closure from mid-June. Its booking link goes to bwsanctuary.com, which did not load. The department's booking list links to this same page, so it is now the official link; online stays false. This replaces the earlier entry that said no official hours were found.\nSECOND CHECK 2026-12-31: tariff tables re-read. Hours, entry 30 and 200, vehicle entry and camera fees match. The 25 rupee 'Safari Charges' line had been shown as a ride in a department vehicle. That was a misreading: the page lists safari charges, vehicle and guide charges separately, and leaves the gypsy price blank. Item renamed. Page is undated, so last_verified stays null. The page gives 105 km from Raipur airport and 115 km from Raipur station to the sanctuary."
 }

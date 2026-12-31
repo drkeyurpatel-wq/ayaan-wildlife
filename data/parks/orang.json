@@ -339,8 +339,8 @@
         "item": "Park entry, per person",
         "indian_inr": 50,
         "foreigner_inr": 500,
-        "note": "From travel guides, not an official list.",
-        "as_of": "Undated travel guides"
+        "note": null,
+        "as_of": "Park website, undated"
       },
       {
         "item": "Jeep safari, per jeep (up to 6 people)",
@@ -350,15 +350,17 @@
         "as_of": "Undated travel guides"
       }
     ],
-    "extra_costs": "Vehicle and camera charges apply but the current amounts are not confirmed. Ask when you book.",
+    "extra_costs": "Road toll ₹300 a trip and a security guard ₹100 per vehicle. A guard for the elephant ride costs ₹50. Still camera ₹50. Video camera ₹500 for Indians and ₹1,000 for foreigners. Professional still cameras cost ₹500 and ₹2,000.",
     "advance_booking_window": null,
     "booking": {
-      "official_url": "https://sewasetu.assam.gov.in/site/service-apply/online-safari-booking-orang-national-park-tiger-reserve",
+      "official_url": "https://orangnptr.in/",
       "authority": "Assam Forest Department (Mangaldoi Wildlife Division)",
-      "note": "Sewa Setu is the Assam government's own services portal and lists safari booking for Orang. The park also has its own site, https://orangnptr.in/, with a booking line at +91 93652 39560. Division office: 03713-230022. Private vehicles are not allowed on safari. No special entry permit is needed for Assam.",
+      "note": "Book on orangnptr.in, the park's own website. You must register first. One ticket covers up to 5 jeep seats or 3 elephant seats. Phone: +91 93652 39560. Email: dfo.mangaldoiwl@gmail.com. The state's Sewa Setu portal also lists safari booking for Orang. Private vehicles are not allowed on safari. No special entry permit is needed for Assam.",
       "confirmed_official": true
     },
     "sources": [
+      "https://orangnptr.in/faq",
+      "https://orangnptr.in/contact-us",
       "https://sewasetu.assam.gov.in/site/service-apply/online-safari-booking-orang-national-park-tiger-reserve",
       "https://orangnptr.in/",
       "https://sentinelassam.com/north-east-india-news/assam-news/orang-national-park-and-tiger-reserve-onptr-website-launched-626748",
@@ -370,7 +372,8 @@
       "https://forest.assam.gov.in/frontimpotentdata/accomodation-in-around-orang-national-park"
     ],
     "collected_on": "2026-12-30",
-    "last_verified": null
+    "last_verified": null,
+    "compared_on": "2026-12-31"
   },
   "stays": {
     "premium": [],
@@ -426,6 +429,6 @@
     "Stay in the vehicle except where the guard allows",
     "Stay quiet near rhinos and keep your distance"
   ],
-  "confidence_notes": "Elephant rides were announced for 2026-27 after a year without them, so check that they are running. Only the elephant rate is official, so ask for the full cost of entry, jeep, guard and vehicle when you book. The 2027 closing date is not confirmed, so check before planning a visit in May. Some phone numbers for stays are several years old, so call well before you travel.",
-  "research_notes": "PHONES are barred inside the park from the 2026-27 season, so bring a separate camera and ask where phones can be left. ELEPHANT RIDES were announced for 2026-27 after a year without them; check they are running. FEES: only the elephant rate comes from a state notification. Entry fees are from travel guides and jeep rates vary a lot, so ask for the full cost, including guard and vehicle charges, when booking. STAYS: some phone numbers are several years old, and no premium stay was confirmed near the park; Tezpur has more hotels. AREA: the figure is for the original national park. The tiger reserve is much larger, at about 504 sq km, and additions to the park have been announced. Map positions are approximate. Bird months and origins are typical for the region, not taken from a park calendar."
+  "confidence_notes": "Entry, toll and camera prices come from the park's own website, but its list has no date and still shows an old elephant fare of ₹450. The newer state rate is ₹1,200. It does not show the jeep hire or the times, so ask for both when you book. Elephant rides were announced for 2026-27 after a year without them, so check they are running. The 2027 closing date is not confirmed.",
+  "research_notes": "PHONES are barred inside the park from the 2026-27 season, so bring a separate camera and ask where phones can be left. ELEPHANT RIDES were announced for 2026-27 after a year without them; check they are running. FEES: only the elephant rate comes from a state notification. Entry fees are from travel guides and jeep rates vary a lot, so ask for the full cost, including guard and vehicle charges, when booking. STAYS: some phone numbers are several years old, and no premium stay was confirmed near the park; Tezpur has more hotels. AREA: the figure is for the original national park. The tiger reserve is much larger, at about 504 sq km, and additions to the park have been announced. Map positions are approximate. Bird months and origins are typical for the region, not taken from a park calendar. OFFICIAL PAGES READ 31 Dec 2026: orangnptr.in/faq (site footer 2022) lists entry 50/500, toll 300, guard 100, elephant 450/1000 (superseded by state order of 1 Nov 2025). Contact page gives +91-9365239560 and the Book Now link."
 }

@@ -1,0 +1,199 @@
+{
+  "slug": "bakhira",
+  "name": "Bakhira Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Ramsar Site (2021)",
+    "Important Bird Area"
+  ],
+  "state": "Uttar Pradesh",
+  "districts": [
+    "Sant Kabir Nagar"
+  ],
+  "center": {
+    "lat": 26.91,
+    "lng": 83.1
+  },
+  "area_sq_km": 29,
+  "established": 1990,
+  "alert": null,
+  "summary": "Bakhira is a huge natural lake in the plains west of Gorakhpur. It is known for the grey-headed swamphen, a big purple-blue bird with red legs that people here call Kaima. In winter, tens of thousands of ducks and other waterbirds join in. There is no jeep safari. You watch from the lakeside near Bakhira village, on foot, with binoculars. Facilities are basic today, but the state has announced plans to develop it for visitors.",
+  "forest_types": [
+    "wetland"
+  ],
+  "forest_notes": "A wide, shallow floodplain lake with reeds, lotus and floating plants. Villages and fields surround it.",
+  "flagship_species": [
+    "Grey-headed Swamphen",
+    "Ferruginous Duck",
+    "Red-crested Pochard"
+  ],
+  "mammals": [
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [
+    "More than 30 kinds of fish"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Grey-headed Swamphen",
+        "scientific": "Porphyrio poliocephalus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Ferruginous Duck",
+        "scientific": "Aythya nyroca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Red-crested Pochard",
+        "scientific": "Netta rufina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bakhira_Sanctuary",
+      "https://rsis.ramsar.org/ris/2465",
+      "https://www.keybiodiversityareas.org/site/factsheet/18416"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "No official closing dates are published. November to January is best, and birds stay into March. The lake spreads out in the monsoon.",
+    "best_months": [
+      11,
+      12,
+      1
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://upecoboard.up.gov.in/en/article/bakhira-bird-sanctuary",
+      "https://en.wikipedia.org/wiki/Bakhira_Sanctuary"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Bakhira village lakeside",
+      "lat": 26.91,
+      "lng": 83.1,
+      "zones": [
+        "Lake edge"
+      ],
+      "nearest_railway": {
+        "name": "Khalilabad",
+        "code": "KLD",
+        "distance_km": 21
+      },
+      "major_railway": {
+        "name": "Gorakhpur Junction",
+        "code": "GKP",
+        "distance_km": 44
+      },
+      "nearest_airport": {
+        "name": "Gorakhpur",
+        "iata": "GOP",
+        "distance_km": 55
+      },
+      "highway": "NH 27, then the Khalilabad–Bansi road",
+      "nearest_town": "Bakhira"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Uttar Pradesh Forest Department, Divisional Forest Officer, Sant Kabir Nagar",
+      "note": "There is no online booking that we know of. Call the forest office on Mehdawal Road, Khalilabad, on 05547-282552 to ask about hours, any fee and where to stand for the best view.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://upecoboard.up.gov.in/en/article/bakhira-bird-sanctuary",
+      "https://sknagar.nic.in/divisions/other-district-officer/",
+      "https://www.amarujala.com/uttar-pradesh/sant-kabir-nagar/gifts-of-the-tameshwarnath-corridor-bakhira-eco-tourism-and-a-critical-care-unit-to-be-received-khalilabad-news-c-209-1-sgkp1039-155356-2026-08-11"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null,
+    "first_step": "Call the Khalilabad forest office for hours and the best viewing point, then go early on a winter morning."
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Sony International",
+        "address": "Khalilabad, Sant Kabir Nagar, Uttar Pradesh",
+        "phone": null,
+        "website": "https://sknagar.nic.in/accommodation/",
+        "note": "Listed by the district website, about 20 km from the lake. We have no confirmed phone number."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://sknagar.nic.in/accommodation/"
+    ]
+  },
+  "rules": [
+    "Keep quiet and wear dull colours",
+    "Stay on firm paths, as lake edges can be soft and deep",
+    "Do not feed or chase birds",
+    "Take all litter back with you",
+    "Report sick or dead birds to staff and do not touch them"
+  ],
+  "confidence_notes": "No official opening hours, fee or boat timetable is published. Some travel websites say entry is free from 4 am to 10 pm, but do not rely on that. Visit in daylight only. Plans for an eco-tourism centre were reported in 2026, so ask what is open. If a villager offers a boat, check that it is allowed and has life jackets.",
+  "research_notes": "Established 1980 (Wikipedia) versus 1990 (state board, KBA). Only species named by the Ramsar page or Wikipedia are listed; the WII project report has a full checklist not seen. 40,000+ winter waterbirds and about 5,000 swamphens come from published site descriptions. Distances to Khalilabad 18 to 21 km, Gorakhpur airport 49 to 55 km. Mammals are ordinary farmland animals, not from an official list. NH 27 was old NH 28. Hotel star level unknown, placed under budget by guess of type. Office spelled Mehadawal Road on the district page.\nSecond check 2026-12-31:\n- Established changed from 1980 (Wikipedia) to 1990 (state board, Ramsar and KBA).\n- Gorakhpur airport changed from 49 to 55 km, the state board figure.\n- Price row removed: it had no price, only the fee of another sanctuary.\n- 05547-282552 confirmed on the Sant Kabir Nagar district website. Mammals still have no official list."
+}

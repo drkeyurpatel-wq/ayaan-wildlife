@@ -42,9 +42,12 @@ came from in `sources`. If something cannot be found, leave it `null` and say so
 
 ## State of the data
 
-All 244 parks were researched from web search results, not from a full read of
-each official page, so prices, timings and phone numbers still need one check against
-the official source. Each park page lists what could not be confirmed.
+The records began with web search results. The 224 older parks that had an official page were then compared
+with it on 31 December 2026, and the 111 newest were checked by a second reader. `safari.last_verified` is set
+only where a current official page confirmed the timings, prices and booking link together. For the rest,
+prices, timings and phone numbers still need a check against the official source.
+No guide may link to a site in `data/unsafe-sites.json`: `npm run check-data` refuses it.
+Each park page lists what could not be confirmed.
 
 ## Adding a photo
 

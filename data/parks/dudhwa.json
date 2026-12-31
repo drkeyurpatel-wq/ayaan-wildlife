@@ -450,9 +450,9 @@
     "slots": [
       {
         "name": "Morning",
-        "time": "about 07:00–10:00",
+        "time": "07:00–10:00",
         "months": "Winter (Nov – Feb)",
-        "note": "From official UP ecotourism pages. Private operators quote 06:30–09:30 or 06:00–10:00.",
+        "note": "Private operators quote 06:30–09:30 or 06:00–10:00.",
         "in_months": [
           1,
           2,
@@ -474,7 +474,7 @@
       },
       {
         "name": "Morning",
-        "time": "about 06:00–09:00",
+        "time": "06:00–09:00",
         "months": "Summer (Mar – 15 Jun)",
         "note": null,
         "in_months": [
@@ -488,7 +488,7 @@
         "name": "Evening",
         "time": "from 16:30 until before sunset",
         "months": "Summer (Mar – 15 Jun)",
-        "note": null,
+        "note": "Last entry is given as 16:00 for the evening shift, so arrive by then.",
         "in_months": [
           3,
           4,
@@ -502,15 +502,15 @@
         "item": "Jeep safari, per vehicle (up to 7 people), starting from the national park",
         "indian_inr": 4000,
         "foreigner_inr": null,
-        "note": "Guide fee and road fee included; park entry fee charged separately (amount not found). An older version of the official page shows ₹3,600.",
-        "as_of": "Government tariff page, December 2026; no year stated"
+        "note": "Guide and road fees are included. Entry is extra, and 18% GST is added when you book online. An older official page shows ₹3,600.",
+        "as_of": "State booking and tariff pages, undated, seen December 2026"
       },
       {
         "item": "Jeep safari, per vehicle (up to 7 people), starting from Dudhwa Tourism Premises",
         "indian_inr": 5000,
         "foreigner_inr": null,
-        "note": "Guide and road fee included; entry fee separate. Older page shows ₹4,500.",
-        "as_of": "Year not stated on the page"
+        "note": "Guide and road fees are included. Entry is extra, and 18% GST is added when you book online. An older official page shows ₹4,500.",
+        "as_of": "State booking and tariff pages, undated, seen December 2026"
       },
       {
         "item": "Jeep safari, per person, offline booking (from the park / from Dudhwa Tourism Premises)",
@@ -520,6 +520,20 @@
         "as_of": "Year not stated on the page"
       },
       {
+        "item": "Entry, per adult, per trip",
+        "indian_inr": 250,
+        "foreigner_inr": 2000,
+        "note": "Paid on top of the safari price.",
+        "as_of": "State tariff page, undated, seen December 2026"
+      },
+      {
+        "item": "Entry, per child aged 5 or over, per trip",
+        "indian_inr": 100,
+        "foreigner_inr": 1400,
+        "note": null,
+        "as_of": "State tariff page, undated, seen December 2026"
+      },
+      {
         "item": "Forest cottage at Dudhwa, per night (single / double occupancy)",
         "indian_inr": 4500,
         "foreigner_inr": 12600,
@@ -527,23 +541,24 @@
         "as_of": "Year not stated on the page"
       }
     ],
-    "extra_costs": "Park entry is charged on top of the safari fee. We did not find the amount, or any foreigner rate. Dudhwa National Park and Kishanpur sanctuary need separate tickets, and tickets cannot be cancelled once sold.",
+    "extra_costs": "Entry is charged for each person on each trip, on top of the safari. Camera charges are separate and the amount is not published. Dudhwa National Park and Kishanpur sanctuary need separate tickets, and tickets cannot be cancelled once sold.",
     "advance_booking_window": null,
     "booking": {
       "official_url": "https://upecotourism.in/OnlySafariBooking.aspx",
       "authority": "Uttar Pradesh Eco-Tourism / UP Forest Corporation (Government of Uttar Pradesh)",
-      "note": "Choose the location (Dudhwa, Kishanpur or Katarniaghat), date, number of vehicles and shift. A second government site, ecotourism.up.gov.in, also shows the prices. Some private sites look official.",
+      "note": "Choose the place (Dudhwa, Kishanpur or Katarniaghat), date, number of vehicles and shift. The state wildlife site, ecotourism.up.gov.in, shows the same safari prices and the entry fees. Forest corporation office for Dudhwa, in Lakhimpur Kheri: 05872-252055. Some private sites look official.",
       "confirmed_official": true
     },
     "sources": [
       "https://upecotourism.in/DudhwaTariff.aspx",
       "https://ecotourism.up.gov.in/Zoo/DudhwaNationalParktarrif",
       "https://upecotourism.in/OnlySafariBooking.aspx",
-      "https://www.upecotourism.in/DudhwaNationalPark.aspx",
-      "http://www.upforest.gov.in/StaticPages/kishanpurwildlife_Faq.aspx"
+      "http://www.upforest.gov.in/StaticPages/kishanpurwildlife_Faq.aspx",
+      "https://upecotourism.in/DudhwaNationalPark.aspx"
     ],
     "last_verified": null,
-    "collected_on": "2026-12-30"
+    "collected_on": "2026-12-30",
+    "compared_on": "2026-12-31"
   },
   "stays": {
     "premium": [
@@ -582,7 +597,7 @@
       {
         "name": "Dudhwa Forest Rest House / forest cottages (Dudhwa Tourist Complex)",
         "address": "Dudhwa Tourist Complex, Dudhwa National Park, Lakhimpur Kheri",
-        "phone": null,
+        "phone": "05872-252055",
         "website": "https://upecotourism.in/DudhwaTariffAcc.aspx",
         "note": "Government cottages: ₹4,500 single / ₹4,900 double per night for Indians, ₹12,600 / ₹14,400 for foreigners; 10-bed dormitory ₹10,000. Basic rooms, booked through UP Eco-Tourism."
       },
@@ -608,6 +623,6 @@
     "Do not get down from the vehicle; keep to the marked routes",
     "No plastic, no loud noise, no feeding animals"
   ],
-  "confidence_notes": "Government pages show three versions of the safari prices and none gives the season, so check the amount when you book. We could not find the park entry fee, the camera fee, a safari rate for foreign visitors, a weekly closed day or a booking office phone number. The opening and closing dates change from year to year, and nearby parks now stay open until 30 June, so check before a trip in early November or late June. Very few trains run to Dudhwa station, so Shahjahanpur or Lucknow is more practical.",
-  "research_notes": "PRICES: three versions of the official tariff were seen (₹3,600/₹4,500, ₹4,000/₹800 per person, and ₹4,000/₹5,000 per vehicle); the newest-looking one is used but no page states the season/year. Park entry fee, camera fee and any separate foreigner safari rate were NOT found (the availability page has an Indian/Foreigner column, text cut off). Private sites quote ₹5,000–28,300 and are not used. SEASON: the older forest department page says 15 Nov – 15 Jun, but local operators report that 2026-27 opened on 1 November, as at Pilibhit and Katarniaghat; in some years the opening date has been moved, so check. Weekly closure not found. TIMINGS: official pages give approximate winter/summer times; operators differ (06:30–09:30, 06:00–10:00). Booking office phone and advance booking window not found. GATES: coordinates are approximate (not surveyed); the UP Forest FAQ names entry points as 'Dudhwa Tourism, Belrayan Range Gate and Kataiya Gate' — these were not separately mapped. Station codes DDW, MLN, SPN, BRK are from memory and unverified; Bichia's code, all Kishanpur/Katarniaghat distances and highway numbers were not found. The line through Dudhwa station has very few trains, so Shahjahanpur or Lucknow is the practical railhead. Lucknow airport distance varies 228–250 km between sources. AREA: 490 sq km is the national park alone (commonly cited; tiger reserve with Kishanpur and Katarniaghat is far larger); established 1977 as national park, tiger reserve 1987 — not checked against an official page. Boat safari applies to Katarniaghat (Girwa river) and is from general knowledge. BIRDS: 330 species and the florican/francolin facts are from BirdLife; other sources say 350+ (park) or 550 (whole reserve). Migrant species list, months and origins are from general knowledge of Terai wetlands, not a park checklist. STAYS: only Jaagir Manor has a confirmed address and phone; ratings for budget stays could not be verified; no Palia Kalan homestay with contact details was found."
+  "confidence_notes": "The state price pages do not say which season they cover, so check the total when you book. A safari rate for foreign visitors, the camera fee and any weekly closed day are not published. The opening and closing dates change from year to year, and nearby parks now stay open until 30 June, so check before a trip in early November or late June. Very few trains run to Dudhwa station, so Shahjahanpur or Lucknow is more practical.",
+  "research_notes": "PRICES: three versions of the official tariff were seen (₹3,600/₹4,500, ₹4,000/₹800 per person, and ₹4,000/₹5,000 per vehicle); the newest-looking one is used but no page states the season/year. Park entry fee, camera fee and any separate foreigner safari rate were NOT found (the availability page has an Indian/Foreigner column, text cut off). Private sites quote ₹5,000–28,300 and are not used. SEASON: the older forest department page says 15 Nov – 15 Jun, but local operators report that 2026-27 opened on 1 November, as at Pilibhit and Katarniaghat; in some years the opening date has been moved, so check. Weekly closure not found. TIMINGS: official pages give approximate winter/summer times; operators differ (06:30–09:30, 06:00–10:00). Booking office phone and advance booking window not found. GATES: coordinates are approximate (not surveyed); the UP Forest FAQ names entry points as 'Dudhwa Tourism, Belrayan Range Gate and Kataiya Gate' — these were not separately mapped. Station codes DDW, MLN, SPN, BRK are from memory and unverified; Bichia's code, all Kishanpur/Katarniaghat distances and highway numbers were not found. The line through Dudhwa station has very few trains, so Shahjahanpur or Lucknow is the practical railhead. Lucknow airport distance varies 228–250 km between sources. AREA: 490 sq km is the national park alone (commonly cited; tiger reserve with Kishanpur and Katarniaghat is far larger); established 1977 as national park, tiger reserve 1987 — not checked against an official page. Boat safari applies to Katarniaghat (Girwa river) and is from general knowledge. BIRDS: 330 species and the florican/francolin facts are from BirdLife; other sources say 350+ (park) or 550 (whole reserve). Migrant species list, months and origins are from general knowledge of Terai wetlands, not a park checklist. STAYS: only Jaagir Manor has a confirmed address and phone; ratings for budget stays could not be verified; no Palia Kalan homestay with contact details was found. CHECKED ON OFFICIAL PAGES 2026-12-31: ecotourism.up.gov.in tariff: safari 4,000/5,000, entry 250/2,000 adult and 100/1,400 child 5+, shifts and phones. Booking page shows the same prices plus 9% CGST and 9% SGST. upecotourism.in/DudhwaTariff.aspx still shows 3,600/4,500. Season on the state page is still 15 Nov to 15 Jun. SECOND CHECK 2026-12-31: state tariff page reread; safari, entry, cottage prices and shifts match. It prints 05278-252106 for the Field Director and 05872-252055 for the corporation office, both in Lakhimpur Kheri. 05278 is not the Lakhimpur code, so that number looks like a misprint and was replaced. Prices on the booking page did not load, and the tariff page is undated while a sister page shows 3,600 and 4,500, so last_verified stays null."
 }

@@ -1,0 +1,210 @@
+{
+  "slug": "abohar",
+  "name": "Abohar Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Punjab",
+  "districts": [
+    "Fazilka"
+  ],
+  "center": {
+    "lat": 30.03,
+    "lng": 74.34
+  },
+  "area_sq_km": 186.5,
+  "established": 1975,
+  "alert": null,
+  "summary": "Abohar is not a fenced park. It is open farmland across 13 Bishnoi villages, where people have protected blackbuck for generations. There is no jeep safari and no single gate. You drive slowly along village roads in your own or a hired car, stop on public roads and look across the fields for blackbuck and nilgai. Blackbuck numbers have fallen sharply, so treat it as a quiet countryside drive and a chance to meet the community that guards them.",
+  "forest_types": [
+    "thorn_scrub",
+    "grassland"
+  ],
+  "forest_notes": "Mostly farm fields with scattered kikar, neem and siris trees. The land belongs to the villages, not to the forest department.",
+  "flagship_species": [
+    "Blackbuck",
+    "Nilgai"
+  ],
+  "mammals": [
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "Black Francolin",
+        "scientific": "Francolinus francolinus"
+      },
+      {
+        "name": "Rose-ringed Parakeet",
+        "scientific": "Psittacula krameri"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Abohar_Wildlife_Sanctuary",
+      "https://www.indianetzone.com/abohar_wildlife_sanctuary",
+      "https://vajiramandravi.com/current-affairs/abohar-wildlife-sanctuary/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "No official closing dates are published. October to March is the pleasant time. Summer here is extremely hot.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://fazilka.nic.in/tourist-place/black-buck-sanctuary-abohar/",
+      "https://wildlife.punjab.gov.in/protected-area-detail/10008"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Bishnoi villages south of Abohar (no single gate)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Village roads and farmland"
+      ],
+      "nearest_railway": {
+        "name": "Abohar Junction",
+        "code": "ABS",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Bathinda Junction",
+        "code": "BTI",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bathinda",
+        "iata": "BUP",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Abohar"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [],
+    "prices": [],
+    "extra_costs": "Hire a car with a driver in Abohar for a half day.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Punjab Department of Forests and Wildlife Preservation, DFO (Wildlife), Ferozepur",
+      "note": "There is no booking website and no published fee. Call the wildlife office in Ferozepur on 01632-279412 or 8872411400 before you travel. Ask if you need permission, which villages to drive through and who can guide you. Avoid websites that sell safari tickets for Abohar.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://fazilka.nic.in/tourist-place/black-buck-sanctuary-abohar/",
+      "https://wildlife.punjab.gov.in/protected-area-detail/10008",
+      "https://www.wildlife.punjab.gov.in/index",
+      "https://forest.punjab.gov.in/en/organogram/general-contact/",
+      "https://wildlife.punjab.gov.in/organisation_chart_detail"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null,
+    "first_step": "Call the wildlife office in Ferozepur, then drive the village roads early in the morning with a local guide."
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Kanchan Tara",
+        "address": "College Road, Abohar, Punjab",
+        "phone": null,
+        "website": null,
+        "note": "On the state tourism list. We have no confirmed phone number."
+      },
+      {
+        "name": "Hotel Home Steads",
+        "address": "Abohar Road, NH 10, near City Garden, Abohar, Punjab",
+        "phone": null,
+        "website": null,
+        "note": "On the state tourism list. We have no confirmed phone number."
+      },
+      {
+        "name": "Hotel Picadli",
+        "address": "Near the bus stand, Abohar, Punjab",
+        "phone": null,
+        "website": null,
+        "note": "On the state tourism list. We have no confirmed phone number."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://punjabtourism.punjab.gov.in/punjab-district-hotel/fazilka-hotel-list.pdf"
+    ]
+  },
+  "rules": [
+    "Stay on public roads and tracks",
+    "Ask before you enter any field",
+    "Do not chase, call or feed the blackbuck",
+    "Drive slowly, as animals cross the road",
+    "Ask people before you photograph them"
+  ],
+  "confidence_notes": "Official pages do not give hours or a fee, and guides disagree on whether you need permission, so call the wildlife office first. A recent report said only about 100 blackbuck were found inside the sanctuary, far below the older count of more than 3,000. You may see few or none. Sources place it 8 to 15 km from Abohar.",
+  "research_notes": "Tribune, June 2025: sharp decline, about 100 seen in a recent count, method unknown; Wikipedia gives 3,500 (2011) and 3,273 (2017). If the low count is right, 'medium' may be generous. Area 46,513 acres = about 188 sq km; 186.5 from Wikipedia's 18,650 ha. Sanctuary status 1975 and again 2000. Blogs say open 24 hours; one says special permit. Official chart also lists a mobile 8872411400 for DFO (Wildlife) Ferozepur. Old NH 10 number is as printed in the hotel list. Hotel phones in that list were garbled. Bathinda airport flight status not checked. Birds from general guides only, partridge species names not official.\nSecond check 2026-12-31:\n- Blackbuck chance cut from medium to low, to match the count of about 100.\n- Landline changed from 01632-220698 to 01632-279412, the number the wildlife department's own home page gives for the DFO (Wildlife). The forest department's general contact page still gives 220698, which the Ferozepur district list gives for the forest officer. All official pages agree on the office mobile 8872411400, so it was added.\n- Centre, area, 1975 and 13 villages match other sources. No 2026 closure or permit rule found."
+}

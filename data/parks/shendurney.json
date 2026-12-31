@@ -356,7 +356,7 @@
       "walking",
       "jeep"
     ],
-    "first_step": "Phone the Shendurney booking office to ask which boats and treks are running, then book.",
+    "first_step": "Phone the Shendurney booking office on 8547602931 to ask which boats and treks are running, then book.",
     "slots": [
       {
         "name": "Boat and jeep trips",
@@ -376,7 +376,14 @@
         "item": "Forest Department boat, half an hour, whole boat (up to 8 people)",
         "indian_inr": 2000,
         "foreigner_inr": null,
-        "note": "Charged per boat, not per person. A one-hour trip for 8 people starts at ₹3,000.",
+        "note": "Charged per boat, not per person. Ask if this shorter trip is running.",
+        "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
+      },
+      {
+        "item": "Forest Department boat safari, one hour, group of 5",
+        "indian_inr": 2950,
+        "foreigner_inr": 5900,
+        "note": "Each extra person pays ₹590 (Indian) or ₹1,180 (foreign). At most 10 people. Marked as not available in December 2026.",
         "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
       },
       {
@@ -414,22 +421,23 @@
       "official_url": "https://ecotourism.forest.kerala.gov.in/",
       "authority": "Shendurney Wildlife Division, Kerala Forest and Wildlife Department",
       "online": true,
-      "note": "Forest boats, jeeps, treks and camps: +91 8547602931 or 8547602930. Wildlife Warden's office: +91 475 2344600. The Thenmala Ecotourism Promotion Society sells its own boat rides and activities at https://www.thenmalaecotourism.com/ or on +91 475 2344800.",
+      "note": "Two forest boat trips are marked as not available online, so phone first. Forest boats, jeeps, treks and camps: +91 8547602931 or 8547567935. Wildlife Warden's office: +91 475 2344600. The Thenmala Ecotourism Promotion Society sells its own boat rides at https://www.thenmalaecotourism.com/ or on +91 475 2344800.",
       "confirmed_official": true
     },
     "sources": [
-      "https://ecotourism.forest.kerala.gov.in/packageslist/4",
-      "https://ecotourism.forest.kerala.gov.in/packageslist/3",
       "https://keralaforestecotourism.com/thenmala",
       "https://keralaforestecotourism.com/app/booking/432/Jeep-safari-(4-persons-for-3-hour)-.html",
       "https://keralaforestecotourism.com/app/booking/210/blog.html",
       "https://www.thenmalaecotourism.com/Tariff/Index",
       "http://www.thenmalaecotourism.com/Ecotourism/SoftTrekking",
       "https://www.thenmalaecotourism.com/OverNightTrip/Index",
-      "https://www.keralatourism.org/ecotourism/trekking-programs/thenmala-shenduruny/11"
+      "https://www.keralatourism.org/ecotourism/trekking-programs/thenmala-shenduruny/11",
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/163",
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/164"
     ],
     "collected_on": "2026-12-31",
-    "last_verified": null
+    "last_verified": null,
+    "compared_on": "2026-12-31"
   },
   "stays": {
     "premium": [],
@@ -469,6 +477,6 @@
     "No plastic or littering",
     "Do not feed monkeys or other animals"
   ],
-  "confidence_notes": "Prices come from undated pages and two different organisations sell trips, so confirm the price by phone. Forest boats are charged per boat, which is expensive for a small family. The Thenmala Ecotourism boat ride may cost less. Boats can stop when the water is low. The Ambanad to Achankovil forest road nearby was closed to tourists in August 2025, so ask before driving that way.",
-  "research_notes": "ONLINE: one 5-person boat package was marked inactive; others were listed. A 3-hour night jeep safari for 6 people (₹6,000) is also listed; this is not a tiger reserve, but it was left out because its current status could not be confirmed. TEPS tariff: the page shows several ₹300 columns and a ₹625 one, so the foreigner boat rate is unclear and left null; the booking page lists a package with boating at ₹629. HOURS: the TEPS park says 09:00–20:00 all days; Kerala Tourism says boats 08:30–16:30. BIRDS: 267 on Wikipedia citing the sanctuary site; 255 after the 2022 survey; 245 on the old forest page; 295 in a 2026 government order for a wider area. AREA: 171 to 172.4 sq km; one tourism page says 100.32. ESTABLISHED: Wikipedia gives both June and August 1984. STATION: sources disagree between Thenmala, Punalur and Kollam. Private hotels were found only on booking sites without phone numbers, so none are listed. No 2025 or 2026 closure was found. Coordinates, station and airport codes, highway numbers, IUCN categories, some road distances, reptile lists, parts of the mammal and resident bird lists, sighting chances and migrant months are general reference details, approximate, and were not each confirmed on a page. All web facts except those from Wikipedia and incredibleindia.gov.in were read as summaries of the pages, not on the pages themselves. CHECKED 31 Dec 2026: ₹2,000 half-hour and ₹3,000 one-hour boats confirmed on the state site; phone numbers confirmed on Kerala Tourism. One travel guide says there is no official safari, but the state site sells a jeep trip. Elephant and sambar lowered from medium to low as no source shows regular sightings. Achankovil road closure from Onmanorama, 17 August 2025; reopening not seen. Flyways corrected. Centre agrees with Wikipedia."
+  "confidence_notes": "Phone to confirm which trips are running and the prices of the half-hour boat, the jeep and the Rosemala tower. Two Forest Department boat trips were marked as not available in December 2026. They are charged per group, so they cost a small family more. The Thenmala Ecotourism boat may cost less. Boats can stop when the water is low. The Ambanad to Achankovil forest road was closed to tourists in August 2025, so ask before driving there.",
+  "research_notes": "ONLINE: one 5-person boat package was marked inactive; others were listed. A 3-hour night jeep safari for 6 people (₹6,000) is also listed; this is not a tiger reserve, but it was left out because its current status could not be confirmed. TEPS tariff: the page shows several ₹300 columns and a ₹625 one, so the foreigner boat rate is unclear and left null; the booking page lists a package with boating at ₹629. HOURS: the TEPS park says 09:00–20:00 all days; Kerala Tourism says boats 08:30–16:30. BIRDS: 267 on Wikipedia citing the sanctuary site; 255 after the 2022 survey; 245 on the old forest page; 295 in a 2026 government order for a wider area. AREA: 171 to 172.4 sq km; one tourism page says 100.32. ESTABLISHED: Wikipedia gives both June and August 1984. STATION: sources disagree between Thenmala, Punalur and Kollam. Private hotels were found only on booking sites without phone numbers, so none are listed. No 2025 or 2026 closure was found. Coordinates, station and airport codes, highway numbers, IUCN categories, some road distances, reptile lists, parts of the mammal and resident bird lists, sighting chances and migrant months are general reference details, approximate, and were not each confirmed on a page. All web facts except those from Wikipedia and incredibleindia.gov.in were read as summaries of the pages, not on the pages themselves. CHECKED 31 Dec 2026: ₹2,000 half-hour and ₹3,000 one-hour boats confirmed on the state site; phone numbers confirmed on Kerala Tourism. One travel guide says there is no official safari, but the state site sells a jeep trip. Elephant and sambar lowered from medium to low as no source shows regular sightings. Achankovil road closure from Onmanorama, 17 August 2025; reopening not seen. Flyways corrected. Centre agrees with Wikipedia. OFFICIAL PAGES OPENED 31 December 2026: One-hour boat safari ₹2,950 for 5 Indians, ₹590 extra, ₹5,900 for 5 foreigners, ₹1,180 extra, inactive, \"Not available\". The 1.5 hour Idimuzhanganpara boat is ₹5,900 and ₹11,800, also inactive. The half-hour boat, jeep safari, Rosemala tower and Thenmala Ecotourism tariff could not be read again. packageslist/3 and /4 did not open and were removed. SECOND CHECK 31 December 2026: One-hour boat page read again: inactive, ₹2,950/₹5,900 for 5, ₹590/₹1,180 for each extra person, at most 10, all agree. Not marked verified: that trip is off and the other prices were not seen on official pages."
 }

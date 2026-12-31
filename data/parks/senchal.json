@@ -1,0 +1,405 @@
+{
+  "slug": "senchal",
+  "name": "Senchal Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary (1915), one of the oldest in India"
+  ],
+  "state": "West Bengal",
+  "districts": [
+    "Darjeeling"
+  ],
+  "center": {
+    "lat": 26.99,
+    "lng": 88.27
+  },
+  "area_sq_km": 38.6,
+  "established": 1915,
+  "summary": "A cool oak and conifer forest just above Darjeeling, best known for sunrise at Tiger Hill. Most visitors drive up before dawn to see Kangchenjunga light up. Others walk near Senchal Lake or hike to the forest village of Chatakpur. There is no jeep safari, and big animals are shy, so think of it as a place for views, walks and birds.",
+  "forest_types": [
+    "montane_temperate"
+  ],
+  "forest_notes": "Oak, chestnut, magnolia and planted conifers from about 1,500 to 2,600 metres, often wrapped in mist.",
+  "flagship_species": [
+    "Himalayan Black Bear",
+    "Indian Leopard"
+  ],
+  "mammals": [
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Assamese Macaque",
+      "scientific": "Macaca assamensis",
+      "iucn": "NT",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Clouded Leopard",
+      "scientific": "Neofelis nebulosa",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Himalayan Bulbul",
+        "scientific": "Pycnonotus leucogenys"
+      },
+      {
+        "name": "Rufous Sibia",
+        "scientific": "Heterophasia capistrata"
+      },
+      {
+        "name": "Green-backed Tit",
+        "scientific": "Parus monticolus"
+      },
+      {
+        "name": "Grey Treepie",
+        "scientific": "Dendrocitta formosae"
+      },
+      {
+        "name": "Blue Whistling Thrush",
+        "scientific": "Myophonus caeruleus"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Satyr Tragopan",
+        "scientific": "Tragopan satyra"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Blue-fronted Redstart",
+        "scientific": "Phoenicurus frontalis",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Higher Himalayan slopes",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Winters in the plains of India",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Large Hawk-Cuckoo",
+        "scientific": "Hierococcyx sparverioides",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Winters in southern India and South-east Asia",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      3,
+      4,
+      5,
+      10,
+      11
+    ],
+    "sources": [
+      "https://www.darjeeling-tourism.com/darj_000030.htm",
+      "https://www.wbtourism.gov.in/topDestination/details1?template_id=1&id=64119b1cf44207a55b0d9314",
+      "https://www.keybiodiversityareas.org/site/factsheet/18369"
+    ]
+  },
+  "season": {
+    "open_months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "16 June to 15 September every year (monsoon)",
+    "best_months": [
+      10,
+      11,
+      12,
+      3,
+      4
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.millenniumpost.in/bengal/tourist-activities-in-natl-parks-wildlife-sanctuaries-suspended-for-3-months-568005",
+      "https://www.darjeeling-tourism.com/darj_000030.htm",
+      "https://offbeatpeak.com/destination/chatakpur-darjeeling-a-complete-village-guide/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Tiger Hill",
+      "lat": 26.99,
+      "lng": 88.29,
+      "zones": [
+        "Sunrise viewpoint"
+      ],
+      "nearest_railway": {
+        "name": "Ghum (toy train)",
+        "code": null,
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bagdogra (Siliguri)",
+        "iata": "IXB",
+        "distance_km": null
+      },
+      "highway": "NH 110 to Jorebungalow, then the Tiger Hill road",
+      "nearest_town": "Jorebungalow and Ghum (Darjeeling is about 11 km)"
+    },
+    {
+      "name": "Jorebungalow forest office (permits)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Senchal Lake",
+        "Trail to Chatakpur"
+      ],
+      "nearest_railway": {
+        "name": "Ghum (toy train)",
+        "code": null,
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bagdogra (Siliguri)",
+        "iata": "IXB",
+        "distance_km": null
+      },
+      "highway": "NH 110 (Hill Cart Road)",
+      "nearest_town": "Jorebungalow"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Tiger Hill sunrise",
+        "time": "Reach the top before sunrise",
+        "months": "Mid-Sep to mid-Jun",
+        "in_months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "note": "Taxis usually leave Darjeeling around 4 am. The clearest skies are from October to December."
+      },
+      {
+        "name": "Senchal and Chatakpur walk",
+        "time": null,
+        "months": "Mid-Sep to mid-Jun",
+        "in_months": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "note": "Get the forest permit the day before if you want an early start. Homestays in Chatakpur can arrange it for their guests."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Tiger Hill entry, per person",
+        "indian_inr": 50,
+        "foreigner_inr": null,
+        "note": "Some guides show ₹70 to ₹100, so carry extra cash.",
+        "as_of": "State list of 2023-24, charged again since September 2026"
+      },
+      {
+        "item": "Entry to other parts of the sanctuary, per person",
+        "indian_inr": 150,
+        "foreigner_inr": null,
+        "note": "For Senchal Lake, forest trails and Chatakpur.",
+        "as_of": "State list of 2023-24, charged again since September 2026"
+      }
+    ],
+    "extra_costs": "A taxi to Tiger Hill and a vehicle fee on forest roads. A local guide in Senchal is ₹350 on the state's 2023-24 list.",
+    "advance_booking_window": "A day before for the forest permit",
+    "first_step": "For Tiger Hill, book a local taxi the evening before. For Chatakpur or forest trails, get a permit from the Jorebungalow Forest Office first.",
+    "booking": {
+      "official_url": null,
+      "authority": "Darjeeling Wildlife Division-I, Senchal West Range (Jorebungalow Forest Office)",
+      "note": "There is no online ticket. Get the forest permit at the Jorebungalow Forest Office on Hill Cart Road, or ask your Chatakpur homestay to arrange it. Going in without permission is not allowed. For questions, phone the Wildlife Division on 0354-2257314.",
+      "online": false,
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://www.millenniumpost.in/bengal/hike-in-rates-jungle-trips-to-cost-more-from-now-532779",
+      "https://www.millenniumpost.in/bengal/bengal-forests-reopen-for-tourists-after-monsoon-break-entry-fee-restored-676286",
+      "https://www.darjeeling-tourism.com/darj_000030.htm",
+      "https://www.darjeeling-tourism.com/darj_000241.htm",
+      "https://www.darjeeling-tourism.com/darj_000174.htm",
+      "https://www.darjeeling-tourism.com/darj_000016.htm",
+      "https://offbeatpeak.com/destination/chatakpur-darjeeling-a-complete-village-guide/",
+      "https://www.wbtourism.gov.in/topDestination/details1?template_id=1&id=64119b1cf44207a55b0d9314",
+      "https://sikkimexpress.com/news-details/bengal-reintroduces-entry-fees-at-protected-areas-tourists-to-pay-rs-200-for-sandakphu"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Windamere Hotel",
+        "address": "Observatory Hill, Darjeeling 734101",
+        "phone": "+91 354 225 4041",
+        "website": null,
+        "note": "Heritage hotel near the Mall."
+      },
+      {
+        "name": "The Elgin",
+        "address": "18 H D Lama Road, Darjeeling 734101",
+        "phone": "+91 354 225 7226",
+        "website": null,
+        "note": "Heritage hotel."
+      },
+      {
+        "name": "Mayfair Darjeeling",
+        "address": "The Mall, opposite Governor House, Darjeeling 734101",
+        "phone": "+91 354 225 6376",
+        "website": null,
+        "note": null
+      }
+    ],
+    "budget": [
+      {
+        "name": "Maple Tourist Lodge",
+        "address": "Eric Benjamin Road, Darjeeling 734101",
+        "phone": "0354-2252813",
+        "website": null,
+        "note": "Government-run and simple."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Darjeeling Tourist Lodge",
+        "address": "Bhanu Sarani, Darjeeling 734101",
+        "phone": "0354-2254411",
+        "website": null,
+        "note": "Government lodge, also called Meghbalika."
+      },
+      {
+        "name": "Chatakpur Eco Huts",
+        "address": "Chatakpur forest village, inside the sanctuary",
+        "phone": "+91 76040 44479",
+        "website": null,
+        "note": "Booked through the state forest corporation. Closed from 16 June to 15 September."
+      },
+      {
+        "name": "Barsa Eco Homestay",
+        "address": "Chatakpur forest village, inside the sanctuary",
+        "phone": "+91 73194 69170",
+        "website": null,
+        "note": "Homestays in Chatakpur can arrange your forest permit."
+      }
+    ],
+    "sources": [
+      "https://www.windhorsetours.com/hotels/windamere-hotel",
+      "https://www.northstarmeetingsgroup.com/Meeting-Event-Venues/Darjeeling-India/Convention-Hotel/The-Elgin-Hotel-p52756168",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Darjeeling-India/Convention-Hotel/Mayfair-Hill-Resort-Darjeeling-p59977893",
+      "https://darjeeling.gov.in/accommodation/darjeeling-tourist-lodge/",
+      "https://darjeeling.gov.in/accommodation/maple-tourist-lodge/",
+      "https://wbfdc.net/destinationDetails?did=5",
+      "https://offbeatpeak.com/destination/chatakpur-darjeeling-a-complete-village-guide/"
+    ]
+  },
+  "rules": [
+    "Do not enter the forest without a permit",
+    "Do not drop litter or play loud music",
+    "Stay on the trail and walk with a local guide",
+    "Leave before dark"
+  ],
+  "confidence_notes": "The sanctuary closes for the monsoon, but it is not clear if this always covers the Tiger Hill viewpoint. Ask your hotel before a visit between 16 June and 15 September. Ticket prices are from the state's 2023-24 list, which returned in September 2026, and guides show different amounts for Tiger Hill. The state has said it may cut fees. Self-drive cars may not be allowed up to Tiger Hill, so use a local taxi.",
+  "research_notes": "FEES: Millennium Post list gives ₹50 Tiger Hill and ₹150 other areas; restored 18 Sept 2026; darjeeling-tourism says ₹70, others ₹100; ₹120 plus ₹400 vehicle at Bagora in 2022; no foreign rate found. HOURS: 6 am to 6 pm on a travel site only, not listed. DEPARTURE TIME 4 am is common local practice. GATES: Tiger Hill from Wikipedia (26.995, 88.286); Jorebungalow left null. BIRDS: tragopan sighting 2022 reported; the rest is regional knowledge. HIMALAYAN FLYING SQUIRREL named by Wikipedia, omitted because the species is unclear. STAYS: hotel numbers from venue directories; booking sites give a different mobile for Windamere. Barsa number from one 2026 guide. Eco huts number is on the forest corporation's own site. DIVISION number from darjeeling-tourism.com. Ghum station code not confirmed. SECOND CHECK 2026-12-31: ₹50 Tiger Hill, ₹150 other areas and ₹350 guide confirmed in the 2023 state list. Entry fee and the road charge for tourist vehicles returned on 18 September 2026; a committee may cut some fees. No 2026 closure found. Centre not checked against a second map source."
+}

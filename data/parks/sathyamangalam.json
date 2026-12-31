@@ -340,10 +340,36 @@
     ],
     "slots": [
       {
-        "name": "Reserve safari hours",
-        "time": "06:00–18:00",
+        "name": "Morning safari",
+        "time": "06:30–10:30",
         "months": "Oct–May",
-        "note": "The reserve lists a morning and an evening jeep slot of 3 to 4 hours, but not the exact start times. Arrive 30 minutes early with photo ID."
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "note": "Arrive 30 minutes early with photo ID. No safaris on Wednesdays."
+      },
+      {
+        "name": "Evening safari",
+        "time": "15:30–18:00",
+        "months": "Oct–May",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "note": "The reserve also describes jeep trips of 3 to 4 hours, so ask how long yours will be."
       },
       {
         "name": "Guided forest trek",
@@ -357,28 +383,29 @@
         "item": "Canter safari, per passenger",
         "indian_inr": 1200,
         "foreigner_inr": null,
-        "note": "Shown on the reserve's booking page. No separate foreigner rate was found.",
+        "note": "This was on a booking page that no longer opens, so ask for the current price by phone.",
         "as_of": "sathytiger.tn.gov.in, December 2026 (page undated)"
       }
     ],
     "extra_costs": "The jeep price is not confirmed: travel sites quote ₹650 a person or ₹4,500 to ₹5,800 a jeep. Vehicles using the Dhimbam road through the reserve also pay an entry fee; the current amount was not found.",
     "advance_booking_window": null,
     "booking": {
-      "official_url": "https://sathytiger.tn.gov.in/safari_booking",
+      "official_url": "https://sathytiger.tn.gov.in/",
       "authority": "Sathyamangalam Tiger Reserve, Tamil Nadu Forest Department",
-      "note": "Up to 15 people per booking; jeeps take 6. Phone 04295-220312 or +91 4295 222456 before you pay or travel. Some visitors and guides report that online tickets or safaris were not available.",
-      "confirmed_official": true
+      "note": "The online booking page is not opening, so book by phone. The number we have is 04295-220312, but we could not confirm it on the reserve's site. The number on its homepage is an emergency hotline, +91 4295 222456. Jeeps take up to 6. Private vehicles are not allowed on safaris. Children under 10 and elderly people may be kept off long safaris and treks, so ask first. If the reserve closes, pre-booked safari charges are refunded.",
+      "confirmed_official": true,
+      "online": false
     },
     "sources": [
       "https://sathytiger.tn.gov.in/",
       "https://sathytiger.tn.gov.in/safari",
-      "https://sathytiger.tn.gov.in/safari_booking",
       "https://indiwildlife.blogspot.com/2025/12/sathyamangalam-wildlife-sanctuary-tiger.html",
       "https://www.raahzo.com/city/sathyamangalam/places-to-visit",
       "https://gotirupati.com/sathyamangalam-tiger-safari/"
     ],
     "collected_on": "2026-12-30",
-    "last_verified": null
+    "last_verified": null,
+    "compared_on": "2026-12-31"
   },
   "stays": {
     "premium": [],
@@ -422,6 +449,6 @@
     "Carry photo ID for safaris",
     "Cross the Dhimbam ghat road in daylight: cars are stopped there at night"
   ],
-  "confidence_notes": "In November 2026 the Madras High Court ordered 87 unauthorised resorts inside the reserve to close, so check that any hill resort is legally open or stay in Sathyamangalam town. Some sources say safaris do not run regularly, so phone before you travel. Cars are stopped on the Dhimbam ghat road from 20:00 or 21:00 (sources differ) until 06:00, so cross in daylight. One guide gives a different closed season, August to early November.",
-  "research_notes": "HOTELS: in November 2026 the Madras High Court ordered 87 unauthorised resorts inside the reserve to be closed and demolished, and officials had already sealed some around Hasanur, Talamalai and Germalam in July 2026. For this reason no private resort in the hills is listed here. If you have booked one, check that it is legally open, or stay in Sathyamangalam town. SAFARI: the reserve's site describes jeep, canter and trekking trips, but other sources say they do not run regularly, so do not travel without confirming by phone. ROAD: the Dhimbam ghat road has night limits. Heavy vehicles may use it only from 06:00 to 18:00, and cars are stopped for part of the night; sources give the start as 20:00 or 21:00, until 06:00. Cross in daylight. SAFETY: a leopard killed a labourer near Hasanur in October 2026. SEASON: March to May is the reserve's own advice for tigers; it is also hot and the main fire season. BIRDS: the reserve plan says 250 species; an older survey says 230. Coordinates, station and airport codes, some road distances, IUCN categories and migrant months are general reference details and approximate."
+  "confidence_notes": "Phone to confirm the safari price and that safaris are running, because no current price is published and some sources say they are not regular. In November 2026 the Madras High Court ordered 87 unauthorised resorts inside the reserve to close, so check that any hill resort is legally open or stay in Sathyamangalam town. Cars are stopped on the Dhimbam ghat road from 20:00 or 21:00 (sources differ) until 06:00, so cross in daylight.",
+  "research_notes": "HOTELS: in November 2026 the Madras High Court ordered 87 unauthorised resorts inside the reserve to be closed and demolished, and officials had already sealed some around Hasanur, Talamalai and Germalam in July 2026. For this reason no private resort in the hills is listed here. If you have booked one, check that it is legally open, or stay in Sathyamangalam town. SAFARI: the reserve's site describes jeep, canter and trekking trips, but other sources say they do not run regularly, so do not travel without confirming by phone. ROAD: the Dhimbam ghat road has night limits. Heavy vehicles may use it only from 06:00 to 18:00, and cars are stopped for part of the night; sources give the start as 20:00 or 21:00, until 06:00. Cross in daylight. SAFETY: a leopard killed a labourer near Hasanur in October 2026. SEASON: March to May is the reserve's own advice for tigers; it is also hot and the main fire season. BIRDS: the reserve plan says 250 species; an older survey says 230. Coordinates, station and airport codes, some road distances, IUCN categories and migrant months are general reference details and approximate. OFFICIAL PAGES OPENED 31 December 2026: Safari page gives 6:30 to 10:30 AM and 3:30 to 6:00 PM. The homepage gives 6:00 AM to 6:00 PM, closed Wednesdays, closed June to September; the safari page also says the park is open 7 a.m. to 7 p.m. The safari_booking page, source of the ₹1,200 canter price and the 15 person limit, returned 404. SECOND CHECK 31 December 2026: Safari page read again: 6:30-10:30 and 3:30-6:00, no private vehicles, under 10s and elderly kept off long trips, refunds, all agree. The page has core and buffer routes but no prices, and its booking button goes to the dead page. The homepage number is labelled an emergency hotline, so it is no longer offered as a booking line. Not marked verified."
 }

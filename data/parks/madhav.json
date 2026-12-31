@@ -277,7 +277,7 @@
       2,
       3
     ],
-    "weekly_closure": "Not certain. Portal notices mention Fridays and Wednesday afternoons, so ask the park office",
+    "weekly_closure": "Wednesday afternoon, going by a state portal notice for Madhya Pradesh tiger reserves. A Friday notice has also appeared for Madhav, so ask the park office",
     "sources": [
       "https://www.deccanchronicle.com/nation/madhya-pradesh-to-hike-entry-fees-for-tiger-reserves-and-national-parks-from-october-1-1889258",
       "https://peoplesupdate.com/safari-in-mps-tiger-reserve-and-national-parks-will-be-expensive-ticket-rates-will-increase-by-10-from-october-1",
@@ -408,9 +408,19 @@
       },
       {
         "name": "Morning",
-        "time": "Entry from 06:10",
+        "time": "06:10–11:30",
         "months": "Feb–Mar",
-        "note": "Exit time not confirmed. Check your permit.",
+        "note": null,
+        "in_months": [
+          2,
+          3
+        ]
+      },
+      {
+        "name": "Afternoon",
+        "time": "15:00–18:30",
+        "months": "Feb–Mar",
+        "note": null,
         "in_months": [
           2,
           3
@@ -462,12 +472,12 @@
         "as_of": "December 2024 news report"
       }
     ],
-    "extra_costs": "Fees across Madhya Pradesh parks went up by about 10% in October 2025, so expect to pay more than these older amounts. The portal adds a ₹50 service charge.",
-    "advance_booking_window": null,
+    "extra_costs": "Fees across Madhya Pradesh parks went up by about 10% in October 2025, so expect to pay more than these older amounts. The portal adds a ₹50 service charge. The portal warns that if fees rise after you book, you pay the difference at the park.",
+    "advance_booking_window": "Up to 120 days ahead. Dates open at 11:00",
     "booking": {
       "official_url": "https://forest.mponline.gov.in/",
       "authority": "Madhya Pradesh Forest Department (permits sold through the MPOnline portal)",
-      "note": "Choose Madhav National Park on the portal, then pick a gate and slot. Tickets are not refunded, so first ask the park office if a safari vehicle is free. If none is free, the park may let you use your own. Park office, Shivpuri: 07492-223379.",
+      "note": "Choose Madhav National Park on the portal, then pick a gate and slot. The portal's general rule lets you cancel up to 17:00 the day before, for a charge. First ask the park office if a safari vehicle is free. If none is free, the park may let you use your own. Park office, Shivpuri: 07492-223379.",
       "confirmed_official": true
     },
     "sources": [
@@ -481,10 +491,12 @@
       "https://indianmasterminds.com/news/ifs-forest/mp-night-safari-ban-tiger-reserves-supreme-court-order-2025-164709/",
       "https://www.freepressjournal.in/bhopal/jyotiraditya-scindia-launches-safari-vehicles-takes-ride-at-madhav-tiger-reserve-watch",
       "https://www.amarujala.com/madhya-pradesh/madhav-tiger-reserve-shivpuri-tigress-mt3-two-cubs-tiger-count-11-2026-10-25",
-      "https://www.mptourism.com/destination-shivpuri.php"
+      "https://www.mptourism.com/destination-shivpuri.php",
+      "https://forest.mponline.gov.in/Search.aspx?park=6"
     ],
     "collected_on": "2026-12-31",
-    "last_verified": null
+    "last_verified": null,
+    "compared_on": "2026-12-31"
   },
   "stays": {
     "premium": [],
@@ -517,8 +529,8 @@
     "Stay in the vehicle",
     "Keep well back from the lake edge because of crocodiles",
     "No littering",
-    "Mobile phones are barred in the core tourism areas of tiger reserves by a November 2025 Supreme Court order"
+    "Mobile phones are not allowed inside the reserve, so bring a camera"
   ],
-  "confidence_notes": "Prices are from December 2024 and the foreigner fee is not confirmed, so trust the amount on the portal. The booking pages carry notices about a Friday closure and a Wednesday half day. We could not confirm which applies now, so ask before you pay. Safari hours are the common Madhya Pradesh hours for 2026 and may differ here. The reserve closes from July to September. Phone the park office to confirm your gate, hours and vehicle.",
-  "research_notes": "Fee conflict: 1,500 per vehicle (2017-18 PDF), 750 (ETV Bharat, Dec 2024), and a state rule setting Madhav's core fee at 50% of standard (about 1,320 at 2025-26 rates). ETV Oct 2026 hours article does not name Madhav though it says all tiger reserves and sanctuaries. The park office number is from the 2017-18 official PDF and may have changed. Area 375 sq km is the national park (Wikipedia and MP Tourism say 354); the tiger reserve with buffer was reported as 1,751 sq km but core and buffer figures in the news do not add up, so it is not used. Centre is BirdLife's point; Wikipedia's 25.50, 77.82 looks too far east. Bharkuli may be the same as one of the two older gates; no gate coordinates found. Highway numbers are the old ones. Boating at Sakhya Sagar is advertised by MP Tourism but not confirmed for 2026. Tigers: 11 in October 2026 after two cubs. Portal has a 'closed on Fridays' notice that seems to belong to Van Vihar; not shown. BirdLife migrants are given as groups ('geese'), so bar-headed and greylag are inferred. Sonchiraiya Hotel, Circular Road, has no phone from an official source.\nChecked 2026-12-31: weekly closure is now shown as uncertain. The Madhav (MNP) permit page itself carries the Friday notice, and the MP portal banner says tiger reserves have a half day off on Wednesday. The first version hid the Friday notice.\nChecked 2026-12-31: portal page says a private vehicle may be allowed at buffer rates if no registered vehicle is free, and shows a ₹50 service charge. Both added.\nChecked 2026-12-31: ₹750 and ₹360 match the ETV report of December 2024. Office phone matches the official PDF. phone rule added from LiveLaw report of the 17 Nov 2025 Supreme Court directions."
+  "confidence_notes": "Prices are from December 2024 and the foreigner fee is not confirmed, so trust the amount on the portal. The state portal says tiger reserves close on Wednesday afternoon, but a Friday closure notice has also appeared for Madhav. Ask the park office which applies before you pay. The hours are the state's common safari hours, so follow the time on your permit. Phone to confirm your gate and vehicle.",
+  "research_notes": "Fee conflict: 1,500 per vehicle (2017-18 PDF), 750 (ETV Bharat, Dec 2024), and a state rule setting Madhav's core fee at 50% of standard (about 1,320 at 2025-26 rates). ETV Oct 2026 hours article does not name Madhav though it says all tiger reserves and sanctuaries. The park office number is from the 2017-18 official PDF and may have changed. Area 375 sq km is the national park (Wikipedia and MP Tourism say 354); the tiger reserve with buffer was reported as 1,751 sq km but core and buffer figures in the news do not add up, so it is not used. Centre is BirdLife's point; Wikipedia's 25.50, 77.82 looks too far east. Bharkuli may be the same as one of the two older gates; no gate coordinates found. Highway numbers are the old ones. Boating at Sakhya Sagar is advertised by MP Tourism but not confirmed for 2026. Tigers: 11 in October 2026 after two cubs. Portal has a 'closed on Fridays' notice that seems to belong to Van Vihar; not shown. BirdLife migrants are given as groups ('geese'), so bar-headed and greylag are inferred. Sonchiraiya Hotel, Circular Road, has no phone from an official source.\nChecked 2026-12-31: weekly closure is now shown as uncertain. The Madhav (MNP) permit page itself carries the Friday notice, and the MP portal banner says tiger reserves have a half day off on Wednesday. The first version hid the Friday notice.\nChecked 2026-12-31: portal page says a private vehicle may be allowed at buffer rates if no registered vehicle is free, and shows a ₹50 service charge. Both added.\nChecked 2026-12-31: ₹750 and ₹360 match the ETV report of December 2024. Office phone matches the official PDF. phone rule added from LiveLaw report of the 17 Nov 2025 Supreme Court directions.\nOFFICIAL PAGES OPENED 2026-12-31: portal home page gives the full hours table for safari dates from 1 October 2026, including Feb-Mar 06:10-11:30 and 15:00-18:30 (portal-wide, no park named). Portal rule notices (Search.aspx, session 2026-27) say 120-day window at 11:00, no mobile phones, guide compulsory, private vehicle allowed at Madhav at buffer rates, half day off on Wednesday for MP tiger reserves. The rules also describe cancelling one day before with a charge; the booking note's no-refund line was not seen again and was left. The MNP permit page is a blank form with a captcha: no fees or Friday notice visible. mpforest.gov.in NP_Madhav.pdf page 1 only describes the old park. A 2019 state rule on the portal closes core areas on Wednesday afternoon and leaves buffers open all week.\nSECOND CHECK 2026-12-31: the no-refund line was wrong: portal notices (Search.aspx) say tiger safari bookings can be cancelled until 17:00 one day before, less a slab charge plus 100 rupees. Changed. Hours table, 120 days, 50 rupee charge, phone ban and private vehicle notice re-read and match. Entry and guide prices still rest on a December 2024 news report, so last_verified stays null."
 }

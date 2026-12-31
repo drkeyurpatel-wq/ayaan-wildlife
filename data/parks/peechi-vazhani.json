@@ -321,8 +321,7 @@
     "weekly_closure": null,
     "sources": [
       "https://ecotourism.forest.kerala.gov.in/propertydetail/133",
-      "https://keralaforestecotourism.com/peechi_vazhanithrissur",
-      "https://forest.kerala.gov.in/index.php/thrissur/peechi-vazhani"
+      "https://keralaforestecotourism.com/peechi_vazhanithrissur"
     ]
   },
   "gates": [
@@ -384,7 +383,7 @@
       "walking",
       "boat"
     ],
-    "first_step": "Ring the Wildlife Warden's office at Peechi on 0487-2699017 to ask which walks and coracle rides are running.",
+    "first_step": "Ring the trekking centre on 8547603470 to ask which walks and coracle rides are running.",
     "slots": [
       {
         "name": "Guided forest walks",
@@ -408,16 +407,16 @@
     "prices": [
       {
         "item": "Sanctuary entry, adult",
-        "indian_inr": 20,
-        "foreigner_inr": 150,
-        "note": "Child under 12 pays ₹10.",
-        "as_of": "Kerala Forest Department page (undated)"
+        "indian_inr": 40,
+        "foreigner_inr": 60,
+        "note": "Student ₹35. Still camera ₹30, video camera ₹50.",
+        "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
       },
       {
         "item": "Nasika trek, from",
         "indian_inr": 1200,
         "foreigner_inr": null,
-        "note": "Extra people cost about ₹300 each. Ask how many the base price covers.",
+        "note": "The page gives two prices: ₹1,200 with ₹300 for each extra person, and ₹800 for up to 4 people with ₹200 for each extra person. Ask which is right.",
         "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
       },
       {
@@ -449,23 +448,23 @@
         "as_of": "2019 news report"
       }
     ],
-    "extra_costs": "Longer hikes to Dam valley (from ₹1,200) and Moodal hill (from ₹2,000) are also listed. Parking and food are extra.",
+    "extra_costs": "Vehicle entry is ₹10 for a two-wheeler or auto, ₹55 for a car and ₹145 for a heavy vehicle. Longer hikes to Dam valley (from ₹1,200) and Moodal hill (from ₹2,000) are listed on an older page.",
     "advance_booking_window": null,
     "booking": {
-      "official_url": "https://ecotourism.forest.kerala.gov.in/",
+      "official_url": "https://ecotourism.forest.kerala.gov.in/propertydetail/133",
       "authority": "Peechi Wildlife Division, Kerala Forest and Wildlife Department",
-      "online": true,
-      "note": "Look for the Peechi-Vazhani trekking centre on the state site. The Wildlife Warden's office at Peechi is on 0487-2699017. Phone first, because not every trail on the older pages may still be running.",
+      "online": false,
+      "note": "Online booking is switched off for now, but you can book offline. Ring the trekking centre on +91 8547603470 or 8547603473, or the Wildlife Warden's office at Peechi on 0487-2699017. Ask which trails are running, because some older ones may have stopped.",
       "confirmed_official": true
     },
     "sources": [
-      "https://forest.kerala.gov.in/index.php/thrissur/peechi-vazhani",
       "https://ecotourism.forest.kerala.gov.in/propertydetail/133",
       "https://keralaforestecotourism.com/peechi_vazhanithrissur",
       "https://www.onmanorama.com/travel/travel-news/2019/08/24/peechi-dam-thrissur-renovated-garden-park.html"
     ],
     "collected_on": "2026-12-31",
-    "last_verified": null
+    "last_verified": null,
+    "compared_on": "2026-12-31"
   },
   "stays": {
     "premium": [
@@ -508,6 +507,6 @@
     "No plastic or littering",
     "Keep quiet and stay well back from elephants"
   ],
-  "confidence_notes": "Several prices are old and some pages disagree, so confirm by phone and ask if the price is per person or per group. Coracle rides depend on the water level. Older guides mention motor boats at Peechi, but these stopped years ago. The Marottichal waterfall trek nearby was closed in 2018, so do not plan on it without asking.",
-  "research_notes": "AREA 125 sq km and 1958 from Wikipedia (Peechi Dam page). BIRDS: 177 from a 1991 survey quoted by BirdLife; the October 2026 survey counted 165 birds, 174 butterflies and 56 odonates across Peechi-Vazhani, Chimmony and Chulannur, with tiger, leopard, elephant and gaur seen. COORDINATES: Peechi dam from Wikipedia; Vazhani estimated. NASIKA: base ₹1,200 and extra ₹300 as summarised; meaning of the extra not certain. The state booking page was not opened directly. DAM GARDEN hours and price are from 2019. Motor boating had been stopped about 11 years by 2019. Marottichal/Ilanjippara trek status after 2018 unknown. KTDC page prints PIN 650 020, corrected to 680020 as on another listing. Rayirath: Kerala Tourism ayurveda listing. No 2025 or 2026 closure was found. The fire-season remark is general Kerala practice, not specific to this sanctuary. Station and airport codes, road distances, gate coordinates, IUCN categories, sighting chances, migrant species and months, and parts of the bird and reptile lists are general reference details, approximate, and were not each confirmed on a page. Web facts other than Wikipedia and incredibleindia.gov.in were read as summaries of the pages, not on the pages themselves. CHECKED 31 Dec 2026: Butterfly line removed: 174 was the total for three sanctuaries, not this one. Entry ₹20/₹10/₹150 and 0487-2699017 confirmed on the Kerala Forest Department page; coracle rides at Peechi confirmed on the state forest tourism site. Bison trail: official pages disagree (from ₹800, or ₹400 Indian and ₹600 foreign adult). Garden hours and Monday closing differ between guides. Added the August 2026 trekking stop in Thrissur. Centre, dams, area and year match Wikipedia."
+  "confidence_notes": "Entry fees are from the forest booking site. Several trail and coracle prices are older, so confirm by phone and ask if the price is per person or per group. Coracle rides depend on the water level. Older guides mention motor boats at Peechi, but these stopped years ago. The Marottichal waterfall trek nearby was closed in 2018, so do not plan on it without asking.",
+  "research_notes": "AREA 125 sq km and 1958 from Wikipedia (Peechi Dam page). BIRDS: 177 from a 1991 survey quoted by BirdLife; the October 2026 survey counted 165 birds, 174 butterflies and 56 odonates across Peechi-Vazhani, Chimmony and Chulannur, with tiger, leopard, elephant and gaur seen. COORDINATES: Peechi dam from Wikipedia; Vazhani estimated. NASIKA: base ₹1,200 and extra ₹300 as summarised; meaning of the extra not certain. The state booking page was not opened directly. DAM GARDEN hours and price are from 2019. Motor boating had been stopped about 11 years by 2019. Marottichal/Ilanjippara trek status after 2018 unknown. KTDC page prints PIN 650 020, corrected to 680020 as on another listing. Rayirath: Kerala Tourism ayurveda listing. No 2025 or 2026 closure was found. The fire-season remark is general Kerala practice, not specific to this sanctuary. Station and airport codes, road distances, gate coordinates, IUCN categories, sighting chances, migrant species and months, and parts of the bird and reptile lists are general reference details, approximate, and were not each confirmed on a page. Web facts other than Wikipedia and incredibleindia.gov.in were read as summaries of the pages, not on the pages themselves. CHECKED 31 Dec 2026: Butterfly line removed: 174 was the total for three sanctuaries, not this one. Entry ₹20/₹10/₹150 and 0487-2699017 confirmed on the Kerala Forest Department page; coracle rides at Peechi confirmed on the state forest tourism site. Bison trail: official pages disagree (from ₹800, or ₹400 Indian and ₹600 foreign adult). Garden hours and Monday closing differ between guides. Added the August 2026 trekking stop in Thrissur. Centre, dams, area and year match Wikipedia. OFFICIAL PAGES OPENED 31 December 2026: Entry ₹40 Indian, ₹35 student, ₹60 foreign replaces ₹20/₹10/₹150. The Kerala Forest Department page that gave the older fees no longer opens (404), so it was removed. Nasika page: inactive, \"Temporary online booking is unavailable. Offline booking is available.\" 20 and 40 minute coracle rides confirmed. SECOND CHECK 31 December 2026: Nasika page read again: inactive with offline booking, ₹1,200 plus ₹300, or ₹800 for up to 4 plus ₹200, entry ₹40/₹35/₹60, vehicles ₹10/₹55/₹145, cameras ₹30/₹50, all agree. Not marked verified: other trail, coracle and garden prices and hours are older."
 }

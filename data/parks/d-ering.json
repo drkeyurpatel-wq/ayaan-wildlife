@@ -1,0 +1,372 @@
+{
+  "slug": "d-ering",
+  "name": "D'Ering Memorial Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area"
+  ],
+  "state": "Arunachal Pradesh",
+  "districts": [
+    "East Siang"
+  ],
+  "center": {
+    "lat": 27.94,
+    "lng": 95.45
+  },
+  "area_sq_km": 190,
+  "established": 1978,
+  "summary": "D'Ering is a wild set of river islands in the Siang, south of Pasighat. You reach them by boat and then walk through tall grass with an armed forest guard, looking for deer and grassland birds. Wild buffalo and elephants live here, so nobody goes alone. It is a real adventure with very simple facilities, best for older children and keen birdwatchers. There is no jeep safari.",
+  "forest_types": [
+    "grassland",
+    "semi_evergreen",
+    "wetland"
+  ],
+  "forest_notes": "About three quarters is tall grass on river islands. The rest is riverside forest, sand and side channels. Floods reshape the islands each summer.",
+  "flagship_species": [
+    "Bengal Florican",
+    "Wild Water Buffalo",
+    "Hog Deer"
+  ],
+  "mammals": [
+    {
+      "name": "Hog Deer",
+      "scientific": "Axis porcinus",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Water Buffalo",
+      "scientific": "Bubalus arnee",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Hispid Hare",
+      "scientific": "Caprolagus hispidus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Chinese Pangolin",
+      "scientific": "Manis pentadactyla",
+      "iucn": "CR",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "River fish",
+    "Freshwater turtles"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Bengal Florican",
+        "scientific": "Houbaropsis bengalensis"
+      },
+      {
+        "name": "Swamp Grass Babbler",
+        "scientific": "Laticilla cinerascens"
+      },
+      {
+        "name": "White-winged Duck",
+        "scientific": "Asarcornis scutulata"
+      },
+      {
+        "name": "River Lapwing",
+        "scientific": "Vanellus duvaucelii"
+      },
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      },
+      {
+        "name": "Pied Kingfisher",
+        "scientific": "Ceryle rudis"
+      },
+      {
+        "name": "Pallas's Fish Eagle",
+        "scientific": "Haliaeetus leucoryphus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Great Cormorant",
+        "scientific": "Phalacrocorax carbo",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau, Mongolia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "White Wagtail",
+        "scientific": "Motacilla alba",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia, Siberia and the Himalaya",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://roundglasssustain.com/habitats/the-guide-dering-memorial-wildlife-sanctuary",
+      "https://en.wikipedia.org/wiki/D'Ering_Memorial_Wildlife_Sanctuary",
+      "https://arunachaltimes.in/index.php/2026/01/08/migratory-birds-flocking-to-dering-wildlife-sanctuary/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "closed_period": "May to September, when the Siang is high and floods the islands. No official closing dates are published.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://roundglasssustain.com/habitats/the-guide-dering-memorial-wildlife-sanctuary",
+      "https://www.incredibleindia.gov.in/en/arunachal-pradesh/pasighat/daying-ering-wildlife-sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Pasighat (permit office and base)",
+      "lat": 28.07,
+      "lng": 95.33,
+      "zones": [
+        "Boat crossing at Anchalghat",
+        "Borguli side"
+      ],
+      "nearest_railway": {
+        "name": "Murkongselek",
+        "code": "MZS",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "New Tinsukia Junction",
+        "code": "NTSK",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Pasighat",
+        "iata": "IXT",
+        "distance_km": null
+      },
+      "highway": "NH 515 from Jonai to Pasighat",
+      "nearest_town": "Pasighat (Anchalghat crossing is about 35 km by road)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "boat",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Boat crossing and guarded walk",
+        "time": null,
+        "months": "Oct–Apr",
+        "note": "No fixed times. The forest office sets the start by weather and river level. Ask for first light."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Arunachal tourist Inner Line Permit, applied online",
+        "indian_inr": 300,
+        "foreigner_inr": null,
+        "note": "₹300 for up to 3 days, ₹500 for 4 to 14 days, for Indian visitors from outside the state. The fee page on the permit website still shows ₹100, so pay what the payment screen shows. Children under 14 are said to go on an adult's permit. The state tightened its permit rules in 2026, so check them on eilp.arunachal.gov.in.",
+        "as_of": "October 2026 travel guide"
+      },
+      {
+        "item": "Sanctuary entry, boat and guard",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "No official rate is published. Ask for one total price when you get the permit.",
+        "as_of": null
+      }
+    ],
+    "extra_costs": "You pay for the boat, the guard and your own food. Bring all food and drinking water with you.",
+    "advance_booking_window": null,
+    "first_step": "Contact the wildlife office in Pasighat (0368-2222210, from an older list) to arrange the permit, boat and armed guard. If nobody answers, ask your Pasighat hotel to call in for you.",
+    "booking": {
+      "official_url": "https://arunachalforests.gov.in/wildlife_daying_ering_memorial_ws.html",
+      "authority": "Divisional Forest Officer, D'Ering Memorial Wildlife Sanctuary, Pasighat",
+      "note": "No online booking. The website is for information only. The wildlife office in Pasighat gives the entry permit and arranges the boat and guard. An older official list gives 0368-2222210 and dfodering-arn@nic.in, which may be out of date. Indians from outside Arunachal Pradesh need an Inner Line Permit from https://eilp.arunachal.gov.in/. Foreign nationals need a Protected Area Permit.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://roundglasssustain.com/habitats/the-guide-dering-memorial-wildlife-sanctuary",
+      "https://arunachalforests.gov.in/wildlife_daying_ering_memorial_ws.html",
+      "https://www.incredibleindia.gov.in/en/arunachal-pradesh/pasighat/daying-ering-wildlife-sanctuary",
+      "https://arunachalobserver.org/2026/05/09/camera-trap-proof-confirms-tigers-presence-in-dmws/",
+      "https://eilp.arunachal.gov.in/ilpInfo",
+      "https://arunachaltourism.com/ilp/",
+      "https://discoverwithdheeraj.com/tawang-arunachal-pradesh-travel-guide-2026/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "The Serene",
+        "address": "Pasighat",
+        "phone": "0368-2222382",
+        "website": null,
+        "note": "Town hotel. The number is from an older list."
+      },
+      {
+        "name": "Aane Hotel",
+        "address": "Pasighat Market, Pasighat",
+        "phone": "0368-2222777",
+        "website": null,
+        "note": "Town hotel. The number is from an older list."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Forest Rest House, Pasighat",
+        "address": "Near Asha Diagnostic Centre, Town Area, Pasighat",
+        "phone": null,
+        "website": null,
+        "note": "Ask the wildlife office about a room when you arrange your permit."
+      }
+    ],
+    "sources": [
+      "https://www.indiacustomercare.com/node/16436",
+      "https://arunachaltourism.com/wp-content/uploads/2021/07/widlife.pdf"
+    ]
+  },
+  "rules": [
+    "Stay right beside the armed guard",
+    "Wear a life jacket for every crossing",
+    "Keep far from buffalo and elephants",
+    "Do not walk into tall grass on your own",
+    "Wear dull clothes, long sleeves and closed shoes",
+    "No fires, plastic or music"
+  ],
+  "confidence_notes": "Everything depends on the river. A boat trip can be called off on the day, so keep a spare day in Pasighat. Prices are not published, and the office phone number comes from an older official list. A tiger was photographed by a hidden camera in 2026, the first in about 20 years, but visitors should not expect to see one.",
+  "research_notes": "The established year is 1978 as a sanctuary under the earlier name Lali, renamed in 1986. A second phone number in a state brochure (03778-200016) belongs to the Pakke office and was ignored. The personal Gmail on the official page was not used. Ganges River Dolphin was on older lists but has declined and was left out. The Indian Skimmer is unconfirmed and left out. River Lapwing, Pied Kingfisher, Pallas's Fish Eagle, geese and pintail are regional knowledge. Hog Deer chance of medium is a judgement. Pasighat flights are limited, and Dibrugarh (DIB) is the fallback airport. NH 515 is general knowledge. CHECK 31 December 2026: The Forest Department contact page now opens the home page, so the office phone and email could not be read again. They are marked as old and the link was removed. Grassland share changed to about three quarters (Forest Department page says at least 75 per cent). Anchalghat range is 35 km from Pasighat on that page, so the 13 km figure was removed. Centre matches BirdLife (27.94, 95.45). The permit website fee page shows Rs 100, against Rs 300 and Rs 500 in guides, and the note now says so. No 2026 closure found."
+}
