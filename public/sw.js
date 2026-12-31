@@ -53,6 +53,7 @@ self.addEventListener("fetch", (e) => {
   const url = new URL(req.url);
   if (url.hostname === "tile.openstreetmap.org") return e.respondWith(cacheFirst(req, TILES));
   if (url.origin !== location.origin) return;
+  if (url.pathname.startsWith("/videos/")) return; // Too big to keep on a phone; the still picture shows instead.
   if (req.headers.get("RSC") || url.searchParams.has("_rsc")) {
     // Someone tapped a link. The app asks for the page's data, not the page, so keep the page too.
     if (req.headers.get("Next-Router-Prefetch") || !isPage(url.pathname)) return;

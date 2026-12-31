@@ -3,12 +3,24 @@ import { allParks, photoOf, shortOf } from "@/lib/parks";
 
 export const metadata = { title: "About the guide and Ayaan Patel", description: "Who is behind Wild India, where the park details come from, how far to trust them, and how to use the guide without signal.", alternates: { canonical: "/about" } };
 
-/** Ayaan's own photos for his profile, below the big one. All from Gir, May 2026. */
-const HIS = [
-  { file: "ayaan-lioness", alt: "A lioness walking towards the camera, framed by tree trunks", height: 1067 },
-  { file: "ayaan-cub", alt: "A lion cub standing in evening light", height: 1067 },
-  { file: "ayaan-cubs", alt: "Two lion cubs looking out beside their mother", height: 900 },
-  { file: "ayaan-lions-asleep", alt: "Lions asleep in the shade, one paw against a tree", height: 1067 },
+/** Ayaan's own photos for his profile, below the big one. `at` moves the crop to the animal. */
+const HIS: { caption: string; photos: { file: string; alt: string; width: number; height: number; at?: string }[] }[] = [
+  { caption: "A lion at rest and a sleeping lion's paw, Gir, May 2024", photos: [
+    { file: "ayaan-lion-watching", alt: "A male lion lying down with crossed paws, looking past the camera", width: 1600, height: 901 },
+    { file: "ayaan-lion-paw", alt: "The upturned paw of a lion asleep on dry leaves", width: 1600, height: 901, at: "30% 100%" },
+  ] },
+  { caption: "The lions of Gir, May 2026", photos: [
+    { file: "ayaan-lioness", alt: "A lioness walking towards the camera, framed by tree trunks", width: 1600, height: 1067 },
+    { file: "ayaan-cub", alt: "A lion cub standing in evening light", width: 1600, height: 1067 },
+    { file: "ayaan-cubs", alt: "Two lion cubs looking out beside their mother", width: 1600, height: 900 },
+    { file: "ayaan-lions-asleep", alt: "Lions asleep in the shade, one paw against a tree", width: 1600, height: 1067 },
+  ] },
+  { caption: "Tigers, a leopard and a crocodile, from a trip to Pench and Tadoba", photos: [
+    { file: "ayaan-tiger-road", alt: "A tiger walking straight towards the camera on a tarred road", width: 960, height: 520 },
+    { file: "ayaan-tiger-pool", alt: "A tiger lying in a muddy pool under a fallen tree, looking at the camera", width: 1600, height: 990 },
+    { file: "ayaan-leopard", alt: "A leopard walking beside a red dirt track", width: 1600, height: 1067 },
+    { file: "ayaan-crocodile", alt: "A crocodile coming out of the water towards the camera", width: 852, height: 1080, at: "50% 82%" },
+  ] },
 ];
 /** The parks Ayaan has been to. Add one here after each trip. */
 const VISITED = [
@@ -33,18 +45,24 @@ export default function About() {
         <p className="role">Creator of Wild India and wildlife photographer, Ahmedabad</p>
         <p className="lede">At a waterhole in Gir, Ayaan came face to face with a male Asiatic lion, close enough to hear it breathe.</p>
         <p>He is a teenager who has spent several years photographing wildlife, among the leopards of Jawai&apos;s granite hills, in the tiger forests of Tadoba, Pench and Ranthambore, and from the foothills of Corbett to the Kabini river in the south.</p>
+        <figure>
+          <video src="/videos/ayaan-lion-walking.mp4" poster="/photos/ayaan-lion-walking.webp" width={1280} height={720} controls muted playsInline preload="none" aria-label="A male Asiatic lion walks towards the camera. No sound." />
+          <figcaption>A male lion walks towards the camera, Gir, May 2024. Six seconds, no sound. Video: Ayaan Patel</figcaption>
+        </figure>
         <p>Anyone planning a trip like that needs to know which month to go, which gate to use and which booking site is the real one. The answers are scattered over dozens of websites, and they often disagree. Wild India was Ayaan&apos;s idea for putting them on one map. He decided what it should show and which parks should come first.</p>
         <p>Some of its hardest problems belong to computer science and mathematics, the subjects he is drawn to. How do you show what is known about a park without hiding what is not? How does a small screen choose which of {n} names to print so that none overlap? How does a map keep working deep in a forest, where there is no signal?</p>
         <p>The code was written with Claude, an AI assistant, following his decisions.</p>
-        <figure>
-          <div className="his">
-            {HIS.map((x) => (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img key={x.file} src={`/photos/${x.file}.webp`} srcSet={`/photos/${x.file}-s.webp 480w, /photos/${x.file}.webp 1600w`} sizes="(max-width: 48rem) 50vw, 23rem" width={1600} height={x.height} loading="lazy" alt={x.alt} />
-            ))}
-          </div>
-          <figcaption>The lions of Gir, May 2026. Photos: Ayaan Patel</figcaption>
-        </figure>
+        {HIS.map((set) => (
+          <figure key={set.caption}>
+            <div className="his">
+              {set.photos.map((x) => (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img key={x.file} src={`/photos/${x.file}.webp`} srcSet={`/photos/${x.file}-s.webp 480w, /photos/${x.file}.webp ${x.width}w`} sizes="(max-width: 48rem) 50vw, 23rem" width={x.width} height={x.height} style={{ objectPosition: x.at }} loading="lazy" alt={x.alt} />
+              ))}
+            </div>
+            <figcaption>{set.caption}. Photos: Ayaan Patel</figcaption>
+          </figure>
+        ))}
         <p className="been"><b>Parks he has visited:</b> {VISITED.map((v, i) => <span key={v.slug}>{i ? ", " : ""}<Link href={`/parks/${v.slug}`} prefetch={false}>{v.name}</Link></span>)}</p>
       </section>
       <h2>What is covered</h2>
