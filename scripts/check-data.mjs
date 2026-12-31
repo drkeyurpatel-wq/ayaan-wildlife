@@ -51,13 +51,25 @@ for (const [slug, x] of Object.entries(photos)) {
   if (!fs.existsSync(`${dir}/${slug}.json`)) say("there is no such park");
   if (!x.alt || !x.credit || !(x.width > 0) || !(x.height > 0)) say("needs alt, credit, width and height");
   if ((x.license || x.source) && !(x.license && x.source && x.title && (x.license_url || /public domain/i.test(x.license)))) say("someone else's photo needs license, license_url, source and title");
-  for (const f of [`${x.file}.webp`, `${x.file}-s.webp`]) {
+  checkFiles(x.file, say);
+}
+// The gallery holds only Ayaan's own photos, so it needs no credit for each.
+const gallery = JSON.parse(fs.readFileSync("data/gallery.json", "utf8")), shots = gallery.flatMap((g) => g.photos);
+for (const g of gallery) if (g.slug && !fs.existsSync(`${dir}/${g.slug}.json`)) { bad++; console.log(`gallery: there is no park called ${g.slug}`); }
+for (const x of shots) {
+  const say = (m) => { bad++; console.log(`gallery photo ${x.file}: ${m}`); };
+  if (!x.alt || !x.caption || !(x.width > 0) || !(x.height > 0)) say("needs alt, caption, width and height");
+  if (shots.filter((y) => y.file === x.file).length > 1) say("is listed twice");
+  checkFiles(x.file, say);
+}
+function checkFiles(name, say) {
+  for (const f of [`${name}.webp`, `${name}-s.webp`]) {
     if (!fs.existsSync(`public/photos/${f}`)) { say(`public/photos/${f} is missing`); continue; }
     // WebP keeps camera details, location included, in chunks named EXIF and XMP.
     const b = fs.readFileSync(`public/photos/${f}`);
     for (let i = 12; i + 8 <= b.length; i += 8 + b.readUInt32LE(i + 4) + (b.readUInt32LE(i + 4) & 1)) if (/^(EXIF|XMP )$/.test(b.toString("latin1", i, i + 4))) say(`${f} still holds camera details, which may include the location`);
   }
 }
-console.log(`\n${Object.keys(photos).length} photos and ${fs.readdirSync(dir).length} parks checked, ${bad} problems.`);
+console.log(`\n${Object.keys(photos).length} park photos, ${shots.length} gallery photos and ${fs.readdirSync(dir).length} parks checked, ${bad} problems.`);
 if (gaps.length) console.log(`\nStill to find:\n- ${gaps.join("\n- ")}`);
 process.exit(bad ? 1 : 0);

@@ -2,12 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import GateMap from "@/components/GateMap";
+import Shots, { Rows } from "@/components/Shots";
 import ThisMonth from "@/components/ThisMonth";
 import Track from "@/components/Track";
 import { CHANCE, FOREST, MONTHS, TYPE, monthList, railOf, rupees } from "@/lib/labels";
 import { allParks, getPark, photoOf, shortOf } from "@/lib/parks";
 import { bookingKind, isGov, isWeb } from "@/lib/booking";
 import { STATUS_LABEL, keyFor, status } from "@/lib/season";
+import { GALLERY, shotsFor } from "@/lib/gallery";
 import { SITE } from "@/lib/site";
 import { trackFor } from "@/lib/tracks";
 import type { Animal, Gate, Migrant, Park, Station, Stay } from "@/lib/types";
@@ -27,7 +29,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function ParkPage({ params }: { params: Promise<{ slug: string }> }) {
   const p = getPark((await params).slug);
   if (!p) notFound();
-  const short = shortOf(p), track = trackFor(p.flagship_species), photo = photoOf(p.slug);
+  const short = shortOf(p), track = trackFor(p.flagship_species), photo = photoOf(p.slug), shots = shotsFor(p.slug, photo?.file), all = GALLERY.find((x) => x.slug === p.slug)?.photos.length ?? 0;
   const gates = p.gates.map((g, i) => ({ ...g, n: i + 1 })).filter((g) => typeof g.lat === "number" && typeof g.lng === "number") as (Gate & { n: number; lat: number; lng: number })[];
   const seasons = MONTHS.map((_, i) => status(p.season, i + 1));
   const rules = tigerReserve(p) && !p.rules.some((r) => /\bphones?\b/i.test(r)) ? [...p.rules, PHONES] : p.rules;
@@ -68,7 +70,7 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
       </p>
 
       <nav className="jump" aria-label="On this page">
-        <a href="#when">When</a><a href="#safari">Safari</a><a href="#reach">Getting there</a><a href="#animals">Animals</a><a href="#birds">Birds</a>{stays > 0 && <a href="#stay">Stays</a>}
+        <a href="#when">When</a><a href="#safari">Safari</a><a href="#reach">Getting there</a><a href="#animals">Animals</a>{shots.length > 0 && <a href="#photos">Photos</a>}<a href="#birds">Birds</a>{stays > 0 && <a href="#stay">Stays</a>}
       </nav>
 
       <section id="when">
@@ -140,6 +142,14 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
         ) : <p className="note">No animal list yet for this park.</p>}
         {p.reptiles_and_others.length > 0 && <p><strong>Also here:</strong> {p.reptiles_and_others.join(", ")}.</p>}
       </section>
+
+      {shots.length > 0 && (
+        <section id="photos">
+          <h2>Ayaan&apos;s photos from {short}</h2>
+          <Shots list={shots}><Rows list={shots} /></Shots>
+          <p><Link className="go" href={`/gallery#${p.slug}`} prefetch={false}>{all > shots.length + 1 ? `See all ${all} from ${short}` : "See the whole gallery"}</Link></p>
+        </section>
+      )}
 
       <section id="birds">
         <h2>Birds</h2>

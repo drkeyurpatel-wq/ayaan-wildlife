@@ -1,29 +1,12 @@
 import Link from "next/link";
+import Shots from "@/components/Shots";
+import { shot, shotCount } from "@/lib/gallery";
 import { allParks, photoOf, shortOf } from "@/lib/parks";
 
 export const metadata = { title: "About the guide and Ayaan Patel", description: "Who is behind Wild India, where the park details come from, how far to trust them, and how to use the guide without signal.", alternates: { canonical: "/about" } };
 
-/** Ayaan's own photos for his profile, below the big one. `at` moves the crop to the animal. */
-const HIS: { caption: string; photos: { file: string; alt: string; width: number; height: number; at?: string }[] }[] = [
-  { caption: "A lion at rest, a sleeping lion's paw, an owl at home and a young lion, Gir, May 2024", photos: [
-    { file: "ayaan-lion-watching", alt: "A male lion lying down with crossed paws, looking past the camera", width: 1600, height: 901 },
-    { file: "ayaan-lion-paw", alt: "The upturned paw of a lion asleep on dry leaves", width: 1600, height: 901, at: "30% 100%" },
-    { file: "ayaan-owl", alt: "A small owl looking out of a hole in a tree", width: 1351, height: 901 },
-    { file: "ayaan-young-lion", alt: "A young lion sitting on a bare rock, looking at the camera", width: 1600, height: 901 },
-  ] },
-  { caption: "The lions of Gir, May 2026", photos: [
-    { file: "ayaan-lioness", alt: "A lioness walking towards the camera, framed by tree trunks", width: 1600, height: 1067 },
-    { file: "ayaan-cub", alt: "A lion cub standing in evening light", width: 1600, height: 1067 },
-    { file: "ayaan-cubs", alt: "Two lion cubs looking out beside their mother", width: 1600, height: 900 },
-    { file: "ayaan-lions-asleep", alt: "Lions asleep in the shade, one paw against a tree", width: 1600, height: 1067 },
-  ] },
-  { caption: "Tigers, a leopard and a crocodile, from a trip to Pench and Tadoba", photos: [
-    { file: "ayaan-tiger-road", alt: "A tiger walking straight towards the camera on a tarred road", width: 960, height: 520 },
-    { file: "ayaan-tiger-pool", alt: "A tiger lying in a muddy pool under a fallen tree, looking at the camera", width: 1600, height: 990 },
-    { file: "ayaan-leopard", alt: "A leopard walking beside a red dirt track", width: 1600, height: 1067 },
-    { file: "ayaan-crocodile", alt: "A crocodile coming out of the water towards the camera", width: 852, height: 1080, at: "50% 82%" },
-  ] },
-];
+/** Four of Ayaan's photos for his profile; the rest are in the gallery. `at` moves the crop to the animal. */
+const HIS: { file: string; at?: string }[] = [{ file: "ayaan-leopard-cave" }, { file: "tadoba" }, { file: "ayaan-three-cubs", at: "50% 40%" }, { file: "ayaan-sarus", at: "50% 45%" }];
 /** The parks Ayaan has been to. Add one here after each trip. */
 const VISITED = [
   { slug: "gir", name: "Gir" }, { slug: "tadoba", name: "Tadoba" }, { slug: "jawai", name: "Jawai" }, { slug: "corbett", name: "Corbett" },
@@ -36,7 +19,7 @@ export default function About() {
   return (
     <main className="page prose">
       <h1>About this guide</h1>
-      <p className="lede">Wild India is a project by Ayaan Patel: one map for planning a visit to India&apos;s national parks and wildlife sanctuaries, whether it is your first safari or your fiftieth.</p>
+      <p className="lede">Wild India is a project by Ayaan Patel: one map for planning a visit to India&apos;s national parks and wildlife sanctuaries.</p>
       <section className="maker" aria-labelledby="ayaan">
         <figure>
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -46,14 +29,14 @@ export default function About() {
         <h2 id="ayaan">Ayaan Patel</h2>
         <p className="role">Creator of Wild India and wildlife photographer, Ahmedabad</p>
         <p className="lede">At a waterhole in Gir, Ayaan came face to face with a male Asiatic lion, close enough to hear it breathe.</p>
-        <p>He is in Grade 10 and has photographed wildlife since he was eight. He taught himself, in seven parks so far: among the leopards of Jawai&apos;s granite hills and the lions of Gir, in the tiger forests of Tadoba, Pench and Ranthambore, and from the foothills of Corbett to the Kabini river in the south.</p>
+        <p>He is in Grade 10 and has photographed wildlife since he was eight. He is self-taught, and has worked in seven parks so far: among the leopards of Jawai&apos;s granite hills and the lions of Gir, in the tiger forests of Tadoba, Pench and Ranthambore, and from the foothills of Corbett to the Kabini river in the south.</p>
         <figure>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/photos/ayaan-at-work.webp" srcSet="/photos/ayaan-at-work-s.webp 480w, /photos/ayaan-at-work.webp 1351w" sizes="(max-width: 48rem) 100vw, 46rem" width={1351} height={900} loading="lazy" alt="Ayaan lying on the ground beside a jeep, steadying a camera with a long lens on a rock" />
           <figcaption>Ayaan at work in Jawai, May 2024</figcaption>
         </figure>
         <h3>From a handwritten file to a map</h3>
-        <p>Ayaan has compiled a file, by hand, on nearly 190 species of birds, reptiles, amphibians and spiders, with pencil sketches. Wild India takes the same habit to the parks themselves.</p>
+        <p>Ayaan has compiled a file, by hand, on nearly 190 species of birds, reptiles, amphibians and spiders, with pencil sketches.</p>
         <p>Anyone planning a safari needs to know which month to go, which gate to use and which booking site is the real one. The answers are scattered over dozens of websites, and they often disagree. Putting them on one map was Ayaan&apos;s idea. He decided what it should show and which parks should come first.</p>
         <p>Some of its hardest problems belong to computer science and mathematics, the subjects he is drawn to. How do you show what is known about a park without hiding what is not? How does a small screen choose which of {n} names to print so that none overlap? How does a map keep working deep in a forest, where there is no signal?</p>
         <p>The code was written with Claude, an AI assistant, following his decisions.</p>
@@ -64,17 +47,20 @@ export default function About() {
           <video src="/videos/ayaan-lion-walking.mp4" poster="/photos/ayaan-lion-walking.webp" width={1280} height={720} controls muted playsInline preload="none" aria-label="A male Asiatic lion walks towards the camera. No sound." />
           <figcaption>A male lion walks towards the camera, Gir, May 2024. Six seconds, no sound. Video: Ayaan Patel</figcaption>
         </figure>
-        {HIS.map((set) => (
-          <figure key={set.caption}>
+        <figure>
+          <Shots list={HIS.map((x) => shot(x.file))}>
             <div className="his">
-              {set.photos.map((x) => (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img key={x.file} src={`/photos/${x.file}.webp`} srcSet={`/photos/${x.file}-s.webp 480w, /photos/${x.file}.webp ${x.width}w`} sizes="(max-width: 48rem) 50vw, 23rem" width={x.width} height={x.height} style={{ objectPosition: x.at }} loading="lazy" alt={x.alt} />
-              ))}
+              {HIS.map(({ file, at }) => { const x = shot(file); return (
+                <a key={file} href={`/photos/${file}.webp`} data-shot={file}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={`/photos/${file}.webp`} srcSet={`/photos/${file}-s.webp 480w, /photos/${file}.webp ${x.width}w`} sizes="(max-width: 48rem) 50vw, 23rem" width={x.width} height={x.height} style={{ objectPosition: at }} loading="lazy" alt={x.alt} />
+                </a>
+              ); })}
             </div>
-            <figcaption>{set.caption}. Photos: Ayaan Patel</figcaption>
-          </figure>
-        ))}
+          </Shots>
+          <figcaption>A leopard in Jawai, a tiger in Tadoba, lion cubs in Gir and sarus cranes in Jawai. Photos: Ayaan Patel</figcaption>
+        </figure>
+        <p><Link className="btn" href="/gallery">See his gallery of {shotCount} photos</Link></p>
         <p className="been"><b>Parks he has visited:</b> {VISITED.map((v, i) => <span key={v.slug}>{i ? ", " : ""}<Link href={`/parks/${v.slug}`} prefetch={false}>{v.name}</Link></span>)}</p>
       </section>
       <h2>What is covered</h2>

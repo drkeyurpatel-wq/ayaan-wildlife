@@ -293,11 +293,25 @@ test("planner advice fits the park, and it remembers the last choice", async (p)
   await p.selectOption("select >> nth=0", "desert-national-park"); await p.selectOption("select >> nth=1", "7"); ok(!/Leech/.test(await p.locator(".pack").textContent()), "leech socks in the desert");
   await p.reload(); await p.waitForSelector(".verdict"); ok(/Desert/.test(await p.locator(".verdict").textContent()), "forgot the chosen park");
 });
+test("gallery: every photo loads, opens large, and gives the keyboard back", async (p) => {
+  await p.goto(`${U}/gallery`); const list = require("../data/gallery.json").flatMap((g) => g.photos);
+  ok(await p.locator("a[data-shot]").count() === list.length, "a photo is missing or shown twice");
+  const broken = await p.locator("a[data-shot] img").evaluateAll(async (l) => { const bad = []; for (const i of l) { i.loading = "eager"; await i.decode().catch(() => {}); if (!i.naturalWidth || !i.alt) bad.push(i.src); } return bad; }); ok(!broken.length, `broken: ${broken}`);
+  const first = p.locator("#gir a[data-shot]").first(); await first.focus(); await p.keyboard.press("Enter");
+  const text = () => p.locator(".viewer p").textContent(); ok((await text()).startsWith("A drink at the waterhole"), await text());
+  await p.keyboard.press("ArrowRight"); ok((await text()).startsWith("Young male"), "the arrow key did nothing"); await p.click("[aria-label='Previous photo']"); ok((await text()).startsWith("A drink"), "Previous did nothing");
+  const r = await p.evaluate(() => { const i = document.querySelector(".viewer img").getBoundingClientRect(); return i.top >= 0 && i.bottom <= innerHeight && i.right <= innerWidth && Math.abs(i.width / i.height - 1600 / 1067) < .02; }); ok(r, "the big photo is cut off or stretched");
+  await p.keyboard.press("Escape"); ok(!(await p.locator(".viewer[open]").count()), "Escape did not close it"); ok(await first.evaluate((e) => e === document.activeElement), "lost the place on the page");
+});
+test("gallery: photos open on a park page and on the About page too", async (p) => {
+  await p.setViewportSize({ width: 390, height: 844 });
+  for (const u of ["/parks/jawai", "/about"]) { await p.goto(U + u); await p.locator("a[data-shot]").first().click(); ok(await p.locator(".viewer img").isVisible(), `${u} did not open it`); ok(await p.evaluate(() => document.querySelector(".keys").getBoundingClientRect().bottom <= innerHeight), "the buttons are off the screen"); await p.click(".keys button:text('Close')"); ok(!(await p.locator(".viewer[open]").count()), "Close did nothing"); }
+});
 test("every page fits a small phone, with large text too", async (p) => {
   const bad = [];
   for (const [w, zoom] of [[360, "100%"], [390, "150%"], [320, "200%"], [360, "200%"], [390, "200%"]]) {
     await p.setViewportSize({ width: w, height: 740 });
-    for (const u of ["/", "/animals", "/plan?park=gir", "/plan?park=kaziranga", "/about", "/parks/silent-valley", "/parks/kaziranga", "/parks/corbett", "/parks/keoladeo", "/parks/nameri", "/parks/parambikulam", "/parks/national-chambal"]) {
+    for (const u of ["/", "/animals", "/plan?park=gir", "/plan?park=kaziranga", "/about", "/gallery", "/parks/gir", "/parks/silent-valley", "/parks/kaziranga", "/parks/corbett", "/parks/keoladeo", "/parks/nameri", "/parks/parambikulam", "/parks/national-chambal"]) {
       await p.goto(U + u); await p.addStyleTag({ content: `html{font-size:${zoom}!important}` }); await p.waitForTimeout(150);
       const o = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth); if (o > 1) bad.push(`${u} at ${w}px ${zoom}: ${o}px too wide`);
     }
@@ -306,7 +320,7 @@ test("every page fits a small phone, with large text too", async (p) => {
 });
 test("buttons and links are big enough to tap", async (p) => {
   await p.setViewportSize({ width: 390, height: 844 }); const bad = [];
-  for (const u of ["/", "/plan?park=gir", "/parks/gir"]) {
+  for (const u of ["/", "/plan?park=gir", "/parks/gir", "/gallery"]) {
     await p.goto(U + u); await p.waitForTimeout(500);
     bad.push(...await p.evaluate((u) => [...document.querySelectorAll("button,select,input:not([type=checkbox]),.btn,nav a,.go,.stays a,summary,.results a,.crumbs a")].filter((e) => { const r = e.getBoundingClientRect(); return r.width && r.height < 43 && getComputedStyle(e).visibility !== "hidden"; }).map((e) => `${u} ${e.className || e.tagName} "${e.textContent.slice(0, 20)}" ${Math.round(e.getBoundingClientRect().height)}px`), u));
   }
