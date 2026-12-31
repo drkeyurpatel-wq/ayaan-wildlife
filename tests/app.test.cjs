@@ -77,7 +77,8 @@ test("photos: saving a guide keeps the small one, which stands in for the big on
 test("photos: each has a credit, and all are listed on the About page", async (p) => {
   await p.goto(`${U}/about`); const list = await p.locator(".credits li").evaluateAll((l) => l.map((x) => ({ href: x.querySelector("a").getAttribute("href"), text: x.textContent, links: x.querySelectorAll("a").length })));
   if (!hasPhotos) return ok(!list.length, "credits without photos");
-  ok(list.length, "no photos on the site"); ok(list.every((x) => / by .+/.test(x.text) && x.links >= 2), "a credit is incomplete");
+  ok(list.length, "no photos on the site"); ok(list.every((x) => / by .+/.test(x.text) && (x.links >= 2 || / by Ayaan Patel$/.test(x.text))), "a credit is incomplete");
+  ok(await p.locator(".maker img").evaluateAll(async (l) => { for (const i of l) { i.loading = "eager"; await i.decode(); } return l.length > 1 && l.every((i) => i.naturalWidth > 0 && i.alt); }), "a photo in Ayaan's profile is broken");
   for (const x of list.slice(0, 6)) { await p.goto(`${U}${x.href}`); ok(/^Photo: .+/.test(await p.textContent(".hero figcaption")), `${x.href} has no credit`); }
 });
 test("the map opens offline after a first visit to a page without one", async (p, c) => {
