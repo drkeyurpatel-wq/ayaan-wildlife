@@ -366,7 +366,15 @@
     "sources": [
       "https://mytadoba.mahaforest.gov.in/touristhub-wildlifesafaris",
       "https://mytadoba.mahaforest.gov.in/wheretostay"
-    ]
+    ],
+    "partly_open": {
+      "months": [
+        7,
+        8,
+        9
+      ],
+      "what": "the buffer gates"
+    }
   },
   "gates": [
     {
@@ -521,37 +529,79 @@
         "name": "Morning (core)",
         "time": "06:00–10:00",
         "months": "1–31 Oct",
-        "note": "Entry time 06:00, exit 10:00. Field Director may change timings; no relaxation on exit time."
+        "note": "Entry time 06:00, exit 10:00. Field Director may change timings; no relaxation on exit time.",
+        "in_months": [
+          10
+        ]
       },
       {
         "name": "Morning (core)",
         "time": "06:30–10:30",
         "months": "1 Nov – 28/29 Feb",
-        "note": "Entry 06:30 is from the official page; the 10:30 exit is inferred from the 4-hour safari length."
+        "note": "The official entry time is 06:30. The 10:30 exit is our estimate from the 4-hour safari length.",
+        "in_months": [
+          1,
+          2,
+          11,
+          12
+        ]
       },
       {
         "name": "Morning (core)",
         "time": "06:00–10:00",
         "months": "1 Mar – 30 Apr",
-        "note": "Entry 06:00 is from the official page; exit inferred from the 4-hour safari length."
+        "note": "The official entry time is 06:00. The exit time is our estimate from the 4-hour safari length.",
+        "in_months": [
+          3,
+          4
+        ]
       },
       {
         "name": "Morning (core)",
         "time": "05:30–09:30",
         "months": "1 May – 30 Jun",
-        "note": null
+        "note": null,
+        "in_months": [
+          5,
+          6
+        ]
       },
       {
         "name": "Afternoon (core)",
         "time": "Entry between 14:00 and 15:00 depending on month; about 4 hours",
         "months": "Oct–Jun",
-        "note": "Exact month-by-month afternoon times were not retrieved; one travel guide gives 14:30–18:30 in Oct and 14:00–18:00 Nov–Feb."
+        "note": "Exact times for each month are not confirmed. One travel guide gives 14:30–18:30 in October and 14:00–18:00 from November to February.",
+        "in_months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          10,
+          11,
+          12
+        ]
       },
       {
         "name": "Buffer gates",
         "time": "Morning and evening slots similar to core (evening entry 14:00–15:00, exit 18:00–19:00); some buffer gates also have a noon slot",
         "months": "All year (buffer closed Wednesdays)",
-        "note": "Half-day buffer safaris were reported replaced by full-day rides in a 2025 news report; check the portal."
+        "note": "Half-day buffer safaris were reported replaced by full-day rides in a 2025 news report; check the portal.",
+        "in_months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
       }
     ],
     "prices": [
@@ -587,7 +637,7 @@
         "item": "Full-day safari, whole gypsy (as listed on the official booking page)",
         "indian_inr": 50000,
         "foreigner_inr": 70000,
-        "note": "Entry fee ₹38,900 (Indian) / ₹58,900 (foreigner) plus guide and gypsy. The official 'Where to Stay' page shows a different, older-looking core full-day figure (₹37,200 / ₹52,200); no refund on full-day safaris.",
+        "note": "Entry fee ₹38,900 (Indian) / ₹58,900 (foreigner) plus guide and gypsy. Another official page shows ₹37,200 / ₹52,200 for a core full day, which looks older. No refund on full-day safaris.",
         "as_of": "2025-26 season"
       }
     ],
@@ -596,7 +646,7 @@
     "booking": {
       "official_url": "https://mytadoba.mahaforest.gov.in/",
       "authority": "Tadoba-Andhari Tiger Reserve, Maharashtra Forest Department",
-      "note": "The site states it is the only government-authorised gypsy safari booking website; many look-alike sites (mytadoba.org, tadobanationalpark.in and similar) are agents. If rates are revised after booking, the difference is collected at the gate. Booking helpline 95791 60778 (Mon–Fri, 11:00–17:00) is listed on the official site."
+      "note": "The site says it is the only government-authorised website for gypsy safari booking. Some private sites look official but are agents. If rates are revised after you book, the difference is collected at the gate. Booking helpline: 95791 60778 (Mon–Fri, 11:00–17:00)."
     },
     "sources": [
       "https://mytadoba.mahaforest.gov.in/touristhub-wildlifesafaris",
@@ -615,7 +665,7 @@
         "address": "Khasra No. 20/2, 20/3, 20/4, Tekadi Subhan Rith, Chimur, Chandrapur 442903",
         "phone": "+91 71702 90100",
         "website": "https://www.tajhotels.com/en-in/hotels/taj-tadoba-nagpur",
-        "note": "Luxury resort on the Kolara/Chimur side. Source spelt the locality 'Chirmur'; Chimur assumed."
+        "note": "Luxury resort on the Kolara/Chimur side. The published address says 'Chirmur', which we take to be Chimur."
       },
       {
         "name": "WelcomHeritage Tadoba Vanya Villas",
@@ -645,7 +695,7 @@
         "address": "Near Moharli gate (Bhamdeli/Moharli area)",
         "phone": "+91 8976828631",
         "website": null,
-        "note": "Guest rating 8.0/10 from 12 reviews on one listing; phone from a third-party listing."
+        "note": "Guest rating 8.0/10 from 12 reviews on one site. The phone number is not from the resort itself, so confirm it before paying."
       }
     ],
     "homestay_or_government": [
@@ -661,7 +711,7 @@
         "address": "Bhamdeli Raiyyatwari, near Moharli Gate (about 6 minutes' walk)",
         "phone": null,
         "website": null,
-        "note": "Reviewers call it clean and family friendly; no breakfast on one listing. No phone found."
+        "note": "Reviewers call it clean and family friendly. One site says there is no breakfast. No phone found."
       },
       {
         "name": "Sandeep's Homestay",
@@ -687,5 +737,6 @@
     "Exit time is strictly enforced",
     "No plastic or littering, no loud noise, no feeding animals"
   ],
-  "confidence_notes": "PRICES: the official booking page table (₹5,800/6,800/8,800/12,800) matches the Oct 2025 hike in news reports; the official 'Where to Stay' page still shows an older table about ₹1,000 lower (and a 4–59 day window plus tatkal ₹7,800), and The Live Nagpur quoted ₹8,800/₹12,800 as plain weekday/weekend rates. No 2026-27 tariff was found. No separate foreigner rate for regular safaris was found. Buffer rates conflict (₹5,000–7,300) and are left out. TIMINGS: afternoon exits and some morning exits are inferred, not quoted. GATES: coordinates are approximate (not surveyed); highway numbers not found; distances vary widely between sources (Chandrapur–Moharli 29–45 km; Nagpur airport–park 130–190 km); Warora station distances not found. Only the six core gates are listed; the ~15 buffer gates (Agarzari, Devada, Junona, Kolara buffer, Madnapur, Alizanza, etc.) are not. AREA: 1,727 sq km is the commonly cited total (core ~625 sq km) and 1955 the national park year (tiger reserve 1995); neither was checked against an official page. BIRDS: 302 species is from the forest department's 2025 rapid survey; Red-crested Pochard, Lesser Whistling Duck, Oriental Darter and Bank Swallow are named in the reserve's reports, the other species and all months/origins are from general knowledge of central Indian birds. Bar-headed Goose and Ruddy Shelduck could not be confirmed and are omitted. STAYS: ratings were not verifiable; Bamboo Forest Safari Lodge (phone 9168666222 per Outlook Traveller) and Tiger Trails Jungle Lodge could not be confirmed with addresses; FDCM accommodation contact not found."
+  "confidence_notes": "Prices are for the 2025-26 season and we found no 2026-27 rates, so check the booking site. Buffer safaris are quoted at anything from ₹5,000 to ₹7,300, so they are not in the price table. Afternoon hours and some morning exit times are not confirmed, so follow your ticket. Distances vary widely: Moharli is given as 29 to 45 km from Chandrapur, and Nagpur airport as 130 to 190 km from the park.",
+  "research_notes": "PRICES: the official booking page table (₹5,800/6,800/8,800/12,800) matches the Oct 2025 hike in news reports; the official 'Where to Stay' page still shows an older table about ₹1,000 lower (and a 4–59 day window plus tatkal ₹7,800), and The Live Nagpur quoted ₹8,800/₹12,800 as plain weekday/weekend rates. No 2026-27 tariff was found. No separate foreigner rate for regular safaris was found. Buffer rates conflict (₹5,000–7,300) and are left out. TIMINGS: afternoon exits and some morning exits are inferred, not quoted. GATES: coordinates are approximate (not surveyed); highway numbers not found; distances vary widely between sources (Chandrapur–Moharli 29–45 km; Nagpur airport–park 130–190 km); Warora station distances not found. Only the six core gates are listed; the ~15 buffer gates (Agarzari, Devada, Junona, Kolara buffer, Madnapur, Alizanza, etc.) are not. AREA: 1,727 sq km is the commonly cited total (core ~625 sq km) and 1955 the national park year (tiger reserve 1995); neither was checked against an official page. BIRDS: 302 species is from the forest department's 2025 rapid survey; Red-crested Pochard, Lesser Whistling Duck, Oriental Darter and Bank Swallow are named in the reserve's reports, the other species and all months/origins are from general knowledge of central Indian birds. Bar-headed Goose and Ruddy Shelduck could not be confirmed and are omitted. STAYS: ratings were not verifiable; Bamboo Forest Safari Lodge (phone 9168666222 per Outlook Traveller) and Tiger Trails Jungle Lodge could not be confirmed with addresses; FDCM accommodation contact not found."
 }

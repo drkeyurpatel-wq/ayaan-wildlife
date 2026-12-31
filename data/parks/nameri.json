@@ -1,0 +1,459 @@
+{
+  "slug": "nameri",
+  "name": "Nameri National Park",
+  "type": "national_park",
+  "designations": [
+    "Tiger Reserve",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Assam",
+  "districts": [
+    "Sonitpur"
+  ],
+  "center": {
+    "lat": 27.01,
+    "lng": 92.79
+  },
+  "area_sq_km": 200,
+  "established": 1998,
+  "summary": "A foothill forest park on the Jia Bhoroli river, joined to Pakke Tiger Reserve across the Arunachal border. Most visitors explore it on foot with a forest guard or drift down the river on a raft, rather than by jeep. It is one of the best-known places in India for the rare white-winged duck, and for hornbills.",
+  "forest_types": [
+    "semi_evergreen",
+    "moist_deciduous",
+    "grassland",
+    "wetland"
+  ],
+  "forest_notes": "Brahmaputra Valley semi-evergreen and moist deciduous forest, with riverside grassland, sandbanks and forest pools.",
+  "flagship_species": [
+    "White-winged Duck",
+    "Asian Elephant",
+    "Great Hornbill"
+  ],
+  "mammals": [
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Capped Langur",
+      "scientific": "Trachypithecus pileatus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Malayan Giant Squirrel",
+      "scientific": "Ratufa bicolor",
+      "iucn": "NT",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Hog Deer",
+      "scientific": "Axis porcinus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Dhole",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Leopard",
+      "scientific": "Panthera pardus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Clouded Leopard",
+      "scientific": "Neofelis nebulosa",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "King Cobra",
+    "Burmese Python",
+    "Assam Roofed Turtle",
+    "Golden Mahseer (river fish)"
+  ],
+  "birds": {
+    "species_count": 374,
+    "resident": [
+      {
+        "name": "White-winged Duck",
+        "scientific": "Asarcornis scutulata"
+      },
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Wreathed Hornbill",
+        "scientific": "Rhyticeros undulatus"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Pallas's Fish Eagle",
+        "scientific": "Haliaeetus leucoryphus"
+      },
+      {
+        "name": "Blue-bearded Bee-eater",
+        "scientific": "Nyctyornis athertoni"
+      },
+      {
+        "name": "River Lapwing",
+        "scientific": "Vanellus duvaucelii"
+      },
+      {
+        "name": "Scarlet Minivet",
+        "scientific": "Pericrocotus speciosus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Ibisbill",
+        "scientific": "Ibidorhyncha struthersii",
+        "kind": "winter_visitor",
+        "months_present": [
+          12,
+          1,
+          2
+        ],
+        "comes_from": "High rivers of the Himalaya and Tibet",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Common Merganser",
+        "scientific": "Mergus merganser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan plateau and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "White-tailed Eagle",
+        "scientific": "Haliaeetus albicilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black Stork",
+        "scientific": "Ciconia nigra",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "White-capped Redstart",
+        "scientific": "Phoenicurus leucocephalus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Higher Himalayan streams",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Long-billed Plover",
+        "scientific": "Charadrius placidus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "East Asia and the Himalaya",
+        "flyway": "East Asian–Australasian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nameri_National_Park",
+      "https://datazone.birdlife.org/site/factsheet/nameri-national-park-iba-india/details",
+      "https://www.birdpop.org/docs/journals/Volume-10/BPJ10-06_Das_and_Deori.pdf",
+      "https://www.orientalbirdclub.org/s/Barua-Nameri.pdf"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "Monsoon. In 2026 the reserve closed on 1 June and reopened on 1 November for the 2026-27 season. An older account gives 30 April as the end of the season, so check before planning a visit in May",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": "Trekking in the core area is closed every Tuesday",
+    "sources": [
+      "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-nameri-national-park-to-reopen-on-nov-1",
+      "https://x.com/namerinptr?lang=en",
+      "https://northeastindiaconnect.com/nameri-national-park-tiger-reserve-guide/",
+      "https://www.ghumakkar.com/days-out-in-brahmaputra-valley-part-2/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Potasali (range office, entry gate and river crossing)",
+      "lat": 26.92,
+      "lng": 92.85,
+      "zones": [
+        "Core-area walking trail across the Jia Bhoroli",
+        "Jia Bhoroli rafting stretch"
+      ],
+      "nearest_railway": {
+        "name": "Rangapara North Junction",
+        "code": "RPAN",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Guwahati",
+        "code": "GHY",
+        "distance_km": 220
+      },
+      "nearest_airport": {
+        "name": "Tezpur (Salonibari)",
+        "iata": "TEZ",
+        "distance_km": 34
+      },
+      "highway": "NH 13 (Balipara–Bhalukpong road), then a local road to Potasali",
+      "nearest_town": "Tezpur (about 40 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking",
+      "boat",
+      "jeep"
+    ],
+    "slots": [
+      {
+        "name": "Forest walk – morning",
+        "time": "07:00–12:00",
+        "months": "Nov–Apr",
+        "note": "From an older visitor account. The walk is about 5 km, starts with a boat crossing at Potasali and needs a forest guard. Not on Tuesdays."
+      },
+      {
+        "name": "Forest walk – afternoon",
+        "time": "14:00–17:00",
+        "months": "Nov–Apr",
+        "note": "From the same older account; confirm at the range office."
+      },
+      {
+        "name": "Rafting on the Jia Bhoroli",
+        "time": "07:00–14:00",
+        "months": "Nov–Apr",
+        "note": "About 13–14 km downstream, taking 2–3 hours on gentle rapids. Depends on the water level."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Forest entry, per person",
+        "indian_inr": 50,
+        "foreigner_inr": 500,
+        "note": "Charged for both walking and rafting.",
+        "as_of": "Nameri Eco Camp price page, undated"
+      },
+      {
+        "item": "Forest guard for the walk",
+        "indian_inr": 100,
+        "foreigner_inr": null,
+        "note": "Compulsory on foot. The foreigner rate is not clear.",
+        "as_of": "Nameri Eco Camp price page, undated"
+      },
+      {
+        "item": "Boat crossing for the walk, per person",
+        "indian_inr": 40,
+        "foreigner_inr": null,
+        "note": "The foreigner rate is not clear.",
+        "as_of": "Nameri Eco Camp price page, undated"
+      },
+      {
+        "item": "Raft, large boat (4 people)",
+        "indian_inr": 2700,
+        "foreigner_inr": 2700,
+        "note": "Plus forest entry per person and a ₹300 boat fee. Other guides quote from ₹2,200 up to ₹5,000 a raft.",
+        "as_of": "Nameri Eco Camp price page, undated"
+      },
+      {
+        "item": "Raft, small boat (2 people)",
+        "indian_inr": 2000,
+        "foreigner_inr": 2000,
+        "note": "Plus forest entry per person and a ₹300 boat fee.",
+        "as_of": "Nameri Eco Camp price page, undated"
+      }
+    ],
+    "extra_costs": "Still camera ₹50 and video camera ₹500, as listed by Nameri Eco Camp (undated). Taxes are extra.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://sewasetu.assam.gov.in/site/service-apply/online-safari-booking-nameri-national-park-tiger-reserve",
+      "authority": "Assam Forest Department (Nameri range office, Potasali)",
+      "note": "Sewa Setu is the Assam government's own services portal and lists safari booking for Nameri; you need a mobile number to register. Its helpline is 1800-345-3574. Permits for walks and rafting are also issued at the Potasali range office. No special entry permit is needed for Assam.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://sewasetu.assam.gov.in/site/service-apply/online-safari-booking-nameri-national-park-tiger-reserve",
+      "https://www.nameri.co.in/trekking-jungle-walk/",
+      "https://www.nameri.co.in/river-rafting/",
+      "https://www.ghumakkar.com/days-out-in-brahmaputra-valley-part-2/",
+      "https://assamtribune.com/assam/nameri-national-park-gets-rs-24-lakh-facelift-with-new-gate-and-jeep-safari-1564428",
+      "https://forest.assam.gov.in/portlets/national-park"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Wild Mahseer",
+        "address": "Addabarie Tea Estate, Balipara, Sonitpur, Assam 784101",
+        "phone": "+91 98336 31377",
+        "website": null,
+        "note": "Heritage tea-estate bungalows at Balipara, a drive from the park."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Nameri Eco Camp",
+        "address": "Torajan, Potasali, P.O. Gamani, Sonitpur, Assam 784103",
+        "phone": null,
+        "website": "https://www.nameri.co.in/",
+        "note": "Tents and thatched cottages about 1 km from the river; arranges walks and rafting. Write to ecocampnameri@gmail.com, as published phone numbers disagree."
+      },
+      {
+        "name": "Nameri Jungle Camp",
+        "address": "Near Nameri National Park, Sonitpur, Assam",
+        "phone": "+91 88760 52534",
+        "website": null,
+        "note": "Small eco-camp offering birding and rafting."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Prashanti Eco Tourism Resort (Jia Bhorali Wild Resort)",
+        "address": "Potasali Village, Nameri, Sonitpur, Assam",
+        "phone": "+91 70867 22356",
+        "website": null,
+        "note": "Listed by the state tourism corporation. Alternative number: +91 81340 35456."
+      },
+      {
+        "name": "Prashanti Cottage, Bhalukpong",
+        "address": "Bhalukpong, Assam–Arunachal border",
+        "phone": "+91 99541 91202",
+        "website": null,
+        "note": "State tourism property about 30 km from Nameri."
+      }
+    ],
+    "sources": [
+      "https://www.facebook.com/WildMahseer/",
+      "https://www.nameri.co.in/contact/",
+      "https://www.nameri.co.in/about-nameri-eco-camp/",
+      "https://www.facebook.com/NAMERICAMP/",
+      "https://tourism.assam.gov.in/portlet-innerpage/atdc-properties-infrastructure",
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/nameri-national-park-2"
+    ]
+  },
+  "rules": [
+    "Never walk without a forest guard",
+    "No entry before sunrise or after sunset",
+    "Wear a life jacket on the river",
+    "Keep well away from elephants and move quietly"
+  ],
+  "confidence_notes": "Fees come from Nameri Eco Camp's undated price page, so ask the Potasali range office for the current rate. Timings come from an older visitor account, and other guides give anything from 06:00 to 17:00, so confirm those too. A jeep safari was launched in January 2025, but we could not confirm its route, price or whether it still runs, so plan on walking and rafting. Rafting can be limited just after the monsoon when the river is high.",
+  "research_notes": "FEES: the entry, guard and raft charges come from Nameri Eco Camp's undated price page, not from a government tariff, so ask the Potasali range office for the current rate. TIMINGS come from an older visitor account, and other guides give anything from 06:00 to 17:00. JEEPS: a jeep safari was launched at the new Potasali gate in January 2025, but we could not confirm the route, price or whether it is running now; plan on walking and rafting. Rafting can be limited just after the monsoon when the river is high. HISTORY: the national park dates from 1998 and the tiger reserve from 2000; some sources give 1978, when the area became a reserved forest. Map positions are approximate. Bird months and origins are typical for the region, not taken from a park calendar."
+}

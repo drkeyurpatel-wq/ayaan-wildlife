@@ -1,0 +1,442 @@
+{
+  "slug": "kanger-valley",
+  "name": "Kanger Valley National Park",
+  "type": "national_park",
+  "designations": [
+    "UNESCO World Heritage Tentative List"
+  ],
+  "state": "Chhattisgarh",
+  "districts": [
+    "Bastar"
+  ],
+  "center": {
+    "lat": 18.77,
+    "lng": 81.98
+  },
+  "area_sq_km": 200,
+  "established": 1982,
+  "summary": "A lush forest valley near Jagdalpur, best known for its limestone caves, waterfalls and the Bastar hill myna, the state bird of Chhattisgarh. People come for the gypsy ride to Kotumsar Cave, Tirathgarh Falls, bamboo rafting and birding rather than for big cats. Staying with village families is a large part of the experience.",
+  "forest_types": [
+    "moist_deciduous",
+    "semi_evergreen"
+  ],
+  "forest_notes": "Mixed moist deciduous forest of sal, teak and bamboo, with damp, evergreen pockets along the Kanger River.",
+  "flagship_species": [
+    "Bastar Hill Myna",
+    "Indian Giant Squirrel",
+    "Mugger Crocodile"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Grey Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile",
+    "Indian Rock Python",
+    "Indian Cobra",
+    "Monitor Lizard",
+    "Pale, near-blind cave fish in Kotumsar Cave"
+  ],
+  "birds": {
+    "species_count": 200,
+    "resident": [
+      {
+        "name": "Bastar Hill Myna (Common Hill Myna)",
+        "scientific": "Gracula religiosa"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "White-bellied Woodpecker",
+        "scientific": "Dryocopus javensis"
+      },
+      {
+        "name": "Black-hooded Oriole",
+        "scientific": "Oriolus xanthornus"
+      },
+      {
+        "name": "Brown Fish Owl",
+        "scientific": "Ketupa zeylonensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Ultramarine Flycatcher",
+        "scientific": "Ficedula superciliaris",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Southern India and Sri Lanka",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://science.thewire.in/environment/chhattisgarh-kanger-valley-park-200-bird-species-survey/",
+      "https://en.wikipedia.org/wiki/Kanger_Valley_National_Park"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Caves and gypsy safari close for the monsoon from about 15 June to the second half of October (they reopened on 20 October in 2026). Tirathgarh Falls stayed open during the 2026 monsoon.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.etvbharat.com/hi/state/kotamsar-cave-of-kanger-valley-national-park-bastar-open-to-tourists-in-october-cts26101904319",
+      "https://www.etvbharat.com/hi/state/caves-of-kanger-valley-remain-closed-till-october-during-monsoon-teerathgarh-falls-open-for-tourists-cts26061900575",
+      "https://www.thehitavada.com/Encyc/2026/10/22/kanger-valley-national-park-opens-safari-season-ahead-of-schedule.html",
+      "https://www.patrika.com/jagdalpur-news/kutumsar-cave-will-be-closed-from-june-15-20658898"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Kotumsar barrier (main entrance)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Gypsy safari",
+        "Kotumsar Cave",
+        "Kanger Dhara",
+        "Tirathgarh Falls"
+      ],
+      "nearest_railway": {
+        "name": "Jagdalpur",
+        "code": "JDB",
+        "distance_km": 27
+      },
+      "major_railway": {
+        "name": "Raipur Junction",
+        "code": "R",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Maa Danteshwari, Jagdalpur",
+        "iata": "JGB",
+        "distance_km": null
+      },
+      "highway": "NH 30 (Jagdalpur–Sukma road, old NH 221)",
+      "nearest_town": "Jagdalpur (27 km)"
+    },
+    {
+      "name": "Kotumsar Cave (reached by park gypsy, about 10 km inside)",
+      "lat": 18.87,
+      "lng": 81.93,
+      "zones": [
+        "Kotumsar Cave"
+      ],
+      "nearest_railway": {
+        "name": "Jagdalpur",
+        "code": "JDB",
+        "distance_km": 40
+      },
+      "major_railway": {
+        "name": "Raipur Junction",
+        "code": "R",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Maa Danteshwari, Jagdalpur",
+        "iata": "JGB",
+        "distance_km": null
+      },
+      "highway": "Forest track from the main entrance",
+      "nearest_town": "Jagdalpur (35–40 km)"
+    },
+    {
+      "name": "Netanar barrier",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Eastern side of the park"
+      ],
+      "nearest_railway": {
+        "name": "Jagdalpur",
+        "code": "JDB",
+        "distance_km": 33
+      },
+      "major_railway": {
+        "name": "Raipur Junction",
+        "code": "R",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Maa Danteshwari, Jagdalpur",
+        "iata": "JGB",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Jagdalpur (33 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Kotumsar Cave and gypsy safari",
+        "time": "08:00–15:00",
+        "months": "Late Oct – mid Jun",
+        "note": "Opening at 08:00 was announced for October 2026; the 15:00 closing time comes from a travel guide. Arrive in the morning."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Gypsy safari, whole vehicle (up to 6 people)",
+        "indian_inr": 2400,
+        "foreigner_inr": null,
+        "note": "No refund for late cancellation.",
+        "as_of": "Park tourism website, page undated, seen December 2026"
+      },
+      {
+        "item": "Bamboo rafting or kayaking, per person",
+        "indian_inr": 150,
+        "foreigner_inr": null,
+        "note": "Listed at ₹150 or ₹100 depending on the activity.",
+        "as_of": "Park tourism website, page undated, seen December 2026"
+      }
+    ],
+    "extra_costs": "A small entry ticket and a guide for the cave are charged on top. Published amounts range from ₹20 to ₹50 per Indian visitor, ₹150 or more per foreign visitor and ₹50 to ₹300 for the guide, so carry cash.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://www.forest.cg.gov.in/posts/online-booking",
+      "authority": "Chhattisgarh Forest Department (Kanger Valley National Park, Jagdalpur)",
+      "note": "The park's online booking page has shown a notice that bookings are paused. Plan to buy tickets at the park entrance and call first: Tirathgarh +91 91314 82909, Kailash Cave +91 75870 16500.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://kangervalley.com/",
+      "https://booking.kangervalley.com/",
+      "https://www.forest.cg.gov.in/posts/online-booking",
+      "https://www.abernews.in/2026/10/1-20.html",
+      "https://www.go2india.in/chhattisgarh/kutumsar-cave.php",
+      "https://www.gosahin.com/places-to-visit/kutumsar-cave/",
+      "https://taleof2backpackers.com/kanger-valley-national-park/",
+      "https://grokipedia.com/page/Kotumsar_Cave",
+      "https://tripxl.com/blog/kutumsar-caves/"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Sterling Naman Bastar",
+        "address": "Chitrakote Road, Pali village, Jagdalpur, Chhattisgarh",
+        "phone": "+91 79697 92081",
+        "website": "https://booking.sterlingholidays.com/SterlingNamanBastarJagdalpur",
+        "note": "Resort-style hotel with a pool. The district website lists older numbers: 07782-204901 and 93003 85700."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Laxmi Palace",
+        "address": "Jagdalpur, Chhattisgarh",
+        "phone": "+91 89590 95000",
+        "website": null,
+        "note": "Town hotel in Jagdalpur; confirm the number before travelling."
+      },
+      {
+        "name": "Hotel Akanksha",
+        "address": "Jagdalpur, Chhattisgarh",
+        "phone": "+91 87188 44080",
+        "website": null,
+        "note": "Town hotel in Jagdalpur; confirm the number before travelling."
+      },
+      {
+        "name": "Hotel Pratap Palace",
+        "address": "Jagdalpur, Chhattisgarh",
+        "phone": "+91 91715 29000",
+        "website": null,
+        "note": "Town hotel in Jagdalpur; confirm the number before travelling."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Dhurwa Dera",
+        "address": "Dhudmaras village, Bastar, Chhattisgarh",
+        "phone": null,
+        "website": "https://stays.unexploredbastar.com/dhurwa-dera-bastar-chhattisgarh/",
+        "note": "Village homestay beside the park, about 40 km from Jagdalpur on the Sukma road."
+      },
+      {
+        "name": "Bastar Tribal Homestay",
+        "address": "Chhotebodal village, near Jagdalpur, Chhattisgarh",
+        "phone": "+91 83198 46855",
+        "website": null,
+        "note": "Family homestay. Confirm the village when booking, as websites differ."
+      },
+      {
+        "name": "Community nature camps",
+        "address": "Tirathgarh and Kotumsar villages, Bastar, Chhattisgarh",
+        "phone": null,
+        "website": null,
+        "note": "Simple camps run by local villagers; ask at the park entrance."
+      }
+    ],
+    "sources": [
+      "https://booking.sterlingholidays.com/SterlingNamanBastarJagdalpur",
+      "https://bastar.gov.in/en/tourism/accommodation/",
+      "https://www.tripadvisor.com/Hotels-g2717680-Kanger_Valley_National_Park_Bastar_District_Chhattisgarh-Hotels.html",
+      "https://stays.unexploredbastar.com/dhurwa-dera-bastar-chhattisgarh/",
+      "https://www.outlooktraveller.com/stay/an-unmissable-experience-living-with-tribal-communities-in-bastar",
+      "https://taleof2backpackers.com/kanger-valley-national-park/"
+    ]
+  },
+  "rules": [
+    "Plastic is banned inside the park",
+    "Enter the caves only with a guide and carry a torch",
+    "Do not touch or break cave formations, and do not burn incense inside",
+    "Do not swim near the crocodile pools",
+    "The steps in Kotumsar Cave are narrow and humid, and do not suit everyone"
+  ],
+  "confidence_notes": "Online booking was shown as paused and may have reopened, so call ahead. In October 2026 only Kotumsar Cave was reported open, though the district website says Kailash Cave normally opens from 16 October to 15 June, so ask first. Cave entry and guide fees differ in almost every source, so carry cash for the counter. Guides give closing times between 15:00 and 17:00, so go in the morning, and check current travel advice for Bastar before your trip.",
+  "research_notes": "FEES: only the gypsy and rafting rates come from the park's tourism website, and that page has no date. Cave entry and guide fees differ in almost every source and are best paid at the counter. BOOKING: the park's online booking was shown as paused; it may have reopened, so call ahead. CAVES: in October 2026 only Kotumsar Cave was reported open. The district website says Kailash Cave normally opens from 16 October to 15 June, so ask before going there. The steps in Kotumsar are narrow and humid and not suitable for everyone. TIMES: opening at 08:00 is from October 2026 news; other guides give closing times between 15:00 and 17:00. SAFETY: parts of Bastar had a long conflict. The park was open to visitors in late 2026, but check current travel advice before you go. WILDLIFE: tigers and leopards are recorded but almost never seen. The figure of 200 birds is from a survey by the Forest Department and Bird Count India; older lists say 144. The migrant birds and months are typical for the region rather than a confirmed site list. MAP: only the cave is mapped; private cars cannot drive to it, so stop at the main entrance."
+}

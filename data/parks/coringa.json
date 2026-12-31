@@ -1,0 +1,395 @@
+{
+  "slug": "coringa",
+  "name": "Coringa Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Andhra Pradesh",
+  "districts": [
+    "Kakinada",
+    "Dr. B.R. Ambedkar Konaseema"
+  ],
+  "center": {
+    "lat": 16.83,
+    "lng": 82.34
+  },
+  "area_sq_km": 235.7,
+  "established": 1978,
+  "summary": "A maze of mangrove creeks where the Godavari meets the sea, and one of the largest mangrove forests in India. Visitors walk a wooden boardwalk through the trees and, when boats are running, ride out along the creeks. It is home to smooth-coated otters and fishing cats, and shorebirds from the far north spend the winter on the mudflats.",
+  "forest_types": [
+    "mangrove",
+    "wetland",
+    "coastal_marine",
+    "salt_marsh"
+  ],
+  "forest_notes": "Tidal mangroves led by Avicennia and Rhizophora, with mudflats, creeks and sand spits.",
+  "flagship_species": [
+    "Smooth-coated Otter",
+    "Fishing Cat",
+    "Great Knot"
+  ],
+  "mammals": [
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Fishing Cat",
+      "scientific": "Prionailurus viverrinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Olive Ridley Turtle (offshore)",
+    "Bengal Monitor",
+    "Mudskippers",
+    "Fiddler Crabs"
+  ],
+  "birds": {
+    "species_count": 120,
+    "resident": [
+      {
+        "name": "Spot-billed Pelican",
+        "scientific": "Pelecanus philippensis"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Black-capped Kingfisher",
+        "scientific": "Halcyon pileata"
+      },
+      {
+        "name": "Pied Kingfisher",
+        "scientific": "Ceryle rudis"
+      },
+      {
+        "name": "Brahminy Kite",
+        "scientific": "Haliastur indus"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Western Reef Egret",
+        "scientific": "Egretta gularis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Great Knot",
+        "scientific": "Calidris tenuirostris",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "North-eastern Siberia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Indian Skimmer",
+        "scientific": "Rynchops albicollis",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Rivers of northern and central India",
+        "flyway": null
+      },
+      {
+        "name": "Eurasian Curlew",
+        "scientific": "Numenius arquata",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Whimbrel",
+        "scientific": "Numenius phaeopus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Redshank",
+        "scientific": "Tringa totanus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia and Tibet",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black-tailed Godwit",
+        "scientific": "Limosa limosa",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ferruginous Duck",
+        "scientific": "Aythya nyroca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Coringa_Wildlife_Sanctuary",
+      "https://wordofindia.com/asian-waterbird-census-2026-godavari-estuary/",
+      "https://hiddenroutes.in/guide/coringa-wildlife-sanctuary-kakinada-mangrove-birding-guide",
+      "https://www.researchgate.net/publication/342449627_Foraging_ecology_and_conservation_of_waders_along_coast_of_India_Need_for_detailed_studies"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is published. The state tourism site recommends October to May; the district site gives December to June for boats and walking. Boats do not run in rain or strong wind.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": "Closed on Tuesdays",
+    "sources": [
+      "https://aptourism.gov.in/destinations/66/coringa-wildlife-sanctuary",
+      "https://eastgodavari.ap.gov.in/tourist-place/coringa-sanctuary/",
+      "https://gotirupati.com/coringa-boating-timings/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Coringa visitor entrance (Kakinada–Yanam road)",
+      "lat": 16.83,
+      "lng": 82.34,
+      "zones": [
+        "Mangrove boardwalk",
+        "Boat jetty",
+        "Watchtower"
+      ],
+      "nearest_railway": {
+        "name": "Kakinada Town",
+        "code": "CCT",
+        "distance_km": 20
+      },
+      "major_railway": {
+        "name": "Samalkot Junction",
+        "code": "SLO",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Rajahmundry Airport",
+        "iata": "RJA",
+        "distance_km": 70
+      },
+      "highway": "NH 216 (Kakinada–Yanam)",
+      "nearest_town": "Kakinada (15–20 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking",
+      "boat"
+    ],
+    "slots": [
+      {
+        "name": "Boardwalk and sanctuary",
+        "time": "09:00–17:00",
+        "months": "All year, except Tuesdays",
+        "note": "One guide says the gate shuts at 16:15 and the boat counter at 16:30, so arrive by mid-afternoon."
+      },
+      {
+        "name": "Shared boat ride",
+        "time": "About 45–60 minutes, in opening hours",
+        "months": "Dec–Jun is the main boating season",
+        "note": "Depends on tide, weather and numbers: boats may wait for 10 people."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per adult",
+        "indian_inr": 50,
+        "foreigner_inr": 250,
+        "note": "Child: ₹20. Older guides say ₹10–25. The foreigner figure comes from one travel guide only.",
+        "as_of": "Travel guide and a January 2026 visitor report; not an official list"
+      },
+      {
+        "item": "Shared boat ride, per person",
+        "indian_inr": 100,
+        "foreigner_inr": null,
+        "note": "Guides give ₹100–150. No foreigner rate found.",
+        "as_of": "January 2026 visitor report and travel guides; not an official list"
+      }
+    ],
+    "extra_costs": "Car parking about ₹60. Hiring a whole boat is quoted at roughly ₹1,000–2,000. Trips to Hope Island need prior permission from the Divisional Forest Officer, Kakinada.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Andhra Pradesh Forest Department",
+      "note": "Buy tickets when you arrive; no official online booking was found. Phone before you go to ask whether boats are running. Coringa forest range office: 094408 10238. Divisional Forest Officer, Kakinada: 0884-2379381. Both numbers come from old pages.",
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://aptourism.gov.in/destinations/66/coringa-wildlife-sanctuary",
+      "https://travellerkaka.com/exclusive-of-coringa-wildlife-sanctuary-marvel-in-andhra-pradesh/",
+      "https://wanderlog.com/place/details/7648/coringa-wildlife-sanctuary",
+      "https://www.natureinfocus.in/guide/coringa-guide",
+      "https://hiddenroutes.in/guide/coringa-wildlife-sanctuary-kakinada-mangrove-birding-guide",
+      "https://gotirupati.com/coringa-boating-timings/",
+      "https://eastgodavari.ap.gov.in/tourist-place/coringa-sanctuary/",
+      "https://www.tripadvisor.com/Attraction_Review-g1584832-d5787981-Reviews-Coringa_Wildlife_Sanctuary-Kakinada_East_Godavari_District_Andhra_Pradesh.html"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Grand Kakinada by GRT Hotels",
+        "address": "11-3-11, Veterinary Hospital Street, near Vivekananda Park, Rama Rao Peta, Kakinada, Andhra Pradesh",
+        "phone": "+91 80 6925 0510",
+        "website": null,
+        "note": "Large business hotel in the city."
+      },
+      {
+        "name": "Paradigm Sarovar Portico",
+        "address": "Subhash Road, Kakinada, Andhra Pradesh 533001",
+        "phone": "+91 884 230 2333",
+        "website": "https://www.sarovarhotels.com/paradigm-sarovar-kakinada/",
+        "note": "Full-service city hotel."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Royal Park",
+        "address": "20-1-91, Ganjamvari Street, Kakinada, Andhra Pradesh",
+        "phone": "+91 884 236 6450",
+        "website": null,
+        "note": "Mid-price hotel. We also found a different street and number for it, so confirm the address when you call."
+      },
+      {
+        "name": "Siva Priya Lodge",
+        "address": "Near Town Hall, Kakinada, Andhra Pradesh",
+        "phone": "+91 86399 06678",
+        "website": null,
+        "note": "Basic lodge with rooms from about ₹1,000."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Coringa Forest Rest House (Forest Department)",
+        "address": "Inside Coringa Wildlife Sanctuary, Kakinada district, Andhra Pradesh",
+        "phone": "+91 94408 10238",
+        "website": "https://aptourism.gov.in/destinations/66/coringa-wildlife-sanctuary",
+        "note": "Three simple cottages at about ₹1,000–1,500; the caretaker can arrange meals. Book through the range office. These details are old, so confirm it is open."
+      }
+    ],
+    "sources": [
+      "https://hellokakinada.in/best-hotels-in-kakinada-luxury-budget-stays-with-contact-details/",
+      "https://hellokakinada.in/listing/grand-kakinada-by-grt-hotels/",
+      "https://www.sarovarhotels.com/paradigm-sarovar-kakinada/",
+      "https://hellokakinada.in/listing/siva-priya-lodge-budget-friendly-stay-in-kakinada/",
+      "https://aptourism.gov.in/destinations/66/coringa-wildlife-sanctuary"
+    ]
+  },
+  "rules": [
+    "Closed on Tuesdays",
+    "Stay on the boardwalk; the mud is deep and the tide comes in fast",
+    "Wear a life jacket on the boat",
+    "No plastic: it ends up in the creeks",
+    "Do not disturb resting shorebirds",
+    "Hope Island needs prior forest permission"
+  ],
+  "confidence_notes": "Boats are the main thing to check: one major review site says rides are suspended, while a visitor in January 2026 reported paying ₹100 for one. We found no official notice either way, so phone first. None of the prices is official, and entry is given as anything from ₹10 to ₹50, so we show the higher, more recent figure. Opening hours also differ between guides.",
+  "research_notes": "BOATS: this is the main thing to check. One major review site currently says boat rides are suspended, while a visitor in January 2026 reported paying ₹100 for a ride. No official notice was found either way, so phone first; the boardwalk is worth the trip on its own. PRICES: none is official. Entry is given as anything from ₹10 to ₹50, and the higher, more recent figure is used. TIMES: the state tourism site says 09:00–17:00 and closed on Tuesdays; other guides differ. WILDLIFE: fishing cats are present but active at night and very rarely seen. Saltwater crocodiles are no longer found here. BIRDS: more than 120 species; Great Knot and Indian Skimmer are recorded from the wider Godavari estuary and need a longer boat trip or a guide. Sighting chances, conservation categories, migrant months and origins, and map positions are general guidance and approximate."
+}

@@ -113,7 +113,7 @@
     {
       "name": "Indian Wolf",
       "scientific": "Canis lupus pallipes",
-      "iucn": "LC",
+      "iucn": "VU",
       "sighting_chance": "low"
     },
     {
@@ -492,13 +492,13 @@
         "name": "Morning",
         "time": "about 06:00–11:00",
         "months": "Oct–June",
-        "note": "Sources conflict (another gives 05:30–10:30); sunrise-based and revised by the park. Buffer zones are morning-only."
+        "note": "Another guide gives 05:30–10:30. Times follow sunrise and the park revises them. Buffer zones are morning-only."
       },
       {
         "name": "Evening",
         "time": "about 15:00–18:00",
         "months": "Oct–June",
-        "note": "Sources conflict (another gives 14:30–18:30). No evening safari on Wednesday."
+        "note": "Another guide gives 14:30–18:30. No evening safari on Wednesday."
       }
     ],
     "prices": [
@@ -513,7 +513,7 @@
         "item": "Core-zone full-vehicle entry permit (up to 6 visitors), Saturday–Sunday / premium days",
         "indian_inr": 3300,
         "foreigner_inr": null,
-        "note": "Entry permit only; vehicle and guide extra. Foreigner weekend rate not found in any source read.",
+        "note": "Entry permit only. Vehicle and guide are extra. We did not find the weekend rate for foreign visitors.",
         "as_of": "2025-26 season (news reports, Sept–Oct 2025)"
       }
     ],
@@ -522,7 +522,7 @@
     "booking": {
       "official_url": "https://forest.mponline.gov.in/",
       "authority": "Madhya Pradesh Forest Department (permits sold through the MPOnline portal)",
-      "note": "Online booking exists and is the main route; a small quota is sold at park counters. Many look-alike '.com' sites are travel agents, not the forest department. A registered guide is compulsory and guide + vehicle charges are paid at the gate, not online. Portal service charge Rs 50; cancellation portal charge Rs 100. MPOnline customer care 0755-6720266 (per portal page). Core gates: Turia, Karmajhiri, Jamtara. Field Director, Pench Tiger Reserve, Seoni: 07692-223794. The Maharashtra side of Pench is booked separately through the Maharashtra forest department, not this portal."
+      "note": "This portal is the main way to book. Park counters sell a small quota. Many travel agents' sites look official. A registered guide is compulsory. Pay guide and vehicle charges at the gate. Portal charge Rs 50, cancellation Rs 100. MPOnline help: 0755-6720266. Field Director, Seoni: 07692-223794. The Maharashtra side is booked separately through that state's forest department."
     },
     "sources": [
       "https://forest.mponline.gov.in/eBrochure/eBrochureDetailsV2.aspx?parkid=4",
@@ -581,7 +581,7 @@
         "address": "Village Avargani, Pench Tiger Reserve 480880",
         "phone": null,
         "website": null,
-        "note": "Details from a trade listing; rating not verified"
+        "note": "Details come from a trade directory. Rating not confirmed."
       }
     ],
     "homestay_or_government": [
@@ -618,5 +618,6 @@
     "Carry the photo ID used for the booking",
     "No plastic litter, no loud music"
   ],
-  "confidence_notes": "Station and airport codes are standard codes, not taken from a source page. Prices: the 2025-26 statewide figures (full-vehicle core permit Rs 2,640 weekday / Rs 3,300 weekend for up to 6 visitors, after a 10% rise from Rs 2,400 / Rs 3,000) come from news reports, not the official portal. No source read confirmed the foreigner weekend rate, and no 2026-27 rate sheet was found, so the current-season price may be higher. Bird lists: species counts come from the cited surveys/factsheets; the individual resident and migrant species, their months and origins are typical for this part of central India and have not been checked against a park checklist. Dates: national park 1983 (wildlife sanctuary 1977), tiger reserve 1992; Wikipedia's infobox shows 1977. Areas are for the MP side only (core 411.33 + buffer 768.3 sq km, NTCA/Wikipedia). Bird species count is null: the survey totals found (226 in Jan 2023; a 310-species baseline) are for the Maharashtra-side Pench reserve. Gate distances come from the MP forest e-brochure (Nagpur–Khawasa–Turia 85 km; Seoni–Suktara–Karmajhiri 50 km; Nagpur–Suktara–Karmajhiri 135 km; Chhindwara–Jamtara 59 km) and are to towns, not stations; Seoni station to Turia distance not found; Nagpur airport to Turia is given as about 100–130 km by different sources. Karmajhiri and Jamtara gate coordinates are null. Foreigner fee: one report says Rs 5,280 for Pench core, another says foreigners pay double (the same thing on weekdays). Safari timings conflict between travel sites; the portal noted a change to morning entry times in February 2025 without giving the times in the text retrieved. The Maharashtra side's booking site and fees were not researched. Kipling's Court phone numbers differ between two official MP Tourism pages. Sighting chances are editorial judgements."
+  "confidence_notes": "Permit prices are 2025-26 figures from news reports, and we found no 2026-27 rates, so the current price may be higher. The weekend rate for foreign visitors is not confirmed, so check the portal before you book. Safari times differ between websites and the park changes them, so check the time when you book. Nagpur airport is given as about 100–130 km from Turia, so allow extra time.",
+  "research_notes": "Station and airport codes are standard codes, not taken from a source page. Prices: the 2025-26 statewide figures (full-vehicle core permit Rs 2,640 weekday / Rs 3,300 weekend for up to 6 visitors, after a 10% rise from Rs 2,400 / Rs 3,000) come from news reports, not the official portal. No source read confirmed the foreigner weekend rate, and no 2026-27 rate sheet was found, so the current-season price may be higher. Bird lists: species counts come from the cited surveys/factsheets; the individual resident and migrant species, their months and origins are typical for this part of central India and have not been checked against a park checklist. Dates: national park 1983 (wildlife sanctuary 1977), tiger reserve 1992; Wikipedia's infobox shows 1977. Areas are for the MP side only (core 411.33 + buffer 768.3 sq km, NTCA/Wikipedia). Bird species count is null: the survey totals found (226 in Jan 2023; a 310-species baseline) are for the Maharashtra-side Pench reserve. Gate distances come from the MP forest e-brochure (Nagpur–Khawasa–Turia 85 km; Seoni–Suktara–Karmajhiri 50 km; Nagpur–Suktara–Karmajhiri 135 km; Chhindwara–Jamtara 59 km) and are to towns, not stations; Seoni station to Turia distance not found; Nagpur airport to Turia is given as about 100–130 km by different sources. Karmajhiri and Jamtara gate coordinates are null. Foreigner fee: one report says Rs 5,280 for Pench core, another says foreigners pay double (the same thing on weekdays). Safari timings conflict between travel sites; the portal noted a change to morning entry times in February 2025 without giving the times in the text retrieved. The Maharashtra side's booking site and fees were not researched. Kipling's Court phone numbers differ between two official MP Tourism pages. Sighting chances are editorial judgements."
 }

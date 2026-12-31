@@ -1,0 +1,436 @@
+{
+  "slug": "satkosia",
+  "name": "Satkosia Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve (2007)",
+    "Ramsar Site (Satkosia Gorge)",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Odisha",
+  "districts": [
+    "Angul",
+    "Nayagarh",
+    "Cuttack",
+    "Boudh"
+  ],
+  "center": {
+    "lat": 20.54,
+    "lng": 84.83
+  },
+  "area_sq_km": 963.87,
+  "established": 2007,
+  "summary": "The Mahanadi river cuts a long, forested gorge through the hills here, with sandbanks where crocodiles bask. Come for the river scenery, gharial, giant squirrels, elephants and hornbills, not for tigers: the reserve had none when it was assessed in June 2026. Visitors take boat rides at Tikarpada or Badmul, a whole-vehicle forest safari, or stay in riverside nature camps.",
+  "forest_types": [
+    "moist_deciduous",
+    "dry_deciduous",
+    "wetland"
+  ],
+  "forest_notes": "Mixed deciduous and sal forest on steep hills, with riverside forest and sandbanks along the Mahanadi gorge.",
+  "flagship_species": [
+    "Gharial",
+    "Asian Elephant",
+    "Indian Giant Squirrel"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Leopard",
+      "scientific": "Panthera pardus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Dhole (Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Gharial",
+    "Mugger Crocodile",
+    "Indian freshwater turtles"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Malabar Pied Hornbill",
+        "scientific": "Anthracoceros coronatus"
+      },
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "Indian Scimitar Babbler",
+        "scientific": "Pomatorhinus horsfieldii"
+      },
+      {
+        "name": "Blue-faced Malkoha",
+        "scientific": "Phaenicophaeus viridirostris"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Sandpiper",
+        "scientific": "Actitis hypoleucos",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "White Wagtail",
+        "scientific": "Motacilla alba",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/satkosia-gorge-wildlife-sanctuary-iba-india/text",
+      "https://www.keybiodiversityareas.org/site/factsheet/18337"
+    ]
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": "Closed every Tuesday. No official monsoon closing and reopening dates could be confirmed; if you plan to visit between July and October, ask the reserve first, as river level also stops boating.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": "Tuesday",
+    "sources": [
+      "https://www.satkosia.org/where-to-go.php",
+      "https://odishatourism.gov.in/en/places/satkosia-gorge-tiger-reserve"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Tikarpada",
+      "lat": 20.6,
+      "lng": 84.78,
+      "zones": [
+        "Mahanadi boating",
+        "Gharial research centre",
+        "Tikarpada nature camp"
+      ],
+      "nearest_railway": {
+        "name": "Angul",
+        "code": "ANGL",
+        "distance_km": 50
+      },
+      "major_railway": {
+        "name": "Cuttack Junction",
+        "code": "CTC",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Biju Patnaik International, Bhubaneswar",
+        "iata": "BBI",
+        "distance_km": 160
+      },
+      "highway": "Local road from Angul; Angul is on NH 55",
+      "nearest_town": "Angul (about 50 km)"
+    },
+    {
+      "name": "Pampasar (Angul side entry gate)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Entry permits for the Tikarpada road",
+        "Forest safari"
+      ],
+      "nearest_railway": {
+        "name": "Angul",
+        "code": "ANGL",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Cuttack Junction",
+        "code": "CTC",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Biju Patnaik International, Bhubaneswar",
+        "iata": "BBI",
+        "distance_km": null
+      },
+      "highway": "Local road from Angul; Angul is on NH 55",
+      "nearest_town": "Angul; Tikarpada is about 30 minutes further in by vehicle"
+    },
+    {
+      "name": "Chhamundia / Badmul (Nayagarh side)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Badmul sand resort",
+        "River boating on the southern side"
+      ],
+      "nearest_railway": {
+        "name": "Bhubaneswar",
+        "code": "BBS",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Bhubaneswar",
+        "code": "BBS",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Biju Patnaik International, Bhubaneswar",
+        "iata": "BBI",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Nayagarh"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "boat",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Day visit, Tikarpada",
+        "time": "06:00–17:00",
+        "months": "Every day except Tuesday",
+        "note": "Odisha Tourism and the reserve agree on a 17:00 close at Tikarpada. The Pampasar gate side closes at 18:00. Another Odisha Tourism page says 09:00–18:00."
+      },
+      {
+        "name": "Evening forest safari",
+        "time": "14:00–18:00",
+        "months": "Every day except Tuesday",
+        "note": "Report at the entry point 30 minutes early. Arrive more than 1.5 hours late and the booking is cancelled with no refund. Morning hours were not confirmed."
+      },
+      {
+        "name": "Mahanadi boat ride",
+        "time": "09:00–16:00",
+        "months": "Depends on river level",
+        "note": "About 45 minutes; arranged on the spot."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry fee, day visitor, per person per day",
+        "indian_inr": 40,
+        "foreigner_inr": null,
+        "note": "Nature camp guests usually pay this along with the room. Travel sites quote foreigner fees anywhere from ₹100 to ₹1,000; no official figure is confirmed.",
+        "as_of": "Odisha Tourism and EcoTour Odisha; year not stated"
+      },
+      {
+        "item": "Satkosia Wild Safari, whole vehicle",
+        "indian_inr": 4500,
+        "foreigner_inr": null,
+        "note": "You book the full vehicle. Entry fee is paid separately at the gate. An Odisha Tourism page shows ₹4,000.",
+        "as_of": "EcoTour Odisha, seen December 2026"
+      },
+      {
+        "item": "Mahanadi boat ride, per person, about 45 minutes",
+        "indian_inr": 150,
+        "foreigner_inr": null,
+        "note": "Older rate from the reserve website; needs a minimum group of about five. May have risen.",
+        "as_of": "Year not stated; page describes a service begun in 2015"
+      }
+    ],
+    "extra_costs": "Vehicle entry and camera fees may be charged at the gate; no current official amount is published.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://www.ecotourodisha.com/destination/satkosia-tiger-reserve",
+      "authority": "Odisha Forest, Environment and Climate Change Department (EcoTour Odisha) / Satkosia Wildlife Division, Angul",
+      "note": "Nature camps and the forest safari are booked here. Day-visit permits are given at the Pampasar and Chhamundia gates: carry photo ID, or your passport if you are a foreign visitor. Boat rides are arranged at the river. EcoTour Odisha helpline: +91 82496 40359.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://www.ecotourodisha.com/destination/satkosia-tiger-reserve",
+      "https://www.ecotourodisha.com/jungle-safaris",
+      "https://www.satkosia.org/where-to-go.php",
+      "https://www.satkosia.org/mahanadi-river-cruisel.php",
+      "https://odishatourism.gov.in/content/tourism/en/discover/attractions/forest-wildlife/tikarapara.html",
+      "https://odishatourism.gov.in/en/places/satkosia-gorge-tiger-reserve",
+      "https://apps.odishatourism.gov.in/tour/8-days-and-7-nights-wild-life-nature-camp-tour",
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/satkosia-tiger-reserve"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Satkosia Hill View Resort",
+        "address": "Kamaladiha, Athagarh side, Cuttack district, Odisha 754032",
+        "phone": null,
+        "website": null,
+        "note": "Two-star, 68-room private hotel with gorge views. It is outside the reserve; check the driving distance to your entry gate."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Tikarpada Nature Camp (EcoTour Odisha)",
+        "address": "Tikarpada, Angul district 759132",
+        "phone": "+91 82800 04360",
+        "website": "https://www.ecotourodisha.com/stays-camps/satkosia-tiger-reserve/satkosia-nature-camps-tikarpada",
+        "note": "Tents and cottages by the gorge, from about ₹3,400 a night."
+      },
+      {
+        "name": "Chhotkei Nature Camp (EcoTour Odisha)",
+        "address": "Chhotkei, Satkosia Tiger Reserve, Angul district",
+        "phone": "+91 79787 48566",
+        "website": "https://www.ecotourodisha.com/destination/satkosia-tiger-reserve",
+        "note": "Forest cottages, from about ₹3,400; the reserve website shows ₹4,000 for two. Phone is the shared line for the Satkosia camps."
+      },
+      {
+        "name": "Satkosia Sands Resort, Badmul (EcoTour Odisha)",
+        "address": "Badmul, Nayagarh district",
+        "phone": "06753-254015",
+        "website": "https://www.ecotourodisha.com/destination/satkosia-sand-resort-badmul",
+        "note": "Riverside camp on the southern bank, from about ₹4,500 a night. Phone is the Mahanadi Wildlife Division office."
+      }
+    ],
+    "sources": [
+      "https://www.ecotourodisha.com/stays-camps/satkosia-tiger-reserve/satkosia-nature-camps-tikarpada",
+      "https://www.ecotourodisha.com/destination/satkosia-tiger-reserve",
+      "https://www.ecotourodisha.com/districts",
+      "https://www.satkosia.org/index.php",
+      "https://www.satkosia.org/admin/NoticeDetails/NoticeDetails_23.pdf",
+      "https://www.hotels.com/ho3622641536"
+    ]
+  },
+  "rules": [
+    "Do not enter on a Tuesday; the reserve is closed",
+    "Be out of Tikarpada by 17:00 unless you are staying at a camp",
+    "Do not swim or wade in the Mahanadi; there are crocodiles",
+    "Do not walk on river sandbanks, which are used by rare birds and reptiles",
+    "No plastic, loud music or campfires outside marked places"
+  ],
+  "confidence_notes": "No official monsoon closing dates are published, so ask the reserve before a visit between July and October. Official pages give different hours, so plan to finish by 17:00. The safari is shown as ₹4,500 or ₹4,000 a vehicle, the ₹150 boat fare is old and no foreigner entry fee is confirmed, so ask before you go. Camp phone numbers change, so try the EcoTour Odisha helpline first.",
+  "research_notes": "TIGERS: there are none to see at present. An earlier attempt to bring them back, begun in 2018, failed; national approval to try again was given on 30 June 2026. Releases could bring sudden visitor restrictions, so check before you go. SEASON: Tuesday closing is stated by both the reserve and Odisha Tourism, but no monsoon dates are published, so months are not marked. HOURS: official pages differ (06:00–17:00, 06:00–18:00 and 09:00–18:00); plan to finish by 17:00. PRICES: the ₹40 entry is consistent; the safari is shown as ₹4,500 or ₹4,000 per vehicle on two official pages. The ₹150 boat rate is old. Foreign visitors should ask for their entry fee in advance. NEW WORK: six ecotourism hubs are planned in the reserve, so building work or changed facilities are possible. Camp phone numbers change with staff postings; the EcoTour Odisha helpline is the safest first call. Map points are approximate; use the place name when navigating."
+}

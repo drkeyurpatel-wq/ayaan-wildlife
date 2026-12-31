@@ -13,7 +13,8 @@ npm install
 npm run dev        # http://localhost:3000
 ```
 
-`npm run build` makes the production site. It deploys to Vercel as a standard Next.js app.
+`npm run build` makes the production site. With `npm start` running, `npm test` clicks through it in a
+real browser (it needs Playwright installed), including offline use. It deploys to Vercel as a standard Next.js app.
 
 ## Where things are
 
@@ -24,6 +25,10 @@ npm run dev        # http://localhost:3000
 | `scripts/check-data.mjs` | `npm run check-data` checks every record and lists what is still missing. |
 | `app/` | Pages: map (`/`), park guide (`/parks/<slug>`), animal finder, trip planner, about. |
 | `components/` | The map, filters and planner. |
+| `app/globals.css` | Both looks, dry season and night. Every colour is set at the top. |
+| `public/map/` | The India map, drawn from public-domain outlines. See `docs/decisions/0001`. |
+| `lib/tracks.ts` | The animal tracks used as map markers, and which park gets which. |
+| `data/photos.json` | Optional: one photo per park, with the credit and licence. Not there yet. |
 | `lib/flyways.ts` | Bird migration routes drawn on the map (indicative, hand-drawn). |
 | `public/sw.js` | Saves pages on the device so the guide works without signal. |
 
@@ -32,18 +37,29 @@ npm run dev        # http://localhost:3000
 Edit or add a file in `data/parks/`, following `data/SCHEMA.md`, then run
 `npm run check-data`. Every timing, price and phone number should have the page it
 came from in `sources`. If something cannot be found, leave it `null` and say so in
-`confidence_notes`; the park page shows that note to visitors.
+`confidence_notes`, which visitors see. Longer working notes go in `research_notes`, which they do not.
 
 ## State of the data
 
-The first set of parks was researched from web search results, not from a full read of
+All 88 parks were researched from web search results, not from a full read of
 each official page, so prices, timings and phone numbers still need one check against
 the official source. Each park page lists what could not be confirmed.
+
+## Adding a photo
+
+Put `<name>.webp` (1600 px wide) and `<name>-s.webp` (480 px wide) in `public/photos/`, with all
+embedded data removed, location above all. Then add the park to `data/photos.json`:
+
+```json
+{ "gir": { "file": "gir", "alt": "A lioness on a forest track", "credit": "Ayaan Patel", "width": 1600, "height": 1067 } }
+```
+
+Photos by anyone else also need `license`, `license_url` and `source`.
 
 ## Planned next
 
 1. Accounts, visitor photo uploads with moderation (exact location removed from photos
    of endangered species), sighting reports, and a "check again now" button that
    re-reads the official site. These need a database.
-2. The next 150 parks, then the rest.
+2. About 100 more parks to complete this stage, then the rest.
 3. App Store and Play Store apps.

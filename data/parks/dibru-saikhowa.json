@@ -1,0 +1,437 @@
+{
+  "slug": "dibru-saikhowa",
+  "name": "Dibru-Saikhowa National Park",
+  "type": "national_park",
+  "designations": [
+    "Biosphere Reserve",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Assam",
+  "districts": [
+    "Tinsukia",
+    "Dibrugarh"
+  ],
+  "center": {
+    "lat": 27.67,
+    "lng": 95.38
+  },
+  "area_sq_km": 340,
+  "established": 1999,
+  "summary": "A river-island park of willow swamp, grassland and forest between the Brahmaputra, Lohit and Dibru rivers in far eastern Assam. There are no jeep safaris: you hire a boat at Guijan and explore by water, with short walks on the islands. It is known for grassland birds, river dolphins and India's only herd of feral horses.",
+  "forest_types": [
+    "wetland",
+    "semi_evergreen",
+    "moist_deciduous",
+    "grassland"
+  ],
+  "forest_notes": "The largest willow (Salix) swamp forest in north-east India, with mixed semi-evergreen and moist deciduous forest and riverine grassland.",
+  "flagship_species": [
+    "Ganges River Dolphin",
+    "Black-breasted Parrotbill",
+    "White-winged Duck"
+  ],
+  "mammals": [
+    {
+      "name": "Ganges River Dolphin",
+      "scientific": "Platanista gangetica",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Capped Langur",
+      "scientific": "Trachypithecus pileatus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Water Buffalo",
+      "scientific": "Bubalus arnee",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Western Hoolock Gibbon",
+      "scientific": "Hoolock hoolock",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Clouded Leopard",
+      "scientific": "Neofelis nebulosa",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Dhole",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Feral horses (on the river islands)",
+    "Gharial (very rare)",
+    "Monitor lizards",
+    "Freshwater turtles"
+  ],
+  "birds": {
+    "species_count": 350,
+    "resident": [
+      {
+        "name": "Black-breasted Parrotbill",
+        "scientific": "Paradoxornis flavirostris"
+      },
+      {
+        "name": "Marsh Babbler",
+        "scientific": "Pellorneum palustre"
+      },
+      {
+        "name": "Jerdon's Babbler",
+        "scientific": "Chrysomma altirostre"
+      },
+      {
+        "name": "Swamp Grass Babbler (Swamp Prinia)",
+        "scientific": "Laticilla cinerascens"
+      },
+      {
+        "name": "White-winged Duck",
+        "scientific": "Asarcornis scutulata"
+      },
+      {
+        "name": "Bengal Florican",
+        "scientific": "Houbaropsis bengalensis"
+      },
+      {
+        "name": "Greater Adjutant",
+        "scientific": "Leptoptilos dubius"
+      },
+      {
+        "name": "Spot-billed Pelican",
+        "scientific": "Pelecanus philippensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Baer's Pochard",
+        "scientific": "Aythya baeri",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Eastern Siberia and north-east China",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Falcated Duck",
+        "scientific": "Mareca falcata",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Eastern Siberia and Mongolia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Greylag Goose",
+        "scientific": "Anser anser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Tibet and Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "White-tailed Eagle",
+        "scientific": "Haliaeetus albicilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dibru-Saikhowa_National_Park",
+      "https://en.wikipedia.org/wiki/Tinsukia_district",
+      "https://www.keybiodiversityareas.org/en/site/factsheet/18075",
+      "https://www.birdforum.net/opus/Dibru-Saikhowa_National_Park",
+      "https://www.exoticbirding.com/india/dibru-saikhowa/checklist.html"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "closed_period": "No official closing dates confirmed. State tourism pages give November to April as the season. Much of the park is under floodwater in the monsoon, and it can close without notice after heavy rain",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://assamtourism.gov.in/Dibru-Saikhowa-National-Park.php",
+      "https://www.incredibleindia.gov.in/en/assam/dibrugarh/dibru-saikhowa-national-park",
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/dibru-saikhowa-national-park"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Guijan Ghat (main boat point)",
+      "lat": 27.58,
+      "lng": 95.32,
+      "zones": [
+        "Dibru river channels",
+        "Grassland islands"
+      ],
+      "nearest_railway": {
+        "name": "New Tinsukia Junction",
+        "code": "NTSK",
+        "distance_km": 10
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Dibrugarh (Mohanbari)",
+        "iata": "DIB",
+        "distance_km": 40
+      },
+      "highway": "NH 15 to Tinsukia, then the Rangagora–Guijan road",
+      "nearest_town": "Tinsukia (about 10 km)"
+    },
+    {
+      "name": "Dhola / Saikhowa Ghat",
+      "lat": 27.78,
+      "lng": 95.6,
+      "zones": [
+        "Lohit river side"
+      ],
+      "nearest_railway": {
+        "name": "New Tinsukia Junction",
+        "code": "NTSK",
+        "distance_km": 50
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Dibrugarh (Mohanbari)",
+        "iata": "DIB",
+        "distance_km": null
+      },
+      "highway": "NH 115 (Dhola–Sadiya road)",
+      "nearest_town": "Tinsukia (about 50 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "boat",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Boat trip",
+        "time": "Sunrise to sunset",
+        "months": "Nov–Apr",
+        "note": "No fixed slots: agree the time with the boatman. Entry is not allowed before sunrise or after sunset. Start at first light for birds."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Park entry, per person",
+        "indian_inr": 100,
+        "foreigner_inr": 500,
+        "note": "One source gives ₹50 for Indians.",
+        "as_of": "Outlook Traveller guide, several years old"
+      },
+      {
+        "item": "One-hour river ride, per group of 1–5",
+        "indian_inr": 3000,
+        "foreigner_inr": null,
+        "note": "₹500 for each extra person. A private camp's price, not a park fee.",
+        "as_of": "Dibru-Saikhowa Eco Camp price page, undated"
+      },
+      {
+        "item": "Boat trip to look for the feral horses, per group of 1–10",
+        "indian_inr": 20000,
+        "foreigner_inr": null,
+        "note": "A long day on the water. A private camp's price, not a park fee.",
+        "as_of": "Dibru-Saikhowa Eco Camp price page, undated"
+      }
+    ],
+    "extra_costs": "A boat for 5–6 hours is quoted at about ₹12,000 for up to six people in a 2026 guide. Camera and guide fees also apply, but sources disagree on the amounts.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Divisional Forest Officer, Tinsukia Wildlife Division, Tinsukia 786126 (Assam Forest Department)",
+      "note": "There is no confirmed official online booking. You need an entry permit from the forest office before going in; call the Tinsukia Wildlife Division on 0374-2331472 or ask at the Guijan range office. Boats are hired at Guijan Ghat, and local camps usually arrange the permit, boat and guide together. No special entry permit is needed for Assam.",
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://forest.assam.gov.in/portlets/national-park",
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/dibru-saikhowa-national-park",
+      "https://www.dibrusaikhowaecocamp.com/ds_tour_packages.php",
+      "https://assaminfo.com/blogs/best-places-to-visit-in-assam-2026-travel-guide",
+      "https://www.incredibleindia.gov.in/en/assam/dibrugarh/dibru-saikhowa-national-park",
+      "https://www.sentinelassam.com/topheadlines/take-all-steps-to-protect-dibru-saikhowa-park-gauhati-high-court-634387"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Mancotta Heritage Chang Bungalow",
+        "address": "Mancotta Road, Dibrugarh, Assam 786003",
+        "phone": "+91 94356 37641",
+        "website": null,
+        "note": "Raised planter's bungalow on a tea estate in Dibrugarh, a drive from Guijan. Alternative number: +91 70998 95338."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Royal Highness",
+        "address": "GNB Road, near Vishal Mega Mall, Tinsukia, Assam 786125",
+        "phone": "+91 97060 57266",
+        "website": null,
+        "note": "Town hotel in Tinsukia."
+      },
+      {
+        "name": "Hotel Aroma Residency",
+        "address": "Rangagora Road, Tinsukia, Assam 786126",
+        "phone": "+91 93650 00168",
+        "website": null,
+        "note": "Town hotel on the road towards Guijan."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Dibru-Saikhowa Eco Camp",
+        "address": "Rangagora Road, Guijan, Assam 786147",
+        "phone": "+91 99547 91573",
+        "website": "https://www.dibrusaikhowaecocamp.com/",
+        "note": "Local camp at Guijan that runs boat trips; a stay is listed at ₹2,000 per person a night."
+      },
+      {
+        "name": "Banashree Eco Camp",
+        "address": "Guijan, P.O. Rangagora, Tinsukia, Assam 786147",
+        "phone": "0374-2237666",
+        "website": null,
+        "note": "Simple riverside camp with guided trips. The number is several years old."
+      }
+    ],
+    "sources": [
+      "https://www.dibrusaikhowaecocamp.com/",
+      "https://ecoideaz.com/green-directory/dibru-saikhowa-eco-camp-2/",
+      "https://www.transindiatravels.com/assam/dibru-saikhowa-national-park/",
+      "https://www.outlooktraveller.com/stay/chang-ghar-houses-4-stilt-house-stays-to-experience-northeast-indias-traditional-architecture",
+      "https://www.google.co.in/travel/hotels/entity/CgsIsOLY6fbigOWEARAB",
+      "https://www.google.com/travel/hotels/entity/ChkIyrG6h_6uxIEGGg0vZy8xMXFoMWdxcDEyEAE"
+    ]
+  },
+  "rules": [
+    "Carry a valid entry permit",
+    "No entry before sunrise or after sunset",
+    "No overnight halts, picnics or fires inside the park",
+    "Wear a life jacket on the boat",
+    "Ask the boatman to slow down and keep back from dolphins"
+  ],
+  "confidence_notes": "We could not confirm the forest department's season dates or fees for 2026-27, so call the Tinsukia office before you travel. The entry fee shown is from a guide several years old. Boat prices range from a few hundred rupees an hour to ₹20,000 for a full day, depending on route and group, so agree the price and hours before boarding. River channels and landing points shift every year.",
+  "research_notes": "WHAT TO EXPECT: this is a boat and birding trip. Large mammals are hard to see. The first photographs of a tiger in the park were taken in December 2025 and January 2026, so do not come expecting one. FEES: entry fees are from a guide several years old, and boat prices range from a few hundred rupees an hour to ₹20,000 for a full day depending on route and group, so agree the price and hours before boarding. The forest department has not published dates or fees for 2026-27 that we could confirm. AREA: 340 sq km is the core area; some sources say 350. The bird total is 'over 350'. River channels and landing points shift every year. Map positions are approximate. Bird months and origins are typical for the region, not taken from a park calendar."
+}

@@ -1,0 +1,427 @@
+{
+  "slug": "sathyamangalam",
+  "name": "Sathyamangalam Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve",
+    "Links the Eastern and Western Ghats"
+  ],
+  "state": "Tamil Nadu",
+  "districts": [
+    "Erode"
+  ],
+  "center": {
+    "lat": 11.64,
+    "lng": 77.23
+  },
+  "area_sq_km": 1408.6,
+  "established": 2008,
+  "summary": "A large, wild forest where the Eastern and Western Ghats meet, joined to Mudumalai, Bandipur and the BR Hills. It holds tigers, one of the larger elephant populations in the south, blackbuck and four kinds of vulture. Tourism here is still small and changing: the reserve lists jeep and canter safaris and guided treks, but phone before you travel to check that they are running.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub",
+    "moist_deciduous",
+    "semi_evergreen",
+    "shola_grassland"
+  ],
+  "forest_notes": "Mostly dry deciduous and thorn forest, with mixed deciduous forest, riverside strips along the Moyar and small patches of evergreen shola on the high ground.",
+  "flagship_species": [
+    "Bengal Tiger",
+    "Asian Elephant",
+    "Blackbuck"
+  ],
+  "mammals": [
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Tufted Gray Langur",
+      "scientific": "Semnopithecus priam",
+      "iucn": "NT",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Dhole (Asiatic Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Four-horned Antelope",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile",
+    "Bengal Monitor",
+    "Indian Rock Python",
+    "Indian Cobra"
+  ],
+  "birds": {
+    "species_count": 250,
+    "resident": [
+      {
+        "name": "White-rumped Vulture",
+        "scientific": "Gyps bengalensis"
+      },
+      {
+        "name": "Indian Vulture",
+        "scientific": "Gyps indicus"
+      },
+      {
+        "name": "Red-headed Vulture",
+        "scientific": "Sarcogyps calvus"
+      },
+      {
+        "name": "Egyptian Vulture",
+        "scientific": "Neophron percnopterus"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "Malabar Whistling Thrush",
+        "scientific": "Myophonus horsfieldii"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayan foothills and central India",
+        "flyway": null
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalaya and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blyth's Reed Warbler",
+        "scientific": "Acrocephalus dumetorum",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia and western Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Booted Eagle",
+        "scientific": "Hieraaetus pennatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and the Himalaya",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://sathytiger.tn.gov.in/assets/docs/tcp_core.pdf",
+      "https://www.researchgate.net/publication/314119710_TERRESTRIAL_BIRDS_OF_SATHYAMANAGALAM_WILDLIFE_SANCTUARY_TAMILNADU_SOUTHERN_INDIA",
+      "https://en.wikipedia.org/wiki/Sathyamangalam_Tiger_Reserve"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "The reserve's site says it is closed in the monsoon, June to September. One travel guide says August to early November instead. Dry-season fires, as in March 2026, can also stop visits.",
+    "best_months": [
+      3,
+      4,
+      5
+    ],
+    "weekly_closure": "Wednesday",
+    "sources": [
+      "https://sathytiger.tn.gov.in/",
+      "https://www.etvbharat.com/ta/state/tree-and-plants-are-damaged-on-wildfire-rages-in-sathyamangalam-tiger-reserve-tamil-nadu-news-tns26032304849"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Bannari (foot of the Dhimbam ghat road)",
+      "lat": 11.57,
+      "lng": 77.14,
+      "zones": [
+        "Bannari",
+        "Dhimbam ghat road",
+        "Talamalai"
+      ],
+      "nearest_railway": {
+        "name": "Mettupalayam",
+        "code": "MTP",
+        "distance_km": 45
+      },
+      "major_railway": {
+        "name": "Coimbatore Junction",
+        "code": "CBE",
+        "distance_km": 70
+      },
+      "nearest_airport": {
+        "name": "Coimbatore International",
+        "iata": "CJB",
+        "distance_km": 65
+      },
+      "highway": "NH 948 (Coimbatore–Bengaluru road)",
+      "nearest_town": "Sathyamangalam (about 14 km)"
+    },
+    {
+      "name": "Hasanur (top of the ghat)",
+      "lat": 11.67,
+      "lng": 77.13,
+      "zones": [
+        "Hasanur",
+        "Germalam"
+      ],
+      "nearest_railway": {
+        "name": "Chamarajanagar",
+        "code": "CMNR",
+        "distance_km": 45
+      },
+      "major_railway": {
+        "name": "Coimbatore Junction",
+        "code": "CBE",
+        "distance_km": 95
+      },
+      "nearest_airport": {
+        "name": "Coimbatore International",
+        "iata": "CJB",
+        "distance_km": 90
+      },
+      "highway": "NH 948 (Coimbatore–Bengaluru road)",
+      "nearest_town": "Sathyamangalam (about 40 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "canter",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Reserve safari hours",
+        "time": "06:00–18:00",
+        "months": "Oct–May",
+        "note": "The reserve lists a morning and an evening jeep slot of 3 to 4 hours, but not the exact start times. Arrive 30 minutes early with photo ID."
+      },
+      {
+        "name": "Guided forest trek",
+        "time": "5–6 hours",
+        "months": null,
+        "note": "For groups of 10 to 12 with a trek leader. Ask the reserve for dates."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Canter safari, per passenger",
+        "indian_inr": 1200,
+        "foreigner_inr": null,
+        "note": "Shown on the reserve's booking page. No separate foreigner rate was found.",
+        "as_of": "sathytiger.tn.gov.in, December 2026 (page undated)"
+      }
+    ],
+    "extra_costs": "The jeep price is not confirmed: travel sites quote ₹650 a person or ₹4,500 to ₹5,800 a jeep. Vehicles using the Dhimbam road through the reserve also pay an entry fee; the current amount was not found.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://sathytiger.tn.gov.in/safari_booking",
+      "authority": "Sathyamangalam Tiger Reserve, Tamil Nadu Forest Department",
+      "note": "Up to 15 people per booking; jeeps take 6. Phone 04295-220312 or +91 4295 222456 before you pay or travel. Some visitors and guides report that online tickets or safaris were not available.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://sathytiger.tn.gov.in/",
+      "https://sathytiger.tn.gov.in/safari",
+      "https://sathytiger.tn.gov.in/safari_booking",
+      "https://indiwildlife.blogspot.com/2025/12/sathyamangalam-wildlife-sanctuary-tiger.html",
+      "https://www.raahzo.com/city/sathyamangalam/places-to-visit",
+      "https://gotirupati.com/sathyamangalam-tiger-safari/"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Vasantham Hotels",
+        "address": "Near New Bus Stand, Gobi Main Road, Sathyamangalam, Tamil Nadu 638401",
+        "phone": null,
+        "website": null,
+        "note": "Town hotel outside the reserve. Phone not found."
+      },
+      {
+        "name": "Sri Sai Grande Inn",
+        "address": "Sathyamangalam, Tamil Nadu 638402",
+        "phone": null,
+        "website": null,
+        "note": "Town hotel outside the reserve, with parking and air-conditioning. No direct phone number confirmed."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Forest Rest Houses",
+        "address": "Sathyamangalam Tiger Reserve, Erode district, Tamil Nadu",
+        "phone": "04295-220312",
+        "website": "https://sathytiger.tn.gov.in/accommodation",
+        "note": "A few old forest rest houses with basic facilities, run by the Forest Department. Ask about permission and the rate."
+      }
+    ],
+    "sources": [
+      "https://www.justdial.com/Erode/Vasantham-Hotels-Near-New-Bus-Stand-Sathyamangalam/9999PX424-X424-140304104336-C6X4_BZDET",
+      "https://www.justdial.com/Erode/Hotels-in-Sathyamangalam/nct-10255012",
+      "https://sathytiger.tn.gov.in/accommodation",
+      "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-sathyamangalam-tiger-reserve-illegal-resort-closure-order-557223"
+    ]
+  },
+  "rules": [
+    "Do not stop, get out or feed animals on the Dhimbam ghat road",
+    "Do not walk outside at dusk or after dark around Hasanur and Talavadi",
+    "No plastic or littering",
+    "Enter the forest only with Forest Department staff",
+    "Carry photo ID for safaris",
+    "Cross the Dhimbam ghat road in daylight: cars are stopped there at night"
+  ],
+  "confidence_notes": "In November 2026 the Madras High Court ordered 87 unauthorised resorts inside the reserve to close, so check that any hill resort is legally open or stay in Sathyamangalam town. Some sources say safaris do not run regularly, so phone before you travel. Cars are stopped on the Dhimbam ghat road from 20:00 or 21:00 (sources differ) until 06:00, so cross in daylight. One guide gives a different closed season, August to early November.",
+  "research_notes": "HOTELS: in November 2026 the Madras High Court ordered 87 unauthorised resorts inside the reserve to be closed and demolished, and officials had already sealed some around Hasanur, Talamalai and Germalam in July 2026. For this reason no private resort in the hills is listed here. If you have booked one, check that it is legally open, or stay in Sathyamangalam town. SAFARI: the reserve's site describes jeep, canter and trekking trips, but other sources say they do not run regularly, so do not travel without confirming by phone. ROAD: the Dhimbam ghat road has night limits. Heavy vehicles may use it only from 06:00 to 18:00, and cars are stopped for part of the night; sources give the start as 20:00 or 21:00, until 06:00. Cross in daylight. SAFETY: a leopard killed a labourer near Hasanur in October 2026. SEASON: March to May is the reserve's own advice for tigers; it is also hot and the main fire season. BIRDS: the reserve plan says 250 species; an older survey says 230. Coordinates, station and airport codes, some road distances, IUCN categories and migrant months are general reference details and approximate."
+}

@@ -1,0 +1,431 @@
+{
+  "slug": "orang",
+  "name": "Orang National Park",
+  "type": "national_park",
+  "designations": [
+    "Tiger Reserve",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Assam",
+  "districts": [
+    "Darrang",
+    "Sonitpur"
+  ],
+  "center": {
+    "lat": 26.56,
+    "lng": 92.33
+  },
+  "area_sq_km": 78.81,
+  "established": 1999,
+  "summary": "A small, flat grassland park on the north bank of the Brahmaputra, often called a mini Kaziranga. It is a strong place to see the greater one-horned rhinoceros, with 125 counted in 2022, and far quieter than its famous neighbour. Tigers live here in good numbers for the park's size but stay hidden in tall grass.",
+  "forest_types": [
+    "grassland",
+    "moist_deciduous",
+    "wetland"
+  ],
+  "forest_notes": "Savanna and wet alluvial grassland with Eastern Himalayan moist deciduous forest, swamp forest and shallow lakes (beels).",
+  "flagship_species": [
+    "Greater One-horned Rhinoceros",
+    "Bengal Tiger",
+    "Bengal Florican"
+  ],
+  "mammals": [
+    {
+      "name": "Greater One-horned Rhinoceros",
+      "scientific": "Rhinoceros unicornis",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Hog Deer",
+      "scientific": "Axis porcinus",
+      "iucn": "EN",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Fishing Cat",
+      "scientific": "Prionailurus viverrinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Leopard Cat",
+      "scientific": "Prionailurus bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Pygmy Hog",
+      "scientific": "Porcula salvania",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Rock Python",
+    "King Cobra",
+    "Greater Black Krait",
+    "Monitor lizards",
+    "Indian Flapshell Turtle",
+    "Indian Roofed Turtle"
+  ],
+  "birds": {
+    "species_count": 222,
+    "resident": [
+      {
+        "name": "Bengal Florican",
+        "scientific": "Houbaropsis bengalensis"
+      },
+      {
+        "name": "Greater Adjutant",
+        "scientific": "Leptoptilos dubius"
+      },
+      {
+        "name": "Lesser Adjutant",
+        "scientific": "Leptoptilos javanicus"
+      },
+      {
+        "name": "Black-necked Stork",
+        "scientific": "Ephippiorhynchus asiaticus"
+      },
+      {
+        "name": "Spot-billed Pelican",
+        "scientific": "Pelecanus philippensis"
+      },
+      {
+        "name": "Pallas's Fish Eagle",
+        "scientific": "Haliaeetus leucoryphus"
+      },
+      {
+        "name": "Swamp Francolin",
+        "scientific": "Ortygornis gularis"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Mallard",
+        "scientific": "Anas platyrhynchos",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Tibet and Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Pied Harrier",
+        "scientific": "Circus melanoleucos",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Eastern Siberia and north-east China",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Orang_National_Park",
+      "https://datazone.birdlife.org/species/factsheet/pallass-fish-eagle-haliaeetus-leucoryphus",
+      "https://datazone.birdlife.org/species/factsheet/bengal-florican-houbaropsis-bengalensis"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "closed_period": "Monsoon. The 2026-27 season opened on 4 October 2026. In earlier years safaris stopped between 1 May and 15 May; the closing date for 2027 has not been confirmed",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weekly_closure": "Closed every Tuesday",
+    "sources": [
+      "https://assamtribune.com/assam/orang-tiger-reserve-reopens-for-2026-27-season-phones-barred-for-visitors-inside-park-1619352",
+      "https://dy365live.com/assam/assam-orang-national-park-opens-for-202627-tourism-season-12621789",
+      "https://www.sentinelassam.com/north-east-india-news/assam-news/gipsy-and-elephant-safaris-in-orang-national-park-and-tiger-reserve-closed-from-may-1",
+      "https://www.krctimes.com/news/assam-orang-national-park-and-tiger-reserve-to-remain-closed-for-tourists-from-may-15/",
+      "https://orangnptr.in/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Silbori (range headquarters and main entrance)",
+      "lat": 26.59,
+      "lng": 92.3,
+      "zones": [
+        "Grassland and wetland drive routes",
+        "Elephant ride area"
+      ],
+      "nearest_railway": {
+        "name": "Rangapara North Junction",
+        "code": "RPAN",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Guwahati",
+        "code": "GHY",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Tezpur (Salonibari)",
+        "iata": "TEZ",
+        "distance_km": 60
+      },
+      "highway": "NH 15 (Mangaldai–Tezpur road), then a local road south to Silbori",
+      "nearest_town": "Dhekiajuli / Mangaldai"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "elephant"
+    ],
+    "slots": [
+      {
+        "name": "Elephant",
+        "time": "06:00–08:00",
+        "months": "Season, except Tuesdays",
+        "note": "Announced for 2026-27. Elephant rides did not run in 2025-26, so confirm on the day before."
+      },
+      {
+        "name": "Jeep – morning",
+        "time": "07:00–12:00",
+        "months": "4 Oct 2026 onwards, except Tuesdays",
+        "note": null
+      },
+      {
+        "name": "Jeep – afternoon",
+        "time": "13:00–15:00",
+        "months": "4 Oct 2026 onwards, except Tuesdays",
+        "note": null
+      }
+    ],
+    "prices": [
+      {
+        "item": "Elephant ride, per seat",
+        "indian_inr": 1200,
+        "foreigner_inr": 2000,
+        "note": "State-wide rate for every Assam park and sanctuary that offers elephant rides, in force since 1 November 2025.",
+        "as_of": "From 1 November 2025 (state notification)"
+      },
+      {
+        "item": "Park entry, per person",
+        "indian_inr": 50,
+        "foreigner_inr": 500,
+        "note": "From travel guides, not an official list.",
+        "as_of": "Undated travel guides"
+      },
+      {
+        "item": "Jeep safari, per jeep (up to 6 people)",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "No official rate confirmed. Travel guides quote ₹1,500–3,000 a jeep.",
+        "as_of": "Undated travel guides"
+      }
+    ],
+    "extra_costs": "Vehicle and camera charges apply but the current amounts are not confirmed. Ask when you book.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://sewasetu.assam.gov.in/site/service-apply/online-safari-booking-orang-national-park-tiger-reserve",
+      "authority": "Assam Forest Department (Mangaldoi Wildlife Division)",
+      "note": "Sewa Setu is the Assam government's own services portal and lists safari booking for Orang. The park also has its own site, https://orangnptr.in/, with a booking line at +91 93652 39560. Division office: 03713-230022. Private vehicles are not allowed on safari. No special entry permit is needed for Assam.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://sewasetu.assam.gov.in/site/service-apply/online-safari-booking-orang-national-park-tiger-reserve",
+      "https://orangnptr.in/",
+      "https://sentinelassam.com/north-east-india-news/assam-news/orang-national-park-and-tiger-reserve-onptr-website-launched-626748",
+      "https://assamtribune.com/assam/orang-tiger-reserve-reopens-for-2026-27-season-phones-barred-for-visitors-inside-park-1619352",
+      "https://www.sentinelassam.com/topheadlines/assam-elephant-safari-fees-hiked-across-all-national-parks-and-sanctuaries-in-state",
+      "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-elephant-safari-at-onptr-to-remain-closed-for-20252026-tourist-season",
+      "https://www.tourtravelworld.com/india/tezpur/orang-national-park.htm",
+      "https://forest.assam.gov.in/how-to/reach-orang-national-park",
+      "https://forest.assam.gov.in/frontimpotentdata/accomodation-in-around-orang-national-park"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Orang Village Resort",
+        "address": "Near Orang National Park, Orang, Assam",
+        "phone": "+91 81348 38733",
+        "website": null,
+        "note": "Village-style resort close to the park. Quality and rates not confirmed."
+      },
+      {
+        "name": "Kanoka Village Resort",
+        "address": "Near Orang National Park, Assam",
+        "phone": null,
+        "website": null,
+        "note": "Named among the private stays near the park; no phone number confirmed."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Prashanti Tourist Lodge, Orang",
+        "address": "Near the park entrance, Orang, Assam",
+        "phone": "+91 98541 65351",
+        "website": null,
+        "note": "State tourism lodge with a restaurant. The number is from an older guide; alternative +91 99540 23413."
+      },
+      {
+        "name": "Satsimalu Forest Rest House",
+        "address": "Inside Orang National Park, Assam",
+        "phone": "03713-230022",
+        "website": null,
+        "note": "Forest Department rest house with good wildlife viewing. Book through the Divisional Forest Officer, Mangaldoi (number given)."
+      },
+      {
+        "name": "Silbori Forest Rest House",
+        "address": "Range headquarters, Silbori, Orang, Assam",
+        "phone": "03713-230022",
+        "website": null,
+        "note": "Forest Department rest house. Book through the Divisional Forest Officer, Mangaldoi (number given)."
+      }
+    ],
+    "sources": [
+      "https://forest.assam.gov.in/frontimpotentdata/accomodation-in-around-orang-national-park",
+      "https://site.outlookindia.com/traveller/ot-getaway-guides/rajiv-gandhi-orang-national-park/",
+      "https://www.facebook.com/orangtigerreserve/",
+      "https://tourism.assam.gov.in/portlet-innerpage/atdc-properties-infrastructure"
+    ]
+  },
+  "rules": [
+    "Mobile phones are not allowed inside the park",
+    "Private vehicles are not allowed on safari",
+    "Stay in the vehicle except where the guard allows",
+    "Stay quiet near rhinos and keep your distance"
+  ],
+  "confidence_notes": "Elephant rides were announced for 2026-27 after a year without them, so check that they are running. Only the elephant rate is official, so ask for the full cost of entry, jeep, guard and vehicle when you book. The 2027 closing date is not confirmed, so check before planning a visit in May. Some phone numbers for stays are several years old, so call well before you travel.",
+  "research_notes": "PHONES are barred inside the park from the 2026-27 season, so bring a separate camera and ask where phones can be left. ELEPHANT RIDES were announced for 2026-27 after a year without them; check they are running. FEES: only the elephant rate comes from a state notification. Entry fees are from travel guides and jeep rates vary a lot, so ask for the full cost, including guard and vehicle charges, when booking. STAYS: some phone numbers are several years old, and no premium stay was confirmed near the park; Tezpur has more hotels. AREA: the figure is for the original national park. The tiger reserve is much larger, at about 504 sq km, and additions to the park have been announced. Map positions are approximate. Bird months and origins are typical for the region, not taken from a park calendar."
+}

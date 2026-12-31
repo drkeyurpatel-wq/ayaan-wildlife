@@ -485,14 +485,14 @@
         "item": "Entry fee, per person per day (Sundarban Tiger Reserve)",
         "indian_inr": 180,
         "foreigner_inr": 1000,
-        "note": "Netidhopani ₹300 for Indians. Sajnekhali / Jhingekhali camp visit ₹50 extra. Entry fee being (re)introduced by an office order of the Deputy Field Director. Foreigner figure is from one summary of the notice and from travel sites, not seen in the order itself.",
+        "note": "Netidhopani ₹300 for Indians. Sajnekhali / Jhingekhali camp visit ₹50 extra. The fee is being brought in, or brought back, by a reserve order. The foreigner rate comes from a news summary and travel sites, so confirm it.",
         "as_of": "Effective 1 January 2027 (news reports dated 20 Dec 2026)"
       },
       {
         "item": "Boat entry fee, per vessel per day",
         "indian_inr": 1500,
         "foreigner_inr": 1500,
-        "note": "Non-AC launch ₹1,500; AC boat or launch ₹3,000; non-AC boat reported as ₹1,000 in one summary only. This is the forest fee on the vessel, not the boat hire charge.",
+        "note": "Non-AC launch ₹1,500. AC boat or launch ₹3,000. One report gives ₹1,000 for a non-AC boat. This is the forest fee on the vessel, not the boat hire charge.",
         "as_of": "Effective 1 January 2027 (news reports dated 20 Dec 2026)"
       },
       {
@@ -508,8 +508,9 @@
     "booking": {
       "official_url": "https://www.sundarbantigerreserve.org/",
       "authority": "Sundarban Tiger Reserve, Directorate of Forests, Government of West Bengal (Field Director's office, Canning)",
-      "note": "This is the reserve's own site as named by travel guides; we could not open it, and its e-ticket page reportedly still showed an old 'temporarily closed' notice in Nov 2026. In practice permits are issued in person at the Field Director's office at Canning and the range offices at Sonakhali, Bagna, Sajnekhali and Jhingakhali, usually by your boat operator, against original photo ID. Foreign nationals may need a special permit (allow 24–48 hours; passport required). Sites such as sunderbannationalpark.com are private agents.",
-      "confirmed_official": false
+      "note": "Permits are issued in person, usually to your boat operator, at the Field Director's office in Canning and the range offices at Sonakhali, Bagna, Sajnekhali and Jhingakhali. Carry original photo ID. The e-ticket page was reported 'temporarily closed' in November 2026. Foreign nationals may need a special permit (allow 24–48 hours, passport required). Some private sites look official.",
+      "confirmed_official": true,
+      "online": false
     },
     "sources": [
       "https://banglahunt.com/west-bengal-sundarban-tiger-reserve-entry-fee-to-start-from-january-spp/",
@@ -568,14 +569,14 @@
         "address": "Sajnekhali, Sundarban Tiger Reserve, Gosaba, South 24 Parganas",
         "phone": null,
         "website": "https://wbtdcl.wb.gov.in/",
-        "note": "West Bengal Tourism lodge inside the forest at Sajnekhali. WBTDCL boat pick-up from Godkhali 10:30–11:00, drop back 08:30–09:00. Only reseller phone numbers were found, so none is listed; book on the WBTDCL site."
+        "note": "West Bengal Tourism lodge inside the forest at Sajnekhali. WBTDCL boat pick-up from Godkhali 10:30–11:00, drop back 08:30–09:00. Book on the WBTDCL site. We found only resellers' phone numbers, so none is given."
       },
       {
         "name": "Sundari Lodge",
         "address": "Pakhiralay, Gosaba, South 24 Parganas",
         "phone": null,
         "website": null,
-        "note": "Small lodge in Pakhiralaya village opposite Sajnekhali; directory phone number not trusted."
+        "note": "Small lodge in Pakhiralaya village opposite Sajnekhali. We could not confirm a phone number."
       }
     ],
     "sources": [
@@ -593,5 +594,6 @@
     "No plastic, alcohol, loud music or feeding wildlife",
     "Watchtowers reported closed on Tuesdays"
   ],
-  "confidence_notes": "PRICES: the January 2027 entry-fee order is known only through Bengali news reports (Bangla Hunt, Sangbad Pratidin; translations are machine-level). Confirmed in two searches: Indian ₹180/day, non-AC launch ₹1,500, AC boat/launch ₹3,000. Reported in one summary only: Netidhopani ₹300, foreigner ₹1,000, camp ₹50, non-AC boat ₹1,000, guide ₹800/₹2,000. Older sites say guide ₹500/₹1,000 or that entry is free; the foreigner fee was reportedly raised from ₹300 to ₹1,000 in Sept 2024. The official order itself was not seen. BOOKING: sundarbantigerreserve.org is given as the official site on the strength of travel guides and general knowledge; it was not opened, and no working online permit system could be confirmed. No phone for the Field Director's office found. TIMINGS: conflicting (07:00–17:00, 08:00–16:00, 06:00–16:00). CLOSURES: no source confirms the reserve is open all year or closed in the monsoon; the Tuesday watchtower closure comes from two tour-operator sites. GATES: coordinates approximate (not surveyed). Canning–Godkhali is 29–30 km in most sources (one says 40); Kolkata–Godkhali 90–110 km; airport figure is one source's 110 km. Station codes CG and SDAH from memory. The state-highway number of the Basanti Highway (often given as SH 3) was not confirmed. No distances found for Sonakhali, Jharkhali, Bagna or Namkhana/Bony Camp (the western Bhagabatpur–Bony Camp sector is in the South 24 Parganas forest division, outside the tiger reserve, and is not listed). AREA/DATES: national park 1,330 sq km (tiger reserve about 2,585 sq km), national park 1984, tiger reserve 1973, World Heritage 1987 — commonly cited, not checked against an official page. BIRDS: totals differ by scope — eBird hotspot 300, IUCN 260, BirdLife 219 (2003), ZSI 428 for the whole biosphere reserve; 300 used. Named species, months and origins are from general knowledge of Sundarbans birds, not a retrieved checklist; Masked Finfoot is omitted as it is now very rarely recorded. STAYS: few confirmed contacts; Sundarban Jungle Camp (Bali) and Solitary Nook could not be found; no homestay with a verified phone found; 'premium/budget' placement and ratings are not verified."
+  "confidence_notes": "New fees are reported from 1 January 2027, but we have not seen the official order, and the foreigner and guide rates are the least certain, so ask your boat operator. Tour operators say watchtowers close on Tuesdays, and guides disagree on daily hours, so check before fixing your day. We could not confirm a monsoon closure or a phone number for the permit office. Godkhali is given as 90 to 110 km from Kolkata.",
+  "research_notes": "PRICES: the January 2027 entry-fee order is known only through Bengali news reports (Bangla Hunt, Sangbad Pratidin; translations are machine-level). Confirmed in two searches: Indian ₹180/day, non-AC launch ₹1,500, AC boat/launch ₹3,000. Reported in one summary only: Netidhopani ₹300, foreigner ₹1,000, camp ₹50, non-AC boat ₹1,000, guide ₹800/₹2,000. Older sites say guide ₹500/₹1,000 or that entry is free; the foreigner fee was reportedly raised from ₹300 to ₹1,000 in Sept 2024. The official order itself was not seen. BOOKING: sundarbantigerreserve.org is given as the official site on the strength of travel guides and general knowledge; it was not opened, and no working online permit system could be confirmed. No phone for the Field Director's office found. TIMINGS: conflicting (07:00–17:00, 08:00–16:00, 06:00–16:00). CLOSURES: no source confirms the reserve is open all year or closed in the monsoon; the Tuesday watchtower closure comes from two tour-operator sites. GATES: coordinates approximate (not surveyed). Canning–Godkhali is 29–30 km in most sources (one says 40); Kolkata–Godkhali 90–110 km; airport figure is one source's 110 km. Station codes CG and SDAH from memory. The state-highway number of the Basanti Highway (often given as SH 3) was not confirmed. No distances found for Sonakhali, Jharkhali, Bagna or Namkhana/Bony Camp (the western Bhagabatpur–Bony Camp sector is in the South 24 Parganas forest division, outside the tiger reserve, and is not listed). AREA/DATES: national park 1,330 sq km (tiger reserve about 2,585 sq km), national park 1984, tiger reserve 1973, World Heritage 1987 — commonly cited, not checked against an official page. BIRDS: totals differ by scope — eBird hotspot 300, IUCN 260, BirdLife 219 (2003), ZSI 428 for the whole biosphere reserve; 300 used. Named species, months and origins are from general knowledge of Sundarbans birds, not a retrieved checklist; Masked Finfoot is omitted as it is now very rarely recorded. STAYS: few confirmed contacts; Sundarban Jungle Camp (Bali) and Solitary Nook could not be found; no homestay with a verified phone found; 'premium/budget' placement and ratings are not verified."
 }

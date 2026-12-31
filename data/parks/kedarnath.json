@@ -1,0 +1,449 @@
+{
+  "slug": "kedarnath",
+  "name": "Kedarnath Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area (BirdLife)",
+    "Also known as Kedarnath Musk Deer Sanctuary"
+  ],
+  "state": "Uttarakhand",
+  "districts": [
+    "Chamoli",
+    "Rudraprayag"
+  ],
+  "center": {
+    "lat": 30.6,
+    "lng": 79.2
+  },
+  "area_sq_km": 975,
+  "established": 1972,
+  "summary": "One of the largest protected areas in the western Himalaya, set up for the Himalayan musk deer and running from oak and rhododendron forest to glaciers. Most wildlife visitors come to the Chopta, Mandal and Deoria Tal side, one of the best places in India to see monal and other mountain birds on foot. The pilgrim paths to Tungnath, Rudranath and Kedarnath cross the sanctuary.",
+  "forest_types": [
+    "montane_temperate",
+    "alpine",
+    "subtropical_pine"
+  ],
+  "forest_notes": "Chir pine and oak lower down, rhododendron, fir and birch above, then open alpine meadow (bugyal).",
+  "flagship_species": [
+    "Himalayan Musk Deer",
+    "Himalayan Monal",
+    "Himalayan Tahr"
+  ],
+  "mammals": [
+    {
+      "name": "Central Himalayan Langur",
+      "scientific": "Semnopithecus schistaceus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Royle's Pika",
+      "scientific": "Ochotona roylei",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Himalayan Tahr",
+      "scientific": "Hemitragus jemlahicus",
+      "iucn": "NT",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Northern Red Muntjac",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Yellow-throated Marten",
+      "scientific": "Martes flavigula",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Red Fox",
+      "scientific": "Vulpes vulpes",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Leopard Cat",
+      "scientific": "Prionailurus bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Musk Deer",
+      "scientific": "Moschus leucogaster",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Leopard",
+      "scientific": "Panthera pardus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Snow Leopard",
+      "scientific": "Panthera uncia",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Himalayan Pit Viper",
+    "Boulenger's Keelback"
+  ],
+  "birds": {
+    "species_count": 240,
+    "resident": [
+      {
+        "name": "Himalayan Monal",
+        "scientific": "Lophophorus impejanus"
+      },
+      {
+        "name": "Koklass Pheasant",
+        "scientific": "Pucrasia macrolopha"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Snow Partridge",
+        "scientific": "Lerwa lerwa"
+      },
+      {
+        "name": "Rusty-flanked Treecreeper",
+        "scientific": "Certhia nipalensis"
+      },
+      {
+        "name": "West Himalayan Bush Warbler",
+        "scientific": "Locustella kashmirensis"
+      },
+      {
+        "name": "Rufous-bellied Woodpecker",
+        "scientific": "Dendrocopos hyperythrus"
+      },
+      {
+        "name": "Variegated Laughingthrush",
+        "scientific": "Trochalopteron variegatum"
+      },
+      {
+        "name": "Brown Dipper",
+        "scientific": "Cinclus pallasii"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in peninsular India and the foothills",
+        "flyway": null
+      },
+      {
+        "name": "Tickell's Leaf Warbler",
+        "scientific": "Phylloscopus affinis",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in the Himalayan foothills and peninsular India",
+        "flyway": null
+      },
+      {
+        "name": "Fire-tailed Sunbird",
+        "scientific": "Aethopyga ignicauda",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters at lower altitude in the Himalaya",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Grey-cheeked Warbler",
+        "scientific": "Phylloscopus poliogenys",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters at lower altitude in the Himalaya",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Rufous-bellied Niltava",
+        "scientific": "Niltava sundara",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in the foothills",
+        "flyway": "Himalayan altitudinal"
+      }
+    ],
+    "best_birding_months": [
+      3,
+      4,
+      5,
+      6,
+      10,
+      11
+    ],
+    "sources": [
+      "https://www.euttaranchal.com/tourism/bird-watching-in-chopta.php",
+      "https://www.outlooktraveller.com/experiences/adventure/chopta-and-deoria-tal-a-trekking-and-birdwatching-guide-to-uttarakhand",
+      "https://datazone.birdlife.org/site/factsheet/kedarnath-musk-deer-sanctuary-and-surrounding-reserve-forests-iba-india",
+      "https://en.wikipedia.org/wiki/Kedarnath_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No full closure, but the temples at Tungnath, Rudranath and Kedarnath shut from about November to April or May, and snow can block the Chopta road between December and March.",
+    "best_months": [
+      4,
+      5,
+      6,
+      10,
+      11
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.stayvista.com/blog/tungnath-trek-opening-date-chopta-route-stay/",
+      "https://discoverwithdheeraj.com/delhi-tungnath-chandrashilla-uttarakhand-travel-guide/",
+      "https://www.euttaranchal.com/tourism/chopta-travel-news.php"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Chopta (Tungnath and Chandrashila trail)",
+      "lat": 30.48,
+      "lng": 79.2,
+      "zones": [
+        "Tungnath",
+        "Chandrashila",
+        "Duggalbitta"
+      ],
+      "nearest_railway": {
+        "name": "Rishikesh",
+        "code": "RKSH",
+        "distance_km": 202
+      },
+      "major_railway": {
+        "name": "Haridwar Junction",
+        "code": "HW",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Jolly Grant Airport, Dehradun",
+        "iata": "DED",
+        "distance_km": 221
+      },
+      "highway": "Kund–Ukhimath–Chopta–Gopeshwar road, off the main Rishikesh–Rudraprayag highway",
+      "nearest_town": "Ukhimath"
+    },
+    {
+      "name": "Sari village (Deoria Tal trail)",
+      "lat": 30.51,
+      "lng": 79.14,
+      "zones": [
+        "Deoria Tal",
+        "Forest trail to Chopta"
+      ],
+      "nearest_railway": {
+        "name": "Rishikesh",
+        "code": "RKSH",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Haridwar Junction",
+        "code": "HW",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Jolly Grant Airport, Dehradun",
+        "iata": "DED",
+        "distance_km": null
+      },
+      "highway": "Side road off the Ukhimath–Chopta road",
+      "nearest_town": "Ukhimath"
+    },
+    {
+      "name": "Mandal and Sagar (birding forest and Rudranath trail)",
+      "lat": 30.45,
+      "lng": 79.29,
+      "zones": [
+        "Mandal valley",
+        "Rudranath"
+      ],
+      "nearest_railway": {
+        "name": "Rishikesh",
+        "code": "RKSH",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Haridwar Junction",
+        "code": "HW",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Jolly Grant Airport, Dehradun",
+        "iata": "DED",
+        "distance_km": null
+      },
+      "highway": "Chopta–Mandal–Gopeshwar road",
+      "nearest_town": "Gopeshwar"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Day walks from Chopta, Sari and Mandal",
+        "time": null,
+        "months": "Year-round, snow permitting",
+        "note": "No jeep safari and no fixed slots. Start at first light for monal and other pheasants."
+      },
+      {
+        "name": "Rudranath trek (2–3 days)",
+        "time": null,
+        "months": "About mid-May to October",
+        "note": "In 2026 the route opened on 18 May. Permits can sell out."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Trek permit, Chopta to Chandrashila or Sagar to Rudranath, per permit",
+        "indian_inr": 200,
+        "foreigner_inr": null,
+        "note": "₹200 is the price on the Kedarnath Wildlife Division website, which does not say whether foreign visitors pay more, so they should ask before booking. Travel guides still quote an older Chopta rate of ₹150 for Indians and ₹600 for foreigners. One trek operator charges foreigners ₹800 extra.",
+        "as_of": "Division website, seen December 2026; page undated"
+      }
+    ],
+    "extra_costs": "A birding or trek guide, porters and vehicle hire are extra. The Division also sells a separate bird-watching permit for Mohankal; its price was not confirmed.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://kedarnathwildlife.uk.gov.in/",
+      "authority": "Kedarnath Wildlife Division, Gopeshwar (Uttarakhand Forest Department)",
+      "note": "This is the Division's own permit website. Carry the permit and photo ID on the trail. The forest officer can cancel a permit, for example in bad weather. Pilgrims to Kedarnath temple must also register on the state's separate Char Dham portal.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://kedarnathwildlife.uk.gov.in/products/chopta-to-chandrashila",
+      "https://kedarnathwildlife.uk.gov.in/products/sagar-to-shri-rudranath-dham",
+      "https://kedarnathwildlife.uk.gov.in/pages/kedarnath-wildlife-division-trek-permit-faq",
+      "https://kedarnathwildlife.uk.gov.in/pages/terms-and-conditions",
+      "https://www.euttaranchal.com/tourism/camping-in-chopta.php",
+      "https://himalayanhikers.in/uploads/trek_pdfs/Chopta_Tungnath_Chandrashila_Trek-_Himalayan_Hikers.pdf",
+      "https://himalayandreamtreks.in/trek/rudranath/",
+      "https://uttarakhandtourism.gov.in/destination/chopta"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "GMVN Omkareshwar Resort, Ukhimath",
+        "address": "Chopta–Gopeshwar–Mandal Road, Ukhimath, Rudraprayag, Uttarakhand 246469",
+        "phone": "9568006692",
+        "website": "https://gmvnonline.com/room-tariff.php?trhID=44",
+        "note": "State-run rest house, a good base for Chopta and Deoria Tal."
+      },
+      {
+        "name": "GMVN Chaukhamba Tourist Complex, Guptkashi",
+        "address": "Kedarnath highway, near PWD guest house, Guptkashi, Uttarakhand 246439",
+        "phone": "9568006659",
+        "website": "https://gmvnonline.com/property/guptkashi-chaukhamba-tourist-complex",
+        "note": "State-run rest house on the Kedarnath side."
+      },
+      {
+        "name": "GMVN Tourist Bungalow, Gopeshwar",
+        "address": "Gopeshwar, Dist. Chamoli, Uttarakhand",
+        "phone": "0135-6913000",
+        "website": "https://gmvnonline.com/",
+        "note": "State-run rest house near Mandal and the Rudranath trail; the number is the GMVN central helpline."
+      }
+    ],
+    "sources": [
+      "https://gmvnonline.com/room-tariff.php?trhID=44",
+      "https://gmvnonline.com/property/guptkashi-chaukhamba-tourist-complex",
+      "https://www.euttaranchal.com/hotels/gmvn-gopeshwar-tourist-bungalow.php",
+      "https://gmvnonline.com/"
+    ]
+  },
+  "rules": [
+    "Carry the permit and photo ID on the trail",
+    "Stay on the marked path",
+    "Do not camp in the forest or meadows without written permission",
+    "Carry litter out",
+    "No loud music or playback of bird calls"
+  ],
+  "confidence_notes": "The ₹200 permit price is from the official site, which does not give a rate for foreigners, so ask before booking. One travel guide says camping at Chopta is banned, though private camps still advertise nearby, so ask the Division first. From December to March you may have to walk from below Chopta and the Tungnath trail can be icy, so check with your hotel and take a local guide. Quoted road distances differ by 10 km or more.",
+  "research_notes": "OPEN MONTHS: all months are listed because no yearly closure is published, not because every route is walkable in winter. FEES: the ₹200 permit is from the official site; the foreigner rate is not published there. CAMPING: a travel guide says camping at Chopta is banned, though private camps still advertise nearby. Ask the Division before booking a camp. WINTER: between December and March you may have to walk from below Chopta, and the trail to Tungnath can be icy. Check the road with your hotel and take a local guide. BIRDS: about 240 species is the figure used for the Chopta area; a 1986 survey of the sanctuary found 132. Most listed birds are recorded there; the dipper, laughingthrush and niltava are well known in the area. MAMMALS: a tiger was photographed by a camera trap in 2019, but do not expect one. Sighting chances are our estimate. DISTANCES: Rishikesh and airport distances are from the state tourism page; other sites differ by 10 km or more. STAYS: many private hotels and camps operate around Chopta, but none is listed because their contact details could not be confirmed. Map points are approximate."
+}

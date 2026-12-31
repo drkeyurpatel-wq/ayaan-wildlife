@@ -1,0 +1,466 @@
+{
+  "slug": "valmiki",
+  "name": "Valmiki Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve",
+    "National Park (1990)",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Bihar",
+  "districts": [
+    "West Champaran"
+  ],
+  "center": {
+    "lat": 27.33,
+    "lng": 84.16
+  },
+  "area_sq_km": 898.45,
+  "established": 1990,
+  "summary": "Bihar's only tiger reserve, where the Himalayan foothills meet the Gandak river beside Nepal's Chitwan National Park. Tiger numbers grew from about 10 to 54 by the 2022 count. Safaris are cheap and quiet, and you can add a boat ride and a canopy walk at Valmikinagar.",
+  "forest_types": [
+    "terai_sal",
+    "moist_deciduous",
+    "grassland",
+    "wetland"
+  ],
+  "forest_notes": "Sal forest on the Bhabar and Siwalik foothills, mixed deciduous and khair-sissoo forest, cane brakes and wet river grassland.",
+  "flagship_species": [
+    "Bengal Tiger",
+    "Gaur",
+    "Sloth Bear"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Leopard",
+      "scientific": "Panthera pardus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Rhinoceros",
+      "scientific": "Rhinoceros unicornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Gharial (Gandak river)",
+    "Mugger Crocodile",
+    "King Cobra",
+    "Indian Rock Python"
+  ],
+  "birds": {
+    "species_count": 306,
+    "resident": [
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Common Emerald Dove",
+        "scientific": "Chalcophaps indica"
+      },
+      {
+        "name": "Lineated Barbet",
+        "scientific": "Psilopogon lineatus"
+      },
+      {
+        "name": "Spotted Owlet",
+        "scientific": "Athene brama"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Siberian Rubythroat",
+        "scientific": "Calliope calliope",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Paradise Flycatcher",
+        "scientific": "Terpsiphone paradisi",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Peninsular India",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://threatenedtaxa.org/index.php/JoTT/article/view/7699",
+      "https://sanctuarynaturefoundation.org/article/valmiki-tiger-reserve%3A-at-the-junction-of-himalayan-fauna",
+      "https://datazone.birdlife.org/site/factsheet/valmiki-tiger-reserve-and-saraiyaman-lake-iba-india/text",
+      "https://en.wikipedia.org/wiki/Valmiki_National_Park"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Monsoon, roughly July to September. In 2024 safaris closed from 29 June to 30 September; the reserve website also mentions a season whose safari booking began on 17 October. Check the dates for your year.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weekly_closure": "Tuesday (no jungle safari)",
+    "sources": [
+      "https://valmikitigerreserve.com/",
+      "https://valmikitigerreserve.com/online-booking/",
+      "https://tourism.bihar.gov.in/en/destinations/west-champaran/valmiki-tiger-reserve"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Valmikinagar",
+      "lat": 27.43,
+      "lng": 83.92,
+      "zones": [
+        "Valmikinagar jungle safari",
+        "Gandak boat ride",
+        "Canopy walk"
+      ],
+      "nearest_railway": {
+        "name": "Valmikinagar Road",
+        "code": "VKNR",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Gorakhpur Junction",
+        "code": "GKP",
+        "distance_km": 125
+      },
+      "nearest_airport": {
+        "name": "Gorakhpur",
+        "iata": "GOP",
+        "distance_km": 125
+      },
+      "highway": "NH 727 to Bagaha, then the Valmikinagar road",
+      "nearest_town": "Bagaha"
+    },
+    {
+      "name": "Manguraha",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Manguraha jungle safari"
+      ],
+      "nearest_railway": {
+        "name": "Narkatiaganj Junction",
+        "code": "NKE",
+        "distance_km": 27
+      },
+      "major_railway": {
+        "name": "Bettiah",
+        "code": "BTH",
+        "distance_km": 65
+      },
+      "nearest_airport": {
+        "name": "Gorakhpur",
+        "iata": "GOP",
+        "distance_km": null
+      },
+      "highway": "Road from Bettiah through Narkatiaganj",
+      "nearest_town": "Narkatiaganj (27 km)"
+    },
+    {
+      "name": "Gobardhana",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Gobardhana jungle safari"
+      ],
+      "nearest_railway": {
+        "name": "Narkatiaganj Junction",
+        "code": "NKE",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Bettiah",
+        "code": "BTH",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Gorakhpur",
+        "iata": "GOP",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Narkatiaganj"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "boat",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Morning trips",
+        "time": "06:00–08:00 and 08:00–10:00",
+        "months": "Season months",
+        "note": "Not on Tuesdays."
+      },
+      {
+        "name": "Afternoon trips",
+        "time": "15:00–16:30 and 16:30–18:00",
+        "months": "Season months",
+        "note": "Not on Tuesdays. Another page on the same official site gives a general window of 14:00–18:00, so go by the time printed on your ticket."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Jungle safari, whole jeep (up to 6 adults)",
+        "indian_inr": 2400,
+        "foreigner_inr": null,
+        "note": "₹2,034 plus 18% GST. Same at Valmikinagar, Manguraha and Gobardhana. Anyone above 5 counts as an adult.",
+        "as_of": "Official tariff page, seen December 2026; undated"
+      },
+      {
+        "item": "Entry, per adult",
+        "indian_inr": 20,
+        "foreigner_inr": null,
+        "note": "Children under 4.5 feet free. A Bihar Tourism page says entry is free.",
+        "as_of": "Official tariff page; undated"
+      },
+      {
+        "item": "Motor boat ride, per person",
+        "indian_inr": 100,
+        "foreigner_inr": null,
+        "note": "Plus 18% GST.",
+        "as_of": "Official tariff page; undated"
+      },
+      {
+        "item": "Canopy walk, per person",
+        "indian_inr": 10,
+        "foreigner_inr": null,
+        "note": "Plus 18% GST.",
+        "as_of": "Official tariff page; undated"
+      },
+      {
+        "item": "Private vehicle at Bhawanipur check post, Manguraha",
+        "indian_inr": 100,
+        "foreigner_inr": null,
+        "note": "Per vehicle.",
+        "as_of": "Official tariff page; undated"
+      },
+      {
+        "item": "Three-day package from the reserve, per person",
+        "indian_inr": 4500,
+        "foreigner_inr": null,
+        "note": "Twin-sharing room at Valmikinagar and a four-bed room at Manguraha. Book by 10:00 on Thursday.",
+        "as_of": "Official package page; undated"
+      }
+    ],
+    "extra_costs": "No camera fee or foreigner rate is published. Check whether a guide is included in the jeep price.",
+    "advance_booking_window": "Up to 60 days ahead; rooms for at most 4 nights at a stretch",
+    "booking": {
+      "official_url": "https://valmikitigerreserve.com/online-booking/",
+      "authority": "Valmiki Tiger Reserve, Bihar Department of Environment, Forest and Climate Change",
+      "note": "Book on the reserve's website, which is the one listed by the National Tiger Conservation Authority. If you miss your slot the booking is cancelled. Help: tour facilitator, Bettiah, 62072 83609 (from 09:30). Valmikinagar 77830 59600. Manguraha 80841 39101. Gobardhana 62044 96620.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://ntca.gov.in/tiger-reserves/",
+      "https://valmikitigerreserve.com/timing-teriff/",
+      "https://valmikitigerreserve.com/?page_id=2457",
+      "https://valmikitigerreserve.com/online-booking/",
+      "https://valmikitigerreserve.com/?page_id=2455",
+      "https://valmikitigerreserve.com/contact-us/",
+      "https://tourism.bihar.gov.in/en/circuits/eco-circuit"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Royal Valmiki Resort",
+        "address": "Valmikinagar, West Champaran, Bihar",
+        "phone": null,
+        "website": null,
+        "note": "Private resort at Valmikinagar. Call or write before relying on it."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Valmikinagar forest stay (Valmiki Vihar campus, huts and tents)",
+        "address": "Valmikinagar, West Champaran",
+        "phone": "77830 59600",
+        "website": "https://valmikitigerreserve.com/accomodation-safari/",
+        "note": "Run by the reserve. Tent huts from about ₹1,050 and air-conditioned suites about ₹2,625 a night with tax."
+      },
+      {
+        "name": "Manguraha forest stay",
+        "address": "Manguraha, West Champaran",
+        "phone": "80841 39101",
+        "website": "https://valmikitigerreserve.com/manguraha/",
+        "note": "Rooms and tent huts run by the reserve; tent huts about ₹1,050 a night with tax."
+      },
+      {
+        "name": "Gobardhana forest stay",
+        "address": "Gobardhana, West Champaran",
+        "phone": "62044 96620",
+        "website": "https://valmikitigerreserve.com/accomodation-safari/",
+        "note": "Simple huts run by the reserve in the quieter middle section; tent huts about ₹1,050 a night with tax."
+      }
+    ],
+    "sources": [
+      "https://valmikitigerreserve.com/accomodation-safari/",
+      "https://valmikitigerreserve.com/contact-us/",
+      "https://valmikitigerreserve.com/manguraha/",
+      "https://www.thrillophilia.com/tours/valmiki-resort-valmiki-nagar",
+      "https://tourism.bihar.gov.in/en/destinations/west-champaran/valmiki-tiger-reserve"
+    ]
+  },
+  "rules": [
+    "Reach your gate before the slot; missed slots are not refunded",
+    "Only six adults to a jeep",
+    "Do not get down from the jeep",
+    "No plastic or loud music",
+    "Do not cross the open Nepal border inside the forest"
+  ],
+  "confidence_notes": "We found no closing dates for 2026-27, so the open months are based on earlier years, and the reserve may close without notice. Two official pages give different afternoon hours, so follow your ticket. Prices are from the reserve's own page, which is undated and gives no foreigner rate, so ask when you book. The district website puts the Valmikinagar railhead about 5 km from the park, but other distances vary widely.",
+  "research_notes": "TIMINGS: two pages of the official site give different afternoon hours; follow your ticket. SEASON: no closing dates for 2026-27 were available, so the open months are based on earlier years. The reserve says it may close without notice. PRICES: taken from the reserve's own tariff page, which is undated; foreigner rates are not listed. TIGERS: 54 is the last official count (2022). A 2026 newspaper report says more than 60, but that is not official. Rhinos and elephants mostly wander in from Nepal and are rarely seen. ROUTE: the district website puts the Valmikinagar railhead about 5 km from the park; other distances vary widely between pages, and Patna is about 275–310 km away. The park became a sanctuary in 1978 and a national park in 1990. Map points are approximate; use the place name when navigating."
+}

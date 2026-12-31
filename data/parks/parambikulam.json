@@ -1,0 +1,453 @@
+{
+  "slug": "parambikulam",
+  "name": "Parambikulam Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Kerala",
+  "districts": [
+    "Palakkad",
+    "Thrissur"
+  ],
+  "center": {
+    "lat": 10.38,
+    "lng": 76.71
+  },
+  "area_sq_km": 643.66,
+  "established": 1973,
+  "summary": "A bowl of teak forest, bamboo and three reservoirs in the Anamalai hills, known for large herds of gaur and the giant Kannimara teak, said to be about 450 years old. It is in Kerala, but the only road in passes through Tamil Nadu. Visitors go in on the reserve's own safari bus, on guided walks, or by booking a forest stay.",
+  "forest_types": [
+    "moist_deciduous",
+    "tropical_wet_evergreen",
+    "semi_evergreen",
+    "shola_grassland",
+    "wetland"
+  ],
+  "forest_notes": "Old teak plantations and moist deciduous forest around the reservoirs, with evergreen forest and shola grassland on the higher slopes.",
+  "flagship_species": [
+    "Gaur",
+    "Asian Elephant",
+    "Lion-tailed Macaque"
+  ],
+  "mammals": [
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgiri Langur",
+      "scientific": "Semnopithecus johnii",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Dhole (Asiatic Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Lion-tailed Macaque",
+      "scientific": "Macaca silenus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Nilgiri Tahr",
+      "scientific": "Nilgiritragus hylocrius",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile",
+    "King Cobra",
+    "Malabar Pit Viper",
+    "Indian Rock Python"
+  ],
+  "birds": {
+    "species_count": 297,
+    "resident": [
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Grey-headed Fish Eagle",
+        "scientific": "Icthyophaga ichthyaetus"
+      },
+      {
+        "name": "Lesser Adjutant",
+        "scientific": "Leptoptilos javanicus"
+      },
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "White-bellied Treepie",
+        "scientific": "Dendrocitta leucogastra"
+      },
+      {
+        "name": "Malabar Parakeet",
+        "scientific": "Psittacula columboides"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Taiga Flycatcher",
+        "scientific": "Ficedula albicilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and northern Asia",
+        "flyway": null
+      },
+      {
+        "name": "Green Leaf Warbler",
+        "scientific": "Phylloscopus nitidus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Caucasus and western Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayan foothills and central India",
+        "flyway": null
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Booted Eagle",
+        "scientific": "Hieraaetus pennatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and the Himalaya",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://web.matrixnews.in/news/lzwdiretmyslo/parambikulam-survey-adds-four-species-to-biodiversity-records",
+      "https://tnhs.info/news/winter-faunal-survey-at-parambikulam-adds-18-new-records/",
+      "https://www.keybiodiversityareas.org/en/site/factsheet/18251",
+      "https://en.wikipedia.org/wiki/Parambikulam_Tiger_Reserve"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No fixed yearly closure: Kerala Tourism says it is open all year. Safaris can stop at short notice for heavy rain, fire risk or road work. An older guide mentions summer fire closures.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.keralatourism.org/destination/parambikulam-wildlife-sanctuary/150/",
+      "https://www.parambikulam.org/TravelAndCAncellationPolicy",
+      "https://site.outlookindia.com/traveller/ot-getaway-guides/parambikulam-tiger-reserve/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Anappady (reception, tickets and safari start)",
+      "lat": 10.44,
+      "lng": 76.81,
+      "zones": [
+        "Thunakadavu",
+        "Kannimara teak",
+        "Parambikulam dam"
+      ],
+      "nearest_railway": {
+        "name": "Pollachi Junction",
+        "code": "POY",
+        "distance_km": 43
+      },
+      "major_railway": {
+        "name": "Coimbatore Junction",
+        "code": "CBE",
+        "distance_km": 90
+      },
+      "nearest_airport": {
+        "name": "Coimbatore International",
+        "iata": "CJB",
+        "distance_km": 95
+      },
+      "highway": "Pollachi–Sethumadai–Topslip road (through Tamil Nadu)",
+      "nearest_town": "Pollachi, Tamil Nadu (about 43 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "bus",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Jungle Safari bus from Anappady",
+        "time": "08:00–14:00",
+        "months": null,
+        "note": "First bus is due at 08:00 and leaves once enough people are on board; last bus is 14:00. The 53 km trip takes about three hours. It runs only with 12 people, or if you pay for the empty seats."
+      },
+      {
+        "name": "Reserve gate hours",
+        "time": "07:00–18:00",
+        "months": null,
+        "note": "Reported in February 2026. A 2025 report gave day entry as 07:30–15:00, so arrive in the morning."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Jungle Safari by reserve bus, per person",
+        "indian_inr": 500,
+        "foreigner_inr": 500,
+        "note": "Children pay the same. Check-post entry is extra. A February 2026 news report quoted ₹300, so confirm at the counter.",
+        "as_of": "parambikulam.org, December 2026 (page undated)"
+      },
+      {
+        "item": "A Day in Parambikulam package, per person",
+        "indian_inr": 970,
+        "foreigner_inr": 970,
+        "note": "Minimum charge is for a group of ten. Check-post entry is extra.",
+        "as_of": "parambikulam.org, December 2026 (page undated)"
+      },
+      {
+        "item": "Pug Mark Trekking Trail, per person",
+        "indian_inr": null,
+        "foreigner_inr": 1200,
+        "note": "Minimum charge is for a group of five. The Indian rate was not found.",
+        "as_of": "parambikulam.org, December 2026 (page undated)"
+      }
+    ],
+    "extra_costs": "Check-post entry and vehicle fees are separate and not confirmed. Guides quote ₹23 to ₹90 for Indians and about ₹300 for foreigners. The route passes the Tamil Nadu check post at Sethumadai, where Anamalai Tiger Reserve charges its own entry fee.",
+    "advance_booking_window": "Safari tickets are sold at the reserve on the day. Stays are booked online in advance.",
+    "booking": {
+      "official_url": "https://www.parambikulam.org/",
+      "authority": "Parambikulam Tiger Conservation Foundation, Kerala Forest and Wildlife Department",
+      "note": "There is no private jeep safari. Day visitors leave their car at Anappady and take the reserve bus; cars are allowed further only with a booked stay. Phone +91 9442201690 or 9442201691. Bookings cannot be changed, and cancelling costs 30% to 100% depending on how late you cancel.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://www.parambikulam.org/planyourvisit/programme/jungle-safari",
+      "https://parambikulam.org/planyourvisit/programme/a-day-in-parambikulam",
+      "https://www.parambikulam.org/PlanYourVisit/Programme?type=604f21fde172acb83bb06270&category=undefined&name=Pug+Mark+Trekking+Trail",
+      "https://www.parambikulam.org/TravelAndCAncellationPolicy",
+      "https://www.keralatourism.org/ecotourism/trekking-programs/parambikulam-trekking/2",
+      "https://www.onmanorama.com/travel/kerala/2026/02/12/kerala-tourism-parambikulam-tiger-reserve.html",
+      "https://www.onmanorama.com/travel/kerala/2025/04/19/parambikkulam-sanctuary-visit-packages-routes-timings-what-to-see.html",
+      "https://en.wikivoyage.org/wiki/Parambikulam_Wildlife_Sanctuary"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null,
+    "first_step": "Book your stay or trek first."
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Le Poshe Forest Retreat",
+        "address": "Sethumadai, near Topslip, Pollachi taluk, Tamil Nadu 642133",
+        "phone": "+91 8489946688",
+        "website": null,
+        "note": "Outside the reserve on the approach road. The phone number comes from a hotel directory."
+      },
+      {
+        "name": "The Dense",
+        "address": "Topslip Road, near Sethumadai check post, Pollachi taluk, Tamil Nadu 642133",
+        "phone": "+91 9790041415",
+        "website": "https://thedense.in/",
+        "note": "Jungle-style resort outside the reserve."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Cotsvilla Resort",
+        "address": "Near the forest check post, Sethumadai, Pollachi, Tamil Nadu",
+        "phone": "+91 9965463242",
+        "website": "https://cotsvilla.com/",
+        "note": "Close to the check post, about an hour before Anappady. Room rates not confirmed."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Tented Niche (reserve tents)",
+        "address": "Anappady campus, Parambikulam Tiger Reserve, Palakkad, Kerala",
+        "phone": "+91 9442201690",
+        "website": "https://parambikulam.org/planyourvisit/programme/tented-niche",
+        "note": "₹6,900 weekdays, ₹7,900 weekends and holidays (Indian rate). Check-post entry extra."
+      },
+      {
+        "name": "Honeycomb and Treetop Hut (reserve stays)",
+        "address": "Parambikulam and Thunakadavu, Parambikulam Tiger Reserve, Kerala",
+        "phone": "+91 9442201690",
+        "website": "https://www.parambikulam.org/",
+        "note": "Each ₹5,900 weekdays, ₹6,900 weekends for Indians, with safari and food. Treetop Hut for foreigners: ₹9,900 and ₹11,900. The same site offers island huts at Peruvari and Veettikunnu."
+      },
+      {
+        "name": "Pannadikadu Farmstay",
+        "address": "Chemmanampathy, Muthalamada, Palakkad, Kerala",
+        "phone": null,
+        "website": null,
+        "note": "Two-room family farmstay in a mango orchard. Contact by email: pannadikadu@gmail.com."
+      }
+    ],
+    "sources": [
+      "https://parambikulam.org/planyourvisit/programme/tented-niche",
+      "https://www.parambikulam.org/PlanYourVisit/Programme?type=6056f67d3f552e2298a9f674&category=60488cfd18f3076749346702&name=Honeycomb",
+      "https://www.parambikulam.org/PlanYourVisit/Programme?type=6056f8813f552e2298a9f67c&category=60488cfd18f3076749346702&name=Treetop+Hut%2C+Thunacadavu",
+      "https://thedense.in/",
+      "https://cotsvilla.com/",
+      "https://www.google.com/travel/hotels/entity/CgsI-vbNj8OCvYnfARAB?ei=XE2MZp6pNcyTrcUP0bKQ2AQ&sa=X&ved=2ahUKEwiex9m7pZiHAxXMSasCHVEZBEsQkP8FegUIBBDNAQ",
+      "https://www.onmanorama.com/news/kerala/2026/07/21/muthalamada-mango-city-tourism.html",
+      "https://www.onmanorama.com/travel/kerala/2026/05/31/muthalamada-mango-city-farm-tourism-homestay.html"
+    ]
+  },
+  "rules": [
+    "No liquor or plastic",
+    "Do not feed animals",
+    "Day visitors must use the reserve bus beyond Anappady",
+    "Walk only with a reserve guide",
+    "Keep to the check-in and check-out times of booked stays"
+  ],
+  "confidence_notes": "The safari to the Kannimara teak was due to stop from 30 October to 10 November 2026 for road work, and the reserve has not said that the route has reopened, so phone first if the teak matters to you. The reserve's page gives ₹500 for the safari but other pages say ₹200 to ₹300, so carry enough for the higher rate. Check-post entry fees are not confirmed, so ask when you phone.",
+  "research_notes": "RECENT CLOSURE: the reserve announced that the safari to the Kannimara teak would stop from 30 October to 10 November 2026 for road work. That period is over, but the reserve has not said that the route has reopened, so phone if the teak matters to you. SAFARI PRICE: the reserve's own page says ₹500; news and tourism pages say ₹200 to ₹300. Carry enough for the higher rate. ENTRY FEES at the check post could not be confirmed. ESTABLISHED: parts were protected in 1973 and 1984, and it became a tiger reserve in 2009–10. BIRDS: 297 species is the total given after the December survey; an earlier survey team gave 304 including stragglers. DISTANCES to Coimbatore airport range from 95 to 119 km depending on the source. Coordinates, station and airport codes, some road distances, IUCN categories and migrant months are general reference details and approximate."
+}

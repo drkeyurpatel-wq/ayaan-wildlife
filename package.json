@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "check-data": "node scripts/check-data.mjs"
+    "check-data": "node scripts/check-data.mjs",
+    "test": "node tests/app.test.cjs"
   },
   "dependencies": {
     "leaflet": "^1.9.4",

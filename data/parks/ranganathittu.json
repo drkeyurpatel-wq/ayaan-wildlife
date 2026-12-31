@@ -1,0 +1,408 @@
+{
+  "slug": "ranganathittu",
+  "name": "Ranganathittu Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Ramsar Site (2022)",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Karnataka",
+  "districts": [
+    "Mandya"
+  ],
+  "center": {
+    "lat": 12.42,
+    "lng": 76.66
+  },
+  "area_sq_km": 0.67,
+  "established": 1940,
+  "summary": "A small group of river islands on the Cauvery near Srirangapatna, and one of the easiest places in India to see storks, ibises, spoonbills and pelicans up close. A short boat ride with a forest guide takes you past the birds and some very large mugger crocodiles. There is no jeep safari: you walk the riverside paths and take the boat.",
+  "forest_types": [
+    "wetland"
+  ],
+  "forest_notes": "Rocky river islets with reeds, bamboo and riverside trees on the Cauvery.",
+  "flagship_species": [
+    "Painted Stork",
+    "Spot-billed Pelican",
+    "Mugger Crocodile"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Flying Fox",
+      "scientific": "Pteropus medius",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Common Palm Civet",
+      "scientific": "Paradoxurus hermaphroditus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger (Marsh Crocodile)",
+    "Bengal Monitor"
+  ],
+  "birds": {
+    "species_count": 170,
+    "resident": [
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Spot-billed Pelican",
+        "scientific": "Pelecanus philippensis"
+      },
+      {
+        "name": "Eurasian Spoonbill",
+        "scientific": "Platalea leucorodia"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Woolly-necked Stork",
+        "scientific": "Ciconia episcopus"
+      },
+      {
+        "name": "River Tern",
+        "scientific": "Sterna aurantia"
+      },
+      {
+        "name": "Great Thick-knee",
+        "scientific": "Esacus recurvirostris"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Indian Cormorant",
+        "scientific": "Phalacrocorax fuscicollis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Common Sandpiper",
+        "scientific": "Actitis hypoleucos",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Western Marsh Harrier",
+        "scientific": "Circus aeruginosus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and western Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Garganey",
+        "scientific": "Spatula querquedula",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blyth's Reed Warbler",
+        "scientific": "Acrocephalus dumetorum",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia and eastern Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blue-tailed Bee-eater",
+        "scientific": "Merops philippinus",
+        "kind": "summer_visitor",
+        "months_present": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "comes_from": "Elsewhere in south and south-east Asia",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      12,
+      1,
+      2,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ranganathittu_Bird_Sanctuary",
+      "https://karnatakatourism.org/en/experiences/ranganathittu-bird-sanctuary/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "Open all year. Boats stop when the Cauvery is high: in 2026 they were suspended from 15 August and restarted on 25 September.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      6,
+      7
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://ranganathittu.in/",
+      "https://www.deccanherald.com/india/karnataka/mysuru/boating-resumes-at-ranganathittu-bird-sanctuary-4159911",
+      "https://www.deccanherald.com/india/karnataka/boating-suspended-at-ranganathittu-bird-sanctuary-as-cauvery-water-level-rises-4114680"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Main entrance and boat jetty",
+      "lat": 12.42,
+      "lng": 76.66,
+      "zones": [
+        "Riverside walk",
+        "Boat rides",
+        "Salim Ali Interpretation Centre"
+      ],
+      "nearest_railway": {
+        "name": "Srirangapatna",
+        "code": "S",
+        "distance_km": 3
+      },
+      "major_railway": {
+        "name": "Mysuru Junction",
+        "code": "MYS",
+        "distance_km": 19
+      },
+      "nearest_airport": {
+        "name": "Mysuru Airport",
+        "iata": "MYQ",
+        "distance_km": 25
+      },
+      "highway": "NH 275 (Bengaluru–Mysuru), turn off at Srirangapatna",
+      "nearest_town": "Srirangapatna (3 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "boat",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Sanctuary open",
+        "time": "06:00–17:30",
+        "months": "All year, every day",
+        "note": "Some travel guides say 08:30 or 09:00, so ask if you want a very early visit."
+      },
+      {
+        "name": "Shared boat ride",
+        "time": "15–20 minutes, through the day",
+        "months": "When the river level is safe",
+        "note": "Morning is quieter and better for birds."
+      },
+      {
+        "name": "Special boat",
+        "time": "30–40 minutes, ask at the counter",
+        "months": "When the river level is safe",
+        "note": "Private boat, useful for photography; no fixed departure times published."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, adult",
+        "indian_inr": 80,
+        "foreigner_inr": 600,
+        "note": "Child: ₹40 Indian, ₹300 foreign.",
+        "as_of": "Sanctuary price list, undated, seen December 2026"
+      },
+      {
+        "item": "Shared boat ride, adult",
+        "indian_inr": 120,
+        "foreigner_inr": 600,
+        "note": "Child: ₹40 Indian, ₹300 foreign. A September 2026 news report gives ₹120 (Indian) and ₹600 (foreign) with boating included, so ask whether entry is charged separately.",
+        "as_of": "Sanctuary price list, undated, seen December 2026"
+      },
+      {
+        "item": "Special (private) boat, per boat",
+        "indian_inr": 2200,
+        "foreigner_inr": 4000,
+        "note": "Up to 4 people for foreign visitors.",
+        "as_of": "Sanctuary price list, undated, seen December 2026"
+      }
+    ],
+    "extra_costs": "Camera by lens size: ₹150 under 200 mm, ₹300 for 200–500 mm, ₹600 above 500 mm. Parking: ₹20 two-wheeler, ₹70 car or jeep.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Karnataka Forest Department, Mysuru Wildlife Division",
+      "note": "Buy entry and boat tickets at the counter. A website using the Forest Department's name also offers online tickets, but we found no government page that confirms it, so it is not linked here. Foreign visitors must carry a passport. Sanctuary phone: 0821-2481159. Call in the monsoon to check that boats are running.",
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://ranganathittu.in/pricing/",
+      "https://www.ranganathittu.in/ranganthittu-pricing.php",
+      "https://tickets.ranganathittu.in/",
+      "https://ranganathittu.in/",
+      "https://www.ranganathittu.in/contact.php",
+      "https://karnatakatourism.org/en/experiences/ranganathittu-bird-sanctuary/",
+      "https://www.deccanherald.com/india/karnataka/mysuru/boating-resumes-at-ranganathittu-bird-sanctuary-4159911"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Royal Orchid Metropole, Mysuru",
+        "address": "5, JLB Road, Mysuru, Karnataka 570005",
+        "phone": "+91 82135 55566",
+        "website": "https://www.royalorchidhotels.com/royal-orchid-metropole-mysuru/overview",
+        "note": "Heritage hotel close to Mysuru railway station, about 20 km from the sanctuary."
+      }
+    ],
+    "budget": [
+      {
+        "name": "The Cute A Village Resort",
+        "address": "Bommuru Agrahara Road, near Ranganathittu, Srirangapatna, Karnataka",
+        "phone": "+91 99808 58100",
+        "website": "https://old.karnatakatourism.org/accommodation/the-cute-a-village-resort/",
+        "note": "Listed by Karnataka Tourism as close to the sanctuary; price band not confirmed."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Hotel Mayura Riverview (KSTDC, Govt. of Karnataka)",
+        "address": "Mysore Road, Srirangapatna, Mandya district, Karnataka 571438",
+        "phone": "+91 89706 50004",
+        "website": "https://www.kstdc.co/",
+        "note": "State tourism hotel on the river. Other sites show different numbers, so try this one first."
+      },
+      {
+        "name": "Atmaveda Riverside Homestay",
+        "address": "Chandravana Ashram Road, Paschimavahini, Srirangapatna, Karnataka 571438",
+        "phone": "+91 70194 51252",
+        "website": "https://atmaveda.in/",
+        "note": "Riverside homestay a few minutes from the sanctuary."
+      },
+      {
+        "name": "Divine Touch Homestay",
+        "address": "Srirangapatna, Karnataka",
+        "phone": "+91 99001 51907",
+        "website": "https://divinetouchhomestay.in/in_around.html",
+        "note": "Homestay near the Nimishamba temple."
+      }
+    ],
+    "sources": [
+      "https://www.royalorchidhotels.com/royal-orchid-metropole-mysuru/contact-us",
+      "https://old.karnatakatourism.org/accommodation/the-cute-a-village-resort/",
+      "https://www.google.co.in/travel/hotels/entity/CgoI5r-clpm9sqZ_EAE",
+      "https://atmaveda.in/",
+      "https://mindtrip.ai/attraction/srirangapatna-karnataka/atmaveda-riverside-homestay/at-C380a3ey",
+      "https://divinetouchhomestay.in/in_around.html"
+    ]
+  },
+  "rules": [
+    "Drones are not allowed",
+    "Keep hands and bags inside the boat: large crocodiles live here",
+    "Do not ask the boatman to go closer to nesting birds",
+    "Keep your voice low",
+    "Foreign visitors must carry a passport",
+    "No littering"
+  ],
+  "confidence_notes": "It is not clear whether the ₹120 and ₹600 boat fares include entry, so ask at the counter. Boats can stop at short notice when water is released from the KRS dam upstream, so phone before a monsoon visit. Some travel guides give an opening time of 08:30 or 09:00 instead of 06:00, so ask if you want to come very early.",
+  "research_notes": "PRICES: the figures are from the sanctuary's own price list and match Karnataka Tourism for entry (₹80 and ₹600). Older travel sites show ₹50–75. Whether the ₹120 and ₹600 boat fares include entry is unclear, so check at the counter. BOATS: they can stop at short notice when water is released from the KRS dam upstream. WHEN TO GO: waterbirds nest from about June to November, while winter migrants peak from mid-December to February. AREA: usually given as 40 acres for the islands alone; the 0.67 sq km here is the wider sanctuary and is approximate. There is no place to stay inside the sanctuary. Sighting chances, conservation categories, migrant months and origins, and map positions are general guidance and approximate."
+}

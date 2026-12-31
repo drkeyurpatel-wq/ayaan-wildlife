@@ -1,0 +1,411 @@
+{
+  "slug": "point-calimere",
+  "name": "Point Calimere Wildlife and Bird Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Ramsar wetland (No. 1210)",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Tamil Nadu",
+  "districts": [
+    "Nagapattinam"
+  ],
+  "center": {
+    "lat": 10.31,
+    "lng": 79.86
+  },
+  "area_sq_km": 21.47,
+  "established": 1967,
+  "summary": "A flat cape of dry evergreen forest, grassland, mudflats and salt pans where the Bay of Bengal meets the Palk Strait, also called Kodiakkarai. It was set up for blackbuck and is one of India's great winter wetlands, with flamingos, ducks and waders from October to March. You go round by road, on foot or by bicycle with a local guide; there is no jeep safari like those in the tiger reserves.",
+  "forest_types": [
+    "coastal_marine",
+    "salt_marsh",
+    "grassland",
+    "wetland",
+    "mangrove"
+  ],
+  "forest_notes": "Tropical dry evergreen forest on low dunes, open grassland, tidal mudflats and salt pans, joined to the Great Vedaranyam Swamp and the Muthupet mangroves.",
+  "flagship_species": [
+    "Blackbuck",
+    "Greater Flamingo",
+    "Feral Horse"
+  ],
+  "mammals": [
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Black-naped Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Small Indian Civet",
+      "scientific": "Viverricula indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Feral Horse",
+    "Olive Ridley Turtle",
+    "Bottlenose Dolphin (offshore)"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Brahminy Kite",
+        "scientific": "Haliastur indus"
+      },
+      {
+        "name": "White-browed Bulbul",
+        "scientific": "Pycnonotus luteolus"
+      },
+      {
+        "name": "Blue-faced Malkoha",
+        "scientific": "Phaenicophaeus viridirostris"
+      },
+      {
+        "name": "Greater Coucal",
+        "scientific": "Centropus sinensis"
+      },
+      {
+        "name": "Rose-ringed Parakeet",
+        "scientific": "Psittacula krameri"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "Common Iora",
+        "scientific": "Aegithina tiphia"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Spot-billed Pelican",
+        "scientific": "Pelecanus philippensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Greater Flamingo",
+        "scientific": "Phoenicopterus roseus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Rann of Kutch and western Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Curlew Sandpiper",
+        "scientific": "Calidris ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Arctic Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Little Stint",
+        "scientific": "Calidris minuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Arctic Russia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Curlew",
+        "scientific": "Numenius arquata",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Russia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Asian Dowitcher",
+        "scientific": "Limnodromus semipalmatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Eastern Siberia and Mongolia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Spoon-billed Sandpiper",
+        "scientific": "Calidris pygmaea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "North-east Russia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://tnswa.tn.gov.in/pdf/ris_document/Point%20Calimere%20Wildlife%20and%20Bird%20Sanctuary.pdf",
+      "https://en.wikipedia.org/wiki/Point_Calimere_Wildlife_and_Bird_Sanctuary",
+      "https://www.socialnews.xyz/2026/12/04/migratory-birds-flock-to-tamil-nadus-kodiakkarai-sanctuary-as-winter-sets-in/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No regular closure: the district website says it is open all year. Cyclones and heavy rain between October and December can stop visits or flood the tracks.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://nagapattinam.nic.in/forest-department/",
+      "https://nagapattinam.nic.in/forest/",
+      "https://www.socialnews.xyz/2026/12/04/migratory-birds-flock-to-tamil-nadus-kodiakkarai-sanctuary-as-winter-sets-in/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Kodiakkarai forest check post",
+      "lat": 10.28,
+      "lng": 79.83,
+      "zones": [
+        "Blackbuck grassland",
+        "Lighthouse and beach",
+        "Mudflats and salt pans"
+      ],
+      "nearest_railway": {
+        "name": "Agasthiyampalli",
+        "code": "AGX",
+        "distance_km": 9
+      },
+      "major_railway": {
+        "name": "Tiruturaipundi Junction",
+        "code": "TTP",
+        "distance_km": 47
+      },
+      "nearest_airport": {
+        "name": "Tiruchirappalli International",
+        "iata": "TRZ",
+        "distance_km": 160
+      },
+      "highway": "Vedaranyam–Kodiakkarai road",
+      "nearest_town": "Vedaranyam (about 12 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Morning (best for animals)",
+        "time": "06:00–10:00",
+        "months": null,
+        "note": "Suggested by the forest range officer. Another report says 06:00–09:00."
+      },
+      {
+        "name": "Afternoon",
+        "time": "15:00–18:00",
+        "months": null,
+        "note": "One guide says the gate closes at 17:00, so arrive by 15:00."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "We found no official price list. Guides quote ₹20 for Indian adults, ₹10 for children, ₹100 for foreigners and about ₹50 each for a vehicle or camera. Another gives ₹200 (Indians) and ₹2,000 (foreigners) for a van trip needing at least five people.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Wildlife Warden, Nagapattinam, Tamil Nadu Forest Department",
+      "note": "No official online booking was found; get your entry ticket at the Kodiakkarai check post. The Forest Department has said bicycles, mini vans, guides and binoculars are available there. For the rest house or restricted areas, phone the Wildlife Warden: 04365-253092.",
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://www.maalaimalar.com/news/district/wild-animals-roam-freely-in-kodiakkarai-sanctuary-484210",
+      "https://www.dailythanthi.com/News/State/animals-roam-in-large-numbers-in-the-kodiakarai-sanctuary-982702",
+      "https://nagapattinam.nic.in/forest/",
+      "https://www.nakshiq.com/en/destination/point-calimere",
+      "https://hiddenroutes.in/guide/point-calimere-wildlife-and-bird-sanctuary-kodiakarai-tn-guide",
+      "https://gotirupati.com/point-calimere-wildlife-sanctuary/",
+      "https://wanderlog.com/place/details/172585/point-calimere-wildlife-sanctuary-kodiakarai"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "N V Thevar Residency",
+        "address": "South Street, Vedaranyam, Nagapattinam, Tamil Nadu",
+        "phone": "+91 9942547755",
+        "website": null,
+        "note": "Town lodge about 12 km from the sanctuary. Phone is from a directory."
+      },
+      {
+        "name": "Amman Lodge A/C Deluxe",
+        "address": "Railway Station Road, Vedaranyam, Nagapattinam, Tamil Nadu",
+        "phone": "04369 252375",
+        "website": null,
+        "note": "Town lodge. Phone is from a directory."
+      },
+      {
+        "name": "Hotel Santhi",
+        "address": "Vedaranyam–Nagapattinam Road, Vedaranyam, Tamil Nadu",
+        "phone": "+91 8973392627",
+        "website": null,
+        "note": "Town hotel. Phone is from a directory."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Forest Rest House, Kodiakkarai",
+        "address": "Kodiakkarai, Nagapattinam, Tamil Nadu 614807",
+        "phone": "04365-253092",
+        "website": null,
+        "note": "Run by the Forest Department at the sanctuary. Book through the Wildlife Warden; one traveller could not get through by phone."
+      },
+      {
+        "name": "V.M. Thandapani Tourist Bungalow",
+        "address": "3/19-3, Sethu Road, Kodiakkarai, Tamil Nadu 614807",
+        "phone": null,
+        "website": null,
+        "note": "Simple guest house in the village. Published phone numbers disagree, so none is given."
+      }
+    ],
+    "sources": [
+      "https://www.onefivenine.com/india/Listing/Locality/hotels/Nagapattinam/Vedaranyam/Akt-Road",
+      "https://nagapattinam.nic.in/forest/",
+      "https://www.nakshiq.com/en/destination/point-calimere",
+      "https://www.indiamart.com/proddetail/kodikkarai-7131468348.html"
+    ]
+  },
+  "rules": [
+    "Keep to the marked tracks and off the mudflats",
+    "Do not approach or flush resting flocks",
+    "Drive slowly on the Vedaranyam–Kodiakkarai road: animals cross",
+    "No plastic or littering",
+    "Do not feed monkeys or horses",
+    "Ask at the check post before using a camera or drone"
+  ],
+  "confidence_notes": "Guides disagree widely on fees and we found no official price list, so ask at the check post and carry extra cash. Some visitors drove in, but a recent review says only the Forest Department's van was allowed, so ask before relying on your own car. The Wildlife Warden's number appears in several places, some of them old, so try it well before you travel. Tiruchirappalli airport is given as anything from 150 to 225 km away.",
+  "research_notes": "PRICES: guides disagree widely and no official price list was found, so no fee is shown as confirmed. PRIVATE CARS: some visitors drove in, while a recent review says only the Forest Department's van was allowed. PHONE: the warden's number appears in several listings, some of them old. THIS WINTER: reports in early December 2026 say flamingos, pelicans, painted storks, ducks and waders have arrived; flamingo numbers usually peak in December and January. BIRDS: a full species total was not found; at least 119 kinds of waterbird are recorded in the wider wetland. The spoon-billed sandpiper is extremely rare, so do not expect it. TRAINS run only as far as Agasthiyampalli; check the timetable. AIRPORT: Tamil Nadu Tourism gives Tiruchirappalli airport as about 225 km, while other guides say about 150 km. AREA: 21.47 sq km is the original sanctuary; the Ramsar wetland around it covers 385 sq km. Coordinates, station and airport codes, some road distances, IUCN categories and migrant months are general reference details and approximate."
+}

@@ -1,0 +1,496 @@
+{
+  "slug": "sanjay-gandhi",
+  "name": "Sanjay Gandhi National Park, Mumbai",
+  "type": "national_park",
+  "designations": [
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Maharashtra",
+  "districts": [
+    "Mumbai Suburban",
+    "Thane"
+  ],
+  "center": {
+    "lat": 19.22,
+    "lng": 72.91
+  },
+  "area_sq_km": 103.84,
+  "established": 1981,
+  "summary": "A real forest inside the city of Mumbai, home to one of the densest wild leopard populations known anywhere. Most visitors come to walk, cycle, ride the Van Rani toy train, see the ancient Kanheri Caves or go on guided nature trails. The lion and tiger safari is a bus ride through fenced enclosures with captive animals, not a wild safari.",
+  "forest_types": [
+    "moist_deciduous",
+    "dry_deciduous",
+    "semi_evergreen",
+    "mangrove"
+  ],
+  "forest_notes": "Mixed moist and dry deciduous forest with evergreen patches in the valleys, two lakes (Tulsi and Vihar) and mangroves along the creek to the north.",
+  "flagship_species": [
+    "Indian Leopard"
+  ],
+  "mammals": [
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Palm Civet",
+      "scientific": "Paradoxurus hermaphroditus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile (lakes)",
+    "Indian Rock Python",
+    "Indian Cobra",
+    "Russell's Viper",
+    "Bamboo Pit Viper",
+    "Bengal Monitor",
+    "About 150 kinds of butterflies"
+  ],
+  "birds": {
+    "species_count": 251,
+    "resident": [
+      {
+        "name": "Jungle Owlet",
+        "scientific": "Glaucidium radiatum"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "White-rumped Shama",
+        "scientific": "Copsychus malabaricus"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Black-rumped Flameback",
+        "scientific": "Dinopium benghalense"
+      },
+      {
+        "name": "Red-whiskered Bulbul",
+        "scientific": "Pycnonotus jocosus"
+      },
+      {
+        "name": "White-cheeked Barbet",
+        "scientific": "Psilopogon viridis"
+      },
+      {
+        "name": "Small Minivet",
+        "scientific": "Pericrocotus cinnamomeus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Red-breasted Flycatcher",
+        "scientific": "Ficedula parva",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Eastern Europe and western Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Ultramarine Flycatcher",
+        "scientific": "Ficedula superciliaris",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia, Siberia and the Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Oriental Dwarf Kingfisher",
+        "scientific": "Ceyx erithaca",
+        "kind": "summer_visitor",
+        "months_present": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Farther south along the Western Ghats (arrives with the monsoon)",
+        "flyway": null
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Southern India and Sri Lanka (arrives around the monsoon)",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sanjay_Gandhi_National_Park",
+      "https://datazone.birdlife.org/site/factsheet/sanjay-gandhi-national-park-iba-india/text",
+      "https://www.asianage.com/life/more-features/281218/winter-paradise-for-birders.html"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No long seasonal closure; closed every Monday. Trails can be shut at short notice in heavy monsoon rain.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": "Monday (safari and other activities; the park's own site says Gandhi Tekdi and Kanheri Caves are exceptions, while the national tourism site lists Kanheri as closed on Mondays too)",
+    "sources": [
+      "https://sgnp.maharashtra.gov.in/1222/Dos-and-Donts",
+      "https://www.incredibleindia.gov.in/en/maharashtra/mumbai/sanjay-gandhi-national-park",
+      "https://www.incredibleindia.gov.in/en/maharashtra/mumbai/kanheri-caves"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Borivali main gate",
+      "lat": 19.23,
+      "lng": 72.86,
+      "zones": [
+        "Safari, toy train, boating",
+        "Nature Information Centre and trails",
+        "Road to Kanheri Caves"
+      ],
+      "nearest_railway": {
+        "name": "Borivali",
+        "code": "BVI",
+        "distance_km": 1
+      },
+      "major_railway": {
+        "name": "Mumbai Central",
+        "code": "MMCT",
+        "distance_km": 30
+      },
+      "nearest_airport": {
+        "name": "Chhatrapati Shivaji Maharaj International Airport, Mumbai",
+        "iata": "BOM",
+        "distance_km": 16
+      },
+      "highway": "Western Express Highway",
+      "nearest_town": "Borivali East, Mumbai"
+    },
+    {
+      "name": "Yeoor (Thane side)",
+      "lat": 19.23,
+      "lng": 72.94,
+      "zones": [
+        "Yeoor forest range"
+      ],
+      "nearest_railway": {
+        "name": "Thane",
+        "code": "TNA",
+        "distance_km": 7
+      },
+      "major_railway": {
+        "name": "Mumbai Central",
+        "code": "MMCT",
+        "distance_km": 35
+      },
+      "nearest_airport": {
+        "name": "Chhatrapati Shivaji Maharaj International Airport, Mumbai",
+        "iata": "BOM",
+        "distance_km": 24
+      },
+      "highway": "Ghodbunder Road / Eastern Express Highway",
+      "nearest_town": "Thane"
+    }
+  ],
+  "safari": {
+    "types": [
+      "bus",
+      "walking",
+      "boat"
+    ],
+    "slots": [
+      {
+        "name": "Park entry",
+        "time": "07:30–18:30 (last entry about 17:30)",
+        "months": "All year, Tuesday–Sunday",
+        "note": "The national tourism site gives 07:00 opening."
+      },
+      {
+        "name": "Lion and tiger enclosure safari (bus)",
+        "time": "About 09:00–12:30 and 14:00–17:00",
+        "months": "All year, Tuesday–Sunday",
+        "note": "Ride of about 30 minutes. The park stops most activities from 13:30 to 14:30 for lunch."
+      },
+      {
+        "name": "Boating",
+        "time": "09:00–17:30",
+        "months": "All year, Tuesday–Sunday",
+        "note": null
+      },
+      {
+        "name": "Kanheri Caves",
+        "time": "07:30–17:00",
+        "months": "All year",
+        "note": "Caves are inside the park; allow half a day."
+      },
+      {
+        "name": "Van Rani toy train",
+        "time": "Every 30 minutes, 09:00–12:00 and 13:30–17:30",
+        "months": "All year, Tuesday–Sunday",
+        "note": "Timetable announced when the train returned in March 2026; it has stopped for repairs since then."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Park entry, adult",
+        "indian_inr": 113,
+        "foreigner_inr": null,
+        "note": "Children ₹61. Other pages still show ₹85 or ₹103, and one lists ₹287 for foreign visitors.",
+        "as_of": "December 2026, independent visitor guide (not an official rate card)"
+      },
+      {
+        "item": "Lion and tiger enclosure safari, adult",
+        "indian_inr": 150,
+        "foreigner_inr": null,
+        "note": "Children ₹61; paid on top of park entry. A May 2026 plan to raise this to ₹750 was put on hold.",
+        "as_of": "December 2026, independent visitor guide (not an official rate card)"
+      },
+      {
+        "item": "Electric bus to Kanheri Caves, adult",
+        "indian_inr": 100,
+        "foreigner_inr": null,
+        "note": "Children ₹50; e-buggy ₹150 and ₹100. It replaced the city bus in January 2026.",
+        "as_of": "2026, independent visitor guides"
+      }
+    ],
+    "extra_costs": "Guided nature trails, boating, cycle hire and Kanheri Caves tickets are charged separately. Being inside without a ticket, or staying past closing time, carries a ₹500 fine.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://sgnp.maharashtra.gov.in/",
+      "authority": "Maharashtra Forest Department, Sanjay Gandhi National Park",
+      "note": "This is the park's official government site. The single online ticket system planned for 2026 was postponed, so expect to buy tickets at the Borivali gate. Some private guide sites look official. Park office: 022-28860362.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://sgnp.maharashtra.gov.in/Site/Home/Index.aspx",
+      "https://sgnp.maharashtra.gov.in/1222/Dos-and-Donts",
+      "https://www.incredibleindia.gov.in/en/maharashtra/mumbai/sanjay-gandhi-national-park",
+      "https://maharashtratourism.gov.in/wildlife/sanjay-gandhi-national-park/",
+      "https://sanjaygandhinationalpark.in/",
+      "https://sanjaygandhinationalpark.org/",
+      "https://navimumbai.com/sanjay-gandhi-national-park-guide/",
+      "https://www.freepressjournal.in/mumbai/sgnp-defers-revised-tourist-charges-unified-online-ticketing-after-sharp-hike-in-prabhat-pheri-fees-sparks-morning-walkers-uproar",
+      "https://theprint.in/india/borivali-national-parks-iconic-toy-train-re-launched-by-goyal-was-shut-after-cyclone-tauktae/2879097",
+      "https://www.freepressjournal.in/mumbai/mumbai-news-sgnps-van-rani-toy-train-to-resume-from-saturday-after-technical-snag-days-after-inauguration"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The Westin Mumbai Garden City",
+        "address": "International Business Park, Oberoi Garden City, Goregaon East, Mumbai 400063",
+        "phone": "+91 22 6147 0000",
+        "website": "https://www.marriott.com/en-us/hotels/bomwi-the-westin-mumbai-garden-city/overview/",
+        "note": "Large city hotel in Goregaon, south of the main park gate."
+      },
+      {
+        "name": "Radisson Mumbai Goregaon",
+        "address": "Veer Savarkar Flyover, SV Road, Goregaon West, Mumbai 400062",
+        "phone": "+91 22 2871 8000",
+        "website": "https://www.radissonhotels.com/en-us/hotels/radisson-mumbai-goregaon",
+        "note": "City hotel on the Goregaon side, a short train ride from Borivali."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Borivali Executive",
+        "address": "Sivam Apartment CHS, Kulupwadi, Borivali, Mumbai 400066",
+        "phone": null,
+        "website": null,
+        "note": "Listed as about 6 minutes' walk from the park. Rating and phone not confirmed."
+      },
+      {
+        "name": "Hotel Nice Stay",
+        "address": "First floor, Paras Business Center 1, Kasturba Road, behind Kasturba police station, Borivali, Mumbai",
+        "phone": null,
+        "website": null,
+        "note": "Listed as 3 minutes' walk from Borivali station and 9 from the park. Phone not confirmed."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Park tents and guest house (Forest Department)",
+        "address": "Inside Sanjay Gandhi National Park, Borivali East, Mumbai 400066",
+        "phone": "+91 22 2886 8686",
+        "website": "https://sgnp.maharashtra.gov.in/",
+        "note": "A few permanent tents and rooms inside the park. The office number comes from an older travel article, so check that stays are running before you plan around them."
+      }
+    ],
+    "sources": [
+      "https://www.marriott.com/en-us/hotels/bomwi-the-westin-mumbai-garden-city/overview/",
+      "https://www.radissonhotels.com/en-us/hotels/radisson-mumbai-goregaon/contact",
+      "https://zh.hotels.com/en/ho3068395136/hotel-borivali-executive-mira-bhayandar-india",
+      "https://ar.hoteles.com/ho1478922368/hotel-nice-stay-borivli-india",
+      "https://www.tripoto.com/mumbai/trips/spend-a-day-camping-inside-a-national-park-in-the-heart-of-mumbai-5a3b3b3f03e54"
+    ]
+  },
+  "rules": [
+    "Keep your ticket with you and leave before closing time",
+    "Do not feed the monkeys or deer",
+    "Use forest trails only with permission and a guide",
+    "Wild leopards live here: walk in a group, keep children close and leave the forest paths before dusk",
+    "No plastic litter, loud music or fires"
+  ],
+  "confidence_notes": "We could not confirm an official price list. Entry and safari prices come from independent guides dated December 2026, so carry extra cash and check at the gate. Sources disagree on whether Kanheri Caves opens on Mondays, so avoid Monday if the caves are your main reason to visit. Private cars are reported as not allowed in the main park area, so plan to use the park's electric buses.",
+  "research_notes": "PRICES: no official rate card could be confirmed. The entry and safari prices shown come from independent guides dated December 2026; older pages list lower figures, and one news report gave the lion safari as ₹250 before the postponed increase. Carry extra cash and check at the gate. MONDAYS: sources disagree on whether Kanheri Caves is open, so avoid Monday if the caves are your main reason to visit. VEHICLES: private cars are reported as not allowed in the main park area; use the park's electric buses. LEOPARDS: a 2024 camera survey counted 54 in and around the park, but daytime sightings are uncommon. The park was known by other names before it was renamed in 1981, so older founding dates appear elsewhere. Resident birds, migrant months and origins, conservation status and sighting chances follow standard field knowledge for this region rather than an official park checklist. Coordinates and distances are approximate."
+}

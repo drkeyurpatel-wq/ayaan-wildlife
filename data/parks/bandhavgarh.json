@@ -489,13 +489,13 @@
         "name": "Morning",
         "time": "about 06:00–11:30 (Oct), 06:30–11:30 (Dec), 05:30–11:30 (June)",
         "months": "Oct–June",
-        "note": "Set by sunrise; changes month to month and can be changed without notice. Third-party source."
+        "note": "Set by sunrise, so it changes month to month and can change without notice. These times are not from the official site."
       },
       {
         "name": "Evening",
         "time": "about 15:00–18:00 (Oct), 15:00–17:30 (Dec), 16:00–19:00 (June)",
         "months": "Oct–June",
-        "note": "No evening safari on Wednesday. Third-party source."
+        "note": "No evening safari on Wednesday. These times are not from the official site."
       }
     ],
     "prices": [
@@ -503,14 +503,14 @@
         "item": "Core-zone full-vehicle entry permit (up to 6 visitors), Monday–Friday",
         "indian_inr": 2640,
         "foreigner_inr": null,
-        "note": "Entry permit only; safari vehicle (gypsy) hire and guide fee are paid separately at the gate. One news report says foreign tourists pay double; exact figure for Bandhavgarh not confirmed.",
+        "note": "Entry permit only. You pay separately at the gate for the safari vehicle (gypsy) and guide. One news report says foreign tourists pay double, but we could not confirm the figure for Bandhavgarh.",
         "as_of": "2025-26 season (news reports, Sept–Oct 2025)"
       },
       {
         "item": "Core-zone full-vehicle entry permit (up to 6 visitors), Saturday–Sunday / premium days",
         "indian_inr": 3300,
         "foreigner_inr": null,
-        "note": "Entry permit only; vehicle and guide extra. Foreigner weekend rate not found in any source read.",
+        "note": "Entry permit only; vehicle and guide extra. We did not find a weekend rate for foreign visitors.",
         "as_of": "2025-26 season (news reports, Sept–Oct 2025)"
       },
       {
@@ -526,7 +526,7 @@
     "booking": {
       "official_url": "https://forest.mponline.gov.in/",
       "authority": "Madhya Pradesh Forest Department (permits sold through the MPOnline portal)",
-      "note": "Online booking exists and is the main route; a small quota is sold at park counters. Many look-alike '.com' sites are travel agents, not the forest department. A registered guide is compulsory and guide + vehicle charges are paid at the gate, not online. Portal service charge Rs 50; cancellation portal charge Rs 100. MPOnline customer care 0755-6720266 (per portal page). Vehicles per round: Tala 28, Magadhi 26, Khitauli 21 (morning). Field Director, Umaria: 07653-222214 / 222724."
+      "note": "Book online here. Park counters sell a small quota. Many private .com sites look official but are travel agents. A registered guide is compulsory; pay for guide and vehicle at the gate. Booking charge Rs 50, cancellation Rs 100. Morning vehicles: Tala 28, Magadhi 26, Khitauli 21. MPOnline customer care: 0755-6720266. Field Director, Umaria: 07653-222214 / 222724."
     },
     "sources": [
       "https://www.bandhavgarhtigerreserve.org/tourist/excursion-and-charges",
@@ -547,7 +547,7 @@
         "address": "Village Tala, District Umaria, Bandhavgarh 484661",
         "phone": null,
         "website": "https://www.tajhotels.com/en-in/taj/mahua-kothi-bandhavgarh-national-park",
-        "note": "Taj luxury safari lodge; phone seen only on third-party listings, so left blank"
+        "note": "Taj luxury safari lodge. We could not confirm a phone number."
       },
       {
         "name": "Samode Safari Lodge",
@@ -570,14 +570,14 @@
         "address": "Tala, Bandhavgarh 484660",
         "phone": null,
         "website": "http://www.natureheritageresort.com",
-        "note": "Mid-range, 25 rooms per a directory listing; rating not verified"
+        "note": "Mid-range, with 25 rooms according to a hotel directory. Rating not checked."
       },
       {
         "name": "Wild Haven Resort",
         "address": "Ranchha Road, adjacent to Taj Mahua Kothi, Tala 484664",
         "phone": null,
         "website": null,
-        "note": "Small budget resort; details from a third-party listing; rating not verified"
+        "note": "Small budget resort. These details do not come from the resort itself, and the rating is not checked."
       },
       {
         "name": "Tiger's Den Resort",
@@ -593,7 +593,7 @@
         "address": "Village Tala, District Umaria, Bandhavgarh",
         "phone": "+91 8719963342 / +91 7880108526",
         "website": "https://mpstdc.com/accommodation/Bandhavgarh/MPT-White-Tiger-Forest-Lodge-Bandhavgarh",
-        "note": "Government lodge very close to Tala gate; MP Tourism's other page lists (07627) 265406; email wtfl@mpstdc.com"
+        "note": "Government lodge very close to Tala gate. MP Tourism's other page lists (07627) 265406. Email wtfl@mpstdc.com."
       }
     ],
     "sources": [
@@ -612,5 +612,6 @@
     "Carry the photo ID used for the booking",
     "No plastic litter, no loud music"
   ],
-  "confidence_notes": "Station and airport codes are standard codes, not taken from a source page. Prices: the 2025-26 statewide figures (full-vehicle core permit Rs 2,640 weekday / Rs 3,300 weekend for up to 6 visitors, after a 10% rise from Rs 2,400 / Rs 3,000) come from news reports, not the official portal. No source read confirmed the foreigner weekend rate, and no 2026-27 rate sheet was found, so the current-season price may be higher. Bird lists: species counts come from the cited surveys/factsheets; the individual resident and migrant species, their months and origins are typical for this part of central India and have not been checked against a park checklist. Area: 1,536 sq km (716 core + 820 buffer) is the Wikipedia figure; the reserve's own site gives core 694.689 and buffer 437 sq km. Distances for Tala are from the reserve's site (Umaria 32, Katni 97, Jabalpur 170 km; Khajuraho is given as both 226 and 240 km); Magadhi and Khitauli gate distances were not found and are null — both are a few km from Tala. The reserve buffer may extend into neighbouring districts; only Umaria was confirmed. Morning-start timings differ between travel sites (06:00 vs 06:30 in winter). Private-lodge phone numbers appeared only on third-party listings and are left null. Budget stays were not checked for ratings. Sighting chances are editorial judgements."
+  "confidence_notes": "Prices are from 2025-26 news reports, and we found no 2026-27 rates, so the current charge may be higher. We could not confirm what foreign visitors pay. Opening in early October is uncertain, because the reserve's own site gives 15 October to 30 June as the usual season. Travel sites also disagree on the winter morning start (06:00 or 06:30), so check the time when you book.",
+  "research_notes": "Station and airport codes are standard codes, not taken from a source page. Prices: the 2025-26 statewide figures (full-vehicle core permit Rs 2,640 weekday / Rs 3,300 weekend for up to 6 visitors, after a 10% rise from Rs 2,400 / Rs 3,000) come from news reports, not the official portal. No source read confirmed the foreigner weekend rate, and no 2026-27 rate sheet was found, so the current-season price may be higher. Bird lists: species counts come from the cited surveys/factsheets; the individual resident and migrant species, their months and origins are typical for this part of central India and have not been checked against a park checklist. Area: 1,536 sq km (716 core + 820 buffer) is the Wikipedia figure; the reserve's own site gives core 694.689 and buffer 437 sq km. Distances for Tala are from the reserve's site (Umaria 32, Katni 97, Jabalpur 170 km; Khajuraho is given as both 226 and 240 km); Magadhi and Khitauli gate distances were not found and are null — both are a few km from Tala. The reserve buffer may extend into neighbouring districts; only Umaria was confirmed. Morning-start timings differ between travel sites (06:00 vs 06:30 in winter). Private-lodge phone numbers appeared only on third-party listings and are left null. Budget stays were not checked for ratings. Sighting chances are editorial judgements."
 }

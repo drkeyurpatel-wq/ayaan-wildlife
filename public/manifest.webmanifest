@@ -1,10 +1,48 @@
 {
   "name": "Wild India",
   "short_name": "Wild India",
-  "description": "A map of India's national parks and wildlife sanctuaries.",
+  "description": "See which of India's parks are open and at their best this month, and how to book and get there.",
+  "id": "/",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
-  "background_color": "#eef0e4",
-  "theme_color": "#1f4a3a",
-  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+  "background_color": "#fbf6e9",
+  "theme_color": "#2b1d12",
+  "categories": [
+    "travel",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-mask.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Plan a trip",
+      "url": "/plan"
+    },
+    {
+      "name": "Find an animal",
+      "url": "/animals"
+    }
+  ]
 }

@@ -1,0 +1,532 @@
+{
+  "slug": "kuno",
+  "name": "Kuno National Park",
+  "type": "national_park",
+  "designations": [
+    "Project Cheetah release site"
+  ],
+  "state": "Madhya Pradesh",
+  "districts": [
+    "Sheopur",
+    "Morena"
+  ],
+  "center": {
+    "lat": 25.67,
+    "lng": 77.17
+  },
+  "area_sq_km": 748.76,
+  "established": 1981,
+  "summary": "Kuno is where cheetahs returned to India: African cheetahs were first brought here in September 2022 and have since bred in the park. Visitors explore dry forest and open grassland by jeep, with leopards, sloth bears, vultures and plenty of deer. A cheetah sighting is possible but not something to count on, because many of the animals live in enclosures closed to tourists or range widely.",
+  "forest_types": [
+    "dry_deciduous",
+    "grassland"
+  ],
+  "forest_notes": "Dry forest of kardhai (Anogeissus pendula), salai and palash, mixed with savanna grassland and greener strips along the Kuno River.",
+  "flagship_species": [
+    "Cheetah",
+    "Indian Leopard",
+    "Four-horned Antelope"
+  ],
+  "mammals": [
+    {
+      "name": "Cheetah",
+      "scientific": "Acinonyx jubatus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Dhole (Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Chinkara (Indian Gazelle)",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Grey Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile",
+    "Gharial (Kuno River, occasional)",
+    "Bengal Monitor",
+    "Indian Softshell Turtle"
+  ],
+  "birds": {
+    "species_count": 206,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Painted Sandgrouse",
+        "scientific": "Pterocles indicus"
+      },
+      {
+        "name": "Indian Vulture",
+        "scientific": "Gyps indicus"
+      },
+      {
+        "name": "White-rumped Vulture",
+        "scientific": "Gyps bengalensis"
+      },
+      {
+        "name": "Egyptian Vulture",
+        "scientific": "Neophron percnopterus"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Demoiselle Crane",
+        "scientific": "Grus virgo",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia / Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Crane",
+        "scientific": "Grus grus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Pallid Harrier",
+        "scientific": "Circus macrourus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Steppes of Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Montagu's Harrier",
+        "scientific": "Circus pygargus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Eastern Europe and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://kunonationalpark.org/about/biodiversity",
+      "https://zoosprint.org/index.php/zp/article/view/1790/1659",
+      "https://en.wikipedia.org/wiki/Kuno_National_Park"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Monsoon: 1 July – 30 September in recent seasons (the park's own page still says 1 July – 15 October)",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://kunonationalpark.org/",
+      "https://www.etvbharat.com/hi/state/sheopur-kuno-national-park-gate-open-1-october-tourist-booking-for-cheetah-jungle-safari-mps26093007382",
+      "https://www.freepressjournal.in/bhopal/mps-kuno-national-park-starts-cheetah-safari-from-october-1-online-booking-open-check-details"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Tiktoli Gate",
+      "lat": 25.67,
+      "lng": 77.18,
+      "zones": [
+        "Tiktoli side; easiest from Sesaipura and Karahal"
+      ],
+      "nearest_railway": {
+        "name": "Shivpuri",
+        "code": "SVPI",
+        "distance_km": 73
+      },
+      "major_railway": {
+        "name": "Gwalior Junction",
+        "code": "GWL",
+        "distance_km": 165
+      },
+      "nearest_airport": {
+        "name": "Gwalior",
+        "iata": "GWL",
+        "distance_km": 165
+      },
+      "highway": "Shivpuri–Sheopur road via Pohri and Sesaipura (highway number not confirmed)",
+      "nearest_town": "Sesaipura / Karahal"
+    },
+    {
+      "name": "Ahera Gate",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Ahera side; nearest for travellers from Shivpuri"
+      ],
+      "nearest_railway": {
+        "name": "Shivpuri",
+        "code": "SVPI",
+        "distance_km": 62
+      },
+      "major_railway": {
+        "name": "Gwalior Junction",
+        "code": "GWL",
+        "distance_km": 158
+      },
+      "nearest_airport": {
+        "name": "Gwalior",
+        "iata": "GWL",
+        "distance_km": 158
+      },
+      "highway": "From Shivpuri via Pohri",
+      "nearest_town": "Pohri (Shivpuri district)"
+    },
+    {
+      "name": "Peepalbawadi Gate",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Peepalbawadi side"
+      ],
+      "nearest_railway": {
+        "name": "Shivpuri",
+        "code": "SVPI",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Gwalior Junction",
+        "code": "GWL",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Gwalior",
+        "iata": "GWL",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": null
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep"
+    ],
+    "slots": [
+      {
+        "name": "Morning",
+        "time": "06:00–11:30",
+        "months": "Oct–Nov",
+        "note": null,
+        "in_months": [
+          10,
+          11
+        ]
+      },
+      {
+        "name": "Afternoon",
+        "time": "15:00–18:00",
+        "months": "Oct–Nov",
+        "note": null,
+        "in_months": [
+          10,
+          11
+        ]
+      },
+      {
+        "name": "Morning",
+        "time": "06:20–11:30",
+        "months": "Dec–Jan",
+        "note": null,
+        "in_months": [
+          1,
+          12
+        ]
+      },
+      {
+        "name": "Afternoon",
+        "time": "15:00–18:00",
+        "months": "Dec–Jan",
+        "note": null,
+        "in_months": [
+          1,
+          12
+        ]
+      },
+      {
+        "name": "Morning",
+        "time": "Entry from 06:10",
+        "months": "Feb–Mar",
+        "note": "Exit time not confirmed; check your permit.",
+        "in_months": [
+          2,
+          3
+        ]
+      },
+      {
+        "name": "Morning",
+        "time": "05:30–11:00",
+        "months": "Apr–Jun",
+        "note": null,
+        "in_months": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "name": "Afternoon",
+        "time": "15:30–19:00",
+        "months": "Apr–Jun",
+        "note": null,
+        "in_months": [
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Gypsy safari, whole vehicle (up to 6 people)",
+        "indian_inr": 4500,
+        "foreigner_inr": null,
+        "note": "Reported at the opening of the 2025-26 season. A separate report gave gypsy hire as ₹2,500 and a guide as ₹800, plus entry.",
+        "as_of": "2025-26 season (October 2025 news reports)"
+      },
+      {
+        "item": "Entry with a private vehicle",
+        "indian_inr": 1200,
+        "foreigner_inr": null,
+        "note": "A forest guide is compulsory and costs extra.",
+        "as_of": "2025-26 season (October 2025 news reports)"
+      }
+    ],
+    "extra_costs": "Guide ₹800 per vehicle and gypsy hire ₹2,500 were reported in October 2025; check whether your quote already includes them.",
+    "advance_booking_window": "Whole-vehicle permits are reported to open 120 days ahead",
+    "booking": {
+      "official_url": "https://forest.mponline.gov.in/",
+      "authority": "Madhya Pradesh Forest Department (permits sold through the MPOnline portal)",
+      "note": "Permits have also been issued at the gates when places remain. Many websites with 'Kuno' or 'cheetah safari' in their name are private agents selling packages at ₹6,500 or more; the state tourism site names only this portal. Carry the photo ID used for booking.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://forest.mponline.gov.in/",
+      "https://www.etvbharat.com/hi/state/mp-same-timing-for-wildlife-sanctuary-and-tiger-reserves-safari-from-1-october-2026-mps26091604615",
+      "https://www.mptourism.com/destination-kuno-national-park.php",
+      "https://www.freepressjournal.in/bhopal/mps-kuno-national-park-starts-cheetah-safari-from-october-1-online-booking-open-check-details",
+      "https://www.outlooktraveller.com/News/indias-first-cheetah-safari-opens-at-kuno-national-park",
+      "https://www.etvbharat.com/hi/!state/sheopur-kuno-national-park-gate-open-tourists-see-cheetah-in-jungle-safari-and-gypsy-fee-madhya-pradesh-news-mps25100103584",
+      "https://www.parksandwildlifeindia.com/parks/kuno-national-park",
+      "https://kunonationalpark.org/tourist/how-to-reach",
+      "https://kunonationalpark.org/tourist/location"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Kuno Forest Retreat",
+        "address": "Ranipura village, Sesaipura, Tehsil Karahal, District Sheopur, Madhya Pradesh",
+        "phone": "+91 63579 41653",
+        "website": "https://www.kunoforestretreat.com/",
+        "note": "Seasonal luxury tent camp promoted by MP Tourism, open roughly November to early March. Another site gives a different phone number, so check the website first."
+      },
+      {
+        "name": "Jungle Resort Kuno",
+        "address": "Village Bhased, Karahal, Sheopur, Madhya Pradesh 476355",
+        "phone": "+91 93435 51552",
+        "website": null,
+        "note": "Resort with a pool, about 18 km from the park entry. Second number: +91 93033 32928."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Kuno Rest House (MP Tourism)",
+        "address": "Sheopur–Shivpuri road, Sesaipura, Madhya Pradesh 476332",
+        "phone": "07530-220002",
+        "website": null,
+        "note": "State-run stay listed by the Sheopur district administration."
+      },
+      {
+        "name": "Forest rest houses, Kuno National Park",
+        "address": "Booked through the Divisional Forest Officer, Kuno, Sheopur, Madhya Pradesh",
+        "phone": "07530-220004",
+        "website": "https://www.kunonationalpark.org/tourist/stay",
+        "note": "Four rest houses; the park office decides on bookings. Other office numbers: 94247 91938, 99072 16080."
+      }
+    ],
+    "sources": [
+      "https://www.kunonationalpark.org/tourist/stay",
+      "https://sheopur.nic.in/en/accommodation/kuno-rest-house-2/",
+      "https://www.facebook.com/kunojungleresort/",
+      "https://www.justdial.com/Sheopur/Jungle-Resort-Kuno-Karhal/9999P7530-7530-220415225154-D8K8_BZDET",
+      "https://www.mptourism.com/kuno-forest-retreat.htm",
+      "https://bizidex.com/en/kuno-forest-retreat-tourism-536342"
+    ]
+  },
+  "rules": [
+    "A valid permit is needed before entering",
+    "An official guide must travel with every vehicle",
+    "Keep to 20 km/h inside the park",
+    "Stay in the vehicle and never crowd or follow a cheetah"
+  ],
+  "confidence_notes": "The prices shown are from October 2025, and we found no confirmed 2026-27 list or foreigner fee, so pay the amount on the official portal. Park officers can change safari hours, and we could not confirm the February and March afternoon hours, so follow the time on your permit. Tiktoli gate has been shut at times, so confirm your gate. The park opened on 1 October in 2025 and 2026, though its website says it stays closed to 15 October.",
+  "research_notes": "PRICES: the rates shown are from October 2025. No 2026-27 fee list for Kuno was confirmed, and one October 2026 news report mentions about ₹6,600 per vehicle without making clear which park it covers. Pay the amount shown on the official portal. The fee for foreign visitors was not confirmed. SAFARI TIMES are the state-wide hours Madhya Pradesh introduced for safari dates from 1 October 2026. Park officers can change them for a day or longer, so follow the reporting time on your permit. The February–March afternoon hours were not confirmed. CHEETAHS: December 2026 news reports put about 60 cheetahs, including cubs, at Kuno; the number changes often. SEASON: the park opened on 1 October in both 2025 and 2026, although its own website gives 15 October as the end of the closure. GATES: Tiktoli has been shut to tourists at times to protect the cheetahs, so confirm which gate your permit is for. Shivpuri distances are by road from the town. Exact positions of the Ahera and Peepalbawadi gates were not confirmed. Bird count of 206 is the park's own figure; an older published checklist has 129. Migrant months are typical for central India."
+}

@@ -1,0 +1,555 @@
+{
+  "slug": "pilibhit",
+  "name": "Pilibhit Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Uttar Pradesh",
+  "districts": [
+    "Pilibhit"
+  ],
+  "center": {
+    "lat": 28.6,
+    "lng": 80.0
+  },
+  "area_sq_km": 730.24,
+  "established": 2014,
+  "summary": "A narrow belt of tall sal forest, grassland and canals close to the Nepal border, with one of northern India's best tiger recoveries. Tigers are often seen from the safari tracks, and the reserve won the international TX2 award for doubling its tiger numbers. Chuka Beach, on the edge of the Sharda Sagar reservoir, adds forest huts, birding and boating.",
+  "forest_types": [
+    "terai_sal",
+    "grassland",
+    "wetland"
+  ],
+  "forest_notes": "Terai sal forest with open meadows (chaurs), tall grassland and swamps kept wet by seasonal flooding.",
+  "flagship_species": [
+    "Bengal Tiger",
+    "Swamp Deer (Barasingha)",
+    "Swamp Francolin"
+  ],
+  "mammals": [
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Swamp Deer (Barasingha)",
+      "scientific": "Rucervus duvaucelii",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Hog Deer",
+      "scientific": "Axis porcinus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Fishing Cat",
+      "scientific": "Prionailurus viverrinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Leopard Cat",
+      "scientific": "Prionailurus bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Rusty-spotted Cat",
+      "scientific": "Prionailurus rubiginosus",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile",
+    "Gharial",
+    "Indian Rock Python",
+    "King Cobra",
+    "Common Krait"
+  ],
+  "birds": {
+    "species_count": 350,
+    "resident": [
+      {
+        "name": "Swamp Francolin",
+        "scientific": "Ortygornis gularis"
+      },
+      {
+        "name": "Sarus Crane",
+        "scientific": "Antigone antigone"
+      },
+      {
+        "name": "White-rumped Vulture",
+        "scientific": "Gyps bengalensis"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Ladakh, Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greylag Goose",
+        "scientific": "Anser anser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Red-crested Pochard",
+        "scientific": "Netta rufina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Southern India and Sri Lanka",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://mee-tr.wii.gov.in/Home/Geospatial/pilibhit-tiger-reserve",
+      "https://threatenedtaxa.org/index.php/JoTT/article/view/7699",
+      "https://datazone.birdlife.org/site/factsheet/pilibhit-tiger-reserve-iba-india",
+      "https://en.wikipedia.org/wiki/Pilibhit_Tiger_Reserve"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "1 July – 31 October (monsoon). From 2026-27 the season runs for eight months, 1 November – 30 June; older pages say 15 November – 15 June.",
+    "best_months": [
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.amarujala.com/uttar-pradesh/pilibhit/tourism-season-at-pilibhit-tiger-reserve-will-begin-on-1st-november-2026-09-19",
+      "https://www.amritvichar.com/article/593687/pilibhit-news--tourism-season-in-ptr-to-now-run-for-eight-months--excursions-to-begin-on-november-1",
+      "https://www.aajtak.in/uttar-pradesh/story/pilibhit-tiger-reserve-tourism-season-2026-online-safari-booking-started-lcln-strc-2686042-2026-11-01"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Mustafabad Gate",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Main safari start",
+        "Route to Chuka Beach"
+      ],
+      "nearest_railway": {
+        "name": "Pilibhit Junction",
+        "code": "PBE",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Bareilly Junction",
+        "code": "BE",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bareilly",
+        "iata": "BEK",
+        "distance_km": null
+      },
+      "highway": "Pilibhit–Madhotanda road (highway number not confirmed)",
+      "nearest_town": "Madhotanda / Pilibhit"
+    },
+    {
+      "name": "Mahof Gate",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Mahof range"
+      ],
+      "nearest_railway": {
+        "name": "Pilibhit Junction",
+        "code": "PBE",
+        "distance_km": 20
+      },
+      "major_railway": {
+        "name": "Bareilly Junction",
+        "code": "BE",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bareilly",
+        "iata": "BEK",
+        "distance_km": null
+      },
+      "highway": "Pilibhit–Madhotanda road (highway number not confirmed)",
+      "nearest_town": "Pilibhit"
+    },
+    {
+      "name": "Barahi Gate",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Barahi range"
+      ],
+      "nearest_railway": {
+        "name": "Pilibhit Junction",
+        "code": "PBE",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Bareilly Junction",
+        "code": "BE",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bareilly",
+        "iata": "BEK",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Madhotanda"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep"
+    ],
+    "slots": [
+      {
+        "name": "Morning",
+        "time": "07:00–10:00",
+        "months": "Nov–Mar",
+        "note": null,
+        "in_months": [
+          1,
+          2,
+          3,
+          11,
+          12
+        ]
+      },
+      {
+        "name": "Afternoon",
+        "time": "14:00–17:00",
+        "months": "Nov–Mar",
+        "note": "From November 2026 news; the state booking site still says 15:00 to sunset.",
+        "in_months": [
+          1,
+          2,
+          3,
+          11,
+          12
+        ]
+      },
+      {
+        "name": "Morning",
+        "time": "06:00–09:00",
+        "months": "Apr–Jun",
+        "note": "State tourism site; confirm nearer the date.",
+        "in_months": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "name": "Afternoon",
+        "time": "16:30 to sunset",
+        "months": "Apr–Jun",
+        "note": "State tourism site; the district website says from 15:30.",
+        "in_months": [
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Safari from Mustafabad, whole vehicle (up to 7 people)",
+        "indian_inr": 3600,
+        "foreigner_inr": null,
+        "note": "The state tariff page says guide and vehicle entry are included. ₹720 a seat when booked offline. Another page of the state booking site shows ₹4,000 with entry extra.",
+        "as_of": "UP Wildlife Tourism tariff page, undated, seen December 2026"
+      },
+      {
+        "item": "Safari from Pilibhit city, whole vehicle (up to 7 people)",
+        "indian_inr": 4500,
+        "foreigner_inr": null,
+        "note": "₹900 a seat when booked offline. Another state page shows ₹5,000 with entry extra.",
+        "as_of": "UP Wildlife Tourism tariff page, undated, seen December 2026"
+      },
+      {
+        "item": "Entry per adult, weekend",
+        "indian_inr": 200,
+        "foreigner_inr": 1000,
+        "note": "Raised from ₹150 and ₹800. Children aged 5–12 on weekends: ₹100 Indian, ₹500 foreign.",
+        "as_of": "From 19 December 2026 (news reports)"
+      },
+      {
+        "item": "Entry per adult, weekday",
+        "indian_inr": null,
+        "foreigner_inr": 800,
+        "note": "Indian adults: reports differ between ₹100, ₹120 and ₹150.",
+        "as_of": "December 2026 (news reports)"
+      },
+      {
+        "item": "Vehicle entry, weekday",
+        "indian_inr": 400,
+        "foreigner_inr": 500,
+        "note": null,
+        "as_of": "December 2026 (news reports)"
+      },
+      {
+        "item": "Vehicle entry, weekend",
+        "indian_inr": 600,
+        "foreigner_inr": 1000,
+        "note": null,
+        "as_of": "December 2026 (news reports)"
+      }
+    ],
+    "extra_costs": "Weekend camera fee reported as ₹500 for Indians and ₹2,000 for foreign visitors.",
+    "advance_booking_window": "Not confirmed; half of the 46 vehicles in each shift are kept for online booking",
+    "booking": {
+      "official_url": "https://www.upecotourism.in/OnlySafariBooking.aspx",
+      "authority": "Uttar Pradesh Eco-Tourism / UP Forest Corporation, with Pilibhit Tiger Reserve",
+      "note": "You can also book offline through the reserve. The reserve's own site is pilibhittigerreserve.in. Some other sites with very similar names look official but are not the official booking site.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://ecotourism.up.gov.in/Zoo/pilibhit_tiger_reserve_pilibhit_tarrif",
+      "https://www.upecotourism.in/OnlySafariBooking.aspx",
+      "https://upecotourism.in/ChukaTariff.aspx",
+      "https://pilibhit.nic.in/tourist-place/pilibhit-tiger-reserve/",
+      "https://upecoboard.up.gov.in/en/article/pilibhit-tiger-reserve",
+      "https://www.amarujala.com/uttar-pradesh/pilibhit/pilibhit-tiger-reserve-new-ticket-rates-for-tourists-2026-12-19",
+      "https://www.amarujala.com/uttar-pradesh/pilibhit/new-rates-set-for-jungle-safaris-in-ptr-to-be-implemented-soon-pilibhit-news-c-121-1-pbt1009-175302-2026-12-11",
+      "https://www.amritvichar.com/uttar-pradesh/pilibhit/going-on-weekend-safari-in-ptr-will-be-expensive-entry/article-602207",
+      "https://www.prabhatkhabar.com/state/uttar-pradesh/pilibhit-tiger-reserve-weekend-safari-ticket-prices-increased-for-2026-27",
+      "https://www.aajtak.in/uttar-pradesh/story/pilibhit-tiger-reserve-tourism-season-2026-online-safari-booking-started-lcln-strc-2686042-2026-11-01",
+      "https://www.amarujala.com/uttar-pradesh/pilibhit/tourism-season-begins-at-pilibhit-tiger-reserve-2026-11-01"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The Tiger Waterfront",
+        "address": "Near Jaswant Dhaba, Kalinagar, Pilibhit, Uttar Pradesh 262124",
+        "phone": "+91 98119 05058",
+        "website": "https://www.thetigerwaterfront.com/",
+        "note": "Private resort near the reserve. Second number: +91 81308 91185."
+      },
+      {
+        "name": "Saakhuvan Eco-Resort",
+        "address": "Kalinagar, Pilibhit, Uttar Pradesh 262122",
+        "phone": "+91 98713 50805",
+        "website": null,
+        "note": "Eco-resort near the reserve; confirm the number before travelling."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Tiger Woods",
+        "address": "Mustafabad, near Mahof Range Gate No. 2, Pilibhit, Uttar Pradesh 262124",
+        "phone": null,
+        "website": null,
+        "note": "Close to the gates; breakfast included. Phone not confirmed."
+      },
+      {
+        "name": "Wildlense Wild Retreat",
+        "address": "Rampuriya Mahof, near Mahof Gate, Pilibhit, Uttar Pradesh 262305",
+        "phone": null,
+        "website": null,
+        "note": "Small stay near Mahof Gate. Phone not confirmed."
+      },
+      {
+        "name": "Royal Kingdom Resort",
+        "address": "Mathna Japti, Madhotanda Road, Pilibhit, Uttar Pradesh 262001",
+        "phone": null,
+        "website": null,
+        "note": "On the road to the reserve. Phone not confirmed."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Chuka Beach huts (Tharu huts, tree hut, bamboo hut)",
+        "address": "Chuka Beach, Pilibhit Tiger Reserve, Uttar Pradesh",
+        "phone": null,
+        "website": "https://upecotourism.in/ChukaForestPilibhit.aspx",
+        "note": "Government huts inside the forest. The undated state tariff shows Tharu huts at ₹4,400 single and ₹4,700 double, and tree huts at ₹7,100 and ₹7,900, for Indian visitors; foreign visitors pay ₹11,400–15,600."
+      },
+      {
+        "name": "Earthome Pilibhit Tiger Reserve",
+        "address": "Basantpur Nauner, near Madhotanda, Pilibhit, Uttar Pradesh 262124",
+        "phone": "+91 78380 55172",
+        "website": null,
+        "note": "Homestay-style lodging near the Barahi side."
+      }
+    ],
+    "sources": [
+      "https://www.thetigerwaterfront.com/contact",
+      "https://www.tripadvisor.in/HotelsNear-g2531521-d4088738-zff8-Pilibhit_Tiger_Reserve-Pilibhit_Uttar_Pradesh.html",
+      "https://www.google.co.in/travel/hotels/entity/CgoIkZ_yhoiM9s8IEAE",
+      "https://pilibhittigerreserves.com/hotels-resorts/",
+      "https://ecotourism.up.gov.in/Zoo/pilibhit_tiger_reserve_pilibhit_tarrif",
+      "https://upecotourism.in/ChukaForestPilibhit.aspx"
+    ]
+  },
+  "rules": [
+    "Private cars may not be used for the safari; use a registered safari vehicle",
+    "Carry the photo ID used for booking",
+    "Stay in the vehicle and keep quiet near tigers",
+    "No littering",
+    "Do not walk near fields or forest edges at dawn, dusk or night: tigers use the farmland around the reserve"
+  ],
+  "confidence_notes": "News reports say higher weekend rates began on 19 December 2026 but disagree on the Indian entry fee (₹150 or ₹200 at weekends), so ask for the current rate and whether your vehicle price includes entry. Winter safari hours differ by up to an hour between official websites and exact gate positions are not confirmed, so follow your booking. Bareilly airport is closer, but some official pages name Lucknow, about 230 km away.",
+  "research_notes": "PRICES CHANGED IN DECEMBER 2026: news reports say higher weekend rates began on Saturday 19 December. They disagree on the Indian weekend entry fee (₹150 or ₹200; the two agreeing reports are shown) and on the weekday fee. The state safari tariff is undated and may be out of date, so ask whether entry is included in your vehicle price. SAFARI TIMES: winter hours are those reported for November 2026; the district and state websites differ by up to an hour. GATES: in mid-December 2026 visitors were entering from Mustafabad, Mahof (gate no. 1) and Barahi. Exact gate positions were not confirmed, so follow the directions on your booking. TIGERS: about 80 according to a December 2026 report. Tigers also use farmland around the reserve, so do not walk near fields or forest edges at dawn, dusk or night. AIRPORT: Bareilly is closer, but some official pages name Lucknow, about 230 km away. BIRDS: published totals range from 236 to 450; 350 is the Wildlife Institute of India figure. The migrant birds and months are typical for the Terai rather than a confirmed site list."
+}

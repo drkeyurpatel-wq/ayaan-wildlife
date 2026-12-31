@@ -1,0 +1,384 @@
+{
+  "slug": "daroji",
+  "name": "Daroji Sloth Bear Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary"
+  ],
+  "state": "Karnataka",
+  "districts": [
+    "Ballari",
+    "Vijayanagara"
+  ],
+  "center": {
+    "lat": 15.23,
+    "lng": 76.52
+  },
+  "area_sq_km": 82.72,
+  "established": 1994,
+  "summary": "A small sanctuary of boulder hills and thorn scrub about 15 km from Hampi, made to protect sloth bears. Most visitors come in the late afternoon and sit in a watchtower as bears come down to feed. It is one of the most reliable places in India to see a wild sloth bear, and a good place for dry-country birds.",
+  "forest_types": [
+    "thorn_scrub",
+    "dry_deciduous"
+  ],
+  "forest_notes": "Granite boulder hills with southern thorn forest and dry deciduous scrub, much of it restored since the 1990s.",
+  "flagship_species": [
+    "Sloth Bear",
+    "Yellow-throated Bulbul",
+    "Painted Spurfowl"
+  ],
+  "mammals": [
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Bengal Monitor",
+    "Indian Star Tortoise"
+  ],
+  "birds": {
+    "species_count": 189,
+    "resident": [
+      {
+        "name": "Yellow-throated Bulbul",
+        "scientific": "Pycnonotus xantholaemus"
+      },
+      {
+        "name": "Painted Spurfowl",
+        "scientific": "Galloperdix lunulata"
+      },
+      {
+        "name": "Painted Sandgrouse",
+        "scientific": "Pterocles indicus"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Indian Thick-knee",
+        "scientific": "Burhinus indicus"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Pallid Harrier",
+        "scientific": "Circus macrourus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Steppes of Kazakhstan and southern Russia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Montagu's Harrier",
+        "scientific": "Circus pygargus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Eastern Europe and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Rosy Starling",
+        "scientific": "Pastor roseus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia and eastern Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Booted Eagle",
+        "scientific": "Hieraaetus pennatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and southern Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalaya and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://threatenedtaxa.org/index.php/JoTT/article/view/6855",
+      "https://karnatakatourism.org/en/experiences/daroji-sloth-bear-sanctuary/",
+      "https://hiddenroutes.in/guide/daroji-sloth-bear-sanctuary-birding-hampi-boulders-guide",
+      "https://www.incredibleindia.gov.in/en/karnataka/hampi/daroji-sloth-bear-sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is published. April and May are very hot, up to about 39°C.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/karnataka/hampi/daroji-sloth-bear-sanctuary",
+      "https://en.wikipedia.org/wiki/Daroji_Sloth_Bear_Sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Main entrance (Kamalapura–Daroji road)",
+      "lat": 15.24,
+      "lng": 76.54,
+      "zones": [
+        "Watchtower",
+        "Vehicle track"
+      ],
+      "nearest_railway": {
+        "name": "Hosapete Junction",
+        "code": "HPT",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Ballari Junction",
+        "code": "BAY",
+        "distance_km": 50
+      },
+      "nearest_airport": {
+        "name": "Vidyanagar (Jindal) Airport",
+        "iata": "VDY",
+        "distance_km": null
+      },
+      "highway": "NH 67 (Hosapete–Ballari), then local roads through Kamalapura",
+      "nearest_town": "Kamalapura / Hampi (about 15 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Afternoon visit",
+        "time": "14:00–18:00",
+        "months": "All year, every day",
+        "note": "Bears are most active from about 16:00 to 18:00. One guide gives last entry as 16:00, so arrive before then."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per adult",
+        "indian_inr": 50,
+        "foreigner_inr": 300,
+        "note": "Child: about ₹25.",
+        "as_of": "Travel guides, undated, seen December 2026; not an official list"
+      }
+    ],
+    "extra_costs": "Travel guides put car entry or parking at ₹500 and a guided tour at ₹400 per person. Private jeep trips from Hampi are quoted at about ₹2,500–5,000 per jeep. None of these is an official rate.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Karnataka Forest Department",
+      "note": "Pay at the forest checkpost on the Kamalapura–Daroji road; no official online booking was found. Expect to watch from a tower rather than drive for hours. If you have no car, hire one in Hampi or Hosapete, or stay at the state-run Hampi Heritage & Wilderness Resort, whose cottage packages include a jeep trip here.",
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/karnataka/hampi/daroji-sloth-bear-sanctuary",
+      "https://www.makemytrip.com/tripideas/attractions/daroji-sloth-bear-sanctuary",
+      "https://traveltriangle.com/karnataka-tourism/hampi/places-to-visit/daroji-bear-sanctuary/entry-fees",
+      "https://www.indianpanorama.in/experiences/nature-wildlife/wildlife/daroji-sloth-bear-sanctuary.php",
+      "https://hiddenroutes.in/guide/daroji",
+      "https://www.avathi.com/stories/ultimate-travel-guide-to-daroji-sloth-bear-sanctuary-hampi/174",
+      "https://en.wikipedia.org/wiki/Daroji_Sloth_Bear_Sanctuary"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Evolve Back, Hampi",
+        "address": "Hallikere Village, Kamalapura Post, Hosapete Taluk, Vijayanagara district, Karnataka",
+        "phone": "+91 63669 20434",
+        "website": "https://www.evolveback.com/evolve-back-hampi/contact/contact.html",
+        "note": "Palace-style luxury resort near Kamalapura."
+      },
+      {
+        "name": "Hampi's Boulders Resort",
+        "address": "Near Hampi, on the Tungabhadra river, Karnataka",
+        "phone": "+91 94809 04202",
+        "website": "https://www.hampisboulders.com/contact-us/",
+        "note": "Cottages among boulders by the river; reservations Monday to Saturday."
+      },
+      {
+        "name": "Heritage Resort Hampi",
+        "address": "Hosamalapanagudi, Hampi Main Road, Hampi, Karnataka",
+        "phone": "+91 98456 02838",
+        "website": "https://www.thehrh.in/",
+        "note": "Resort close to the Hampi ruins."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Royal Orchid Central Kireeti",
+        "address": "Station Road, Hosapete, Karnataka",
+        "phone": "+91 8394 300 100",
+        "website": null,
+        "note": "Mid-range town hotel near Hosapete railway station."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Hampi Heritage & Wilderness Resort (Jungle Lodges & Resorts, Govt. of Karnataka)",
+        "address": "Near Kannada University, P.K. Halli Road, Kamalapura, Karnataka 583276",
+        "phone": "+91 94495 97874",
+        "website": "https://www.junglelodges.com/resort/hampi-heritage-wilderness-resort/",
+        "note": "Formerly Sloth Bear Resort. Cottage packages include a jeep safari to Daroji. Second number: +91 94814 28680."
+      },
+      {
+        "name": "Hotel Mayura Bhuvaneshwari (KSTDC, Govt. of Karnataka)",
+        "address": "Kamalapura, near Hampi, Karnataka 583221",
+        "phone": "+91 89706 50025",
+        "website": "https://www.kstdc.co/",
+        "note": "State tourism hotel within reach of the ruins. We found different phone numbers for it, so check with KSTDC if this one fails."
+      }
+    ],
+    "sources": [
+      "https://www.evolveback.com/evolve-back-hampi/contact/contact.html",
+      "https://www.hampisboulders.com/contact-us/",
+      "https://www.thehrh.in/",
+      "https://www.justdial.com/Hampi/Heritage-Resort-Hampi-Hosamalapanagudi-Hampi-Main-Road/9999P8394-8394-150521135822-S5Y2_BZDET",
+      "https://www.hotelscombined.com/Hotel/Royal_Orchid_Central_Kireeti.htm",
+      "https://www.junglelodges.com/contact/",
+      "https://www.junglelodges.com/resort/hampi-heritage-wilderness-resort/",
+      "https://in.trip.com/hotels/bellary-hotel-detail-22796393/sloth-bear-resort-by-jungle-lodges-kamalapur/",
+      "https://wanderlog.com/place/details/2227786/hotel-mayura-bhuvaneshwari"
+    ]
+  },
+  "rules": [
+    "Stay on the tower or in the vehicle: sloth bears can attack if surprised",
+    "Keep silent while bears are feeding",
+    "Wear dull, dark clothes; white and bright colours stand out",
+    "Never leave food or offer it to animals",
+    "No flash photography",
+    "No littering"
+  ],
+  "confidence_notes": "Every fee here comes from travel guides, not the Forest Department, and may be out of date, so carry cash and expect small differences. Most guides give 14:00 to 18:00 as the opening hours, while a few say 06:00 to 18:00, so do not plan a morning visit without checking. We could not confirm the distance from Hosapete station or Vidyanagar airport.",
+  "research_notes": "PRICES: every fee here comes from travel guides, not the Forest Department, and may be out of date; carry cash and expect small differences. TIMES: the national tourism site and most guides say 14:00–18:00, while a few say 06:00–18:00, so do not plan a morning visit without checking. BEAR NUMBERS: about 150 sloth bears are usually quoted. BIRDS: a survey in 2015–16 recorded 189 species, of which 44 are winter visitors; Pallid Harrier is confirmed for the sanctuary, and the other migrants listed are typical of the area. ESTABLISHED: most sources say 1994. Distances from Hosapete station and Vidyanagar airport are not shown because no source confirmed them. Sighting chances, conservation categories, migrant months and origins, and map positions are general guidance and approximate."
+}

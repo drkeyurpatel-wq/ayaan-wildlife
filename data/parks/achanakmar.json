@@ -1,0 +1,391 @@
+{
+  "slug": "achanakmar",
+  "name": "Achanakmar Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve",
+    "Part of Achanakmar–Amarkantak Biosphere Reserve",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Chhattisgarh",
+  "districts": [
+    "Mungeli",
+    "Bilaspur",
+    "Gaurela-Pendra-Marwahi"
+  ],
+  "center": {
+    "lat": 22.55,
+    "lng": 81.73
+  },
+  "area_sq_km": 557.55,
+  "established": 2009,
+  "summary": "A hilly sal and bamboo forest between Bilaspur and Amarkantak, linked by a wildlife corridor to Kanha. Tigers are few, about ten, so come for the forest, gaur, deer and birds rather than a sure tiger. Visits are by Forest Department vehicle from Shivtarai, and since November 2026 also from the new Keonchi gate near Amarkantak.",
+  "forest_types": [
+    "moist_deciduous"
+  ],
+  "forest_notes": "Dense sal forest with saja, bija and bamboo on the Maikal hills.",
+  "flagship_species": [
+    "Bengal Tiger",
+    "Gaur (Indian Bison)",
+    "Indian Leopard"
+  ],
+  "mammals": [
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur (Indian Bison)",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Dhole (Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Grey Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Rock Python",
+    "Bengal Monitor"
+  ],
+  "birds": {
+    "species_count": 150,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Rain Quail",
+        "scientific": "Coturnix coromandelica"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Black-hooded Oriole",
+        "scientific": "Oriolus xanthornus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Southern India and Sri Lanka",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/achanakmar-wildlife-sanctuary-and-maniyari-reservoir-iba-india/details",
+      "https://vajiramandravi.com/upsc-daily-current-affairs/prelims-pointers/achanakmar-tiger-reserve/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "1 July – 31 October (monsoon)",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://forest.cg.gov.in/wildlife/achanak.aspx",
+      "https://blive.news/jungle-safaris-to-begin-in-achanakmar-tiger-reserve-from-tomorrow-entry-now-also-available-via-kenvachi-gate/",
+      "https://tourism.cgstate.gov.in/destinations/Mungeli/Achanakmar"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Shivtarai (main visitor complex)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Main safari route",
+        "Baiga Resort and visitor centre"
+      ],
+      "nearest_railway": null,
+      "major_railway": {
+        "name": "Bilaspur Junction",
+        "code": "BSP",
+        "distance_km": 50
+      },
+      "nearest_airport": {
+        "name": "Swami Vivekananda, Raipur",
+        "iata": "RPR",
+        "distance_km": 175
+      },
+      "highway": "Bilaspur–Kota–Achanakmar road",
+      "nearest_town": "Kota (15 km)"
+    },
+    {
+      "name": "Keonchi (Kenvchi) gate, buffer safari",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Buffer route of about 50 km, opened November 2026"
+      ],
+      "nearest_railway": {
+        "name": "Pendra Road",
+        "code": "PND",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Bilaspur Junction",
+        "code": "BSP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Swami Vivekananda, Raipur",
+        "iata": "RPR",
+        "distance_km": null
+      },
+      "highway": "NH 45 (Pendra–Amarkantak road)",
+      "nearest_town": "Amarkantak / Gaurela-Pendra"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "canter"
+    ],
+    "slots": [
+      {
+        "name": "Morning",
+        "time": "06:00–10:00",
+        "months": "Nov–Jun",
+        "note": "From travel guides, not an official page; winter starts are usually later."
+      },
+      {
+        "name": "Afternoon",
+        "time": "15:00–19:00",
+        "months": "Nov–Jun",
+        "note": "From travel guides; other guides give 14:30–18:00. Ask when booking."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Gypsy, whole vehicle, one round",
+        "indian_inr": 3500,
+        "foreigner_inr": null,
+        "note": "Usually up to 6 people.",
+        "as_of": "2026-27 season (November 2026 news report)"
+      },
+      {
+        "item": "Larger 'Maharani' safari vehicle, one round",
+        "indian_inr": 5000,
+        "foreigner_inr": null,
+        "note": "The more common vehicle on the Keonchi route.",
+        "as_of": "2026-27 season (November 2026 news report)"
+      }
+    ],
+    "extra_costs": "Entry, guide and camera charges may be extra. Travel sites disagree on the entry fee, especially for foreign visitors, so ask for the full amount before you go.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://achanakmartigerreserve.com/booking/",
+      "authority": "Achanakmar Tiger Reserve, Chhattisgarh Forest Department",
+      "note": "This is the booking site named by the National Tiger Conservation Authority, but it has shown a notice that online booking is temporarily closed. Book by phone instead: 81097 40012 or 70679 12356.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://ntca.gov.in/tiger-reserves/",
+      "https://achanakmartigerreserve.com/booking/",
+      "https://achanakmartigerreserve.com/contact-us/",
+      "https://blive.news/jungle-safaris-to-begin-in-achanakmar-tiger-reserve-from-tomorrow-entry-now-also-available-via-kenvachi-gate/",
+      "https://raigarhtopnews.com/jungle-safaris-will-begin-at-achanakmar/",
+      "https://www.inhnews.in/news/achanakmar-tiger-reserve-open-for-tourists-november-1-new-safari-facilities",
+      "https://cgkhoj.com/achanakmar-wildlife-sanctuary-safari-booking-guide-time/",
+      "https://gotirupati.com/achanakmar-jeep-safari/",
+      "https://india-guide.in/destinations/achanakmar/wildlife/"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Anaya Resort",
+        "address": "Karka village, Kota, District Bilaspur, Chhattisgarh",
+        "phone": "+91 90981 44498",
+        "website": "https://anayaresort.com/",
+        "note": "Eighteen cottages near the reserve. Second number: +91 92850 09661."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Baiga Resort, Shivtarai",
+        "address": "Shivtarai, near Kota, District Bilaspur, Chhattisgarh",
+        "phone": "+91 96690 98620",
+        "website": "https://achanakmartigerreserve.com/stay-at-atr/",
+        "note": "The reserve's own resort with about 20 rooms and a dormitory; safaris start here. The number is the reserve's booking contact. Phone signal is weak."
+      },
+      {
+        "name": "Kurdar-Johar Eco Resort",
+        "address": "Kurdar, District Bilaspur, Chhattisgarh",
+        "phone": null,
+        "website": null,
+        "note": "Six rooms in wooden cottages. These details are several years old, so check that it is open."
+      }
+    ],
+    "sources": [
+      "https://achanakmartigerreserve.com/stay-at-atr/",
+      "https://achanakmartigerreserve.com/contact-us/",
+      "https://anayaresort.com/",
+      "https://www.toftigers.org/accommodation/kurdar-johar-eco-resort/",
+      "https://www.inhnews.in/news/achanakmar-tiger-reserve-open-for-tourists-november-1-new-safari-facilities"
+    ]
+  },
+  "rules": [
+    "No night safari is allowed",
+    "Stay in the vehicle",
+    "No plastic or litter",
+    "Do not stop or feed animals on the forest road"
+  ],
+  "confidence_notes": "We could not confirm the entry fee or any rate for foreign visitors, so ask for the full amount when you phone. Safari hours come from travel guides and shift with sunrise and sunset. The Forest Department says the season ends on 30 June, but some guides say safaris stop on 31 May, so check before a June trip. If the booking numbers do not answer, try the Field Director's office in Bilaspur on 07752-260070.",
+  "research_notes": "BOOKING: online booking was shown as temporarily closed, so phone before you travel. Field Director's office, Bilaspur: 07752-260070. PRICES: vehicle rates are from November 2026 news reports; the entry fee and any foreign visitor rate were not confirmed. TIMES: the reserve's official timetable was not confirmed; the hours shown are from travel guides and shift with sunrise and sunset. SEASON: the Forest Department page says 1 November – 30 June; some guides say safaris end on 31 May, so check before a June trip. TIGERS: about ten use the reserve according to a March 2026 report; higher numbers on some sites are not supported. AREA: 557.55 sq km is the wildlife sanctuary; the tiger reserve with its buffer is larger, but its size was not confirmed. AIR: Bilaspur has its own small airport with limited flights; Raipur is the dependable choice, and its distance here is from Raipur city. GATES: exact positions were not confirmed. The reserve is a BirdLife site for Indian peafowl and rain quail; the other birds, and all migrant months, are typical of central Indian sal forest rather than a confirmed site list."
+}

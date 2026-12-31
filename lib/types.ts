@@ -1,4 +1,8 @@
-export type Chance = "high" | "medium" | "low" | "rare";
+import type { Track } from "./tracks";
+
+/** "recorded" means the animal lives there but nobody has given us a chance of seeing it.
+    "known" is the same, for a park that is famous for that animal. */
+export type Chance = "high" | "medium" | "low" | "rare" | "known" | "recorded";
 
 export interface Animal { name: string; scientific?: string | null; iucn?: string | null; sighting_chance?: Chance | null }
 export interface Bird { name: string; scientific?: string | null }
@@ -11,9 +15,18 @@ export interface Gate {
   nearest_railway?: Station | null; major_railway?: Station | null; nearest_airport?: Station | null;
   highway?: string | null; nearest_town?: string | null;
 }
-export interface Slot { name?: string | null; time?: string | null; months?: string | null; note?: string | null }
+export interface Slot {
+  name?: string | null; time?: string | null; months?: string | null; note?: string | null;
+  /** Month numbers, for parks whose times change with the season. */
+  in_months?: number[];
+}
+export interface Booking { official_url?: string | null; authority?: string | null; note?: string | null; confirmed_official?: boolean; /** false when visits cannot be booked on that site */ online?: boolean }
 export interface Price { item?: string | null; indian_inr?: number | string | null; foreigner_inr?: number | string | null; note?: string | null; as_of?: string | null }
 export interface Stay { name: string; address?: string | null; phone?: string | null; website?: string | null; note?: string | null }
+
+/** Months when the park is shut apart from one part of it. "what" finishes the sentence "Only … open".
+    "until" (YYYY-MM-DD) is for an exception that ends; after that date the park counts as closed. */
+export interface PartlyOpen { months: number[]; what: string; until?: string }
 
 export interface Park {
   slug: string; name: string; type: string; designations: string[]; state: string; districts: string[];
@@ -21,21 +34,33 @@ export interface Park {
   forest_types: string[]; forest_notes?: string | null;
   flagship_species: string[]; mammals: Animal[]; reptiles_and_others: string[];
   birds: { species_count?: number | null; resident: Bird[]; migratory: Migrant[]; best_birding_months: number[]; sources: string[] };
-  season: { open_months: number[]; closed_period?: string | null; best_months: number[]; weekly_closure?: string | null; sources: string[] };
+  season: { open_months: number[]; closed_period?: string | null; best_months: number[]; no_official_closure?: boolean; partly_open?: PartlyOpen; weekly_closure?: string | null; sources: string[] };
   gates: Gate[];
   safari: {
     types: string[]; slots: Slot[]; prices: Price[]; extra_costs?: string | null; advance_booking_window?: string | null;
-    booking: { official_url?: string | null; authority?: string | null; note?: string | null; confirmed_official?: boolean };
+    /** The planner's first step, where the usual wording would be wrong for this park. */
+    first_step?: string;
+    booking: Booking;
     sources: string[]; last_verified?: string | null; collected_on?: string | null;
   };
   stays: { premium: Stay[]; budget: Stay[]; homestay_or_government: Stay[]; sources: string[] };
   rules: string[]; confidence_notes?: string | null;
+  /** Something that could spoil the trip. Shown at the top of the guide and the plan. */
+  alert?: string;
+  /** What to pack for the water here, in place of the planner's usual sandals. */
+  wet_kit?: string[];
 }
 
-/** The slim record the map and filters use. */
+export interface Photo {
+  /** File name in public/photos, without the size or extension. */
+  file: string; alt: string; credit: string; width: number; height: number;
+  /** Missing for photos taken by the family; required for anyone else's. */
+  license?: string; license_url?: string; source?: string;
+}
+
+/** The slim record the map and filters use. Kept small: it is sent with the home page. */
 export interface ParkIndex {
-  slug: string; name: string; state: string; type: string; lat: number; lng: number;
+  slug: string; name: string; short: string; state: string; type: string; lat: number; lng: number; track: Track;
   forest_types: string[]; flagship: string[]; animals: Record<string, Chance>;
-  species: string[]; open_months: number[]; best_months: number[]; birding_months: number[];
-  migrants: number; bird_count: number | null; summary: string;
+  open_months: number[]; best_months: number[]; no_official_closure?: boolean; partly_open?: PartlyOpen; photo: string | null;
 }

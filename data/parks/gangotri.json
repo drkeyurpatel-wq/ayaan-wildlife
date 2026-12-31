@@ -1,0 +1,428 @@
+{
+  "slug": "gangotri",
+  "name": "Gangotri National Park",
+  "type": "national_park",
+  "designations": [
+    "Key Biodiversity Area"
+  ],
+  "state": "Uttarakhand",
+  "districts": [
+    "Uttarkashi"
+  ],
+  "center": {
+    "lat": 30.93,
+    "lng": 79.08
+  },
+  "area_sq_km": 2390,
+  "established": 1989,
+  "summary": "A huge high-altitude park around the source of the Bhagirathi, from deodar and pine forest up to glaciers and 7,000 m peaks. Most visitors walk the trail from Gangotri to the glacier snout at Gaumukh. The cold-desert Nelong valley, reached by registered vehicle, is good ground for blue sheep and home to snow leopards.",
+  "forest_types": [
+    "montane_temperate",
+    "alpine",
+    "subtropical_pine"
+  ],
+  "forest_notes": "Chir pine and deodar low down, then fir, spruce, birch and rhododendron, with alpine scrub and meadow above.",
+  "flagship_species": [
+    "Snow Leopard",
+    "Bharal (Blue Sheep)",
+    "Himalayan Monal"
+  ],
+  "mammals": [
+    {
+      "name": "Bharal (Blue Sheep)",
+      "scientific": "Pseudois nayaur",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Himalayan Tahr",
+      "scientific": "Hemitragus jemlahicus",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Royle's Pika",
+      "scientific": "Ochotona roylei",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Red Fox",
+      "scientific": "Vulpes vulpes",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Himalayan Musk Deer",
+      "scientific": "Moschus leucogaster",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Brown Bear",
+      "scientific": "Ursus arctos isabellinus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Snow Leopard",
+      "scientific": "Panthera uncia",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 150,
+    "resident": [
+      {
+        "name": "Himalayan Monal",
+        "scientific": "Lophophorus impejanus"
+      },
+      {
+        "name": "Himalayan Snowcock",
+        "scientific": "Tetraogallus himalayensis"
+      },
+      {
+        "name": "Koklass Pheasant",
+        "scientific": "Pucrasia macrolopha"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Common Hill Partridge",
+        "scientific": "Arborophila torqueola"
+      },
+      {
+        "name": "Bearded Vulture",
+        "scientific": "Gypaetus barbatus"
+      },
+      {
+        "name": "Himalayan Griffon",
+        "scientific": "Gyps himalayensis"
+      },
+      {
+        "name": "Yellow-billed Chough",
+        "scientific": "Pyrrhocorax graculus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "White-capped Redstart",
+        "scientific": "Phoenicurus leucocephalus",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters along foothill rivers",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Tickell's Leaf Warbler",
+        "scientific": "Phylloscopus affinis",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in the Himalayan foothills and peninsular India",
+        "flyway": null
+      },
+      {
+        "name": "Rosy Pipit",
+        "scientific": "Anthus roseatus",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in the northern plains and foothills",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Common Rosefinch",
+        "scientific": "Carpodacus erythrinus",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters across the Indian plains",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      5,
+      6,
+      9,
+      10
+    ],
+    "sources": [
+      "https://www.keybiodiversityareas.org/en/site/factsheet/18454",
+      "https://en.wikipedia.org/wiki/Gangotri_National_Park"
+    ]
+  },
+  "season": {
+    "open_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "closed_period": "30 November – 31 March for the trekking gates, including Gaumukh. Exception this winter: day trips to Nelong and Naga through Bhaironghati are allowed until 31 March 2027, weather permitting.",
+    "best_months": [
+      5,
+      6,
+      9,
+      10
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://newsonair.gov.in/gangotri-national-parks-three-main-entry-gates-closed-for-winter-season-in-uttarakhand/",
+      "https://pioneeredge.in/first-winter-tourism-in-nelang-valley-spot-snow-leopards-till-march-31/",
+      "https://www.outlooktraveller.com/News/gangotri-national-park-reopens-for-trek-date-permits-and-what-travellers-need-to-know"
+    ],
+    "partly_open": {
+      "months": [
+        12,
+        1,
+        2,
+        3
+      ],
+      "what": "day trips to Nelong",
+      "until": "2027-03-31"
+    }
+  },
+  "gates": [
+    {
+      "name": "Gangotri (Kankhu barrier, start of the Gaumukh trail)",
+      "lat": 30.99,
+      "lng": 78.94,
+      "zones": [
+        "Gaumukh",
+        "Bhojwasa",
+        "Tapovan",
+        "Kedartal"
+      ],
+      "nearest_railway": {
+        "name": "Rishikesh",
+        "code": "RKSH",
+        "distance_km": 267
+      },
+      "major_railway": {
+        "name": "Haridwar Junction",
+        "code": "HW",
+        "distance_km": 275
+      },
+      "nearest_airport": {
+        "name": "Jolly Grant Airport, Dehradun",
+        "iata": "DED",
+        "distance_km": 250
+      },
+      "highway": "NH 34 (older signs and maps say NH 108)",
+      "nearest_town": "Gangotri"
+    },
+    {
+      "name": "Bhaironghati (Nelong valley and Gartang Gali)",
+      "lat": 31.03,
+      "lng": 78.87,
+      "zones": [
+        "Nelong",
+        "Naga",
+        "Gartang Gali"
+      ],
+      "nearest_railway": {
+        "name": "Rishikesh",
+        "code": "RKSH",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Haridwar Junction",
+        "code": "HW",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Jolly Grant Airport, Dehradun",
+        "iata": "DED",
+        "distance_km": null
+      },
+      "highway": "NH 34 to Bhaironghati, then the Nelong border road",
+      "nearest_town": "Harsil"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking",
+      "jeep"
+    ],
+    "slots": [
+      {
+        "name": "Gaumukh trek (from Gangotri, 1–2 nights)",
+        "time": null,
+        "months": "Apr–Nov",
+        "note": "No fixed slots, but the permit is for two days and only 150 trekkers a day are allowed. Monsoon landslides often shut the trail between late June and mid-September.",
+        "in_months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "name": "Nelong valley day trip by registered vehicle",
+        "time": null,
+        "months": "Dec–Mar this winter, and the main season",
+        "note": "Daytime only. This winter the limit is 100 tourists and 20 vehicles a day, no further than Naga.",
+        "in_months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Gaumukh trek permit, per person, valid 2 days",
+        "indian_inr": 150,
+        "foreigner_inr": 600,
+        "note": "Several 2026 travel guides agree on this rate, but no official fee list was available. Going on to Tapovan costs extra.",
+        "as_of": "2026 travel guides"
+      },
+      {
+        "item": "Nelong valley entry, per person",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "Sources disagree: some give ₹150 a person plus ₹250 a vehicle, another gives ₹300 for Indians this winter. Most sources say foreign nationals are not allowed in. Confirm in Uttarkashi.",
+        "as_of": "2025–26 travel guides"
+      }
+    ],
+    "extra_costs": "Guide, porters, trek insurance, medical certificate and vehicle hire are extra. A refundable deposit may be taken for plastic carried on the Gaumukh trail.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://uttarkashi.nic.in/",
+      "authority": "Gangotri National Park, Uttarakhand Forest Department, with the Uttarkashi district administration",
+      "note": "This is the district website. State tourism points trekkers to its online single-window permit service. In September 2026 a trek agency said Gaumukh permits had to go through an approved agency. Uttarkashi and Gangotri forest offices have also issued them. A guide, trek insurance and medical certificate have been required since September 2024. Nelong permits: SDM or DM office, Uttarkashi.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://uttarakhandtourism.gov.in/treks-details/GANGOTRI,%20GAUMUKH%20TO%20TAPOVAN",
+      "https://www.stayvista.com/blog/gangotri-to-gaumukh-trek-2026/",
+      "https://vargiskhan.com/log/gaumukh-trek-from-gangotri-travel-guide/",
+      "https://www.outlooktraveller.com/News/gangotri-national-park-reopens-for-trek-date-permits-and-what-travellers-need-to-know",
+      "https://himalayandreamtreks.in/how-to-get-gaumukh-permit/",
+      "https://discoverwithdheeraj.com/nelong-valley-the-most-complete-travel-guide/",
+      "https://himalayandreamtreks.in/blog/nelong-valley-welcomes-winter-visitors",
+      "https://pioneeredge.in/first-winter-tourism-in-nelang-valley-spot-snow-leopards-till-march-31/"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null,
+    "first_step": "Get your permit first."
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Nelangana Resort, Harsil",
+        "address": "Gangotri Road, Harsil, Uttarkashi, Uttarakhand 249135",
+        "phone": "075791 19633",
+        "website": null,
+        "note": "Private resort in Harsil. Number is from a business directory; call to confirm."
+      },
+      {
+        "name": "Prakriti – The Retreat",
+        "address": "Gangotri National Highway, 81st km milestone, near Harsil, Uttarkashi 249135",
+        "phone": null,
+        "website": null,
+        "note": "Private retreat on the Gangotri road. Phone not confirmed; check that it is open after the 2025 floods."
+      }
+    ],
+    "budget": [
+      {
+        "name": "GMVN Bhaironghati",
+        "address": "Near Gartang Gali, Bhaironghati, Uttarkashi, Uttarakhand",
+        "phone": "9634785590",
+        "website": "https://gmvnonline.com/property/bhaironghati-trh",
+        "note": "State-run rest house, handy for Nelong and Gartang Gali."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "GMVN Tourist Rest House, Gangotri",
+        "address": "Gangotri, Uttarkashi, Uttarakhand 249135",
+        "phone": "9568006669",
+        "website": "https://gmvnonline.com/property/gangotri-trh",
+        "note": "State-run rest house; ask about winter closing."
+      },
+      {
+        "name": "GMVN Bhojwasa",
+        "address": "Bhojbasa, Gaumukh trail, Uttarkashi, Uttarakhand 249135",
+        "phone": "9411394073",
+        "website": "https://gmvnonline.com/gangotri-destination",
+        "note": "Dormitory beds on the trail, a 14 km walk from Gangotri. Book before you start; usable only in the trekking season."
+      },
+      {
+        "name": "GMVN Tourist Rest House, Harsil",
+        "address": "Uttarkashi–Gangotri Road, Harsil, Uttarakhand 249135",
+        "phone": "8126765110",
+        "website": "https://gmvnonline.com/property/harsil-trh",
+        "note": "State-run rest house by the Bhagirathi."
+      }
+    ],
+    "sources": [
+      "https://cloutly.com/business/nelangana-resorts",
+      "https://www.euttaranchal.com/hotels/prakriti-retreat-harsil.php",
+      "https://gmvnonline.com/property/bhaironghati-trh",
+      "https://gmvnonline.com/property/gangotri-trh",
+      "https://gmvnonline.com/gangotri-destination",
+      "https://gmvnonline.com/property/harsil-trh"
+    ]
+  },
+  "rules": [
+    "Carry the permit and photo ID; they are checked at the barrier",
+    "Go with a registered guide",
+    "Bring back all plastic; it is counted on the Gaumukh trail",
+    "Do not go close to the glacier snout, where ice falls without warning",
+    "In Nelong, stay on the permitted road and do not photograph military sites"
+  ],
+  "confidence_notes": "The way to get a permit has been changing, so check with the Uttarkashi district or forest office shortly before you travel. We found no official fee list. Most sources say foreign nationals cannot enter Nelong, though one mentions a foreigner fee, so treat it as closed to them unless Uttarkashi tells you otherwise. The road near Harsil has reopened after the August 2025 floods, but short closures still happen.",
+  "research_notes": "WINTER CLOSURE: the three main gates closed for winter on 30 November 2026, and the park normally reopens on 1 April. Only the Nelong–Naga day trip is running now, and officials stop it in heavy snow. PERMITS: the online system and the rule about using an agency have been changing, so check with the Uttarkashi district or forest office shortly before you travel, and be wary of private websites that look official. FOREIGN VISITORS: most sources say Nelong is closed to foreign nationals because it is near the border; one mentions a foreigner fee. Treat it as closed unless Uttarkashi tells you otherwise. ROAD: floods in August 2025 badly damaged Dharali and the highway near Harsil. The road has reopened, but short closures still happen. AREA: 2,390 sq km is the usual figure; one Forest Department page says 1,553. RAIL DISTANCE: official pages give 230 to 267 km from Rishikesh. BIRDS: the pheasants, partridge, snowcock and monal are recorded for the park; the vultures, chough and summer visitors are typical of the area but not confirmed for the park itself. Sighting chances are our estimate and map points are approximate."
+}

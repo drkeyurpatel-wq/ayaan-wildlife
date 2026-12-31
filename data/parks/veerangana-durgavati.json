@@ -1,0 +1,476 @@
+{
+  "slug": "veerangana-durgavati",
+  "name": "Veerangana Durgavati Tiger Reserve (Nauradehi)",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve",
+    "Project Cheetah release site"
+  ],
+  "state": "Madhya Pradesh",
+  "districts": [
+    "Sagar",
+    "Damoh",
+    "Narsinghpur"
+  ],
+  "center": {
+    "lat": 23.18,
+    "lng": 79.2
+  },
+  "area_sq_km": 2339,
+  "established": 2023,
+  "summary": "Madhya Pradesh's largest tiger reserve joins the old Nauradehi sanctuary with the Rani Durgavati sanctuary. It was long known for Indian wolves; tigers have since recovered to about 30, and two cheetahs arrived in October 2026. It is still a quiet, developing destination with only a few safari vehicles and simple places to stay.",
+  "forest_types": [
+    "dry_deciduous",
+    "grassland"
+  ],
+  "forest_notes": "Dry deciduous forest with teak, tendu and mahua, broken by grassy clearings left by relocated villages.",
+  "flagship_species": [
+    "Bengal Tiger",
+    "Indian Wolf",
+    "Cheetah"
+  ],
+  "mammals": [
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Cheetah",
+      "scientific": "Acinonyx jubatus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Dhole (Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chinkara (Indian Gazelle)",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Grey Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile (often basking in winter)",
+    "Monitor Lizard",
+    "Freshwater turtles"
+  ],
+  "birds": {
+    "species_count": 175,
+    "resident": [
+      {
+        "name": "Indian Vulture",
+        "scientific": "Gyps indicus"
+      },
+      {
+        "name": "White-rumped Vulture",
+        "scientific": "Gyps bengalensis"
+      },
+      {
+        "name": "Egyptian Vulture",
+        "scientific": "Neophron percnopterus"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Lesser Adjutant",
+        "scientific": "Leptoptilos javanicus"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Sarus Crane",
+        "scientific": "Antigone antigone"
+      },
+      {
+        "name": "Painted Francolin",
+        "scientific": "Francolinus pictus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Ladakh, Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Green-winged Teal (Common Teal)",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://vdtr.org/bio/avifauna",
+      "https://vdtr.org/tourist/point-of-interests",
+      "https://en.wikipedia.org/wiki/Nauradehi_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "1 July – 30 September (monsoon)",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://vdtr.org/tourist/excursion-and-charges",
+      "https://vdtr.org/tourist/best-time-to-visit"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Hinauti tourist gate",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Main safari side; 8 permits per shift until 30 January 2027"
+      ],
+      "nearest_railway": {
+        "name": "Damoh",
+        "code": "DMO",
+        "distance_km": 70
+      },
+      "major_railway": {
+        "name": "Jabalpur Junction",
+        "code": "JBP",
+        "distance_km": 95
+      },
+      "nearest_airport": {
+        "name": "Jabalpur (Dumna)",
+        "iata": "JLR",
+        "distance_km": 95
+      },
+      "highway": "NH 45 (Jabalpur–Bhopal, old NH 12) crosses the southern side; NH 44 (Sagar–Narsinghpur) runs to the west",
+      "nearest_town": null
+    },
+    {
+      "name": "Bina tourist gate",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "4 permits per shift until 30 January 2027"
+      ],
+      "nearest_railway": {
+        "name": "Saugor (Sagar)",
+        "code": "SGO",
+        "distance_km": 70
+      },
+      "major_railway": {
+        "name": "Jabalpur Junction",
+        "code": "JBP",
+        "distance_km": 95
+      },
+      "nearest_airport": {
+        "name": "Jabalpur (Dumna)",
+        "iata": "JLR",
+        "distance_km": 95
+      },
+      "highway": "NH 44 (Sagar–Narsinghpur) runs to the west of the reserve",
+      "nearest_town": null
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep"
+    ],
+    "slots": [
+      {
+        "name": "Morning",
+        "time": "06:00–11:30",
+        "months": "Oct–Nov",
+        "note": null,
+        "in_months": [
+          10,
+          11
+        ]
+      },
+      {
+        "name": "Afternoon",
+        "time": "15:00–18:00",
+        "months": "Oct–Nov",
+        "note": null,
+        "in_months": [
+          10,
+          11
+        ]
+      },
+      {
+        "name": "Morning",
+        "time": "06:20–11:30",
+        "months": "Dec–Jan",
+        "note": null,
+        "in_months": [
+          1,
+          12
+        ]
+      },
+      {
+        "name": "Afternoon",
+        "time": "15:00–18:00",
+        "months": "Dec–Jan",
+        "note": null,
+        "in_months": [
+          1,
+          12
+        ]
+      },
+      {
+        "name": "Morning",
+        "time": "Entry from 06:10",
+        "months": "Feb–Mar",
+        "note": "Exit time not confirmed; check your permit.",
+        "in_months": [
+          2,
+          3
+        ]
+      },
+      {
+        "name": "Morning",
+        "time": "05:30–11:00",
+        "months": "Apr–Jun",
+        "note": null,
+        "in_months": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "name": "Afternoon",
+        "time": "15:30–19:00",
+        "months": "Apr–Jun",
+        "note": null,
+        "in_months": [
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry permit, per vehicle per safari (up to 6 people)",
+        "indian_inr": 1320,
+        "foreigner_inr": null,
+        "note": "Half the core-area rate charged at the state's older tiger reserves. The foreign visitor fee is not confirmed; at Pench it is twice the Indian fee.",
+        "as_of": "MP Tourism guide, 2026"
+      },
+      {
+        "item": "Safari vehicle hire, per safari",
+        "indian_inr": 3500,
+        "foreigner_inr": 3500,
+        "note": "Paid at the gate, separate from the permit. A state tourism guide from earlier in 2026 gives ₹3,000.",
+        "as_of": "December 2026 news report"
+      },
+      {
+        "item": "Guide, per safari",
+        "indian_inr": 800,
+        "foreigner_inr": 800,
+        "note": "Compulsory; paid at the gate.",
+        "as_of": "December 2026 news report"
+      }
+    ],
+    "extra_costs": "Vehicle and guide are paid at the gate in cash or by QR code; the online payment covers only the entry permit.",
+    "advance_booking_window": "Book as early as you can: permits are few and weekends sell out",
+    "booking": {
+      "official_url": "https://forest.mponline.gov.in/",
+      "authority": "Madhya Pradesh Forest Department (permits sold through the MPOnline portal)",
+      "note": "Permits are not issued at the gate, so book online first. One permit covers up to six people over the age of five. Reserve office: +91 91316 44418.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://forest.mponline.gov.in/",
+      "https://www.etvbharat.com/hi/state/mp-same-timing-for-wildlife-sanctuary-and-tiger-reserves-safari-from-1-october-2026-mps26091604615",
+      "https://www.mptourism.com/veerangana-durgavati-tiger-reserve-madhya-pradesh.html",
+      "https://www.patrika.com/damoh-news/damoh-tourists-flock-tiger-reserve-new-year-prt-21273569",
+      "https://www.patrika.com/sagar-news/sagar-vdtr-tourist-numbers-double-two-months-prt-21273500",
+      "https://www.etvbharat.com/hi/state/sagar-nauradehi-tiger-reserve-winter-vacation-new-year-celebration-tourists-permit-increased-special-facilities-mps26122205114",
+      "https://www.patrika.com/en/chhindwara-news/mp-tiger-safari-prices-increase-by-up-to-10-19974119",
+      "https://vdtr.org/tourist/how-to-reach",
+      "https://nauradehiwls.in/tourist/stay"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Singhai Residency",
+        "address": "Damoh, near the Clock Tower (Ghanta Ghar), Madhya Pradesh",
+        "phone": null,
+        "website": null,
+        "note": "Town hotel in Damoh, about 70 km from the reserve. Phone not confirmed."
+      },
+      {
+        "name": "Hotel Deepali",
+        "address": "Jabalpur Road, Makronia, Sagar, Madhya Pradesh",
+        "phone": null,
+        "website": null,
+        "note": "Town hotel in Sagar, about 70 km from the reserve. Phone not confirmed."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Mohli Forest Rest House",
+        "address": "Mohli village, inside the reserve, Madhya Pradesh",
+        "phone": "+91 88275 78102",
+        "website": "https://nauradehiwls.in/tourist/stay",
+        "note": "Five double rooms: ₹2,000 A/C or ₹1,500 non-A/C on the reserve's page (undated). Meals by the village committee. Book ahead with the forest office."
+      }
+    ],
+    "sources": [
+      "https://nauradehiwls.in/tourist/stay",
+      "https://vdtr.org/tourist/stay",
+      "https://www.justdial.com/Damoh/Hotels/nct-10255012",
+      "https://www.justdial.com/Damoh/Hotel-Reservations/nct-10254834"
+    ]
+  },
+  "rules": [
+    "A guide is compulsory",
+    "Carry the photo ID used for booking",
+    "Stay in the vehicle",
+    "No littering or loud music"
+  ],
+  "confidence_notes": "The ₹1,320 permit price comes from a state tourism guide and the reserve's own page shows older charges, so trust the amount on the booking portal. The foreign visitor fee and the February to March afternoon hours are not confirmed. Some Madhya Pradesh reserves close on Wednesday afternoon, and we could not confirm whether this one does, so ask. The gates are far apart and not exactly mapped, so ask the reserve office for a map pin.",
+  "research_notes": "NEW YEAR PERMITS: from 23 December 2026 to 30 January 2027 the reserve issues 24 permits a day instead of 12, split between the Hinauti and Bina gates. PRICES: vehicle and guide rates are from December 2026 news reports. The ₹1,320 permit is from a state tourism guide. The reserve's own page still shows older charges (₹250 a head and ₹2,500 for a gypsy), so trust the amount on the booking portal. The foreign visitor permit fee was not confirmed. SAFARI TIMES are the state-wide hours Madhya Pradesh introduced for safari dates from 1 October 2026. Park officers can change them for a day or longer, so follow the reporting time on your permit. The February–March afternoon hours were not confirmed. The reserve's own page shows older hours. WEEKLY CLOSURE: several Madhya Pradesh reserves close on Wednesday afternoon; whether this one does was not confirmed, so ask. CHEETAHS: a male and a female were moved here on 7 October 2026 and were reported to be in a large fenced area, so do not plan a trip around them. TIGERS: about 30 according to 2026 news reports, not an official count. GATES: exact gate positions were not confirmed; ask the reserve office for a map pin, because the gates are far apart. Rail and air distances are to the reserve in general. Bird count is from a 2021 survey; the duck species listed are typical winter visitors to the region's ponds rather than a confirmed site list."
+}

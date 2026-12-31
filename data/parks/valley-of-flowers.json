@@ -347,14 +347,14 @@
         "item": "Entry/trek permit, per person, valid 3 days",
         "indian_inr": 200,
         "foreigner_inr": 800,
-        "note": "Figures quoted by the Divisional Forest Officer, Nanda Devi National Park, on All India Radio news (June 2024). Several 2025–26 articles still give ₹150 / ₹600 – confirm on the portal. Covers entry only; pony, porter, helicopter and guide are extra.",
+        "note": "Quoted by the Divisional Forest Officer, Nanda Devi National Park, in June 2024. Several 2025–26 articles still give ₹150 / ₹600, so confirm on the portal. Covers entry only. Pony, porter, helicopter and guide are extra.",
         "as_of": "2024 season (source dated June 2024)"
       },
       {
         "item": "Each additional day beyond 3 days",
         "indian_inr": 50,
         "foreigner_inr": 250,
-        "note": "Consistent across the sources that mention it.",
+        "note": "The guides that mention this charge agree on it.",
         "as_of": "2025–26 travel sources"
       }
     ],
@@ -363,7 +363,8 @@
     "booking": {
       "official_url": "https://valleyofflower.uk.gov.in/",
       "authority": "Uttarakhand Forest Department – Nanda Devi National Park division (Joshimath)",
-      "note": "No jeep safari: 'safari' here means the day walk into the valley. The fee is paid at the forest check post just beyond Ghangaria; since 2025 press reports say an online registration/permit portal (valleyofflower.uk.gov.in) also operates – sources disagree on whether advance online booking is required or the permit is simply bought at the check post on the day. Uttarakhand also asks Hemkund Sahib / Valley of Flowers visitors to register on its Tourist Care portal (registrationandtouristcare.uk.gov.in). No protected-area permit is needed."
+      "note": "The visit is a day walk, not a jeep safari. Pay at the forest check post just beyond Ghangaria. An online permit portal (valleyofflower.uk.gov.in) is also reported since 2025, but sources disagree on whether advance booking is required. Uttarakhand also asks visitors to register at registrationandtouristcare.uk.gov.in. No protected-area permit is needed.",
+      "online": false
     },
     "sources": [
       "https://newsonair.gov.in/world-heritage-valley-of-flowers-opens-for-tourists-in-uttarakhand",
@@ -383,7 +384,7 @@
         "address": "Badrinath Road, near Tapovan–Auli Crossing, Upper Bazaar, Joshimath 246443, Uttarakhand",
         "phone": null,
         "website": null,
-        "note": "Road-head town hotel for the night before/after the trek; phone left blank (only an aggregator number was found)."
+        "note": "Road-head town hotel for the night before or after the trek. We could not confirm a phone number."
       }
     ],
     "budget": [
@@ -422,7 +423,7 @@
         "address": "Joshimath, Dist. Chamoli, Uttarakhand (about 750 m from the bus stand)",
         "phone": "9568006667",
         "website": "https://gmvnonline.com/",
-        "note": "State-run rest house in Joshimath; phone from a third-party directory, not confirmed on the GMVN site."
+        "note": "State-run rest house in Joshimath. Phone is from a directory and is not confirmed on the GMVN site."
       }
     ],
     "sources": [
@@ -442,5 +443,6 @@
     "Do not pluck flowers or plants",
     "No ponies beyond the check post; carry all litter back"
   ],
-  "confidence_notes": "Coordinates are approximate (not surveyed). Establishment: 1982 per Wikipedia (its history section also mentions 1980). World Heritage: Nanda Devi inscribed 1988, extended to include the Valley of Flowers in 2005. ENTRY FEE CONFLICT: ₹200/₹800 (DFO quoted by government broadcaster, 2024) versus ₹150/₹600 in several 2025–26 articles; the higher, officially attributed figure is recorded. 2026 closing date: most say 31 October, one says 4 October. Last entry is given as 14:00 by most and 12:00 by one traveller. The portal valleyofflower.uk.gov.in is named by press and blogs (uk.gov.in is the Uttarakhand government domain) but was not opened directly, and the Forest Department page seen did not state fees. Distances: Rishikesh–Govindghat 261–272 km; Jolly Grant airport 258–300 km (left null); Govindghat–Ghangaria 13–14 km (10 km from Pulna); Ghangaria–valley 4–8 km. NH 7 is from general knowledge, not a page read; Yog Nagari Rishikesh (YNRK) is the newer station nearby – not verified. Bird species count not found. Mammals follow Wikipedia/UNESCO/BirdLife lists; lammergeier, chough, snow partridge, dipper and all eight migrants are regular Garhwal high-altitude species not confirmed at site level. Coordinates approximate. Hotel ratings not verified; private hotels in Ghangaria have no verified phones."
+  "confidence_notes": "A forest officer gave the entry fee as ₹200 and ₹800 in 2024, but several later articles say ₹150 and ₹600, so check the portal. Sources disagree on whether you must register online or can buy the permit at the check post, so settle this before you travel. One traveller says last entry is 12:00, not 14:00, so start early. One source gives 4 October 2026, not 31 October, as the closing date, so check before an October visit.",
+  "research_notes": "Coordinates are approximate (not surveyed). Establishment: 1982 per Wikipedia (its history section also mentions 1980). World Heritage: Nanda Devi inscribed 1988, extended to include the Valley of Flowers in 2005. ENTRY FEE CONFLICT: ₹200/₹800 (DFO quoted by government broadcaster, 2024) versus ₹150/₹600 in several 2025–26 articles; the higher, officially attributed figure is recorded. 2026 closing date: most say 31 October, one says 4 October. Last entry is given as 14:00 by most and 12:00 by one traveller. The portal valleyofflower.uk.gov.in is named by press and blogs (uk.gov.in is the Uttarakhand government domain) but was not opened directly, and the Forest Department page seen did not state fees. Distances: Rishikesh–Govindghat 261–272 km; Jolly Grant airport 258–300 km (left null); Govindghat–Ghangaria 13–14 km (10 km from Pulna); Ghangaria–valley 4–8 km. NH 7 is from general knowledge, not a page read; Yog Nagari Rishikesh (YNRK) is the newer station nearby – not verified. Bird species count not found. Mammals follow Wikipedia/UNESCO/BirdLife lists; lammergeier, chough, snow partridge, dipper and all eight migrants are regular Garhwal high-altitude species not confirmed at site level. Coordinates approximate. Hotel ratings not verified; private hotels in Ghangaria have no verified phones."
 }

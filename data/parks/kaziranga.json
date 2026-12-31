@@ -370,7 +370,7 @@
       4,
       5
     ],
-    "closed_period": "Monsoon, roughly June–September, with a phased reopening: for 2026-27 Kohora and Bagori reopened on 3 October 2026, Agaratoli in mid-October, and elephant safaris around 27 October–1 November. Jeep safaris are reported to run to 31 May on shortened tracks; elephant safaris to about 30 April. An older official page gives the closure as 1 May–31 October.",
+    "closed_period": "Monsoon, roughly June–September, with a phased reopening. In 2026 Kohora and Bagori reopened on 3 October, Agaratoli in mid-October, and elephant safaris around 27 October–1 November. Jeep safaris reportedly run to 31 May on shortened tracks and elephant safaris to about 30 April. An older official page gives 1 May–31 October.",
     "best_months": [
       11,
       12,
@@ -515,7 +515,7 @@
         "name": "Elephant – early morning",
         "time": "05:30–07:30 (two one-hour rides: 05:30–06:30 and 06:30–07:30)",
         "months": "Nov–Apr",
-        "note": "Morning only, from Mihimukh (Kohora) and Bagori. Foreign visitors are reported (commercial sources only) to be restricted to Kohora."
+        "note": "Morning only, from Mihimukh (Kohora) and Bagori. Private sellers say foreign visitors are restricted to Kohora, but we could not confirm this."
       }
     ],
     "prices": [
@@ -530,23 +530,24 @@
         "item": "Park entry fee, per person per trip",
         "indian_inr": 100,
         "foreigner_inr": 650,
-        "note": "From secondary guides quoting the booking portal; not confirmed on a government page. One 2025-26 table shows ₹115 / ₹700 (apparently with a service charge).",
-        "as_of": "2026 guides (secondary)"
+        "note": "From travel guides quoting the booking portal, not confirmed on a government page. One 2025-26 table shows ₹115 and ₹700, apparently with a service charge.",
+        "as_of": "2026 guides"
       },
       {
         "item": "Jeep hire, per vehicle (varies by range)",
         "indian_inr": null,
         "foreigner_inr": null,
-        "note": "Reported ₹2,200 Kohora, ₹2,300 Bagori, ₹2,700 Agaratoli, ₹3,200 Burapahar, same for all nationalities — secondary source; another guide says the portal does not label which rate belongs to which range, so left null.",
-        "as_of": "2026 guides (secondary)"
+        "note": "One guide reports ₹2,200 for Kohora, ₹2,300 for Bagori, ₹2,700 for Agaratoli and ₹3,200 for Burapahar, the same for all nationalities. Another says the portal does not show which rate belongs to which range, so confirm before you pay.",
+        "as_of": "2026 guides"
       }
     ],
-    "extra_costs": "Reported (secondary sources): road toll ₹300 and welfare fee ₹100 per jeep, seat fee ₹50 per person; camera/video fees extra. Resorts and agents add ₹500–1,500 or more per jeep.",
+    "extra_costs": "Travel guides report a road toll of ₹300 and a welfare fee of ₹100 per jeep, plus a seat fee of ₹50 per person. Camera and video fees are extra. Resorts and agents add ₹500–1,500 or more per jeep.",
     "advance_booking_window": null,
     "booking": {
-      "official_url": null,
+      "official_url": "https://sewasetu.assam.gov.in/site/service-apply/online-safari-booking-kaziranga-national-park",
       "authority": "Kaziranga National Park & Tiger Reserve Authority, Assam Forest Department (Director's office, Bokakhat)",
-      "note": "No booking URL could be confirmed on a government page. Several 2026 guides name kazirangasafari.in as the park authority's own ticket portal (the park's bird checklist PDF is hosted on that domain), and some point to Assam's Sewa Setu portal, but neither was verified here; the Assam Tribune reported in August 2026 that a full online booking system was still being built. Tickets are sold at the range counters; the official page says elephant tickets are obtained the previous evening at Kohora Range. Many look-alike agent sites exist (e.g. kazirangaforestsafari.in, kaziranganationalparkindia.in, kazirangasafaribooking.in). Official information page: http://kaziranga.assam.gov.in/wp/tourism-at-kaziranga/. No special entry permit is needed for Assam."
+      "note": "Book on Sewa Setu, the Assam government portal (helpline 1800-345-3574). The National Tiger Conservation Authority also lists kazirangasafari.in. A fuller online system was still being built in August 2026, so be ready to use range counters. Elephant tickets are sold the previous evening at Kohora. Information: http://kaziranga.assam.gov.in/wp/tourism-at-kaziranga/. Some private sites look official. No special entry permit is needed.",
+      "confirmed_official": true
     },
     "sources": [
       "http://kaziranga.assam.gov.in/wp/tourism-at-kaziranga/",
@@ -606,7 +607,7 @@
         "address": "Bochagaon, Kaziranga",
         "phone": null,
         "website": null,
-        "note": "Long-running lodge in the government listing; no phone found from an official source."
+        "note": "Long-running lodge on the government's list. We found no official phone number."
       }
     ],
     "homestay_or_government": [
@@ -629,7 +630,7 @@
         "address": "No. 1 Kohora, Kohora, Assam 785609",
         "phone": "+91 70867 39600",
         "website": null,
-        "note": "Homestay close to the Kohora gate; 4.9 from 85 Google reviews at time of search."
+        "note": "Homestay close to the Kohora gate. Rated 4.9 from 85 Google reviews when we checked."
       }
     ],
     "sources": [
@@ -646,5 +647,6 @@
     "Elephant safari runs in the early morning only and seats are limited — arrange the ticket the evening before",
     "Stay in the vehicle or on the elephant; no getting down inside the park"
   ],
-  "confidence_notes": "Gate coordinates, railway station names/codes, IATA codes, highway numbers, IUCN statuses and scientific names come from general reference knowledge and are approximate/unverified unless a source is named; distances are given only where a source excerpt stated them (otherwise null). Bird lists are representative species known for the area; the migrant origin/flyway attributions are general ornithological knowledge, not taken line-by-line from a checklist. Area: Wikipedia's main article says 378 sq km, the 1974 notification 429.93 sq km (used here as 430), and pages counting later additions give up to 1,090 sq km. Jeep timings differ slightly between sources (07:00 vs 07:30 start; afternoon 13:30–15:00 vs 14:00–15:30). Elephant fee: Sentinel Assam and most sources say ₹1,200/₹2,000 from 1 Nov 2025; Guwahati Plus and Waytoindia say ₹1,350/₹2,700. Entry fee and jeep hire figures are from travel guides only. Burapahar's 2026-27 opening status conflicted between reports. A weekly closure day and a mobile-phone ban were under consideration in 2026 (Assam Tribune headlines) but not confirmed. Jorhat distance to Kohora: 105 km from the airport (park page) vs 89 km from Jorhat town (forest department page); Guwahati airport 239–250 km. Furkating (commonly cited nearest railhead, roughly 75 km) and Jakhalabandha were not mentioned on any page seen, so distances are null. Elephant-safari start date conflicted (27 Oct vs 1 Nov 2026). Booking window not found. 'Well rated' could not be checked for the budget stays apart from Homestaytion."
+  "confidence_notes": "Most sources give the elephant safari as ₹1,200 for Indians and ₹2,000 for foreigners, but two say ₹1,350 and ₹2,700. Entry fees and jeep hire come from travel guides only, so confirm all prices at the counter. Reports disagreed on whether Burapahar would open for 2026-27, so ask before planning that range. A weekly closing day and a mobile phone ban were being considered in 2026, so check both before you go.",
+  "research_notes": "Gate coordinates, railway station names/codes, IATA codes, highway numbers, IUCN statuses and scientific names come from general reference knowledge and are approximate/unverified unless a source is named; distances are given only where a source excerpt stated them (otherwise null). Bird lists are representative species known for the area; the migrant origin/flyway attributions are general ornithological knowledge, not taken line-by-line from a checklist. Area: Wikipedia's main article says 378 sq km, the 1974 notification 429.93 sq km (used here as 430), and pages counting later additions give up to 1,090 sq km. Jeep timings differ slightly between sources (07:00 vs 07:30 start; afternoon 13:30–15:00 vs 14:00–15:30). Elephant fee: Sentinel Assam and most sources say ₹1,200/₹2,000 from 1 Nov 2025; Guwahati Plus and Waytoindia say ₹1,350/₹2,700. Entry fee and jeep hire figures are from travel guides only. Burapahar's 2026-27 opening status conflicted between reports. A weekly closure day and a mobile-phone ban were under consideration in 2026 (Assam Tribune headlines) but not confirmed. Jorhat distance to Kohora: 105 km from the airport (park page) vs 89 km from Jorhat town (forest department page); Guwahati airport 239–250 km. Furkating (commonly cited nearest railhead, roughly 75 km) and Jakhalabandha were not mentioned on any page seen, so distances are null. Elephant-safari start date conflicted (27 Oct vs 1 Nov 2026). Booking window not found. 'Well rated' could not be checked for the budget stays apart from Homestaytion."
 }

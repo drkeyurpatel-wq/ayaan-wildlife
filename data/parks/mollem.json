@@ -1,0 +1,553 @@
+{
+  "slug": "mollem",
+  "name": "Bhagwan Mahavir Sanctuary and Mollem National Park",
+  "type": "national_park",
+  "designations": [
+    "Wildlife Sanctuary",
+    "National Park",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Goa",
+  "districts": [
+    "South Goa"
+  ],
+  "center": {
+    "lat": 15.37,
+    "lng": 74.26
+  },
+  "area_sq_km": 240,
+  "established": 1969,
+  "summary": "Goa's largest protected forest, on the slopes of the Western Ghats by the Karnataka border. The main trip is a shared jeep ride through streams to Dudhsagar Falls, one of India's tallest waterfalls; there is no regular wildlife safari. Birdwatchers come for hornbills, kingfishers and flycatchers, best seen on early walks with a guide.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen",
+    "moist_deciduous"
+  ],
+  "forest_notes": "Evergreen forest in the wet valleys and on the upper slopes, with semi-evergreen and moist deciduous forest lower down. More than 700 kinds of flowering plants are recorded.",
+  "flagship_species": [
+    "Great Hornbill",
+    "Indian Giant Squirrel",
+    "Gaur"
+  ],
+  "mammals": [
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Black-footed Gray Langur",
+      "scientific": "Semnopithecus hypoleucos",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Gaur (Indian Bison)",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Dhole (Indian Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Gray Slender Loris",
+      "scientific": "Loris lydekkerianus",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "King Cobra",
+    "Malabar Pit Viper",
+    "Russell's Viper",
+    "Indian Rock Python",
+    "Common Krait",
+    "Many butterflies, best just after the rains"
+  ],
+  "birds": {
+    "species_count": 266,
+    "resident": [
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Malabar Pied Hornbill",
+        "scientific": "Anthracoceros coronatus"
+      },
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Flame-throated Bulbul",
+        "scientific": "Rubigula gularis"
+      },
+      {
+        "name": "Yellow-browed Bulbul",
+        "scientific": "Acritillas indica"
+      },
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "Sri Lanka Frogmouth",
+        "scientific": "Batrachostomus moniliger"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "Crimson-backed Sunbird",
+        "scientific": "Leptocoma minima"
+      },
+      {
+        "name": "Blue-eared Kingfisher",
+        "scientific": "Alcedo meninting"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Oriental Dwarf Kingfisher",
+        "scientific": "Ceyx erithaca",
+        "kind": "summer_visitor",
+        "months_present": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Farther south along the Western Ghats (arrives with the monsoon)",
+        "flyway": null
+      },
+      {
+        "name": "Forest Wagtail",
+        "scientific": "Dendronanthus indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Eastern Asia",
+        "flyway": null
+      },
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Indian Blue Robin",
+        "scientific": "Larvivora brunnea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia, Siberia and the Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Southern India and Sri Lanka (arrives around the monsoon)",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://forest.goa.gov.in/sites/default/files/2024-04/Status%20and%20Distribution%20of%20Avifauna.pdf",
+      "https://ebird.org/hotspot/L2136709",
+      "https://datazone.birdlife.org/site/factsheet/bhagwan-mahavir-wildlife-sanctuary-(including-molem)-iba-india",
+      "https://en.wikipedia.org/wiki/Bhagwan_Mahaveer_Sanctuary_and_Mollem_National_Park"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "The sanctuary is listed as open all year, but Dudhsagar jeeps stop for the monsoon, roughly June to September. They restarted on 3 October 2026. Trips can also be stopped on days with heavy-rain alerts.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://goa-tourism.com/wildlife/bhagwan-mahavir-sanctuary/",
+      "https://suzutravels.com/dudhsagar-falls-reopens-october-2026-rules-and-timings/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Mollem check post and Nature Interpretation Centre",
+      "lat": 15.38,
+      "lng": 74.23,
+      "zones": [
+        "Mollem",
+        "Sunset Point and Devil's Canyon (ask for permission)"
+      ],
+      "nearest_railway": {
+        "name": "Kulem (Collem)",
+        "code": "QLM",
+        "distance_km": 7
+      },
+      "major_railway": {
+        "name": "Madgaon Junction",
+        "code": "MAO",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Goa International Airport (Dabolim)",
+        "iata": "GOI",
+        "distance_km": 59
+      },
+      "highway": "NH 748 (Panaji–Ponda–Belagavi)",
+      "nearest_town": "Mollem"
+    },
+    {
+      "name": "Collem (Kulem) jeep stand",
+      "lat": 15.34,
+      "lng": 74.25,
+      "zones": [
+        "Dudhsagar Falls"
+      ],
+      "nearest_railway": {
+        "name": "Kulem (Collem)",
+        "code": "QLM",
+        "distance_km": 1
+      },
+      "major_railway": {
+        "name": "Madgaon Junction",
+        "code": "MAO",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Goa International Airport (Dabolim)",
+        "iata": "GOI",
+        "distance_km": null
+      },
+      "highway": "NH 748 to Mollem, then the Collem road",
+      "nearest_town": "Kulem"
+    },
+    {
+      "name": "Tambdi Surla",
+      "lat": 15.44,
+      "lng": 74.25,
+      "zones": [
+        "Tambdi Surla temple and forest edge"
+      ],
+      "nearest_railway": {
+        "name": "Kulem (Collem)",
+        "code": "QLM",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Madgaon Junction",
+        "code": "MAO",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Goa International Airport (Dabolim)",
+        "iata": "GOI",
+        "distance_km": null
+      },
+      "highway": "NH 748, then the Sancordem–Surla road",
+      "nearest_town": "Sancordem"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Dudhsagar Falls jeep trip",
+        "time": "Collem gate 08:00–15:00",
+        "months": "Oct–May",
+        "note": "Entry is in hourly batches. Go early: only 240 jeep trips a day are allowed."
+      },
+      {
+        "name": "Sanctuary visit and walks",
+        "time": "08:00–17:30",
+        "months": "All year",
+        "note": "The national tourism site says 09:00–17:00. Trails have few signs, so take a guide."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Sanctuary entry, adult",
+        "indian_inr": 20,
+        "foreigner_inr": 20,
+        "note": "Children ₹10 on the tourism site, ₹5 on an older forest department list.",
+        "as_of": "Goa tourism corporation page and forest department charter; date not shown"
+      },
+      {
+        "item": "Camera",
+        "indian_inr": 30,
+        "foreigner_inr": null,
+        "note": "Video camera ₹150.",
+        "as_of": "Goa tourism corporation page; date not shown"
+      },
+      {
+        "item": "Dudhsagar shared jeep seat",
+        "indian_inr": 700,
+        "foreigner_inr": null,
+        "note": "Plus about ₹30–40 for a life jacket and ₹50 forest entry. Other pages quote about ₹500–600 a seat. No separate foreign visitor fare was found.",
+        "as_of": "2026 travel guide; the 2026–27 fare is not confirmed"
+      },
+      {
+        "item": "Dudhsagar guided trek slot, per person",
+        "indian_inr": 527,
+        "foreigner_inr": null,
+        "note": "Total for the guide, forest entry and the tourism corporation's charge, with GST included. Up to 500 trekkers a day, with a guide for every 10 people.",
+        "as_of": "Goa tourism corporation news page; date not shown"
+      }
+    ],
+    "extra_costs": "Jeeps carry about 6–7 people. If you are fewer, you share or pay for the empty seats. Guides for birdwatching are paid separately.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://goa-tourism.com/",
+      "authority": "Goa Tourism Development Corporation (jeeps and trek slots); Goa Forest Department (forest entry)",
+      "note": "This is the state tourism corporation's site. Start here for the Dudhsagar jeep booking page. For the guided trek, the corporation names dudhsagartrekking.com. Use only registered jeeps from the Collem counter, and note that some private sites look official. Forest office, Panaji: 0832-2229701.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://goa-tourism.com/wildlife/bhagwan-mahavir-sanctuary/",
+      "https://goa-tourism.com/news/goa-launches-online-booking-platform-to-enhance-dudhsagar-falls-trekking-experience/",
+      "https://www.goa.gov.in/wp-content/uploads/2017/04/forest-citizen-charter.pdf",
+      "https://forest.goa.gov.in/node/1187",
+      "https://suzutravels.com/dudhsagar-falls-reopens-october-2026-rules-and-timings/",
+      "https://www.nativeplanet.com/travel-guide/dudhsagar-falls-closed-2026-goa-monsoon-travel-alerts-safety-alternatives-011-23035.html",
+      "https://offbeatpeak.com/destination/dudhsagar-jeep-safari/"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Dudhsagar Spa Resort",
+        "address": "Near Mollem check post, Mollem, Goa 403410",
+        "phone": "+91 832 287 7766",
+        "website": null,
+        "note": "Resort on the highway by the sanctuary. The phone number comes from a venue directory."
+      },
+      {
+        "name": "Nature's Nest",
+        "address": "Surla, Sancordem, Dharbandora, Goa 403406",
+        "phone": "+91 99237 54664",
+        "website": "https://naturesnestgoa.com",
+        "note": "Cottages popular with birdwatchers; guided bird walks."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Jungle Book Resort",
+        "address": "Kolem, Kulem, Goa 403410",
+        "phone": null,
+        "website": null,
+        "note": "Near the Collem jeep stand. Phone not confirmed."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Forest Rest House, Mollem (Goa Forest Department)",
+        "address": "Mollem, Goa 403410",
+        "phone": "0832-2312095",
+        "website": "https://forest.goa.gov.in/node/1187",
+        "note": "Book through the forest office at Ponda."
+      },
+      {
+        "name": "Mollem eco-tourism camp (Goa Forest Department)",
+        "address": "Mollem; booked at Junta House, Panaji",
+        "phone": "0832-2229701",
+        "website": "https://forest.goa.gov.in/node/1187",
+        "note": "Basic rooms and tents. Ask whether it is open before you travel."
+      },
+      {
+        "name": "Dudhsagar Plantation",
+        "address": "Karmane village, near Mollem, Goa 403410",
+        "phone": null,
+        "website": "https://rural.tourism.gov.in/Dudsagar-agri.html",
+        "note": "Family farm stay on a spice plantation, listed by the national rural tourism site."
+      }
+    ],
+    "sources": [
+      "https://forest.goa.gov.in/node/1187",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Goa-India/Convention-Hotel/Dudhsagar-Spa-Resort-p3566233",
+      "https://www.responsibletourismindia.com/stay/natures-nest-resort/216",
+      "https://ph.trip.com/hotels/kulem-hotel-detail-10016016/jungle-book",
+      "https://rural.tourism.gov.in/Dudsagar-agri.html"
+    ]
+  },
+  "rules": [
+    "Do not walk along the railway line to the falls: it is banned and dangerous",
+    "A life jacket is compulsory at Dudhsagar; swim only where staff allow it",
+    "Private cars and two-wheelers cannot go past the Collem gate",
+    "No plastic, alcohol or feeding of monkeys",
+    "Ask at the Nature Interpretation Centre before walking any trail"
+  ],
+  "confidence_notes": "The 2026–27 jeep fare could not be confirmed and guides differ, so ask at the Collem counter before you pay. The jeep booking page can change and there have been strikes at the start of a season, so check that jeeps are running before you travel. The ₹20 entry fee is on government pages without a date, and some guides say ₹50 for Dudhsagar visitors.",
+  "research_notes": "JEEP FARE: the 2026–27 fare could not be confirmed and guides differ, so ask at the Collem counter before you pay. BOOKING: jeep owners and the state have argued over online booking in recent years, and the exact booking page can change; there have been strikes at the start of a season. ENTRY FEE: the ₹20 figure appears on government pages without a date; some guides say ₹50 for Dudhsagar visitors. WILDLIFE: tigers and leopards live here but are almost never seen by visitors. The state's nature safari runs at Netravali, a different sanctuary. BIRDS: the forest department report lists 266 kinds and a public birdwatching list has 254. AIRPORTS: Dabolim is the closer one; Manohar International Airport at Mopa (GOX) is farther north. Resident birds, migrant months and origins, conservation status and sighting chances follow standard field knowledge for this region rather than an official park checklist. Coordinates and distances are approximate."
+}

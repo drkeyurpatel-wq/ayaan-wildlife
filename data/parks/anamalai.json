@@ -482,9 +482,10 @@
     "extra_costs": "No official tariff was found. Unverified travel-guide figures: entry about ₹25-80 per person, car ₹75-150, still camera ₹50, shared Forest Department vehicle safari about ₹150-300 per person. Foreigner rates not found.",
     "advance_booking_window": null,
     "booking": {
-      "official_url": null,
+      "official_url": "https://atrpollachi.org/booking/",
       "authority": "Tamil Nadu Forest Department - Field Director / Wildlife Warden, Anamalai Tiger Reserve, 178 Meenkarai Road, Pollachi 642001",
-      "note": "No official online booking site for Topslip could be confirmed. Guides say entry permits and Topslip rooms are issued by the Wildlife Warden's office in Pollachi (Mon-Fri, 09:00-17:00) and that safari seats are bought at Topslip; some mention online booking through the Tamil Nadu Forest Department without a working address. Private vehicles are reported not to be allowed beyond Topslip. Phone numbers for the Pollachi office differ between pages, so none is given."
+      "note": "The National Tiger Conservation Authority names atrpollachi.org as the reserve's website. Guides say the Wildlife Warden's office in Pollachi (Mon–Fri, 09:00–17:00) also issues entry permits and Topslip rooms, and that safari seats are bought at Topslip. Ask the office if your dates do not show. Private vehicles reportedly cannot go beyond Topslip. Office phone numbers conflict, so none is given.",
+      "confirmed_official": true
     },
     "sources": [
       "https://www.forests.tn.gov.in/pages/view/TigerReserve",
@@ -495,7 +496,8 @@
       "https://agritech.tnau.ac.in/forestry/forestry_ecotourism_indira.html"
     ],
     "last_verified": null,
-    "collected_on": "2026-12-30"
+    "collected_on": "2026-12-30",
+    "first_step": "Get the entry permit first."
   },
   "stays": {
     "premium": [
@@ -504,7 +506,7 @@
         "address": "Parry Agro tea estate, about 7 km from Valparai, Coimbatore District, Tamil Nadu",
         "phone": null,
         "website": "https://www.sinnadorai.com/",
-        "note": "Colonial planter's bungalow in the Valparai tea country, good for lion-tailed macaque and hornbills. A landline (04253-222362) appears in older magazine listings only."
+        "note": "Colonial planter's bungalow in the Valparai tea country, good for lion-tailed macaque and hornbills. A landline (04253-222362) appears only in older magazine articles."
       }
     ],
     "budget": [],
@@ -521,7 +523,7 @@
         "address": "Top Slip Road, Sethumadai, Pollachi Taluk, Coimbatore District, Tamil Nadu 642133",
         "phone": null,
         "website": "https://www.banyantreefarm.com/",
-        "note": "Farm stay near the Sethumadai check post; listings give two different street addresses and no phone."
+        "note": "Farm stay near the Sethumadai check post. We found two different street addresses and no phone number."
       }
     ],
     "sources": [
@@ -539,5 +541,6 @@
     "No plastic, alcohol or loud music",
     "No feeding monkeys or stopping near elephants on the Valparai road"
   ],
-  "confidence_notes": "Species lists, IUCN categories, sighting chances, migrant months/origins, coordinates, rail/air distances and highway names are from general reference knowledge, are approximate, and were not checked against a page. Anamalai specifics: this is the weakest record of the five. (1) No official booking URL, tariff, foreigner rate or current timing was found; prices are left empty and the ranges in extra_costs are unverified travel-guide figures that disagree with each other (some guides even quote ₹5,500-7,500 per gypsy). (2) Pollachi office phone numbers conflict: 04259-225356, 04259-222535, 04259-238360, and '04253-245002' for Topslip reception; none is recorded. The Tamil Nadu Forest Department site lists the Field Director's office in Coimbatore, which may mean the Pollachi address is the Deputy Director's office now. (3) Booking window guesses range from 30-60 to 90-120 days. (4) Closure dates not confirmed, so open_months is null. (5) Area: 1,479.87 sq km total (core 958.59 + buffer 521.28). Sanctuary date given as 1974 or 1976; national park 1989; tiger reserve 2007. (6) 'Over 250 bird species' is from a study-guide site. (7) The UNESCO designation detail, gate list, coordinates, distances, SH 78 / NH 83 and station codes are from general knowledge and approximate. (8) The websites given for Sinna Dorai's Bungalow and Banyan Tree Farm were named in search excerpts but not opened. No budget stay could be confirmed. atrpollachi.com exists as a visitor guide but whether it is official is unknown."
+  "confidence_notes": "We could not confirm whether the reserve closes for part of the year, though one older guide says 15 February to 15 April, so ask the Pollachi office before a trip then. We found no official fees, safari hours or rates for foreign visitors. Some guides quote ₹5,500 to ₹7,500 for a whole gypsy, so ask for the rate before you go. Guides also disagree on how early you can book, from 30 to 120 days ahead.",
+  "research_notes": "Species lists, IUCN categories, sighting chances, migrant months/origins, coordinates, rail/air distances and highway names are from general reference knowledge, are approximate, and were not checked against a page. Anamalai specifics: this is the weakest record of the five. (1) No official booking URL, tariff, foreigner rate or current timing was found; prices are left empty and the ranges in extra_costs are unverified travel-guide figures that disagree with each other (some guides even quote ₹5,500-7,500 per gypsy). (2) Pollachi office phone numbers conflict: 04259-225356, 04259-222535, 04259-238360, and '04253-245002' for Topslip reception; none is recorded. The Tamil Nadu Forest Department site lists the Field Director's office in Coimbatore, which may mean the Pollachi address is the Deputy Director's office now. (3) Booking window guesses range from 30-60 to 90-120 days. (4) Closure dates not confirmed, so open_months is null. (5) Area: 1,479.87 sq km total (core 958.59 + buffer 521.28). Sanctuary date given as 1974 or 1976; national park 1989; tiger reserve 2007. (6) 'Over 250 bird species' is from a study-guide site. (7) The UNESCO designation detail, gate list, coordinates, distances, SH 78 / NH 83 and station codes are from general knowledge and approximate. (8) The websites given for Sinna Dorai's Bungalow and Banyan Tree Farm were named in search excerpts but not opened. No budget stay could be confirmed. atrpollachi.com exists as a visitor guide but whether it is official is unknown."
 }

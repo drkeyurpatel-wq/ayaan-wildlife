@@ -1,0 +1,492 @@
+{
+  "slug": "bhadra",
+  "name": "Bhadra Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve (1998-99)",
+    "Wildlife Sanctuary"
+  ],
+  "state": "Karnataka",
+  "districts": [
+    "Chikkamagaluru",
+    "Shivamogga"
+  ],
+  "center": {
+    "lat": 13.54,
+    "lng": 75.64
+  },
+  "area_sq_km": 1064.29,
+  "established": 1951,
+  "summary": "A hilly Western Ghats reserve wrapped around the Bhadra reservoir, with elephants, gaur, leopards and tigers in tall moist forest. You can explore by jeep, bus or boat, which is unusual for a tiger reserve. From about March to May, large numbers of river terns gather on the reservoir.",
+  "forest_types": [
+    "moist_deciduous",
+    "dry_deciduous",
+    "semi_evergreen",
+    "shola_grassland",
+    "wetland"
+  ],
+  "forest_notes": "Mostly moist deciduous forest with teak and bamboo, evergreen patches in the valleys, and shola and grassland on the high Bababudan slopes.",
+  "flagship_species": [
+    "Bengal Tiger",
+    "Asian Elephant",
+    "River Tern"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Malabar Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Dhole (Asiatic Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger (Marsh Crocodile)",
+    "King Cobra",
+    "Indian Cobra",
+    "Russell's Viper",
+    "Bamboo Pit Viper",
+    "Bengal Monitor",
+    "Draco (gliding lizard)"
+  ],
+  "birds": {
+    "species_count": 300,
+    "resident": [
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "Malabar Pied Hornbill",
+        "scientific": "Anthracoceros coronatus"
+      },
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Malabar Whistling Thrush",
+        "scientific": "Myophonus horsfieldii"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "Asian Emerald Dove",
+        "scientific": "Chalcophaps indica"
+      },
+      {
+        "name": "Indian Scimitar Babbler",
+        "scientific": "Pomatorhinus horsfieldii"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "River Tern",
+        "scientific": "Sterna aurantia",
+        "kind": "summer_visitor",
+        "months_present": [
+          3,
+          4,
+          5
+        ],
+        "comes_from": "Other rivers and reservoirs in southern India (a local, not long-distance, movement)",
+        "flyway": null
+      },
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayan foothills and central India",
+        "flyway": null
+      },
+      {
+        "name": "Asian Brown Flycatcher",
+        "scientific": "Muscicapa dauurica",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya and north-east Asia",
+        "flyway": null
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bhadra_Tiger_Reserve",
+      "https://roundglasssustain.com/travel/bhadra-wildlife-sanctuary-guide",
+      "https://www.avathi.com/stories/river-tern-lodge-complete-wildlife-guide/134"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure: the reserve says safaris run all 365 days. Heavy rain from June to September can cancel trips and make the roads difficult.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://bhadratigerreserve.in/touristHub.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Lakkavalli (north, by the reservoir)",
+      "lat": 13.7,
+      "lng": 75.67,
+      "zones": [
+        "Lakkavalli bus and jeep safari",
+        "Boat safari on the Bhadra reservoir"
+      ],
+      "nearest_railway": {
+        "name": "Tarikere",
+        "code": "TKE",
+        "distance_km": 20
+      },
+      "major_railway": {
+        "name": "Shivamogga Town",
+        "code": "SMET",
+        "distance_km": 30
+      },
+      "nearest_airport": {
+        "name": "Shivamogga Airport",
+        "iata": "RQY",
+        "distance_km": 30
+      },
+      "highway": "Tarikere–Mangaluru state highway",
+      "nearest_town": "Tarikere (about 20 km)"
+    },
+    {
+      "name": "Muthodi (south, from Chikkamagaluru)",
+      "lat": 13.38,
+      "lng": 75.65,
+      "zones": [
+        "Muthodi bus and jeep safari"
+      ],
+      "nearest_railway": {
+        "name": "Chikkamagaluru",
+        "code": "CMGR",
+        "distance_km": 33
+      },
+      "major_railway": {
+        "name": "Kadur Junction",
+        "code": "DRU",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Shivamogga Airport",
+        "iata": "RQY",
+        "distance_km": null
+      },
+      "highway": "Hill road from Chikkamagaluru via Mallandur (highway number not confirmed)",
+      "nearest_town": "Chikkamagaluru (about 33 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "canter",
+      "boat"
+    ],
+    "slots": [
+      {
+        "name": "Morning, first trip",
+        "time": "06:00–07:30",
+        "months": "All year",
+        "note": "Bus, jeep and boat. Report 30 minutes early."
+      },
+      {
+        "name": "Morning, second trip",
+        "time": "08:00–09:30",
+        "months": "All year",
+        "note": "Bus, jeep and boat."
+      },
+      {
+        "name": "Afternoon, first trip",
+        "time": "14:30–16:00",
+        "months": "All year",
+        "note": "Bus, jeep and boat."
+      },
+      {
+        "name": "Afternoon, second trip",
+        "time": "16:30–18:00",
+        "months": "All year",
+        "note": "Bus, jeep and boat."
+      },
+      {
+        "name": "Short boat ride",
+        "time": "Starts 10:30, 11:30 and 12:30",
+        "months": "All year",
+        "note": "45 minutes on the reservoir."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Bus safari, per person",
+        "indian_inr": 550,
+        "foreigner_inr": 750,
+        "note": "Child 5–12: ₹280. Applies at Lakkavalli and Muthodi.",
+        "as_of": "Tariff on the reserve's ticket site, undated, seen December 2026"
+      },
+      {
+        "item": "Jeep safari, per person",
+        "indian_inr": 700,
+        "foreigner_inr": 1000,
+        "note": "Child 5–12: ₹300. Applies at Lakkavalli and Muthodi.",
+        "as_of": "Tariff on the reserve's ticket site, undated, seen December 2026"
+      },
+      {
+        "item": "Boat safari, per person (Lakkavalli)",
+        "indian_inr": 700,
+        "foreigner_inr": 1000,
+        "note": "Child 5–12: ₹300.",
+        "as_of": "Tariff on the reserve's ticket site, undated, seen December 2026"
+      },
+      {
+        "item": "Short boat ride, 45 minutes, per person",
+        "indian_inr": 500,
+        "foreigner_inr": 700,
+        "note": "Child 5–12: ₹250.",
+        "as_of": "Tariff on the reserve's ticket site, undated, seen December 2026"
+      }
+    ],
+    "extra_costs": "A camera fee of ₹708 is listed on the ticket site; ask which cameras it covers. School groups have separate weekday rates.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://tickets.bhadratigerreserve.in/",
+      "authority": "Karnataka Forest Department, Bhadra Tiger Reserve",
+      "note": "The National Tiger Conservation Authority lists this as the reserve's booking site. Register first (age 12 and over, with a working mobile number for the one-time code). Carry photo ID; foreign visitors must bring a passport. Check that Muthodi trips are open before you travel, as one guide says Muthodi tickets are sold only in person.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://tickets.bhadratigerreserve.in/home/",
+      "https://tickets.bhadratigerreserve.in/login/?next=/booking/activities/",
+      "https://bhadratigerreserve.in/touristHub.html",
+      "https://ntca.gov.in/tiger-reserves/",
+      "http://www.bhadratigerreserve.in/announcement.php",
+      "https://karnatakatravelguide.in/destination-guides/bhadra-travel-guide.html",
+      "https://www.deccanherald.com/india/karnataka/karnataka-plans-new-wildlife-safaris-muthodi-among-proposed-locations-4229010"
+    ],
+    "collected_on": "2026-12-30",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The Serai Chikmagalur",
+        "address": "Mugthihalli Post, KM Road, Chikkamagaluru, Karnataka 577133",
+        "phone": "+91 94835 24903",
+        "website": "https://www.theserai.in/chikmagalur-resort/",
+        "note": "Luxury coffee-estate resort near Chikkamagaluru town; suits the Muthodi side. The number is for mobile and WhatsApp."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "River Tern Lodge (Jungle Lodges & Resorts, Govt. of Karnataka)",
+        "address": "Behind Ranganathaswamy Temple, Bhadra Project, Lakkavalli, Chikkamagaluru district, Karnataka 577115",
+        "phone": "+91 94495 99780",
+        "website": "https://www.junglelodges.com/resort/river-tern-lodge/",
+        "note": "Reservoir-side cottages with jeep and boat safaris in the package; from about ₹7,099 per person sharing. Central reservations: 080 4055 4055."
+      },
+      {
+        "name": "Muthodi Nature Camp (Forest Department)",
+        "address": "Muthodi, Bhadra Tiger Reserve, Chikkamagaluru district, Karnataka",
+        "phone": "08262-234904",
+        "website": "https://bhadratigerreserve.in/touristHub.html",
+        "note": "Simple forest camp with dormitories, a cottage and tents. The phone is the forest office in Chikkamagaluru and comes from older guides. Current tariff not confirmed."
+      },
+      {
+        "name": "Lakkavalli Forest Rest House (Forest Department)",
+        "address": "Lakkavalli, Bhadra Tiger Reserve, Karnataka",
+        "phone": null,
+        "website": "https://bhadratigerreserve.in/touristHub.html",
+        "note": "Sleeps six. Reserve through the tiger reserve; tariff not confirmed."
+      }
+    ],
+    "sources": [
+      "https://www.theserai.in/chikmagalur-resort/",
+      "https://www.junglelodges.com/resort/river-tern-lodge/",
+      "https://www.junglelodges.com/contact/",
+      "https://bhadratigerreserve.in/touristHub.html",
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/bhadra-wildlife-sanctuary"
+    ]
+  },
+  "rules": [
+    "Book and register before you arrive",
+    "Carry the original photo ID used for booking; foreign visitors need a passport",
+    "Reach the reporting point 30 minutes before your slot",
+    "Stay inside the vehicle and keep quiet near elephants",
+    "Wear the life jacket on boats",
+    "No plastic and no littering"
+  ],
+  "confidence_notes": "The reserve's ticket site and its older visitor page show different trip times and prices, and the state raised safari fees on 1 September 2026, so check the amount on the ticket site before you travel. Road repairs were under way between Chikkamagaluru and Muthodi, so ask about the road first. The other routes, through Aldur or Kaimara, are longer. New safaris at Muthodi were still being studied in late 2026, so confirm what is running there.",
+  "research_notes": "PRICES AND TIMES: the reserve has two pages that disagree. The ticket site, used here because it is where you pay, shows four trips of about 1.5 hours a day; the older visitor page shows 06:00–09:00 and 15:00–18:00, with lower prices (bus ₹500, jeep ₹600, foreigners ₹700 and ₹900). The state also raised safari fees from 1 September 2026, so check the amount on the ticket site before you travel. MUTHODI: a notice on the ticket site says road repairs are under way between Chikkamagaluru and Muthodi, so ask about the road first; longer routes run through Aldur or Kaimara. In late 2026 the state was also still studying new safaris at Muthodi, so confirm what is running. SAFARI RULES: Bandipur and Nagarahole paused safaris in November 2025 and have since reopened; no such pause was found for Bhadra. AREA: 1,064 sq km is the core and buffer together (National Tiger Conservation Authority list); its brief note says 1,072. BIRDS: guides give 200 to more than 300 species. No budget hotel could be confirmed. Sighting chances, conservation categories, migrant months and origins, and map positions are general guidance and approximate."
+}
