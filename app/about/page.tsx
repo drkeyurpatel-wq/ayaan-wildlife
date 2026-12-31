@@ -16,10 +16,16 @@ export default function About() {
     <main className="page prose">
       <h1>About this guide</h1>
       <p className="lede">Wild India is a project by Ayaan Patel: one map for planning a visit to India&apos;s national parks and wildlife sanctuaries, whether it is your first safari or your fiftieth.</p>
-      <h2 id="ayaan">About Ayaan</h2>
-      <p>Ayaan Patel is a teenager from Ahmedabad, Gujarat. He photographs wildlife, and he likes computer science and maths.</p>
-      <p>He has been taking pictures in India&apos;s parks for several years, and has visited seven of the places in this guide: {VISITED.map((v, i) => <span key={v.slug}>{i === 0 ? "" : i === VISITED.length - 1 ? " and " : ", "}<Link href={`/parks/${v.slug}`} prefetch={false}>{v.name}</Link></span>)}. The moment he remembers best is meeting a male Asiatic lion at a waterhole in Gir, close enough to hear it breathe.</p>
-      <p>The idea for Wild India is his. He decides what the guide should show and which parks come first, and he is checking the guides for the parks he knows. The code was written with Claude, an AI assistant, following his decisions.</p>
+      <section className="maker" aria-labelledby="ayaan">
+        <h2 id="ayaan">Ayaan Patel</h2>
+        <p className="role">Creator of Wild India and wildlife photographer, Ahmedabad</p>
+        <p className="lede">At a waterhole in Gir, Ayaan came face to face with a male Asiatic lion, close enough to hear it breathe.</p>
+        <p>He is a teenager who has spent several years photographing wildlife, among the leopards of Jawai&apos;s granite hills, in the tiger forests of Tadoba, Pench and Ranthambore, and from the foothills of Corbett to the Kabini river in the south.</p>
+        <p>Anyone planning a trip like that needs to know which month to go, which gate to use and which booking site is the real one. The answers are scattered over dozens of websites, and they often disagree. Wild India was Ayaan&apos;s idea for putting them on one map. He decided what it should show and which parks should come first.</p>
+        <p>Some of its hardest problems belong to computer science and mathematics, the subjects he is drawn to. How do you show what is known about a park without hiding what is not? How does a small screen choose which of {n} names to print so that none overlap? How does a map keep working deep in a forest, where there is no signal?</p>
+        <p>The code was written with Claude, an AI assistant, following his decisions.</p>
+        <p className="been"><b>Parks he has visited:</b> {VISITED.map((v, i) => <span key={v.slug}>{i ? ", " : ""}<Link href={`/parks/${v.slug}`} prefetch={false}>{v.name}</Link></span>)}</p>
+      </section>
       <h2>What is covered</h2>
       <p>The guide covers {n} parks and sanctuaries so far, starting with the best known. More are being added in batches.</p>
       <h2>Where the information comes from</h2>
