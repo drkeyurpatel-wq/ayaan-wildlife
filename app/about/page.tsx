@@ -1,3 +1,4 @@
+import { srcSet } from "@/lib/sizes";
 import Link from "next/link";
 import Shots from "@/components/Shots";
 import { shot, shotCount } from "@/lib/gallery";
@@ -23,7 +24,7 @@ export default function About() {
       <section className="maker" aria-labelledby="ayaan">
         <figure>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/photos/ayaan-lion-waterhole.webp" srcSet="/photos/ayaan-lion-waterhole-s.webp 480w, /photos/ayaan-lion-waterhole.webp 1600w" sizes="(max-width: 48rem) 100vw, 46rem" width={1600} height={1067} alt="A male Asiatic lion resting at the edge of a waterhole, looking towards the camera, with its reflection below" />
+          <img src="/photos/ayaan-lion-waterhole.webp" srcSet={srcSet("ayaan-lion-waterhole", 1600)} sizes="(max-width: 48rem) 100vw, 46rem" width={1600} height={1067} alt="A male Asiatic lion resting at the edge of a waterhole, looking towards the camera, with its reflection below" />
           <figcaption>Asiatic lion, Gir, May 2026. Photo: Ayaan Patel</figcaption>
         </figure>
         <h2 id="ayaan">Ayaan Patel</h2>
@@ -32,7 +33,7 @@ export default function About() {
         <p>He is in Grade 10 and has photographed wildlife since he was eight. He is self-taught, and has worked in seven parks so far: among the leopards of Jawai&apos;s granite hills and the lions of Gir, in the tiger forests of Tadoba, Pench and Ranthambore, and from the foothills of Corbett to the Kabini river in the south.</p>
         <figure>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/photos/ayaan-at-work.webp" srcSet="/photos/ayaan-at-work-s.webp 480w, /photos/ayaan-at-work.webp 1351w" sizes="(max-width: 48rem) 100vw, 46rem" width={1351} height={900} loading="lazy" alt="Ayaan lying on the ground beside a jeep, steadying a camera with a long lens on a rock" />
+          <img src="/photos/ayaan-at-work.webp" srcSet={srcSet("ayaan-at-work", 1351)} sizes="(max-width: 48rem) 100vw, 46rem" width={1351} height={900} loading="lazy" alt="Ayaan lying on the ground beside a jeep, steadying a camera with a long lens on a rock" />
           <figcaption>Ayaan at work in Jawai, May 2024</figcaption>
         </figure>
         <h3>From a handwritten file to a map</h3>
@@ -53,7 +54,7 @@ export default function About() {
               {HIS.map(({ file, at }) => { const x = shot(file); return (
                 <a key={file} href={`/photos/${file}.webp`} data-shot={file}>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={`/photos/${file}.webp`} srcSet={`/photos/${file}-s.webp 480w, /photos/${file}.webp ${x.width}w`} sizes="(max-width: 48rem) 50vw, 23rem" width={x.width} height={x.height} style={{ objectPosition: at }} loading="lazy" alt={x.alt} />
+                  <img src={`/photos/${file}.webp`} srcSet={srcSet(file, x.width)} sizes="(max-width: 48rem) 50vw, 23rem" width={x.width} height={x.height} style={{ objectPosition: at }} loading="lazy" alt={x.alt} />
                 </a>
               ); })}
             </div>

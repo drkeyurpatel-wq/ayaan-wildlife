@@ -51,7 +51,7 @@ for (const [slug, x] of Object.entries(photos)) {
   if (!fs.existsSync(`${dir}/${slug}.json`)) say("there is no such park");
   if (!x.alt || !x.credit || !(x.width > 0) || !(x.height > 0)) say("needs alt, credit, width and height");
   if ((x.license || x.source) && !(x.license && x.source && x.title && (x.license_url || /public domain/i.test(x.license)))) say("someone else's photo needs license, license_url, source and title");
-  checkFiles(x.file, say);
+  checkFiles(x.file, say, x.width);
 }
 // The gallery holds only Ayaan's own photos, so it needs no credit for each.
 const gallery = JSON.parse(fs.readFileSync("data/gallery.json", "utf8")), shots = gallery.flatMap((g) => g.photos);
@@ -60,10 +60,10 @@ for (const x of shots) {
   const say = (m) => { bad++; console.log(`gallery photo ${x.file}: ${m}`); };
   if (!x.alt || !x.caption || !(x.width > 0) || !(x.height > 0)) say("needs alt, caption, width and height");
   if (shots.filter((y) => y.file === x.file).length > 1) say("is listed twice");
-  checkFiles(x.file, say);
+  checkFiles(x.file, say, x.width);
 }
-function checkFiles(name, say) {
-  for (const f of [`${name}.webp`, `${name}-s.webp`]) {
+function checkFiles(name, say, width) {
+  for (const f of [`${name}.webp`, `${name}-s.webp`, ...(width > 960 ? [`${name}-m.webp`] : [])]) {
     if (!fs.existsSync(`public/photos/${f}`)) { say(`public/photos/${f} is missing`); continue; }
     // WebP keeps camera details, location included, in chunks named EXIF and XMP.
     const b = fs.readFileSync(`public/photos/${f}`);

@@ -42,6 +42,7 @@ export default function Planner({ parks }: { parks: P[] }) {
   const st = park ? status(park, month) : null;
   // Some parks change their hours with the season. Show only the ones that apply.
   const seasonal = !!park?.slots.some((s) => s.in_months), slots = park?.slots.filter((s) => (s.in_months ? s.in_months.includes(month) : st !== "part")) ?? [];
+  const untimed = seasonal && !slots.length && st !== "part" && st !== "closed" && st !== "off";
   const done = list.filter((i) => packed[i]).length;
 
   return (
@@ -87,6 +88,7 @@ export default function Planner({ parks }: { parks: P[] }) {
               <h3>Timings {seasonal ? `in ${MONTHS_LONG[month - 1]}` : ""}</h3>
               <ul className="lines">{slots.map((s, i) => <li key={i}><strong>{s.time || "Time not known"}</strong><span>{[s.name, s.months].filter(Boolean).join(", ")}</span></li>)}</ul>
             </>)}
+            {untimed && <p className="note">No timings found for {MONTHS_LONG[month - 1]}. Ask the park before you travel.</p>}
           </section>
 
           <section>

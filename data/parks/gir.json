@@ -364,25 +364,51 @@
         "name": "Morning (winter)",
         "time": "06:30–09:30",
         "months": "16 Oct – end Feb",
-        "note": "Gir Jungle Trail. Travel sites describe three trips a day (about 6:30, 9:30 and 15:00); confirm the times while booking."
+        "note": "Gir Jungle Trail. Travel sites describe three trips a day (about 6:30, 9:30 and 15:00); confirm the times while booking.",
+        "in_months": [
+          1,
+          2,
+          10,
+          11,
+          12
+        ]
       },
       {
         "name": "Evening (winter)",
         "time": "15:00–18:00",
         "months": "16 Oct – end Feb",
-        "note": null
+        "note": null,
+        "in_months": [
+          1,
+          2,
+          10,
+          11,
+          12
+        ]
       },
       {
         "name": "Morning (summer)",
         "time": "06:00–09:00",
         "months": "1 Mar – 15 Jun",
-        "note": null
+        "note": null,
+        "in_months": [
+          3,
+          4,
+          5,
+          6
+        ]
       },
       {
         "name": "Evening (summer)",
         "time": "16:00–19:00",
         "months": "1 Mar – 15 Jun",
-        "note": null
+        "note": null,
+        "in_months": [
+          3,
+          4,
+          5,
+          6
+        ]
       },
       {
         "name": "Devalia Safari Park",

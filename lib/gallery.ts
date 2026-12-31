@@ -1,9 +1,9 @@
 import data from "@/data/gallery.json";
 
 /** Ayaan's best photos, grouped by the place they were taken. Edit data/gallery.json to add one. */
-export interface Shot { file: string; caption: string; alt: string; width: number; height: number }
+export interface Shot { file: string; caption: string; alt: string; width: number; height: number; place?: string }
 export interface Place { slug?: string; name: string; text: string; photos: Shot[] }
-export const GALLERY: Place[] = data;
+export const GALLERY: Place[] = data.map((p) => ({ ...p, photos: p.photos.map((x) => ({ ...x, place: p.slug && p.name })) }));
 export const placeId = (p: Place) => p.slug ?? "more";
 export const shotCount = GALLERY.reduce((n, p) => n + p.photos.length, 0);
 export const shot = (file: string): Shot => {

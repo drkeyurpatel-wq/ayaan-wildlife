@@ -267,13 +267,24 @@
         "name": "Winter snow leopard trips",
         "time": null,
         "months": "January to March",
-        "note": "Allow a week or more. Days are spent waiting in deep cold, far below freezing. A sighting is never certain. Not suited to young children."
+        "note": "Allow a week or more. Days are spent waiting in deep cold, far below freezing. A sighting is never certain. Not suited to young children.",
+        "in_months": [
+          1,
+          2,
+          3
+        ]
       },
       {
         "name": "Summer walks from Kibber",
         "time": null,
         "months": "June to September",
-        "note": "Easy ridge and village walks. Spend two nights in Kaza first to get used to the height."
+        "note": "Easy ridge and village walks. Spend two nights in Kaza first to get used to the height.",
+        "in_months": [
+          6,
+          7,
+          8,
+          9
+        ]
       }
     ],
     "prices": [
