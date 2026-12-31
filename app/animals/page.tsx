@@ -30,7 +30,7 @@ export default function Animals() {
   return (
     <main className="page">
       <h1>Which animal do you want to see?</h1>
-      <p className="lede">Each one lists the parks where it lives, best chances first. “Lives here” means we found nothing on how often it is seen.</p>
+      <p className="lede">Choose an animal to see the parks where it lives, best chances first. “Lives here” means we found nothing on how often it is seen there.</p>
       <nav className="faces" aria-label="Animals with a photo">{faces.map(({ a, x, at }) => (
         <a key={a.key} href={`#${a.key}`}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -45,8 +45,8 @@ export default function Animals() {
           <section key={a.key} id={a.key}>
             <h2><Track kind={a.track} />{a.label}</h2>
             <ul>{a.parks.slice(0, FIRST).map((p) => item(a.key, p))}</ul>
-            {a.parks.length > FIRST && <details><summary>{a.parks.length - FIRST} more {a.parks.length - FIRST === 1 ? "park" : "parks"}</summary><ul>{a.parks.slice(FIRST).map((p) => item(a.key, p))}</ul></details>}
-            <Link className="go" href={`/?animal=${a.key}`}>{a.parks.length === 1 ? "Show it on the map" : `Show all ${a.parks.length} on the map`}</Link>
+            {a.parks.length > FIRST && <details><summary>{a.parks.length - FIRST} more {a.parks.length - FIRST === 1 ? "park" : "parks"}<span className="sr"> for {a.label}</span></summary><ul>{a.parks.slice(FIRST).map((p) => item(a.key, p))}</ul></details>}
+            <Link className="go" href={`/?animal=${a.key}`}>{a.parks.length === 1 ? "Show it on the map" : `Show all ${a.parks.length} on the map`}<span className="sr">: {a.label}</span></Link>
           </section>
         ))}
       </div>

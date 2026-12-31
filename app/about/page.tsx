@@ -19,7 +19,7 @@ export default function About() {
   return (
     <main className="page prose">
       <h1>About this guide</h1>
-      <p className="lede">Wild India is a project by Ayaan Patel: one map for planning a visit to India&apos;s national parks and wildlife sanctuaries, whether it is your first safari or your fiftieth.</p>
+      <p className="lede">Wild India is a project by Ayaan Patel: one map for planning a visit to India&apos;s national parks and wildlife sanctuaries.</p>
       <section className="maker" aria-labelledby="ayaan">
         <figure>
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -29,14 +29,14 @@ export default function About() {
         <h2 id="ayaan">Ayaan Patel</h2>
         <p className="role">Creator of Wild India and wildlife photographer, Ahmedabad</p>
         <p className="lede">At a waterhole in Gir, Ayaan came face to face with a male Asiatic lion, close enough to hear it breathe.</p>
-        <p>He is in Grade 10 and has photographed wildlife since he was eight. He taught himself, in seven parks so far: among the leopards of Jawai&apos;s granite hills and the lions of Gir, in the tiger forests of Tadoba, Pench and Ranthambore, and from the foothills of Corbett to the Kabini river in the south.</p>
+        <p>He is in Grade 10 and has photographed wildlife since he was eight. He is self-taught, and has worked in seven parks so far: among the leopards of Jawai&apos;s granite hills and the lions of Gir, in the tiger forests of Tadoba, Pench and Ranthambore, and from the foothills of Corbett to the Kabini river in the south.</p>
         <figure>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/photos/ayaan-at-work.webp" srcSet="/photos/ayaan-at-work-s.webp 480w, /photos/ayaan-at-work.webp 1351w" sizes="(max-width: 48rem) 100vw, 46rem" width={1351} height={900} loading="lazy" alt="Ayaan lying on the ground beside a jeep, steadying a camera with a long lens on a rock" />
           <figcaption>Ayaan at work in Jawai, May 2024</figcaption>
         </figure>
         <h3>From a handwritten file to a map</h3>
-        <p>Ayaan has compiled a file, by hand, on nearly 190 species of birds, reptiles, amphibians and spiders, with pencil sketches. Wild India takes the same habit to the parks themselves.</p>
+        <p>Ayaan has compiled a file, by hand, on nearly 190 species of birds, reptiles, amphibians and spiders, with pencil sketches.</p>
         <p>Anyone planning a safari needs to know which month to go, which gate to use and which booking site is the real one. The answers are scattered over dozens of websites, and they often disagree. Putting them on one map was Ayaan&apos;s idea. He decided what it should show and which parks should come first.</p>
         <p>Some of its hardest problems belong to computer science and mathematics, the subjects he is drawn to. How do you show what is known about a park without hiding what is not? How does a small screen choose which of {n} names to print so that none overlap? How does a map keep working deep in a forest, where there is no signal?</p>
         <p>The code was written with Claude, an AI assistant, following his decisions.</p>

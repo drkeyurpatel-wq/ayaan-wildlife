@@ -17,7 +17,7 @@ export default function Gallery() {
         <div className="lead"><ShotLink x={top} eager /></div>
         <div className="page">
         <h1>Photographs by Ayaan Patel</h1>
-        <p className="lede">{shotCount} photos from his trips, from the leopards of Jawai to the lions of Gir. Tap one to see it large.</p>
+        <p className="lede">{shotCount} photos from his trips, including the leopards of Jawai and the lions of Gir. Choose one to see it full screen.</p>
         <nav className="jumps" aria-label="Places">{GALLERY.map((p) => <a key={p.name} href={`#${placeId(p)}`}>{p.name}</a>)}</nav>
         {GALLERY.map((p) => (
           <section key={p.name} id={placeId(p)}>
