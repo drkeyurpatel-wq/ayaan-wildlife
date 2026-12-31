@@ -1,0 +1,387 @@
+{
+  "slug": "udanti-sitanadi",
+  "name": "Udanti-Sitanadi Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve",
+    "Two joined wildlife sanctuaries",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Chhattisgarh",
+  "districts": [
+    "Gariaband",
+    "Dhamtari"
+  ],
+  "center": {
+    "lat": 20.17,
+    "lng": 82.08
+  },
+  "area_sq_km": 1842.54,
+  "established": 2009,
+  "summary": "Udanti-Sitanadi joins two forest sanctuaries in the hills south of Raipur, next to Odisha. Visitors go out in a Forest Department jeep with a local guide, mostly for the forest, waterfalls and birds such as the Malabar pied hornbill. Tigers are extremely rare here, though a tigress was photographed in 2026 for the first time in eight years. The few wild water buffalo are kept under protection, so do not expect to see them roaming.",
+  "forest_types": [
+    "moist_deciduous",
+    "dry_deciduous"
+  ],
+  "forest_notes": "Sal and mixed forest, with bamboo on the hills and some natural teak.",
+  "flagship_species": [
+    "Malabar Pied Hornbill",
+    "Indian Giant Squirrel",
+    "Indian Leopard"
+  ],
+  "mammals": [
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Water Buffalo (a few, kept in a protected enclosure)",
+      "scientific": "Bubalus arnee",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Gaur (Indian Bison)",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Dhole (Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Giant Flying Squirrel",
+      "scientific": "Petaurista philippensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Grey Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    }
+  ],
+  "reptiles_and_others": [
+    "Bengal Monitor",
+    "Indian Rock Python"
+  ],
+  "birds": {
+    "species_count": 170,
+    "resident": [
+      {
+        "name": "Malabar Pied Hornbill",
+        "scientific": "Anthracoceros coronatus"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Indian Pond Heron",
+        "scientific": "Ardeola grayii"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://ntca.gov.in/assets/uploads/Reports/Others/NTCA_MEE-AITE%20_Compilation_Book-lowres.pdf",
+      "https://www.keybiodiversityareas.org/en/site/factsheet/18123",
+      "https://en.wikipedia.org/wiki/Udanti_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Monsoon closure from about 15 June to 1 October",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.amarujala.com/chhattisgarh/all-tiger-reserves-and-sanctuaries-in-chhattisgarh-closed-from-today-forest-safaris-banned-till-october-1-2026-06-16",
+      "https://www.patrika.com/en/raipur-news/forests-closed-to-tourists-chhattisgarh-shuts-down-forests-for-3-months-starting-today-order-issued-20669736",
+      "https://www.haribhoomi.com/state-local/chhattishgarh/news/udanti-sitanadi-tiger-reserve-reopens-facilities-include-safari-kayaking-boating-115736"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Gariaband and Mainpur side (Udanti)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Eastern part. The reserve office is in Gariaband"
+      ],
+      "nearest_railway": {
+        "name": "Raipur Junction",
+        "code": "R",
+        "distance_km": 177
+      },
+      "major_railway": {
+        "name": "Raipur Junction",
+        "code": "R",
+        "distance_km": 177
+      },
+      "nearest_airport": {
+        "name": "Swami Vivekananda, Raipur",
+        "iata": "RPR",
+        "distance_km": 163
+      },
+      "highway": "Gariaband to Deobhog road",
+      "nearest_town": "Gariaband"
+    },
+    {
+      "name": "Nagri side (Sitanadi)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Western part, reached from Dhamtari and Nagri"
+      ],
+      "nearest_railway": {
+        "name": "Raipur Junction",
+        "code": "R",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Raipur Junction",
+        "code": "R",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Swami Vivekananda, Raipur",
+        "iata": "RPR",
+        "distance_km": null
+      },
+      "highway": "NH 30 to Dhamtari, then the Nagri road",
+      "nearest_town": "Nagri"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep"
+    ],
+    "first_step": "Phone the reserve office in Gariaband to book the jeep and ask which side is open.",
+    "slots": [],
+    "prices": [],
+    "extra_costs": "Prices are not published. Ask for the total for the jeep, guide and entry when you phone.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://udantisitanaditigerreserve.in/index.php/ticket-booking/",
+      "authority": "Udanti-Sitanadi Tiger Reserve, Chhattisgarh Forest Department",
+      "note": "We could not confirm that this official site takes online payments, so book by phone. Ticket numbers: 72258 23006 and 75665 10937. Reserve office, Gariaband: 79766 88165. Hornbill trips from Odh, Amlor and Amamora villages use the same numbers. Ask whether boats and kayaks have started.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://udantisitanaditigerreserve.in/",
+      "https://udantisitanaditigerreserve.in/index.php/ticket-booking/",
+      "https://udantisitanaditigerreserve.in/index.php/contact-us/",
+      "https://ntca.gov.in/tiger-reserves/",
+      "https://www.haribhoomi.com/state-local/chhattishgarh/news/udanti-sitanadi-tiger-reserve-reopens-facilities-include-safari-kayaking-boating-115736",
+      "https://www.patrika.com/raipur-news/chhattisgarhs-udanti-sitanadi-tiger-reserve-new-employment-opportunities-for-the-youth-20693462",
+      "https://www.etvbharat.com/hi/state/hornbill-safari-in-chhattisgarh-will-be-launched-at-udanti-sitanadi-tiger-reserve-cts26062405631",
+      "https://gariaband.gov.in/en/tourist-place/udanti-sitanadi-tiger-reserve/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel City Regency",
+        "address": "Near the petrol pump, Gariaband, Chhattisgarh",
+        "phone": null,
+        "website": null,
+        "note": "Private hotel named by the district website. We have no phone number for it."
+      },
+      {
+        "name": "Hotel Raj",
+        "address": "Near the bus stand, Gariaband, Chhattisgarh",
+        "phone": null,
+        "website": null,
+        "note": "Private hotel named by the district website. We have no phone number for it."
+      },
+      {
+        "name": "Hotel Neelkamal",
+        "address": "Near the Collectorate, Gariaband, Chhattisgarh",
+        "phone": null,
+        "website": null,
+        "note": "Private hotel named by the district website. We have no phone number for it."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Forest Department rest house",
+        "address": "Near the DFO office, Gariaband, Chhattisgarh",
+        "phone": null,
+        "website": null,
+        "note": "Needs permission. Ask the reserve office when you book the jeep."
+      },
+      {
+        "name": "Circuit House",
+        "address": "Deobhog Road, Gariaband, Chhattisgarh",
+        "phone": null,
+        "website": null,
+        "note": "Run by the Public Works Department. Ask for permission before you travel."
+      },
+      {
+        "name": "Bardiha Lake View Cottage",
+        "address": "Gangrel, Dhamtari district, Chhattisgarh",
+        "phone": null,
+        "website": null,
+        "note": "Lakeside cottages at Gangrel, useful for the Sitanadi side."
+      }
+    ],
+    "sources": [
+      "https://gariaband.gov.in/en/tourism/accommodation/",
+      "https://dhamtari.gov.in/en/tourism/accommodation/"
+    ]
+  },
+  "rules": [
+    "Go with a Forest Department guide",
+    "Stay in the vehicle unless your guide says otherwise",
+    "Keep quiet near hornbill feeding trees",
+    "No plastic or litter",
+    "Do not enter closed forest areas"
+  ],
+  "confidence_notes": "Jeep prices and hours are not published, so ask for both when you phone. Boats and kayaks at Kulhadighat and Sondur were promised for about December 2026, but we could not confirm that they have begun. The two halves of the reserve are far apart by road, so choose one side before you book a room. Hotels here have no confirmed phone numbers, so ask the reserve office to help you find a bed.",
+  "research_notes": "NTCA names the official website, so confirmed_official is true, but whether its ticket page works was not established. Contact numbers are published on the reserve's own site and in news as the hornbill safari contacts; they are official contacts, not private ones. Centre is the Key Biodiversity Areas point for both sanctuaries; Wikipedia's reserve list gives 20.19, 81.94, which is really Sitanadi. Birds: NTCA says 170, KBA says more than 125. Tigers: a tigress was camera-trapped for the 2026 census, first in eight years; earlier single tiger records in August 2025 and March 2026. Wild buffalo: a few animals in a protected enclosure; place not named. Elephant from the NTCA list. A third-party site gives 08:00-17:00 and entry of 50/100 rupees for Sitanadi; not used as unreliable. The Nature Camp at Jatmai (Chhura) is listed by booking sites as a forest department camp but no phone found. Highway number NH 130C was not confirmed by a source. No gate coordinates. Python, monitor, serpent eagle, drongo and junglefowl are typical of the area and not from a checklist.\nChecked 2026-12-31: buffalo labelled as enclosed and taken off the flagship list, so visitors do not expect to see it in the wild.\nChecked 2026-12-31: official site named by NTCA and office phone 79766 88165 confirmed. Ticket page shows phone contacts and no visible online form, so online stays false.\nChecked 2026-12-31: season confirmed: reopened October 2026 after the monsoon closure. No price list and no start of boats or kayaks could be confirmed."
+}

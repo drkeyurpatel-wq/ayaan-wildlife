@@ -1,0 +1,422 @@
+{
+  "slug": "bondla",
+  "name": "Bondla Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Goa",
+  "districts": [
+    "North Goa",
+    "South Goa",
+    "Kushavati"
+  ],
+  "center": {
+    "lat": 15.44,
+    "lng": 74.11
+  },
+  "area_sq_km": 7.98,
+  "established": 1969,
+  "summary": "Goa's smallest wildlife sanctuary, and an easy half-day out for families. You visit a small zoo, then walk the forest trails and look for birds and giant squirrels. There is no jeep safari. The leopards, gaur, sloth bears and other big animals that visitors talk about are in zoo enclosures. In the forest itself, expect birds, squirrels and monkeys.",
+  "forest_types": [
+    "moist_deciduous",
+    "semi_evergreen"
+  ],
+  "forest_notes": "Mostly moist deciduous forest on low hills, with greener semi-evergreen patches along the streams.",
+  "flagship_species": [
+    "Indian Giant Squirrel",
+    "Malabar Trogon",
+    "Malabar Grey Hornbill"
+  ],
+  "mammals": [
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Black-footed Gray Langur",
+      "scientific": "Semnopithecus hypoleucos",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Jungle Palm Squirrel",
+      "scientific": "Funambulus tristriatus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur (Indian Bison)",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Roux's Forest Lizard",
+    "Western Ghats Flying Lizard",
+    "Malabar Gliding Frog",
+    "Amboli Bush Frog",
+    "91 kinds of butterfly recorded"
+  ],
+  "birds": {
+    "species_count": 275,
+    "resident": [
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "Sri Lanka Frogmouth",
+        "scientific": "Batrachostomus moniliger"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "Flame-throated Bulbul",
+        "scientific": "Rubigula gularis"
+      },
+      {
+        "name": "Grey-headed Bulbul",
+        "scientific": "Brachypodius priocephalus"
+      },
+      {
+        "name": "Red-whiskered Bulbul",
+        "scientific": "Pycnonotus jocosus"
+      },
+      {
+        "name": "Crimson-backed Sunbird",
+        "scientific": "Leptocoma minima"
+      },
+      {
+        "name": "Black-hooded Oriole",
+        "scientific": "Oriolus xanthornus"
+      },
+      {
+        "name": "Vernal Hanging Parrot",
+        "scientific": "Loriculus vernalis"
+      },
+      {
+        "name": "White-rumped Shama",
+        "scientific": "Copsychus malabaricus"
+      },
+      {
+        "name": "Grey-fronted Green Pigeon",
+        "scientific": "Treron affinis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Forest Wagtail",
+        "scientific": "Dendronanthus indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Eastern Asia",
+        "flyway": null
+      },
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Indian Blue Robin",
+        "scientific": "Larvivora brunnea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia, Siberia and the Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas and northern Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bondla_Wildlife_Sanctuary",
+      "https://ebird.org/hotspot/L1062323",
+      "https://datazone.birdlife.org/site/factsheet/bondla-wildlife-sanctuary-iba-india/details"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "Open all year. Monsoon rain, roughly June to September, can make trails slippery or close them for a day. In some past monsoons Goa has shut its sanctuaries for a time after drownings at waterfalls.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": "Monday",
+    "sources": [
+      "https://forest.goa.gov.in/node/1189",
+      "https://goa-tourism.com/wildlife/bondla-wildlife-sanctuary/",
+      "https://www.incredibleindia.gov.in/en/goa/goa/bondla-wildlife-sanctuary",
+      "https://theprint.in/india/goas-bondla-zoo-reopens-after-brief-closure-due-to-avian-flu/2671457/",
+      "https://www.goa.gov.in/places/bondla-forest/",
+      "https://www.thestatesman.com/india/goa-prohibits-entry-to-wildlife-sanctuaries-waterfalls-1503199629.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Bondla main gate and zoo",
+      "lat": 15.44,
+      "lng": 74.11,
+      "zones": [
+        "Zoo",
+        "Botanical garden",
+        "Nature trails"
+      ],
+      "nearest_railway": {
+        "name": "Kulem (Collem)",
+        "code": "QLM",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Madgaon Junction",
+        "code": "MAO",
+        "distance_km": 38
+      },
+      "nearest_airport": {
+        "name": "Goa International Airport (Dabolim)",
+        "iata": "GOI",
+        "distance_km": null
+      },
+      "highway": "Off NH 748 (Panaji–Ponda–Belagavi) at Usgao Tisk, then about 10 km of local road",
+      "nearest_town": "Ponda"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Zoo, garden and nature trails",
+        "time": "09:00–17:00",
+        "months": "All year",
+        "note": "Closed on Mondays. Come early for birds."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Sanctuary and zoo entry, adult",
+        "indian_inr": 50,
+        "foreigner_inr": null,
+        "note": "Children and students ₹10. An older forest department list says ₹20 for adults.",
+        "as_of": "Central Zoo Authority sheet and a 2015 newspaper report; no newer rate published"
+      },
+      {
+        "item": "Still camera",
+        "indian_inr": 30,
+        "foreigner_inr": null,
+        "note": "Video camera ₹150.",
+        "as_of": "Goa Forest Department fee list; date not shown"
+      }
+    ],
+    "extra_costs": "Vehicle parking is charged separately. Rates on older pages differ, so carry some cash.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Goa Forest Department (Wildlife and Eco-tourism, North)",
+      "note": "You do not need to book. Buy your ticket at the gate. For questions, ring the forest office at Junta House, Panaji, on 0832-2229701. Rooms inside the sanctuary are booked separately with the Goa Forest Development Corporation.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://forest.goa.gov.in/node/1189",
+      "https://goa-tourism.com/wildlife/bondla-wildlife-sanctuary/",
+      "https://cza.nic.in/uploads/documents/zoos/information/hindi/78.pdf",
+      "https://www.navhindtimes.in/2015/07/17/magazines/kuriocity/revised-rates-for-bondla-wildlife-sanctuary/",
+      "https://www.forest.goa.gov.in/sites/default/files/2022-06/efs.pdf",
+      "https://www.goa.gov.in/wp-content/uploads/2017/04/forest-citizen-charter.pdf"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null,
+    "first_step": "Pick any day except Monday and reach the gate soon after 09:00."
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Nature's Nest",
+        "address": "Surla, Sancordem, Dharbandora, Goa 403406",
+        "phone": "+91 99237 54664",
+        "website": "https://naturesnestgoa.com",
+        "note": "Cottages popular with birdwatchers, in the forest country east of Bondla."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Farmagudi Residency (Goa Tourism)",
+        "address": "Opposite Pharmacy College, Farmagudi, Ponda, Goa 403401",
+        "phone": "+91 78878 97531",
+        "website": "https://goa-tourism.com/stay/farmagudi-residency/",
+        "note": "State tourism hotel near Ponda."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Sylvan Bondla Ecotourism Cottages",
+        "address": "Inside Bondla Wildlife Sanctuary, Goa",
+        "phone": "+91 80803 99522",
+        "website": "https://goafdc.goa.gov.in/bondla-ecotourism-cottages/",
+        "note": "Government cottages and a dormitory inside the forest. The operator may change, so confirm by phone."
+      }
+    ],
+    "sources": [
+      "https://goafdc.goa.gov.in/sylvan-booking/",
+      "https://goafdc.goa.gov.in/bondla-ecotourism-cottages/",
+      "https://goa-tourism.com/gtdc-contact-details/",
+      "https://goa-tourism.com/GTDC-holidays/images/downloads/RESIDENCY_Contact.pdf",
+      "https://www.responsibletourismindia.com/stay/natures-nest-resort/216"
+    ]
+  },
+  "rules": [
+    "Do not feed or tease the zoo animals",
+    "Stay behind the barriers at the enclosures",
+    "Keep to the marked trails and ask staff before a long walk",
+    "Carry your litter out",
+    "Keep food away from monkeys"
+  ],
+  "confidence_notes": "The forest and tourism departments say the park shuts on Mondays, but one state web page says Thursdays. Ring 0832-2229701 if you plan to go on either day. The ₹50 ticket is an older rate and the foreign visitor rate is not published, so carry extra cash. The animals in the zoo change, so do not promise children a particular one.",
+  "research_notes": "CLOSURE DAY: Monday per forest.goa.gov.in/node/1189, GTDC, Incredible India (Tue–Sun) and PTI June 2025; Thursday on goa.gov.in/places/bondla-forest. ZOO: shut 1 April 2025 for avian flu, reopened 26 June 2025. In October 2025 the state planned to bring barking deer and a pair of sloth bears; arrival not confirmed. Older pages list tigers, elephants, lions and hippo; not confirmed, so left out. PRICES: ₹50/₹10 from an undated CZA sheet and a 2015 report; 2017 forest charter says ₹20/₹10 for sanctuaries and Bondla Zoo; GTDC still shows ₹5/₹2. COTTAGES: the corporation's pages show both 'from ₹3,500' and ₹6,000 a night for a double and ₹1,950 for the dormitory; a June 2026 tender sought a new operator. DISTRICTS: sanctuary spans Sattari, Ponda and Sanguem talukas; Sanguem moved to the new Kushavati district on 31 December 2025. BirdLife site id was not opened. Bonnet Macaque follows regional knowledge. The monsoon statewide closure cited was July 2023. Kulem as nearest station is from map distance. Migrant months and origins, conservation status, scientific names and sighting chances follow standard field knowledge for this region, not an official park checklist. Coordinates are approximate. CHECKED 31 Dec 2026: Monday closure also in the Central Zoo Authority profile. ₹50/₹10 matches that profile. Office number matches the department's January 2026 directory; the zoo's own profile gives 0832-2935800 instead. Cottage number is on the corporation's booking page. Centre agrees with Wikipedia. Summary reworded so zoo animals are not read as wild ones. 'Not confirmed' and 'not found' wording for visitors made plainer."
+}

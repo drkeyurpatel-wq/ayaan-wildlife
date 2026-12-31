@@ -1,0 +1,344 @@
+{
+  "slug": "shoolpaneshwar",
+  "name": "Shoolpaneshwar Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Gujarat",
+  "districts": [
+    "Narmada"
+  ],
+  "center": {
+    "lat": 21.76,
+    "lng": 73.79
+  },
+  "area_sq_km": 607.7,
+  "established": 1982,
+  "summary": "A large, hilly forest beside the Narmada river, close to the Statue of Unity. There is no jeep safari. Most visitors drive to the Zarwani waterfall, walk the forest trails and look for birds, often as a side trip from Ekta Nagar. Sloth bears and leopards live here but are seldom seen.",
+  "forest_types": [
+    "moist_deciduous",
+    "dry_deciduous"
+  ],
+  "forest_notes": "Moist and dry deciduous forest in the Rajpipla hills, with bamboo, pockets of teak and greener forest along the streams.",
+  "flagship_species": [
+    "Sloth Bear",
+    "Indian Leopard"
+  ],
+  "mammals": [
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Small Indian Civet",
+      "scientific": "Viverricula indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Giant Flying Squirrel",
+      "scientific": "Petaurista philippensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Rusty-spotted Cat",
+      "scientific": "Prionailurus rubiginosus",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile",
+    "Bengal Monitor",
+    "Indian Rock Python",
+    "Indian Flapshell Turtle",
+    "Russell's Viper",
+    "Common Krait"
+  ],
+  "birds": {
+    "species_count": 198,
+    "resident": [
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Shikra",
+        "scientific": "Accipiter badius"
+      },
+      {
+        "name": "Indian Eagle-Owl",
+        "scientific": "Bubo bengalensis"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "The Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Red-breasted Flycatcher",
+        "scientific": "Ficedula parva",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Eastern Europe and western Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Southern India and Sri Lanka",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shoolpaneshwar_Wildlife_Sanctuary",
+      "https://forests.gujarat.gov.in/shoolpaneshwar-sanctuary.htm"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Usually 16 June – 15 October (monsoon). In 2026 Gujarat's sanctuaries reopened early, on 9 October.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://deshgujarat.com/2026/10/07/all-wildlife-sanctuaries-and-national-parks-in-gujarat-to-reopen-for-tourists-on-october-9/",
+      "https://deshgujarat.com/2025/06/12/all-sanctuaries-national-parks-in-gujarat-to-remain-shut-for-tourists-during-monsoon/",
+      "https://forests.gujarat.gov.in/shoolpaneshwar-sanctuary.htm"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Zarwani side (Thawadia check post)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Zarwani waterfall and nature trail"
+      ],
+      "nearest_railway": {
+        "name": "Ekta Nagar",
+        "code": "EKNR",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Bharuch Junction",
+        "code": "BH",
+        "distance_km": 80
+      },
+      "nearest_airport": {
+        "name": "Vadodara Airport",
+        "iata": "BDQ",
+        "distance_km": 90
+      },
+      "highway": null,
+      "nearest_town": "Rajpipla (about 28 km from the waterfall) and Ekta Nagar"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Zarwani waterfall",
+        "time": "09:00–17:00",
+        "months": "16 Oct – 15 Jun",
+        "note": "From a travel site, not an official page. Confirm by phone."
+      }
+    ],
+    "prices": [
+      {
+        "item": "River rafting at Khalwani, per adult",
+        "indian_inr": 1000,
+        "foreigner_inr": null,
+        "note": "An activity near the sanctuary, open Tuesday to Sunday. Starts are listed at 08:00, 10:00, 13:00 and 15:00. For ages 15 to 54 and up to 100 kg. Carry ID.",
+        "as_of": "Statue of Unity ticket site, seen December 2026"
+      }
+    ],
+    "extra_costs": "No official entry fee for the sanctuary or Zarwani is published. Travel sites range from free to about ₹500 for a car.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Gujarat Forest Department, Rajpipla",
+      "note": "There is no booking site for the sanctuary itself. Phone the Rajpipla forest office on 02640-220013. Rafting at Khalwani is sold on the Statue of Unity ticket site, soutickets.in.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Phone the Rajpipla forest office on 02640-220013 to ask about entry and open trails.",
+    "sources": [
+      "https://forests.gujarat.gov.in/shoolpaneshwar-sanctuary.htm",
+      "https://gujarattourism.com/central-zone/narmada/zarwani-waterfall.html",
+      "https://narmada.nic.in/tourist-place/zarvani-waterfall/",
+      "https://soutickets.in/attractions/khalwani-zarvani-eco-tourism-bus",
+      "https://soutickets.in/attractions/river-rafting-khalwani",
+      "https://soutickets.in/rate-chart",
+      "https://pravase.co.in/thingstododetail/478/india/gujarat/kevadia-colony/zarwani-waterfall-shoolpaneshwar-wildlife-sanctuary-statue-of-unity",
+      "https://www.trawell.in/gujarat/kevadiya/zarwani-waterfalls"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The Fern Sardar Sarovar Resort",
+        "address": "Next to Ekta Gate, Kevadia Colony, Garudeshwar, Gujarat 393151",
+        "phone": "+91 93167 50960",
+        "website": "https://fernhotels.com/?p=8413",
+        "note": "Opposite Ekta Nagar railway station."
+      },
+      {
+        "name": "Tent City Narmada",
+        "address": "Dyke 3, Ekta Nagar, Kevadia, Gujarat 393151",
+        "phone": "079-2749 6737",
+        "website": "https://www.dizcoverpraveg.com/tentcitynarmada-resort",
+        "note": "Large tented resort near the Statue of Unity."
+      },
+      {
+        "name": "Rajvant Palace Resort",
+        "address": "Vijay Palace, Rajpipla, Gujarat 393145",
+        "phone": "02640-220345",
+        "website": null,
+        "note": "Heritage palace hotel in Rajpipla."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Zarwani Eco Campsite (Forest Department)",
+        "address": "Near Zarwani waterfall, Narmada, Gujarat",
+        "phone": null,
+        "website": null,
+        "note": "Cottages, meals and a nature trail. Ask the Rajpipla forest office on 02640-220013 how to book."
+      }
+    ],
+    "sources": [
+      "https://fernhotels.com/api/uploads/factsheets/the-fern-sardar-sarovar-resort-ekta-nagar-kevadia-statue-of-unity.pdf",
+      "https://fernhotels.com/?p=8413",
+      "https://gujarattourism.com/accommodation/registered-hotels/tent-city-narmada.html",
+      "https://www.dizcoverpraveg.com/tentcitynarmada-resort",
+      "https://gujarattourism.com/accommodation/heritage-hotel/rajvant-palace-resort--narmada.html",
+      "https://gujarattourism.com/central-zone/narmada/zarwani-waterfall.html",
+      "https://forests.gujarat.gov.in/shoolpaneshwar-sanctuary.htm"
+    ]
+  },
+  "rules": [
+    "Stay on the trail and walk only in daylight",
+    "Ask at the check post before entering the forest",
+    "Take care on wet rocks near the waterfall",
+    "Never approach a bear",
+    "No plastic or littering"
+  ],
+  "confidence_notes": "The Khalwani to Zarwani forest bus tour was marked temporarily closed in December 2026, so plan to reach Zarwani in your own car or a taxi. Entry fees and hours are not officially published. The falls are strongest just after the monsoon and can shrink to a trickle by spring. Phone the Rajpipla forest office before you go.",
+  "research_notes": "FEES: sources say free, 200, about 400 per car and 270 per bike at the Thawadia check post, or 500 for six people; none official. BUS: soutickets.in listed 400 adult / 350 child, Tue–Sun 08:00–17:00, marked temporarily closed. RAFTING: age wording is 'above 14 to below 55'; an itinerary page on the same site gives different times. soutickets.in is named by Gujarat Tourism as the Statue of Unity ticket site. CLOSURE: statewide monsoon closure applied; the waterfall itself may be reachable in monsoon (2015 report of reopening in July), not confirmed. AREA: 607.7 sq km after enlargement in 1987 and 1989; first notified in 1982 as Dumkhal sanctuary, 150.87 sq km. BIRDS: 198 (Forest Department/Wikipedia), 173 in a 1996 thesis. The great horned owl in the source list is entered as Indian Eagle-Owl. Grey hornbill is entered as Indian Grey Hornbill. Three migrants typical, unconfirmed. DISTANCES: Vadodara 90 km and Bharuch 80 km to the sanctuary; Ekta Nagar distance not found. Codes BH and BDQ from general knowledge. The waterfall drying by spring is general knowledge. Gate coordinates not found. The phone for Vishal Khadi and other camps (02640-220330) comes only from blog comments. Migrant months and origins are standard ornithological knowledge, not from a page about this site. SECOND CHECK (31 Dec 2026): centre, area and year agree with Wikipedia. Trawell gives 400 per car and 270 per bike at Thawadia, another guide 200 per adult, so no fee shown. No 2026 closure of Zarwani found. No facts changed."
+}

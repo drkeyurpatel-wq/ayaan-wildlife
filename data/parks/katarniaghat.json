@@ -1,0 +1,523 @@
+{
+  "slug": "katarniaghat",
+  "name": "Katarniaghat Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Part of Dudhwa Tiger Reserve",
+    "Terai Elephant Reserve",
+    "Important Bird Area"
+  ],
+  "state": "Uttar Pradesh",
+  "districts": [
+    "Bahraich"
+  ],
+  "center": {
+    "lat": 28.31,
+    "lng": 81.12
+  },
+  "area_sq_km": 400.6,
+  "established": 1975,
+  "summary": "A river and sal forest sanctuary on the Nepal border, and part of Dudhwa Tiger Reserve. You do two things here: a jeep safari in the forest and a motorboat ride on the Gerua river, one of the best places in India to see gharials and river dolphins together. Leopards, tigers and wild elephants also live here.",
+  "forest_types": [
+    "terai_sal",
+    "moist_deciduous",
+    "grassland",
+    "wetland"
+  ],
+  "forest_notes": "Sal and teak forest with tall grassland, swamps and the clear Gerua (Girwa) river. Forest corridors join it to Bardia National Park in Nepal.",
+  "flagship_species": [
+    "Gharial",
+    "Ganges River Dolphin",
+    "Indian Leopard",
+    "Bengal Tiger",
+    "Asian Elephant"
+  ],
+  "mammals": [
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Ganges River Dolphin",
+      "scientific": "Platanista gangetica",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Greater One-horned Rhinoceros",
+      "scientific": "Rhinoceros unicornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Swamp Deer (Barasingha)",
+      "scientific": "Rucervus duvaucelii",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Hog Deer",
+      "scientific": "Axis porcinus",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Fishing Cat",
+      "scientific": "Prionailurus viverrinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Gharial",
+    "Mugger Crocodile",
+    "Indian Rock Python",
+    "Freshwater turtles"
+  ],
+  "birds": {
+    "species_count": 280,
+    "resident": [
+      {
+        "name": "Swamp Francolin",
+        "scientific": "Ortygornis gularis"
+      },
+      {
+        "name": "Sarus Crane",
+        "scientific": "Antigone antigone"
+      },
+      {
+        "name": "White-rumped Vulture",
+        "scientific": "Gyps bengalensis"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica"
+      },
+      {
+        "name": "Pied Kingfisher",
+        "scientific": "Ceryle rudis"
+      },
+      {
+        "name": "Stork-billed Kingfisher",
+        "scientific": "Pelargopsis capensis"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Red-crested Pochard",
+        "scientific": "Netta rufina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Tibet and Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Tufted Duck",
+        "scientific": "Aythya fuligula",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://www.keybiodiversityareas.org/en/site/factsheet/18419",
+      "https://upecoboard.up.gov.in/en/article/katarniaghat-wildlife-sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "1 July to 31 October (monsoon). The 2026-27 season opened on 1 November 2026. Older official pages still say 15 November to 15 June.",
+    "best_months": [
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weekly_closure": "One day a week. It was moved to Thursday in 2025. Ask if that still holds before you book.",
+    "sources": [
+      "https://www.amarujala.com/uttar-pradesh/bahraich/tourism-in-katarniaghat-will-remain-closed-for-four-months-starting-july-1-bahraich-news-c-98-1-bhr1029-152038-2026-06-27",
+      "https://www.amarujala.com/uttar-pradesh/bahraich/tourism-season-begins-in-katarniaghat-bookings-full-till-5th-bahraich-news-c-98-1-bhr1029-159587-2026-11-02",
+      "https://www.amarujala.com/uttar-pradesh/bahraich/355-tourists-visited-the-forest-in-katarniaghat-over-nine-days-bahraich-news-c-98-1-bhr1024-160013-2026-11-12",
+      "https://www.amritvichar.com/article/540220/lakhimpur-kheri-dudhwa-on-tuesday-and-kishanpur-century-will-be"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Katarniaghat (river, boat and safari point)",
+      "lat": 28.33,
+      "lng": 81.13,
+      "zones": [
+        "Katarniaghat range",
+        "Gerua river boating"
+      ],
+      "nearest_railway": {
+        "name": "Bichia",
+        "code": "BIC",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Bahraich",
+        "code": "BRK",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Chaudhary Charan Singh International Airport, Lucknow",
+        "iata": "LKO",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Bichia"
+    },
+    {
+      "name": "Motipur and Kakraha (southern entry)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Motipur range",
+        "Kakraha range"
+      ],
+      "nearest_railway": {
+        "name": "Kakraha",
+        "code": null,
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Bahraich",
+        "code": "BRK",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Chaudhary Charan Singh International Airport, Lucknow",
+        "iata": "LKO",
+        "distance_km": 215
+      },
+      "highway": null,
+      "nearest_town": "Mihinpurwa (Motipur)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "boat"
+    ],
+    "slots": [
+      {
+        "name": "Morning safari",
+        "time": "07:00–10:00",
+        "months": "Winter (Nov–Feb)",
+        "note": null,
+        "in_months": [
+          11,
+          12,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "Evening safari",
+        "time": "15:00 until before sunset",
+        "months": "Winter (Nov–Feb)",
+        "note": "Last entry is at 16:00.",
+        "in_months": [
+          11,
+          12,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "Morning safari",
+        "time": "06:00–09:00",
+        "months": "Summer (Mar–Jun)",
+        "note": null,
+        "in_months": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "name": "Evening safari",
+        "time": "16:30 until before sunset",
+        "months": "Summer (Mar–Jun)",
+        "note": "The same page gives 16:00 as the last entry, so arrive by then.",
+        "in_months": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "name": "Boat ride on the Gerua",
+        "time": "08:00–17:00",
+        "months": "Nov–Jun, when the river level allows",
+        "note": "Rides last about 30 minutes. In 2026 boats restarted on 18 November.",
+        "in_months": [
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Jeep safari from Katarniaghat, whole vehicle (up to 7 people)",
+        "indian_inr": 4000,
+        "foreigner_inr": null,
+        "note": "Guide and vehicle entry included. ₹800 a seat when booked at the counter. Entry is extra.",
+        "as_of": "State tariff page, undated. Officials said in November 2026 that rates had not changed."
+      },
+      {
+        "item": "Jeep safari from Motipur and Kakraha, whole vehicle (up to 7 people)",
+        "indian_inr": 5000,
+        "foreigner_inr": null,
+        "note": "₹1,000 a seat when booked at the counter. Entry is extra.",
+        "as_of": "State tariff page, undated"
+      },
+      {
+        "item": "Entry, per adult, per trip",
+        "indian_inr": 250,
+        "foreigner_inr": 2000,
+        "note": "An older official page shows ₹200 and ₹1,600.",
+        "as_of": "State tariff page, undated"
+      },
+      {
+        "item": "Entry, per child aged 5 or over, per trip",
+        "indian_inr": 100,
+        "foreigner_inr": 1400,
+        "note": null,
+        "as_of": "State tariff page, undated"
+      },
+      {
+        "item": "Boat ride, whole boat (up to 8 people, 30 minutes)",
+        "indian_inr": 2400,
+        "foreigner_inr": null,
+        "note": null,
+        "as_of": "November 2026 (news report)"
+      }
+    ],
+    "extra_costs": "Entry is charged for each person on each trip, on top of the vehicle.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://www.upecotourism.in/OnlySafariBooking.aspx",
+      "authority": "Uttar Pradesh Eco-Tourism / UP Forest Corporation (Government of Uttar Pradesh)",
+      "note": "Choose Katarniaghat, then the date, shift and number of vehicles. Seats can also be bought at the counter. Boat rides are arranged at the river. Forest office in Bahraich: 05252-232498.",
+      "confirmed_official": true,
+      "online": true
+    },
+    "sources": [
+      "https://upecotourism.in/KatarniaghatTariff.aspx",
+      "https://upecotourism.in/Katerniaghattariff.aspx",
+      "https://upecotourism.in/kakrahatariff.aspx",
+      "https://www.upecotourism.in/OnlySafariBooking.aspx",
+      "https://upecotourism.in/MotipurTariffAcc.aspx",
+      "https://www.amarujala.com/uttar-pradesh/bahraich/dolphins-frolicking-in-the-gerua-gharials-basking-in-the-sun-bahraich-news-c-98-1-bhr1024-160967-2026-11-28",
+      "https://www.amarujala.com/uttar-pradesh/bahraich/tourism-season-begins-in-katarniaghat-bookings-full-till-5th-bahraich-news-c-98-1-bhr1029-159587-2026-11-02"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Katarniaghat forest camp (Leopard Hut, Tiger Camp and Tharu Hut)",
+        "address": "Katarniaghat, Bahraich district, Uttar Pradesh",
+        "phone": "05252-232498",
+        "website": "https://upecotourism.in/KatarniaghatTariff.aspx",
+        "note": "Forest department rooms near the river. They fill up early in the season. The number is the forest office in Bahraich."
+      },
+      {
+        "name": "Motipur eco-tourism campus",
+        "address": "Motipur, Bahraich district, Uttar Pradesh",
+        "phone": "05252-232498",
+        "website": "https://upecotourism.in/MotipurTariffAcc.aspx",
+        "note": "Forest theme rooms and a 12-bed dormitory. No television, and phone signal is weak."
+      },
+      {
+        "name": "Kakraha eco-tourism campus",
+        "address": "Kakraha, Bahraich district, Uttar Pradesh",
+        "phone": "05252-232498",
+        "website": "https://www.upecotourism.in/KakrahaTariffAcc.aspx",
+        "note": "Forest department campus on the southern side."
+      }
+    ],
+    "sources": [
+      "https://upecotourism.in/MotipurTariffAcc.aspx",
+      "https://www.upecotourism.in/KakrahaTariffAcc.aspx",
+      "https://upecotourism.in/KatarniaghatTariff.aspx",
+      "https://upecoboard.up.gov.in/en/article/katarniaghat-wildlife-sanctuary"
+    ]
+  },
+  "rules": [
+    "Private cars are not allowed on the safari",
+    "A guide is compulsory",
+    "Evening entry closes at 16:00",
+    "Wear a life jacket on the boat and keep hands out of the water: there are crocodiles",
+    "Do not walk near forest edges or cane fields at dawn, dusk or night",
+    "Ask about mobile phones before you go. Dudhwa Tiger Reserve, which includes this forest, bars them on safari this season"
+  ],
+  "confidence_notes": "The state price pages carry no date and other pages show slightly different fees, so check the total when you book. The weekly closed day was Thursday in 2025 but is not confirmed for this winter. Rain can stop both safaris and boats, as it did for two days in December 2026, and boats also depend on the river level. Phone the forest office before you set out. Season dates have changed from year to year.",
+  "research_notes": "Written 2026-12-31. Kept in line with dudhwa.json (gate 28.33/81.13, Bahraich BRK, LKO). Difference: dudhwa.json gives the season as 15 Nov-15 Jun; 2026 news for Katarniaghat says closed 1 July-31 Oct 2026 and open from 1 Nov 2026, so this record uses 1 Nov-30 June. The dudhwa record may need the same update. Bichia code BIC from railyatri.in (https://www.railyatri.in/trains/BICHIA-BIC), North Eastern Railway, district not stated on that page; dudhwa.json leaves it null. Motipur-Kakraha is ₹4,500 on another version of the tariff page. The June 2026 closing article said reopening after 15 November, later ones 1 November. Leopards: 131 in 2025. Tiger sightings reported often in 2026 (May, Nov, Dec). A daily tourist train with a glass coach runs Bichia-Mailani: 52259 leaves Bichia 11:45, 52260 leaves Mailani 06:05, ₹275 (May 2025 launch reports, https://www.business-standard.com/india-news/up-vistadome-jungle-safari-dudhwa-katarniaghat-tourism-train-125051901215_1.html); weekend coaches still running in December 2026 (https://www.amarujala.com/uttar-pradesh/bahraich/vistadome-coaches-failing-to-attract-tourists-on-weekends-bahraich-news-c-98-1-bhr1024-162098-2026-12-20). Rates seen for rooms vary by page (₹4,000-7,500 Indian; ₹10,000-12,000 foreign) so left out. Gharial interpretation centre new in Oct 2026. Vulture and bird data on the KBA page are mostly from 2000-2016. Life jacket rule is general safety advice. Private hotel 'Katarnia Sarai' named by a tour site without address, left out.\nChecked 2026-12-31: tiger, leopard and elephant lowered to low, rhino and fishing cat to rare. They are not seen by most visitors.\nChecked 2026-12-31: rain stopped safaris and boats for two days, resumed 14 December 2026 (https://www.amarujala.com/uttar-pradesh/bahraich/jungle-safari-resumes-in-katarniaghat-bahraich-news-c-98-1-bhr1024-161784-2026-12-14).\nChecked 2026-12-31: phone ban reported for Dudhwa and Kishanpur (Amar Ujala, June and October 2026), not by name for Katarniaghat.\nChecked 2026-12-31: booking page, office phone, ₹4,000 safari and ₹2,400 boat confirmed."
+}

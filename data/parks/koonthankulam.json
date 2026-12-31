@@ -1,0 +1,340 @@
+{
+  "slug": "koonthankulam",
+  "name": "Koonthankulam Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Ramsar wetland (No. 2479)",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Tamil Nadu",
+  "districts": [
+    "Tirunelveli"
+  ],
+  "center": {
+    "lat": 8.5,
+    "lng": 77.75
+  },
+  "area_sq_km": 1.29,
+  "established": 1994,
+  "summary": "Two village water tanks south of Tirunelveli where storks, pelicans, ibises and winter ducks gather in a wet year. Villagers have looked after the birds for generations. You explore on foot from the village and the watchtower. There is no safari and no boat. Bird numbers depend on how much water is in the tanks.",
+  "forest_types": [
+    "wetland",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Two linked irrigation tanks, Koonthankulam and Kadankulam, with thorny trees around them, rice fields and dry scrub beyond.",
+  "flagship_species": [
+    "Painted Stork",
+    "Bar-headed Goose",
+    "Spot-billed Pelican"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Palm Squirrel",
+      "scientific": "Funambulus palmarum",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Black-naped Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Water snakes",
+    "Terrapins"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Spot-billed Pelican",
+        "scientific": "Pelecanus philippensis"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Eurasian Spoonbill",
+        "scientific": "Platalea leucorodia"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Little Egret",
+        "scientific": "Egretta garzetta"
+      },
+      {
+        "name": "Comb Duck",
+        "scientific": "Sarkidiornis melanotos"
+      },
+      {
+        "name": "Indian Courser",
+        "scientific": "Cursorius coromandelicus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibet and Ladakh",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greater Flamingo",
+        "scientific": "Phoenicopterus roseus",
+        "kind": "winter_visitor",
+        "months_present": [
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Rann of Kutch and western Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Green Sandpiper",
+        "scientific": "Tringa ochropus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Sandpiper",
+        "scientific": "Actitis hypoleucos",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://tnswa.tn.gov.in/pdf/ris_document/Koonthankulam%20Bird%20Sanctuary.pdf",
+      "https://en.wikipedia.org/wiki/Koonthankulam_Bird_Sanctuary",
+      "https://tirunelveli.nic.in/hill-places/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No closed season is published. Birds usually arrive from late December and leave by June or July, so there is little to see from August to November.",
+    "best_months": [
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://tirunelveli.nic.in/hill-places/",
+      "https://en.wikipedia.org/wiki/Koonthankulam_Bird_Sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Koonthankulam village and watchtower",
+      "lat": 8.5,
+      "lng": 77.75,
+      "zones": [
+        "Koonthankulam tank",
+        "Kadankulam tank"
+      ],
+      "nearest_railway": {
+        "name": "Nanguneri",
+        "code": "NNN",
+        "distance_km": 19
+      },
+      "major_railway": {
+        "name": "Tirunelveli Junction",
+        "code": "TEN",
+        "distance_km": 38
+      },
+      "nearest_airport": {
+        "name": "Thoothukudi",
+        "iata": "TCR",
+        "distance_km": 60
+      },
+      "highway": "Village roads via Moolaikaraipatti, east of NH 44",
+      "nearest_town": "Moolaikaraipatti / Nanguneri"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [],
+    "prices": [],
+    "extra_costs": "No official entry fee is published. Carry a little cash in case there is a ticket or parking charge.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "District Forest Officer and Wildlife Warden, Tirunelveli, Tamil Nadu Forest Department",
+      "note": "There is no online booking. The forest office is at NGO-A Colony, Tirunelveli 627007. Ask there, or at the interpretation centre in the village, about water levels and where the birds are feeding.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Ask in Tirunelveli whether the tanks have water before you go.",
+    "sources": [
+      "https://tnswa.tn.gov.in/pdf/ris_document/Koonthankulam%20Bird%20Sanctuary.pdf",
+      "https://en.wikipedia.org/wiki/Koonthankulam_Bird_Sanctuary",
+      "https://tirunelveli.nic.in/hill-places/",
+      "https://praveenmusafir.com/?p=6989",
+      "https://www.etvbharat.com/ta/state/severe-drought-during-the-migration-season-birds-in-koonthankulam-bird-sanctuary-are-suffering-tamil-nadu-news-tns26020804705"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Regency Tirunelveli by GRT Hotels",
+        "address": "10A/1B Trivandrum Road, Vannarpettai, Tirunelveli, Tamil Nadu 627003",
+        "phone": "+91 89398 41922",
+        "website": "https://www.grthotels.com/regency-tirunelveli",
+        "note": "City hotel, about an hour from the sanctuary."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Sri Janakiram Hotels",
+        "address": "30 Madurai Road, near the old bus stand, Tirunelveli, Tamil Nadu 627001",
+        "phone": "0462-2331941",
+        "website": null,
+        "note": "Mid-range hotel near the railway station."
+      },
+      {
+        "name": "Hotel Aryaas Residence",
+        "address": "10/1 Trivandrum Road, Vannarpettai, Tirunelveli, Tamil Nadu 627003",
+        "phone": null,
+        "website": null,
+        "note": "City hotel."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Sanctuary dormitory (Forest Department)",
+        "address": "Koonthankulam village, Nanguneri taluk, Tirunelveli, Tamil Nadu",
+        "phone": null,
+        "website": null,
+        "note": "Basic beds at the sanctuary. Ask the District Forest Officer in Tirunelveli first."
+      }
+    ],
+    "sources": [
+      "https://grthotels.com/regency-tirunelveli-faq",
+      "https://www.kayak.co.in/Tirunelveli-Hotels-Sri-Janakiram-Hotels.2382708.ksp",
+      "https://yatradham.org/tirunelveli-hotel-aryaas-residence.html",
+      "https://en.wikipedia.org/wiki/Koonthankulam_Bird_Sanctuary"
+    ]
+  },
+  "rules": [
+    "Keep your voice low in the village and by the tanks",
+    "Stay back from trees where birds are resting",
+    "Do not fly drones",
+    "No firecrackers, horns or loud music",
+    "Take your rubbish away"
+  ],
+  "confidence_notes": "The main tank dried up in February 2026 and many birds left. It is not known how much water there is this winter, so ask in Tirunelveli before you travel. Opening hours are not published officially. Arrive early in the morning and leave before dark. Buses are few, so arrange a car or taxi for the return trip.",
+  "research_notes": "No report on 2026-27 water or bird numbers was found; earlier reports describe birds missing in dry years such as 2013 and 2014. trawell gives 09:00-17:00; unofficial, so not listed as a slot. Coordinates follow the Ramsar sheet (8 29 44 N, 77 45 14 E); Wikipedia gives a point near 8.58 N, which looks wrong. Area 1.29 sq km is the sanctuary; the Ramsar site is 0.72 sq km. Distance from Tirunelveli is 38 km in one source and 31 km in another. Arrival dates vary: district site says December to June or July, other guides say September or October. Bird species totals conflict (142, 180 or more, 223), so left empty; 26,068 waterbirds were counted in 2020 (Ramsar sheet). Mammals are general to the farmland and are not from an official list. The dormitory is mentioned on Wikipedia only. State forest lines 1800 425 4409 and 044-24323783 are not specific to this site. Station and airport codes, other distances, IUCN categories, sighting chances and migrant months are general reference details, approximate. CHECKED 31 December 2026: Added the February 2026 drought (two ETV Bharat Tamil reports); nothing found for winter 2026-27. Nanguneri station changed from 15 to 19 km (Ramsar management plan). Removed the summary words about birds in trees between houses, because they point to where near-threatened birds gather to breed. Centre agrees with the Ramsar sheet. A new stone quarry about 1.5 km away drew protests in September 2026; it does not affect visits."
+}

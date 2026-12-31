@@ -44,6 +44,20 @@ for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".json"))) {
   if (!p.season?.open_months?.length) miss.push("open months");
   if (miss.length) gaps.push(`${p.name}: no ${miss.join(", ")}`);
 }
-console.log(`\n${fs.readdirSync(dir).length} parks checked, ${bad} problems.`);
+// Photos: every one needs its files, a description and a credit, and must not say where it was taken.
+const list = "data/photos.json", photos = fs.existsSync(list) ? JSON.parse(fs.readFileSync(list, "utf8")) : {};
+for (const [slug, x] of Object.entries(photos)) {
+  const say = (m) => { bad++; console.log(`photo for ${slug}: ${m}`); };
+  if (!fs.existsSync(`${dir}/${slug}.json`)) say("there is no such park");
+  if (!x.alt || !x.credit || !(x.width > 0) || !(x.height > 0)) say("needs alt, credit, width and height");
+  if ((x.license || x.source) && !(x.license && x.source && x.title && (x.license_url || /public domain/i.test(x.license)))) say("someone else's photo needs license, license_url, source and title");
+  for (const f of [`${x.file}.webp`, `${x.file}-s.webp`]) {
+    if (!fs.existsSync(`public/photos/${f}`)) { say(`public/photos/${f} is missing`); continue; }
+    // WebP keeps camera details, location included, in chunks named EXIF and XMP.
+    const b = fs.readFileSync(`public/photos/${f}`);
+    for (let i = 12; i + 8 <= b.length; i += 8 + b.readUInt32LE(i + 4) + (b.readUInt32LE(i + 4) & 1)) if (/^(EXIF|XMP )$/.test(b.toString("latin1", i, i + 4))) say(`${f} still holds camera details, which may include the location`);
+  }
+}
+console.log(`\n${Object.keys(photos).length} photos and ${fs.readdirSync(dir).length} parks checked, ${bad} problems.`);
 if (gaps.length) console.log(`\nStill to find:\n- ${gaps.join("\n- ")}`);
 process.exit(bad ? 1 : 0);

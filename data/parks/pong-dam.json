@@ -1,0 +1,471 @@
+{
+  "slug": "pong-dam",
+  "name": "Pong Dam Lake Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Ramsar wetland (2002)",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Himachal Pradesh",
+  "districts": [
+    "Kangra"
+  ],
+  "center": {
+    "lat": 32.02,
+    "lng": 76.08
+  },
+  "area_sq_km": 207.59,
+  "established": 1983,
+  "summary": "A huge reservoir on the Beas river below the Dhauladhar mountains, also called Maharana Pratap Sagar. It is one of India's great winter homes for bar-headed geese, with 62,293 counted in 2026. There is no jeep safari. You watch birds from the open northern shore near Nagrota Surian, and take a boat only where an authorised one is running.",
+  "forest_types": [
+    "wetland",
+    "grassland"
+  ],
+  "forest_notes": "Open water, with wide mudflats and grassy flats that appear as the lake falls from October. Acacia, jamun, shisham, mango and fig trees grow around the edge.",
+  "flagship_species": [
+    "Bar-headed Goose",
+    "Northern Pintail",
+    "Ruddy Shelduck",
+    "Eurasian Coot"
+  ],
+  "mammals": [
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Spectacled Cobra",
+    "Common Krait",
+    "Russell's Viper",
+    "Saw-scaled Viper",
+    "Mahseer and other fish"
+  ],
+  "birds": {
+    "species_count": 420,
+    "resident": [
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      },
+      {
+        "name": "Sand Lark",
+        "scientific": "Alaudala raytal"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibet, Ladakh and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Coot",
+        "scientific": "Fulica atra",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Wigeon",
+        "scientific": "Mareca penelope",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Pochard",
+        "scientific": "Aythya ferina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Ladakh, Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Lapwing",
+        "scientific": "Vanellus vanellus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black-headed Gull",
+        "scientific": "Chroicocephalus ridibundus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black Stork",
+        "scientific": "Ciconia nigra",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Red-necked Grebe",
+        "scientific": "Podiceps grisegena",
+        "kind": "winter_visitor",
+        "months_present": [
+          12,
+          1,
+          2
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://www.tribuneindia.com/news/himachal/pong-wetland-records-dip-in-migratory-bird-count-surge-in-species-diversity/",
+      "https://www.keybiodiversityareas.org/en/site/factsheet/18163",
+      "https://en.wikipedia.org/wiki/Pong_Dam_Lake_Wildlife_Sanctuary",
+      "https://en.wikipedia.org/wiki/Maharana_Pratap_Sagar",
+      "https://himachalecotourism.hp.gov.in/pong_dam_lake_wildlife_sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": null,
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://hpkangra.nic.in/tourist-place/pong-lake-wildlife-sanctuary/",
+      "https://en.wikipedia.org/wiki/Maharana_Pratap_Sagar"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Nagrota Surian shore (main birding side)",
+      "lat": 32.06,
+      "lng": 76.09,
+      "zones": [
+        "Northern mudflats",
+        "Bird watching from the shore"
+      ],
+      "nearest_railway": {
+        "name": "Nagrota Suriyan (narrow gauge)",
+        "code": "NGRS",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Pathankot Cantt",
+        "code": "PTKC",
+        "distance_km": 70
+      },
+      "nearest_airport": {
+        "name": "Kangra Airport, Gaggal",
+        "iata": "DHM",
+        "distance_km": null
+      },
+      "highway": "Kangra district roads. Pathankot is the usual road and rail gateway.",
+      "nearest_town": "Nagrota Surian"
+    },
+    {
+      "name": "Khatiyar (water sports and Rancer Island side)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Water sports centre",
+        "Rancer Island crossing"
+      ],
+      "nearest_railway": {
+        "name": "Pathankot Cantt",
+        "code": "PTKC",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Pathankot Cantt",
+        "code": "PTKC",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Kangra Airport, Gaggal",
+        "iata": "DHM",
+        "distance_km": null
+      },
+      "highway": "Kangra district roads towards the dam and Talwara",
+      "nearest_town": "Fatehpur"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking",
+      "boat"
+    ],
+    "first_step": "Plan a winter morning at Nagrota Surian, then ask the wildlife staff if any boat is running.",
+    "slots": [
+      {
+        "name": "Bird watching from the shore",
+        "time": null,
+        "months": "November to March",
+        "note": "No fixed slots. Go early, bring binoculars and stay back from resting flocks."
+      },
+      {
+        "name": "Boat to Rancer Island",
+        "time": null,
+        "months": "Only when water and weather allow",
+        "note": "The district tourism page gives about 20 minutes each way from Khatiyar. Boats and island visits need the wildlife staff's approval."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person per day (first 3 days)",
+        "indian_inr": 300,
+        "foreigner_inr": 600,
+        "note": "Statewide rate for Himachal's parks and sanctuaries. School students pay half and under-fives go free. Phone photos are included. It is not confirmed that it is collected on this shore.",
+        "as_of": "June 2026"
+      },
+      {
+        "item": "Entry, per person per day (after 3 days)",
+        "indian_inr": 500,
+        "foreigner_inr": 1000,
+        "note": "Same statewide rates.",
+        "as_of": "June 2026"
+      }
+    ],
+    "extra_costs": "The 2026 state rates also list ₹1,000 a day for a light vehicle and ₹2,000 for a heavy one. Cameras other than phones cost extra. Older reports mention small vehicle charges at Nagrota Surian. Ask for the boat fare before you travel.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Himachal Pradesh Forest Department, Wildlife Division Hamirpur",
+      "note": "There is no online booking for a birding visit. Ask the wildlife staff at Nagrota Surian about entry, boats and Rancer Island. For water sports, call the state's Regional Water Sports Centre at Pong Dam on 01893-252342.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.etvbharat.com/en/state/visiting-himachals-wildlife-sanctuaries-and-national-parks-gets-costlier-under-new-rules-enn26061103669",
+      "https://www.southasiatraveljournal.com/himachal-pradesh-doubles-entry-fees-for-wildlife-sanctuaries/",
+      "https://ianslive.in/himachal-congress-govts-decision-to-double-wildlife-parks-fee-sparks-political-storm--20260614160004",
+      "https://refuje.com/blog/himachal-pradesh-permits-2026-guide",
+      "https://hpkangra.nic.in/tourist-place/rancer-island/",
+      "https://hpkangra.nic.in/tourist-place/fatehpur-boating-point/",
+      "https://m.tribuneindia.com/news/archive/himachal/now-tourists-visiting-pong-lake-to-pay-entry-fee-618503",
+      "https://www.abvimas.org/contact-abvimas",
+      "https://dharamshalastay.com/blog/pong-dam-bird-sanctuary-guide",
+      "https://www.tribuneindia.com/news/himachal/no-sops-fishermen-risk-lives-in-pong-reservoir-407249"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "WelcomHeritage Judge's Court",
+        "address": "Jai Bhawan, Pragpur, Kangra district 177107",
+        "phone": "01970-245335",
+        "website": "https://www.welcomheritagehotels.in/hotel-details/judges-court-pragpur",
+        "note": "Heritage country house in Pragpur village. It is a drive from the lake, so check the road time."
+      }
+    ],
+    "budget": [
+      {
+        "name": "The Pong Eco Village",
+        "address": "Village Mathiyal (Katrah), Lalwana Road, P.O. Khatiyar, Fatehpur, Kangra 176025",
+        "phone": "+91 88945 79727",
+        "website": "https://www.thepongecovillage.com/contact/",
+        "note": "Countryside stay on the Khatiyar side of the lake."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Regional Water Sports Centre, Pong Dam",
+        "address": "P.O. Sansarpur Terrace, Pong Dam, Kangra district",
+        "phone": "01893-252342",
+        "website": "https://www.abvimas.org/center/pong-dam/",
+        "note": "State water sports institute with a hostel and guest house. Course groups may come first."
+      },
+      {
+        "name": "Forest Rest House, Dhameta",
+        "address": "Dhameta, Kangra district",
+        "phone": null,
+        "website": "https://himachalecotourism.hp.gov.in/dhameta",
+        "note": "Simple forest department rooms. The wildlife staff must approve your stay."
+      },
+      {
+        "name": "Forest Rest House, Nagrota Surian",
+        "address": "Nagrota Surian, Kangra district",
+        "phone": null,
+        "website": null,
+        "note": "Close to the best birding. The wildlife staff must approve your stay."
+      }
+    ],
+    "sources": [
+      "https://www.welcomheritagehotels.in/hotel-details/judges-court-pragpur",
+      "https://www.thepongecovillage.com/contact/",
+      "https://www.abvimas.org/contact-abvimas",
+      "https://www.abvimas.org/center/pong-dam/",
+      "https://himachalecotourism.hp.gov.in/dhameta",
+      "https://himachalecotourism.hp.gov.in/pong_dam_lake_wildlife_sanctuary",
+      "https://dharamshalastay.com/blog/pong-dam-bird-sanctuary-guide"
+    ]
+  },
+  "rules": [
+    "Do not take rides in fishing boats. They are not authorised to carry visitors",
+    "Wear a life jacket on any boat",
+    "Never chase or flush resting flocks",
+    "Do not swim or bathe in the lake. People have drowned here",
+    "Carry out all litter"
+  ],
+  "confidence_notes": "Boats are the biggest doubt. They depend on the water level and on permission, so do not plan the day around one. Entry fees are also unclear. The state set ₹300 for Indians and ₹600 for foreigners in June 2026, but some guides still say ₹50 or free, so carry cash. The small Kangra Valley trains were stopped for the 2026 monsoon, so check they are back before relying on them.",
+  "research_notes": "Area: 207.59 sq km is the common figure; 245 and 673 (with buffer) also appear. Bird count: 220 species (Wikipedia); a state document says over 420, not used. 2026 census: 1,24,344 water birds of 115 species, 62,293 bar-headed geese (90,959 in 2025). Kangra airport distance conflicts: 36 km (state ecotourism) or 76 km (state tourism), left null. Wikipedia lists Oriental small-clawed otter; left out as doubtful. IUCN for Red-necked Grebe and others not needed. Khatiyar coordinates not found. Boat fare of ₹1,200 to ₹2,000 from Nagrota Surian and a 45-minute crossing come from one blog only, left out. Tribune: fishermen's boats not authorised for rides after a girl drowned near Sihal (Fatehpur); a man drowned while bathing near the water sports centre in May 2026 (etvbharat hps26050304424). Operator for cruises chosen in February 2025, launch not confirmed. Kangra Valley line: 2 of 7 pairs ran from 2 June 2026, then monsoon suspension reported to end of September 2026. Sand Lark from Wikipedia mudflats text. Months for migrants follow the November to March winter period. CHECK 31 Dec 2026: Bird count changed from 220 (Wikipedia) to 420: the state ecotourism site says more than 420 and Tribune quotes 423 from the wildlife wing. School and under-five concession confirmed by ETV Bharat. Water sports centre phone not seen again in a second source; it is from the centre's parent institute (abvimas.org). Bathu ki Ladi temple also has a wildlife fee, amount not found.",
+  "wet_kit": [
+    "Waterproof shoes or boots for muddy shores",
+    "A dry bag for phones and cameras",
+    "Warm, windproof layers for winter mornings by the water",
+    "A change of socks and trousers for children"
+  ]
+}

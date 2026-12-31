@@ -1,0 +1,309 @@
+{
+  "slug": "jessore",
+  "name": "Jessore Sloth Bear Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Gujarat",
+  "districts": [
+    "Banaskantha"
+  ],
+  "center": {
+    "lat": 24.4,
+    "lng": 72.5
+  },
+  "area_sq_km": 180.66,
+  "established": 1978,
+  "summary": "A dry, rocky stretch of the Aravalli hills on the Rajasthan border, set aside to protect sloth bears. There is no jeep safari. Visitors walk the hill trail towards the Kedarnath Mahadev temple in daylight, enjoy the views and look for birds. Bears live here, but most visitors see only their signs.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Dry deciduous forest and thorn scrub on Aravalli hills, at the edge of the desert country to the west.",
+  "flagship_species": [
+    "Sloth Bear",
+    "Indian Leopard"
+  ],
+  "mammals": [
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Caracal",
+      "scientific": "Caracal caracal",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Common Palm Civet",
+      "scientific": "Paradoxurus hermaphroditus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Rock Python",
+    "Mugger Crocodile",
+    "Bengal Monitor",
+    "Indian Flapshell Turtle",
+    "Indian Cobra",
+    "Common Krait"
+  ],
+  "birds": {
+    "species_count": 105,
+    "resident": [
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "White-bellied Minivet",
+        "scientific": "Pericrocotus erythropygius"
+      },
+      {
+        "name": "White-naped Tit",
+        "scientific": "Machlolophus nuchalis"
+      },
+      {
+        "name": "Red-naped Ibis",
+        "scientific": "Pseudibis papillosa"
+      },
+      {
+        "name": "Red-necked Falcon",
+        "scientific": "Falco chicquera"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Black Redstart",
+        "scientific": "Phoenicurus ochruros",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and the Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Red-breasted Flycatcher",
+        "scientific": "Ficedula parva",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Eastern Europe and western Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Pied Cuckoo",
+        "scientific": "Clamator jacobinus",
+        "kind": "summer_visitor",
+        "months_present": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Africa, arriving with the monsoon",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jessore_Sloth_Bear_Sanctuary",
+      "https://forests.gujarat.gov.in/jessor-sloth-sanctuary.htm",
+      "https://gujarattourism.com/north-zone/banaskantha/jessore-sloth-bear-sanctuary.html"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Usually 16 June – 15 October (monsoon). In 2026 Gujarat's sanctuaries reopened early, on 9 October.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://deshgujarat.com/2026/10/07/all-wildlife-sanctuaries-and-national-parks-in-gujarat-to-reopen-for-tourists-on-october-9/",
+      "https://deshgujarat.com/2025/06/12/all-sanctuaries-national-parks-in-gujarat-to-remain-shut-for-tourists-during-monsoon/",
+      "https://gujarattourism.com/north-zone/banaskantha/jessore-sloth-bear-sanctuary.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Jessore hill, Kedarnath temple side",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Hill trail to Kedarnath Mahadev temple"
+      ],
+      "nearest_railway": {
+        "name": "Iqbalgadh",
+        "code": null,
+        "distance_km": 3
+      },
+      "major_railway": {
+        "name": "Palanpur Junction",
+        "code": "PNU",
+        "distance_km": 45
+      },
+      "nearest_airport": {
+        "name": "Ahmedabad (Sardar Vallabhbhai Patel)",
+        "iata": "AMD",
+        "distance_km": 177
+      },
+      "highway": null,
+      "nearest_town": "Iqbalgadh, with Palanpur as the larger town"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "06:00–18:00",
+        "months": "16 Oct – 15 Jun",
+        "note": "Listed by Gujarat Tourism. Start early and be off the hill well before dark."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "No official fee is published. Travel sites give different amounts, and an old visitor account says foreign visitors pay much more. Carry cash.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Deputy Conservator of Forests, Banaskantha Division, Palanpur",
+      "note": "There is no safari or online booking. Phone the forest office in Palanpur on 02742-257084 to ask about entry, fees and a local guide.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Phone the Palanpur forest office on 02742-257084 and ask for a local guide.",
+    "sources": [
+      "https://gujarattourism.com/north-zone/banaskantha/jessore-sloth-bear-sanctuary.html",
+      "https://forests.gujarat.gov.in/jessor-sloth-sanctuary.htm",
+      "https://banaskantha.nic.in/tourist-place/jessore-sloth-bear-sanctuary/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Balaram Palace Resort",
+        "address": "Chitrasani village, off the Abu–Palanpur highway, Banaskantha, Gujarat",
+        "phone": "+91 2742 284278",
+        "website": null,
+        "note": "Heritage palace hotel. Phone comes from a local city website, so confirm before you travel."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Lajwanti",
+        "address": "Highway Circle, Palanpur, Gujarat 385001",
+        "phone": "+91 2742 257200",
+        "website": null,
+        "note": "Phone comes from a local city website, so confirm before you travel."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://palanpuronline.com/where_to_stay.aspx",
+      "https://cvent.com/venues/palanpur/hotel/hotel-lajwanti/venue-7205d7fc-9769-412a-82e5-d9b4d6766b73"
+    ]
+  },
+  "rules": [
+    "Walk only in daylight and stay in a group",
+    "Take a local guide",
+    "Talk quietly as you walk so that you do not surprise a bear",
+    "Never approach a bear, above all a mother with cubs",
+    "Carry water and take your litter home"
+  ],
+  "confidence_notes": "Sloth bears here have injured people in the past, so walk with a guide and avoid dawn, dusk and thick cover. Sources disagree on whether a guide or permit is compulsory and on the entry fee. Phone the Palanpur forest office before you travel. Ask as well whether the forest rest house is open to visitors, because reports differ.",
+  "research_notes": "CENTRE: Wikipedia gives 24.20, 72.30, which falls south-west of Palanpur and looks wrong for a hill near Iqbalgadh; 24.40, 72.50 is an approximate correction from general knowledge and needs checking on a map. FEES: Expedia lists 50 Indian / 200 foreigner and 07:00–18:30; an old Tripadvisor review says a guide is compulsory and foreigners pay far more; Tripoto says no prior permission. None official. PHONE: 02742 257084 from the Forest Department page. Gujarat Tourism also lists a mobile (9638813225), owner unknown, not shown. RAIL: Iqbalgadh about 3 km (Forest Department), station code not found; Palanpur is 28, 35 or 45 km by source, code PNU from general knowledge. AIR: Ahmedabad 140 to 177 km by source. STAYS: a forest rest house of two huts by a lake is described by one Tripoto page and booked through the Palanpur office; another says there is no stay inside, so not listed. Rajgadhh Palace Resort and Hotel White Fortune in Palanpur have no confirmed details. BEAR ATTACKS: 30 cases in a 2007–08 study; no 2025–26 incident or closure found. BIRDS: residents from Wikipedia, Forest Department and Gujarat Tourism pages; the three migrants are typical of the region and unconfirmed. Mammal list from the same pages. Migrant months and origins are standard ornithological knowledge, not from a page about this site. SECOND CHECK (31 Dec 2026): centre supported: internationalparks.org gives 24.41, 72.49, against Wikipedia's rounded 24.2, 72.3. Hours, area and year agree with other pages. No 2026 closure found. No facts changed."
+}

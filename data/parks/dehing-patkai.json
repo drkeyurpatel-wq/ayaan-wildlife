@@ -1,0 +1,508 @@
+{
+  "slug": "dehing-patkai",
+  "name": "Dehing Patkai National Park",
+  "type": "national_park",
+  "designations": [
+    "Elephant Reserve (part of the Dehing Patkai Elephant Reserve)",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Assam",
+  "districts": [
+    "Dibrugarh",
+    "Tinsukia"
+  ],
+  "center": {
+    "lat": 27.29,
+    "lng": 95.45
+  },
+  "area_sq_km": 231.65,
+  "established": 2021,
+  "summary": "One of India's largest stretches of lowland rainforest, dark, dripping and full of tall hollong trees. It became a national park in 2021. Visitors come for slow guided walks and birdwatching, starting from Soraipung near Digboi or from Jeypore. There is no regular jeep safari. Animals are shy here, so expect birds, butterflies, monkeys and gibbon song more than big mammals.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen"
+  ],
+  "forest_notes": "More than 4,000 mm of rain falls here in a year. Hollong trees tower over layers of smaller trees, cane, ferns and orchids. Coal mines and oil fields lie outside the park.",
+  "flagship_species": [
+    "Western Hoolock Gibbon",
+    "Clouded Leopard",
+    "Asian Elephant",
+    "White-winged Duck"
+  ],
+  "mammals": [
+    {
+      "name": "Western Hoolock Gibbon",
+      "scientific": "Hoolock hoolock",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Capped Langur",
+      "scientific": "Trachypithecus pileatus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Malayan Giant Squirrel",
+      "scientific": "Ratufa bicolor",
+      "iucn": "NT",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Northern Pig-tailed Macaque",
+      "scientific": "Macaca leonina",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Assamese Macaque",
+      "scientific": "Macaca assamensis",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Stump-tailed Macaque",
+      "scientific": "Macaca arctoides",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Slow Loris",
+      "scientific": "Nycticebus bengalensis",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Clouded Leopard",
+      "scientific": "Neofelis nebulosa",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Marbled Cat",
+      "scientific": "Pardofelis marmorata",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Leopard Cat",
+      "scientific": "Prionailurus bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Dhole",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Chinese Pangolin",
+      "scientific": "Manis pentadactyla",
+      "iucn": "CR",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "About 47 kinds of reptile",
+    "Himalayan Krait, recorded here in December 2025",
+    "Many kinds of butterfly"
+  ],
+  "birds": {
+    "species_count": 293,
+    "resident": [
+      {
+        "name": "White-winged Duck",
+        "scientific": "Asarcornis scutulata"
+      },
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Wreathed Hornbill",
+        "scientific": "Rhyticeros undulatus"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Austen's Brown Hornbill",
+        "scientific": "Anorrhinus austeni"
+      },
+      {
+        "name": "Grey Peacock-Pheasant",
+        "scientific": "Polyplectron bicalcaratum"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "White-cheeked Partridge",
+        "scientific": "Arborophila atrogularis"
+      },
+      {
+        "name": "Pied Falconet",
+        "scientific": "Microhierax melanoleucos"
+      },
+      {
+        "name": "Blue-eared Kingfisher",
+        "scientific": "Alcedo meninting"
+      },
+      {
+        "name": "Green Imperial Pigeon",
+        "scientific": "Ducula aenea"
+      },
+      {
+        "name": "Red-breasted Parakeet",
+        "scientific": "Psittacula alexandri"
+      },
+      {
+        "name": "Common Hill Myna",
+        "scientific": "Gracula religiosa"
+      },
+      {
+        "name": "Lesser Adjutant",
+        "scientific": "Leptoptilos javanicus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Greater Spotted Eagle",
+        "scientific": "Clanga clanga",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayan hills, moving down for winter",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Taiga Flycatcher",
+        "scientific": "Ficedula albicilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "White Wagtail",
+        "scientific": "Motacilla alba",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Northern and central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Rufous-bellied Niltava",
+        "scientific": "Niltava sundara",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Higher Himalayan forest, moving down for winter",
+        "flyway": "Himalayan altitudinal"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dehing_Patkai_National_Park",
+      "https://www.incredibleindia.gov.in/en/assam/dibrugarh/dehing-patkai-wildlife-sanctuary",
+      "https://www.natureinfocus.in/guide/dehing-patkai"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "closed_period": "No official closing dates are confirmed. Very heavy rain from May to September makes the trails muddy, slippery and full of leeches.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://www.natureinfocus.in/guide/dehing-patkai",
+      "https://roundglasssustain.com/travel/dehing-patkai-wildlife-sanctuary-guide",
+      "https://www.incredibleindia.gov.in/en/assam/dibrugarh/jeypore-rainforest"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Soraipung (Digboi side)",
+      "lat": 27.31,
+      "lng": 95.47,
+      "zones": [
+        "Soraipung forest road and trails"
+      ],
+      "nearest_railway": {
+        "name": "Digboi",
+        "code": "DBY",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "New Tinsukia Junction",
+        "code": "NTSK",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Dibrugarh (Mohanbari)",
+        "iata": "DIB",
+        "distance_km": null
+      },
+      "highway": "NH 315 to Digboi, then a local forest road",
+      "nearest_town": "Digboi"
+    },
+    {
+      "name": "Jeypore (Naharkatia side)",
+      "lat": 27.27,
+      "lng": 95.39,
+      "zones": [
+        "Jeypore rainforest trails"
+      ],
+      "nearest_railway": {
+        "name": "Naharkatiya",
+        "code": "NHK",
+        "distance_km": 8
+      },
+      "major_railway": {
+        "name": "New Tinsukia Junction",
+        "code": "NTSK",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Dibrugarh (Mohanbari)",
+        "iata": "DIB",
+        "distance_km": 60
+      },
+      "highway": "NH 215 to Naharkatia, then the Jeypore road",
+      "nearest_town": "Naharkatia"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Guided rainforest and bird walk",
+        "time": null,
+        "months": "Oct–Apr",
+        "note": "No fixed slots. Start at first light. Government tourism pages give 06:00 to 17:00 for the Jeypore side, and other guides say 07:00 or 08:00 for opening. A short road leads in from Soraipung and splits into walking trails."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": 50,
+        "foreigner_inr": 500,
+        "note": "One guide quotes up to ₹100 for Indians and ₹600 for foreigners.",
+        "as_of": "Travel guides, undated"
+      },
+      {
+        "item": "Camera",
+        "indian_inr": 400,
+        "foreigner_inr": null,
+        "note": "From one guide only. Foreigner rate not clear.",
+        "as_of": "Nature inFocus guide, undated"
+      }
+    ],
+    "extra_costs": "A vehicle charge of about ₹300 may be added. You also pay for a hired car and a local guide.",
+    "advance_booking_window": null,
+    "first_step": "Phone the Digboi forest office on 03751-264433 to arrange permission and a local guide.",
+    "booking": {
+      "official_url": null,
+      "authority": "Divisional Forest Officer, Digboi Division (Assam Forest Department)",
+      "note": "There is no confirmed online booking. Ask for permission at the range forest office at Soraipung, or phone the Digboi forest office on 03751-264433. You must go with a local guide or forest guard. No special entry permit is needed for Assam.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.natureinfocus.in/guide/dehing-patkai",
+      "https://indiacinehub.gov.in/location/dehing-patkai-wildlife-sanctuary",
+      "https://ffo.gov.in/locations/locationInformation/12",
+      "https://kaziranganationalparkassam.in/dehing-patkai-national-park",
+      "https://bubobirding.com/dehing-patkai-wildlife-sanctuary/",
+      "https://india-guide.in/destinations/tinsukia/timings/",
+      "https://india-guide.in/destinations/naharkatiya/wildlife",
+      "https://www.incredibleindia.gov.in/en/assam/dibrugarh/jeypore-rainforest",
+      "https://www.pratidintime.com/latest-assam-news-breaking-news-assam/dehing-patkai-national-park-officially-open-to-public-from-today"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Digboi Tourist Lodge cum Restaurant",
+        "address": "Digboi, Tinsukia district",
+        "phone": null,
+        "website": null,
+        "note": "Simple lodge in the town. Ask Assam Tourism for the current contact."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Tai Phakey Eco-tourism Camp",
+        "address": "Tipam Phakey village, near Jeypore, Dibrugarh district 786614",
+        "phone": "+91 84868 43784",
+        "website": null,
+        "note": "Village camp with traditional food, about 2 km from Jeypore. Run by a local community group."
+      },
+      {
+        "name": "Soraipung Forest Guest House",
+        "address": "Soraipung, near Digboi",
+        "phone": "03751-264433",
+        "website": null,
+        "note": "Forest department rooms. Ask the Digboi forest office if they are open to visitors."
+      },
+      {
+        "name": "Jeypore Forest Guest House",
+        "address": "Jeypore, Dibrugarh district",
+        "phone": null,
+        "website": null,
+        "note": "Forest department rooms on the Jeypore side. Ask the forest office how to book."
+      }
+    ],
+    "sources": [
+      "https://onlinesivasagar.com/tourism/dehing-patkai-wildlife-sanctuary.php",
+      "https://rainforestofassam.blogspot.com/p/eco-tourism.html",
+      "https://naharkatiya.assamonline.in/city-guide/about-naharkatiya",
+      "https://roundglasssustain.com/travel/dehing-patkai-wildlife-sanctuary-guide",
+      "https://indiacinehub.gov.in/location/dehing-patkai-wildlife-sanctuary"
+    ]
+  },
+  "rules": [
+    "Do not go in alone. Take a local guide or forest guard",
+    "Get permission from the forest office before you enter",
+    "Back away quietly if elephants are near",
+    "Wear long trousers and leech socks",
+    "Do not pick orchids or other plants"
+  ],
+  "confidence_notes": "The forest office has not published confirmed hours, fees or closing dates, and guides disagree on all three. Phone 03751-264433 before you travel, and ask which trails are open and whether the guide costs extra. Say which side you plan to visit, because Soraipung and Jeypore are separate entrances with separate roads. Wild elephants can close a trail without warning.",
+  "research_notes": "Centre is an estimate between Soraipung (27.31, 95.47, from ifoundbutterflies.org) and Joypur village (27.27, 95.39, Wikipedia); no park centroid found. Gate points mark the villages/range, not surveyed gates. National park notified June 2021 (preliminary Dec 2020; sanctuary 13 June 2004). Opened to the public by the forest minister at Digboi on a Saturday 2 December, which fits 2023. Fee ₹50/₹500 from india-guide.in for the former sanctuary; may have changed after national park status. Vehicle ₹300 and camera ₹400 from single travel guides. Airport about 84 km from Digboi and 60 km from Jeypore (bubobirding). No closure notice found for 2025 or 2026; one guide says open all year, so May-September are left out only because of rain. The Digboi lodge phone (onlinesivasagar) and Tai Phakey phone (community blog and a town site) are old. A second Tai Phakey mobile and private bird guides' mobiles were left out. Digboi Club guest house has no contact found. Sun Bear, Binturong and Asian Golden Cat also reported in lists but left out. White-winged Duck is hard to see and no location is given on purpose. Migrant months are typical for upper Assam. Checked 31 December 2026: Butterfly count removed: a 2026 survey recorded 165 kinds, the record said about 310. Digboi Tourist Lodge mobile removed: not found on any Assam Tourism page. Wikipedia centre is 27.331, 95.526, about 9 km from ours, which sits between the two entrances; kept. Forest office number confirmed in a state listing. A tiger was camera-trapped here (ThePrint, 2026), so rare stands. No closure found for 2025-26.",
+  "alert": null
+}

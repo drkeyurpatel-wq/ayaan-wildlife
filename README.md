@@ -28,7 +28,7 @@ real browser (it needs Playwright installed), including offline use. It deploys 
 | `app/globals.css` | Both looks, dry season and night. Every colour is set at the top. |
 | `public/map/` | The India map, drawn from public-domain outlines. See `docs/decisions/0001`. |
 | `lib/tracks.ts` | The animal tracks used as map markers, and which park gets which. |
-| `data/photos.json` | Optional: one photo per park, with the credit and licence. Not there yet. |
+| `data/photos.json` | Optional: one photo per park, with the credit and licence. |
 | `lib/flyways.ts` | Bird migration routes drawn on the map (indicative, hand-drawn). |
 | `public/sw.js` | Saves pages on the device so the guide works without signal. |
 
@@ -41,25 +41,28 @@ came from in `sources`. If something cannot be found, leave it `null` and say so
 
 ## State of the data
 
-All 88 parks were researched from web search results, not from a full read of
+All 188 parks were researched from web search results, not from a full read of
 each official page, so prices, timings and phone numbers still need one check against
 the official source. Each park page lists what could not be confirmed.
 
 ## Adding a photo
 
-Put `<name>.webp` (1600 px wide) and `<name>-s.webp` (480 px wide) in `public/photos/`, with all
-embedded data removed, location above all. Then add the park to `data/photos.json`:
+Run `node scripts/add-photo.mjs path/to/picture.jpg gir`. It writes a large and a small copy to `public/photos/`
+with all embedded data removed, location above all, and prints their size. Then add the park to `data/photos.json`
+(create the file if it is not there):
 
 ```json
 { "gir": { "file": "gir", "alt": "A lioness on a forest track", "credit": "Ayaan Patel", "width": 1600, "height": 1067 } }
 ```
 
-Photos by anyone else also need `license`, `license_url` and `source`.
+Photos by anyone else also need `title`, `license`, `license_url` and `source`. `focus` (such as `"50% 20%"`)
+says what to keep in view when the picture is cropped. `npm run check-data` refuses a photo without its credit,
+or one that still holds its location.
 
 ## Planned next
 
 1. Accounts, visitor photo uploads with moderation (exact location removed from photos
    of endangered species), sighting reports, and a "check again now" button that
    re-reads the official site. These need a database.
-2. About 100 more parks to complete this stage, then the rest.
+2. The remaining smaller parks and sanctuaries.
 3. App Store and Play Store apps.

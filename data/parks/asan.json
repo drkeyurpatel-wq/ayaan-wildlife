@@ -1,0 +1,384 @@
+{
+  "slug": "asan",
+  "name": "Asan Conservation Reserve (Asan Barrage)",
+  "type": "conservation_reserve",
+  "designations": [
+    "Conservation Reserve",
+    "Ramsar Site",
+    "Important Bird Area"
+  ],
+  "state": "Uttarakhand",
+  "districts": [
+    "Dehradun"
+  ],
+  "center": {
+    "lat": 30.44,
+    "lng": 77.67
+  },
+  "area_sq_km": 4.44,
+  "established": 2005,
+  "summary": "A shallow lake behind a barrage where the Asan river meets the Yamuna, about 40 km west of Dehradun. It became Uttarakhand's first Ramsar wetland in 2020. Come on a winter morning to watch thousands of ducks and geese from the bank. There is no jeep safari, but the state tourism resort beside the lake runs pedal boats in a small area.",
+  "forest_types": [
+    "wetland"
+  ],
+  "forest_notes": "Open water, mudbanks and reedbeds, with farmland and riverside trees around.",
+  "flagship_species": [
+    "Ruddy Shelduck",
+    "Pallas's Fish Eagle"
+  ],
+  "mammals": [
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Golden Mahseer"
+  ],
+  "birds": {
+    "species_count": 330,
+    "resident": [
+      {
+        "name": "River Lapwing",
+        "scientific": "Vanellus duvaucelii"
+      },
+      {
+        "name": "Woolly-necked Stork",
+        "scientific": "Ciconia episcopus"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Purple Heron",
+        "scientific": "Ardea purpurea"
+      },
+      {
+        "name": "Indian Cormorant",
+        "scientific": "Phalacrocorax fuscicollis"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Egyptian Vulture",
+        "scientific": "Neophron percnopterus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau and Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Red-crested Pochard",
+        "scientific": "Netta rufina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Pochard",
+        "scientific": "Aythya ferina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Tufted Duck",
+        "scientific": "Aythya fuligula",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Wigeon",
+        "scientific": "Mareca penelope",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Mallard",
+        "scientific": "Anas platyrhynchos",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Coot",
+        "scientific": "Fulica atra",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Great Crested Grebe",
+        "scientific": "Podiceps cristatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Pallas's Fish Eagle",
+        "scientific": "Haliaeetus leucoryphus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Mongolia and the Tibetan Plateau",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://indianwetlands.in/wp-content/uploads/factsheet/Asan_Conservation_Reserve_Factsheet.pdf",
+      "https://datazone.birdlife.org/site/factsheet/asan-barrage-iba-india/text",
+      "https://www.incredibleindia.gov.in/en/uttarakhand/dehradun/asan-barrage",
+      "https://fyonli.in/places/assan-barrage",
+      "https://uttarakhandtourism.gov.in/destination/asan-bird-sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": null,
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/uttarakhand/dehradun/asan-barrage",
+      "https://uttarakhandtourism.gov.in/destination/asan-bird-sanctuary",
+      "https://fyonli.in/places/assan-barrage"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Asan Barrage and lakeside resort",
+      "lat": 30.44,
+      "lng": 77.67,
+      "zones": [
+        "Lake bank",
+        "Boating area"
+      ],
+      "nearest_railway": {
+        "name": "Dehradun",
+        "code": "DDN",
+        "distance_km": 42
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Dehradun (Jolly Grant)",
+        "iata": "DED",
+        "distance_km": 70
+      },
+      "highway": "Dehradun–Paonta Sahib highway, past Herbertpur",
+      "nearest_town": "Herbertpur"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking",
+      "boat"
+    ],
+    "slots": [
+      {
+        "name": "Birdwatching from the bank",
+        "time": "09:00–17:00",
+        "months": "All year, best for birds Nov–Feb",
+        "note": "Hours on the national tourism site. Other guides give 08:00–18:00."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "The official entry fee is not clear. Guides say entry is free, or ₹20 a person. Pedal boats and a spotting scope can be hired from the resort. Ask GMVN for the current rates.",
+    "advance_booking_window": null,
+    "first_step": "Pick a clear winter morning and bring binoculars.",
+    "booking": {
+      "official_url": "https://gmvnonline.com/room-tariff.php?trhID=1",
+      "authority": "Uttarakhand Forest Department; the resort and boats are run by GMVN (Garhwal Mandal Vikas Nigam)",
+      "note": "You do not need to book to watch birds. The link is for rooms at the state tourism resort on the lake. Ring GMVN on 0135-6913000 to ask if boats are running.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/uttarakhand/dehradun/asan-barrage",
+      "https://gmvnonline.com/room-tariff.php?trhID=1",
+      "https://gmvnonline.com/assan-nature-camp",
+      "https://uttarakhandtourism.gov.in/destination/asan-bird-sanctuary",
+      "https://fyonli.in/places/assan-barrage",
+      "https://dehraduntourism.co.in/assan-barrage-dehradun"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "GMVN Asan Conservation Resort",
+        "address": "Dhalipur, Herbertpur–Paonta Sahib road, Dehradun, Uttarakhand 248142",
+        "phone": "9568006652",
+        "website": "https://gmvnonline.com/room-tariff.php?trhID=1",
+        "note": "State tourism cottages and dormitories beside the lake. GMVN helpline: 0135-6913000."
+      },
+      {
+        "name": "GMVN Tourist Rest House, Dakpathar",
+        "address": "Dakpathar, Dehradun district",
+        "phone": "0135-6913000",
+        "website": "https://gmvnonline.com/property/dakpathar-trh",
+        "note": "State tourism rest house about 11 km from the barrage. The number is the GMVN helpline."
+      }
+    ],
+    "sources": [
+      "https://gmvnonline.com/property/asan-conservation-resort",
+      "https://gmvnonline.com/room-tariff.php?trhID=1",
+      "https://gmvnonline.com/property/dakpathar-trh",
+      "https://www.makemytrip.com/hotels/address-of-gmvn_hotel_assan_conservation_resort-details-dehradun.html",
+      "https://en.wikipedia.org/wiki/Asan_Barrage"
+    ]
+  },
+  "rules": [
+    "Keep quiet and stay back from the water's edge",
+    "Boats must stay in the marked area",
+    "Do not feed the birds",
+    "No littering",
+    "Watch for traffic: a busy highway runs across the barrage"
+  ],
+  "confidence_notes": "The official entry fee is not clear and opening hours differ between guides, so carry small cash and plan to arrive after 9 am unless GMVN tells you otherwise. The barrage is sometimes drained in winter for repairs, which sends the birds away. Fog can hide the lake in December and January. Ring GMVN before a long drive, above all if you want a boat.",
+  "research_notes": "FEE: one Dehradun travel site says ₹20, others say free, one old page says ₹250/₹500. None is official. HOURS: 9–5 (Incredible India), 8–6 and 8–5 elsewhere. BOATS: GMVN pages mention pedal boats in a limited area; a travel site quotes ₹350 for a motor boat for four, undated, and says boats stop at 5 pm and in the monsoon. An October 2026 guide refers to boating news in September and October 2026 whose content was not seen, so check. DRAINING: from the BirdLife and KBA factsheets, not a 2026 event. BIRDS: 330 species is on the ministry factsheet; the winter ducks, grebe and fish eagle are on BirdLife, Incredible India or GMVN pages. Baer's Pochard is on the factsheet but is far too rare to promise. A 2025 count found 5,225 birds of 117 species. Pallas's Fish Eagle nests nearby; no location is given on purpose. Kingfisher, months and origins are partly general knowledge. MAMMALS: the factsheet says 20 species but no list was seen. Otter is from the Ramsar summary. That summary also mentions river dolphins, which belongs to another wetland and is left out. Mahseer is on the factsheet. ESTABLISHED: 2005 is general knowledge; the barrage dates from 1967 and Ramsar listing from 21 July 2020. DISTANCES: Dehradun station 40 to 45 km, Jolly Grant 50 to 75 km (state page 70). Highway number not confirmed. The resort mobile is on GMVN's own page; a third-party page gives 08069266002.\nCHECK 2026-12-31:\n- Sound. Centre, 444.4 ha and Ramsar date (21 July 2020) confirmed. GMVN link sells rooms only, so online false is right.\n- Entry fee still unclear (free to 100). No 2026 closure found. Boats reopened on 16 October in one undated report."
+}

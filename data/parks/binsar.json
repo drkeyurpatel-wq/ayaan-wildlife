@@ -1,0 +1,385 @@
+{
+  "slug": "binsar",
+  "name": "Binsar Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary",
+    "Important Bird Area"
+  ],
+  "state": "Uttarakhand",
+  "districts": [
+    "Almora"
+  ],
+  "center": {
+    "lat": 29.71,
+    "lng": 79.76
+  },
+  "area_sq_km": 47,
+  "established": 1988,
+  "summary": "A small, quiet hill sanctuary of oak and rhododendron forest north of Almora, reaching about 2,400 m. Visitors drive in through one gate and then walk, most often the easy 2 km forest path to Zero Point for a wide view of the Himalaya. It is one of the best places in Kumaon for hill birds. There is no jeep safari.",
+  "forest_types": [
+    "montane_temperate",
+    "subtropical_pine"
+  ],
+  "forest_notes": "Oak and rhododendron on the upper slopes, with chir pine lower down. Rhododendrons flower in March and April.",
+  "flagship_species": [
+    "Indian Leopard",
+    "Himalayan Goral"
+  ],
+  "mammals": [
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Himalayan Gray Langur",
+      "scientific": "Semnopithecus schistaceus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Yellow-throated Marten",
+      "scientific": "Martes flavigula",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Red Giant Flying Squirrel",
+      "scientific": "Petaurista petaurista",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Red Fox",
+      "scientific": "Vulpes vulpes",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Serow",
+      "scientific": "Capricornis sumatraensis thar",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 200,
+    "resident": [
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Koklass Pheasant",
+        "scientific": "Pucrasia macrolopha"
+      },
+      {
+        "name": "Long-tailed Broadbill",
+        "scientific": "Psarisomus dalhousiae"
+      },
+      {
+        "name": "Rufous-bellied Woodpecker",
+        "scientific": "Dendrocopos hyperythrus"
+      },
+      {
+        "name": "Eurasian Jay",
+        "scientific": "Garrulus glandarius"
+      },
+      {
+        "name": "Himalayan Griffon",
+        "scientific": "Gyps himalayensis"
+      },
+      {
+        "name": "Blue Whistling Thrush",
+        "scientific": "Myophonus caeruleus"
+      },
+      {
+        "name": "Rufous Sibia",
+        "scientific": "Heterophasia capistrata"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "summer_visitor",
+        "months_present": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Western Ghats and peninsular India",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Ultramarine Flycatcher",
+        "scientific": "Ficedula superciliaris",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Central and peninsular India",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Western Ghats",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Black-throated Thrush",
+        "scientific": "Turdus atrogularis",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      3,
+      4,
+      5,
+      10,
+      11
+    ],
+    "sources": [
+      "https://www.binsarforestretreat.com/birds-of-binsar/",
+      "https://www.binsarforestretreat.com/binsar/",
+      "https://www.incredibleindia.gov.in/en/uttarakhand/almora/binsar-wildlife-sanctuary",
+      "https://en.wikipedia.org/wiki/Binsar_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": null,
+    "best_months": [
+      3,
+      4,
+      5,
+      10,
+      11
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/binsar-widlife-sanctuary/",
+      "https://www.kmvn.in/hotels/trh-binsar",
+      "https://www.incredibleindia.gov.in/en/uttarakhand/almora/binsar-wildlife-sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Ayarpani gate",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Zero Point trail",
+        "Forest walks"
+      ],
+      "nearest_railway": {
+        "name": "Kathgodam",
+        "code": "KGM",
+        "distance_km": 119
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Pantnagar",
+        "iata": "PGH",
+        "distance_km": 152
+      },
+      "highway": "Hill road from Almora",
+      "nearest_town": "Almora (about 22 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Gate hours in summer",
+        "time": "07:00–18:00",
+        "months": "Summer",
+        "note": "From the state tourism rest house inside. Another government page says 06:00–18:00.",
+        "in_months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "name": "Gate hours in winter",
+        "time": "08:00–17:00",
+        "months": "Winter",
+        "note": "Be inside before dark. The gate stays shut from sunset to sunrise.",
+        "in_months": [
+          11,
+          12,
+          1,
+          2
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": 150,
+        "foreigner_inr": 600,
+        "note": "The Indian rate is given by the state tourism corporation. The foreigner rate comes from 2025 travel guides. Students pay ₹75.",
+        "as_of": "State tourism page (no date given) and 2025 guides"
+      },
+      {
+        "item": "Car or tourist cab",
+        "indian_inr": 250,
+        "foreigner_inr": null,
+        "note": "Paid at the gate. An older line on the same tourism site gives ₹50 for your own car.",
+        "as_of": "State tourism page (no date given) and 2025 guides"
+      }
+    ],
+    "extra_costs": "Guides at the gate cost extra. Reports range from about ₹250 for the Zero Point walk to ₹1,000 or more for a full day, so agree the price first. Carry cash.",
+    "advance_booking_window": null,
+    "first_step": "Book your room first, then pay the entry fee at the Ayarpani gate.",
+    "booking": {
+      "official_url": "https://www.kmvn.in/hotels/trh-binsar",
+      "authority": "Uttarakhand Forest Department, Almora",
+      "note": "Entry is not booked online: you pay the forest department at the Ayarpani gate. The link is for the state tourism rest house inside the sanctuary. Two-wheelers are not allowed past the check post.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://kmvn.in/hotels/details/trh-binsar",
+      "https://www.kmvn.in/hotels/trh-binsar",
+      "https://www.kmvn.in/booking",
+      "https://www.incredibleindia.gov.in/en/uttarakhand/almora/binsar-wildlife-sanctuary",
+      "https://hotelsinhaldwani.com/blog/binsar-wildlife-sanctuary",
+      "https://discoverwithdheeraj.com/binsar-a-detailed-travel-guide/",
+      "https://thecsrjournal.in/tiger-sighting-8000-ft-binsar-wildlife-sanctuary-prompts-heightened-vigilance/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Mary Budden Estate",
+        "address": "Binsar Wildlife Sanctuary, P.O. Ayarpani, Almora, Uttarakhand 263601",
+        "phone": "+91 78271 51151",
+        "website": "https://www.marybuddenestate.com/",
+        "note": "Restored 19th-century house inside the sanctuary."
+      },
+      {
+        "name": "Binsar Forest Retreat",
+        "address": "Binsar Wildlife Sanctuary, P.O. Ayarpani, Almora, Uttarakhand 263601",
+        "phone": "+91 99020 12405",
+        "website": "https://www.binsarforestretreat.com/",
+        "note": "Small lodge inside the sanctuary, good for birds. Two-night minimum. Ring to confirm before you travel."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "KMVN Tourist Rest House, Binsar (Nanda Devi)",
+        "address": "Inside the sanctuary, about 10 km past the gate and 2 km before Zero Point",
+        "phone": "+91 86500 02537",
+        "website": "https://www.kmvn.in/hotels/trh-binsar",
+        "note": "State tourism rooms where the road ends. Central booking: +91 86500 02520."
+      }
+    ],
+    "sources": [
+      "https://marybuddenestate.com/contact",
+      "https://www.binsarforestretreat.com/getting-here/",
+      "https://www.kmvn.in/contact",
+      "https://www.kmvn.in/hotels/trh-binsar"
+    ]
+  },
+  "rules": [
+    "Leave or be indoors before the gate shuts at sunset",
+    "Two-wheelers are not allowed past the check post",
+    "Do not walk alone, above all at dawn or after dark",
+    "No fires, and never drop a cigarette in dry months",
+    "Take your rubbish back out"
+  ],
+  "confidence_notes": "A tiger was seen here in August 2026, and the forest department asked visitors not to go about alone. Ask at the gate for the latest advice and walk with a guide. Gate hours and the foreigner fee differ between guides, so arrive well before sunset and carry extra cash. Forest fires can break out from about March to June, so check locally in those months.",
+  "research_notes": "FEES: no forest department list seen. KMVN gives ₹150 a person and ₹250 a cab, and elsewhere ₹50 for a private car; guides from 2025 give ₹600 for foreigners (Holidify says ₹650) and ₹500/₹800 for medium/heavy vehicles. HOURS: KMVN 7–6 summer and 8–5 winter, also 'sunrise to sunset'; Incredible India 6–6. The months for summer and winter are our split, not KMVN's. TIGER: confirmed by the forest department around 11 August 2026 at about 8,000 ft; no later notice found. FIRE: four forest workers died in June 2024. AREA: 47.07 sq km on the forest department list, 45.59 on Wikipedia, 47.04 in older guides. MAMMALS: Wikipedia lists chital and musk deer; chital left out as doubtful at this height and musk deer because a government page calls it folklore. Wikipedia's 'pine marten' taken as yellow-throated marten. Black bear is recorded only in the past by Wikipedia. BIRDS: Kalij, broadbill, griffon, whistling thrush, sibia and verditer are on the retreat's pages; koklass and jay from Wikipedia; monal is listed by government but not expected on a normal walk. Other migrants and all months are general knowledge. DISTANCES: Kathgodam 119 km and Pantnagar 152 km are from KMVN to its rest house; others say Kathgodam is about 82 km from Mary Budden Estate. Gate point not found. Phones: retreat number is on its own site beside a staff first name and on other pages as its front desk. Grand Oak Manor and Khali Estate exist but no contact was found.\nCHECK 2026-12-31:\n- Rhesus and langur lowered from high to medium: no proof they are seen most days.\n- Student rate 75 added. 150/600 matched (one guide says 650). Tiger of August 2026 confirmed. KMVN numbers confirmed.\n- Two-wheeler ban rests on the state tourism page only."
+}

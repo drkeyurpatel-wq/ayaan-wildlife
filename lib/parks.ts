@@ -41,9 +41,11 @@ export function allParks(): Park[] {
 }
 export const getPark = (slug: string) => allParks().find((p) => p.slug === slug);
 
+const CAPTIVE = /\bin enclosures\b|\bprotected enclosure\b/i;
 export function animalsIn(p: Park): Record<string, Chance> {
   const out: Record<string, Chance> = {};
   const note = (name: string, chance: Chance) => {
+    if (CAPTIVE.test(name)) return; // the finder is for animals in the wild
     for (const a of ANIMALS) {
       if (!a.match.test(name) || a.not?.test(name)) continue;
       const had = out[a.key];
@@ -54,7 +56,7 @@ export function animalsIn(p: Park): Record<string, Chance> {
   p.mammals.forEach((m) => note(m.name, m.sighting_chance ?? "recorded"));
   p.reptiles_and_others.forEach((n) => note(n, "recorded"));
   [...p.birds.resident, ...p.birds.migratory].forEach((b) => note(b.name, "recorded"));
-  for (const a of ANIMALS) if (out[a.key] === "recorded" && p.flagship_species.some((f) => a.match.test(f) && !a.not?.test(f))) out[a.key] = "known";
+  for (const a of ANIMALS) if (out[a.key] === "recorded" && p.flagship_species.some((f) => !CAPTIVE.test(f) && a.match.test(f) && !a.not?.test(f))) out[a.key] = "known";
   return out;
 }
 
@@ -84,8 +86,8 @@ export function photoOf(slug: string): Photo | null {
 export function parkIndex(): ParkIndex[] {
   return allParks().map((p) => ({
     slug: p.slug, name: p.name, short: shortOf(p), state: p.state, type: p.type, lat: p.center.lat, lng: p.center.lng,
-    track: trackFor(p.flagship_species), forest_types: p.forest_types, flagship: p.flagship_species.slice(0, 3).map((s) => s.replace(/\s*\([^)]*\)/g, "")),
-    animals: animalsIn(p), open_months: p.season.open_months, best_months: p.season.best_months, ...(p.season.no_official_closure && { no_official_closure: true }), ...(p.season.partly_open && { partly_open: p.season.partly_open }), photo: photoOf(p.slug)?.file ?? null,
+    track: trackFor(p.flagship_species), forest_types: p.forest_types, flagship: p.flagship_species.slice(0, 3).map((s) => s.replace(/\s*\((?!in )[^)]*\)/g, "")),
+    animals: animalsIn(p), open_months: p.season.open_months, best_months: p.season.best_months, ...(p.season.no_official_closure && { no_official_closure: true }), ...(p.season.partly_open && { partly_open: p.season.partly_open }), photo: photoOf(p.slug)?.file ?? null, ...(photoOf(p.slug)?.focus && { focus: photoOf(p.slug)!.focus }),
   }));
 }
 

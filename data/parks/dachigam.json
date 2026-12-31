@@ -301,25 +301,26 @@
       7,
       8,
       9,
-      10,
       11,
       12
     ],
-    "closed_period": null,
+    "closed_period": "October: closed for the hangul's mating season (in 2026, until 31 October)",
     "best_months": [
       4,
       5,
       6,
       7,
       8,
-      9,
-      10
+      9
     ],
     "weekly_closure": "Tuesday (park closed every Tuesday, per the official booking portal)",
     "sources": [
       "http://dachigambooking-front.jkwildlife.com/dachigam/portal/login_front/main.asp?client=dachigam",
       "https://holidify.com/places/dachigam-national-park/best-time-to-visit.html",
-      "https://www.makemytrip.com/tripideas/attractions/dachigam-national-park"
+      "https://www.makemytrip.com/tripideas/attractions/dachigam-national-park",
+      "https://kashmirlife.net/srinagars-dachigam-national-park-to-remain-closed-until-october-31-456129/",
+      "https://thekashmirimages.com/2026/10/12/dachigam-closed-till-oct-31-for-hangul-rutting-season/",
+      "https://m.thewire.in/article/government/jammu-and-kashmir-30-tourist-destinations-shut-without-explanation"
     ]
   },
   "gates": [
@@ -358,7 +359,7 @@
       {
         "name": "Day visit on foot",
         "time": null,
-        "months": "All year except Tuesdays",
+        "months": "November to September, except Tuesdays",
         "note": "Sources disagree on opening (07:00/08:00/09:00/10:00) and closing (16:00/17:00). Early morning is best for hangul. Lower Dachigam takes 4–5 hours on foot; Upper Dachigam is a full-day trek."
       }
     ],
@@ -429,5 +430,6 @@
     "No refund or date change once paid"
   ],
   "confidence_notes": "Opening hours differ between sources, with starts from 07:00 to 10:00 and closing at 16:00 or 17:00, so check when you book. One site says the park closes on Fridays, but the official booking site says Tuesdays. Travel blogs quote higher entry fees than the official ones shown here. We could not confirm how far ahead you can book, or any budget or government place to stay.",
-  "research_notes": "Coordinates are approximate (not surveyed). Area: Wikipedia 141 sq km, BirdLife IBA 171.25 sq km. Entry fees are from the official portal (₹25/₹50; camera ₹100/₹200); travel blogs quote higher figures (Indians ₹50–100, foreigners ₹100–500) and one names jkforest.gov.in with a 120-day window – not confirmed, so advance_booking_window is null. Opening hours conflict (start 07:00–10:00, end 16:00–17:00) so slot time is null; one site says closed Fridays, but the official portal says Tuesdays. Hangul numbers: ~237 in a 2019 count per press. Wikipedia also lists snow leopard for the park – not included as it is unconfirmed elsewhere. Bird count 201 is the eBird hotspot total; a 2018 study recorded 134 and tourism pages say 150+. Only golden eagle, lammergeier, monal, koklass, orange bullfinch, Kashmir flycatcher and Tytler's leaf warbler were confirmed for the site in the pages seen; the other residents/migrants are regular Kashmir-valley species not confirmed at site level. Station and airport distances (22 km / 25 km) come from a single travel site; Jammu Tawi distance not found. Gate coordinates approximate. No budget stay, JKTDC or forest rest house accommodation could be verified (a JKTDC Dachigam page exists but its content was not seen)."
+  "research_notes": "Coordinates are approximate (not surveyed). Area: Wikipedia 141 sq km, BirdLife IBA 171.25 sq km. Entry fees are from the official portal (₹25/₹50; camera ₹100/₹200); travel blogs quote higher figures (Indians ₹50–100, foreigners ₹100–500) and one names jkforest.gov.in with a 120-day window – not confirmed, so advance_booking_window is null. Opening hours conflict (start 07:00–10:00, end 16:00–17:00) so slot time is null; one site says closed Fridays, but the official portal says Tuesdays. Hangul numbers: ~237 in a 2019 count per press. Wikipedia also lists snow leopard for the park – not included as it is unconfirmed elsewhere. Bird count 201 is the eBird hotspot total; a 2018 study recorded 134 and tourism pages say 150+. Only golden eagle, lammergeier, monal, koklass, orange bullfinch, Kashmir flycatcher and Tytler's leaf warbler were confirmed for the site in the pages seen; the other residents/migrants are regular Kashmir-valley species not confirmed at site level. Station and airport distances (22 km / 25 km) come from a single travel site; Jammu Tawi distance not found. Gate coordinates approximate. No budget stay, JKTDC or forest rest house accommodation could be verified (a JKTDC Dachigam page exists but its content was not seen).",
+  "alert": "\"Dachigam\" was on a July 2026 government list of places closed until 31 December 2026. It did not say which part, and permits were still being sold online in October. Check with the Wildlife Department before you travel."
 }

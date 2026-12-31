@@ -1,0 +1,495 @@
+{
+  "slug": "raimona",
+  "name": "Raimona National Park",
+  "type": "national_park",
+  "designations": [
+    "Important Bird Area (BirdLife), as part of Ripu Reserve Forest"
+  ],
+  "state": "Assam",
+  "districts": [
+    "Kokrajhar"
+  ],
+  "center": {
+    "lat": 26.66,
+    "lng": 89.98
+  },
+  "area_sq_km": 422,
+  "established": 2021,
+  "summary": "A young national park on the Bhutan border and one of the best places to look for the golden langur, a rare monkey found only in this corner of India and Bhutan. Visitors go by hired jeep with a forest guard, take short walks and stay in Bodo village homestays. It is quiet and simple, with few tourists and few facilities. Elephants, gaur and hornbills live here too.",
+  "forest_types": [
+    "moist_deciduous",
+    "terai_sal",
+    "semi_evergreen",
+    "grassland"
+  ],
+  "forest_notes": "Sal and mixed forest covers most of the park, with wetter evergreen patches, old teak plantations, grassy openings and stony riverbeds. The forest joins Buxa in West Bengal and Phibsoo in Bhutan, so elephants and other animals move between them.",
+  "flagship_species": [
+    "Golden Langur",
+    "Asian Elephant",
+    "Gaur",
+    "Great Hornbill"
+  ],
+  "mammals": [
+    {
+      "name": "Golden Langur",
+      "scientific": "Trachypithecus geei",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Malayan Giant Squirrel",
+      "scientific": "Ratufa bicolor",
+      "iucn": "NT",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Assamese Macaque",
+      "scientific": "Macaca assamensis",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Hog Deer",
+      "scientific": "Axis porcinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Dhole",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Clouded Leopard",
+      "scientific": "Neofelis nebulosa",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Mainland Serow",
+      "scientific": "Capricornis sumatraensis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Chinese Pangolin",
+      "scientific": "Manis pentadactyla",
+      "iucn": "CR",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Many kinds of butterfly"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Wreathed Hornbill",
+        "scientific": "Rhyticeros undulatus"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Grey Peacock-Pheasant",
+        "scientific": "Polyplectron bicalcaratum"
+      },
+      {
+        "name": "Collared Falconet",
+        "scientific": "Microhierax caerulescens"
+      },
+      {
+        "name": "Green Imperial Pigeon",
+        "scientific": "Ducula aenea"
+      },
+      {
+        "name": "Red-breasted Parakeet",
+        "scientific": "Psittacula alexandri"
+      },
+      {
+        "name": "Common Hill Myna",
+        "scientific": "Gracula religiosa"
+      },
+      {
+        "name": "Lesser Adjutant",
+        "scientific": "Leptoptilos javanicus"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Ibisbill",
+        "scientific": "Ibidorhyncha struthersii",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "High stony rivers of the Himalaya and Tibet",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "White Wagtail",
+        "scientific": "Motacilla alba",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Northern and central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Taiga Flycatcher",
+        "scientific": "Ficedula albicilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayan hills, moving down for winter",
+        "flyway": "Himalayan altitudinal"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raimona_National_Park",
+      "https://www.tourism.bodoland.gov.in/discover-bodoland/attractions/raimona-national-park",
+      "https://roundglasssustain.com/habitats/raimona"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "Travel guides say the park shuts for the monsoon, about June to September. No official dates are confirmed, and Bodoland Tourism simply advises against the monsoon. Phone before planning a trip in those months.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://www.tourism.bodoland.gov.in/discover-bodoland/attractions/raimona-national-park",
+      "https://kaziranganationalparkassam.in/raimona-national-park/",
+      "https://pinjillynresort.com/raimona-national-park-travel-guide/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Raimona (Western Range office)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Western Range"
+      ],
+      "nearest_railway": {
+        "name": "Gossaigaon Hat",
+        "code": "GOGH",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Kokrajhar",
+        "code": "KOJ",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Rupsi (Dhubri)",
+        "iata": "RUP",
+        "distance_km": null
+      },
+      "highway": "NH 27 to Gossaigaon, then local roads north",
+      "nearest_town": "Gossaigaon"
+    },
+    {
+      "name": "Kachugaon (Central Range office)",
+      "lat": 26.5,
+      "lng": 90.09,
+      "zones": [
+        "Central Range"
+      ],
+      "nearest_railway": {
+        "name": "Gossaigaon Hat",
+        "code": "GOGH",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Kokrajhar",
+        "code": "KOJ",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Rupsi (Dhubri)",
+        "iata": "RUP",
+        "distance_km": null
+      },
+      "highway": "NH 27 to Gossaigaon, then local roads north",
+      "nearest_town": "Gossaigaon"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Morning jeep drive or walk",
+        "time": "06:00–11:00",
+        "months": "Oct–May",
+        "note": "Best for golden langurs and birds. Times come from one travel guide. A forest guard goes with you."
+      },
+      {
+        "name": "Afternoon jeep drive or walk",
+        "time": "14:00–17:00",
+        "months": "Oct–May",
+        "note": "Times come from one travel guide. It gets dark by about 17:00 in winter."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Park entry, per person",
+        "indian_inr": 100,
+        "foreigner_inr": 500,
+        "note": "The jeep and guide are extra.",
+        "as_of": "Travel guides, undated"
+      }
+    ],
+    "extra_costs": "One guide gives about ₹2,500 for a jeep with driver and guide, but another quotes ₹500 a person. Ask for one total covering the jeep, guide, forest guard and any camera fee.",
+    "advance_booking_window": null,
+    "first_step": "Phone the Raimona Golden Langur Eco-tourism Society on 91014 66438 to arrange a jeep, guide and homestay together.",
+    "booking": {
+      "official_url": null,
+      "authority": "Kachugaon Forest Division (Assam Forest Department and Bodoland Territorial Council)",
+      "note": "There is no confirmed online booking. The village-run Raimona Golden Langur Eco-tourism Society arranges jeeps, walks and homestays (91014 66438 or 86384 85940). For the western side start at the Raimona range office, and for the centre start at Kachugaon. No special entry permit is needed for Assam.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://thehillstimes.in/assam/pegu-recommends-raimona-np-for-nature-enthusiasts-shares-key-contact-details",
+      "https://raimonagoldenlangur.org/",
+      "https://www.tourism.bodoland.gov.in/discover-bodoland/attractions/raimona-national-park",
+      "https://kaziranganationalparkassam.in/raimona-national-park/",
+      "https://pinjillynresort.com/raimona-national-park-travel-guide/",
+      "https://diversityassam.com/destinations/assam/raimona-national-park",
+      "https://india-guide.in/destinations/kokrajhar/timings",
+      "https://tripxl.com/blog/raimona-national-park",
+      "https://www.sanctuarynaturefoundation.org/article/raimona%E2%80%99s-shy-creatures",
+      "https://nenow.in/?p=525505",
+      "https://assaminfo.com/tourist-places/raimona-national-park"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Pinjillyn Resort",
+        "address": "Mothambil Chariali, Raimona National Park, Assam 783350",
+        "phone": null,
+        "website": "https://pinjillynresort.com/",
+        "note": "Small place beside the park, registered with Bodoland Tourism."
+      },
+      {
+        "name": "Hotel Omshree",
+        "address": "J.D. Road, Kokrajhar 783370",
+        "phone": null,
+        "website": null,
+        "note": "Town hotel, registered with Bodoland Tourism. The park is a long drive away."
+      },
+      {
+        "name": "Hotel Gaurang Valley",
+        "address": "J.D. Road, Kokrajhar 783370",
+        "phone": null,
+        "website": null,
+        "note": "Town hotel, registered with Bodoland Tourism. The park is a long drive away."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Asomi Raimona Homestay",
+        "address": "Near Raimona, Kokrajhar district",
+        "phone": null,
+        "website": null,
+        "note": "Registered with Bodoland Tourism. Ask the eco-tourism society to book it."
+      },
+      {
+        "name": "Himalaya Home Stay",
+        "address": "Kumguri, Mothambil, Kokrajhar district 783350",
+        "phone": null,
+        "website": null,
+        "note": "Registered with Bodoland Tourism. Ask the eco-tourism society to book it."
+      },
+      {
+        "name": "Iswary Homestay",
+        "address": "Oxiguri village, near the Western Range",
+        "phone": null,
+        "website": null,
+        "note": "Registered with Bodoland Tourism. Ask the eco-tourism society to book it."
+      }
+    ],
+    "sources": [
+      "https://www.tourism.bodoland.gov.in/registered-homestays/asomi-raimona-homestay",
+      "https://www.tourism.bodoland.gov.in/registered-homestays/himalaya-home-stay",
+      "https://www.tourism.bodoland.gov.in/registered-homestays/iswary-homestay",
+      "https://www.tourism.bodoland.gov.in/registered-hotels/pinjillyn-resort",
+      "https://www.tourism.bodoland.gov.in/registered-hotels/hotel-omshree",
+      "https://www.tourism.bodoland.gov.in/registered-hotels/hotel-gaurang-valley"
+    ]
+  },
+  "rules": [
+    "Go in only with a forest guard or local guide",
+    "Carry photo ID, as this is a border area",
+    "Do not cross towards Bhutan",
+    "Keep well back from elephants",
+    "Never feed the golden langurs"
+  ],
+  "confidence_notes": "Kokrajhar district had violence in January 2026 and more unrest in April, with the internet cut both times. Life returned to normal, but check local news and ask the eco-tourism society before you go. A man was also reported shot in 2026 during a forest operation in the Athiabari Range. Fees, safari times and the monsoon break come from travel guides, not the forest office. Carry cash and expect weak phone signal.",
+  "research_notes": "Announced 5 June and notified 8/9 June 2021. Visits are real: 3,485 Indian and 6 foreign tourists April 2023-March 2024 (Statesman). Safari windows 06:00-11:00 and 14:00-17:00 and the June-September closure are from unofficial guides and exact attribution between them is unclear; india-guide.in gives park hours 06:00-17:00. Fee ₹100/₹500 from india-guide.in and tripxl. Society phones were published by an Assam minister in a Hills Times article (about September 2024); a private guide's mobile in the same article was left out. Kachugaon point from indiamapia (26.4998, 90.0921); Raimona office coordinates not found. Distances from stations not found by gate; Rupsi airport is about 45 km from Gossaigaon Hat; flights to Guwahati and Kolkata have stopped and restarted before. Guwahati (GAU) is roughly 210-258 km. Bird total varies: 190+, 260+ and about 300 (Ripu-Chirang), so left null. The Athiabari shooting report (nenow, probably July 2026) concerns an anti-felling operation; allegation, not settled fact. A radio-collared tigress from Buxa walked into Raimona in October 2026 and was caught and moved back in early November 2026. Boundary dispute with Bhutan mentioned in Assam Tribune. Hog deer listed by Wikipedia; IUCN EN. Homestay pages show no phone numbers. Site pinjillynresort.com is the hotel's own site. Checked 31 December 2026: January 2026 violence in Kokrajhar (two dead, internet cut, Army patrols) and April 2026 unrest over an eviction drive added. No park closure found. Jeep prices conflict (assaminfo Rs 2,500 per jeep, india-guide Rs 500 per person), so no price row. Entry of 100/500 agreed by several sites, none official. Society numbers confirmed in a second news report. Centre matches Wikipedia.",
+  "alert": null
+}

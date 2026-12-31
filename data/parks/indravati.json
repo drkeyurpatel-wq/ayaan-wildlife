@@ -1,0 +1,314 @@
+{
+  "slug": "indravati",
+  "name": "Indravati Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": [
+    "National Park",
+    "Tiger Reserve",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Chhattisgarh",
+  "districts": [
+    "Bijapur"
+  ],
+  "center": {
+    "lat": 19.21,
+    "lng": 81.03
+  },
+  "area_sq_km": 2799.08,
+  "established": 1981,
+  "summary": "Indravati is a huge, remote forest in the far south of Chhattisgarh, named after the river along its edge. It was closed to tourists for decades because of armed conflict. A first jeep safari opened on 1 November 2026 on a short track from Ullur village in the outer forest. The rest of the reserve is still closed to visitors. It is a trip for people who enjoy wild places more than sure sightings, as tigers are very few.",
+  "alert": "Only a jeep track of about 9 km from Ullur village is open to visitors, and the rest of the reserve stays closed. Check current travel advice for Bijapur and phone the reserve office before you set out.",
+  "forest_types": [
+    "moist_deciduous",
+    "dry_deciduous",
+    "grassland"
+  ],
+  "forest_notes": "Moist and dry deciduous forest with teak and bamboo, and grassy patches used by wild buffalo.",
+  "flagship_species": [
+    "Wild Water Buffalo",
+    "Bengal Tiger",
+    "Common Hill Myna"
+  ],
+  "mammals": [
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Wild Water Buffalo",
+      "scientific": "Bubalus arnee",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Gaur (Indian Bison)",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Dhole (Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Giant Flying Squirrel",
+      "scientific": "Petaurista philippensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Grey Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile",
+    "Indian Rock Python",
+    "Bengal Monitor"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Common Hill Myna",
+        "scientific": "Gracula religiosa"
+      },
+      {
+        "name": "White-rumped Vulture",
+        "scientific": "Gyps bengalensis"
+      },
+      {
+        "name": "Green Avadavat",
+        "scientific": "Amandava formosa"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/indravati-national-park-and-tiger-reserve-iba-india",
+      "https://en.wikipedia.org/wiki/Indravati_Tiger_Reserve"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Closed for the monsoon from about 15 June. In 2026 all Chhattisgarh reserves stayed shut until 1 October, and the first safari here began on 1 November.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.amarujala.com/chhattisgarh/all-tiger-reserves-and-sanctuaries-in-chhattisgarh-closed-from-today-forest-safaris-banned-till-october-1-2026-06-16",
+      "https://www.patrika.com/en/raipur-news/forests-closed-to-tourists-chhattisgarh-shuts-down-forests-for-3-months-starting-today-order-issued-20669736",
+      "https://www.etvbharat.com/hi/state/tiger-walking-in-bijapur-adventure-opens-in-bastar-from-today-jungle-safari-begins-in-indravati-tiger-reserve-cts26110100503",
+      "https://www.deccanchronicle.com/nation/indravati-tiger-reserve-opens-to-tourists-after-4-decades-2000862"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Ullur safari entry",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Outer (buffer) forest at Ullur village. About 60 km from Bijapur by way of Bhopalpatnam"
+      ],
+      "nearest_railway": {
+        "name": "Dantewada",
+        "code": null,
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Raipur Junction",
+        "code": "R",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Maa Danteshwari, Jagdalpur",
+        "iata": "JGB",
+        "distance_km": null
+      },
+      "highway": "NH 63 to Bijapur, then the Bhopalpatnam road",
+      "nearest_town": "Bhopalpatnam"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep"
+    ],
+    "first_step": "Phone the reserve office in Bijapur to confirm the safari is running and to reserve a vehicle.",
+    "slots": [],
+    "prices": [
+      {
+        "item": "Jeep safari, per vehicle",
+        "indian_inr": 2000,
+        "foreigner_inr": null,
+        "note": "There is no published fee list. Agree the price when you phone.",
+        "as_of": "November 2026 news reports"
+      }
+    ],
+    "extra_costs": "Ask if the guide is included in the price.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Indravati Tiger Reserve, Chhattisgarh Forest Department",
+      "note": "There is no confirmed online booking. Call the Deputy Director in Bijapur on 07853-220268, or the Field Director in Jagdalpur on 07782-225073. Only a handful of vehicles run, so do not arrive without a reply. Carry photo ID.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.etvbharat.com/hi/state/tiger-walking-in-bijapur-adventure-opens-in-bastar-from-today-jungle-safari-begins-in-indravati-tiger-reserve-cts26110100503",
+      "https://www.deccanchronicle.com/nation/indravati-tiger-reserve-opens-to-tourists-after-4-decades-2000862",
+      "https://www.amarujala.com/chhattisgarh/bijapur/bijapur-on-the-path-to-tourism-districts-first-jungle-safari-to-begin-from-november-1st-bijapur-news-c-1-1-noi1491-4891976-2026-10-31",
+      "https://www.haribhoomi.com/state-local/chhattishgarh/news/indravati-tiger-reserve-jungle-safari-bijapur-wildlife-tourism-forest-adventure-124776",
+      "https://www.abernews.in/2026/11/blog-post_968.html",
+      "https://www.forest.cg.gov.in/directory/post/2632",
+      "https://ntca.gov.in/contact-us/",
+      "https://mediasaheb.com/jungle-safari-to-begin-in-bastars-indravati-tiger-reserve-after-30-years/",
+      "https://bijapur.gov.in/en/how-to-reach/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Government rest house, Bijapur",
+        "address": "Bijapur, Chhattisgarh",
+        "phone": null,
+        "website": "https://bijapur.gov.in/en/accommodation/",
+        "note": "You need permission from the district administration. The district website suggests Dantewada or Jagdalpur if you cannot get it."
+      }
+    ],
+    "sources": [
+      "https://bijapur.gov.in/en/accommodation/"
+    ]
+  },
+  "rules": [
+    "Stay on the approved safari track",
+    "Go only with the local guide and driver",
+    "Do not enter other parts of the reserve",
+    "Carry photo ID",
+    "No littering"
+  ],
+  "confidence_notes": "Safari hours are not published, so ask for them when you phone. News reports give ₹2,000 for a vehicle, but there is no official list, so agree the price before you go. The safari is new and small, and it can stop at short notice. Rooms near the entry are very limited, so fix your stay first. We could not confirm a reopening date for October, so plan for November onwards.",
+  "research_notes": "Opened 1 Nov 2026 by the forest minister (online launch). End of the track is named Dandaparti in some reports and Undlaparti in others. A 33 km route was identified, 9 km in use. Vehicles: four gypsies (ETV) or one gypsy and three 'Maharani' vehicles (state press note carried by several outlets, with 3,500 and 5,000 per round; other papers tie 3,500/5,000 to Achanakmar's Kenwchi gate). 'About 40 years' and '30 years' both appear for the closure. Tigers: about six by state figures. No hours, portal or tourism phone found; the two office numbers come from the state forest directory and NTCA. NTCA's 2021-22 report prints 0771-225073 for the same office. Wikipedia lists Asian Elephant; left out as doubtful. An Indian Wolf was photographed in December 2026 (ETV). Wild buffalo location detail left out on purpose. Bird total of 238 in a Bastar study could not be tied to this reserve. Ullur coordinates and Dantewada station code not found; Dantewada is about 87 km from Bijapur town. Bijapur's site says NH 63; NH 163 starts at Bhopalpatnam per Wikipedia. Mugger, python and monitor from general knowledge. No named hotel with a confirmed phone found in Bijapur.\nChecked 2026-12-31: ₹2,000 per gypsy confirmed in two Hindi reports. The ₹3,500 and ₹5,000 figures are tied to Achanakmar by Patrika, so they are no longer shown to visitors.\nChecked 2026-12-31: Madded range name removed from the gate as it was not confirmed for Ullur. Langur lowered to medium, no evidence of daily sightings on the new track.\nChecked 2026-12-31: both office phones confirmed (state forest directory, NTCA). Safari still running in December 2026 (Haribhoomi)."
+}

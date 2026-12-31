@@ -1,0 +1,379 @@
+{
+  "slug": "ratanmahal",
+  "name": "Ratanmahal Sloth Bear Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Gujarat",
+  "districts": [
+    "Dahod"
+  ],
+  "center": {
+    "lat": 22.58,
+    "lng": 74.11
+  },
+  "area_sq_km": 55.65,
+  "established": 1982,
+  "summary": "Hilly teak and bamboo forest on the Madhya Pradesh border, with the largest sloth bear population in Gujarat. There is no jeep safari. Visitors walk forest trails with a guide, trek to a waterfall and look for birds, often staying at a forest camp. A wild male tiger has lived here since February 2025, the first in Gujarat for about 30 years, but visitors should not expect to see it.",
+  "forest_types": [
+    "dry_deciduous",
+    "moist_deciduous"
+  ],
+  "forest_notes": "Dry teak forest at the foot of the hills, with mixed deciduous forest, dry bamboo and many mahuda trees higher up. The Panam river flows nearby.",
+  "flagship_species": [
+    "Sloth Bear",
+    "Bengal Tiger",
+    "Indian Leopard"
+  ],
+  "mammals": [
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Small Indian Civet",
+      "scientific": "Viverricula indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Honey Badger (Ratel)",
+      "scientific": "Mellivora capensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Cobra",
+    "Common Krait",
+    "Russell's Viper",
+    "Saw-scaled Viper",
+    "Bamboo Pit Viper"
+  ],
+  "birds": {
+    "species_count": 147,
+    "resident": [
+      {
+        "name": "Rufous Treepie",
+        "scientific": "Dendrocitta vagabunda"
+      },
+      {
+        "name": "White-bellied Drongo",
+        "scientific": "Dicrurus caerulescens"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "Indian Paradise Flycatcher",
+        "scientific": "Terpsiphone paradisi"
+      },
+      {
+        "name": "Black-hooded Oriole",
+        "scientific": "Oriolus xanthornus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "The Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Red-breasted Flycatcher",
+        "scientific": "Ficedula parva",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Eastern Europe and western Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Southern India and Sri Lanka",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://forests.gujarat.gov.in/ratanmahal-sanctuary.htm",
+      "https://en.wikipedia.org/wiki/Ratanmahal_Wildlife_Sanctuary",
+      "https://threatenedtaxa.org/index.php/JoTT/article/view/6259"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "The Forest Department gives the visiting season as October to May. Gujarat's sanctuaries usually close from 16 June to 15 October. In 2026 they reopened early, on 9 October.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://deshgujarat.com/2026/10/07/all-wildlife-sanctuaries-and-national-parks-in-gujarat-to-reopen-for-tourists-on-october-9/",
+      "https://deshgujarat.com/2025/06/12/all-sanctuaries-national-parks-in-gujarat-to-remain-shut-for-tourists-during-monsoon/",
+      "https://forests.gujarat.gov.in/ratanmahal-sanctuary.htm",
+      "https://gujarattourism.com/central-zone/dahod/ratanmahal-sloth-bear-sanctuary.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Kanjeta side",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Forest trails and waterfall walk"
+      ],
+      "nearest_railway": {
+        "name": "Dahod",
+        "code": "DHD",
+        "distance_km": 55
+      },
+      "major_railway": {
+        "name": "Vadodara Junction",
+        "code": "BRC",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Vadodara Airport",
+        "iata": "BDQ",
+        "distance_km": 130
+      },
+      "highway": null,
+      "nearest_town": "Devgadh Baria (30 to 42 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visiting hours (winter)",
+        "time": "07:00–17:00",
+        "months": "Oct – Feb",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "note": "From a travel guide, not an official page. Confirm by phone."
+      },
+      {
+        "name": "Visiting hours (summer)",
+        "time": "06:00–18:00",
+        "months": "Mar – May",
+        "in_months": [
+          3,
+          4,
+          5
+        ],
+        "note": "From a travel guide, not an official page. Confirm by phone."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "No official entry fee is published, and travel sites give very different amounts. Carry cash for entry, vehicle and guide charges.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://ecotourismforest.gujarat.gov.in/",
+      "authority": "Gujarat Forest Department, Bariya Division",
+      "note": "The official portal takes bookings for the Udhalmahuda forest camp, not for entry or guided walks. For those, phone the Bariya forest office on 02678-220425.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "first_step": "Phone the Bariya forest office on 02678-220425 to ask which trails are open.",
+    "sources": [
+      "https://forests.gujarat.gov.in/ratanmahal-sanctuary.htm",
+      "https://gujarattourism.com/central-zone/dahod/ratanmahal-sloth-bear-sanctuary.html",
+      "https://ecotourismforest.gujarat.gov.in/",
+      "https://traveltriangle.com/blog/ratanmahal-sloth-bear-sanctuary/",
+      "https://deshgujarat.com/2025/12/26/gujarat-reinstated-as-tiger-present-state-after-three-decades",
+      "https://deshgujarat.com/2026/10/31/gujarat-to-build-two-5-hectare-enclosures-for-tigresses-at-ratanmahal-forest/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Jambughoda Palace",
+        "address": "Post Office Jambughoda, Dist. Panchmahal, Gujarat",
+        "phone": "079844 82272",
+        "website": null,
+        "note": "Heritage hotel some distance away, near Jambughoda sanctuary."
+      },
+      {
+        "name": "Dowlat Villas Palace",
+        "address": "Devgadh Baria, Dahod, Gujarat",
+        "phone": "+91 98255 00306",
+        "website": null,
+        "note": "Heritage stay in the nearest sizeable town."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Tribhuvan",
+        "address": "Station Road, Burhani Society, Dahod, Gujarat 389151",
+        "phone": "+91 98245 21057",
+        "website": null,
+        "note": "Phone comes from a local directory, so confirm before you travel."
+      },
+      {
+        "name": "Hotel Avantika",
+        "address": "NH 59, Jalat, Dahod, Gujarat 389154",
+        "phone": "+91 97370 34725",
+        "website": null,
+        "note": "Phone comes from a local directory, so confirm before you travel."
+      },
+      {
+        "name": "Shree Mahalaxmi Inn",
+        "address": "Opposite Dr Khurana Hospital, Station Road, Dahod, Gujarat 389151",
+        "phone": null,
+        "website": null,
+        "note": "No phone number is listed here."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Udhalmahuda Eco Campsite (Forest Department)",
+        "address": "Udhalmahuda, Ratanmahal area, Dahod, Gujarat",
+        "phone": "78630 35699",
+        "website": "https://ecotourismforest.gujarat.gov.in/",
+        "note": "Forest camp with a lake view and watchtower. Book on the official portal."
+      },
+      {
+        "name": "Kanjeta Eco Campsite (Forest Department)",
+        "address": "Kanjeta, Dahod, Gujarat",
+        "phone": "0265-2425136",
+        "website": null,
+        "note": "Cottages, tents and a nature trail. The number is for the Chief Conservator of Forests in Vadodara."
+      },
+      {
+        "name": "Kevdi Eco Campsite (Forest Department)",
+        "address": "On the road between Jambughoda and Ratanmahal sanctuaries, Gujarat",
+        "phone": null,
+        "website": "https://ecotourismforest.gujarat.gov.in/",
+        "note": "The official portal lists an air-conditioned room at ₹2,400 and a bamboo hut at ₹1,900 for two. There is another Kevdi camp near Surat, so check you have the right one."
+      }
+    ],
+    "sources": [
+      "https://gujarattourism.com/accommodation/heritage-hotel/jambughoda-palace--jambughoda.html",
+      "https://www.outlookindia.com/traveller/destinations/gujarat-state-secrets/",
+      "https://yappe.in/gujarat/dahod/hotel-tribhuvan/161194",
+      "https://yappe.in/gujarat/dahod/hotel-avantika/532027",
+      "https://www.hotels.com/ho4052376800",
+      "https://ecotourismforest.gujarat.gov.in/",
+      "https://gujarattourism.com/central-zone/dahod/kanjeta-eco-campsite.html",
+      "https://darpan.blog/travel/kanjeta-eco-campsite-near-ratanmahal-sloth-bear-sanctuary/",
+      "https://ecotourismforest.gujarat.gov.in/home/content?strmenuid=6HizLYLgB2zw5%2FEXqTxBDw%3D%3D&strsiteid=skCcwdSaa3Fl6c65vqkrOA%3D%3D"
+    ]
+  },
+  "rules": [
+    "Walk only with a guide and only in daylight",
+    "Stay in a group and keep children close",
+    "Never approach a bear, above all a mother with cubs",
+    "Do not leave the trail to look for the tiger",
+    "No littering"
+  ],
+  "confidence_notes": "A tiger now lives here and enclosures for tigresses are planned, so some trails may be shut at short notice. Phone the Bariya forest office before you travel. Entry fees and visiting hours are not officially published, and travel sites disagree. Dahod and Vadodara are both a long drive, so plan to stay the night.",
+  "research_notes": "STATUS: NTCA confirmed the tiger in December 2025. The state wants to bring in tigresses; enclosures near Sagtala not yet built in October 2026. Not a notified tiger reserve. No published tourist restriction found. COORDINATES: from Wikipedia. FEES: 30 per person, 50/200 Indian/foreigner, none, or 1,000 per vehicle, by different blogs; all left out. HOURS: traveltriangle only; another blog says 05:00–19:00. SEASON: Forest Department and Gujarat Tourism say October to May; statewide closure starts 16 June, so early June is uncertain and left closed. DISTANCES: Dahod 55 to 70 km, Vadodara airport 130 to 170 km. Station codes DHD and BRC and IATA BDQ from general knowledge. PORTAL: Udhalmahuda has a Book Now button; contact 78630 35699 is on the portal. A private mobile for a Kanjeta contact was left out. Kevdi: old blog gives Chhota Udepur division 02669-232032. Naldha waterfall walk is about 5 km (travel guide). BIRDS: 147 species from Singh (2002), quoted in a Journal of Threatened Taxa paper on Gujarat birds; resident names from Wikipedia and Forest Department pages; the three migrants are typical and unconfirmed. Migrant months and origins are standard ornithological knowledge, not from a page about this site. SECOND CHECK (31 Dec 2026): langur lowered from high to medium, no source for daily sightings. Wikipedia's page text holds no coordinates now, so the centre is approximate. Wikipedia says enclosure work began in November 2026; DeshGujarat (31 Oct) expected about three months' delay. No tourist restriction found."
+}

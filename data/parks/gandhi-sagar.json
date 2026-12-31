@@ -1,0 +1,376 @@
+{
+  "slug": "gandhi-sagar",
+  "name": "Gandhi Sagar Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Project Cheetah release site",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Madhya Pradesh",
+  "districts": [
+    "Mandsaur",
+    "Neemuch"
+  ],
+  "center": {
+    "lat": 24.58,
+    "lng": 75.71
+  },
+  "area_sq_km": 368.62,
+  "established": 1974,
+  "summary": "Gandhi Sagar is a rocky plateau above the Chambal river and a huge reservoir, on the border with Rajasthan. Visitors come for the lake, vultures, water birds and gorge views, with forest drives or guided walks arranged through a resort or the forest staff. Cheetahs have been released here since April 2025, but they live in a large fenced area. No regular cheetah safari for visitors has been confirmed, so do not travel only to see one.",
+  "forest_types": [
+    "dry_deciduous",
+    "grassland",
+    "wetland"
+  ],
+  "forest_notes": "Dry forest of khair, salai, kardhai, dhawda and tendu on flat rocky land, with grassland and the reservoir shore.",
+  "flagship_species": [
+    "Cheetah (in a large fenced area)",
+    "Indian Vulture",
+    "Mugger Crocodile"
+  ],
+  "mammals": [
+    {
+      "name": "Cheetah (in a large fenced area)",
+      "scientific": "Acinonyx jubatus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Dhole (Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Caracal",
+      "scientific": "Caracal caracal",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Chinkara (Indian Gazelle)",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Grey Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile",
+    "Freshwater turtles"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Indian Vulture",
+        "scientific": "Gyps indicus"
+      },
+      {
+        "name": "White-rumped Vulture",
+        "scientific": "Gyps bengalensis"
+      },
+      {
+        "name": "Red-headed Vulture",
+        "scientific": "Sarcogyps calvus"
+      },
+      {
+        "name": "Egyptian Vulture",
+        "scientific": "Neophron percnopterus"
+      },
+      {
+        "name": "Brown Fish Owl",
+        "scientific": "Ketupa zeylonensis"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Great Cormorant",
+        "scientific": "Phalacrocorax carbo"
+      },
+      {
+        "name": "River Tern",
+        "scientific": "Sterna aurantia"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and the Tibetan plateau",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "http://datazone.birdlife.org/site/factsheet/gandhi-sagar-wildlife-sanctuary-and-reservoir-iba-india/details",
+      "https://ntca.gov.in/assets/uploads/Reports/Others/GWLS_Cheetah_Action_PLan_2024_Low_Res.pdf",
+      "https://www.natureinfocus.in/travel/gandhi-sagar-wildlife-sanctuary/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "No official closing dates are confirmed. Rain can cut off some parts from July to September.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/madhya-pradesh/mandsaur/gandhi-sagar-sanctuary",
+      "https://www.natureinfocus.in/travel/gandhi-sagar-wildlife-sanctuary/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Rampura side",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Western approach from Neemuch district"
+      ],
+      "nearest_railway": {
+        "name": "Neemuch",
+        "code": null,
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Kota Junction",
+        "code": "KOTA",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Maharana Pratap Airport, Udaipur",
+        "iata": "UDR",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Rampura"
+    },
+    {
+      "name": "Bhanpura and Gandhi Sagar dam side",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Eastern approach, closest to the dam, the lake and the resorts"
+      ],
+      "nearest_railway": {
+        "name": "Bhawani Mandi",
+        "code": null,
+        "distance_km": 34
+      },
+      "major_railway": {
+        "name": "Kota Junction",
+        "code": "KOTA",
+        "distance_km": 104
+      },
+      "nearest_airport": {
+        "name": "Maharana Pratap Airport, Udaipur",
+        "iata": "UDR",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Bhanpura"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "walking",
+      "boat"
+    ],
+    "first_step": "Ask your resort or the forest office to arrange permission and a vehicle before you travel.",
+    "slots": [],
+    "prices": [],
+    "extra_costs": "Fees are not published. Ask for the full price of the vehicle, guide and entry before you agree.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Madhya Pradesh Forest Department (sanctuary office)",
+      "note": "There is no confirmed online booking for a sanctuary visit. Permission comes from the sanctuary superintendent or range officer. The Forest Retreat and the state tourism resort can help their guests. For lake boats, ask the resort or the state tourism helpline, 1800 233 7777. The dam is a restricted area and needs its own permission.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.natureinfocus.in/travel/gandhi-sagar-wildlife-sanctuary/",
+      "https://www.incredibleindia.gov.in/en/madhya-pradesh/mandsaur/gandhi-sagar-sanctuary",
+      "https://www.mptourism.com/water-sports-destination-in-madhya-pradesh.html",
+      "https://neemuch.nic.in/en/tourist-place/gandhisagar-dam/",
+      "https://www.etvbharat.com/hi/!state/mandsaur-gandhi-sagar-forest-retreat-adventure-tourism-water-sport-activities-safari-sanctuary-enjoy-like-goa-madhya-pradesh-news-mps25091003778",
+      "https://www.patrika.com/mandsaur-news/cm-mohan-yadav-release-female-cheetah-to-gandhi-sagar-wildlife-sanctuary-named-radha-20922375",
+      "https://www.etvbharat.com/hi/state/mohan-yadav-neemuch-gandhi-sagar-sanctuary-cheetah-ccb2-released-tourist-jungle-safari-mps26092103753",
+      "https://www.mptourism.com/gandhisagar-forest-retreat.htm"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Gandhisagar Forest Retreat",
+        "address": "Gandhi Sagar, Mandsaur district, Madhya Pradesh",
+        "phone": "+91 78087 80899",
+        "website": "https://gandhisagarforestretreat.com/",
+        "note": "Tents and cottages by the lake with boating and forest trips. Second number: +91 77778 33400."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "MPT Hinglaj Resort",
+        "address": "Gandhi Sagar, Mandsaur district, Madhya Pradesh",
+        "phone": "+91 70245 13654",
+        "website": "https://mpstdc.com/accommodation/Gandhi%20Sagar/MPT-Hinglaj-Resort-GandhiSagar",
+        "note": "State tourism resort by the reservoir."
+      },
+      {
+        "name": "Gandhi Sagar Eco Jungle Camp",
+        "address": "Gandhi Sagar sanctuary, Madhya Pradesh",
+        "phone": null,
+        "website": "https://ecotourism.mponline.gov.in/destinations/explore/gandhi-sagar",
+        "note": "Tents run by the state eco-tourism board. The rates online are old, so check that it is open."
+      }
+    ],
+    "sources": [
+      "https://www.mptourism.com/gandhisagar-forest-retreat.htm",
+      "https://www.mptourism.com/accomodation.php",
+      "https://mpstdc.com/accommodation/Gandhi%20Sagar/MPT-Hinglaj-Resort-GandhiSagar",
+      "https://ecotourism.mponline.gov.in/destinations/explore/gandhi-sagar"
+    ]
+  },
+  "rules": [
+    "Get permission before entering the forest",
+    "Do not go near the cheetah enclosure",
+    "Keep away from vulture cliffs",
+    "Stay back from the water edge because of crocodiles",
+    "No littering"
+  ],
+  "confidence_notes": "Entry fees, safari hours and gate details are not published in one official place, so settle them by phone before you set out. Resorts advertise forest safaris, but we could not confirm that any of them reach the cheetah area. Permission rules come from a guide a few years old and may be stricter since the cheetahs arrived. Roads can be difficult in heavy rain, so avoid July to September.",
+  "research_notes": "Centre from Wikipedia/Wikidata (24.583, 75.712); KBA site gives 24.60, 75.68 for a wider area. Established: 1974 notified with 1983 addition; one Wikipedia list says 1981. Cheetahs: two males (Apr 2025), female Dheera (Sep 2025), female CCB-2 'Radha' (20 Sep 2026), in a 64 sq km fence. Amar Ujala, 2 Dec 2026, says direct cheetah viewing is not necessarily available. ETV 2025 and FPJ April 2026 mention jungle safaris from the retreat without price or booking route. The state announced a vulture walking safari that includes Gandhi Sagar (Free Press Journal); not shown as start was not confirmed. The common MP safari hours from Oct 2026 are said to cover sanctuaries but Gandhi Sagar was not named, so slots left empty. Station codes for Neemuch and Bhawani Mandi not sourced. Bhawani Mandi is 34 km from Hinglaj Resort and 49 km from the Forest Retreat; Kota 104 km is from the retreat. Indore airport is 314 km from the retreat. The two 'gates' are gateway towns, not confirmed ticket gates; no coordinates. Migrant names are typical of the reservoir, not from a checklist; BirdLife says waterbirds may pass 20,000. The retreat's two phone numbers are from two MP Tourism pages. Closure: one secondary source says open all year.\nChecked 2026-12-31: boat phone +91 99538 10566 removed. It came from an old MP Tourism page (about 2020) and its owner was unclear. State helpline used instead.\nChecked 2026-12-31: cheetah labelled as living in a fenced area. Amar Ujala, 2 Dec 2026, confirms four cheetahs and no assured viewing.\nChecked 2026-12-31: Hinglaj Resort phone and centre confirmed. No official booking page found, so official_url stays null."
+}

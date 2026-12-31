@@ -1,0 +1,432 @@
+{
+  "slug": "mahananda",
+  "name": "Mahananda Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary (1959)",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "West Bengal",
+  "districts": [
+    "Darjeeling"
+  ],
+  "center": {
+    "lat": 26.83,
+    "lng": 88.42
+  },
+  "area_sq_km": 159,
+  "established": 1959,
+  "summary": "Foothill forest between the Teesta and Mahananda rivers, just outside Siliguri. Elephants pass through it on their yearly journeys. From Sukna, visitors drive a short forest route with a guide, often in their own hired car. Birdwatchers go to Latpanchar village on the northern edge to look for hornbills with a local guide.",
+  "forest_types": [
+    "terai_sal",
+    "moist_deciduous",
+    "semi_evergreen",
+    "subtropical_pine"
+  ],
+  "forest_notes": "Sal and riverside forest near Sukna, climbing to wetter hill forest at about 1,500 m.",
+  "flagship_species": [
+    "Asian Elephant",
+    "Rufous-necked Hornbill"
+  ],
+  "mammals": [
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Malayan Giant Squirrel",
+      "scientific": "Ratufa bicolor",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Himalayan Serow",
+      "scientific": "Capricornis sumatraensis thar",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Clouded Leopard",
+      "scientific": "Neofelis nebulosa",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Binturong",
+      "scientific": "Arctictis binturong",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 243,
+    "resident": [
+      {
+        "name": "Rufous-necked Hornbill",
+        "scientific": "Aceros nipalensis"
+      },
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "Black-naped Monarch",
+        "scientific": "Hypothymis azurea"
+      },
+      {
+        "name": "Jerdon's Baza",
+        "scientific": "Aviceda jerdoni"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Scarlet Minivet",
+        "scientific": "Pericrocotus speciosus"
+      },
+      {
+        "name": "Red-headed Trogon",
+        "scientific": "Harpactes erythrocephalus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Ibisbill",
+        "scientific": "Ibidorhyncha struthersii",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "High Himalayan rivers",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "White-capped Redstart",
+        "scientific": "Phoenicurus leucocephalus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Higher Himalayan streams",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Asian Emerald Cuckoo",
+        "scientific": "Chrysococcyx maculatus",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Winters in South-east Asia",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mahananda_Wildlife_Sanctuary",
+      "https://datazone.birdlife.org/site/factsheet/mahananda-wildlife-sanctuary-iba-india",
+      "https://www.incredibleindia.gov.in/en/west-bengal/siliguri/mahananda-wildlife-sanctuary",
+      "https://offbeatpeak.com/destination/latpanchar-birding-guide/",
+      "https://zenodo.org/records/8312535"
+    ]
+  },
+  "season": {
+    "open_months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "16 June – 15 September every year (monsoon)",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://northbengaltourism.com/mahananda-wildlife-sanctuary/",
+      "https://offbeatpeak.com/destination/latpanchar-birding-guide/",
+      "https://www.millenniumpost.in/bengal/bengal-forests-reopen-for-tourists-after-monsoon-break-entry-fee-restored-676286",
+      "https://www.millenniumpost.in/bengal/tourist-activities-in-natl-parks-wildlife-sanctuaries-suspended-for-3-months-568005"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Sukna (Nature Interpretation Centre)",
+      "lat": 26.79,
+      "lng": 88.36,
+      "zones": [
+        "Sukna forest route"
+      ],
+      "nearest_railway": {
+        "name": "Sukna",
+        "code": "SN",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bagdogra (Siliguri)",
+        "iata": "IXB",
+        "distance_km": 28
+      },
+      "highway": "NH 110",
+      "nearest_town": "Siliguri (13 km)"
+    },
+    {
+      "name": "Latpanchar village",
+      "lat": 26.91,
+      "lng": 88.41,
+      "zones": [
+        "Northern edge, birdwatching"
+      ],
+      "nearest_railway": {
+        "name": "Siliguri Junction",
+        "code": "SGUJ",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bagdogra (Siliguri)",
+        "iata": "IXB",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Kurseong"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Forest drive from Sukna",
+        "time": null,
+        "months": "16 Sep – 15 Jun",
+        "note": "About 8 km, taking two to three hours. Trips are not regular and the times differ between guides, so call or visit Sukna first."
+      },
+      {
+        "name": "Birdwatching at Latpanchar",
+        "time": null,
+        "months": "Oct–May",
+        "note": "Mornings are best. Walk with a local bird guide and stay well back from any hornbill."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry fee at Sukna, per person",
+        "indian_inr": 150,
+        "foreigner_inr": 500,
+        "note": "Fees came back in September 2026. The new Mahananda rate is not published, so ask at Sukna.",
+        "as_of": "Indian rate from the 2023 state list, foreign rate from the national tourism site"
+      },
+      {
+        "item": "Vehicle entry at Sukna",
+        "indian_inr": 400,
+        "foreigner_inr": 400,
+        "note": "For the car or jeep you bring.",
+        "as_of": "National tourism site, undated"
+      },
+      {
+        "item": "Guide at Sukna",
+        "indian_inr": 250,
+        "foreigner_inr": 250,
+        "note": "You must take a guide.",
+        "as_of": "National tourism site, undated"
+      },
+      {
+        "item": "Bird guide at Latpanchar, per day",
+        "indian_inr": 1200,
+        "foreigner_inr": 1200,
+        "note": "Reported as ₹700–1,200.",
+        "as_of": "2026 travel guide"
+      }
+    ],
+    "extra_costs": "Camera ₹100. Hiring a car from Siliguri is extra.",
+    "advance_booking_window": null,
+    "first_step": "Hire a car in Siliguri, then buy your entry ticket and take a guide at the Nature Interpretation Centre in Sukna.",
+    "booking": {
+      "official_url": null,
+      "authority": "West Bengal Forest Department, Darjeeling Wildlife Division, Sukna",
+      "note": "There is no official online booking. Tickets and guides are arranged at the Nature Interpretation Centre in Sukna. The office may not have a jeep for you, so bring a hired car. Bring original photo ID. The bus safari and elephant rides described on some websites have stopped.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/west-bengal/siliguri/mahananda-wildlife-sanctuary",
+      "https://www.millenniumpost.in/bengal/hike-in-rates-jungle-trips-to-cost-more-from-now-532779",
+      "https://www.millenniumpost.in/bengal/bengal-forests-reopen-for-tourists-after-monsoon-break-entry-fee-restored-676286",
+      "https://uttarbangasambad.com/west-bengal-forest-entry-fee-reintroduced/",
+      "https://www.darjeeling-tourism.com/darj_000093.htm",
+      "https://wbtourism.gov.in/Wildlife/details?template_id=1&id=63d81045e4bbd858c20633d5",
+      "https://www.wildbengal.com/mahananda-wls.php",
+      "https://northbengaltourism.com/mahananda-wildlife-sanctuary/",
+      "https://gotirupati.com/mahananda-wildlife-sanctuary/",
+      "https://offbeatpeak.com/destination/latpanchar-birding-guide/",
+      "https://offbeatpeak.com/destination/latpanchar-birding-village-guide/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "MAYFAIR Tea Resort, Siliguri",
+        "address": "New Chumta More, Sukna, West Bengal 734001",
+        "phone": "+91 353 666 0101",
+        "website": "https://www.mayfairhotels.com/tea-resort-siliguri/",
+        "note": "Large resort in a tea garden near the Sukna entrance."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Mainak Tourism Property (WBTDCL)",
+        "address": "Hill Cart Road, Pradhan Nagar, Siliguri 734003",
+        "phone": "+91 97330 08780",
+        "website": "https://wbtdcl.wb.gov.in/",
+        "note": "State tourism hotel in Siliguri. The number comes from a directory. State tourism helpline: 1800 212 1655."
+      },
+      {
+        "name": "Hornbill Nest homestay",
+        "address": "Latpanchar, Darjeeling district",
+        "phone": null,
+        "website": null,
+        "note": "Simple stay for birdwatchers, on the national rural homestay list."
+      }
+    ],
+    "sources": [
+      "https://www.mayfairhotels.com/tea-resort-siliguri/contact-us.html",
+      "https://www.indiacustomercare.com/west-bengal-tourism-devt-corp-ltd-contact-no-033-2358-5189",
+      "https://rural.tourism.gov.in/Hornbill-Nest-Bunglow-homestay.html",
+      "https://www.darjeeling-tourism.com/darj_000157.htm",
+      "https://wbtourism.gov.in/contact-us"
+    ]
+  },
+  "rules": [
+    "Take a guide on the forest drive",
+    "Stay in the vehicle",
+    "No picnics or river crossings into the forest near Gulma",
+    "Never crowd or play calls to hornbills",
+    "Give way to elephants",
+    "Carry original photo ID"
+  ],
+  "confidence_notes": "Forest drives from Sukna do not run on a fixed timetable and may not run every day. Ask at Sukna or through your hotel the day before. Prices are older than the September 2026 change, so carry extra cash. Latpanchar guides say there is no ticket counter there, but follow your guide on where you may walk.",
+  "research_notes": "COORDINATES: Wikipedia's centre point (26.48, 88.26) falls south of Siliguri, so an approximate centre is used; Sukna and Latpanchar points are approximate too. FEES: ₹150 per person from the 2023 state order; Incredible India shows ₹120 Indian, ₹500 foreign, vehicle ₹400, guide ₹250, camera ₹100; another site (about 2023) shows ₹100, ₹100, ₹150. Uttarbanga Sambad (Sept 2026) says a ₹200 fee in protected forests but does not name Mahananda. Foreign vehicle and guide rate assumed the same. TIMES conflict: 08:00 to 16:00, 06:15 to 16:30, and morning plus afternoon, so left out. Bus safari began in 2021 and was reported discontinued after December 2022; Incredible India still lists it at ₹300. The hill railway's own Jungle Safari toy train through Sukna restarted in January 2026 and stopped after a July 2026 landslide; no news of a restart, so left out. OFFICE numbers from about 2014: Darjeeling Wildlife Division 0354 2257314, Sukna range 0353 2573323; too old to show. SPECIES COUNT: 243 (West Bengal tourism style source), over 300 (Incredible India). Tiger is claimed historically, left out. Ibisbill is from BirdLife; other migrants and months are regional knowledge. No homestay phone could be tied to one property. NH 110 from general knowledge. CHECK 31 Dec 2026: centre kept: Wikipedia's point is wrong (south of Siliguri). ₹150 confirmed by the 2023 state order; ₹120 on the national site. No official booking site found. Mainak number is only in a third-party directory, so this is now stated. A bridge inside the sanctuary broke in June 2026; it affects patrols, no visitor closure reported."
+}

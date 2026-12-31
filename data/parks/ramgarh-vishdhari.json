@@ -1,0 +1,348 @@
+{
+  "slug": "ramgarh-vishdhari",
+  "name": "Ramgarh Vishdhari Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve (notified 16 May 2022)",
+    "Wildlife Sanctuary since 1982"
+  ],
+  "state": "Rajasthan",
+  "districts": [
+    "Bundi",
+    "Bhilwara",
+    "Kota"
+  ],
+  "center": {
+    "lat": 25.57,
+    "lng": 75.9
+  },
+  "area_sq_km": 1501.89,
+  "established": 1982,
+  "summary": "Hilly dry forest around the old town of Bundi, on the tiger corridor between Ranthambore and Mukundra. You go out by jeep on set routes in the buffer, the outer part of the reserve. A small number of tigers live here, but most drives show deer, antelope and birds instead. It pairs well with a day at Bundi's fort and stepwells.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub",
+    "grassland"
+  ],
+  "forest_notes": "Dry deciduous forest on low hills, with scrub, grassland and small reservoirs. The Mej river runs through the reserve.",
+  "flagship_species": [
+    "Bengal Tiger",
+    "Indian Leopard",
+    "Sloth Bear"
+  ],
+  "mammals": [
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chinkara (Indian Gazelle)",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 150,
+    "resident": [
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://www.trawell.in/rajasthan/bundi/ramgarh-vishdhari-wildlife-sanctuary",
+      "https://www.incredibleindia.gov.in/en/rajasthan/bundi/ramgarh-tiger-reserve"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "The core closes 1 July – 30 September for the monsoon. The buffer routes were allowed to stay open in the 2025 monsoon, so ask about the coming one.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": "Wednesday, under a 2023 state rule. Check that it still applies before you book.",
+    "sources": [
+      "https://www.etvbharat.com/hi/!state/bundis-ramgarh-tiger-reserve-will-remain-open-even-during-monsoon-tourists-will-be-able-to-do-sighting-in-the-buffer-zone-rajasthan-news-rjs25062900689",
+      "https://www.aajtak.in/rajasthan/story/alwar-all-tiger-reserves-closed-for-3-months-from-1-july-2026-lcln-strc-2591949-2026-07-01",
+      "https://www.outlookindia.com/national/tourism-activities-in-rajasthan-tiger-reserves-to-be-closed-on-every-wednesday-from-july-1-news-294847",
+      "https://www.yatrapur.com/ramgarh-vishdhari-tiger-reserve/",
+      "https://www.pinkcitypost.com/ranthambore-sariska-tiger-reserves-to-remain-closed-on-wednesdays/"
+    ],
+    "partly_open": {
+      "months": [
+        7,
+        8,
+        9
+      ],
+      "what": "the buffer safari routes"
+    }
+  },
+  "gates": [
+    {
+      "name": "Bundi side (Tiger Hill and Suraj Chhatri routes)",
+      "lat": 25.44,
+      "lng": 75.64,
+      "zones": [
+        "Tiger Hill route from Dalelpura, about 13 km",
+        "Suraj Chhatri route from Shikar Burj, about 12 km"
+      ],
+      "nearest_railway": {
+        "name": "Bundi",
+        "code": "BUDI",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Kota Junction",
+        "code": "KOTA",
+        "distance_km": 36
+      },
+      "nearest_airport": {
+        "name": "Jaipur International Airport",
+        "iata": "JAI",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Bundi"
+    },
+    {
+      "name": "Bhimlat side",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Bhimlat to Abhaypura Dam route, about 20 km. Check that it is running before you book."
+      ],
+      "nearest_railway": {
+        "name": "Bundi",
+        "code": "BUDI",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Kota Junction",
+        "code": "KOTA",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Jaipur International Airport",
+        "iata": "JAI",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Bundi"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep"
+    ],
+    "slots": [
+      {
+        "name": "Morning",
+        "time": "About 06:00–09:30",
+        "months": "October – June",
+        "note": "Travel guides differ by up to half an hour, and the start moves with sunrise. Follow the time on your permit."
+      },
+      {
+        "name": "Afternoon",
+        "time": "About 15:00–18:30",
+        "months": "October – June",
+        "note": "Some guides say 14:00–18:00. Follow the time on your permit."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Jeep safari seat, per person",
+        "indian_inr": 831,
+        "foreigner_inr": 1236,
+        "note": "From a newspaper report, not an official list. State forest fees rose by 10% on 1 April 2026, so the price may now be higher.",
+        "as_of": "Newspaper report, about a year old in December 2026"
+      }
+    ],
+    "extra_costs": "Tourists have had to pay for their own guide, which added about ₹1,500 to ₹2,000 per jeep. Few jeeps were registered, about five in one report, so book early in the holidays.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://obms-tourist.rajasthan.gov.in/place-details/Ramgarh-Vishdhari-Tiger-Reserve-Bundi",
+      "authority": "Rajasthan Forest Department",
+      "note": "This is the Rajasthan government's booking site. It covers the safari routes and boating on Jait Sagar lake in Bundi. Another site uses the reserve's name and sells tour packages, so check the web address. Carry the photo ID you used to book.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://obms-tourist.rajasthan.gov.in/place-details/Ramgarh-Vishdhari-Tiger-Reserve-Bundi",
+      "https://www.patrika.com/bundi-news/bundi-safari-in-ramgarh-vishdhari-tiger-reserve-is-heavy-on-the-pockets-of-tourists-20335097",
+      "https://www.patrika.com/bundi-news/tourists-will-be-able-to-see-crocodiles-along-with-tigers-in-ramgarh-vishdhari-tiger-reserve-of-rajasthan-19326319",
+      "https://www.trawell.in/rajasthan/bundi/ramgarh-vishdhari-wildlife-sanctuary",
+      "https://theprint.in/india/jungle-safari-in-rajasthan-to-become-costly-from-april-1/2893461/",
+      "https://www.yatrapur.com/ramgarh-vishdhari-tiger-reserve/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Bundi Vilas",
+        "address": "Balchand Para, Bundi 323001",
+        "phone": "+91 747 244 4614",
+        "website": null,
+        "note": "Heritage hotel near the palace."
+      },
+      {
+        "name": "Hotel Haveli Braj Bhushanjee",
+        "address": "Below the palace, opposite the Ayurvedic Hospital, Bundi 323001",
+        "phone": "+91 97833 55866",
+        "website": null,
+        "note": "Heritage hotel in an old mansion."
+      },
+      {
+        "name": "Hotel Bundi Haveli",
+        "address": "107 Balchand Para, near Naval Sagar Lake, Bundi 323001",
+        "phone": "+91 747 244 6716",
+        "website": null,
+        "note": "In the old town by the lake."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Haveli Katkoun Guest House",
+        "address": "Balchand Para, Bundi 323001",
+        "phone": "+91 94145 39146",
+        "website": "https://www.katkounhavelibundi.com/",
+        "note": "Family guest house in the old town."
+      },
+      {
+        "name": "Haveli Bundi Inn",
+        "address": "Bundi Palace Main Road, Nahar ka Chouttha, Bundi",
+        "phone": "+91 82786 04489",
+        "website": null,
+        "note": "Close to the palace."
+      },
+      {
+        "name": "Haveli Taragarh Palace",
+        "address": "Pani ki Gali, Nahar ka Chohatta, near Garh Palace, Bundi",
+        "phone": "+91 97853 49191",
+        "website": null,
+        "note": "Close to the palace."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "RTDC Hotel Vrindawati",
+        "address": "Opposite Jait Sagar, Bundi",
+        "phone": "0747-2442473",
+        "website": null,
+        "note": "State tourism hotel by the lake. Call to confirm it is taking guests."
+      }
+    ],
+    "sources": [
+      "https://www.justdial.com/Bundi/Bundi-Vilas-Balchand-Para/9999PX747-X747-101020135742-L2X7_BZDET",
+      "https://www.kiplingsbundi.com/tariff.html",
+      "https://yappe.in/rajasthan/bundi/hotel-bundi-haveli/96199",
+      "https://www.katkounhavelibundi.com/",
+      "https://yappe.in/rajasthan/bundi/haveli-bundi-inn/1826237",
+      "https://yappe.in/rajasthan/bundi/haveli-taragarh-palace/96207",
+      "https://www.rajasthandirect.com/rtdc-hotel-vrindawati-bundi",
+      "https://hotelsrajasthan.net/bundihotels/hotelvrindawati.html"
+    ]
+  },
+  "rules": [
+    "Stay in the vehicle during the safari",
+    "Carry the photo ID used for the booking",
+    "No littering, smoking or fires",
+    "Keep quiet near animals and never feed them",
+    "Mobile phones are barred in the core tourism areas of tiger reserves by a November 2025 Supreme Court order. Ask what applies on your route."
+  ],
+  "confidence_notes": "Core-zone safaris have been planned for some time, but there is no clear sign that they have begun. Expect a buffer route. Only two of the three routes were running in one report, so ask which is open. Fares and times may have changed too. Distances from Bundi are given as 15 to 50 km, so confirm your meeting point.",
+  "research_notes": "BOOKING: OBMS page seen only as a search summary (host refused by the network): says online booking of safari routes and Jait Sagar boating has started, and names two contacts (not copied). ramgarhvishdaritigerreserve.com (sic, \"vishdari\") calls itself official but sells packages, not used. CORE: Outlook Traveller (29 July 2025) said core from Oct 2025; that private site's FAQ says from Oct 2026; Patrika quotes the field director that approval of the tiger conservation plan is awaited (article date unclear, possibly early 2025). PRICES: ₹831/₹1,236 from Patrika article 20335097, probably winter 2025-26, i.e. before the 1 April 2026 rise; launch fare 2023 was ₹780/₹1,150/₹700 students. rajasthantourtrip quotes jeep ₹1,200 morning/₹1,500 afternoon, not used. TIMES: Trawell 06:00-09:30 and 15:00-18:30; another 06:00-10:00 and 14:00-18:00; Incredible India 06:30-15:30. SEASON: ETV Bharat June 2025 said buffer stays open in monsoon; Aaj Tak 1 July 2026 said Rajasthan reserves shut 1 July with buffer allowed, but named Sariska, Ranthambore and Mukundra. WEEKLY: Outlook 2023 reported a Wednesday closure in Rajasthan tiger reserves from July 2023; not confirmed for this reserve. TIGERS: Patrika Oct 2025 counted 7 including one cub; more releases in 2026. BIRDS: 150+ (Trawell) or 200+; no checked species list; no named winter migrants found. MAP: the gate point is Bundi town, not the gate. Bhimlat not mapped. HIGHWAY not sourced (NH 52 / NH 148D likely). STAYS: price bands are judged from type of hotel, not tariffs. SECOND CHECK (31 Dec 2026): weekly closure filled in: the 2023 order named this reserve with Ranthambore, Sariska and Mukundra; no 2026 confirmation. Phone rule added. Nilgai lowered from high to medium. The state OBMS home page names this reserve, so the link stays confirmed. 780/1,150 is the older fare. Core zone still not reported open. Centre and area agree with Wikipedia."
+}

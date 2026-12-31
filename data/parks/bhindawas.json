@@ -1,0 +1,354 @@
+{
+  "slug": "bhindawas",
+  "name": "Bhindawas Wildlife Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary",
+    "Ramsar Site",
+    "Important Bird Area"
+  ],
+  "state": "Haryana",
+  "districts": [
+    "Jhajjar"
+  ],
+  "center": {
+    "lat": 28.53,
+    "lng": 76.55
+  },
+  "area_sq_km": 4.12,
+  "established": 1986,
+  "summary": "Haryana's largest wetland, a man-made lake about 15 km from Jhajjar and an easy day out from Delhi or Gurugram. In winter, geese, ducks and birds of prey arrive in large numbers. You walk along the raised bank and use the watchtowers. There is no jeep or boat safari.",
+  "forest_types": [
+    "wetland",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Shallow fresh water with reeds and water hyacinth, ringed by a raised bank with trees and farmland beyond.",
+  "flagship_species": [
+    "Greylag Goose",
+    "Bar-headed Goose"
+  ],
+  "mammals": [
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 250,
+    "resident": [
+      {
+        "name": "Indian Cormorant",
+        "scientific": "Phalacrocorax fuscicollis"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Black Francolin",
+        "scientific": "Francolinus francolinus"
+      },
+      {
+        "name": "Indian Robin",
+        "scientific": "Copsychus fulicatus"
+      },
+      {
+        "name": "Egyptian Vulture",
+        "scientific": "Neophron percnopterus"
+      },
+      {
+        "name": "Grey-headed Swamphen",
+        "scientific": "Porphyrio poliocephalus"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Greylag Goose",
+        "scientific": "Anser anser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau and Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Pochard",
+        "scientific": "Aythya ferina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Great Cormorant",
+        "scientific": "Phalacrocorax carbo",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and the Tibetan Plateau",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Western Marsh Harrier",
+        "scientific": "Circus aeruginosus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Steppe Eagle",
+        "scientific": "Aquila nipalensis",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eastern Imperial Eagle",
+        "scientific": "Aquila heliaca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://rsis.ramsar.org/ris/2459",
+      "https://indianwetlands.in/wp-content/uploads/factsheet/BhindwasFactsheet.pdf",
+      "https://wildlife.haryanaforest.gov.in/places-centres/bhindawas-wildlife-sanctuary/",
+      "https://www.birding.in/birdingsites/bhindawas_bird_sanctuary.htm",
+      "https://kolleruap.blogspot.com/2025/09/bhindawas-wildlife-sanctuary-ramsar.html"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": null,
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://indianwetlands.in/uploads/4_Bhindawas.pdf",
+      "https://www.birding.in/birdingsites/bhindawas_bird_sanctuary.htm",
+      "https://rsis.ramsar.org/ris/2459"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Main entrance, Bhindawas",
+      "lat": 28.53,
+      "lng": 76.55,
+      "zones": [
+        "Lake bank",
+        "Watchtowers"
+      ],
+      "nearest_railway": {
+        "name": "Jhajjar",
+        "code": "JHJ",
+        "distance_km": 15
+      },
+      "major_railway": {
+        "name": "Rohtak Junction",
+        "code": "ROK",
+        "distance_km": 50
+      },
+      "nearest_airport": {
+        "name": "Indira Gandhi International Airport, Delhi",
+        "iata": "DEL",
+        "distance_km": null
+      },
+      "highway": "Jhajjar–Kasni road",
+      "nearest_town": "Jhajjar (about 15 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visit on foot",
+        "time": "06:30–17:00",
+        "months": "All year, best for birds Nov–Feb",
+        "note": "Hours from an environment ministry document. A birding guide gives 06:00–18:00 in summer."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "The entry fee is not clear. Some guides say it is free, others ₹10 to ₹20 for Indians and ₹50 for foreign visitors, with ₹50 for a car on the bank. Carry small notes.",
+    "advance_booking_window": null,
+    "first_step": "Plan an early winter morning, and bring binoculars, water and snacks.",
+    "booking": {
+      "official_url": "https://wildlife.haryanaforest.gov.in/places-centres/bhindawas-wildlife-sanctuary/",
+      "authority": "Haryana Forest Department, Wildlife Wing",
+      "note": "There is nothing to book. This official page gives information only. If a fee is charged, you pay at the entrance. Carry photo ID.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://wildlife.haryanaforest.gov.in/places-centres/bhindawas-wildlife-sanctuary/",
+      "https://indianwetlands.in/uploads/4_Bhindawas.pdf",
+      "https://www.birding.in/birdingsites/bhindawas_bird_sanctuary.htm",
+      "https://hiddenroutes.in/guide/bhindawas-wildlife-sanctuary-jhajjar-haryana-wetland-guide",
+      "https://indiwildlife.blogspot.com/2025/11/bhindawas-wildlife-sanctuary-haryana.html",
+      "https://travelsetu.com/guide/bhindawas-bird-sanctuary-tourism"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Gauriyya Tourist Complex, Bahadurgarh",
+        "address": "Bahadurgarh, Jhajjar district, Haryana",
+        "phone": "01276-243855",
+        "website": "https://haryanatourism.gov.in/where_to_stay/gauriyya/",
+        "note": "Haryana Tourism rooms on the Delhi side of the district, roughly 50 km from the lake."
+      },
+      {
+        "name": "Tilyar Lake Tourist Complex, Rohtak",
+        "address": "Tilyar Lake, Rohtak, Haryana",
+        "phone": "01262-273119",
+        "website": "https://haryanatourism.gov.in/where_to_stay/tilyar-lake/",
+        "note": "Haryana Tourism rooms beside a lake in Rohtak, roughly 50 km away."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Pratapgarh Farm",
+        "address": "Jhajjar district, Haryana",
+        "phone": "011-23324910",
+        "website": "https://haryanatourism.gov.in/farm_tourism/pratapgarh-farm/",
+        "note": "Farm tourism spot that suits children. The number is the Haryana Tourism office in Delhi. Ask whether overnight stays are offered."
+      }
+    ],
+    "sources": [
+      "https://haryanatourism.gov.in/where_to_stay/gauriyya/",
+      "https://haryanatourism.gov.in/where_to_stay/tilyar-lake/",
+      "https://haryanatourism.gov.in/farm_tourism/pratapgarh-farm/",
+      "https://rsis.ramsar.org/RISapp/files/45214314/documents/IN2459_mgt200511.pdf"
+    ]
+  },
+  "rules": [
+    "Stay on the bank and paths",
+    "Keep your voice low near the water",
+    "Do not feed the birds",
+    "No littering",
+    "Leave before closing time"
+  ],
+  "confidence_notes": "The official entry fee is not clear and guides disagree, so carry small cash. Weeds have covered much of the main lake in recent years and fewer birds were counted, so do not expect the largest numbers quoted online. There are few places to eat near the lake. Visit between November and February, start early, and check for fog before you leave.",
+  "research_notes": "FEE: free (Travelsetu, TripXL, Grokipedia), ₹20 (blog of November 2025), ₹10/₹50 plus ₹50 a car (Hidden Routes). None is official. HOURS: 6:30–5 from an environment ministry presentation; 6–6 in summer from birding.in; 6–5 and 7–4:30 in blogs. LAKE: in late 2023 a wildlife officer told the Tribune that numbers were down 45 per cent to about 33,000 and that water hyacinth covered most of the lake; a 55-acre shallow pond was planned. No 2025 or 2026 update found. CLOSURE: none found, so all months are listed. DISTANCES: the district page gives Jhajjar station as 8 km, but the map points are about 11 km apart in a straight line, so 15 km by road is used. It also gives Delhi airport as 54 km, which is about the straight-line distance, so airport distance is left blank. Delhi is about 105 km by road. Rohtak and Bahadurgarh about 50 km are from the Ramsar management document. AREA: 411.55 ha; a blog figure of 1,074 ha is wrong or covers a wider zone. ESTABLISHED: notified 7 May 1986 per the department; other dates are 1985 and 2009. BIRDS: 250 (Ramsar), 265 and 300-plus elsewhere. Greylag, Indian Cormorant, Egyptian Vulture, Steppe and Imperial Eagle and pochard are on Ramsar pages; bar-headed goose, pintail and harrier are from a blog; other residents, months and jackal are general knowledge. Use of trees by resting birds is known but not described. PHONES: staff mobiles are published by the department but left out. MAP: the entrance uses the sanctuary point from Wikipedia. The type is set to bird sanctuary; its legal status is wildlife sanctuary.\nCHECK 2026-12-31:\n- Nilgai lowered from high to medium: no proof visitors see it most days.\n- Area, date, Ramsar status, centre and district confirmed. Entry fee still conflicts (free to 20). No 2026 closure found."
+}

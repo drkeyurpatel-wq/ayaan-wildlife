@@ -1,0 +1,362 @@
+{
+  "slug": "bhimashankar",
+  "name": "Bhimashankar Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife sanctuary (1985)",
+    "Important Bird Area"
+  ],
+  "state": "Maharashtra",
+  "districts": [
+    "Pune",
+    "Raigad",
+    "Thane"
+  ],
+  "center": {
+    "lat": 19.13,
+    "lng": 73.55
+  },
+  "area_sq_km": 130.78,
+  "established": 1985,
+  "summary": "A misty hill forest around the famous Bhimashankar temple, about 110 km from Pune. There is no regular jeep safari. Visitors walk short forest paths near the temple, or climb up from Khandas on a half-day trek. The star is the Indian giant squirrel, Maharashtra's state animal, which leaps between the treetops.",
+  "forest_types": [
+    "semi_evergreen",
+    "moist_deciduous"
+  ],
+  "forest_notes": "Evergreen and semi-evergreen forest on the crest of the Western Ghats, with sacred groves the local villages have protected for generations.",
+  "flagship_species": [
+    "Indian Giant Squirrel"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Malabar Pit Viper",
+    "Bamboo Pit Viper"
+  ],
+  "birds": {
+    "species_count": 172,
+    "resident": [
+      {
+        "name": "Crimson-backed Sunbird",
+        "scientific": "Leptocoma minima"
+      },
+      {
+        "name": "Broad-tailed Grassbird",
+        "scientific": "Schoenicola platyurus"
+      },
+      {
+        "name": "Malabar Whistling Thrush",
+        "scientific": "Myophonus horsfieldii"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Red-whiskered Bulbul",
+        "scientific": "Pycnonotus jocosus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia, Siberia and the Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Blue Robin",
+        "scientific": "Larvivora brunnea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://www.keybiodiversityareas.org/site/factsheet/18263",
+      "https://datazone.birdlife.org/site/factsheet/bhimashankar-wildlife-sanctuary-iba-india"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "The temple and road stay open in the monsoon. In 2024 the forest department closed the waterfall and trek trails from 1 July to 30 September. In July 2026 there were also limits around waterfalls.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.thebridgechronicle.com/news/bhimashankar-trails-closed-for-tourism-until-september-30",
+      "https://www.lokmattimes.com/pune/pune-tourism-temporary-ban-in-bhimashankar-and-tamhini-sanctuaries-during-monsoon-till-september-30-a505",
+      "https://www.mypunepulse.com/?p=206095"
+    ],
+    "partly_open": {
+      "months": [
+        7,
+        8,
+        9
+      ],
+      "what": "the temple and the main road area"
+    }
+  },
+  "gates": [
+    {
+      "name": "Bhimashankar temple side",
+      "lat": 19.07,
+      "lng": 73.54,
+      "zones": [
+        "Temple area and short forest walks"
+      ],
+      "nearest_railway": {
+        "name": "Pune Junction",
+        "code": "PUNE",
+        "distance_km": 110
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Pune Airport",
+        "iata": "PNQ",
+        "distance_km": null
+      },
+      "highway": "Pune–Nashik highway (NH 60) to Manchar, then the state road to Bhimashankar",
+      "nearest_town": "Manchar"
+    },
+    {
+      "name": "Khandas trailhead",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Ganesh Ghat and Shidi Ghat trek routes"
+      ],
+      "nearest_railway": {
+        "name": "Karjat",
+        "code": "KJT",
+        "distance_km": 30
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Chhatrapati Shivaji Maharaj International Airport, Mumbai",
+        "iata": "BOM",
+        "distance_km": null
+      },
+      "highway": "Local road from Karjat or Neral",
+      "nearest_town": "Karjat"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Forest visiting hours",
+        "time": "06:00–18:00",
+        "months": "Oct–Jun",
+        "note": "Finish the trek down in daylight."
+      },
+      {
+        "name": "Bhimashankar temple",
+        "time": "05:00–21:30",
+        "months": "All year",
+        "note": "Timing announced for the New Year 2027 rush. It can change on festival days."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Car or two-wheeler entry",
+        "indian_inr": 50,
+        "foreigner_inr": null,
+        "note": "₹100 for a bus.",
+        "as_of": "Travel site, checked December 2026"
+      },
+      {
+        "item": "Shidi Ghat trail, adult",
+        "indian_inr": 30,
+        "foreigner_inr": null,
+        "note": "₹15 for a child aged 5 to 12. Guides and cameras are extra.",
+        "as_of": "Travel site, checked December 2026"
+      }
+    ],
+    "extra_costs": "Guides disagree on a visitor entry fee. Some say it is free and others say ₹20 to ₹50 an adult, with a higher rate for foreign visitors. Carry small cash.",
+    "advance_booking_window": null,
+    "first_step": "Ask at the forest office near the temple about open trails and a guide.",
+    "booking": {
+      "official_url": null,
+      "authority": "Maharashtra Forest Department (Wildlife), Pune",
+      "note": "There is no online booking for the forest. Trekkers from Khandas sign in at the forest checkpoint at the base. Guided nature walks are arranged at the sanctuary office near the temple. The temple does not need an online pass. Beware of agents selling darshan passes.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.indianrepublic.in/2026/07/bhimashankar-jyotirlinga-wildlife-sanctuary-guide.html",
+      "https://traveltriangle.com/blog/bhimashankar-wildlife-sanctuary-in-pune/",
+      "https://lonavalakhandalatourism.in/bhimashankar-trail-lonavala",
+      "https://eindiatourism.in/bhimashankar-wildlife-sanctuary/",
+      "https://tripxl.com/blog/jungle-safaris-near-pune/",
+      "https://www.freepressjournal.in/lifestyle/punes-bhimashankar-jyotirlinga-temple-suspends-vip-darshan-ahead-of-new-year-to-manage-devotee-rush",
+      "https://www.punekarnews.in/?p=237784"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Eshi Resorts",
+        "address": "Rajgurunagar–Bhimashankar Road, Taleghar 410509",
+        "phone": null,
+        "website": null,
+        "note": "Resort and restaurant about 17 km from the temple."
+      },
+      {
+        "name": "Ratwa Resort",
+        "address": "Near Bhimashankar, Pune district",
+        "phone": null,
+        "website": null,
+        "note": "About 6 km from the temple."
+      },
+      {
+        "name": "Blue Mormon Jungle Holiday Resort",
+        "address": "Near Bhimashankar, Pune district",
+        "phone": null,
+        "website": null,
+        "note": "Forest-side resort in the hills."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "MTDC Bhimashankar",
+        "address": "Bhimashankar, Pune district 410509",
+        "phone": "022-41580902",
+        "website": "https://www.mtdc.co/en/stays/mtdc-bhimashankar",
+        "note": "State tourism resort a short drive below the temple. The number is the main MTDC booking line. Check that rooms are open."
+      }
+    ],
+    "sources": [
+      "https://www.ixigo.com/hotels/eshi-resorts-and-restaurant-bhimashankars-jungle-in-tale-ghar-1297484-d",
+      "https://yatradham.org/bhimashankar-ratwa-resort.html",
+      "https://www.thrillophilia.com/tours/blue-mormon-resort",
+      "https://www.mtdc.co/en/stays/mtdc-bhimashankar"
+    ]
+  },
+  "rules": [
+    "Stay on marked paths and do not go near waterfalls in the rains.",
+    "Do not feed the squirrels or monkeys.",
+    "Do not carry plastic into the forest or leave litter.",
+    "Start treks early and take a local guide."
+  ],
+  "confidence_notes": "Fees differ from guide to guide, so carry cash and ask for a receipt. Trail closures are ordered each monsoon, and the 2026 order was not fully clear. Call your hotel before a trek between July and September. The temple was shut for repairs for part of 2026 and is open again. Expect long queues at weekends, on Mondays and during festivals.",
+  "research_notes": "Temple closed 9 January 2026, reopened 15 June 2026; compulsory online registration dropped from 18 June 2026; VIP darshan suspended and no pass needed per Free Press Journal 28 December 2026. Fee reports: free, 20, 30 or 50 for Indians and 200 or 300 for foreigners; none official. tripxl mentions jeep safaris at 1,000 to 2,000 a person with no operator or route, not used. Temple coordinates 19.07, 73.54 are from general knowledge; Khandas not found. Station codes, NH 60 and Karjat approach are general knowledge except the 30 km. A trek account mentions gaur; not in the main fauna lists, so left out. Wikipedia lists rhesus macaque; bonnet macaque is more likely here, so macaques left out. Pit vipers and most birds beyond the two restricted-range species are from regional knowledge. MTDC page showed no rooms on sale when seen and its phone belongs to a named manager, so the central line is used. Lodges have no phones. A water-hole count found no leopards, so rare.\nCHECK 2026-12-31:\n- Sound. Centre, area, year, districts, 2024 trail closure and temple reopening confirmed. No online pass needed as of 28 Dec 2026; VIP darshan off until 1 Jan 2027.\n- Forest fees and the July 2026 waterfall limits could not be matched in a second place."
+}

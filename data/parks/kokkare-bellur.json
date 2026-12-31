@@ -1,0 +1,246 @@
+{
+  "slug": "kokkare-bellur",
+  "name": "Kokkare Bellur Community Reserve",
+  "type": "conservation_reserve",
+  "designations": [
+    "Community Reserve (2007)",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Karnataka",
+  "districts": [
+    "Mandya"
+  ],
+  "center": {
+    "lat": 12.51,
+    "lng": 77.09
+  },
+  "area_sq_km": 3.13,
+  "established": 2007,
+  "summary": "Kokkare Bellur is a farming village between Bengaluru and Mysuru where hundreds of spot-billed pelicans and painted storks raise their young in the trees among the houses. Villagers have looked after the birds for generations. There is no safari: you walk quietly along the village lanes with binoculars. Come between January and April for the most birds.",
+  "alert": null,
+  "forest_types": [
+    "wetland"
+  ],
+  "forest_notes": "Not a forest. It is a village with old tamarind, fig and other trees, set among farm fields, ponds and the Shimsha river.",
+  "flagship_species": [
+    "Spot-billed Pelican",
+    "Painted Stork"
+  ],
+  "mammals": [
+    {
+      "name": "Three-striped Palm Squirrel",
+      "scientific": "Funambulus palmarum",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Red-naped Ibis",
+        "scientific": "Pseudibis papillosa"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Grey Heron",
+        "scientific": "Ardea cinerea"
+      },
+      {
+        "name": "Black-crowned Night Heron",
+        "scientific": "Nycticorax nycticorax"
+      },
+      {
+        "name": "Indian Pond Heron",
+        "scientific": "Ardeola grayii"
+      },
+      {
+        "name": "Rose-ringed Parakeet",
+        "scientific": "Psittacula krameri"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Spot-billed Pelican",
+        "scientific": "Pelecanus philippensis",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "comes_from": "Lakes across southern India (a local, not long-distance, movement)",
+        "flyway": null
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala",
+        "kind": "winter_visitor",
+        "months_present": [
+          12,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "comes_from": "Lakes across southern India (a local, not long-distance, movement)",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/kokkare-bellur-iba-india/text",
+      "https://en.wikipedia.org/wiki/Kokrebellur",
+      "https://india.mongabay.com/2024/02/a-village-protects-a-flock-round-the-clock/",
+      "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fkokkare-bellur-springs-life-again-2176424"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "It is a living village, so there is no closing season. The storks and pelicans are mostly away from July to October.",
+    "best_months": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/kokkare-bellur-iba-india/text",
+      "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fkokkare-bellur-springs-life-again-2176424",
+      "https://karnatakatourism.org/tour-item/kokkarebellur/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Kokkare Bellur village",
+      "lat": 12.51,
+      "lng": 77.09,
+      "zones": [
+        "Village walk"
+      ],
+      "nearest_railway": {
+        "name": "Maddur",
+        "code": "MAD",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Mysuru Junction",
+        "code": "MYS",
+        "distance_km": 71
+      },
+      "nearest_airport": {
+        "name": "Kempegowda International Airport, Bengaluru",
+        "iata": "BLR",
+        "distance_km": null
+      },
+      "highway": "NH 275 (Bengaluru–Mysuru), then a branch road near Maddur",
+      "nearest_town": "Maddur"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Village bird walk",
+        "time": "06:00–18:00",
+        "months": "Best Jan–Apr",
+        "note": "No fixed hours. Early morning and late afternoon are best."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "Several visitor guides say there is no entry fee. Carry small cash for parking, a local guide or a donation to the village bird group.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Kokkare Bellur village community and the Karnataka Forest Department",
+      "note": "No booking or permit is needed to walk in the village. Ask politely before entering a yard or taking photos of people and homes.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "No booking is needed. Plan a morning visit between January and April, and bring binoculars.",
+    "sources": [
+      "https://aranya.gov.in/aranyacms/(S(0wep0zoj13twnic4ob5z1dt0))/English/CommunityReserves.aspx",
+      "https://www.indianpanorama.in/experiences/nature-wildlife/wildlife/kokkare-bellur-bird-sanctuary.php",
+      "https://www.travelladda.com/place/kokkare-bellur-5038",
+      "https://www.trawell.in/karnataka/mysore/kokkare-bellur-bird-sanctuary",
+      "https://india.mongabay.com/2024/02/a-village-protects-a-flock-round-the-clock/",
+      "https://www.nativeplanet.com/kokkare-bellur/how-to-reach-by-train/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Amaravathi, Mandya",
+        "address": "NH 275, Bengaluru–Mysuru Road, Srinivasapura, Mandya, Karnataka 571404",
+        "phone": null,
+        "website": null,
+        "note": "Highway hotel at Mandya. Ask for the price before you book."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Hotel Mayura Bharachukki, Shivanasamudra (KSTDC, Govt. of Karnataka)",
+        "address": "Barachukki Falls Road, Shivanasamudra, Karnataka 571440",
+        "phone": "+91 89706 50053",
+        "website": "https://kstdc.co/hotels/hotel-mayura-bharachukki-shivanasamudra/",
+        "note": "State hotel by the Shivanasamudra waterfalls, south of the village. Useful if you want to see both."
+      }
+    ],
+    "sources": [
+      "https://www.cvent.com/venues/en-US/srinivasapura/hotel/hotel-amaravathi/venue-8154ef50-da72-47ac-92b8-b5ee1b1665f5",
+      "https://www.ixigo.com/hotels/hotel-amaravathi-in-mandya-1114799-d",
+      "https://kstdc.co/hotels/hotel-mayura-bharachukki-shivanasamudra/",
+      "https://kstdc.co/hotel_categories/budget-hotels/"
+    ]
+  },
+  "rules": [
+    "Speak softly and never clap, shout or throw things to make birds fly",
+    "Do not stand right under the nesting trees or touch a fallen chick. Tell a villager instead",
+    "No drones, music or firecrackers",
+    "Ask before entering yards or photographing people",
+    "Take your litter home"
+  ],
+  "confidence_notes": "The birds decide the season. They usually build up from December and leave by about June, but the dates move each year, so numbers may still be low at the end of December. One guide lists entry and camera fees, while most say it is free, so carry some cash. There is little to stay in or eat at in the village, so plan a day trip.",
+  "research_notes": "STATUS: the Forest Department page says the whole village was notified as a community reserve on 14 September 2007 (order FEE 218/FWL/2007), covering 772 acres 9 guntas, converted here to 3.13 sq km. BirdLife gives 38 hectares for its bird area only. The record format has no community reserve type, so conservation_reserve is used. NUMBERS: Mongabay (2024) gives an average of about 500 pelicans and 2,000 painted storks a year. DATES: BirdLife and Deccan Herald say December to June; one report has pelicans arriving in late October; Wikipedia says September onwards and Karnataka Tourism says November and December. No news of the December 2026 arrival was found. FEES: Holiday Landmark alone lists ₹20–50 (Indian), ₹100–200 (foreign) and camera fees, plus safaris that do not fit a village, so not used. A visitor centre could not be confirmed. DISTANCES: 85 km from Bengaluru city station and 71 km from Mysuru by one travel guide; the distance from Maddur station was not confirmed. BIRDS: about 200 to 250 species are quoted for the wider area, so no count is shown. MAMMALS: the two named are common village animals from general knowledge, with no local list found. Both main birds nest openly in the village and are not in a threatened category, and no individual tree is named. STAYS: a farm stay near the village appears on Airbnb with no direct contact. Hotel Mayura Bharachukki is not next door, and its distance was not checked. Sighting chances, conservation categories, migrant months and origins, and map positions are general guidance and approximate. CHECKED 31 Dec 2026: free entry repeated by Indian Panorama. Arrival is given as November to December by Karnataka Tourism and mid January by one traveller. No December 2026 report found. Centre agrees with Wikipedia. 'Not confirmed' and 'not found' wording for visitors made plainer. Booking marked not online."
+}

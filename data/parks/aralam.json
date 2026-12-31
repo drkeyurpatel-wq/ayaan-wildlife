@@ -1,0 +1,467 @@
+{
+  "slug": "aralam",
+  "name": "Aralam Butterfly Sanctuary (formerly Aralam Wildlife Sanctuary)",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary",
+    "Butterfly Sanctuary",
+    "Important Bird Area"
+  ],
+  "state": "Kerala",
+  "districts": [
+    "Kannur"
+  ],
+  "center": {
+    "lat": 11.93,
+    "lng": 75.85
+  },
+  "area_sq_km": 55,
+  "established": 1984,
+  "summary": "Kerala's northernmost wildlife sanctuary, on the wet slopes of the Western Ghats next to Kodagu. It was renamed Aralam Butterfly Sanctuary in 2025 because more than 266 kinds of butterfly live here. Visitors ride a jeep along a rough forest track of about 15 km to the Meenmutty waterfall, or walk with a guide.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen",
+    "moist_deciduous"
+  ],
+  "forest_notes": "Evergreen and semi-evergreen forest with moist deciduous slopes and old plantations, crossed by the Cheenkannipuzha river.",
+  "flagship_species": [
+    "Butterflies",
+    "Indian Giant Squirrel",
+    "Asian Elephant",
+    "Malabar Pied Hornbill"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Nilgiri Langur",
+      "scientific": "Semnopithecus johnii",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Black-footed Gray Langur",
+      "scientific": "Semnopithecus hypoleucos",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Spotted Deer (Chital)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "King Cobra",
+    "Common Albatross (butterfly)",
+    "Southern Birdwing (butterfly)",
+    "Malabar Tree Nymph (butterfly)"
+  ],
+  "birds": {
+    "species_count": 246,
+    "resident": [
+      {
+        "name": "Malabar Pied Hornbill",
+        "scientific": "Anthracoceros coronatus"
+      },
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Nilgiri Wood Pigeon",
+        "scientific": "Columba elphinstonii"
+      },
+      {
+        "name": "Sri Lanka Frogmouth",
+        "scientific": "Batrachostomus moniliger"
+      },
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "White-bellied Treepie",
+        "scientific": "Dendrocitta leucogastra"
+      },
+      {
+        "name": "Malabar Parakeet",
+        "scientific": "Psittacula columboides"
+      },
+      {
+        "name": "White-cheeked Barbet",
+        "scientific": "Psilopogon viridis"
+      },
+      {
+        "name": "Malabar Whistling Thrush",
+        "scientific": "Myophonus horsfieldii"
+      },
+      {
+        "name": "Crimson-backed Sunbird",
+        "scientific": "Leptocoma minima"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayan foothills and central India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Blue Robin",
+        "scientific": "Larvivora brunnea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Large-billed Leaf Warbler",
+        "scientific": "Phylloscopus magnirostris",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Brown-breasted Flycatcher",
+        "scientific": "Muscicapa muttui",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "North-east India and southern China",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Forest Wagtail",
+        "scientific": "Dendronanthus indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "East Asia (north-east China, Russian Far East)",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ashy Drongo",
+        "scientific": "Dicrurus leucophaeus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/aralam-wildlife-sanctuary-iba-india",
+      "https://www.deccanchronicle.com/nation/in-other-news/270319/two-new-birds-spotted-at-aralam-sanctuary.html",
+      "https://www.inkl.com/news/bird-survey-in-aralam-sanctuary-spots-176-species"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "Kerala Tourism says it stays open all year. One travel guide says it shuts from June to September, so phone first in the monsoon.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.keralatourism.org/campaigns/kerala365/aralam",
+      "https://www.keralatourism.org/ecotourism/trekking-programs/aralam-trekking/16",
+      "https://www.onmanorama.com/news/kerala/2026/09/28/visitors-flock-to-aralam-butterfly-sanctuary-safari-timings-at-the-sanctuary-8-am-to-3-pm.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Valayamchal entrance",
+      "lat": 11.92,
+      "lng": 75.79,
+      "zones": [
+        "Meenmutty waterfall track",
+        "Guided treks",
+        "Butterfly walks"
+      ],
+      "nearest_railway": {
+        "name": "Thalassery",
+        "code": "TLY",
+        "distance_km": 55
+      },
+      "major_railway": {
+        "name": "Kannur",
+        "code": "CAN",
+        "distance_km": 60
+      },
+      "nearest_airport": {
+        "name": "Kannur International",
+        "iata": "CNN",
+        "distance_km": 35
+      },
+      "highway": "Local road from Iritty; Iritty is on the Thalassery–Coorg road (SH 30)",
+      "nearest_town": "Iritty (about 18 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "walking"
+    ],
+    "first_step": "Phone the Aralam Wildlife Warden's office in Iritty to reserve a jeep, then reach the gate by 08:00.",
+    "slots": [
+      {
+        "name": "Jeep trip or guided walk",
+        "time": "08:00–15:00",
+        "months": "All year",
+        "note": "Safaris stop at 15:00. The last jeep may leave earlier, around 14:30. Come early for time at the waterfall."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry fee, adult",
+        "indian_inr": 140,
+        "foreigner_inr": 360,
+        "note": "Child ₹40. The booking site still shows ₹130 for Indian adults, ₹10 for children under 15 and ₹40 for students. The foreigner rate is from that site.",
+        "as_of": "Indian rate: September 2026 news report. Foreigner rate: December 2026 (page undated)"
+      },
+      {
+        "item": "Vehicle entry",
+        "indian_inr": 110,
+        "foreigner_inr": 110,
+        "note": "Per vehicle.",
+        "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
+      },
+      {
+        "item": "Still camera",
+        "indian_inr": 40,
+        "foreigner_inr": 40,
+        "note": "Video camera ₹240.",
+        "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
+      }
+    ],
+    "extra_costs": "Jeep hire is extra and has no published rate, so agree the full price before you start. A January 2026 report gave ₹500 for a guide in the forest.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://ecotourism.forest.kerala.gov.in/propertydetail/56",
+      "authority": "Aralam Wildlife Division, Kerala Forest and Wildlife Department",
+      "note": "Phone to book. The state forest site shows a package for groups of at least 5, but the district tourism site says booking is only offline. Wildlife Warden, Iritty: +91 490 2493160 or 2413160. Ecotourism helpline: +91 8547603449.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/56",
+      "https://ecotourism.forest.kerala.gov.in/packageslist/4",
+      "https://keralaforestecotourism.com/app/booking/695/Aralam-ecotourism--trekking-and-off-road-drive.html",
+      "https://www.dtpckannur.com/destination/aralam-wildlife-sanctuary",
+      "https://www.keralatourism.org/ecotourism/contact-us",
+      "https://www.onmanorama.com/news/kerala/2026/09/28/visitors-flock-to-aralam-butterfly-sanctuary-safari-timings-at-the-sanctuary-8-am-to-3-pm.html",
+      "https://www.onmanorama.com/travel/kerala/2020/03/14/kannur-aralam-wildlife-sanctuary-ecotourism.html",
+      "https://en.wikipedia.org/wiki/Aralam_Butterfly_Sanctuary",
+      "https://www.onmanorama.com/news/kerala/2026/06/27/narrow-escape-for-five-forest-officials-as-wild-elephant-overturns-patrol-jeep-at-aralam-farm.html",
+      "https://www.onmanorama.com/kerala/top-news/2026/10/01/tuskless-elephant-suspected-in-three-deaths-at-kannur-s-aralam-farm-captured-to-be-taken-to-wayanad.html",
+      "https://www.etvbharat.com/en/state/aralam-becomes-indias-first-butterfly-sanctuary-enn26010905592"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "JK Residency Kelakam",
+        "address": "Kelakam, Kannur 670674",
+        "phone": "+91 490 2416666",
+        "website": null,
+        "note": "Listed by Kerala Tourism as a four-star hotel. Mobile: +91 9188398382."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Warumala Hides Homestay",
+        "address": "Near Iritty Ecopark, Perumparamba–Kadathumkadavu Road, Iritty",
+        "phone": "+91 9972225369",
+        "website": null,
+        "note": "Listed by Kerala Tourism."
+      },
+      {
+        "name": "Valayamchal guest house and dormitory (Forest Department)",
+        "address": "Valayamchal, Aralam, Kannur",
+        "phone": "+91 490 2493160",
+        "website": "https://ecotourism.forest.kerala.gov.in/propertydetail/56",
+        "note": "Two rooms and a large dormitory at the entrance. You must book ahead through the Wildlife Warden's office."
+      }
+    ],
+    "sources": [
+      "https://www.keralatourism.org/hotels/jk-residency-kelakam/2144",
+      "https://www.keralatourism.org/where-to-stay/download_approved_list/4",
+      "https://www.keralatourism.org/images/eco-tourism/e-brochures/aralam.pdf",
+      "https://www.keralatourism.org/ecotourism/trekking-programs/aralam-trekking/16"
+    ]
+  },
+  "rules": [
+    "Stay with your guide or in the vehicle",
+    "Travel to and from the gate only in daylight, because wild elephants use the nearby farmland",
+    "Do not catch or touch butterflies",
+    "No plastic or littering",
+    "Overnight camping only with Forest Department permission"
+  ],
+  "confidence_notes": "Wild elephants have killed people in the farmland beside the entrance, and one overturned a forest jeep at Valayamchal in June 2026. That elephant was caught in October, but others remain. Travel in daylight and follow the forest staff. Adult entry is ₹140 in the newest report, ₹150 in one from January 2026 and less on older pages. Ask about jeep rates when you phone.",
+  "research_notes": "NAME: the State Wildlife Board agreed the change on 18 June 2025; notification is given as July 2025 by Wikipedia and as SRO 1407/2025 elsewhere. It is still the same protected area. FEES: portal ₹130/₹10/₹360 with students ₹40; older portal ₹115/₹40/₹360 with a ₹110 vehicle fee; district site ₹114/₹40; Onmanorama 28 September 2026 ₹140/₹40. Whether ₹140 includes any package charge is not known. Camera fees are not split by nationality on the page. HOURS: 08:00–15:00 on the forest portal and in the 2026 report; 08:00–16:00 on Kerala Tourism and the district site; 08:00–17:00 on the older portal. ELEPHANTS: at least 18 people were killed at Aralam Farm since 2012; no closure of the sanctuary to visitors was found in 2025 or 2026. The elephant-proof wall was due in December 2026 and its completion was not confirmed. BIRDS: 246 cumulative in 2019, about 240 in a later report. AIRPORT: given as 26 to 49 km; 35 is a middle figure. THALASSERY: 49 to 55 km. KANNUR station distance and Iritty distance are estimates. CENTRE: Wikipedia's point (11.88, 75.89) falls outside its own stated bounds, so a point inside them is used. Black-footed Gray Langur is the current name for the 'Hanuman langur' of older lists here. booking.online is left unset because official pages disagree. The Common Albatross migration is well known but its months were not checked. The second Pallivathukal Farm House listing had a broken phone number and was left out. Coordinates, station and airport codes, highway numbers, IUCN categories, some road distances, reptile lists, parts of the mammal and resident bird lists, sighting chances and migrant months are general reference details, approximate, and were not each confirmed on a page. All web facts except those from Wikipedia and incredibleindia.gov.in were read as summaries of the pages, not on the pages themselves. CHECKED 31 December 2026: booking.online set to false: district site says offline only. Indian Giant Squirrel lowered from high to medium: no evidence it is seen most days. Added guide fee of ₹500 and the other entry figure of ₹150 (ETV Bharat, January 2026) and the 14:30 last jeep (a 2024 guide). Entry ₹140/₹40 and 08:00-15:00 agree with Onmanorama, 28 September 2026. No closure found."
+}

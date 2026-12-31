@@ -1,0 +1,388 @@
+{
+  "slug": "nawabganj",
+  "name": "Nawabganj Bird Sanctuary (Shahid Chandra Shekhar Azad Bird Sanctuary)",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Ramsar Site (2019)",
+    "Important Bird Area"
+  ],
+  "state": "Uttar Pradesh",
+  "districts": [
+    "Unnao"
+  ],
+  "center": {
+    "lat": 26.62,
+    "lng": 80.65
+  },
+  "area_sq_km": 2.25,
+  "established": 1984,
+  "summary": "A small lake sanctuary right on the Lucknow to Kanpur highway, easy for a morning with children. There is no safari. You walk a shaded lakeside trail of about 2.6 km, climb the watchtowers and look for winter ducks, storks and Sarus Cranes. There is also a small deer park.",
+  "forest_types": [
+    "wetland"
+  ],
+  "forest_notes": "A shallow marshy lake that fills with rain and canal water, ringed by planted trees. Chital live in a fenced deer park.",
+  "flagship_species": [
+    "Sarus Crane",
+    "Asian Openbill",
+    "Northern Pintail",
+    "Greylag Goose"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer, in a fenced deer park)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [
+    "Monitor lizard",
+    "Freshwater turtles"
+  ],
+  "birds": {
+    "species_count": 220,
+    "resident": [
+      {
+        "name": "Sarus Crane",
+        "scientific": "Antigone antigone"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Woolly-necked Stork",
+        "scientific": "Ciconia episcopus"
+      },
+      {
+        "name": "Lesser Adjutant",
+        "scientific": "Leptoptilos javanicus"
+      },
+      {
+        "name": "Egyptian Vulture",
+        "scientific": "Neophron percnopterus"
+      },
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      },
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica"
+      },
+      {
+        "name": "Grey-headed Swamphen",
+        "scientific": "Porphyrio poliocephalus"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Greylag Goose",
+        "scientific": "Anser anser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Wigeon",
+        "scientific": "Mareca penelope",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Red-crested Pochard",
+        "scientific": "Netta rufina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Pallas's Fish Eagle",
+        "scientific": "Haliaeetus leucoryphus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and the Himalaya",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://rsis.ramsar.org/ris/2412",
+      "https://www.incredibleindia.gov.in/en/uttar-pradesh/lucknow/nawabganj-bird-sanctuary",
+      "https://en.wikipedia.org/wiki/Nawabganj_Bird_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "16 June to 14 November, going by the forest department season of 15 November to 15 June",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "http://upforest.gov.in/web/forestnew/FAQ.aspx",
+      "https://unnao.nic.in/tourist-place/shahid-chandra-shekhar-azad-bird-sanctuary/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Main gate, Lucknow–Kanpur highway",
+      "lat": 26.62,
+      "lng": 80.65,
+      "zones": [
+        "Lake trail and watchtowers",
+        "Deer park"
+      ],
+      "nearest_railway": {
+        "name": "Unnao Junction",
+        "code": "ON",
+        "distance_km": 18
+      },
+      "major_railway": {
+        "name": "Lucknow Charbagh",
+        "code": "LKO",
+        "distance_km": 43
+      },
+      "nearest_airport": {
+        "name": "Chaudhary Charan Singh International Airport, Lucknow",
+        "iata": "LKO",
+        "distance_km": 28
+      },
+      "highway": "NH 27 (Lucknow–Kanpur road)",
+      "nearest_town": "Nawabganj"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "07:00–17:00",
+        "months": "15 Nov – 15 Jun",
+        "note": "From the national tourism site. Other guides say 08:00 or 09:00 to 17:00.",
+        "in_months": [
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person, per day",
+        "indian_inr": 30,
+        "foreigner_inr": 350,
+        "note": "Buy at the gate counter or the range office. Tickets cannot be cancelled.",
+        "as_of": "Forest department website, undated"
+      }
+    ],
+    "extra_costs": "Guides mention a camera fee of ₹500. Ask at the gate before you take out a big camera.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Uttar Pradesh Forest Department (Range Forest Officer, Nawabganj)",
+      "note": "No booking is needed. Buy tickets at the gate. The free forest helpline is 1926. The state eco-tourism board also runs day trips from Lucknow.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "http://upforest.gov.in/web/forestnew/FAQ.aspx",
+      "https://www.incredibleindia.gov.in/en/uttar-pradesh/lucknow/nawabganj-bird-sanctuary",
+      "https://upecoboard.up.gov.in/en/article/explore-lucknow-with-bird-sanctuary",
+      "https://www.trawell.in/uttar-pradesh/lucknow/nawabganj-bird-sanctuary"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null,
+    "first_step": "No booking is needed. Go early on a winter morning and buy your ticket at the gate."
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Vrindavan",
+        "address": "NH 27, Kanpur–Lucknow Road, Unnao, Uttar Pradesh 209859",
+        "phone": null,
+        "website": null,
+        "note": "Highway hotel. We have no confirmed phone number for it."
+      },
+      {
+        "name": "Hotel Grand Inn",
+        "address": "Lucknow–Kanpur Highway, near Zee School, Gadan Khera, Unnao, Uttar Pradesh 209801",
+        "phone": null,
+        "website": null,
+        "note": "Near Unnao town. We have no confirmed phone number for it."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Rahi Tourist Bungalow, Nawabganj (UP Tourism)",
+        "address": "Pakshi Vihar, Lucknow–Kanpur Road, Nawabganj, Unnao, Uttar Pradesh 209859",
+        "phone": "0514-3297297",
+        "website": "https://www.upstdc.co.in/hotels-in-nawabganj",
+        "note": "State tourism hotel at the sanctuary itself, handy for an early walk."
+      }
+    ],
+    "sources": [
+      "https://www.upstdc.co.in/hotels-in-nawabganj",
+      "https://upstdc.co.in/Account/ContactUs",
+      "https://in.hotels.com/ho3623747744",
+      "https://www.travelocity.com/Unnao-Hotels-Hotel-Grand-Inn.h121723617.Hotel-Information"
+    ]
+  },
+  "rules": [
+    "Private vehicles are not allowed inside",
+    "Keep to the trail and watch birds from a distance",
+    "Do not touch sick or dead birds, and tell the staff",
+    "Do not feed deer or monkeys",
+    "No plastic or littering"
+  ],
+  "confidence_notes": "In December 2026 officials collected samples from the lake as a bird flu precaution. We know of no closure, but call the free forest helpline, 1926, before you set out. Opening times differ between websites, so plan to be there between 09:00 and 17:00. The ticket prices have no date and may have changed. If there has been little rain the lake can shrink, and then you will see fewer birds.",
+  "research_notes": "Written 2026-12-31. Area 224.6 ha. Species count 220 from Ramsar; Incredible India says 250+. The season 15 Nov-15 June is from the UP Forest FAQ; unnao.nic.in says October to February is best, and news shows visitors and birds from November. Bird flu samples: https://www.amarujala.com/uttar-pradesh/unnao/samples-of-bird-droppings-and-water-were-collected-from-the-lake-unnao-news-c-221-1-sknp1055-163860-2026-12-27 and https://www.etvbharat.com/hi/state/unnao-migratory-bird-arrives-at-nawabganj-bird-sanctuary-vetenary-department-alert-on-bird-flu-ups26112903829 ; results not seen, check in January 2027. Camera fee ₹500 only from trawell.in and holidify. Older pages say NH 25; hotel addresses on the same road say NH 27. FAQ says sanctuary vehicles are used inside. Gate coordinates are the sanctuary's own (Wikipedia). Station codes: ON from Wikipedia; LKO from https://www.railyatri.in/stations/lucknow-lko. 18 km to Unnao is the distance to the district headquarters. Chital 'high' refers to the deer park. UPSTDC pages give three different mobile numbers for the bungalow, so only the landline is listed.\nChecked 2026-12-31: phone 0522-2239588 removed, no source could be found for it. Forest helpline 1926 used instead.\nChecked 2026-12-31: chital labelled as living in a fenced deer park.\nChecked 2026-12-31: season, ₹30 and ₹350 and the ban on private vehicles confirmed in the forest department FAQ. No bird flu closure found up to 27 December 2026."
+}

@@ -2,6 +2,7 @@
 import Link, { useLinkStatus } from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import ParkMap, { type Pin } from "./ParkMap";
+import { knownRank } from "@/lib/known";
 import Track from "./Track";
 import YearStrip from "./YearStrip";
 import SaveOffline from "./SaveOffline";
@@ -99,7 +100,7 @@ export default function Explorer({ parks }: { parks: ParkIndex[] }) {
       .filter((p) =>
         (!f.state || p.state === f.state) && (!f.forest || p.forest_types.includes(f.forest)) && (!f.type || p.type === f.type) &&
         (!f.animal || p.animals[f.animal]) && (!words.length || words.every((w) => text(p).includes(w))))
-      .sort((a, b) => STATUS_RANK[status(b, month)] - STATUS_RANK[status(a, month)] || (f.animal ? CHANCE_RANK[b.animals[f.animal]] - CHANCE_RANK[a.animals[f.animal]] : 0) || a.short.localeCompare(b.short));
+      .sort((a, b) => STATUS_RANK[status(b, month)] - STATUS_RANK[status(a, month)] || (f.animal ? CHANCE_RANK[b.animals[f.animal]] - CHANCE_RANK[a.animals[f.animal]] : 0) || knownRank(a.slug) - knownRank(b.slug) || a.short.localeCompare(b.short));
   }, [parks, needle, species, f, month]);
 
   const pins: Pin[] = useMemo(() => shown.map((p) => ({ slug: p.slug, name: p.name, short: p.short, lat: p.lat, lng: p.lng, status: status(p, month), track: p.track })), [shown, month]);
@@ -131,7 +132,7 @@ export default function Explorer({ parks }: { parks: ParkIndex[] }) {
           <ParkMap pins={pins} month={month} flyways={flyways} active={active} hover={hover} focusKey={[f.animal, f.state, f.forest, f.type].join("")} onPick={pick} onHover={setHover} />
           {card && (
             <aside className="card" aria-label={`${card.short} at a glance`}>
-              {card.photo && <img src={`/photos/${card.photo}-s.webp`} alt="" width={480} height={320} />}
+              {card.photo && <img src={`/photos/${card.photo}-s.webp`} alt="" width={480} height={320} style={{ objectPosition: card.focus }} />}
               <div className="card-body">
                 <h2>{card.short}</h2>
                 <p>{card.state}. {card.flagship.join(", ")}</p>

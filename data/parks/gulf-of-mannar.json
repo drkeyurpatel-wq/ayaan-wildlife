@@ -1,0 +1,423 @@
+{
+  "slug": "gulf-of-mannar",
+  "name": "Gulf of Mannar Marine National Park",
+  "type": "marine_national_park",
+  "designations": [
+    "Gulf of Mannar Biosphere Reserve",
+    "Ramsar wetland (2022)"
+  ],
+  "state": "Tamil Nadu",
+  "districts": [
+    "Ramanathapuram",
+    "Thoothukudi"
+  ],
+  "center": {
+    "lat": 9.14,
+    "lng": 79.0
+  },
+  "area_sq_km": 560,
+  "established": 1986,
+  "summary": "A chain of 21 small coral islands in shallow sea between Rameswaram and Thoothukudi, with reefs, seagrass and mangroves. The islands are protected and you cannot land where you like. Visitors take a short Forest Department boat trip, often in a glass-bottom boat, from Ervadi or the Rameswaram side to look at coral and fish.",
+  "forest_types": [
+    "coastal_marine",
+    "mangrove"
+  ],
+  "forest_notes": "Coral reefs, seagrass meadows and sandy islands with beach scrub and small mangrove patches. The Karankadu mangroves are nearby on the Palk Bay side, outside the park.",
+  "flagship_species": [
+    "Dugong",
+    "Green Turtle",
+    "Coral reefs"
+  ],
+  "mammals": [
+    {
+      "name": "Indo-Pacific Bottlenose Dolphin",
+      "scientific": "Tursiops aduncus",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Spinner Dolphin",
+      "scientific": "Stenella longirostris",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indo-Pacific Finless Porpoise",
+      "scientific": "Neophocaena phocaenoides",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Dugong",
+      "scientific": "Dugong dugon",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Green Turtle",
+    "Olive Ridley Turtle",
+    "Clownfish",
+    "Parrotfish",
+    "Seahorses",
+    "Sea cucumbers",
+    "More than 100 kinds of coral"
+  ],
+  "birds": {
+    "species_count": 160,
+    "resident": [
+      {
+        "name": "Brahminy Kite",
+        "scientific": "Haliastur indus"
+      },
+      {
+        "name": "Spot-billed Pelican",
+        "scientific": "Pelecanus philippensis"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Greater Flamingo",
+        "scientific": "Phoenicopterus roseus",
+        "kind": "winter_visitor",
+        "months_present": [
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Rann of Kutch and western Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Crab Plover",
+        "scientific": "Dromas ardeola",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Persian Gulf and Arabian coasts",
+        "flyway": "Asian–East African Flyway"
+      },
+      {
+        "name": "Bar-tailed Godwit",
+        "scientific": "Limosa lapponica",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Arctic Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Dunlin",
+        "scientific": "Calidris alpina",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Russia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Broad-billed Sandpiper",
+        "scientific": "Calidris falcinellus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Northern Russia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://tnswa.tn.gov.in/pdf/ris_document/Gulf%20of%20Mannar%20Marine%20Biosphere%20Reserve.pdf",
+      "https://en.wikipedia.org/wiki/Gulf_of_Mannar_Marine_National_Park"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is published. Boats stop without notice in rough sea, strong wind or heavy rain, most often from October to December.",
+    "best_months": [
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": "Tuesday (Ervadi and Karankadu boats)",
+    "no_official_closure": true,
+    "sources": [
+      "https://www.tamilnadutourism.tn.gov.in/destinations/gulf-of-mannar-marine-national-park",
+      "https://tnfdsutrula.com/Web/boating_details/6/ervadi-boating",
+      "https://tnfdsutrula.com/Web/boating_details/4/karangadu-mangrove-boating"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Ervadi boating point, Pichaimoopanvalasai",
+      "lat": 9.22,
+      "lng": 78.75,
+      "zones": [
+        "Glass-bottom boat over coral"
+      ],
+      "nearest_railway": {
+        "name": "Ramanathapuram",
+        "code": "RMD",
+        "distance_km": 25
+      },
+      "major_railway": {
+        "name": "Madurai Junction",
+        "code": "MDU",
+        "distance_km": 130
+      },
+      "nearest_airport": {
+        "name": "Madurai",
+        "iata": "IXM",
+        "distance_km": 130
+      },
+      "highway": "East Coast Road",
+      "nearest_town": "Ervadi / Keelakarai"
+    },
+    {
+      "name": "Kunthukal jetty (for Kurusadai)",
+      "lat": 9.26,
+      "lng": 79.22,
+      "zones": [
+        "Kurusadai Island boat trip"
+      ],
+      "nearest_railway": {
+        "name": "Rameswaram",
+        "code": "RMM",
+        "distance_km": 10
+      },
+      "major_railway": {
+        "name": "Madurai Junction",
+        "code": "MDU",
+        "distance_km": 165
+      },
+      "nearest_airport": {
+        "name": "Madurai",
+        "iata": "IXM",
+        "distance_km": 170
+      },
+      "highway": "NH 87",
+      "nearest_town": "Pamban / Rameswaram"
+    },
+    {
+      "name": "Mandapam",
+      "lat": 9.28,
+      "lng": 79.13,
+      "zones": [
+        "Forest range office"
+      ],
+      "nearest_railway": {
+        "name": "Mandapam",
+        "code": "MMM",
+        "distance_km": 2
+      },
+      "major_railway": {
+        "name": "Madurai Junction",
+        "code": "MDU",
+        "distance_km": 150
+      },
+      "nearest_airport": {
+        "name": "Madurai",
+        "iata": "IXM",
+        "distance_km": 155
+      },
+      "highway": "NH 87",
+      "nearest_town": "Mandapam"
+    }
+  ],
+  "safari": {
+    "types": [
+      "boat"
+    ],
+    "slots": [
+      {
+        "name": "Ervadi glass-bottom boat",
+        "time": "09:30–16:00",
+        "months": null,
+        "note": "Closed on Tuesdays. The trip takes about 1 to 1.5 hours and depends on the weather."
+      },
+      {
+        "name": "Kurusadai Island boat",
+        "time": "07:00–14:00",
+        "months": null,
+        "note": "About 90 minutes. Boats were stopped for rough weather in December 2026. Hours are from travel guides, so check first."
+      },
+      {
+        "name": "Karankadu mangrove boat",
+        "time": "10:00–16:30",
+        "months": null,
+        "note": "Closed on Tuesdays. Outside the park, on Palk Bay. Boats may need high tide."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Ervadi glass-bottom boat, per person",
+        "indian_inr": 200,
+        "foreigner_inr": null,
+        "note": "No separate rate for foreign visitors is shown.",
+        "as_of": "Tamil Nadu forest eco-tourism site, December 2026 (page undated)"
+      },
+      {
+        "item": "Karankadu mangrove boat, per person",
+        "indian_inr": 200,
+        "foreigner_inr": null,
+        "note": "Life jackets provided. No separate rate for foreign visitors is shown.",
+        "as_of": "Tamil Nadu forest eco-tourism site, December 2026 (page undated)"
+      }
+    ],
+    "extra_costs": "The Kurusadai boat is not officially priced online. Travel guides say about ₹300 to ₹400 a person.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Wildlife Warden, Gulf of Mannar Marine National Park, Tamil Nadu Forest Department",
+      "note": "Do not count on booking online. Phone 75987 11620, which the state tourism site gives for the Karankadu boats, and ask about the other boats too. The state tourism helpline is 1800 425 31111. Use only boats run by the Forest Department.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Phone to check that the boats are running that day.",
+    "sources": [
+      "https://www.tamilnadutourism.tn.gov.in/destinations/gulf-of-mannar-marine-national-park",
+      "https://tnfdsutrula.com/Web/boating_details/6/ervadi-boating",
+      "https://tnfdsutrula.com/Web/boating_details/4/karangadu-mangrove-boating",
+      "https://rameswaramtourism.com/rameswaram-places/erwadi-coral-glass-boating",
+      "https://curlytales.com/take-a-boat-ride-to-tamil-nadus-kurusadai-island-spot-corals-marine-life",
+      "https://www.trawell.in/tamilnadu/rameswaram/kurusadai-island",
+      "https://hiddenroutes.in/guide/rajiv-gandhi-rameswaram",
+      "https://www.dtnext.in/tamilnadu/2023/05/10/marine-eco-tourism-picks-up-in-karankadu-in-ramnad",
+      "https://www.dailythanthi.com/news/tamilnadu/rain-strong-winds-boat-traffic-to-pamban-kurusadai-island-suspended"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "wet_kit": [
+    "Sandals that can get wet",
+    "Sun hat and reef-safe sun cream",
+    "Dry bag for phones and cameras",
+    "Light change of clothes for children",
+    "Drinking water",
+    "Travel-sickness tablets if you need them"
+  ],
+  "stays": {
+    "premium": [
+      {
+        "name": "Hyatt Place Rameswaram",
+        "address": "Madurai–Dhanushkodi NH Road, Rameswaram, Tamil Nadu 623526",
+        "phone": "04573-231234",
+        "website": null,
+        "note": "Large hotel on the main road into town."
+      },
+      {
+        "name": "Daiwik Hotels Rameswaram",
+        "address": "NH 49, Madurai–Dhanushkodi Highway, near the bus stand, Rameswaram, Tamil Nadu 623526",
+        "phone": "+91 95855 50637",
+        "website": null,
+        "note": "On the main highway into town."
+      },
+      {
+        "name": "The Residency Towers Rameswaram",
+        "address": "Madurai–Dhanushkodi NH Road, Rameswaram, Tamil Nadu 623526",
+        "phone": "+91 70940 72424",
+        "website": null,
+        "note": "Large modern hotel."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Royal Park",
+        "address": "Semma Madam, Ramnad Highway, Rameswaram, Tamil Nadu 623526",
+        "phone": "04573-221680",
+        "website": null,
+        "note": "Phone is from a town directory."
+      },
+      {
+        "name": "Hotel Arjunaa",
+        "address": "15K Temple Road, near the bus stand, Rameswaram, Tamil Nadu 623526",
+        "phone": "04573-222433",
+        "website": null,
+        "note": "Phone is from a town directory."
+      },
+      {
+        "name": "Star Palace",
+        "address": "NH 49, Madurai–Dhanushkodi Highway, Rameswaram, Tamil Nadu 623526",
+        "phone": "04573-221111",
+        "website": null,
+        "note": "Phone is from a town directory."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Hotel Tamil Nadu, Rameswaram (state tourism hotel)",
+        "address": "Near Agni Theertham, Rameswaram, Tamil Nadu 623526",
+        "phone": "04573-221064",
+        "website": null,
+        "note": "Run by the state tourism corporation, near the sea and temple."
+      }
+    ],
+    "sources": [
+      "https://www.tnurbantree.tn.gov.in/rameswaram/hotels/",
+      "https://www.travelweekly.com/Hotels/Rameswaram-Is-India/The-Residency-Towers-Rameswaram-p59636026",
+      "https://ttdconline.com/hotelnamedisplay.do?actionType=LoadHotelAvliPostion&property=HTN-RWM&locationName=RAMESWARAM"
+    ]
+  },
+  "rules": [
+    "Do not touch, stand on or collect coral or shells",
+    "Wear a life jacket for the whole trip",
+    "Land on an island only with Forest Department staff",
+    "No plastic on the boats or islands",
+    "Do not feed fish or birds"
+  ],
+  "confidence_notes": "In December 2026 the Kurusadai boats were stopped for more than five days because of bad weather, and a restart date was not given. Phone on the day and keep a spare day. Ervadi hours and the ₹200 fare come from an undated page. Kurusadai hours and fares differ between guides, so confirm before you drive to the jetty.",
+  "research_notes": "tnfdsutrula.com describes itself as a Tamil Nadu Forest Department / Wilderness Experiences Corporation site with customer care +91 75400 42229 (Mon-Sat 10:00-17:30). No government page naming it was found, so official_url is null and confirmed_official false; worth another check. The boating number 75987 11620 is on the state tourism page but that page is old and different readings attach it to Erwadi or to Karankadu. Kurusadai landing is unclear: some guides describe a short island stop. July 2025 district tender for a new glass-bottom boat for Mandapam; whether it has started is unknown. Tharuvaikulam (Thoothukudi) glass boat was out of repair in 2024. Mandapam forest office 04567-230079 is from an old university page, so not shown. Established 1986 (1980 is also stated). Bird totals of 153, 160 and 187 are all in print; 160 used. Wikipedia centre 9.14, 79.47 lies in open sea off the eastern end, so a mid-chain point is used. The ₹200 fares also appear on rameswaramtourism.com. Rameswaram hotels near NH 49 use the old number; the road is now NH 87. Coordinates of boating points (Ervadi especially), distances, station codes other than MMM, IUCN categories, sighting chances and migrant months are general reference details, approximate. CHECKED 31 December 2026: Added the Kurusadai stoppage (Daily Thanthi, 11 December 2026; an earlier one on 18 October). Two Daily Thanthi pages report stoppages and which date goes with which page was not certain. No restart report found. booking.online set to false; no government page names tnfdsutrula.com. 75987 11620 is attached to Karankadu boating on the state tourism page, so the note now says so. Added the state tourism toll-free number shown on the same page. Daily Thanthi gives ₹100 adult and ₹50 child for a Karankadu glass-bottom boat, undated; ₹200 on the eco-tourism site is kept."
+}

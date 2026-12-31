@@ -1,0 +1,395 @@
+{
+  "slug": "mm-hills",
+  "name": "Malai Mahadeshwara Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary (2013)",
+    "Proposed Tiger Reserve"
+  ],
+  "state": "Karnataka",
+  "districts": [
+    "Chamarajanagar"
+  ],
+  "center": {
+    "lat": 11.96,
+    "lng": 77.44
+  },
+  "area_sq_km": 906.19,
+  "established": 2013,
+  "summary": "Forested hills in the far south of Karnataka, joined to the BR Hills, Cauvery and Tamil Nadu forests. Tigers, elephants and leopards live here, but they are hard to see. Most people come for the hilltop Mahadeshwara temple and drive through the forest on the way. The Forest Department has also run a small jeep safari from the Lokkanahalli side.",
+  "alert": "A leopard killed a boy on the Nagamale trail in May 2026, and the forest minister then ordered that walking be allowed only on a short guided stretch, with a jeep for the rest. Ask the Forest Department what is allowed now, and do not walk the forest paths on your own.",
+  "forest_types": [
+    "dry_deciduous",
+    "moist_deciduous",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Mostly dry deciduous forest with some moist patches and scrub. Lantana bushes have spread through large parts.",
+  "flagship_species": [
+    "Bengal Tiger",
+    "Asian Elephant",
+    "Indian Leopard"
+  ],
+  "mammals": [
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Tufted Gray Langur",
+      "scientific": "Semnopithecus priam",
+      "iucn": "NT",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Dhole (Asiatic Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Honey Badger (Ratel)",
+      "scientific": "Mellivora capensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Kollegal Ground Gecko"
+  ],
+  "birds": {
+    "species_count": 253,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Changeable Hawk-Eagle",
+        "scientific": "Nisaetus cirrhatus"
+      },
+      {
+        "name": "White-rumped Shama",
+        "scientific": "Copsychus malabaricus"
+      },
+      {
+        "name": "Black-rumped Flameback",
+        "scientific": "Dinopium benghalense"
+      },
+      {
+        "name": "Purple-rumped Sunbird",
+        "scientific": "Leptocoma zeylonica"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayan foothills and central India",
+        "flyway": null
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalaya and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://starofmysore.com/?p=443898",
+      "https://english.publictv.in/?p=987147"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "The temple and its road are open all year, and no yearly closure is published for the sanctuary. Forest walks are restricted.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://karnatakatourism.org/en/destinations//male-mahadeshwara-hills-mm-hills",
+      "https://www.karnataka.com/mysore/mm-hills-forest"
+    ]
+  },
+  "gates": [
+    {
+      "name": "MM Hills temple town",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Mahadeshwara temple",
+        "Nagamale jeep route"
+      ],
+      "nearest_railway": {
+        "name": "Mysuru Junction",
+        "code": "MYS",
+        "distance_km": 150
+      },
+      "major_railway": {
+        "name": "Mysuru Junction",
+        "code": "MYS",
+        "distance_km": 150
+      },
+      "nearest_airport": {
+        "name": "Mysuru Airport",
+        "iata": "MYQ",
+        "distance_km": 130
+      },
+      "highway": "NH 948 to Kollegal, then SH 79 through Hanur",
+      "nearest_town": "Hanur"
+    },
+    {
+      "name": "Lokkanahalli (P.G. Palya range safari)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "P.G. Palya jeep safari"
+      ],
+      "nearest_railway": {
+        "name": "Chamarajanagar",
+        "code": "CMNR",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Mysuru Junction",
+        "code": "MYS",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Mysuru Airport",
+        "iata": "MYQ",
+        "distance_km": null
+      },
+      "highway": "NH 948 to Kollegal, then local roads",
+      "nearest_town": "Kollegal"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "P.G. Palya safari, morning",
+        "time": "Starts 06:00",
+        "months": "Confirm before travelling",
+        "note": "About 1.5 to 2 hours over 18 km."
+      },
+      {
+        "name": "P.G. Palya safari, afternoon",
+        "time": "Starts 15:00",
+        "months": "Confirm before travelling",
+        "note": "About 1.5 to 2 hours over 18 km."
+      }
+    ],
+    "prices": [
+      {
+        "item": "P.G. Palya jeep safari, per person",
+        "indian_inr": 400,
+        "foreigner_inr": null,
+        "note": "Child: ₹200. A whole jeep is ₹2,500 if there are too few people to share.",
+        "as_of": "Travel guides, undated, probably 2023 to 2025. Not an official list"
+      }
+    ],
+    "extra_costs": "The jeep to Nagamale is paid for locally. No current official fare is published.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Karnataka Forest Department, Male Mahadeshwara Wildlife Division",
+      "note": "The jeep safari has no known official online booking. Ask the Forest Department in Kollegal or Hanur if it is running before you travel. The Nagamale trek used to be booked on the state's Aranya Vihaara trek site, but the rules changed in May 2026.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Ask the Forest Department in Kollegal or Hanur if the jeep safari is running before you plan the trip.",
+    "sources": [
+      "https://www.deccanherald.com/india/karnataka/karnataka-restricts-pedestrian-access-to-temples-in-male-mahadeshwara-hills-after-leopard-attack-kills-boy-4000384",
+      "https://aninews.in/news/national/general-news/foot-trekking-to-be-allowed-only-during-ugadi-shivaratri-fairs-karnataka-minister-eshwar-khandre20260512235327/",
+      "https://karnatakaexplore.com/district/chamarajanagar/pg-palya-wildlife-safari/",
+      "https://www.karnataka.com/mysore/mm-hills-forest",
+      "https://www.deccanherald.com/india/karnataka/mm-hills-safari-new-addition-on-mysuru-s-wildlife-tourism-circuit-2785797",
+      "https://starofmysore.com/mla-launches-fourth-safari-facility-at-chamarajanagar-district/",
+      "https://starofmysore.com/?p=430896"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Mahadeshwara temple guest houses (temple authority, Govt. of Karnataka)",
+        "address": "MM Hills, Hanur Taluk, Chamarajanagar district, Karnataka 571490",
+        "phone": "08225-272129",
+        "website": "https://mmhillstemple.kar.nic.in/contact.html",
+        "note": "Simple rooms for pilgrims near the temple. The number is room reservation. Same-day online booking is not accepted. Festival days fill up fast."
+      }
+    ],
+    "sources": [
+      "https://mmhillstemple.kar.nic.in/contact.html",
+      "https://mmhillsreservation.com/online/"
+    ]
+  },
+  "rules": [
+    "Do not walk the forest or hill paths alone, or before sunrise or after dark",
+    "Keep children close at all times",
+    "Do not stop or get out of your car on the forest road",
+    "Go to Nagamale only by the approved jeep and with a forest guide",
+    "No plastic and no littering"
+  ],
+  "confidence_notes": "The May 2026 limits on walking may have changed since, so ask before you set out. The P.G. Palya jeep safari may not be running. Treat its times and prices as a guide only, and do not travel just for the safari until someone local confirms it. Tiger reserve status has been proposed for years but is not final.",
+  "research_notes": "TRAIL RULES: on 12 May 2026 Forest Minister Eshwar Khandre said foot travel up the 7 km temple path should be allowed only during the Shivaratri and Ugadi fairs, the 14 km Nagamale walk should stop, jeeps should be compulsory from the ticket counter and only 3 km may be walked with guides. No later relaxation was found. Before that (October 2024) the trek was 14 km, booked on Aranya Vihaara, with 200 people a day. SAFARI: launched in late 2023 as a pilot from Lokkanahalli; one guide names Uduthore as the centre with a 21 km route. No 2025 or 2026 confirmation. Two mobile numbers appear on travel sites for bookings, but no government page confirms them, so they are left out. TIGER RESERVE: the national authority approved the proposal and pressed it again in 2025 after tiger deaths; a January 2026 report called it the state's likely sixth reserve; no notification found to December 2026. DISTANCES: Chamarajanagar station is given as 60 km by one source and 111 km by another, so left out. Mysuru is given as 120 to 150 km by road. Exact positions of the two entry points were not confirmed. BIRDS: 253 species in the February 2025 census, 286 in a 2014 survey. The species named are typical of these hills, not from the census list. TEMPLE ROOMS: mmhillsreservation.com is the site used for booking, and the government temple page gives the phone. Some spellings use Male instead of Malai. Sighting chances, conservation categories, migrant months and origins, and map positions are general guidance and approximate. CHECKED 31 Dec 2026: May 2026 walking limits confirmed by several news sites; no later change found. No 2026 proof that the safari runs. No tiger reserve order found. Name, area, year and centre agree with Wikipedia. Wording made plainer."
+}

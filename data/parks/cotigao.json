@@ -1,0 +1,436 @@
+{
+  "slug": "cotigao",
+  "name": "Cotigao Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Goa",
+  "districts": [
+    "Kushavati"
+  ],
+  "center": {
+    "lat": 14.98,
+    "lng": 74.21
+  },
+  "area_sq_km": 85.65,
+  "established": 1968,
+  "summary": "A quiet, tall forest in the far south of Goa, close to Palolem beach. You drive in, walk short marked trails and climb to a treetop watchtower above a waterhole. There is no jeep safari and big animals are hard to see. Come for birds, butterflies, frogs and the forest itself.",
+  "forest_types": [
+    "moist_deciduous",
+    "semi_evergreen",
+    "tropical_wet_evergreen"
+  ],
+  "forest_notes": "Moist deciduous forest mixed with semi-evergreen and evergreen patches along the rivers. Some trees reach 30 metres.",
+  "flagship_species": [
+    "Indian Giant Squirrel",
+    "Malabar Trogon",
+    "White-bellied Woodpecker"
+  ],
+  "mammals": [
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Black-footed Gray Langur",
+      "scientific": "Semnopithecus hypoleucos",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur (Indian Bison)",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Giant Flying Squirrel",
+      "scientific": "Petaurista philippensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Four-horned Antelope",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Gray Slender Loris",
+      "scientific": "Loris lydekkerianus",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Malabar Pit Viper",
+    "Hump-nosed Pit Viper",
+    "Ornate Flying Snake",
+    "Draco (gliding lizard)",
+    "Malabar Tree Toad"
+  ],
+  "birds": {
+    "species_count": 150,
+    "resident": [
+      {
+        "name": "Malabar Pied Hornbill",
+        "scientific": "Anthracoceros coronatus"
+      },
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "White-bellied Woodpecker",
+        "scientific": "Dryocopus javensis"
+      },
+      {
+        "name": "Heart-spotted Woodpecker",
+        "scientific": "Hemicircus canente"
+      },
+      {
+        "name": "Speckled Piculet",
+        "scientific": "Picumnus innominatus"
+      },
+      {
+        "name": "Velvet-fronted Nuthatch",
+        "scientific": "Sitta frontalis"
+      },
+      {
+        "name": "Asian Fairy-bluebird",
+        "scientific": "Irena puella"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "Malayan Night Heron",
+        "scientific": "Gorsachius melanolophus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Forest Wagtail",
+        "scientific": "Dendronanthus indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Eastern Asia",
+        "flyway": null
+      },
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Indian Blue Robin",
+        "scientific": "Larvivora brunnea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia, Siberia and the Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Oriental Dwarf Kingfisher",
+        "scientific": "Ceyx erithaca",
+        "kind": "summer_visitor",
+        "months_present": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Farther south along the Western Ghats (arrives with the monsoon)",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cotigao_Wildlife_Sanctuary",
+      "https://ebird.org/region/L6466121/bird-list",
+      "https://forest.goa.gov.in/sites/default/files/2024-04/Status%20and%20Distribution%20of%20Avifauna.pdf",
+      "https://www.keybiodiversityareas.org/site/factsheet/18127"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "Open all year. Trails can be slippery or shut during heavy rain, roughly June to September. In some past monsoons Goa has closed its sanctuaries for a time after drownings at waterfalls.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://goa-tourism.com/wildlife/cotigao-wildlife-sanctuary/",
+      "https://www.incredibleindia.gov.in/en/goa/goa/cotigao-wildlife-sanctuary",
+      "https://www.thestatesman.com/india/goa-prohibits-entry-to-wildlife-sanctuaries-waterfalls-1503199629.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Hathipaul entrance and Nature Interpretation Centre",
+      "lat": 14.98,
+      "lng": 74.1,
+      "zones": [
+        "Nature trails",
+        "Treetop watchtower"
+      ],
+      "nearest_railway": {
+        "name": "Canacona",
+        "code": "CNO",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Madgaon Junction",
+        "code": "MAO",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Goa International Airport (Dabolim)",
+        "iata": "GOI",
+        "distance_km": null
+      },
+      "highway": "NH 66 (Margao–Karwar), turn off near Poinguinim",
+      "nearest_town": "Canacona (Chaudi)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Trails and treetop watchtower",
+        "time": "07:00–17:30",
+        "months": "All year",
+        "note": "Eight trails, from 500 metres to 5 km. Reach the watchtower early in the morning."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Sanctuary entry, adult",
+        "indian_inr": 20,
+        "foreigner_inr": null,
+        "note": "Children ₹10. The state tourism page still shows an older ₹5 rate.",
+        "as_of": "Goa Forest Department charter, 2017; no newer rate published"
+      },
+      {
+        "item": "Camera",
+        "indian_inr": 25,
+        "foreigner_inr": null,
+        "note": null,
+        "as_of": "Goa tourism corporation page; date not shown"
+      }
+    ],
+    "extra_costs": "You need your own vehicle or a taxi, as the trails start far apart along the forest road. There is a separate charge for vehicles.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Goa Forest Department (Wildlife and Eco-tourism, South), Margao",
+      "note": "Day visitors buy a ticket at the gate. To stay overnight or use the watchtower after hours, get written permission first from the Deputy Conservator of Forests, Forest Complex, Margao, on 0832-2756980.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://goa-tourism.com/wildlife/cotigao-wildlife-sanctuary/",
+      "https://forest.goa.gov.in/node/1188",
+      "https://www.goa.gov.in/wp-content/uploads/2017/04/forest-citizen-charter.pdf"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null,
+    "first_step": "Arrange a car for the day and reach the gate when it opens at 07:00."
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The LaLiT Golf & Spa Resort Goa",
+        "address": "Raj Baga, Canacona, Goa 403702",
+        "phone": "+91 832 266 7777",
+        "website": null,
+        "note": "Large beach resort near Palolem."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Nature's Harmony",
+        "address": "Hathipaul, Poinguinim, Canacona, Goa",
+        "phone": null,
+        "website": null,
+        "note": "Small place with six rooms close to the sanctuary gate. No phone number listed."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Forest eco-tourism cottages, Hathipaul",
+        "address": "At the sanctuary entrance, Hathipaul, Poinguinim, Goa",
+        "phone": "0832-2756980",
+        "website": "https://forest.goa.gov.in/node/1188",
+        "note": "Basic government rooms, booked through the forest office in Margao. Ask whether they are open."
+      }
+    ],
+    "sources": [
+      "https://forest.goa.gov.in/node/1188",
+      "https://www.northstarmeetingsgroup.com/Meeting-Event-Venues/Goa-India/Convention-Hotel/The-LaLit-Golf-Spa-Resort-Goa-p52748731",
+      "https://nz.trip.com/hotels/south-goa-hotel-detail-12082019/nature-s-harmony"
+    ]
+  },
+  "rules": [
+    "Keep to the marked trails and be out by closing time",
+    "Get written permission before staying overnight",
+    "Climb the watchtower a few people at a time and hold small children's hands",
+    "No plastic litter, loud music or alcohol",
+    "Watch where you step, as pit vipers live here"
+  ],
+  "confidence_notes": "The ₹20 ticket is from an older official list. Vehicle charges and the foreign visitor rate are not published, so carry spare cash. Ask at the gate whether the treetop watchtower is open before you walk to it. Forest cottages may be closed for repair, so ring the Margao office before you count on a room.",
+  "research_notes": "PRICES: ₹20/₹10 is the general sanctuary rate in the 2017 forest charter; GTDC page shows ₹5 and ₹25 camera; travel guides say ₹20 plus ₹25 two-wheeler, ₹75 car, ₹150 minibus (not official, left out). ESTABLISHED: Wikipedia 1968, Incredible India 1969. TIGER RESERVE: a Supreme Court panel proposed Netravali and Cotigao as core of a Goa tiger reserve; case pending in 2026, nothing notified. Tigers not listed as no resident population or visitor record was found. DISTRICT: Canacona taluka became part of the new Kushavati district (31 December 2025). BIRD COUNT: about 150 at one public hotspot, all years; the true total is higher. GATE position is estimated from Poinguinim village and the '2 km from the highway' directions. Watchtower condition in 2026 unknown. Langur, macaque, sambar, chital, boar, muntjac and leopard follow regional knowledge. Migrant months and origins, conservation status, scientific names and sighting chances follow standard field knowledge for this region, not an official park checklist. Coordinates are approximate. CHECKED 31 Dec 2026: 07:00–17:30 and ₹20/₹10 also given by Outlook Traveller. Margao office number matches the January 2026 directory. Centre agrees with Wikipedia. No 2026 closure and no final tiger reserve order found. Price warning reworded. 'Not confirmed' and 'not found' wording for visitors made plainer."
+}

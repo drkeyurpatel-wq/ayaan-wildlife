@@ -1,0 +1,477 @@
+{
+  "slug": "karakoram",
+  "name": "Karakoram Nubra Shyok Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Ladakh",
+  "districts": [
+    "Nubra",
+    "Leh"
+  ],
+  "center": {
+    "lat": 34.72,
+    "lng": 77.43
+  },
+  "area_sq_km": 5000,
+  "established": 1987,
+  "summary": "High desert, bare mountains and green villages along the Nubra and Shyok rivers, north of Leh. There is no jeep safari. Families drive over the Khardung La pass, stay in Diskit, Hundar or Sumur, walk the sand dunes and look for birds in the thorny seabuckthorn thickets. Ibex, urial and blue sheep live on the slopes above. The two-humped camels at Hundar are tame animals kept for rides.",
+  "forest_types": [
+    "desert",
+    "alpine"
+  ],
+  "forest_notes": "Most of the land is rock, gravel and sand. Seabuckthorn thickets, willow and poplar grow by the rivers and villages, with thin alpine grass higher up and glaciers above that.",
+  "flagship_species": [
+    "Snow Leopard",
+    "Asiatic (Siberian) Ibex",
+    "Ladakh Urial (Shapu)"
+  ],
+  "mammals": [
+    {
+      "name": "Asiatic (Siberian) Ibex",
+      "scientific": "Capra sibirica",
+      "iucn": "NT",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Bharal (Blue Sheep)",
+      "scientific": "Pseudois nayaur",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Ladakh Urial (Shapu)",
+      "scientific": "Ovis vignei vignei",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Snow Leopard",
+      "scientific": "Panthera uncia",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Eurasian Lynx",
+      "scientific": "Lynx lynx",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Tibetan Wolf",
+      "scientific": "Canis lupus chanco",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Red Fox",
+      "scientific": "Vulpes vulpes",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Himalayan Marmot",
+      "scientific": "Marmota himalayana",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Tibetan Antelope (Chiru)",
+      "scientific": "Pantholops hodgsonii",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "White-browed Tit-Warbler",
+        "scientific": "Leptopoecile sophiae"
+      },
+      {
+        "name": "Himalayan Snowcock",
+        "scientific": "Tetraogallus himalayensis"
+      },
+      {
+        "name": "Chukar Partridge",
+        "scientific": "Alectoris chukar"
+      },
+      {
+        "name": "Lammergeier (Bearded Vulture)",
+        "scientific": "Gypaetus barbatus"
+      },
+      {
+        "name": "Himalayan Griffon",
+        "scientific": "Gyps himalayensis"
+      },
+      {
+        "name": "Golden Eagle",
+        "scientific": "Aquila chrysaetos"
+      },
+      {
+        "name": "Red-billed Chough",
+        "scientific": "Pyrrhocorax pyrrhocorax"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Hume's Whitethroat",
+        "scientific": "Curruca althaea",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Winters in peninsular India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Hume's Short-toed Lark",
+        "scientific": "Calandrella acutirostris",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Winters on the plains of northern India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Redshank",
+        "scientific": "Tringa totanus",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Winters on Indian coasts and wetlands",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "comes_from": "Winters across the plains of India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Garganey",
+        "scientific": "Spatula querquedula",
+        "kind": "passage_migrant",
+        "months_present": [
+          4,
+          5,
+          9
+        ],
+        "comes_from": "Travels between Central Asia or Siberia and India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "passage_migrant",
+        "months_present": [
+          3,
+          4,
+          5,
+          9,
+          10
+        ],
+        "comes_from": "Travels between Siberia and India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruff",
+        "scientific": "Calidris pugnax",
+        "kind": "passage_migrant",
+        "months_present": [
+          4,
+          5,
+          8,
+          9
+        ],
+        "comes_from": "Travels between Siberia and India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black-tailed Godwit",
+        "scientific": "Limosa limosa",
+        "kind": "passage_migrant",
+        "months_present": [
+          4,
+          5,
+          8,
+          9
+        ],
+        "comes_from": "Travels between Central Asia or Siberia and India",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      4,
+      5,
+      6,
+      9
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nubra",
+      "https://forestsclearance.nic.in/writereaddata/FPLADEF60582021_Conservation_value_Protected_area_10012022120026609016_T5639591.pdf",
+      "https://ebird.org/region/L4869305?yr=cur"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No closed season has been announced. Snow can shut the Khardung La road for hours or days, mostly in winter and spring, and many places to stay close from October to April.",
+    "best_months": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tourism_in_Ladakh",
+      "https://luxuryescapes.com/au/offer/chamba-camp-diskit-india-asia/0062y00000EcBXVAA3"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Diskit",
+      "lat": 34.55,
+      "lng": 77.55,
+      "zones": [
+        "Diskit monastery",
+        "Shyok riverside and seabuckthorn thickets"
+      ],
+      "nearest_railway": {
+        "name": null,
+        "code": null,
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Jammu Tawi",
+        "code": "JAT",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Kushok Bakula Rimpochee Airport, Leh",
+        "iata": "IXL",
+        "distance_km": 120
+      },
+      "highway": "Leh–Khardung La–Nubra road",
+      "nearest_town": "Diskit (Leh is about 120 km away)"
+    },
+    {
+      "name": "Hundar",
+      "lat": 34.58,
+      "lng": 77.49,
+      "zones": [
+        "Hundar sand dunes",
+        "Tame Bactrian camel rides"
+      ],
+      "nearest_railway": {
+        "name": null,
+        "code": null,
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Jammu Tawi",
+        "code": "JAT",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Kushok Bakula Rimpochee Airport, Leh",
+        "iata": "IXL",
+        "distance_km": null
+      },
+      "highway": "Road from Diskit along the Shyok river",
+      "nearest_town": "Diskit (about 7 km)"
+    },
+    {
+      "name": "Turtuk",
+      "lat": 34.85,
+      "lng": 76.83,
+      "zones": [
+        "Lower Shyok valley",
+        "Balti villages of Turtuk"
+      ],
+      "nearest_railway": {
+        "name": null,
+        "code": null,
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Jammu Tawi",
+        "code": "JAT",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Kushok Bakula Rimpochee Airport, Leh",
+        "iata": "IXL",
+        "distance_km": null
+      },
+      "highway": "Shyok valley road beyond Hundar",
+      "nearest_town": "Diskit"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Pay the Ladakh environment fee, or get your permit, first.",
+    "slots": [
+      {
+        "name": "Drive and village walks",
+        "time": null,
+        "months": "All year if Khardung La is open, best May to September",
+        "note": "There are no gate hours. Look for birds near the river soon after sunrise. Cross Khardung La by daylight and do not stop long at the top."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Ladakh environment fee (one time, per person)",
+        "indian_inr": 400,
+        "foreigner_inr": 400,
+        "note": "A wildlife fee of ₹20 per person per day is added, with an optional ₹50 Red Cross gift. Foreign visitors also need a Protected Area Permit, and the agent charges for that.",
+        "as_of": "2026, from travel guides describing the Leh permit site"
+      }
+    ],
+    "extra_costs": "You need a taxi or your own car from Leh. Camel rides, camps, homestays and guides cost extra.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://www.lahdclehpermit.in/",
+      "authority": "Department of Wildlife Protection, UT of Ladakh; permits and fees by the Leh district administration and LAHDC Leh",
+      "note": "No safari to book. Indians pay the environment fee on the linked site and carry the receipt with photo ID. Foreign visitors need a Protected Area Permit through a registered Leh travel agent, normally as a group of two or more. Papers are checked at North Pullu.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://jtreks.co/ladakh/articles/ladakh-permits-guide",
+      "https://discoverwithdheeraj.com/how-to-get-ladakh-inner-line-permits-online/",
+      "https://www.tribuneindia.com/news/archive/community/rs-400-green-fee-to-enter-ladakh-359116",
+      "https://www.lahdclehpermit.in/",
+      "https://ladakh.gov.in/?p=9693",
+      "https://ladakh.gov.in/?p=61453",
+      "https://newsonair.gov.in/protected-areas-in-jammu-and-kashmir-revised-through-immigration-and-foreigners-second-amendment-order-2026/",
+      "https://en.wikipedia.org/wiki/Tourism_in_Ladakh",
+      "https://en.wikipedia.org/wiki/Nubra",
+      "https://ladakh.gov.in/?p=58922",
+      "https://ladakh.gov.in/l-g-vk-saxena-orders-strict-ban-on-single-use-plastics-and-littering-across-ladakh/",
+      "https://leh.nic.in/green-fee-shall-continue-to-remain-in-effect-for-domestic-tourists-visiting-leh/"
+    ],
+    "last_verified": null,
+    "collected_on": "2026-12-31"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Chamba Camp Diskit (The Ultimate Travelling Camp)",
+        "address": "Tsokra, P.O. Diskit, Nubra 194401",
+        "phone": null,
+        "website": "https://www.tutc.com",
+        "note": "Luxury tents, open from about 1 May to 30 September."
+      },
+      {
+        "name": "Lchang Nang Retreat",
+        "address": "Teggar village, Nubra valley",
+        "phone": "+91 85599 55333",
+        "website": "https://slh.com/hotels/lchang-nang-retreat",
+        "note": "Small upmarket retreat on the Sumur side of the valley."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Karma Inn",
+        "address": "Hundar, Nubra valley",
+        "phone": "+91 1980 221042",
+        "website": "https://www.hotelkarmainn.com",
+        "note": "Hotel in the village nearest the dunes. Check the number, as it is some years old."
+      },
+      {
+        "name": "Hotel Sten-Del",
+        "address": "Diskit, Nubra valley",
+        "phone": "01980-221131",
+        "website": null,
+        "note": "Hotel in Diskit village. Check the number, as it is some years old."
+      },
+      {
+        "name": "Larjay Resort",
+        "address": "Sumur, Nubra valley",
+        "phone": "01980-223510",
+        "website": null,
+        "note": "Rooms on the quieter Nubra river side. Check the number, as it is some years old."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Olgok Guest House",
+        "address": "Hundar, Nubra valley",
+        "phone": "01980-221092",
+        "website": null,
+        "note": "Village guest house. Check the number, as it is some years old."
+      },
+      {
+        "name": "AO Guest House",
+        "address": "Sumur, Nubra valley",
+        "phone": "01980-220050",
+        "website": null,
+        "note": "Village guest house. Check the number, as it is some years old."
+      },
+      {
+        "name": "Galaxy Guest House",
+        "address": "Diskit, Nubra valley",
+        "phone": "01980-221054",
+        "website": null,
+        "note": "Guest house in Diskit. Check the number, as it is some years old."
+      }
+    ],
+    "sources": [
+      "https://luxuryescapes.com/au/offer/chamba-camp-diskit-india-asia/0062y00000EcBXVAA3",
+      "https://boutindia.com/hotel/lchang-nang-retreat",
+      "https://slh.com/hotels/lchang-nang-retreat",
+      "https://vargiskhan.com/log/?p=1186",
+      "https://discoverwithdheeraj.com/good-hotels-or-accommodation-in-nubra-valley-ladakh/amp"
+    ]
+  },
+  "rules": [
+    "Carry the fee receipt or permit and photo ID for check posts",
+    "Never drive off the road or up the dunes",
+    "Do not photograph army posts, bridges or convoys",
+    "Do not bring single-use plastic, which can cost a ₹10,000 fine",
+    "Do not walk into the thickets where birds are nesting",
+    "Spend at least two nights in Leh before crossing Khardung La"
+  ],
+  "confidence_notes": "The list of protected areas for foreign visitors changed on 21 December 2026 and names the Nubra valley. Foreign families should ask a registered Leh agent which villages they can visit now. Ask in Leh before heading past Turtuk or Panamik towards the Siachen side, because access changes. Most local phone numbers are years old, so confirm by asking your Leh hotel or driver. Check that Khardung La is open on the morning you travel.",
+  "research_notes": "BOUNDARIES: notified 1987 at about 5,000 sq km. A redrawn 16,550 sq km has been approved by Ladakh and sent to the Centre (https://www.gktoday.in/proposal-to-redraw-changthang-and-karakoram-sanctuaries-in-ladakh-for-central-clearance); no final notice found, and it is not certain that every tourist village lies inside the present line. DISTRICT: Nubra district created 27 April 2026 (https://newsonair.gov.in/five-new-districts-created-in-union-territory-of-ladakh-fulfilling-peoples-long-pending-demand/). FEES: Rs 400 plus Rs 20 a day from travel guides, matching Hemis; the foreign figure rests on jtreks and an older Tribune report. ACCESS: Siachen base camp and Warshi rules unconfirmed. Wikipedia's Nubra page still says non-locals cannot go below Hundar, which is out of date as Turtuk opened in 2010. New order: https://newsonair.gov.in/protected-areas-in-jammu-and-kashmir-revised-through-immigration-and-foreigners-second-amendment-order-2026/ names Nubra valley as a sector; village list not seen. WILDLIFE: forest clearance document lists ibex, urial, blue sheep, wolf and lynx. Chiru only in remote closed areas. Kiang, argali, gazelle and brown bear are named by some sources but left out as doubtful for the visited valleys. BIRDS: tit-warbler, larks, whitethroat, ducks and waders are from Wikipedia citing Khan 2016; passage or summer status and months are judgement. eBird hotspot at Panamik shows 69 species, not a sanctuary total. STAYS: local numbers come from guides of about 2015. Lchang Nang number is from one hotel site; SLH places it at Kyagar. Sorting by price level is judgement. CHECK 31 Dec 2026: Type value corrected to wildlife_sanctuary. Wolf changed from LC to VU (IUCN 2023 assessment). Permit site confirmed by leh.nic.in and ladakh.gov.in. no_official_closure added. Centre, area and year match Wikipedia."
+}

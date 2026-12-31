@@ -1,0 +1,436 @@
+{
+  "slug": "pambadum-shola",
+  "name": "Pambadum Shola National Park",
+  "type": "national_park",
+  "designations": [
+    "National Park",
+    "Important Bird Area"
+  ],
+  "state": "Kerala",
+  "districts": [
+    "Idukki"
+  ],
+  "center": {
+    "lat": 10.14,
+    "lng": 77.27
+  },
+  "area_sq_km": 1.32,
+  "established": 2003,
+  "summary": "Kerala's smallest national park, a cool patch of old shola forest at about 1,900 to 2,500 metres on the road from Munnar to Vattavada. Visitors walk with forest staff, often towards the Vandaravu watchtower, or stay in a log house. It is best for mountain birds, Nilgiri langurs and gaur. There is no jeep safari.",
+  "forest_types": [
+    "shola_grassland",
+    "montane_temperate"
+  ],
+  "forest_notes": "Evergreen mountain shola forest with patches of grassland, where planted wattle and eucalyptus are being cleared.",
+  "flagship_species": [
+    "Nilgiri Marten",
+    "Nilgiri Langur",
+    "Gaur",
+    "White-bellied Sholakili"
+  ],
+  "mammals": [
+    {
+      "name": "Nilgiri Langur",
+      "scientific": "Semnopithecus johnii",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Dhole (Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Nilgiri Marten",
+      "scientific": "Martes gwatkinsii",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Large-scaled Pit Viper"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Nilgiri Wood Pigeon",
+        "scientific": "Columba elphinstonii"
+      },
+      {
+        "name": "White-bellied Sholakili",
+        "scientific": "Sholicola albiventris"
+      },
+      {
+        "name": "Black-and-orange Flycatcher",
+        "scientific": "Ficedula nigrorufa"
+      },
+      {
+        "name": "Nilgiri Flycatcher",
+        "scientific": "Eumyias albicaudatus"
+      },
+      {
+        "name": "Palani Laughingthrush",
+        "scientific": "Montecincla fairbanki"
+      },
+      {
+        "name": "Malabar Whistling Thrush",
+        "scientific": "Myophonus horsfieldii"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Indian Scimitar Babbler",
+        "scientific": "Pomatorhinus horsfieldii"
+      },
+      {
+        "name": "Red-whiskered Bulbul",
+        "scientific": "Pycnonotus jocosus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Blue Robin",
+        "scientific": "Larvivora brunnea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Large-billed Leaf Warbler",
+        "scientific": "Phylloscopus magnirostris",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Rusty-tailed Flycatcher",
+        "scientific": "Ficedula ruficauda",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Western Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pampadum_Shola_National_Park",
+      "https://www.keybiodiversityareas.org/site/factsheet/46913/assessment",
+      "https://www.onmanorama.com/lifestyle/news/2020/03/02/new-bird-species-butterflies-munnar-fauna-list-wildlife-survey.html"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closing dates are published, so phone before you go. June to September is wet, with slippery trails and leeches.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://indiwildlife.blogspot.com/2026/02/pampadum-shola-national-park-kerala.html",
+      "https://www.keralatourism.org/ecotourism/trekking-programs/trek-vattavada-pambadum-shola/35"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Pambadum Shola check post",
+      "lat": 10.13,
+      "lng": 77.25,
+      "zones": [
+        "Shola forest walks",
+        "Vandaravu watchtower"
+      ],
+      "nearest_railway": {
+        "name": "Aluva",
+        "code": "AWY",
+        "distance_km": 145
+      },
+      "major_railway": {
+        "name": "Ernakulam Junction",
+        "code": "ERS",
+        "distance_km": 165
+      },
+      "nearest_airport": {
+        "name": "Cochin International (Nedumbassery)",
+        "iata": "COK",
+        "distance_km": 145
+      },
+      "highway": "Munnar–Top Station–Vattavada road; Munnar is on NH 85",
+      "nearest_town": "Vattavada (7 km); Munnar (about 35 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Phone the Munnar Wildlife Warden's office to arrange a guided walk before you drive up.",
+    "slots": [
+      {
+        "name": "Guided forest trek",
+        "time": "08:00–14:00",
+        "months": "All year",
+        "note": "Arrive by 08:00 to be sure of a guide. Forest staff walk with you."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Guided trek, per person",
+        "indian_inr": 250,
+        "foreigner_inr": null,
+        "note": "The page is old, so expect to pay more. One camp operator tells its guests to carry ₹300 for the ticket.",
+        "as_of": "Kerala Tourism, undated"
+      },
+      {
+        "item": "Bison log house, 1 night, two people",
+        "indian_inr": 5060,
+        "foreigner_inr": null,
+        "note": "Includes park entry. Another official page lists two log houses and a mud house at ₹5,000 for Indians and ₹6,000 for foreigners with dinner and breakfast.",
+        "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
+      },
+      {
+        "item": "Amenity centre room, 1 night, two people",
+        "indian_inr": 3000,
+        "foreigner_inr": 4000,
+        "note": "Check in at 15:00 and leave by 10:00.",
+        "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
+      }
+    ],
+    "extra_costs": "Hiring a car from Munnar is extra, and you need one for the early start.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://ecotourism.forest.kerala.gov.in/searchlistpage/107",
+      "authority": "Munnar Wildlife Division, Kerala Forest and Wildlife Department",
+      "online": false,
+      "note": "This official site is for overnight stays inside the park, not day treks. Stay bookings close about 24 hours before check-in. For a day trek, phone the Wildlife Warden in Munnar on +91 4865 231587 or ask at the check post. Tourism information: +91 8301024187.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://ecotourism.forest.kerala.gov.in/searchlistpage/107",
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/307",
+      "https://keralaforestecotourism.com/shola",
+      "https://keralaforestecotourism.com/app/booking/437/Mud-house-room-1--pampadum-shola-national-park.html",
+      "https://keralaforestecotourism.com/app/booking/710/Amenity-center-(4-bed)-i-%E2%80%93-pampadumshola-national-park.html",
+      "https://www.keralatourism.org/ecotourism/trekking-programs/trek-vattavada-pambadum-shola/35",
+      "https://www.keralatourism.org/ecotourism/contact-us",
+      "https://www.letsgoforacamp.com/?p=52306"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Camp Noel Hotels & Resorts",
+        "address": "Koviloor P.O., Pazhathottam, Munnar, Idukki 685615",
+        "phone": "+91 8590507050",
+        "website": null,
+        "note": "Resort near Vattavada. Landline: +91 4865 214444."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Golden Vintage Residency",
+        "address": "Near Vattavada Panchayath Office, Kovilur, Vattavada, Munnar, Idukki 685612",
+        "phone": "+91 9447316918",
+        "website": null,
+        "note": "Listed by Kerala Tourism as a serviced villa."
+      },
+      {
+        "name": "Nirvanic",
+        "address": "Near Top Station, Pazhathottam, Vattavada, Idukki 685615",
+        "phone": "+91 9447783058",
+        "website": null,
+        "note": "Listed by Kerala Tourism as a serviced villa."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Bison log houses (Forest Department)",
+        "address": "Inside Pambadum Shola National Park",
+        "phone": "+91 4865 231587",
+        "website": "https://ecotourism.forest.kerala.gov.in/propertydetail/307",
+        "note": "Simple forest stay for two. Bring warm clothes."
+      },
+      {
+        "name": "Amenity centre rooms (Forest Department)",
+        "address": "Pambadum Shola National Park",
+        "phone": "+91 4865 231587",
+        "website": "https://ecotourism.forest.kerala.gov.in/searchlistpage/107",
+        "note": "4-bed and 7-bed rooms are listed."
+      }
+    ],
+    "sources": [
+      "https://www.keralatourism.org/resorts/camp-noel-hotels-resorts/2652",
+      "https://www.keralatourism.org/serviced-villas/golden-vintage-residency/552",
+      "https://www.keralatourism.org/serviced-villas/nirvanic/4188",
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/307",
+      "https://keralaforestecotourism.com/app/booking/712/Amenity-center-(7-bed)--pampadumshola-national-park.html"
+    ]
+  },
+  "rules": [
+    "No trekking without permission and a forest guide",
+    "Do not stop or walk off the road alone, because elephants and gaur cross it",
+    "No plastic or littering",
+    "No loud music",
+    "Carry warm clothes and leech socks"
+  ],
+  "confidence_notes": "Entry and trek prices are uncertain. Guides give anything from ₹65 to ₹300 for Indian visitors, so phone the Munnar office. Hours also differ, so aim to arrive by 08:00. Trips around Munnar were stopped for ten days in August 2026 because of heavy rain. The old forest road from here to Kodaikanal is closed to through traffic.",
+  "research_notes": "FEES: third-party pages give ₹65/₹250, ₹125 and ₹300. A forest page with ₹1,400 for foreigners and a 5-person minimum could not be tied to this park and was not used. HOURS: Kerala Tourism 08:00–14:00; Incredible India 09:00–17:00; travel sites 06:00–11:00 and 15:00–18:00. SEASON: open all year is stated only by a February 2026 blog; Kerala Tourism calls April to September the best season, while the blog says October to March. No February to March closure like Eravikulam's was found, but the same office runs both parks, so a check would help. BIRDS: one March 2020 survey report gives 45 species for this park and another 63, so no total is given; sholakili and laughingthrush records are for this park or the wider Munnar hills. MAMMALS: the elephants and Nilgiri marten are named for the park by Wikipedia and for the division by the 2020 survey. DISTANCES: Aluva and Ernakulam are estimates made by adding 35 km to the Munnar figures. BISON PRICE: a separate portal page starts at ₹5,000 or ₹5,250 (Indian) and ₹6,250 (foreign). The rules on elephants, music and warm clothes are sensible advice, not an official list. Coordinates, station and airport codes, highway numbers, IUCN categories, some road distances, reptile lists, parts of the mammal and resident bird lists, sighting chances and migrant months are general reference details, approximate, and were not each confirmed on a page. All web facts except those from Wikipedia and incredibleindia.gov.in were read as summaries of the pages, not on the pages themselves. CHECKED 31 December 2026: booking.online set to false: the site sells stays only. Nilgiri Langur lowered from high to medium: sources disagree on how often it is seen. Added the 1-10 August 2026 rain suspension of Munnar tourism. Centre, trek hours, trek price and warden phone agree with other pages. No closure of this park found for 2026."
+}

@@ -1,0 +1,420 @@
+{
+  "slug": "papikonda",
+  "name": "Papikonda National Park",
+  "type": "national_park",
+  "designations": [
+    "National Park",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Andhra Pradesh",
+  "districts": [
+    "Polavaram",
+    "Eluru"
+  ],
+  "center": {
+    "lat": 17.48,
+    "lng": 81.5
+  },
+  "area_sq_km": 1012.86,
+  "established": 2008,
+  "summary": "Forested hills of the Eastern Ghats where the Godavari squeezes through a deep gorge. There is no jeep safari here. Visitors see the park from the river, on a full-day boat cruise from the Rajahmundry side or from Pochavaram, with a temple stop at Perantalapalli on the way. Come for the gorge and the river birds. The tigers, gaur and sloth bears of the hills are very rarely seen from a boat.",
+  "forest_types": [
+    "moist_deciduous",
+    "dry_deciduous"
+  ],
+  "forest_notes": "Moist and dry deciduous forest on hills that rise from about 20 m at the river to 850 m.",
+  "flagship_species": [
+    "Malabar Pied Hornbill",
+    "Smooth-coated Otter",
+    "Gaur"
+  ],
+  "mammals": [
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Tufted Grey Langur",
+      "scientific": "Semnopithecus priam",
+      "iucn": "NT",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Rusty-spotted Cat",
+      "scientific": "Prionailurus rubiginosus",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Golden Gecko",
+    "King Cobra"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Malabar Pied Hornbill",
+        "scientific": "Anthracoceros coronatus"
+      },
+      {
+        "name": "Great Thick-knee",
+        "scientific": "Esacus recurvirostris"
+      },
+      {
+        "name": "River Lapwing",
+        "scientific": "Vanellus duvaucelii"
+      },
+      {
+        "name": "River Tern",
+        "scientific": "Sterna aurantia"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Grey-headed Fish Eagle",
+        "scientific": "Icthyophaga ichthyaetus"
+      },
+      {
+        "name": "Black Eagle",
+        "scientific": "Ictinaetus malaiensis"
+      },
+      {
+        "name": "Alexandrine Parakeet",
+        "scientific": "Psittacula eupatria"
+      },
+      {
+        "name": "Indian Scimitar Babbler",
+        "scientific": "Pomatorhinus horsfieldii"
+      },
+      {
+        "name": "Yellow-throated Bulbul",
+        "scientific": "Pycnonotus xantholaemus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Pallid Harrier",
+        "scientific": "Circus macrourus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Steppes of Kazakhstan and southern Russia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Papikonda_National_Park",
+      "https://threatenedtaxa.org/index.php/JoTT/article/view/5513"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Boats usually stop from July to September, when the Godavari is in flood. They can also stop at short notice at other times for cyclones, high or low water, or safety checks.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://eluru.ap.gov.in/tourist-place/papikondalu/",
+      "https://aptourism.gov.in/destinations/65/papikondalu-boat-cruise",
+      "https://www.deccanchronicle.com/southern-states/andhra-pradesh/government-permits-tourism-boat-services-to-papikondalu-on-godavari-1995311"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Gandi Pochamma boat point (Rajahmundry side)",
+      "lat": 17.38,
+      "lng": 81.66,
+      "zones": [
+        "Papikondalu gorge cruise",
+        "Perantalapalli temple stop"
+      ],
+      "nearest_railway": {
+        "name": "Rajahmundry",
+        "code": "RJY",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Rajahmundry",
+        "code": "RJY",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Rajahmundry Airport",
+        "iata": "RJA",
+        "distance_km": null
+      },
+      "highway": "NH 16 to Rajahmundry, then local roads",
+      "nearest_town": "Rajahmundry (Rajamahendravaram)"
+    },
+    {
+      "name": "Pochavaram boat point (Bhadrachalam side)",
+      "lat": 17.55,
+      "lng": 81.3,
+      "zones": [
+        "Papikondalu gorge cruise",
+        "Perantalapalli temple stop"
+      ],
+      "nearest_railway": {
+        "name": "Bhadrachalam Road",
+        "code": "BDCR",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Rajahmundry",
+        "code": "RJY",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Rajahmundry Airport",
+        "iata": "RJA",
+        "distance_km": null
+      },
+      "highway": "Local roads from Bhadrachalam",
+      "nearest_town": "Bhadrachalam"
+    }
+  ],
+  "safari": {
+    "types": [
+      "boat"
+    ],
+    "slots": [
+      {
+        "name": "Day tour from Rajahmundry",
+        "time": "07:00–20:00",
+        "months": "Oct–Jun, when boats are allowed",
+        "note": "State tourism tour with the road transfer both ways."
+      },
+      {
+        "name": "Boat from Gandi Pochamma",
+        "time": "09:00–17:30",
+        "months": "Oct–Jun, when boats are allowed",
+        "note": "In October 2026 the government allowed boats only between these hours."
+      },
+      {
+        "name": "Boat from Pochavaram",
+        "time": "09:00–18:30",
+        "months": "Oct–Jun, when boats are allowed",
+        "note": "State tourism tour, handy from Bhadrachalam. Ask if boats are running here, as this point is less certain."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Full-day cruise from the Rajahmundry side, per adult",
+        "indian_inr": 1250,
+        "foreigner_inr": null,
+        "note": "About ₹1,000 for the boat and ₹250 for the road transfer. Meals are normally included. The Eluru district site gives ₹1,250–1,500.",
+        "as_of": "News report and Eluru district site, 2026"
+      },
+      {
+        "item": "Boat from Pochavaram, per adult",
+        "indian_inr": 950,
+        "foreigner_inr": null,
+        "note": "Child ₹750. Reported before the season opened, so check the fare when you book.",
+        "as_of": "News report, October 2026"
+      },
+      {
+        "item": "Boat ride only, per child",
+        "indian_inr": 800,
+        "foreigner_inr": null,
+        "note": "The road transfer is extra. Ask what age counts as a child.",
+        "as_of": "News report, late 2025"
+      }
+    ],
+    "extra_costs": "Eluru district says there is no separate entry fee for the hills. Boat operators have mentioned a ₹100 user charge per person, so ask if your fare includes it.",
+    "advance_booking_window": null,
+    "first_step": "Check that boats are running, then book the cruise.",
+    "booking": {
+      "official_url": "https://tourism.ap.gov.in/tours",
+      "authority": "Andhra Pradesh Tourism Development Corporation (APTDC), with licensed private boats",
+      "note": "Book the Papikondalu day tour on the state tourism site. Phone the day before to check that boats are running: APTDC toll-free 1800 425 45454, or the Rajahmundry boat desk on 0883-2449871. No separate fare for foreign visitors is given, so ask when you book.",
+      "confirmed_official": true,
+      "online": true
+    },
+    "sources": [
+      "https://tourism.ap.gov.in/tours",
+      "https://tourism.ap.gov.in/toursList",
+      "https://services.india.gov.in/service/detail/andhra-pradeshpapikondalu-boat-vihar-one-day-package-booking-1",
+      "https://eluru.ap.gov.in/tourist-place/papikondalu/",
+      "https://eluru.ap.gov.in/tourist-place/papikondalu-2/",
+      "https://www.deccanchronicle.com/southern-states/andhra-pradesh/government-permits-tourism-boat-services-to-papikondalu-on-godavari-1995311",
+      "https://www.deccanchronicle.com/southern-states/andhra-pradesh/tourism-boats-resume-plying-to-papikondalu-on-river-godavari-1909511",
+      "https://www.deccanchronicle.com/southern-states/andhra-pradesh/tourism-boat-operations-to-papikondalu-remain-suspended-since-july-29-1987073",
+      "https://www.deccanchronicle.com/southern-states/andhra-pradesh/andhra-pradesh-boat-operators-oppose-environmental-levy-to-papikondalu-1843800",
+      "https://www.thehansindia.com/news/cities/khammam/papikondalu-boat-tours-to-resume-on-monday-1130784",
+      "https://www.thehansindia.com/life-style/travel/christmas-long-weekend-budget-friendly-three-day-trips-from-hyderabad-visakhapatnam-and-vijayawada-1155298"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "wet_kit": [
+    "A dry bag for phones and cameras",
+    "A light jacket for the early start and the wind",
+    "Sun hat and sunscreen for the open deck"
+  ],
+  "stays": {
+    "premium": [
+      {
+        "name": "River Bay Resort",
+        "address": "5-1-36 to 43, Gowthami Ghat Road, near the ISKCON temple, Rajahmundry, Andhra Pradesh 533101",
+        "phone": null,
+        "website": null,
+        "note": "Riverside hotel in the city. Named on the East Godavari district hotels page."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Shelton Rajamahendri",
+        "address": "87-1-19/B, APSRTC Complex Road, Ayyappa Nagar, Rajahmundry, Andhra Pradesh",
+        "phone": "+91 95500 33111",
+        "website": null,
+        "note": "City hotel near the bus station."
+      },
+      {
+        "name": "Anand Regency",
+        "address": "26-3-7, Jampet, Rajahmundry, Andhra Pradesh 533103",
+        "phone": null,
+        "website": null,
+        "note": "City hotel named on the East Godavari district hotels page."
+      },
+      {
+        "name": "La Hospin",
+        "address": "Seshayya Metta, Pushkar Ghat Road, Rajahmundry, Andhra Pradesh 533104",
+        "phone": null,
+        "website": null,
+        "note": "City hotel near the river ghats."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Kolluru Bamboo Huts",
+        "address": "Kolluru, on the Godavari inside the Papikondalu hills, Andhra Pradesh",
+        "phone": null,
+        "website": "https://eluru.ap.gov.in/tourist-place/papikondalu/",
+        "note": "Bamboo cottages, campfires and forest walks at a tribal eco-tourism camp by the river. Ask the boat desk if it is open."
+      }
+    ],
+    "sources": [
+      "https://eastgodavari.ap.gov.in/hotels/",
+      "https://www.kayak.com/Rajahmundry-Hotels-Hotel-Shelton-Rajamahendri.445281.ksp",
+      "https://nativeplanet.com/rajahmundry/hotels/",
+      "https://www.ixigo.com/hotels/la-hospin-hotel-in-rajahmundry-33673-d",
+      "https://ph.trip.com/hotels/rajahmundry-hotel-detail-22796538/hotel-river-bay/review.html",
+      "https://eluru.ap.gov.in/tourist-place/papikondalu/"
+    ]
+  },
+  "rules": [
+    "Wear your life jacket for the whole trip",
+    "Travel only on a licensed boat, and never on an overloaded one",
+    "Stay seated when the crew asks, especially in the gorge",
+    "Do not swim: the current is strong",
+    "Take all your rubbish back with you",
+    "Dress modestly for the temple stop"
+  ],
+  "confidence_notes": "Boats stopped several times in 2026: in June for safety checks, from late July for floods, and in late October for a cyclone. A travel article says they started again in November, but check before you set out. Phone the day before, and keep a spare day in your plan. Fares also differ between boats and boarding points, so ask what is included.",
+  "research_notes": "STATUS: suspended 13 June 2026 for a safety audit, resumed early July, suspended again from 29 July for high water, conditional permission in October 2026 (09:00–17:30, from Gandi Pochamma only in that report). A travel blog says boats resumed on 12 October and paused around 25–26 October for a cyclone. Nothing found on November–December 2026. POCHAVARAM: the October 2026 permission report names only Gandi Pochamma, so the Pochavaram slot rests on the state tourism tour page. Its exact 2026 restart is unconfirmed. FARES: ₹1,000 boat plus ₹250 road (news); the child figure is from the same report. Year inferred from article numbers. PARK ENTRY: old travel sites give ₹10/₹5 park entry and 09:00–18:00. Not used. COORDINATES: park centre and both boat points are estimates from general map knowledge, not from a source. Check them. STATIONS: BDCR code is general knowledge. WILDLIFE: camera-trap studies confirm rusty-spotted cat; otter photographed in June 2024. Sighting chances are estimates for a boat visitor. CHILD FARE: may have changed since late 2025. SPECIES COUNT: a 2017–18 survey found 63 riverine species; no total park list found, so left null. MIGRANTS: only Pallid Harrier is named in the sources. DISTRICTS: Polavaram is a new district, per Wikipedia. HOTELS: most addresses come from hotel booking pages; premium is a relative grouping. River Bay phone on third-party pages was not used. CHECKED 31 December 2026: A Hans India Christmas travel article (December 2026) says boats reportedly resumed in November and gives ₹1,250-1,350 a person; this is the only sign of a restart after the late October cyclone pause. Added the Pochavaram fare of ₹950 and ₹750 (Hans India, 10 October 2026). Gaur lowered from low to rare to match the summary. booking.online set to true: the state tourism site sells the day tours. Area, year, districts and phone numbers agree with other sources; no reliable published centre point, but the point used is in the gorge."
+}

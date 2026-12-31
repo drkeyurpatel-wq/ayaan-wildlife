@@ -54,13 +54,15 @@ export interface Park {
 export interface Photo {
   /** File name in public/photos, without the size or extension. */
   file: string; alt: string; credit: string; width: number; height: number;
-  /** Missing for photos taken by the family; required for anyone else's. */
-  license?: string; license_url?: string; source?: string;
+  /** Missing for photos taken by the family; required for anyone else's. `title` is the name its maker gave it. */
+  license?: string; license_url?: string; source?: string; title?: string;
+  /** What to keep in view when the picture is cropped, as a CSS object-position such as "50% 20%". */
+  focus?: string;
 }
 
 /** The slim record the map and filters use. Kept small: it is sent with the home page. */
 export interface ParkIndex {
   slug: string; name: string; short: string; state: string; type: string; lat: number; lng: number; track: Track;
   forest_types: string[]; flagship: string[]; animals: Record<string, Chance>;
-  open_months: number[]; best_months: number[]; no_official_closure?: boolean; partly_open?: PartlyOpen; photo: string | null;
+  open_months: number[]; best_months: number[]; no_official_closure?: boolean; partly_open?: PartlyOpen; photo: string | null; focus?: string;
 }

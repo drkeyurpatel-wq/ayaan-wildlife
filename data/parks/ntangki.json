@@ -1,0 +1,347 @@
+{
+  "slug": "ntangki",
+  "name": "Ntangki National Park",
+  "type": "national_park",
+  "designations": [
+    "Important Bird Area"
+  ],
+  "state": "Nagaland",
+  "districts": [
+    "Peren"
+  ],
+  "center": {
+    "lat": 25.56,
+    "lng": 93.45
+  },
+  "area_sq_km": 202,
+  "established": 1993,
+  "alert": "This park is not open for casual visits. You need written permission from the wildlife authorities in Dimapur, and in December 2025 a local youth group from the villages around the park banned picnics inside it.",
+  "summary": "Nagaland's only national park, a lowland forest joined to Assam's Dhansiri forest, with gibbons, elephants and hornbills. It is also spelled Intanki. There is no safari and no regular tourist trail. A few naturalists walk here with forest staff after getting written permission, so treat it as a special trip and not a day out. Most families see Nagaland's wildlife more easily elsewhere.",
+  "forest_types": [
+    "semi_evergreen",
+    "moist_deciduous"
+  ],
+  "forest_notes": "Lowland semi-evergreen and moist deciduous forest with cane and bamboo.",
+  "flagship_species": [
+    "Western Hoolock Gibbon",
+    "Asian Elephant",
+    "Great Hornbill"
+  ],
+  "mammals": [
+    {
+      "name": "Western Hoolock Gibbon",
+      "scientific": "Hoolock hoolock",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Capped Langur",
+      "scientific": "Trachypithecus pileatus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Bengal Slow Loris",
+      "scientific": "Nycticebus bengalensis",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Palm Civet",
+      "scientific": "Paradoxurus hermaphroditus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Clouded Leopard",
+      "scientific": "Neofelis nebulosa",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Asian Giant Tortoise (being brought back since 2022)",
+    "Pythons",
+    "Monitor lizards"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Rufous-necked Hornbill",
+        "scientific": "Aceros nipalensis"
+      },
+      {
+        "name": "White-winged Duck",
+        "scientific": "Asarcornis scutulata"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Grey Sibia",
+        "scientific": "Heterophasia gracilis"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Amur Falcon",
+        "scientific": "Falco amurensis",
+        "kind": "passage_migrant",
+        "months_present": [
+          10,
+          11
+        ],
+        "comes_from": "Eastern Siberia and northern China, on the way to southern Africa",
+        "flyway": "Asian–East African Flyway"
+      },
+      {
+        "name": "Black Stork",
+        "scientific": "Ciconia nigra",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Taiga Flycatcher",
+        "scientific": "Ficedula albicilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and north-east Asia",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/intaki-national-park-iba-india",
+      "https://www.keybiodiversityareas.org/site/factsheet/18325",
+      "https://en.wikipedia.org/wiki/Ntangki_National_Park",
+      "https://www.easternmirrornagaland.com/patrolling-to-intensify-at-intanki-national-park"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "closed_period": "No official season is published, and entry always needs permission. Rain from May to September makes the forest tracks very hard to use.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://indiwildlife.blogspot.com/2025/10/intanki-national-park-nagaland-wildlife.html",
+      "https://forest.nagaland.gov.in/intanki-national-park/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Park range office, reached from Dimapur",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Entry only with permission"
+      ],
+      "nearest_railway": {
+        "name": "Dimapur",
+        "code": "DMV",
+        "distance_km": 40
+      },
+      "major_railway": {
+        "name": "Dimapur",
+        "code": "DMV",
+        "distance_km": 40
+      },
+      "nearest_airport": {
+        "name": "Dimapur",
+        "iata": "DMU",
+        "distance_km": null
+      },
+      "highway": "NH 129A from Dimapur towards Jalukie and Peren, then local road",
+      "nearest_town": "Dimapur (about 37 to 40 km), Peren (40 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visit by permission",
+        "time": null,
+        "months": "Oct–Apr",
+        "note": "There are no public visiting hours. The day and time are agreed when permission is given."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Park entry, per person",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "No official fee is published. Websites give anything from free to ₹100 for Indians and up to ₹500 for foreigners. Ask when you apply.",
+        "as_of": null
+      },
+      {
+        "item": "Nagaland Inner Line Permit, tourist, 30 days",
+        "indian_inr": 200,
+        "foreigner_inr": null,
+        "note": "For foreigners, official notices give ₹300 or ₹500. The permit website shows the current amount.",
+        "as_of": "2025"
+      }
+    ],
+    "extra_costs": "A guide and a hired car from Dimapur are extra. Agree the price first.",
+    "advance_booking_window": null,
+    "first_step": "Write to the Field Director of the park, through the Chief Wildlife Warden's office in Dimapur, and wait for written permission before you book anything.",
+    "booking": {
+      "official_url": "https://forest.nagaland.gov.in/intanki-national-park/",
+      "authority": "Field Director, Intanki National Park, and Chief Wildlife Warden, Dimapur",
+      "note": "The website is for information only. Visits cannot be booked online. Say who is coming, when and why in your letter. Indian visitors from outside Nagaland also need an Inner Line Permit from ilp.nagaland.gov.in, even for Dimapur. Foreigners need a Protected Area Permit from indianfrro.gov.in, except during a short yearly relaxation around the Hornbill Festival.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://forest.nagaland.gov.in/intanki-national-park/",
+      "https://www.easternmirrornagaland.com/inp-restricts-entry",
+      "https://nagalandpost.com/nagaland-soi-ban-hunting-poaching-in-national-park/",
+      "https://sg.trip.com/travel-guide/attraction/peren/ntanki-national-park-50647733?curr=SGD",
+      "https://peren-district.nic.in/tourist-place/ntangki-national-park/",
+      "https://indiwildlife.blogspot.com/2025/10/intanki-national-park-nagaland-wildlife.html",
+      "https://www.gosahin.com/places-to-visit/ntangki-national-park",
+      "https://morungexpress.com/wnyf-condemns-alleged-armed-threat-incident-at-jalukie-b-village",
+      "https://home.nagaland.gov.in/?p=477",
+      "https://ilp.nagaland.gov.in/about",
+      "https://nenow.in/north-east-news/nagaland/nagaland-revised-ilp-guidelines-fee-structure-issued-for-dimapur.html",
+      "https://www.morungexpress.com/nagaland-cm-reiterates-mandatory-ilp-for-tourists",
+      "https://en.wikipedia.org/wiki/Inner_Line_Permit",
+      "https://www.newsonair.gov.in/mandatory-protected-area-permit-required-for-foreign-visitors-to-nagaland",
+      "https://organiser.org/2026/11/17/426991/bharat/nagaland/hornbill-festival-2026-nagaland-relaxes-pap-requirement-for-foreign-tourists-20-day-exemption-from-november-26/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Niathu Resort",
+        "address": "7th Mile, Chümoukedima, near Dimapur 797103",
+        "phone": null,
+        "website": null,
+        "note": "Large resort by the Chathe river with a pool and restaurant. A comfortable family base outside the park."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Saramati",
+        "address": "Central Dimapur",
+        "phone": null,
+        "website": null,
+        "note": "In the town centre, handy for the station and permit offices."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Government rest houses, Peren",
+        "address": "Peren town",
+        "phone": null,
+        "website": null,
+        "note": "Basic rooms. Ask the Peren district office for permission to stay. There is no lodge inside the park."
+      }
+    ],
+    "sources": [
+      "https://www.nativeplanet.com/dimapur/hotels/niathu-resort-2309-dimapur-1",
+      "https://traveltriangle.com/blog/resorts-in-dimapur/",
+      "https://traveltriangle.com/blog/ntanki-national-park"
+    ]
+  },
+  "rules": [
+    "Never enter without written permission, because people have been warned of arrest",
+    "Stay with forest staff at all times",
+    "No picnics, weapons or hunting gear",
+    "Do not buy or carry bushmeat or any wild animal product",
+    "Carry your permits and photo ID"
+  ],
+  "confidence_notes": "It is not clear how often tourists are given permission, so have a second plan. No phone number for the park office is confirmed. Armed groups have been active in Peren district, and an armed threat was reported near Jalukie in September 2026. Ask the district administration or police about safety before you go, and avoid travelling after dark. We do not suggest this park for young children.",
+  "research_notes": "No finished Nagaland record existed to reuse. Access: Eastern Mirror reports entry barred without prior written permission (undated, seems 2011-2017), an October 2017 report says Section 27 of the Wildlife Protection Act was invoked, a visitor review says it is not normally open, and a 2022 Nagaland Information Commission filing says the public are not allowed in. Forest Department page promotes eco-tourism potential but gives no visit procedure. SoI circular: Nagaland Post, 16 December 2025. Travel sites claiming daily 06:00-16:00 opening were not used. Entry fee conflict: 100/500, 50/100, about 5 US dollars, free. The park office is run by a Director (named in an October 2026 Eastern Mirror report). ILP: Rs 200 domestic for 30 days, foreigner Rs 300 (Dimapur DC order May 2025, and the fee page cited on Wikipedia) or Rs 500 (CM statement and later guidelines). PAP: February 2026 Dimapur police notice says it is mandatory, relaxed from 26 November to 15 December each year by one report and 1 to 10 December by another. Golden langur, sloth bear and tiger appear on Wikipedia and travel pages. Golden langur does not live in Nagaland, and the others have no recent proof that could be found, so all were left out. Coordinates: Wikipedia shows two points, and the one inside the park was used. Railway distance uses the 40 km given for the range office from Dimapur. BirdLife says no bird checklist exists. Area 202 sq km (forest department) or 200. Kalij, racket-tailed drongo, serpent eagle and capped langur are from general knowledge. Scientific names, IUCN statuses, some common birds, migrant months and origins, station and airport codes and highway numbers come from general reference knowledge unless a source is named here. Checked 31 December 2026: Permission rule, December 2025 picnic ban and September 2026 armed threat confirmed; no reopening found in 2026. Booking note now says the forest page is for information only."
+}

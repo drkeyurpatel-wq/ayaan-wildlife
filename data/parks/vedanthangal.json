@@ -1,0 +1,359 @@
+{
+  "slug": "vedanthangal",
+  "name": "Vedanthangal Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "alert": "The lake is very low this winter and most birds have stayed away. In late December 2026 fewer than 100 birds were reported, against about 14,000 in a normal December. Phone before you make the trip.",
+  "designations": [
+    "Ramsar wetland (No. 2477)",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Tamil Nadu",
+  "districts": [
+    "Chengalpattu"
+  ],
+  "center": {
+    "lat": 12.55,
+    "lng": 79.86
+  },
+  "area_sq_km": 0.3,
+  "established": 1936,
+  "summary": "A small village lake south of Chennai where thousands of waterbirds gather on half-drowned trees in a good winter. Local people have protected the birds for generations. You walk along the lake bank and watch from a tower, so it is easy with children. There is no safari or boat. Everything depends on the north-east monsoon filling the lake.",
+  "forest_types": [
+    "wetland",
+    "thorn_scrub"
+  ],
+  "forest_notes": "A shallow rain-fed lake with Barringtonia and acacia trees standing in the water, ringed by farmland and patches of dry evergreen scrub.",
+  "flagship_species": [
+    "Painted Stork",
+    "Spot-billed Pelican",
+    "Asian Openbill"
+  ],
+  "mammals": [
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Black-naped Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Flying Fox",
+      "scientific": "Pteropus medius",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Common Palm Civet",
+      "scientific": "Paradoxurus hermaphroditus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Water snakes",
+    "Terrapins",
+    "Indian Cobra",
+    "Sand Boa"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Spot-billed Pelican",
+        "scientific": "Pelecanus philippensis"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Glossy Ibis",
+        "scientific": "Plegadis falcinellus"
+      },
+      {
+        "name": "Eurasian Spoonbill",
+        "scientific": "Platalea leucorodia"
+      },
+      {
+        "name": "Grey Heron",
+        "scientific": "Ardea cinerea"
+      },
+      {
+        "name": "Black-crowned Night Heron",
+        "scientific": "Nycticorax nycticorax"
+      },
+      {
+        "name": "Little Egret",
+        "scientific": "Egretta garzetta"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Indian Pond Heron",
+        "scientific": "Ardeola grayii"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Garganey",
+        "scientific": "Spatula querquedula",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Whiskered Tern",
+        "scientific": "Chlidonias hybrida",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and northern India",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vedanthangal_Bird_Sanctuary",
+      "https://wlwchennai.tn.gov.in/Vedanthangal_Birds_Sanctuary.html"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "Usually open to visitors from about November to April or May. It can close early when the lake dries. It normally stays shut after the birds leave until the next season opens.",
+    "best_months": [
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://chengalpattu.nic.in/tourist-place/vedanthangal-bird-sanctuary/",
+      "https://www.dtnext.in/news/tamilnadu/tourists-complain-of-poor-road-conditions-leading-to-vedanthangal-ahead-of-the-bird-season-848077",
+      "https://www.deccanchronicle.com/nation/current-affairs/290517/tamil-nadu-vedanthangal-sanctuary-to-close-by-june-1-due-to-drought.html",
+      "https://www.deccanchronicle.com/southern-states/tamil-nadu/parched-winged-guests-forsake-vedanthangal-sanctuary-as-lake-dries-up-2009642",
+      "https://thereader.ai/news/environment/vedanthangal-turns-no-go-zone-this-holiday-as-poor-monsoon-has-driven-away-birds-6b31a226a97eaf4eb31b4608"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Main entrance, Vedanthangal village",
+      "lat": 12.55,
+      "lng": 79.86,
+      "zones": [
+        "Lake bund walk",
+        "Watchtower"
+      ],
+      "nearest_railway": {
+        "name": "Chengalpattu Junction",
+        "code": "CGL",
+        "distance_km": 25
+      },
+      "major_railway": {
+        "name": "Chennai Egmore",
+        "code": "MS",
+        "distance_km": 85
+      },
+      "nearest_airport": {
+        "name": "Chennai International",
+        "iata": "MAA",
+        "distance_km": 70
+      },
+      "highway": "NH 32 (old NH 45), turn off at Padalam",
+      "nearest_town": "Madurantakam"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "06:00–18:00",
+        "months": "Nov–May, in a wet year",
+        "note": "Come soon after opening or from about 16:00, when birds fly in and out and the light is soft."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, adult",
+        "indian_inr": 25,
+        "foreigner_inr": null,
+        "note": "No separate rate for foreign visitors is shown.",
+        "as_of": "Wildlife Division Chennai site, December 2026 (page undated)"
+      },
+      {
+        "item": "Entry, child",
+        "indian_inr": 5,
+        "foreigner_inr": null,
+        "note": "No separate rate for foreign visitors is shown.",
+        "as_of": "Wildlife Division Chennai site, December 2026 (page undated)"
+      },
+      {
+        "item": "Still or mobile camera",
+        "indian_inr": 25,
+        "foreigner_inr": null,
+        "note": "Per camera.",
+        "as_of": "Wildlife Division Chennai site, December 2026 (page undated)"
+      },
+      {
+        "item": "Parking",
+        "indian_inr": 10,
+        "foreigner_inr": null,
+        "note": "Per vehicle.",
+        "as_of": "Wildlife Division Chennai site, December 2026 (page undated)"
+      }
+    ],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://wlwchennai.tn.gov.in/Vedanthangal_Birds_Sanctuary.html",
+      "authority": "Wildlife Warden, Chennai, Tamil Nadu Forest Department",
+      "note": "There is no online booking. Buy tickets at the gate. This official page shows hours and fees. Phone the Wildlife Warden in Chennai on 044-22200335 to ask about water and birds before you drive out.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "first_step": "Phone the Wildlife Warden on 044-22200335 to ask if there is water and birds.",
+    "sources": [
+      "https://wlwchennai.tn.gov.in/Vedanthangal_Birds_Sanctuary.html",
+      "https://wlwchennai.tn.gov.in/contact-us.html",
+      "https://wlwchennai.tn.gov.in/Karikili_Birds_Sanctuary.html",
+      "https://chengalpattu.nic.in/tourist-place/vedanthangal-bird-sanctuary/",
+      "https://www.deccanchronicle.com/southern-states/tamil-nadu/parched-winged-guests-forsake-vedanthangal-sanctuary-as-lake-dries-up-2009642",
+      "https://thereader.ai/news/environment/vedanthangal-turns-no-go-zone-this-holiday-as-poor-monsoon-has-driven-away-birds-6b31a226a97eaf4eb31b4608"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Radisson Blu Resort Temple Bay",
+        "address": "57 Kovalam Road, Mamallapuram, Tamil Nadu 603104",
+        "phone": "+91 44 2744 3636",
+        "website": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-resort-mamallapuram-temple-bay",
+        "note": "Beach resort on the coast. Allow over an hour by road."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Sri Abirami",
+        "address": "34/2 GST Road, Iyyanar Kovil, Madurantakam, Tamil Nadu 603306",
+        "phone": "+91 94892 29942",
+        "website": null,
+        "note": "Simple town hotel near the sanctuary. Phone is from a town directory."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://www.radissonhotels.com/en-us/hotels/radisson-blu-resort-mamallapuram-temple-bay/contact",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Mamallapuram-India/Convention-Hotel/Radisson-Blu-Temple-Bay-Mamallapuram-p5683333",
+      "https://www.tnurbantree.tn.gov.in/madhuranthagam/hotels/"
+    ]
+  },
+  "rules": [
+    "Keep quiet: no horns, music or shouting",
+    "Stay on the bund path",
+    "Do not use drones or flash",
+    "No plastic or picnics by the water",
+    "Do not feed the monkeys"
+  ],
+  "confidence_notes": "No official closing date has been announced for this winter, but rangers have told visitors not to expect birds. Rain in January could help a little. Phone first, or save the trip for a wetter year. Karikili sanctuary nearby is free but may also be dry. Older guides give different ticket prices, so carry cash.",
+  "research_notes": "The 2026-27 position comes from Deccan Chronicle (1 December 2026) and a Times of India report republished on thereader.ai (28 December 2026); neither says the gate is shut. The end-of-season closure is inferred from press reports of opening and early-closing dates; no rule giving fixed dates was found. Official page fees: Rs 25 / 5 / 25 / 10. DT Next quotes older fees (Rs 10 / 5, still camera Rs 50, video Rs 300, foreigners ten times); india-guide gives Rs 25 / Rs 500. No foreign rate on the official page. Other office phone 044-29505150. Incredible India names Kanchipuram as the station; the district site says Chengalpattu, 25 km. A forest rest house existed but no current contact was found. Akshays Inn in Chengalpattu exists but no address or phone was found. Highway Inn at Madurantakam left out because its directory phone numbers look wrong for the area. Area is 0.30 sq km for the lake. Distances other than the 25 km, IUCN categories, sighting chances and migrant months are general reference details, approximate. \"Oriental Darter\" is the bird listed as Darter. CHECKED 31 December 2026: Low water and under 100 birds agree with two reports (Deccan Chronicle, about 1 December 2026, and a Times of India report of 28 December). Hours, fees, phone, centre and area agree with the official page and Wikipedia. Wording of the closure line tidied. No other change."
+}

@@ -1,0 +1,291 @@
+{
+  "slug": "jhalana",
+  "name": "Jhalana Leopard Reserve",
+  "type": "conservation_reserve",
+  "designations": [
+    "Leopard reserve since 2017",
+    "Part of the Jhalana-Amagarh Conservation Reserve"
+  ],
+  "state": "Rajasthan",
+  "districts": [
+    "Jaipur"
+  ],
+  "center": {
+    "lat": 26.85,
+    "lng": 75.82
+  },
+  "area_sq_km": 20,
+  "established": 2017,
+  "summary": "A small patch of hill forest inside Jaipur city, with more than 30 leopards, according to a forest official in 2026. You explore it on a jeep drive of about two and a half hours, in the morning or afternoon. Leopards are seen more often here than in most Indian forests, but some drives see none. It is an easy half day from any Jaipur hotel.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Dry deciduous forest and dry grass on low Aravalli hills, with a lot of planted kikar, a thorny introduced tree.",
+  "flagship_species": [
+    "Indian Leopard",
+    "Striped Hyena",
+    "Nilgai"
+  ],
+  "mammals": [
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Desert Fox (White-footed Fox)",
+      "scientific": "Vulpes vulpes pusilla",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 209,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Spotted Owlet",
+        "scientific": "Athene brama"
+      },
+      {
+        "name": "Indian Scops Owl",
+        "scientific": "Otus bakkamoena"
+      },
+      {
+        "name": "Indian Eagle-Owl",
+        "scientific": "Bubo bengalensis"
+      },
+      {
+        "name": "White-eyed Buzzard",
+        "scientific": "Butastur teesa"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Southern India, where it spends the winter",
+        "flyway": null
+      },
+      {
+        "name": "Indian Paradise Flycatcher",
+        "scientific": "Terpsiphone paradisi",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Peninsular India",
+        "flyway": null
+      },
+      {
+        "name": "Pied Cuckoo",
+        "scientific": "Clamator jacobinus",
+        "kind": "summer_visitor",
+        "months_present": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Africa and southern India, arriving with the monsoon",
+        "flyway": null
+      },
+      {
+        "name": "Pallid Scops Owl",
+        "scientific": "Otus brucei",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central and western Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      6,
+      7
+    ],
+    "sources": [
+      "https://www.exoticbirding.com/india/jhalana/checklist.html",
+      "https://www.exoticbirding.com/india/jhalana/target-birds.html",
+      "https://birdingplaces.eu/birdingplaces/india/jhalana-reserved-forest",
+      "https://www.outlooktraveller.com/experiences/nature/an-oasis-of-wildlife"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "Usually open all year. Heavy rain can stop drives from July to September.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.jhalanaleopardreserve.com/?p=9",
+      "https://www.tuskwildlife.com/india/jhalana-leopard-reserve/",
+      "https://www.tourmyindia.com/blog/jhalana-safari-park-jaipur/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Jhalana gate, Malviya Nagar",
+      "lat": 26.86,
+      "lng": 75.83,
+      "zones": [
+        "Safari routes are given out at the gate"
+      ],
+      "nearest_railway": {
+        "name": "Gandhinagar Jaipur",
+        "code": "GADJ",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Jaipur Junction",
+        "code": "JP",
+        "distance_km": 11
+      },
+      "nearest_airport": {
+        "name": "Jaipur International Airport",
+        "iata": "JAI",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Jaipur (inside the city)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep"
+    ],
+    "slots": [
+      {
+        "name": "Morning",
+        "time": "About 2.5 hours, starting between 05:45 and 07:00",
+        "months": "All year",
+        "note": "Earliest in May to July and latest in November to January. Arrive about 25 minutes before the time on your permit."
+      },
+      {
+        "name": "Afternoon",
+        "time": "About 2.5 hours, starting between 15:15 and 16:45",
+        "months": "All year",
+        "note": "Earliest in November to January and latest in May to July. Follow the time on your permit."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "Travel sites quote from ₹784 to ₹1,350 a seat for Indians and ₹1,154 to ₹2,500 for foreigners. A whole jeep for six is quoted at ₹5,500 or more. Agents often add a guide or service charge, so compare with the government site first.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://obms-tourist.rajasthan.gov.in/place-details/Jhalana-Leopard-Reserve",
+      "authority": "Rajasthan Forest Department",
+      "note": "This is the Rajasthan government's booking site. Many private sites use the Jhalana name, look official and charge more. Jeeps take six people and seats are limited in each shift. Carry the photo ID you used to book.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://obms-tourist.rajasthan.gov.in/place-details/Jhalana-Leopard-Reserve",
+      "https://www.tourmyindia.com/blog/jhalana-safari-park-jaipur/",
+      "https://www.jhalanaleopardreserve.com/?p=9",
+      "https://www.tuskwildlife.com/india/jhalana-leopard-reserve/",
+      "https://jhalanasafari.in/",
+      "https://www.rajasthantourtrip.com/best-wildlife-sanctuaries-and-national-parks-of-rajasthan/jhalana-leopard-safari-park-jaipur.html",
+      "https://www.waytoindia.com/permits/jhalana-leopard-safari",
+      "https://theprint.in/india/after-multiple-sightings-in-residential-areas-leopards-of-jhalana-reserve-to-be-radio-collared/2881595"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Hyatt Place Jaipur Malviya Nagar",
+        "address": "Apex Circle, Malviya Nagar, Jaipur 302017",
+        "phone": "+91 141 671 1234",
+        "website": "https://www.hyatt.com/hyatt-place/en-US/jaizm-hyatt-place-jaipur-malviya-nagar",
+        "note": "About 2 km from the reserve."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Red Fox by Lemon Tree Hotels, Jaipur",
+        "address": "Jawahar Lal Nehru Marg, opposite MNIT, Jaipur 302017",
+        "phone": "+91 141 412 0101",
+        "website": null,
+        "note": "About 2 km from the reserve. Another number is also published, so check it on the hotel's own site."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://www.hyatt.com/hyatt-place/en-US/jaizm-hyatt-place-jaipur-malviya-nagar/hotel-info",
+      "https://www.northstarmeetingsgroup.com/Meeting-Event-Venues/Jaipur-India/Convention-Hotel/Red-Fox-Hotel-Jaipur-p52682182",
+      "https://www.hotels.com/tgp/lodging/974581663394717696/jhalana-leopard-safari-reserve"
+    ]
+  },
+  "rules": [
+    "Stay in the jeep at all times",
+    "Keep quiet, and never ask the driver to go closer to a leopard",
+    "No littering, smoking or food in the forest",
+    "Carry the photo ID used for the booking"
+  ],
+  "confidence_notes": "The official fare for 2026–27 is not clear, and private sites quote very different prices. Look at the government site first, and do not pay more until you know what is included. One website says the reserve shuts on Tuesdays and another says it shuts in the monsoon, while most say it is open every day. Check your date before you book. Shift times change through the year, so follow your permit.",
+  "research_notes": "BOOKING: OBMS page known only from search summaries (host refused by the network). It gives more than 40 leopards and 5 cubs. Older helpdesk numbers 0141-2921602 and 0141-2921311 are on blogs only, left out. PRICES: tourmyindia ₹784/₹1,154 shared, ₹5,500 full, looks like an older official rate; jhalanasafari.in ₹1,000/₹1,650 and ₹6,000/₹9,900 (\"2026-27\", private); rajasthantourtrip and rajasthantourismbureau ₹1,350/₹2,500 and ₹7,000/₹12,000+. No official list, so prices is empty. TIMES: jhalanaleopardreserve.com (private): Aug-Oct 06:45-09:15 and 15:45-18:15, May-Jul 05:45-08:15 and 16:45-19:15; blogs: Nov-Jan 07:00-09:30 and 15:15-17:45. SEASON: Udaipur Times wording says jeep safaris in all sanctuaries stop 1 July to 30 Sept, but that is about the Udaipur division. NAMES: same city also has Amagarh leopard reserve (2022), not covered. TYPE: conservation_reserve; no notification checked. AREA: 20 to 24 sq km quoted. BIRDS: 209 is one checklist; migrant months are typical for the region, not local data. MAP: position approximate, gate not confirmed. STATIONS: JP and GADJ codes seen on erail.in; Gandhinagar serves the south of the city, distance not checked, and Durgapura (DPA) may be as near. IUCN and sighting levels are judgement. SECOND CHECK (31 Dec 2026): leopard count changed: PTI March 2026 quotes over 30, PTI November 2025 over 40, and an older report gives 40 for Jhalana and Amagarh together. Area changed from 23 to about 20 sq km (Wikipedia, Sahapedia; others say 24; both forests together 35 sq km). Centre moved slightly to the point in a 2024 study. Conservation reserve status is on Wikipedia, citing the state forest site. The state OBMS home page lists Jhalana, so the link stays confirmed. Tuesday closure still unsupported."
+}

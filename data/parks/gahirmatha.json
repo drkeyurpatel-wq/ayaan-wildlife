@@ -1,0 +1,396 @@
+{
+  "slug": "gahirmatha",
+  "name": "Gahirmatha Marine Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Marine Wildlife Sanctuary",
+    "Important Bird Area"
+  ],
+  "state": "Odisha",
+  "districts": [
+    "Kendrapara"
+  ],
+  "center": {
+    "lat": 20.57,
+    "lng": 86.84
+  },
+  "area_sq_km": 1435,
+  "established": 1997,
+  "summary": "A stretch of sea and coast beside Bhitarkanika, protected for olive ridley sea turtles. This is not a place to watch turtles nest, because the nesting beaches are closed to visitors. Most families walk on Pentha beach near Rajnagar, look for shorebirds in winter and take a creek boat in Bhitarkanika National Park next door.",
+  "forest_types": [
+    "coastal_marine",
+    "mangrove"
+  ],
+  "forest_notes": "Mostly open sea, with a narrow edge of sand beach, mudflat and mangrove.",
+  "flagship_species": [
+    "Olive Ridley Sea Turtle",
+    "Saltwater Crocodile",
+    "Wintering shorebirds"
+  ],
+  "mammals": [
+    {
+      "name": "Irrawaddy Dolphin",
+      "scientific": "Orcaella brevirostris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    }
+  ],
+  "reptiles_and_others": [
+    "Olive Ridley Sea Turtle",
+    "Saltwater Crocodile",
+    "Asian Water Monitor",
+    "Horseshoe Crab",
+    "Mudskippers"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "White-bellied Sea Eagle",
+        "scientific": "Haliaeetus leucogaster"
+      },
+      {
+        "name": "Brown-winged Kingfisher",
+        "scientific": "Pelargopsis amauroptera"
+      },
+      {
+        "name": "Collared Kingfisher",
+        "scientific": "Todiramphus chloris"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Lesser Adjutant",
+        "scientific": "Leptoptilos javanicus"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Eurasian Oystercatcher",
+        "scientific": "Haematopus ostralegus",
+        "kind": "winter_visitor",
+        "months_present": [
+          12,
+          1
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Curlew",
+        "scientific": "Numenius arquata",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Whimbrel",
+        "scientific": "Numenius phaeopus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Arctic Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Lesser Sand Plover",
+        "scientific": "Charadrius mongolus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas, Tibet and north-east Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Pacific Golden Plover",
+        "scientific": "Pluvialis fulva",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Arctic Siberia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Common Redshank",
+        "scientific": "Tringa totanus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia and the Tibetan Plateau",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Brown-headed Gull",
+        "scientific": "Chroicocephalus brunnicephalus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://www.orissapost.com/painted-storks-grace-gahirmatha-shores/",
+      "https://www.orissapost.com/?p=843079",
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/bhitarkanika-national-park/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "Nesting beaches are closed to visitors through the turtle season, until the hatchlings have gone. Bhitarkanika National Park next door closes from 1 May to 31 July.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://wildlife.odisha.gov.in/wildlife-unit-details?unitId=68740ffaadf3cfe6dae13fd6",
+      "https://www.orissapost.com/odisha-bars-entry-of-visitors-to-mass-nesting-sites-of-olive-ridley-turtles/",
+      "https://kalingatv.com/odisha/bhitarkanika-national-park-to-reopen-on-august-1/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Pentha beach, by road from Rajnagar",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Public beach on the Gahirmatha coast"
+      ],
+      "nearest_railway": {
+        "name": "Bhadrak",
+        "code": "BHC",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Cuttack Junction",
+        "code": "CTC",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Biju Patnaik International Airport, Bhubaneswar",
+        "iata": "BBI",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Rajnagar"
+    },
+    {
+      "name": "Gupti jetty (boats for Bhitarkanika)",
+      "lat": 20.65,
+      "lng": 86.92,
+      "zones": [
+        "Bhitarkanika creeks, next to the marine sanctuary"
+      ],
+      "nearest_railway": {
+        "name": "Bhadrak",
+        "code": "BHC",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Cuttack Junction",
+        "code": "CTC",
+        "distance_km": 140
+      },
+      "nearest_airport": {
+        "name": "Biju Patnaik International Airport, Bhubaneswar",
+        "iata": "BBI",
+        "distance_km": 160
+      },
+      "highway": null,
+      "nearest_town": "Rajnagar (25 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking",
+      "boat"
+    ],
+    "first_step": "Plan this with Bhitarkanika, and ask the Rajnagar forest office which beaches are open.",
+    "slots": [],
+    "prices": [],
+    "extra_costs": "No separate visitor fee is published for the marine sanctuary. Bhitarkanika National Park charges its own entry and boat fees.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://wildlife.odisha.gov.in/wildlife-unit-details?unitId=68740ffaadf3cfe6dae13fd6",
+      "authority": "Mangrove Forest Division (Wildlife), Rajnagar, Odisha Forest, Environment & Climate Change Department",
+      "note": "There is no visitor ticket for the marine sanctuary. The link is the state forest page about it, for information only. Boats and nature camps in Bhitarkanika next door are booked separately. Be wary of anyone selling a trip to a turtle nesting beach.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://wildlife.odisha.gov.in/wildlife-unit-details?unitId=68740ffaadf3cfe6dae13fd6",
+      "https://kendrapara.odisha.gov.in/en/tourism/tourist-places/gahirmatha",
+      "https://www.ecotourodisha.com/destination/bhitarkanika-destination",
+      "https://odishatourism.gov.in/content/dam/tourism/odishatourismbrochures/Beaches.pdf",
+      "https://apps.odishatourism.gov.in/blog-detail/arribada-in-eastern-coast"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Bhitarkanika Eco Resorts",
+        "address": "Nalitapatia, Bhitarkanika, Kendrapara",
+        "phone": "+91 7008955210",
+        "website": "https://bhitarkanikaecoresorts.com/tarief/",
+        "note": "Resort near Bhitarkanika National Park."
+      },
+      {
+        "name": "Estuarine Village Resort",
+        "address": "Nalitapatia village, near Dangmal, Kendrapara",
+        "phone": "+91 94393 65707",
+        "website": null,
+        "note": "Cottage resort near Dangmal."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Jungle Avengers Resort",
+        "address": "Boating Point, Khola, Bhitarkanika",
+        "phone": "+91 8447845778",
+        "website": "https://jungleavengers.com/hotels-in-bhitarkanika/",
+        "note": "At the Khola boat point."
+      },
+      {
+        "name": "Bhitarkanika Home Stay",
+        "address": "Entry Point, Paramanandpur, Bhitarkanika",
+        "phone": "+91 9178193757",
+        "website": "https://www.bhitarkanikahomestay.in/contact-us/",
+        "note": "Rooms and a restaurant near the park entrance."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Dangamal Nature Camp (EcoTour Odisha)",
+        "address": "Dangamal, inside Bhitarkanika National Park, Kendrapara",
+        "phone": "+91 94372 85104",
+        "website": "https://ecotourodisha.com/stays-camps/bhitarkanika-destination/bhitarkanika-nature-camps-dangmal",
+        "note": "Forest department camp, from ₹4,200 a night. Phone is the site manager."
+      },
+      {
+        "name": "Bhitarkanika Mangroves Home Stay",
+        "address": "Bankual, Dangamal, Kendrapara",
+        "phone": "+91 83288 98151",
+        "website": "https://www.bhitarkanikamangroveshomestay.com/contact-us/",
+        "note": "Homestay near Dangamal."
+      }
+    ],
+    "sources": [
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/bhitarkanika-national-park/",
+      "https://bhitarkanikaecoresorts.com/tarief/",
+      "https://jungleavengers.com/hotels-in-bhitarkanika/",
+      "https://www.bhitarkanikahomestay.in/contact-us/",
+      "https://ecotourodisha.com/stays-camps/bhitarkanika-destination/bhitarkanika-nature-camps-dangmal",
+      "https://www.bhitarkanikamangroveshomestay.com/contact-us/"
+    ]
+  },
+  "rules": [
+    "Do not enter turtle nesting beaches",
+    "Do not take a boat into the sanctuary waters without forest permission",
+    "Never touch, light up or crowd a turtle or hatchling",
+    "Watch for crocodiles near creeks and river mouths, and do not swim there",
+    "Take all plastic home with you"
+  ],
+  "alert": "The nesting beaches are closed to visitors during the turtle season. Habalikhati beach and its forest cottages have been shut since Cyclone Dana, and in late November 2026 no reopening date had been announced.",
+  "confidence_notes": "No entry fee, opening hours or public boat trip is published for the marine sanctuary itself. Ask the Rajnagar forest office what is open before you travel. The luxury tent camp at Pentha is not running this season. Turtle numbers change each year, and no mass nesting was reported in 2026. Odisha Tourism suggests the Rushikulya coast for people who hope to see turtles, but rules apply there too.",
+  "research_notes": "Official pages were read as search summaries, not opened. OVERLAP: legally separate from Bhitarkanika National Park (notified 27 Sept 1997; the state portal says 26 Sept) but managed by the same division; stays, Gupti details and the booking link are reused from the bhitarkanika record. HABALIKHATI: Kalinga TV (about 25 Nov 2026) https://kalingatv.com/odisha/bhitarkanikas-habalikhati-may-reopen-for-tourists-soon-forest-department-team-inspects-site-watch/ says closed nearly two years after Cyclone Dana, reopening being explored. An OrissaPost story says it reopened in Nov 2024 after 24 days, which conflicts; the newer report is used. NESTING CLOSURE: March 2024 forest department order (OrissaPost, Statesman, Odishabytes); not confirmed as re-issued for 2026-27. No mass nesting in 2026 (OrissaPost, PTI). Turtles gathering offshore in Dec 2026 (?p=911340). Fishing ban 1 Nov 2026 to 31 May 2027. PENTHA: from an Odisha Tourism beaches brochure; coordinates, hours and whether it lies inside the sanctuary line not confirmed; a 2020 sea-bathing ban was reported; the 2026-27 eco retreat not confirmed. An unofficial blog gives a ₹40 entry, 2,800-3,500 boats and a written DFO pass for nesting islands (not used). DFO Rajnagar 06729-242460 is from an old Outlook guide, left out of the visitor text. Mammals other than the dolphin are those of the adjoining Bhitarkanika coast. Resident birds partly reused from bhitarkanika. A January survey counted 30 shorebird species. open_months are the recommended months, not legal opening dates. No island names are given on purpose. CHECK 31 Dec 2026: BOOKING link changed from the EcoTour Bhitarkanika page (a different park) to the state forest page for this sanctuary, information only. Added rule on sanctuary waters: a tribunal filing says unauthorised entry and fishing are banned all year. Eco retreat at Pentha discontinued this season (sambadenglish.com). Habalikhati alert confirmed by Kalinga TV, 25 November 2026. Cyclone closure of Bhitarkanika on 19-21 November 2026 is over."
+}

@@ -1,0 +1,316 @@
+{
+  "slug": "ranipur",
+  "name": "Ranipur Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve (2022)",
+    "Ranipur Wildlife Sanctuary (1977)"
+  ],
+  "state": "Uttar Pradesh",
+  "districts": [
+    "Chitrakoot"
+  ],
+  "center": {
+    "lat": 24.97,
+    "lng": 81.06
+  },
+  "area_sq_km": 529.36,
+  "established": 1977,
+  "summary": "A young tiger reserve of dry forest, rocky hills and waterfalls near Chitrakoot. Forest department jeep safaris began on 1 November 2026, so things are still new and simple. Come for the forest, sloth bear country, leopards and waterfalls such as Shabri and Tulsi. Tigers live here but you should not expect to see one.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Dry deciduous forest and scrub on the rocky plateau of the Vindhya hills, with streams, gorges and waterfalls. It is linked by forest to Panna Tiger Reserve, and tigers move between the two.",
+  "flagship_species": [
+    "Bengal Tiger",
+    "Indian Leopard",
+    "Sloth Bear",
+    "Chinkara"
+  ],
+  "mammals": [
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chinkara",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Dhole",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Painted Francolin",
+        "scientific": "Francolinus pictus"
+      },
+      {
+        "name": "Painted Spurfowl",
+        "scientific": "Galloperdix lunulata"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Rufous Treepie",
+        "scientific": "Dendrocitta vagabunda"
+      },
+      {
+        "name": "Indian Vulture",
+        "scientific": "Gyps indicus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Southern India and Sri Lanka",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ranipur_Wildlife_Sanctuary",
+      "https://www.amarujala.com/uttar-pradesh/chitrakoot/a-family-of-endangered-vultures-was-spotted-in-ranipur-tiger-reserve-chitrakoot-news-c-215-aur1007-127841-2026-03-03"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Monsoon, about mid-June to 31 October. A 2025 state notice says 15 June to 31 October. The state eco-tourism site gives the season as ending on 30 June.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.knocksense.com/national/ups-national-parks-and-tiger-reserves-to-shut-from-june-15-till-oct-31-know-why",
+      "https://upecoboard.up.gov.in/en/article/ranipur-wildlife-sanctuary",
+      "https://www.amarujala.com/uttar-pradesh/chitrakoot/now-experience-the-thrill-of-a-jungle-safari-for-3000-chitrakoot-news-c-215-1-ckt1007-138448-2026-11-01"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Markundi (forest rest house and safari cottages)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Markundi range"
+      ],
+      "nearest_railway": {
+        "name": "Manikpur Junction",
+        "code": "MKP",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Chitrakutdham Karwi",
+        "code": "CKTD",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Prayagraj Airport",
+        "iata": "IXD",
+        "distance_km": 106
+      },
+      "highway": null,
+      "nearest_town": "Manikpur"
+    },
+    {
+      "name": "Manikpur (town and interpretation centre)",
+      "lat": 25.06,
+      "lng": 81.09,
+      "zones": [
+        "Interpretation centre"
+      ],
+      "nearest_railway": {
+        "name": "Manikpur Junction",
+        "code": "MKP",
+        "distance_km": 13
+      },
+      "major_railway": {
+        "name": "Chitrakutdham Karwi",
+        "code": "CKTD",
+        "distance_km": 37
+      },
+      "nearest_airport": {
+        "name": "Prayagraj Airport",
+        "iata": "IXD",
+        "distance_km": 106
+      },
+      "highway": null,
+      "nearest_town": "Manikpur"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep"
+    ],
+    "slots": [],
+    "prices": [
+      {
+        "item": "Jeep safari, per person, per trip",
+        "indian_inr": 3000,
+        "foreigner_inr": null,
+        "note": "From one news report on opening day. Ask if this is for each person or the whole vehicle, and what it includes. No rate for foreign visitors has been published.",
+        "as_of": "November 2026 (news report)"
+      }
+    ],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Ranipur Tiger Reserve, Uttar Pradesh Forest Department, Chitrakoot",
+      "note": "The reserve launched its own website in July 2026, but we could not confirm its address. Do not pay on any site until the office confirms it. Call the free forest helpline, 1926, and ask for the Ranipur office in Chitrakoot. Safaris sold for \"Ranipur\" near Haridwar are in Uttarakhand, not here.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.amarujala.com/uttar-pradesh/chitrakoot/now-experience-the-thrill-of-a-jungle-safari-for-3000-chitrakoot-news-c-215-1-ckt1007-138448-2026-11-01",
+      "https://chitrakoot.nic.in/chitrakoot_tourism-2/",
+      "https://upecoboard.up.gov.in/en/article/ranipur-wildlife-sanctuary"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null,
+    "first_step": "Call the forest helpline (1926) and ask for the Ranipur Tiger Reserve office to fix your safari date, time and starting point before you travel."
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Forest cottages, Markundi",
+        "address": "Markundi forest rest house, Ranipur Tiger Reserve, Chitrakoot district, Uttar Pradesh",
+        "phone": null,
+        "website": null,
+        "note": "Forest department cottages, the closest stay to the forest. Ask the forest office about rooms and rates."
+      },
+      {
+        "name": "Rahi Tourist Bungalow, Chitrakoot (UP Tourism)",
+        "address": "Near Poddar Inter College, Chitrakoot, Uttar Pradesh 210204",
+        "phone": "05198-298183",
+        "website": "https://upstdc.co.in/hotels-in-chitrakoot",
+        "note": "State tourism hotel in Chitrakoot, about 40 km from the reserve."
+      },
+      {
+        "name": "MPT Mandakini Resort, Chitrakoot (MP Tourism)",
+        "address": "Chitrakoot, Madhya Pradesh 485334",
+        "phone": "1800 233 7777",
+        "website": "https://mpstdc.com/accommodation/Chitrakoot/MPT-Mandakini-Resort-Chitrakoot",
+        "note": "State tourism resort on the Madhya Pradesh side of Chitrakoot. The number is the MP Tourism helpline."
+      }
+    ],
+    "sources": [
+      "https://www.amarujala.com/uttar-pradesh/chitrakoot/now-experience-the-thrill-of-a-jungle-safari-for-3000-chitrakoot-news-c-215-1-ckt1007-138448-2026-11-01",
+      "https://upstdc.co.in/hotels-in-chitrakoot",
+      "https://mpstdc.com/accommodation/Chitrakoot/MPT-Mandakini-Resort-Chitrakoot"
+    ]
+  },
+  "rules": [
+    "Go in only with the forest department vehicle and guide",
+    "Stay in the vehicle and keep quiet",
+    "Take care near waterfalls and gorges: rocks are slippery and drops are steep",
+    "Carry water, food and any medicine you need, as there is little inside the forest",
+    "Take all litter back with you"
+  ],
+  "confidence_notes": "Safaris began only in November 2026. Timings, the price for foreign visitors and how to book are not confirmed, so phone before you travel. The price comes from a single news report. Official pages disagree on whether the season ends on 15 or 30 June, so check before a June trip. Chitrakoot airport has had no regular flights since December 2024. Use Prayagraj airport, about 106 km away.",
+  "research_notes": "Written 2026-12-31. NTCA list gives 529.36 sq km total and 230.31 core; UP pages say 230 or 263 sq km for the sanctuary. Started 1 Nov 2026 per Amar Ujala only (one source for the start and for Rs 3,000). Unofficial blogs give 06:00-09:00 and 15:30-18:00 or 15:00-18:30: not used. Whether Ranipur can be chosen on upecotourism.in's safari booking page was not confirmed. 13 km and 37 km station distances and 106 km airport distance are from upecoboard/uptourism pages and are measured to the sanctuary, not a named gate. Markundi coordinates not found. Manikpur coordinates are the railway station. Station codes from Wikipedia. Wikipedia still says no resident tigers, but Amar Ujala March 2026 reports tigers and bears in Rujhua forest (https://www.amarujala.com/uttar-pradesh/chitrakoot/tigers-and-bears-seen-in-the-forests-of-rujhua-along-with-pilgrimage-there-will-also-be-an-opportunity-to-see-wildlife-chitrakoot-news-c-215-1-ckt1007-127777-2026-03-01) and 92 leopards (Dec 2026). Wikipedia also lists fishing cat, left out as unlikely in dry plateau. No proper bird checklist found: Indian Vulture is an inference (vultures reported, species not seen), Indian Pitta and Rufous Treepie from general range. Sighting chances are judgement. Airport: https://en.wikipedia.org/wiki/Chitrakoot_Airport and https://www.newsgram.com/aviation/2026/02/24/udan-up-6-of-7-airports-shut-down. MPT Tourist Bungalow, Chitrakoot also exists on mpstdc.com. Property mobiles left out on purpose.\nChecked 2026-12-31: website and logo launched on 29 July 2026 (https://www.etvbharat.com/hi/state/ranipur-tiger-reserve-logo-and-website-launched-on-occasion-of-international-tiger-day-in-chitrakoot-ups26072904720). Report gives no address.\nChecked 2026-12-31: likely site is https://ranipurtigerreserve.co.in/ (Book Here button, DFO Chitrakoot contact), but no government page names it and the NTCA list still says website coming soon. Kept null. Owner should confirm with the DFO office.\nChecked 2026-12-31: tiger, dhole and wolf lowered to rare. The Haridwar warning is there because Rajaji also has a Ranipur safari range."
+}

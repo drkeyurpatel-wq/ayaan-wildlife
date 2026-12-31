@@ -1,0 +1,368 @@
+{
+  "slug": "barda",
+  "name": "Barda Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Gujarat",
+  "districts": [
+    "Porbandar",
+    "Devbhumi Dwarka"
+  ],
+  "center": {
+    "lat": 21.85,
+    "lng": 69.7
+  },
+  "area_sq_km": 192.31,
+  "established": 1979,
+  "summary": "Low forested hills near Porbandar where wild lions have made a second home outside the Gir landscape. A lion settled here in 2023, and 17 lions were counted by August 2025. Visitors go in by open jeep with a guide from the Kapurdi check post, on a safari that opened in October 2024. The area is far quieter than Gir, and lion sightings are less certain.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Rolling hills up to about 618 m with dry deciduous trees, thorn scrub, Euphorbia and dry bamboo. About 368 kinds of plants grow here. Barda was once the hunting ground of the Porbandar and Jamnagar rulers.",
+  "flagship_species": [
+    "Asiatic Lion",
+    "Indian Leopard"
+  ],
+  "mammals": [
+    {
+      "name": "Asiatic Lion",
+      "scientific": "Panthera leo persica",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Small Indian Civet",
+      "scientific": "Viverricula indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Honey Badger (Ratel)",
+      "scientific": "Mellivora capensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Changeable Hawk-Eagle",
+        "scientific": "Nisaetus cirrhatus"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "White-eyed Buzzard",
+        "scientific": "Butastur teesa"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Coppersmith Barbet",
+        "scientific": "Psilopogon haemacephalus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Rosy Starling",
+        "scientific": "Pastor roseus",
+        "kind": "winter_visitor",
+        "months_present": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "South-eastern Europe and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black Redstart",
+        "scientific": "Phoenicurus ochruros",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and the Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Pied Cuckoo",
+        "scientific": "Clamator jacobinus",
+        "kind": "summer_visitor",
+        "months_present": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Africa, arriving with the monsoon",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://forests.gujarat.gov.in/barda-sanctuary.htm",
+      "https://en.wikipedia.org/wiki/Barda_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Usually 16 June – 15 October (monsoon). In 2026 Gujarat's sanctuaries reopened early, on 9 October.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://deshgujarat.com/2026/10/07/all-wildlife-sanctuaries-and-national-parks-in-gujarat-to-reopen-for-tourists-on-october-9/",
+      "https://deshgujarat.com/2025/06/12/all-sanctuaries-national-parks-in-gujarat-to-remain-shut-for-tourists-during-monsoon/",
+      "https://www.aninews.in/news/national/general-news/world-lion-day-2025-barda-sanctuary-thrives-with-17-lions-25-leopards20250808145233/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Kapurdi check post (Kapurdi Nes, Bhanvad taluka)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Safari route through the Kilganga river area"
+      ],
+      "nearest_railway": {
+        "name": "Ranavav",
+        "code": "RWO",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Porbandar",
+        "code": "PBR",
+        "distance_km": 49
+      },
+      "nearest_airport": {
+        "name": "Porbandar Airport",
+        "iata": "PBD",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Bhanvad, with Porbandar as the larger town"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep"
+    ],
+    "slots": [
+      {
+        "name": "Morning",
+        "time": "06:45–09:45",
+        "months": "16 Oct – 15 Jun",
+        "note": "Another official travel site lists 06:30–08:30. Confirm your time when you book."
+      },
+      {
+        "name": "Evening",
+        "time": "15:00–17:00",
+        "months": "16 Oct – 15 Jun",
+        "note": "Another official travel site lists 16:00–18:00. Confirm your time when you book."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Safari permit, per jeep (up to 6 people)",
+        "indian_inr": 400,
+        "foreigner_inr": null,
+        "note": "No separate rate for foreign visitors is published. Ask when you book.",
+        "as_of": "ANI news report, August 2025"
+      },
+      {
+        "item": "Guide, per jeep",
+        "indian_inr": 400,
+        "foreigner_inr": null,
+        "note": null,
+        "as_of": "ANI news report, August 2025"
+      },
+      {
+        "item": "Open jeep (gypsy) hire, per trip",
+        "indian_inr": 1400,
+        "foreigner_inr": null,
+        "note": "Cut from ₹2,000 in November 2024. The full trip comes to ₹2,200 for up to six people.",
+        "as_of": "ANI news report, August 2025"
+      }
+    ],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Gujarat Forest Department, Porbandar",
+      "note": "No official booking website is known for this safari. The Gir lion portal does not list it. Book through the Porbandar forest office on 0286-2242551. Do not send money to a number or payment ID you have not checked with that office.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Phone the Porbandar forest office on 0286-2242551 to book a jeep slot.",
+    "sources": [
+      "https://www.aninews.in/news/national/general-news/world-lion-day-2025-barda-sanctuary-thrives-with-17-lions-25-leopards20250808145233/",
+      "https://www.etvbharat.com/gu/!state/asiatic-lion-sighting-at-barda-jungle-safari-near-porbandar-also-reduces-gypsy-fare-know-new-rate-gujarat-news-gjs24110506775",
+      "https://deshgujarat.com/2024/10/28/barda-jungle-safari-phase-1-inauguration-on-dhan-teras/",
+      "https://www.aninews.in/news/national/general-news/this-dhanteras-gujarat-set-to-get-new-lion-safari-at-barda-to-ease-burden-on-sasan20241027165542/",
+      "https://blog.yatradham.org/barda-wildlife-sanctuary-and-jungle-safari/",
+      "https://www.incredibleindia.gov.in/en/gujarat/porbandar/barda-wildlife-sanctuary",
+      "https://forests.gujarat.gov.in/barda-sanctuary.htm"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The Fern Leo Beach Resort, Madhavpur",
+        "address": "Somnath–Porbandar Highway, opposite Tortoise Nurture Centre, Madhavpur Ghed, Gujarat 362230",
+        "phone": "+91 99248 16900",
+        "website": "https://www.fernhotels.com/the-fern-leo-beach-resort",
+        "note": "Beach resort well south of Porbandar. Check the drive to Kapurdi before booking a morning safari."
+      },
+      {
+        "name": "Lords Inn Porbandar",
+        "address": "Chaupati Road, near Circuit House, Porbandar, Gujarat 360575",
+        "phone": "+91 73777 34777",
+        "website": "https://www.lordshotels.com/inn-porbandar/contact-us",
+        "note": "City hotel by the seafront."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Indraprasth",
+        "address": "Opposite Swaminarayan Temple, S.T. Cross Road, Porbandar, Gujarat 360575",
+        "phone": "+91 286 224 2681",
+        "website": null,
+        "note": "Phone comes from a travel directory, so confirm before you travel."
+      },
+      {
+        "name": "Hotel Kuber",
+        "address": "Behind Rani Baug, near Swaminarayan Temple, Porbandar, Gujarat",
+        "phone": "+91 70698 41025",
+        "website": null,
+        "note": "Phone comes from a travel directory, so confirm before you travel."
+      },
+      {
+        "name": "Hotel Sheetal",
+        "address": "Opposite Head Post Office, near Arya Samaj, Porbandar, Gujarat 360575",
+        "phone": "+91 98253 55703",
+        "website": null,
+        "note": "Phone comes from a local directory, so confirm before you travel."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://www.fernhotels.com/the-fern-leo-beach-resort",
+      "https://www.lordshotels.com/inn-porbandar/contact-us",
+      "https://www.travelweekly-asia.com/Hotels/Porbandar-India/Hotel-Indraprasth-p8643926",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Porbandar-India/Convention-Hotel/Hotel-Kuber-p58729904",
+      "https://yappe.in/gujarat/porbandar/hotel-sheetal/40712"
+    ]
+  },
+  "rules": [
+    "Stay inside the jeep for the whole safari",
+    "Keep to the marked route with your guide",
+    "Keep quiet near lions and never feed or call them",
+    "No littering"
+  ],
+  "confidence_notes": "Published safari times differ by up to an hour, so ask for the exact reporting time when you book. The prices are from August 2025 and may have changed. No rate for foreign visitors is published. Kapurdi is a long drive from Porbandar town, so ask the forest office for directions and allow extra time for a morning slot.",
+  "research_notes": "BOOKING: no online booking found; the July 2026 blog (yatradham) says bookings go through a Forest Department line 9227186646, Mon–Fri 10:30–18:00, and names a UPI ID. Neither is confirmed by an official page, so not shown. 0286-2242551 is from the Forest Department page (Deputy Conservator of Forests, Forest Colony, Chaupati Maidan, Porbandar) and ANI. PRICES: ANI Aug 2025, ETV Bharat Nov 2024 and the blog agree at 400+400+1,400. TIMES: 06:45–09:45 and 15:00–17:00 from blogs; Incredible India shows 06:30–08:30 and 16:00–18:00. DISTANCES: Wikipedia says 49 km from Porbandar and 31 km from Ranavav; the Forest Department page says 15 km from Porbandar (probably the nearest edge). Those distances are to the sanctuary, not to Kapurdi. Gate coordinates and highway not found. IATA PBD from general knowledge; flights to Porbandar are limited, Jamnagar (JGA) is the alternative. MAMMALS: leopard about 25, lion 17 in Aug 2025 and still quoted as 17 in Oct 2026 (ANI). Chital had died out; 33 were brought in August 2025 (deshgujarat). Wolf from the Forest Department list. BIRDS: only the hawk-eagle, 'spotted eagle' and plentiful peafowl come from the Forest Department page; other residents are typical of Saurashtra hill forest and unconfirmed for Barda. No bird count found. A new zoo near Timbdi village is planned (deshgujarat, April 2026), not open. Migrant months and origins are standard ornithological knowledge, not from a page about this site. SECOND CHECK (31 Dec 2026): booking note softened from 'there is no official website'. Place, area, year, fees (400+400+1,400) and times agree with Wikipedia and a July 2026 blog. Lion count still 17 in an April 2026 report. No 2026 closure found."
+}

@@ -1,0 +1,488 @@
+{
+  "slug": "thattekad",
+  "name": "Thattekad Bird Sanctuary (Dr. Salim Ali Bird Sanctuary)",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Bird Sanctuary",
+    "Important Bird Area"
+  ],
+  "state": "Kerala",
+  "districts": [
+    "Ernakulam"
+  ],
+  "center": {
+    "lat": 10.13,
+    "lng": 76.68
+  },
+  "area_sq_km": 25.16,
+  "established": 1983,
+  "summary": "A small lowland forest on the north bank of the Periyar river, and Kerala's first bird sanctuary. The ornithologist Salim Ali called it the richest bird habitat in peninsular India. You come here to walk slowly and watch birds, on your own along the Salim Ali trail or with a forest guide. There is no jeep safari.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen",
+    "moist_deciduous",
+    "wetland"
+  ],
+  "forest_notes": "Lowland evergreen, semi-evergreen and moist deciduous forest beside the river, with old teak, rosewood and mahogany plantations.",
+  "flagship_species": [
+    "Sri Lanka Frogmouth",
+    "Malabar Grey Hornbill",
+    "Malabar Trogon",
+    "Indian Pitta"
+  ],
+  "mammals": [
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Rock Python",
+    "Indian Cobra"
+  ],
+  "birds": {
+    "species_count": 270,
+    "resident": [
+      {
+        "name": "Sri Lanka Frogmouth",
+        "scientific": "Batrachostomus moniliger"
+      },
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "White-bellied Treepie",
+        "scientific": "Dendrocitta leucogastra"
+      },
+      {
+        "name": "Malabar Parakeet",
+        "scientific": "Psittacula columboides"
+      },
+      {
+        "name": "Grey-fronted Green Pigeon",
+        "scientific": "Treron affinis"
+      },
+      {
+        "name": "Yellow-browed Bulbul",
+        "scientific": "Acritillas indica"
+      },
+      {
+        "name": "White-cheeked Barbet",
+        "scientific": "Psilopogon viridis"
+      },
+      {
+        "name": "Common Hill Myna",
+        "scientific": "Gracula religiosa"
+      },
+      {
+        "name": "Heart-spotted Woodpecker",
+        "scientific": "Hemicircus canente"
+      },
+      {
+        "name": "Crimson-backed Sunbird",
+        "scientific": "Leptocoma minima"
+      },
+      {
+        "name": "Grey-headed Fish Eagle",
+        "scientific": "Icthyophaga ichthyaetus"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayan foothills and central India",
+        "flyway": null
+      },
+      {
+        "name": "Large-billed Leaf Warbler",
+        "scientific": "Phylloscopus magnirostris",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ashy Drongo",
+        "scientific": "Dicrurus leucophaeus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Forest Wagtail",
+        "scientific": "Dendronanthus indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "East Asia (north-east China, Russian Far East)",
+        "flyway": null
+      },
+      {
+        "name": "Brown-breasted Flycatcher",
+        "scientific": "Muscicapa muttui",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "North-east India and southern China",
+        "flyway": null
+      },
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Brown Shrike",
+        "scientific": "Lanius cristatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and East Asia",
+        "flyway": null
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "http://old.forest.kerala.gov.in/index.php?option=com_content&task=view&id=89&Itemid=282",
+      "https://en.wikipedia.org/wiki/Thattekad_Bird_Sanctuary",
+      "https://datazone.birdlife.org/site/factsheet/thattekkad-wildlife-sanctuary-iba-india"
+    ]
+  },
+  "season": {
+    "open_months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "No official closing dates are published. Heavy rain from June to August makes some areas hard to reach, and one travel guide says the sanctuary shuts for the monsoon.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://www.keralatourism.org/ecotourism/trekking-programs/thattekkad-trails/18",
+      "https://traveltriangle.com/blog/thattekad-bird-sanctuary-kerala/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Thattekad sanctuary entrance",
+      "lat": 10.13,
+      "lng": 76.69,
+      "zones": [
+        "Salim Ali bird trail",
+        "Guided bird trails",
+        "Periyar river boating"
+      ],
+      "nearest_railway": {
+        "name": "Aluva",
+        "code": "AWY",
+        "distance_km": 48
+      },
+      "major_railway": {
+        "name": "Ernakulam Junction",
+        "code": "ERS",
+        "distance_km": 58
+      },
+      "nearest_airport": {
+        "name": "Cochin International (Nedumbassery)",
+        "iata": "COK",
+        "distance_km": 44
+      },
+      "highway": "Kothamangalam–Thattekad road; Kothamangalam is on NH 85 (Kochi–Munnar–Madurai)",
+      "nearest_town": "Kothamangalam (13 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking",
+      "boat"
+    ],
+    "first_step": "Book a morning bird walk with a guide, then plan to arrive when the gate opens at 07:00.",
+    "slots": [
+      {
+        "name": "Salim Ali bird trail (self-guided)",
+        "time": "07:00–17:30",
+        "months": "Sep–May. Ask first from June to August",
+        "note": "Incredible India gives 07:00–17:00, so do not plan on the last half hour."
+      },
+      {
+        "name": "Guided bird trails (3 hours)",
+        "time": "06:30–15:00",
+        "months": "Sep–May. Ask first from June to August",
+        "note": "Black Baza and Trogon trails, up to 15 people with a guide. Start early for the most birds."
+      },
+      {
+        "name": "Buggy ride for birdwatching",
+        "time": "08:00–16:30",
+        "months": "Sep–May. Ask first from June to August",
+        "note": "Useful for visitors who cannot walk far. Ask for the price."
+      },
+      {
+        "name": "Boating on the Periyar",
+        "time": "08:00–16:00",
+        "months": "Sep–May. Ask first from June to August",
+        "note": "Depends on water and weather. Ask for the price."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Salim Ali bird trail, self-guided, adult",
+        "indian_inr": 150,
+        "foreigner_inr": 150,
+        "note": "Child ₹70.",
+        "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
+      },
+      {
+        "item": "Guided bird trail (3 hours), per person",
+        "indian_inr": 500,
+        "foreigner_inr": null,
+        "note": "Black Baza or Trogon trail. Includes the guide, entry and a bottle of water. This is a starting price.",
+        "as_of": "Kerala Forest Ecotourism and Kerala Tourism, December 2026 (page undated)"
+      },
+      {
+        "item": "Trogon Nest tree hut or Frogmouth night camp",
+        "indian_inr": 2500,
+        "foreigner_inr": null,
+        "note": "Starting price for the stay. Kerala Tourism lists it for two people. The tree hut takes up to 8 people and extra people cost ₹560 plus GST each.",
+        "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
+      }
+    ],
+    "extra_costs": "Buggy and boat prices are not published clearly. Older pages give about ₹150 for boating.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://ecotourism.forest.kerala.gov.in/searchlistpage/94",
+      "authority": "Thattekad Bird Sanctuary, Kerala Forest and Wildlife Department",
+      "online": true,
+      "note": "Book guided trails and forest stays on the state ecotourism site. For the self-guided trail you can also ask at the gate. Sanctuary office: +91 485 2588302. Ecotourism booking: +91 8547603195.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://ecotourism.forest.kerala.gov.in/searchlistpage/94",
+      "https://keralaforestecotourism.com/thattekkadbird",
+      "https://keralaforestecotourism.com/app/booking/737/Entry-(salim-ali-bird-trail-).html",
+      "https://www.keralatourism.org/ecotourism/trekking-programs/thattekkad-trails/18",
+      "http://old.forest.kerala.gov.in/index.php?option=com_content&task=view&id=89&Itemid=282",
+      "https://www.incredibleindia.gov.in/en/kerala/kochi/thattekad-bird-sanctuary"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Soma Birds Lagoon",
+        "address": "Thattekkadu P.O., Palamattam, Kothamangalam, Ernakulam 686691",
+        "phone": "+91 485 2141032",
+        "website": null,
+        "note": "14 cottage rooms. Another listed number is +91 8113876665."
+      },
+      {
+        "name": "Hornbill Camp",
+        "address": "Palamattom, Thattekkad P.O., Ernakulam 686681",
+        "phone": "+91 9645026679",
+        "website": null,
+        "note": "Air-conditioned tents, most of them facing the river. Listed landline: +91 484 4012669."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Pochan's Zen Homestay",
+        "address": "VI/307C, Kunnath, Thattekkad P.O., Palamattom, Kothamangalam 686681",
+        "phone": "+91 9895033004",
+        "website": null,
+        "note": "Graded Gold House by Kerala Tourism."
+      },
+      {
+        "name": "Periyar Dreams Homestay",
+        "address": "Palapillil House, Thattekkadu P.O., Kondimattam, Palamattam",
+        "phone": "+91 9946807497",
+        "website": null,
+        "note": "Graded Silver House by Kerala Tourism."
+      },
+      {
+        "name": "Trogon Nest tree hut (Forest Department)",
+        "address": "Ovunkal, Thattekad Bird Sanctuary",
+        "phone": "+91 8547603195",
+        "website": "https://ecotourism.forest.kerala.gov.in/searchlistpage/94",
+        "note": "Check in from 16:00 and leave by 11:00."
+      }
+    ],
+    "sources": [
+      "https://www.keralatourism.org/resorts/soma-birds-lagoon/3362",
+      "https://www.keralatourism.org/resorts/hornbill-camp/3335",
+      "https://www.keralatourism.org/homestays/pochan-s-zen-homestay/7291",
+      "https://www.keralatourism.org/where-to-stay/thattekkad-bird-sanctuary/127",
+      "https://ecotourism.forest.kerala.gov.in/searchlistpage/94"
+    ]
+  },
+  "rules": [
+    "Walk quietly and stay on the trail",
+    "Do not play recorded bird calls",
+    "Do not go close to roosting birds or use flash",
+    "No plastic or littering",
+    "Swim or enter the river only where forest staff say it is allowed"
+  ],
+  "confidence_notes": "Entry prices differ. The current ticket page shows ₹150 for all adults, but older pages show ₹50 to ₹60 for Indians and ₹200 for foreigners, so carry a little extra. Official dates for a monsoon break are not published. If you plan to come from June to August, phone the sanctuary office first. Boat rides depend on the river level.",
+  "research_notes": "PRICES: Salim Ali trail listing 737 gives ₹150/₹70/₹150. Listing 237 shows a 'common entry fee' of 50/45/200/45 with a zero fare. Kerala Tourism still shows ₹45. A private operator shows ₹60/₹200. BOATING: one Kerala Tourism page gives ₹150 with '20 people' and a February to July season, another guide says ₹150 per person. MONSOON: closure claimed only by a travel blog. BIRDS: 270 (Forest Department), 271 (BirdLife), 272 (eBird), over 300 (Incredible India). Nine new records were added in 2025. AIRPORT: Kerala Tourism 44 km, old Forest Department page 71 km. ERNAKULAM distance uses the road distance from Kochi (58 km). ELEPHANTS are occasional. No budget hotel with an address and phone was found. Rules are common-sense birding rules, not copied from an official list. No 2025 or 2026 closure was found. Coordinates, station and airport codes, highway numbers, IUCN categories, some road distances, reptile lists, parts of the mammal and resident bird lists, sighting chances and migrant months are general reference details, approximate, and were not each confirmed on a page. All web facts except those from Wikipedia and incredibleindia.gov.in were read as summaries of the pages, not on the pages themselves. CHECKED 31 Dec 2026: ₹150/₹70 and 07:00–17:30 confirmed on the state ecotourism listing. Office and booking numbers confirmed on Kerala Tourism and state ecotourism pages. Slots said 'All year' although the season leaves out June to August, so reworded. A plan to remove about 9 sq km of settled land and add about 10 sq km of forest was still undecided in mid 2025, so the area is unchanged. Flyways corrected for Himalayan and East Asian birds. No 2026 closure found. 'Not confirmed' and 'not found' wording for visitors made plainer."
+}

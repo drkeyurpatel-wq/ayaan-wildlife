@@ -1,0 +1,358 @@
+{
+  "slug": "sohagi-barwa",
+  "name": "Sohagi Barwa Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area"
+  ],
+  "state": "Uttar Pradesh",
+  "districts": [
+    "Maharajganj"
+  ],
+  "center": {
+    "lat": 27.31,
+    "lng": 83.56
+  },
+  "area_sq_km": 428.2,
+  "established": null,
+  "summary": "A quiet sal forest on the Nepal and Bihar borders, north of Gorakhpur. Visitors take a forest department jeep on one of two set routes from the South Chowk gate, past old forest rest houses and wetlands. Very few people come, so it is peaceful but basic. Deer, birds and crocodiles are more likely than big cats.",
+  "forest_types": [
+    "terai_sal",
+    "moist_deciduous",
+    "grassland",
+    "wetland"
+  ],
+  "forest_notes": "Mostly sal forest with some teak, cane swamps, grassland and lakes, crossed by the Rohin and other small rivers. It lies close to Valmiki Tiger Reserve and Nepal's Chitwan forests.",
+  "flagship_species": [
+    "Indian Leopard",
+    "Bengal Tiger",
+    "Mugger Crocodile",
+    "Chital (Spotted Deer)"
+  ],
+  "mammals": [
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Hog Deer",
+      "scientific": "Axis porcinus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Small Indian Civet",
+      "scientific": "Viverricula indica",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile",
+    "Indian Rock Python",
+    "Freshwater turtles"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Pied Kingfisher",
+        "scientific": "Ceryle rudis"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Spoonbill",
+        "scientific": "Platalea leucorodia",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and northern India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://www.keybiodiversityareas.org/en/site/factsheet/18437",
+      "https://upecotourism.in/SohagiBarwaWildlifeSanctuary.aspx",
+      "https://upecoboard.up.gov.in/en/article/sohagibarwa-wildlife-sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "No official closing dates confirmed. State pages give November to June as the time to visit, and the 2026-27 safari season began at the start of November.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://upecotourism.in/SohagiBarwaWildlifeSanctuary.aspx",
+      "https://www.amarujala.com/uttar-pradesh/maharajganj/children-and-villagers-explored-the-forest-in-a-safari-jeep-maharajganj-news-c-206-1-mhg1035-188402-2026-11-02"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "South Chowk gate (Dakshini Chowk range)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Route 1: Kusumhawa and Ramgram",
+        "Route 2: Vantangiya villages and Madhwalia"
+      ],
+      "nearest_railway": {
+        "name": "Siswa Bazar",
+        "code": "SBZ",
+        "distance_km": 22
+      },
+      "major_railway": {
+        "name": "Gorakhpur Junction",
+        "code": "GKP",
+        "distance_km": 82
+      },
+      "nearest_airport": {
+        "name": "Gorakhpur Airport",
+        "iata": "GOP",
+        "distance_km": 80
+      },
+      "highway": null,
+      "nearest_town": "Chowk Bazar / Maharajganj"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep"
+    ],
+    "slots": [],
+    "prices": [
+      {
+        "item": "Route 1, whole vehicle (up to 7 people)",
+        "indian_inr": 1500,
+        "foreigner_inr": null,
+        "note": "South Chowk gate, Kusumhawa rest house, Ramgram and back. Road and guide fees are included. 18% GST is added.",
+        "as_of": "State booking page, undated"
+      },
+      {
+        "item": "Route 2, whole vehicle (up to 7 people)",
+        "indian_inr": 2000,
+        "foreigner_inr": null,
+        "note": "A longer route that adds the Vantangiya villages and Madhwalia rest house. 18% GST is added.",
+        "as_of": "State booking page, undated"
+      }
+    ],
+    "extra_costs": "Entry is charged per person on top of the vehicle. The amount is not published. A 2024 report mentions a further ₹200 for each visitor.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://www.upecotourism.in/OnlySafariBooking.aspx",
+      "authority": "Uttar Pradesh Eco-Tourism / UP Forest Corporation, with Sohagi Barwa Wildlife Division, Maharajganj",
+      "note": "Choose Sohagi Barwa and your route. The Maharajganj district website also links to the safari booking. Check that your route is running before you pay. The free forest helpline is 1926.",
+      "confirmed_official": true,
+      "online": true
+    },
+    "sources": [
+      "https://www.upecotourism.in/OnlySafariBooking.aspx",
+      "https://maharajganj.nic.in/",
+      "https://hindi.dynamitenews.com/story/visit-sohgibarwa-the-famous-forest-of-uttar-pradesh-for-rs-1560-know-what-facilities-you-will-get",
+      "https://www.etvbharat.com/hi/state/sohagibarwa-wildlife-sanctuary-still-awaits-tourists-ups26101004613",
+      "https://www.amarujala.com/uttar-pradesh/maharajganj/children-and-villagers-explored-the-forest-in-a-safari-jeep-maharajganj-news-c-206-1-mhg1035-188402-2026-11-02"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null,
+    "first_step": "Ask which of the two routes is running and what time it starts, then book on the state eco-tourism site."
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Daya",
+        "address": "Pharenda–Maharajganj road, Bismil Nagar, Maharajganj, Uttar Pradesh 273303",
+        "phone": null,
+        "website": null,
+        "note": "Simple town hotel. We have no confirmed phone number, so check that it is open."
+      },
+      {
+        "name": "Vedanta Guest House",
+        "address": "Pharenda–Maharajganj road, Lohia Nagar, Shastri Nagar, Maharajganj, Uttar Pradesh 273303",
+        "phone": null,
+        "website": null,
+        "note": "Simple guest house in town. We have no confirmed phone number, so check that it is open."
+      },
+      {
+        "name": "Bandana Guest House",
+        "address": "Maharajganj–Siswa road, Bismil Nagar, Maharajganj, Uttar Pradesh 273303",
+        "phone": null,
+        "website": null,
+        "note": "Simple guest house in town. We have no confirmed phone number, so check that it is open."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Forest rest houses (Nichlaul, Madhaulia, Kushmahwa, Pakri and others)",
+        "address": "Inside and around the sanctuary, Maharajganj district, Uttar Pradesh",
+        "phone": null,
+        "website": "https://upecoboard.up.gov.in/en/article/sohagibarwa-wildlife-sanctuary",
+        "note": "Basic forest department rooms. Ask the forest division in Maharajganj for permission to stay."
+      }
+    ],
+    "sources": [
+      "https://www.indiacustomercare.com/maharajganj-district-all-important-contact-no",
+      "https://upecoboard.up.gov.in/en/article/sohagibarwa-wildlife-sanctuary"
+    ]
+  },
+  "rules": [
+    "Stay in the vehicle and with the guide",
+    "Do not walk near fields or forest edges at dawn, dusk or night: leopards use the farmland here",
+    "Keep well back from lakes and rivers: there are crocodiles",
+    "Carry ID, as the Nepal border is close",
+    "Take all litter back with you"
+  ],
+  "confidence_notes": "A bridge near Singhrahna Tal broke in May 2026 and halted safaris. They restarted from South Chowk in November 2026, but we could not confirm that both routes are open. Safari start times and the entry fee are not published either. Ask before you travel, and keep Gorakhpur as your base if plans change. Official pages give 56 to 82 km from Gorakhpur, so allow at least two hours.",
+  "research_notes": "Written 2026-12-31. No phone number for the forest division was found. Start year is widely given as 1987 but Wikipedia has it missing, so null. The state booking page prints 06:00-10:00 for the morning, and an evening time of 16:00-19:00 that is labelled for Chuka, with last evening entry 16:00: not used because they are not clearly for Sohagi Barwa. Dynamite News 2024: ₹1,560 whole vehicle plus ₹200 per tourist. ETV Oct 2026: 7 tourists in 2024, 200+ in 2025, bridge broken May 2026. Amar Ujala 2 Nov 2026: 2026-27 safari season flagged off in Dakshini Chowk range; the report does not mention the bridge. 118 leopards (Feb 2026); two human-wildlife conflict incidents in one week, December 2026. Bird numbers down up to 20% (Nov 2026). ₹16.44 crore works planned at Darjinia Tal (Sept 2026) may affect access. 'Two hours' from Gorakhpur is an estimate. Hotel numbers come from a third-party directory (indiacustomercare.com) and are not confirmed. Distances: upecoboard 82 km rail, about 80 km airport; Siswa Bazar 22 km from Wikipedia. South Chowk gate coordinates not found. KBA page says no detailed bird study exists.\nChecked 2026-12-31: three hotel phones removed. They came only from a third-party directory.\nChecked 2026-12-31: lake name taken out of the crocodile entry and rule because a crocodile breeding centre stands there. Langur lowered to medium, no source for daily sightings.\nChecked 2026-12-31: booking page lists both routes at ₹1,500 and ₹2,000. Helpline 1926 added, no division phone could be confirmed."
+}

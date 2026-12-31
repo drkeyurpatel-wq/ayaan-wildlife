@@ -1,0 +1,390 @@
+{
+  "slug": "overa-aru",
+  "name": "Overa-Aru Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area"
+  ],
+  "state": "Jammu & Kashmir",
+  "districts": [
+    "Anantnag"
+  ],
+  "center": {
+    "lat": 34.11,
+    "lng": 75.25
+  },
+  "area_sq_km": 511,
+  "established": 1981,
+  "summary": "Forest, meadow and snow peaks above Pahalgam, with the pretty village of Aru at the edge. There is no jeep safari. Most families drive the 12 km from Pahalgam to Aru, walk in the meadows and forest edge, and watch birds. Spring and summer bring warblers and flycatchers. Bears, musk deer and hangul live deeper in and are hardly ever seen.",
+  "alert": "Aru village is open, but the long treks from it, such as Kolahoi and Tarsar-Marsar, were reported still closed in June 2026 for security reasons. Baisaran, Chandanwari and Tulian Lake near Pahalgam were ordered shut until 31 December 2026, and a new order may follow, so check first.",
+  "forest_types": [
+    "montane_temperate",
+    "alpine"
+  ],
+  "forest_notes": "Blue pine, silver fir and spruce with broadleaved patches by the streams. Birch and juniper grow near the tree line, with alpine meadows and glaciers above. The land climbs from about 2,100 to over 5,400 metres.",
+  "flagship_species": [
+    "Hangul (Kashmir Stag)",
+    "Kashmir Musk Deer",
+    "Himalayan Brown Bear"
+  ],
+  "mammals": [
+    {
+      "name": "Hangul (Kashmir Stag)",
+      "scientific": "Cervus hanglu hanglu",
+      "iucn": "CR",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Kashmir Musk Deer",
+      "scientific": "Moschus cupreus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Himalayan Brown Bear",
+      "scientific": "Ursus arctos isabellinus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Serow",
+      "scientific": "Capricornis sumatraensis thar",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic (Siberian) Ibex",
+      "scientific": "Capra sibirica",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Leopard",
+      "scientific": "Panthera pardus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Kashmir Gray Langur",
+      "scientific": "Semnopithecus ajax",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Long-tailed Marmot",
+      "scientific": "Marmota caudata",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Red Fox",
+      "scientific": "Vulpes vulpes",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 117,
+    "resident": [
+      {
+        "name": "Himalayan Monal",
+        "scientific": "Lophophorus impejanus"
+      },
+      {
+        "name": "Koklass Pheasant",
+        "scientific": "Pucrasia macrolopha"
+      },
+      {
+        "name": "Lammergeier (Bearded Vulture)",
+        "scientific": "Gypaetus barbatus"
+      },
+      {
+        "name": "Himalayan Griffon",
+        "scientific": "Gyps himalayensis"
+      },
+      {
+        "name": "Rufous-naped Tit",
+        "scientific": "Periparus rufonuchalis"
+      },
+      {
+        "name": "Himalayan Woodpecker",
+        "scientific": "Dendrocopos himalayensis"
+      },
+      {
+        "name": "Kashmir Nuthatch",
+        "scientific": "Sitta cashmirensis"
+      },
+      {
+        "name": "Yellow-billed Blue Magpie",
+        "scientific": "Urocissa flavirostris"
+      },
+      {
+        "name": "Streaked Laughingthrush",
+        "scientific": "Trochalopteron lineatum"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Kashmir Flycatcher",
+        "scientific": "Ficedula subrubra",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in Sri Lanka and the southern Western Ghats",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Tytler's Leaf Warbler",
+        "scientific": "Phylloscopus tytleri",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in the Western Ghats",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Western Crowned Warbler",
+        "scientific": "Phylloscopus occipitalis",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in peninsular India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Rusty-tailed Flycatcher",
+        "scientific": "Ficedula ruficauda",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in southern India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "European Roller",
+        "scientific": "Coracias garrulus",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Winters in Africa",
+        "flyway": "Asian–East African Flyway"
+      },
+      {
+        "name": "Egyptian Vulture",
+        "scientific": "Neophron percnopterus",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters lower down in the Indian subcontinent",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "sources": [
+      "https://threatenedtaxa.org/index.php/JoTT/article/view/819",
+      "https://en.wikipedia.org/wiki/Overa-Aru_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No closed season has been announced. Snow can block the Aru road for short spells from December to February.",
+    "best_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/rural-tourism/aru",
+      "https://www.tribuneindia.com/news/j-k/7-tourist-spots-closed-after-pahalgam-attack-reopened-in-kashmir",
+      "https://m.greaterkashmir.com/article/snowfall-turns-pahalgams-aru-valley-into-winter-wonderland-tourists-elated/462695",
+      "https://anantnag.nic.in/notice/details-of-closed-tourist-destinations-in-district-anantnag-as-on-07-07-2026/"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Aru village",
+      "lat": 34.09,
+      "lng": 75.26,
+      "zones": [
+        "Aru meadows and forest edge",
+        "Start of the Lidderwat, Kolahoi and Tarsar-Marsar treks (check if open)"
+      ],
+      "nearest_railway": {
+        "name": "Anantnag",
+        "code": "ANT",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Jammu Tawi",
+        "code": "JAT",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Srinagar International Airport (Sheikh ul-Alam)",
+        "iata": "SXR",
+        "distance_km": 90
+      },
+      "highway": "NH 501 from Anantnag to Pahalgam, then the 12 km Aru road",
+      "nearest_town": "Pahalgam (12 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Check in Pahalgam that the Aru road is open.",
+    "slots": [
+      {
+        "name": "Day visit to Aru on foot",
+        "time": null,
+        "months": "All year, easiest from March to November",
+        "note": "No official hours are published. Go early for birds and start back to Pahalgam well before dark."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "No official entry fee is published. Travel sites quote different small charges, often about ₹25, so carry some cash. Local taxis from Pahalgam and ponies at Aru cost extra.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Department of Wildlife Protection, UT of Jammu & Kashmir",
+      "note": "There is no jeep safari and no online booking. Families drive to Aru and walk near the village without booking. State rules ask for a Wildlife Department permit to enter a sanctuary, so ask in Pahalgam before going further in. Treks and camping need permission too.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/rural-tourism/aru",
+      "https://travelcoffee.in/blog/aru-valley-vs-pahalgam-stay",
+      "https://kashmirlife.net/reopen-great-lakes-routes-trekking-community-raises-livelihood-concerns-438790/",
+      "https://thewire.in/security/jammu-kashmir-trekking-ban-camping-activities-security-concerns",
+      "https://anantnag.nic.in/notice/details-of-closed-tourist-destinations-in-district-anantnag-as-on-07-07-2026/",
+      "https://rgp.jk.gov.in/pdf/SRO/SO-2024/S.%20O.%20%20320%20%20%20%202024%20%20%20%20PDF.pdf",
+      "https://www.dailyexcelsior.com/jk-govt-makes-wildlife-protection-rules-2024/"
+    ],
+    "last_verified": null,
+    "collected_on": "2026-12-31"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Welcomhotel by ITC Hotels, Pine N Peak",
+        "address": "Aru Road, Pahalgam 192126",
+        "phone": null,
+        "website": null,
+        "note": "Upmarket hotel on the Aru side of Pahalgam. Two different phone numbers are in use, so get the current one from ITC Hotels."
+      },
+      {
+        "name": "Pahalgam Hotel",
+        "address": "Main Market, Pahalgam 192126",
+        "phone": "+91 1936 243252",
+        "website": "https://www.pahalgamhotel.com",
+        "note": "Town hotel, about 12 km from Aru."
+      },
+      {
+        "name": "Hotel Heevan",
+        "address": "Aru Road, Pahalgam 192126",
+        "phone": "+91 194 250 1323",
+        "website": null,
+        "note": "Hotel on the road to Aru. The number is a Srinagar office line."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Milky Way Guest House",
+        "address": "Aru village, near Pahalgam",
+        "phone": "01936-210899",
+        "website": null,
+        "note": "Simple rooms in Aru itself. The number is from an older guide, so check it before you rely on it."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "JKTDC tourist huts, Pahalgam",
+        "address": "Pahalgam, Anantnag district",
+        "phone": "0194-2502270",
+        "website": "https://jktdc.co.in/info.aspx?id=7",
+        "note": "Government cottages for families. The number is the JKTDC office in Srinagar."
+      }
+    ],
+    "sources": [
+      "https://www.travelweekly-asia.com/Hotels/Pahalgam-India/Welcomhotel-Pine-N-Peak-p56496018",
+      "https://www.travelweekly-asia.com/Hotels/Pahalgam-India/Pahalgam-Hotel-p8628199",
+      "https://www.windhorsetours.com/hotels/pahalgam-hotel",
+      "https://www.travelweekly.com/Hotels/Pahalgam-India/Hotel-Heevan-p4373789",
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/aru-green-grass/",
+      "https://jktdc.co.in/info.aspx?id=7",
+      "https://www.indiacustomercare.com/jammu-and-kashmir-tourism"
+    ]
+  },
+  "rules": [
+    "Do not start a trek or camp without permission",
+    "Carry photo ID for security checks on the road",
+    "Stay out of places the district has closed",
+    "Keep to paths near the village and go with a local guide in the forest",
+    "Never feed langurs or approach a bear",
+    "Carry all litter back to Pahalgam"
+  ],
+  "confidence_notes": "The order closing some spots near Pahalgam ran to 31 December 2026. Check the Anantnag district website for a newer one before you travel. There is no official word that the long treks have reopened, so do not pay for one until the tourist office in Pahalgam says yes. Entry fees and hours differ between travel sites, so ask at Aru.",
+  "research_notes": "CLOSURES: Anantnag district notice of 7 July 2026 lists Apple Valley Srigufwara, Daksum, Sinthan Top, Margan Top, Chandanwari, Chatabal Shangus, Baisaran and Tulian Lake to 31 Dec 2026; Aru, Lidderwat and Kolahoi are not on it. Trek operators said on 4 June 2026 that Kolahoi and Tarsar-Marsar were still closed. Nothing later found. Aru reopened to tourists 29 Sep 2025. FEES: blog figures conflict (Rs 20; Rs 100 men and Rs 50 women) and hours conflict (8-18, 9-17); none official, so left out. BIRDS: 117 species with 89 breeding from the JoTT/older studies and Wikipedia; lower-area migrants March to September. European roller and Egyptian vulture are named by Wikipedia. Lammergeier, griffon, woodpecker, nuthatch, magpie and laughingthrush are carried from the region, not a site checklist. MAMMALS: hangul in the sanctuary now is doubtful in recent counts, so rated rare. STATION: Anantnag distance not sourced. Jammu Tawi is 285 km and Udhampur 217 km from Pahalgam per Wikipedia. STAYS: Welcomhotel numbers conflict (243211 and 243210). River Front Guest House at Aru has only a private mobile, left out. JKTDC office number from a directory site. The 90 km to Srinagar airport is from Incredible India. Foreigners: Anantnag district is not named in the 21 Dec 2026 protected-area list. CHECK 31 Dec 2026: Type value corrected to wildlife_sanctuary. Permit line added from the 2024 J&K rules (S.O. 320). Closed list confirmed by The Wire, Aru not on it; no order after 31 December 2026 seen. No official trek reopening found; a guide checked on 23 July 2026 agrees. no_official_closure added."
+}

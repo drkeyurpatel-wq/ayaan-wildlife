@@ -1,0 +1,328 @@
+{
+  "slug": "barsey",
+  "name": "Barsey Rhododendron Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary (1996)",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Sikkim",
+  "districts": [
+    "Soreng",
+    "Gyalshing"
+  ],
+  "center": {
+    "lat": 27.19,
+    "lng": 88.12
+  },
+  "area_sq_km": 104,
+  "established": 1996,
+  "summary": "A hill forest in west Sikkim, famous for rhododendrons that flower from March to May. Visitors walk an easy trail of 4 to 5 km from Hilley to Barsey, which takes about two hours each way. On a clear morning you can see Kangchenjunga. There is no jeep safari.",
+  "forest_types": [
+    "montane_temperate",
+    "alpine"
+  ],
+  "forest_notes": "Rhododendron, oak, magnolia and silver fir forest, with thick bamboo below the trees.",
+  "flagship_species": [
+    "Red Panda"
+  ],
+  "mammals": [
+    {
+      "name": "Yellow-throated Marten",
+      "scientific": "Martes flavigula",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Red Panda",
+      "scientific": "Ailurus fulgens",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Leopard Cat",
+      "scientific": "Prionailurus bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Masked Palm Civet",
+      "scientific": "Paguma larvata",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Malayan Porcupine",
+      "scientific": "Hystrix brachyura",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Mrs Gould's Sunbird",
+        "scientific": "Aethopyga gouldiae"
+      },
+      {
+        "name": "Green-tailed Sunbird",
+        "scientific": "Aethopyga nipalensis"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Satyr Tragopan",
+        "scientific": "Tragopan satyra"
+      },
+      {
+        "name": "Himalayan Griffon",
+        "scientific": "Gyps himalayensis"
+      },
+      {
+        "name": "Black-faced Laughingthrush",
+        "scientific": "Trochalopteron affine"
+      },
+      {
+        "name": "Rufous Sibia",
+        "scientific": "Heterophasia capistrata"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Large Hawk-Cuckoo",
+        "scientific": "Hierococcyx sparverioides",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Winters in southern India and South-east Asia",
+        "flyway": null
+      },
+      {
+        "name": "Fire-tailed Sunbird",
+        "scientific": "Aethopyga ignicauda",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Winters in lower forests of the eastern Himalaya",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Blue-fronted Redstart",
+        "scientific": "Phoenicurus frontalis",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Higher Himalayan slopes",
+        "flyway": "Himalayan altitudinal"
+      }
+    ],
+    "best_birding_months": [
+      3,
+      4,
+      5,
+      10,
+      11
+    ],
+    "sources": [
+      "https://www.keybiodiversityareas.org/site/factsheet/18369",
+      "https://datazone.birdlife.org/site/factsheet/barsey-rhododendron-sanctuary-iba-india/text",
+      "https://www.sikkimexpress.com/news-details/barsey-rhododendron-sanctuary-a-model-for-preserving-himalayan-biodiversity-and-nature-based-tourism"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "There is no official closing date. From June to September the trail is wet, slippery and full of leeches.",
+    "best_months": [
+      3,
+      4,
+      5
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://ridgeandriversikkim.in/destinations/barsey-rhododendron-sanctuary",
+      "https://soreng.nic.in/tourist-place/barsey-rhododendron-sanctuary/",
+      "https://ridgeandriversikkim.in/best-time-to-visit-sikkim"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Hilley",
+      "lat": 27.18,
+      "lng": 88.12,
+      "zones": [
+        "Hilley to Barsey trail"
+      ],
+      "nearest_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bagdogra (Siliguri)",
+        "iata": "IXB",
+        "distance_km": 130
+      },
+      "highway": "Hill road from Jorethang through Sombaria and Okhrey",
+      "nearest_town": "Okhrey (about 10 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Hilley to Barsey walk",
+        "time": null,
+        "months": "Oct–May",
+        "note": "4 to 5 km each way, about two hours. Start early for clear views and to be back before dark."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Forest entry ticket at Hilley, per person",
+        "indian_inr": 55,
+        "foreigner_inr": null,
+        "note": "Travel guides disagree. They show ₹25 to ₹55 for Indians and ₹50 to ₹100 for foreigners, so carry extra cash.",
+        "as_of": "Travel guides, undated"
+      },
+      {
+        "item": "Camera",
+        "indian_inr": 25,
+        "foreigner_inr": null,
+        "note": "For a DSLR camera.",
+        "as_of": "Travel guides, undated"
+      },
+      {
+        "item": "Sikkim visitor entry fee, per person",
+        "indian_inr": 50,
+        "foreigner_inr": 50,
+        "note": "A separate state fee for all tourists, usually collected by your hotel. It lasts up to 30 days. Children under five are free.",
+        "as_of": "Since March 2025"
+      }
+    ],
+    "extra_costs": "A shared or hired jeep from Okhrey to Hilley, and a guide if you want one.",
+    "advance_booking_window": null,
+    "first_step": "Foreign visitors must get the Sikkim permit online before travelling. Then stay in Okhrey or Hilley and buy the forest ticket at the Hilley check post.",
+    "booking": {
+      "official_url": null,
+      "authority": "Forest and Environment Department, Government of Sikkim (forest check post, Hilley)",
+      "note": "Buy the forest ticket in cash at Hilley. It is not sold online. Indians need only this ticket and photo ID. Foreign visitors also need Sikkim's entry permit (Restricted Area Permit, also called the Inner Line Permit). Since January 2026 it is given online only, not on paper at the state border, so get it before you travel.",
+      "online": false,
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://ridgeandriversikkim.in/destinations/barsey-rhododendron-sanctuary",
+      "https://soreng.nic.in/tourist-place/barsey-rhododendron-sanctuary/",
+      "https://two-together.com/barsey-rhododendron-sanctuary-day-trek/",
+      "https://banbanjara.com/tours/barsey-rhododendron-sanctuary-trek",
+      "https://www.ourguest.in/stories/my-trip-to-barsey-rhododendron-sanctuary-okhrey",
+      "https://discoverwithdheeraj.com/sikkim-permits-rap-pap-ilp-guide/",
+      "https://theprint.in/india/sikkim-govt-starts-charging-rs-50-as-entry-fees-for-tourists/2548479",
+      "https://www.sikkimtourism.gov.in/",
+      "https://www.indiatodayne.in/sikkim/story/tourists-visiting-sikkim-to-now-pay-mandatory-rs-50-entry-fees-1184074-2025-03-15"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Barsey Residency Homestay",
+        "address": "Near Barsey, Soreng district, Sikkim",
+        "phone": "+91 83889 65037",
+        "website": null,
+        "note": "On the district government's homestay list."
+      },
+      {
+        "name": "Lali Gurash Homestay",
+        "address": "Near Barsey, Soreng district, Sikkim",
+        "phone": "+91 97759 32640",
+        "website": null,
+        "note": "On the district government's homestay list."
+      },
+      {
+        "name": "Guras Kunj",
+        "address": "Barsey, at the end of the trail from Hilley",
+        "phone": null,
+        "website": null,
+        "note": "Simple trekkers' hut inside the sanctuary. It fills up early in flowering season."
+      }
+    ],
+    "sources": [
+      "https://soreng.nic.in/tourist-place/barsey-rhododendron-sanctuary/",
+      "https://www.darjeeling-tourism.com/darj_000201.htm"
+    ]
+  },
+  "rules": [
+    "Buy the forest ticket at Hilley",
+    "Do not pick flowers or plants",
+    "No plastic wrappers inside",
+    "Stay on the trail",
+    "Carry photo ID, and permits if you are not Indian"
+  ],
+  "confidence_notes": "Foreign visitors must have the Sikkim permit before they travel, because paper permits at the border ended in January 2026. Some guides also ask foreigners for a trekking permit here, so check with a Sikkim travel agent. Ticket prices come from travel guides, not a government list. Homestay numbers may have changed, so call before you set out. Snow can cover the trail from December to February.",
+  "research_notes": "FEES conflict: ₹55 plus ₹25 camera (two sites), ₹50 (two sites), ₹25 plus ₹25 (older), and one site with ₹50 Indian and ₹100 foreign per day. PERMIT: discoverwithdheeraj.com says on-arrival permits at Rangpo and Melli ended in January 2026 and points to eFRRO; not confirmed by a government source. The Tourism Department site is reused from the Khangchendzonga record as Sikkim permit information. STATE FEE: ₹50 since March 2025 (The Print); the period it covers and whether foreigners pay it were not checked closely. The January 2027 vehicle fees cover the Gangtok, Pakyong and Mangan forest divisions, not this area. ESTABLISHED: notified 8 June 1996 per the state forest department overview; some sources say 1998. BIRDS: no checklist was found; one study counted 33 species; sunbirds are sourced, the other residents and all migrants are regional knowledge from next-door Singalila and Khangchendzonga. MAMMALS: from the Key Biodiversity Areas page; its crestless porcupine is shown as Malayan Porcupine. HILLEY coordinates approximate. NJP distance not confirmed; Siliguri to Hilley is about 132 km and over six hours. STAYS: homestay numbers are from the Soreng district site; a third number there has 11 digits so was dropped; Guras Kunj numbers conflict so left null. Checked 31 December 2026: official_url removed: sikkimtourism.gov.in is a general state site and does not name Barsey visits. Online-only foreigner permits confirmed (India Today NE, 8 January 2026, and others); the unsure wording was replaced. State fee of Rs 50 applies to foreigners too, under-fives exempt (ThePrint, Business Standard, March 2025). Forest ticket kept at Rs 55 as the upper figure; TripXL gives 50/100 and older guides 25/50. Homestay numbers match the Soreng district page; another listing gives a different number for Laligurash (Okhrey). Centre matches Wikipedia (27.194, 88.118)."
+}

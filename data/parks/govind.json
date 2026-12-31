@@ -1,0 +1,393 @@
+{
+  "slug": "govind",
+  "name": "Govind Pashu Vihar National Park & Wildlife Sanctuary",
+  "type": "national_park",
+  "designations": [
+    "National Park",
+    "Wildlife Sanctuary"
+  ],
+  "state": "Uttarakhand",
+  "districts": [
+    "Uttarkashi"
+  ],
+  "center": {
+    "lat": 31.1,
+    "lng": 78.29
+  },
+  "area_sq_km": 958,
+  "established": 1955,
+  "summary": "A high Himalayan park in the upper Tons valley, rising from 1,400 m to 6,323 m. People come here to walk, not to ride in a jeep: the best-known trek leads from Sankri through old wooden villages to the Har Ki Dun valley. Snow leopards and brown bears live here but are almost never seen.",
+  "forest_types": [
+    "subtropical_pine",
+    "montane_temperate",
+    "alpine"
+  ],
+  "forest_notes": "Chir pine, deodar and oak lower down, then fir, spruce, birch and rhododendron, and open alpine meadow at the top.",
+  "flagship_species": [
+    "Snow Leopard",
+    "Himalayan Monal"
+  ],
+  "mammals": [
+    {
+      "name": "Himalayan Gray Langur",
+      "scientific": "Semnopithecus schistaceus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Bharal (Blue Sheep)",
+      "scientific": "Pseudois nayaur",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Himalayan Tahr",
+      "scientific": "Hemitragus jemlahicus",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Brown Bear",
+      "scientific": "Ursus arctos isabellinus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Musk Deer",
+      "scientific": "Moschus leucogaster",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Serow",
+      "scientific": "Capricornis sumatraensis thar",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Snow Leopard",
+      "scientific": "Panthera uncia",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 150,
+    "resident": [
+      {
+        "name": "Himalayan Monal",
+        "scientific": "Lophophorus impejanus"
+      },
+      {
+        "name": "Bearded Vulture",
+        "scientific": "Gypaetus barbatus"
+      },
+      {
+        "name": "Himalayan Snowcock",
+        "scientific": "Tetraogallus himalayensis"
+      },
+      {
+        "name": "Golden Eagle",
+        "scientific": "Aquila chrysaetos"
+      },
+      {
+        "name": "Black Eagle",
+        "scientific": "Ictinaetus malaiensis"
+      },
+      {
+        "name": "Himalayan Griffon",
+        "scientific": "Gyps himalayensis"
+      },
+      {
+        "name": "Koklass Pheasant",
+        "scientific": "Pucrasia macrolopha"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Steppe Eagle",
+        "scientific": "Aquila nipalensis",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Lower hills and peninsular India",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Common Rosefinch",
+        "scientific": "Carpodacus erythrinus",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Plains of India",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Govind_Pashu_Vihar_National_Park",
+      "https://forest.uk.gov.in/pages/view/162-govind-national-park",
+      "https://uttarakhandtourism.gov.in/destination/govind-national-park"
+    ]
+  },
+  "season": {
+    "open_months": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "closed_period": "No fixed closing dates. Winter rules for the Har Ki Dun trail change from year to year, and in some past winters no permits were given from December to February. Kedarkantha treks from Sankri run in winter.",
+    "best_months": [
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://uttarakhandtourism.gov.in/destination/govind-national-park",
+      "https://himalayatrekker.com/tours/har-ki-dun-trek/",
+      "https://dreamgohimalayas.in/har-ki-dun-trek-best-time-2026/",
+      "https://himalayanhikers.in/kedarkantha-trek",
+      "https://discoverwithdheeraj.com/kedarkantha-trek-comprehensive-guide/",
+      "https://indiahikes.com/blog/trek-update-har-ki-dun-december-open",
+      "https://indiahikes.com/news/indiahikes-weather-update-latest-05-december-2026"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Naitwar (Netwar) forest check post",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Road entry to the park"
+      ],
+      "nearest_railway": {
+        "name": "Dehradun",
+        "code": "DDN",
+        "distance_km": 190
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Dehradun (Jolly Grant)",
+        "iata": "DED",
+        "distance_km": 230
+      },
+      "highway": "Purola–Mori–Sankri road",
+      "nearest_town": "Purola (last ATM before Sankri)"
+    },
+    {
+      "name": "Sankri (trek base)",
+      "lat": 31.08,
+      "lng": 78.18,
+      "zones": [
+        "Har Ki Dun",
+        "Kedarkantha"
+      ],
+      "nearest_railway": {
+        "name": "Dehradun",
+        "code": "DDN",
+        "distance_km": 200
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Dehradun (Jolly Grant)",
+        "iata": "DED",
+        "distance_km": 230
+      },
+      "highway": "Purola–Mori–Sankri road",
+      "nearest_town": "Purola"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Har Ki Dun trek (Sankri, Taluka, Osla, Har Ki Dun)",
+        "time": null,
+        "months": "Mid-March to November",
+        "note": "A walk of several days. Mist and rain are common in July and August. Expect snow on the upper trail early and late in the season.",
+        "in_months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "name": "Kedarkantha snow trek (from Sankri)",
+        "time": null,
+        "months": "December to April",
+        "note": "A walk of several days in snow. Groups sometimes wait at camp or turn back after heavy snowfall.",
+        "in_months": [
+          12,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Park entry permit, per person, first 3 days",
+        "indian_inr": 200,
+        "foreigner_inr": 600,
+        "note": "A 2026 permit guide gives these as the park's own rates. Other guides give ₹150 for Indians.",
+        "as_of": "2026 permit guide"
+      },
+      {
+        "item": "Each extra day, per person",
+        "indian_inr": 50,
+        "foreigner_inr": 250,
+        "note": "From the same guide.",
+        "as_of": "2026 permit guide"
+      }
+    ],
+    "extra_costs": "Guide, porters, camping gear and the taxi to Sankri are extra. Guides mention a forest tent fee of about ₹50 to ₹100 a night. Ask your trek operator which fees are included.",
+    "advance_booking_window": null,
+    "first_step": "Sort out your park permit and a local guide first.",
+    "booking": {
+      "official_url": "https://uttarakhandtourism.gov.in/destination/govind-national-park",
+      "authority": "Deputy Director, Govind National Park, Purola, Uttarakhand Forest Department",
+      "note": "This is the state tourism page. It says to register online and collect the printed permit at the park's head office in Purola. Guides say permits are also checked or issued at Naitwar and Sankri. The registration website has been changing, so ask your operator or the Purola office. Carry photo ID.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://uttarakhandtourism.gov.in/destination/govind-national-park",
+      "https://forest.uk.gov.in/directory",
+      "https://treqz.com/blog/trek-permits-in-india/",
+      "https://hiddenroutes.in/guide/har-ki-dun-trek-cost-permits-itinerary-guide",
+      "https://himalayatrekker.com/tours/har-ki-dun-trek/",
+      "https://gmvnonline.com/adventures/har-ki-doon-trek",
+      "https://himalayandreamtreks.in/how-to-get-gaumukh-permit/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Swargarohini Palace",
+        "address": "Sankri village, Uttarkashi, Uttarakhand 249185",
+        "phone": null,
+        "website": null,
+        "note": "Simple hotel at the trek base. Phone not confirmed."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "GMVN Tourist Rest House, Sankri",
+        "address": "Sankri, Uttarkashi",
+        "phone": "0135-6913000",
+        "website": "https://gmvnonline.com/",
+        "note": "State tourism rest house at the trek base. The number is the GMVN helpline in Dehradun."
+      },
+      {
+        "name": "GMVN Tourist Rest House, Har Ki Dun",
+        "address": "Har Ki Dun valley, reached only on foot",
+        "phone": "0135-6913000",
+        "website": "https://gmvnonline.com/",
+        "note": "Basic rest house at the end of the trek. Book through GMVN before you set out."
+      },
+      {
+        "name": "Meraki Sankri Homestay",
+        "address": "Saur village, about 500 m from Sankri market",
+        "phone": null,
+        "website": null,
+        "note": "Homestay close to the bus stop. We have no confirmed phone number."
+      }
+    ],
+    "sources": [
+      "https://www.euttaranchal.com/hotels/gmvn-sankri-trh.php",
+      "https://www.euttaranchal.com/hotels/gmvn-harkidoon-trh.php",
+      "https://gmvnonline.com/adventures/har-ki-doon-trek",
+      "https://www.euttaranchal.com/hotels/swargarohini-palace-sankri.php",
+      "https://www.euttaranchal.com/hotels/meraki-sankri.php"
+    ]
+  },
+  "rules": [
+    "Carry your permit and photo ID",
+    "Walk with a local guide",
+    "Carry all your rubbish back down",
+    "Do not pick plants or flowers",
+    "Give yourself time to get used to the height"
+  ],
+  "alert": "Winter rules for the Har Ki Dun trail change from year to year. Before a trip between December and March, ask the park office in Purola or your operator if permits are being given. Kedarkantha is the usual winter trek.",
+  "confidence_notes": "We have not seen an official notice for this winter, so ask the park office in Purola or your operator before a trip between December and March. Guides disagree on the Indian entry fee (₹100 to ₹200) and on whether the permit is given online, at Purola or at the check post. Allow a spare day, because snow and landslides can shut the road.",
+  "research_notes": "PERMIT SITE: the state tourism page names swsuttarkashi.com for registration. A trek operator says it was replaced for a time by an 'Explore Uttarkashi' portal and that the change is temporary (that post is dated September 2025 in one place and September 2026 in another), so the tourism page is linked instead. WINTER: operators cite a park order of 1 December 2019 to 29 February 2020 and a practice since December 2016 to protect wildlife moving down for winter; one says closed until mid-March; a few guides still sell December and March trips. No 2026-27 order seen. Kedarkantha being open is from trek guides and operator dates. FEES: 200/600 plus 50/250 a day is reported second-hand from the park website; others say 150/600. A foreign tent fee is said to be double, and a refundable ₹50-a-day deposit is mentioned. One guide says a medical form and a guide are compulsory. AREA: 958 sq km in total (forest department also lists 472.08 for the park and 485.89 for the sanctuary). BIRDS: monal, bearded vulture, snowcock, golden, black and steppe eagle are named by official pages; Koklass, griffon, verditer flycatcher and rosefinch and all months are general knowledge. Langur is general knowledge. Sighting chances are estimates. MAP: Sankri point from Wikipedia; park centre is approximate; Naitwar point not found. DISTANCES: Dehradun 190 to 200 km; Jolly Grant 230 km on the state page. Phone for Meraki is from one third-party page. Kedarkantha as part of the sanctuary follows trek guides.\nCHECK 2026-12-31:\n- Winter closure softened: the firm rule rests on a 2016 order and operators; December 2018 was partly open; Indiahikes had a Har Ki Dun and Kedarkantha base at Kotgaon in early December 2026. No 2026-27 order found.\n- partly_open removed and no_official_closure set to match.\n- Meraki number removed: only on a booking site that uses it for its own enquiries.\n- Fee range widened: guides give 50, 100, 150 and 200 for Indians."
+}

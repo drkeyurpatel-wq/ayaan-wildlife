@@ -1,0 +1,465 @@
+{
+  "slug": "bannerghatta",
+  "name": "Bannerghatta National Park",
+  "type": "national_park",
+  "designations": [
+    "National Park (1974)",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Karnataka",
+  "districts": [
+    "Bengaluru Urban",
+    "Bengaluru South"
+  ],
+  "center": {
+    "lat": 12.8,
+    "lng": 77.58
+  },
+  "area_sq_km": 260.51,
+  "established": 1974,
+  "summary": "Bannerghatta is a dry forest on the southern edge of Bengaluru, and wild elephants still pass through it. Most visitors go to the Biological Park beside it, which has a zoo, a butterfly park and a safari by bus or jeep. The tigers, lions, leopards and bears you see on that safari live inside large fenced enclosures, so it is not a wild safari. The wild forest itself is not open for free wandering.",
+  "alert": null,
+  "forest_types": [
+    "dry_deciduous",
+    "moist_deciduous",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Dry deciduous forest and scrub on granite hills, with moister forest in the valleys, bamboo, sandalwood and some planted eucalyptus.",
+  "flagship_species": [
+    "Bengal Tiger (in enclosures)",
+    "Asiatic Lion (in enclosures)",
+    "Asian Elephant"
+  ],
+  "mammals": [
+    {
+      "name": "Bengal Tiger (in enclosures)",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Asiatic Lion (in enclosures)",
+      "scientific": "Panthera leo persica",
+      "iucn": "EN",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sloth Bear (in enclosures)",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Indian Leopard (in enclosures)",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Gaur (in enclosures)",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Chital (Spotted Deer) (in enclosures)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sambar (in enclosures)",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Dhole (Asiatic Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Rock Python",
+    "King Cobra",
+    "Butterflies (more than 20 species in the butterfly park)"
+  ],
+  "birds": {
+    "species_count": 101,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "White-cheeked Barbet",
+        "scientific": "Psilopogon viridis"
+      },
+      {
+        "name": "Coppersmith Barbet",
+        "scientific": "Psilopogon haemacephalus"
+      },
+      {
+        "name": "Spotted Owlet",
+        "scientific": "Athene brama"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Red-whiskered Bulbul",
+        "scientific": "Pycnonotus jocosus"
+      },
+      {
+        "name": "Purple-rumped Sunbird",
+        "scientific": "Leptocoma zeylonica"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Golden Oriole",
+        "scientific": "Oriolus kundoo",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern India and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Forest Wagtail",
+        "scientific": "Dendronanthus indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "East Asia",
+        "flyway": null
+      },
+      {
+        "name": "Rosy Starling",
+        "scientific": "Pastor roseus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia and eastern Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Booted Warbler",
+        "scientific": "Iduna caligata",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia and southern Russia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalaya and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ultramarine Flycatcher",
+        "scientific": "Ficedula superciliaris",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Pallid Harrier",
+        "scientific": "Circus macrourus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Steppes of Kazakhstan and southern Russia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bannerghatta_National_Park",
+      "https://wgbis.ces.iisc.ac.in/biodiversity/sahyadri_enews/newsletter/issue54/article1/fauna.html",
+      "https://datazone.birdlife.org/site/factsheet/bannerghatta-national-park-iba-india/text"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "Open all year. The zoo, butterfly park, safari and boating close every Tuesday.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": "Tuesday",
+    "sources": [
+      "https://karnatakatourism.org/en/attractions/bannerghatta-national-park/",
+      "https://goplanready.com/bannerghatta-biological-park-ticket-price/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Bannerghatta Biological Park main entrance",
+      "lat": 12.8,
+      "lng": 77.58,
+      "zones": [
+        "Zoo",
+        "Bus and jeep safari",
+        "Butterfly park",
+        "Boating"
+      ],
+      "nearest_railway": {
+        "name": "KSR Bengaluru",
+        "code": "SBC",
+        "distance_km": 24
+      },
+      "major_railway": {
+        "name": "KSR Bengaluru",
+        "code": "SBC",
+        "distance_km": 24
+      },
+      "nearest_airport": {
+        "name": "Kempegowda International Airport, Bengaluru",
+        "iata": "BLR",
+        "distance_km": 59
+      },
+      "highway": "Bannerghatta Road, south from Bengaluru",
+      "nearest_town": "Bengaluru (city centre about 25 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "bus",
+      "jeep",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Zoo and butterfly park",
+        "time": "09:30–17:00",
+        "months": "All year, except Tuesdays",
+        "note": "On foot."
+      },
+      {
+        "name": "Safari",
+        "time": "10:00–16:30",
+        "months": "All year, except Tuesdays",
+        "note": "Buses and jeeps leave through the day. You stay inside the vehicle."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Zoo entry, adult",
+        "indian_inr": 120,
+        "foreigner_inr": 400,
+        "note": "Indian child: ₹60, senior citizen: ₹70. The foreign rate (child: ₹300) is from Karnataka Tourism and is not on the park's own price list.",
+        "as_of": "Park price list from 1 August 2025"
+      },
+      {
+        "item": "Zoo and butterfly park, adult",
+        "indian_inr": 170,
+        "foreigner_inr": null,
+        "note": "Child: ₹90, senior citizen: ₹100.",
+        "as_of": "Park price list from 1 August 2025"
+      },
+      {
+        "item": "Non-AC bus safari with zoo, adult",
+        "indian_inr": 370,
+        "foreigner_inr": null,
+        "note": "Weekday price. Weekends and government holidays: ₹420. Child: ₹210 weekday, ₹260 weekend.",
+        "as_of": "Rates from 1 August 2025, as given by a 2026 visitor guide"
+      },
+      {
+        "item": "AC bus safari with zoo, butterfly park and camera, adult",
+        "indian_inr": 690,
+        "foreigner_inr": null,
+        "note": "Weekday price. Weekends and holidays: ₹740.",
+        "as_of": "Rates from 1 August 2025"
+      },
+      {
+        "item": "Jeep safari, non-AC, whole 6-seat vehicle",
+        "indian_inr": 3600,
+        "foreigner_inr": null,
+        "note": "Weekday price. Weekends: ₹3,900. AC 6-seat jeep: ₹4,200 weekday, ₹4,500 weekend. Non-AC 8-seat jeep: ₹4,600 weekday, ₹5,100 weekend.",
+        "as_of": "Park price list from 1 August 2025"
+      }
+    ],
+    "extra_costs": "Boating on the park lake is paid for separately. The AC bus ticket includes a camera. Ask about the camera fee for other tickets.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://bannerughattabiopark.org/ticketing.html",
+      "authority": "Bannerughatta Biological Park, Zoo Authority of Karnataka",
+      "note": "Choose the date, visitor type and safari, then pay by UPI or card. You can also book by sending \"Hi\" on WhatsApp to +91 90350 92794. Book early for weekends, as jeeps are few. Park office: 080 2977 6466.",
+      "confirmed_official": true,
+      "online": true
+    },
+    "first_step": "Book a safari ticket on the park website, and avoid Tuesdays.",
+    "sources": [
+      "https://bannerughattabiopark.org/tariff.html",
+      "https://bannerughattabiopark.org/ticketing.html",
+      "https://bannerughattabiopark.org/live_ticket.html",
+      "https://bannerughattabiopark.org/contact.html",
+      "https://karnatakatourism.org/en/attractions/bannerghatta-national-park/",
+      "https://goplanready.com/bannerghatta-biological-park-ticket-price/",
+      "https://www.deccanherald.com/india/karnataka/bengaluru/non-ac-bus-safari-resumes-in-bannerghatta-days-after-leopard-attack-3801254"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Bannerghatta Nature Camp (Jungle Lodges & Resorts, Govt. of Karnataka)",
+        "address": "Bannerghatta Biological Park, Kaggalipura Road, near Hakki-Pikki Colony, Bannerghatta, Bengaluru, Karnataka 560083",
+        "phone": "+91 80 4055 4055",
+        "website": "https://www.junglelodges.com/resort/bannerghatta-nature-camp/",
+        "note": "Cottages and tents beside the park, from about ₹4,413 per person sharing with meals and the zoo safari. Prices rise in busy seasons. The number is central reservations."
+      }
+    ],
+    "sources": [
+      "https://www.junglelodges.com/resort/bannerghatta-nature-camp/",
+      "https://www.junglelodges.com/contact/"
+    ]
+  },
+  "rules": [
+    "Keep hands, phones and cameras inside the safari vehicle and never open the window mesh",
+    "Do not feed or tease the animals",
+    "No getting down during the safari",
+    "Do not walk into the national park forest without permission, as wild elephants use it",
+    "No plastic and no littering"
+  ],
+  "confidence_notes": "The foreign visitor price is shown by Karnataka Tourism but not on the park's own list, so check the amount on the booking page. Leopards scratched visitors through bus windows in August and November 2025. The non-AC buses have since been fitted with full mesh. The park gives closing times of 17:00 and 17:30 in different places, so plan to finish by 17:00.",
+  "research_notes": "PRICES: the park tariff page (effective 01.08.2025) was seen in excerpt only: zoo 120/60/70, zoo plus butterfly 170/90/100 and jeep rates. Bus rates come from Deccan Herald (AC 690/740) and goplanready (non-AC 370/420, child 210/260, senior 260/310). One report said safari charges would not rise in August 2025, but later sources all show 370/420. FOREIGNERS: Karnataka Tourism 400/300, not on the park list; some guides say everyone pays the same. BOATING: park has a boating page; amounts conflict (from ₹50 to ₹300), so left out. BOOKING: Karnataka Tourism names etickets.bannerughattabiopark.org; the park's own ticketing page is linked. SAFETY: non-AC buses stopped 13 November 2025 and resumed about 17 November with mesh. TREKKING: no current approved public trek in the national park was confirmed. STAY PHONE: camp numbers differ between sites (94495 99756 and 94495 99784), so the central number is used. AREA: 260.51 sq km from Wikipedia. BIRDS: 101 species is an old count; an Indian Institute of Science newsletter lists the migrants; the residents are common local birds from general knowledge. No premium or budget hotel could be confirmed with address and phone. Sighting chances, conservation categories, migrant months and origins, and map positions are general guidance and approximate. CHECKED 31 Dec 2026: ₹120/₹60/₹70 and ₹370/₹420 confirmed by July 2025 news; Tuesday closure and mesh windows confirmed. No later price rise or closure found. Zoo licence was listed as valid to 5 June 2026; renewal not seen. Centre agrees with Wikipedia. Closing time warning reworded."
+}

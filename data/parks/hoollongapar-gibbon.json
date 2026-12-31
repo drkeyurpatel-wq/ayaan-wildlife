@@ -1,0 +1,497 @@
+{
+  "slug": "hoollongapar-gibbon",
+  "name": "Hoollongapar Gibbon Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Assam",
+  "districts": [
+    "Jorhat"
+  ],
+  "center": {
+    "lat": 26.72,
+    "lng": 94.38
+  },
+  "area_sq_km": 20.98,
+  "established": 1997,
+  "summary": "A small patch of tall rainforest among tea gardens, and the best-known place to look for western hoolock gibbons, India's only ape. There is no jeep safari. You walk quiet forest paths with a guide or forest guard, listening for the gibbons' loud morning song. Six other kinds of primate live here too, including the stump-tailed macaque.",
+  "forest_types": [
+    "semi_evergreen",
+    "tropical_wet_evergreen"
+  ],
+  "forest_notes": "Tall hollong trees rise above a thick middle layer of nahar trees. The gibbons live almost all their lives in the canopy. Tea gardens surround the forest and a railway line cuts through it. In May 2026 a gibbon was recorded using a rope bridge over the railway for the first time.",
+  "flagship_species": [
+    "Western Hoolock Gibbon",
+    "Stump-tailed Macaque",
+    "Capped Langur",
+    "Great Hornbill"
+  ],
+  "mammals": [
+    {
+      "name": "Western Hoolock Gibbon",
+      "scientific": "Hoolock hoolock",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Capped Langur",
+      "scientific": "Trachypithecus pileatus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Malayan Giant Squirrel",
+      "scientific": "Ratufa bicolor",
+      "iucn": "NT",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Northern Pig-tailed Macaque",
+      "scientific": "Macaca leonina",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Stump-tailed Macaque",
+      "scientific": "Macaca arctoides",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Assamese Macaque",
+      "scientific": "Macaca assamensis",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Bengal Slow Loris",
+      "scientific": "Nycticebus bengalensis",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Python and several other snakes",
+    "About 211 kinds of butterfly",
+    "Leeches in the wet months"
+  ],
+  "birds": {
+    "species_count": 219,
+    "resident": [
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Red-headed Trogon",
+        "scientific": "Harpactes erythrocephalus"
+      },
+      {
+        "name": "Lineated Barbet",
+        "scientific": "Psilopogon lineatus"
+      },
+      {
+        "name": "Blue-throated Barbet",
+        "scientific": "Psilopogon asiaticus"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "White-rumped Shama",
+        "scientific": "Copsychus malabaricus"
+      },
+      {
+        "name": "Asian Fairy-bluebird",
+        "scientific": "Irena puella"
+      },
+      {
+        "name": "Common Hill Myna",
+        "scientific": "Gracula religiosa"
+      },
+      {
+        "name": "Sultan Tit",
+        "scientific": "Melanochlora sultanea"
+      },
+      {
+        "name": "Scarlet Minivet",
+        "scientific": "Pericrocotus speciosus"
+      },
+      {
+        "name": "Lesser Adjutant",
+        "scientific": "Leptoptilos javanicus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayan hills, moving down for winter",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Daurian Redstart",
+        "scientific": "Phoenicurus auroreus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "China, Mongolia and eastern Russia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Brown Shrike",
+        "scientific": "Lanius cristatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Taiga Flycatcher",
+        "scientific": "Ficedula albicilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "White Wagtail",
+        "scientific": "Motacilla alba",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Northern and central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Rufous-bellied Niltava",
+        "scientific": "Niltava sundara",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Higher Himalayan forest, moving down for winter",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Black-breasted Thrush",
+        "scientific": "Turdus dissimilis",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Hill forests of southern China and nearby hills",
+        "flyway": null
+      },
+      {
+        "name": "Blue-tailed Bee-eater",
+        "scientific": "Merops philippinus",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Southern India and South-East Asia",
+        "flyway": null
+      },
+      {
+        "name": "Indian Cuckoo",
+        "scientific": "Cuculus micropterus",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Warmer parts of southern Asia",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_species_in_the_Hoollongapar_Gibbon_Sanctuary",
+      "https://en.wikipedia.org/wiki/Hoollongapar_Gibbon_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "Assam Tourism says it is open all year. June to September is very wet, with slippery paths and many leeches.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://assamtourism.gov.in/Hoollongapar-Gibbon-Wildlife-Sanctuary.php",
+      "https://natureinfocus.in/guide/hoollongapar-gibbon-sanctuary/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Sanctuary entrance (Mariani side)",
+      "lat": 26.72,
+      "lng": 94.38,
+      "zones": [
+        "Guided forest walks"
+      ],
+      "nearest_railway": {
+        "name": "Mariani Junction",
+        "code": "MXN",
+        "distance_km": 5
+      },
+      "major_railway": {
+        "name": "Jorhat Town",
+        "code": "JTTN",
+        "distance_km": 19
+      },
+      "nearest_airport": {
+        "name": "Jorhat (Rowriah)",
+        "iata": "JRH",
+        "distance_km": 22
+      },
+      "highway": "NH 715 to Jorhat, then the Jorhat–Mariani road",
+      "nearest_town": "Mariani (about 5 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Guided morning gibbon walk",
+        "time": null,
+        "months": "All year",
+        "note": "About 3 km on foot. Between 07:00 and 11:00 is the best time. Guides give opening times from 06:00 to 08:00 and closing at 16:00 or 17:00, and some say the last entry is about noon. Aim to arrive by 07:00."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": 50,
+        "foreigner_inr": 500,
+        "note": "Another guide says ₹250 for each person. Carry extra cash.",
+        "as_of": "Travel guides, undated"
+      },
+      {
+        "item": "Camera",
+        "indian_inr": 50,
+        "foreigner_inr": null,
+        "note": "Another guide says ₹500 for a DSLR.",
+        "as_of": "Visitor travel guide, undated"
+      },
+      {
+        "item": "Forest guide",
+        "indian_inr": 300,
+        "foreigner_inr": null,
+        "note": "Agree the price before you start.",
+        "as_of": "Visitor travel guide, undated"
+      }
+    ],
+    "extra_costs": "Budget for a taxi from Jorhat or Mariani, with waiting time.",
+    "advance_booking_window": null,
+    "first_step": "Phone the Jorhat forest office on 0376-2320008 to ask about a guide, then be at the gate early in the morning.",
+    "booking": {
+      "official_url": null,
+      "authority": "Divisional Forest Officer, Jorhat Division (Assam Forest Department)",
+      "note": "There is no confirmed online booking. Get permission from the forest office in Jorhat (0376-2320008) before you go, or ask at the entrance. A guide or forest guard walks with you. No special entry permit is needed for Assam.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://jorhat.assam.gov.in/tourist-place-detail/274",
+      "https://assamtourism.gov.in/Hoollongapar-Gibbon-Wildlife-Sanctuary.php",
+      "https://environmentandforest.assam.gov.in/taxonomy/term/5799",
+      "https://natureinfocus.in/guide/hoollongapar-gibbon-sanctuary/",
+      "https://wanderlog.com/place/details/321081/hollongapar-gibbon-sanctuary",
+      "https://traveltriangle.com/blog/hollongapar-gibbon-sanctuary/",
+      "https://chalbanjare.com/assam/tourist-attraction/hollongapar-gibbon-sanctuary-jorhat",
+      "https://india-guide.in/destinations/mariani/timings/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Thengal Manor",
+        "address": "Jalukanibari, Na Ali, Jorhat 785001",
+        "phone": "+91 376 233 9519",
+        "website": null,
+        "note": "Heritage tea-family bungalow outside Jorhat."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Prashanti Tourist Lodge",
+        "address": "M.G. Road, Jorhat",
+        "phone": "0376-2321579",
+        "website": null,
+        "note": "Assam Tourism lodge in the town, about 19 km from the forest."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Gibbon Forest Rest House",
+        "address": "Inside the sanctuary",
+        "phone": "0376-2320008",
+        "website": null,
+        "note": "Only a couple of simple rooms. Book through the Divisional Forest Officer, Jorhat."
+      },
+      {
+        "name": "Gibbon Eco-camp",
+        "address": "Near the sanctuary",
+        "phone": null,
+        "website": null,
+        "note": "Named by Assam Tourism. Ask the forest office for the current contact."
+      },
+      {
+        "name": "Gibbon Homestay",
+        "address": "Near the sanctuary",
+        "phone": null,
+        "website": null,
+        "note": "Named by Assam Tourism. Ask the forest office for the current contact."
+      }
+    ],
+    "sources": [
+      "https://assamtourism.gov.in/Hoollongapar-Gibbon-Wildlife-Sanctuary.php",
+      "https://tourismcorporation.assam.gov.in/taxonomy/term/5602",
+      "https://assam.gov.in/citizen/419",
+      "https://www.northstarmeetingsgroup.com/Meeting-Event-Venues/Jorhat-India/Convention-Hotel/Thengal-Manor-p54608407",
+      "https://environmentandforest.assam.gov.in/taxonomy/term/5799"
+    ]
+  },
+  "rules": [
+    "Walk only with a guide or forest guard",
+    "Vehicles are not allowed inside",
+    "Keep quiet and never feed or call to the gibbons",
+    "Stay off the railway line that crosses the forest",
+    "Wear long trousers and leech socks in the wet months"
+  ],
+  "confidence_notes": "Opening hours and entry prices are not confirmed by the forest office, and guides disagree on both. Some say the last entry is about noon, so go in the morning and not after lunch. Phone 0376-2320008 the day before to confirm the hours, the fee and a guide. Gibbons are often heard before they are seen, and rain keeps them quiet, so allow a spare morning if you can.",
+  "research_notes": "Centre from Wikipedia; gate point is the same point (approximate, not a surveyed gate). Area 2,098.62 ha. ₹50 entry is agreed by india-guide.in, wanderlog and chalbanjare; ₹500 foreigner only from india-guide.in; ₹250 per person and ₹500 DSLR from traveltriangle. Hours: 06:00-17:00 chalbanjare, 07:00-16:00 india-guide, 08:00-16:00 another travel site; Incredible India shows 6 PM-12 AM, clearly an error. Incredible India still mentions tigers; Wikipedia says extirpated, so tiger left out. Gibbon chance \"high\" is a judgement from guides saying morning walks usually find them; about 125 gibbons counted in 2023. A Meleng beat mobile (natureinfocus) was left out as it may be personal. Gibbon electrocuted 8 Feb 2026; canopy bridge used May 2026 (eastmojo). Oil and gas exploration in the eco-sensitive zone was in the news, no visitor effect found. NH 715 passes Jorhat; road number of Jorhat-Mariani road not confirmed. Distance to Jorhat Town station taken as the town distance (19 km, district site). Second DFO number 2320456 quoted by one source. Bird months are typical for upper Assam, not from a local count. Rest house price of ₹300 is very old and left out. Python and butterfly count from Wikipedia. Checked 31 December 2026: Gibbon lowered from high to medium: trip reports show visitors often get only a brief look or miss them. Second number for Thengal Manor removed: a mobile that could be a private person's. Fee conflict (50 plus 300 for a guide, or 250) still open, no official 2026 rate. Forest office number confirmed on a state page. No closure found.",
+  "alert": null
+}

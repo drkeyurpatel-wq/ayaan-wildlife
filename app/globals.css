@@ -114,6 +114,8 @@ nav.tabs { display: none; }
 .mark .pin.s-off { box-shadow: 0 0 0 1.5px var(--closedink); }
 .mark .pin.s-part { box-shadow: 0 0 0 3px var(--open); }
 .mark .pin.s-unknown { box-shadow: none; outline: 1.5px dashed var(--closedink); }
+.map.crowd .mark.minor:not(.on) { --pin: 9px; }
+.map.crowd .mark.minor:not(.on) .pin svg { display: none; }
 .mark .pin svg { width: 64%; height: 64%; fill: currentColor; }
 .mark b { display: none; position: absolute; top: -10px; font: 650 13px/20px var(--font), sans-serif; font-stretch: 88%; white-space: nowrap; color: var(--ink); text-shadow: 0 0 3px var(--halo), 0 0 3px var(--halo), 0 0 4px var(--halo), 0 0 5px var(--halo); }
 .mark.lab-r b { display: block; left: calc(var(--pin) / 2 + 5px); }
@@ -191,6 +193,18 @@ nav.tabs { display: none; }
 .page, .park { max-width: 74rem; margin: 0 auto; padding: 2.4rem 1.5rem 4rem; }
 .prose { max-width: 46rem; }
 .prose h2 { margin: 2rem 0 .5rem; }
+.maker { margin: 2.2rem 0 2.6rem; padding: 1.8rem 0 1.4rem; border-block: 3px solid var(--best); }
+.prose .maker h2 { margin: 0; font-size: clamp(2rem, 5vw, 2.7rem); font-weight: 800; }
+.maker .role { margin: .35rem 0 1.1rem; color: var(--besttext); font-weight: 650; }
+.maker .lede { margin: 0 0 1rem; font-size: 1.35rem; line-height: 1.4; }
+.maker figure { margin: 1.4rem 0 1.6rem; }
+.maker figure:first-child { margin-top: 0; }
+.maker figure img, .maker video { display: block; width: 100%; height: auto; border-radius: .4rem; }
+.maker figure figcaption { margin: .5rem 0 0; padding: 0; font-size: .95rem; color: var(--soft); }
+.maker .his { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+.maker .his img { height: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.maker h3 { margin: 1.6rem 0 .4rem; font-size: 1.25rem; }
+.maker .been { margin: 1.2rem 0 0; }
 .lede { font-size: 1.2rem; line-height: 1.5; max-width: 62ch; margin: .8rem 0 1.4rem; }
 
 /* Park */

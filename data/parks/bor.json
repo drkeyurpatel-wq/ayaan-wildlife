@@ -1,0 +1,449 @@
+{
+  "slug": "bor",
+  "name": "Bor Tiger Reserve",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger reserve (notified 2014)",
+    "Wildlife sanctuary (1970)"
+  ],
+  "state": "Maharashtra",
+  "districts": [
+    "Wardha",
+    "Nagpur"
+  ],
+  "center": {
+    "lat": 20.98,
+    "lng": 78.68
+  },
+  "area_sq_km": 816,
+  "established": 2014,
+  "summary": "One of India's smallest tiger reserves by core area, around a quiet lake about 65 km from Nagpur. Visitors ride open jeeps through teak and bamboo hills from the Bordharan or Adegaon gate. Few vehicles are let in each day, so drives feel calm. It suits a weekend trip from Nagpur or Wardha.",
+  "forest_types": [
+    "dry_deciduous"
+  ],
+  "forest_notes": "Teak, ain, tendu and bamboo on low hills around the Bor reservoir. The core is about 138 sq km, with a buffer of about 678 sq km around it.",
+  "flagship_species": [
+    "Bengal Tiger"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Gaur (Indian Bison)",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Dhole (Indian Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Bengal Monitor",
+    "Indian Rock Python",
+    "Indian Cobra",
+    "Russell's Viper",
+    "Oriental Rat Snake",
+    "Checkered Keelback"
+  ],
+  "birds": {
+    "species_count": 160,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "White-eyed Buzzard",
+        "scientific": "Butastur teesa"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Plum-headed Parakeet",
+        "scientific": "Psittacula cyanocephala"
+      },
+      {
+        "name": "Rufous Treepie",
+        "scientific": "Dendrocitta vagabunda"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Red-breasted Flycatcher",
+        "scientific": "Ficedula parva",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Eastern Europe and western Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia, Siberia and the Himalayas",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Southern India and Sri Lanka (arrives around the monsoon)",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bor_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Closed for the monsoon. In 2026 the core areas of Maharashtra tiger reserves shut from 15 June to 30 September. The first drives in October can start late if the tracks are wet.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weekly_closure": "Monday",
+    "sources": [
+      "https://www.thehitavada.com/Encyc/2026/5/26/buffer-zones-to-remain-open-for-tourists-during-monsoon.html",
+      "https://thelivenagpur.com/2026/09/27/tiger-reserves-reopen-in-october-as-monsoon-safari-break-ends/",
+      "https://thelivenagpur.com/2025/10/14/pench-bor-tiger-reserves-and-umred-paoni-karhandla-sanctuaries-reopen-for-safari-after-monsoon-break/",
+      "https://maharashtratourism.gov.in/wildlife/bor-wildlife-sanctuary/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Bordharan",
+      "lat": 20.97,
+      "lng": 78.7,
+      "zones": [
+        "Core zone, up to 20 vehicles a day"
+      ],
+      "nearest_railway": {
+        "name": "Wardha Junction",
+        "code": "WR",
+        "distance_km": 40
+      },
+      "major_railway": {
+        "name": "Nagpur Junction",
+        "code": "NGP",
+        "distance_km": 65
+      },
+      "nearest_airport": {
+        "name": "Dr. Babasaheb Ambedkar International Airport, Nagpur",
+        "iata": "NAG",
+        "distance_km": 80
+      },
+      "highway": "Wardha–Nagpur road, turning north at Seloo for Hingni and Bor Dam",
+      "nearest_town": "Hingni"
+    },
+    {
+      "name": "Adegaon",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Core zone, up to 15 vehicles a day"
+      ],
+      "nearest_railway": {
+        "name": "Wardha Junction",
+        "code": "WR",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Nagpur Junction",
+        "code": "NGP",
+        "distance_km": 55
+      },
+      "nearest_airport": {
+        "name": "Dr. Babasaheb Ambedkar International Airport, Nagpur",
+        "iata": "NAG",
+        "distance_km": null
+      },
+      "highway": "Reached from the Nagpur–Wardha road",
+      "nearest_town": "Seloo"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep"
+    ],
+    "slots": [
+      {
+        "name": "Morning",
+        "time": "06:00–10:00",
+        "months": "Oct–Nov, Mar–Apr",
+        "note": "Enter by 08:00.",
+        "in_months": [
+          10,
+          11,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "Evening",
+        "time": "14:30–18:30",
+        "months": "Oct–Nov, Mar–Apr",
+        "note": "Enter by 16:00.",
+        "in_months": [
+          10,
+          11,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "Morning",
+        "time": "06:30–11:00",
+        "months": "Dec–Feb",
+        "note": "Enter by 08:30.",
+        "in_months": [
+          12,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "Evening",
+        "time": "14:00–18:00",
+        "months": "Dec–Feb",
+        "note": "Enter by 15:30.",
+        "in_months": [
+          12,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "Morning",
+        "time": "05:30–10:00",
+        "months": "May–Jun",
+        "note": "Enter by 07:30.",
+        "in_months": [
+          5,
+          6
+        ]
+      },
+      {
+        "name": "Evening",
+        "time": "15:00–18:30",
+        "months": "May–Jun",
+        "note": "Enter by 16:30.",
+        "in_months": [
+          5,
+          6
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry permit, whole jeep, weekday",
+        "indian_inr": 1500,
+        "foreigner_inr": null,
+        "note": "₹2,000 at weekends. Foreign visitors should ask for their rate before paying.",
+        "as_of": "Travel site, checked December 2026"
+      },
+      {
+        "item": "Jeep (gypsy) hire, up to 6 people",
+        "indian_inr": 2500,
+        "foreigner_inr": null,
+        "note": null,
+        "as_of": "Travel site, checked December 2026"
+      },
+      {
+        "item": "Guide, per jeep",
+        "indian_inr": 375,
+        "foreigner_inr": null,
+        "note": null,
+        "as_of": "Travel site, checked December 2026"
+      }
+    ],
+    "extra_costs": "These add up to about ₹4,375 a jeep on weekdays and ₹4,875 at weekends. Private operators quote about ₹3,500 to ₹5,200 for the same trip.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Maharashtra Forest Department, Bor Tiger Reserve",
+      "note": "The state forest department sells safari permits at safaribooking.mahaforest.gov.in, but we have not confirmed that Bor is on it. Look for the Bordharan or Adegaon gate. If you do not see it, call the tiger reserve office in Nagpur on 0712-2560727. Many sites selling Bor safaris are private operators.",
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://bigcatsindia.com/bor-wildlife-sanctuary/",
+      "https://borjungle.com/bordhran-gate.aspx",
+      "https://borjungle.com/adegaon-gate.aspx",
+      "https://www.wildenthusiast.com/national-parks-in-india/bor-tiger-reserve/",
+      "https://www.waytoindia.com/permits/maharashtra-safari-portal",
+      "https://ntca.gov.in/contact-us/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null,
+    "first_step": "Check with the reserve office how to book, then get your safari permit before you book a hotel."
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "King's Village Agro Ecotourism",
+        "address": "Near Bordharan, Wardha district",
+        "phone": null,
+        "website": null,
+        "note": "Private resort near the reserve. Older guides give about ₹5,000 for a double room with meals."
+      },
+      {
+        "name": "LG Bor Resort",
+        "address": "About 4 km from the Bordharan gate, Wardha district",
+        "phone": null,
+        "website": null,
+        "note": "Private resort, described as the closest to the gate."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "MTDC Resort, Bor Dam",
+        "address": "Bor Dam, Bordharan, Wardha district",
+        "phone": "022-41580902",
+        "website": "https://www.mtdc.co/",
+        "note": "State tourism resort with double rooms, dormitories and a restaurant. The number is the main MTDC booking line."
+      }
+    ],
+    "sources": [
+      "https://roundglasssustain.com/travel/bor-tiger-reserve-guide",
+      "https://borjungle.com/bordhran-gate.aspx",
+      "https://en.wikipedia.org/wiki/Bor_Wildlife_Sanctuary",
+      "https://www.mtdc.co/"
+    ]
+  },
+  "rules": [
+    "Carry the photo ID you used for booking.",
+    "Stay inside the vehicle during the drive.",
+    "Keep quiet and do not feed animals.",
+    "Do not carry plastic into the forest or leave litter."
+  ],
+  "confidence_notes": "Prices and drive times come from travel sites, not a government list, and they do not agree. An older guide shows much lower permit fees. Check the total before you pay. Newer gates and a buffer drive have been announced, but opening details are not clear. Ask the reserve office which gates are running before you book a hotel.",
+  "research_notes": "Timings from bigcatsindia (operator) entry and exit bands; band is 15 Oct to 30 Nov. Older per-vehicle fee 440/480 also on that page. junglesafaribharat gives 8,000 to 10,000 Indian and 10,500 to 12,500 foreigner as operator estimates, not used. An operator says closed 15 Aug to 1 Oct; not used, the 2026 state notice is newer. In 2025 Bor closed from 1 July. Rahati and Dhaga gates are named only by aamodvilla.com. Navbharat Live (9 Dec 2025) reported a planned 40 km buffer route. area_sq_km is core 138.12 plus buffer 678.15. Bordharan coordinates are those of Bor Dam. Adegaon coordinates not found; its nearest town (Seloo) is an inference. Portal kept confirmed_official false because no government page seen names it for Bor. Office phone from the NTCA contact table. Lodges named by guides without phone numbers. Nagpur district membership, bird list and months are from regional knowledge; Wikipedia gives only the count. Safari vehicle rules are standard state rules.\nCHECK 2026-12-31:\n- Booking link set to null: no government page seen names safaribooking.mahaforest.gov.in for Bor. The older state portal mahaecotourism.gov.in lists Bor with a safari booking section, but may be out of date.\n- Gaur lowered to low: not in the 2021 survey densities seen.\n- Monday closure, monsoon dates, core area and vehicle limits (20 and 15) confirmed. Prices not confirmed elsewhere.\n- Office number 0712-2560727 matched in a directory only."
+}

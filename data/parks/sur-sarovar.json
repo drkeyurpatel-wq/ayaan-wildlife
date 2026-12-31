@@ -1,0 +1,405 @@
+{
+  "slug": "sur-sarovar",
+  "name": "Sur Sarovar Bird Sanctuary (Keetham Lake)",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Ramsar Site",
+    "Important Bird Area"
+  ],
+  "state": "Uttar Pradesh",
+  "districts": [
+    "Agra"
+  ],
+  "center": {
+    "lat": 27.25,
+    "lng": 77.84
+  },
+  "area_sq_km": 7.97,
+  "established": 1991,
+  "summary": "A calm lake and woodland beside the Agra to Delhi highway, about 20 km from Agra. There is no safari. You buy a ticket at the gate, then walk the lakeside paths and watch birds. It makes an easy half day away from the Taj Mahal, and winter is best. A rescue centre for sloth bears stands inside the sanctuary, and you can visit it if you book ahead.",
+  "forest_types": [
+    "wetland",
+    "thorn_scrub"
+  ],
+  "forest_notes": "A man-made lake fed by the Agra Canal, with small islands, reeds and planted woodland, close to ravines along the Yamuna river.",
+  "flagship_species": [
+    "Sarus Crane",
+    "Bar-headed Goose",
+    "Painted Stork",
+    "Indian Rock Python"
+  ],
+  "mammals": [
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Rock Python",
+    "Freshwater turtles"
+  ],
+  "birds": {
+    "species_count": 165,
+    "resident": [
+      {
+        "name": "Sarus Crane",
+        "scientific": "Antigone antigone"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Black-necked Stork",
+        "scientific": "Ephippiorhynchus asiaticus"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Little Grebe",
+        "scientific": "Tachybaptus ruficollis"
+      },
+      {
+        "name": "Grey Heron",
+        "scientific": "Ardea cinerea"
+      },
+      {
+        "name": "Purple Heron",
+        "scientific": "Ardea purpurea"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica"
+      },
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      },
+      {
+        "name": "Knob-billed Duck",
+        "scientific": "Sarkidiornis melanotos"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Tibet and Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Wigeon",
+        "scientific": "Mareca penelope",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Great White Pelican",
+        "scientific": "Pelecanus onocrotalus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and south-east Europe",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Keetham_Lake",
+      "https://agra.nic.in/tourist-place/sur-sarovar-keetham-bird-sanctuary/",
+      "https://datazone.birdlife.org/site/factsheet/sur-sarovar-bird-sanctuary-iba-india",
+      "https://www.incredibleindia.gov.in/en/uttar-pradesh/agra/soor-sarovar-bird-sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "No official closing dates are published. The district website says it is open every day. July to September is wet and has few migrant birds.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://agra.nic.in/tourist-place/sur-sarovar-keetham-bird-sanctuary/"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Main gate, off the Agra–Delhi highway",
+      "lat": 27.25,
+      "lng": 77.84,
+      "zones": [
+        "Keetham Lake",
+        "Agra Bear Rescue Facility"
+      ],
+      "nearest_railway": {
+        "name": "Agra Cantt",
+        "code": "AGC",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Agra Cantt",
+        "code": "AGC",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Agra Airport",
+        "iata": "AGR",
+        "distance_km": null
+      },
+      "highway": "NH 19",
+      "nearest_town": "Agra (20 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "about 07:00–17:30",
+        "months": "All year",
+        "note": "From the district website. The national tourism site says 08:00–18:00.",
+        "in_months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": 30,
+        "foreigner_inr": 350,
+        "note": "Pay at the gate counter.",
+        "as_of": "Agra district website, undated"
+      }
+    ],
+    "extra_costs": "Cars, two-wheelers and cameras may cost extra. Ask at the gate. A visit to the bear rescue centre is booked and paid for separately.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Uttar Pradesh Forest Department (wildlife wing), Agra",
+      "note": "No booking is needed for the lake. Buy tickets at the gate. We could not confirm any online ticket site as official. Only the bear rescue centre must be booked ahead, with the charity Wildlife SOS on +91 96900 09792.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://agra.nic.in/tourist-place/sur-sarovar-keetham-bird-sanctuary/",
+      "https://www.incredibleindia.gov.in/en/uttar-pradesh/agra/soor-sarovar-bird-sanctuary",
+      "https://wildlifesos.org/volunteers-visitors-frequently-asked-questions/",
+      "https://wildlifesos.org/locations/agra-bear-rescue-facility/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null,
+    "first_step": "No booking is needed for the lake. If you want to see the rescued bears, book that visit with Wildlife SOS first."
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Grand Mercure Agra",
+        "address": "Fatehabad Road, Agra, Uttar Pradesh 282001",
+        "phone": "+91 562 711 0711",
+        "website": "https://all.accor.com/hotel/C0W7/index.en.shtml",
+        "note": "Large chain hotel on the Taj Mahal side of Agra."
+      },
+      {
+        "name": "Holiday Inn Agra MG Road",
+        "address": "16/2/8 Sanjay Place, MG Road, Agra, Uttar Pradesh 282002",
+        "phone": "+91 562 423 3333",
+        "website": "https://www.ihg.com/holidayinn/hotels/gb/en/agra/agrmg/hoteldetail",
+        "note": "Chain hotel in the city centre."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Mango Hotels, Agra Sikandra",
+        "address": "Block 66 and 73, Delhi–Agra Road, Sikandra, Agra, Uttar Pradesh 282007",
+        "phone": null,
+        "website": null,
+        "note": "On the highway side of Agra, closer to the lake than the Taj hotels."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Rahi Tourist Bungalow, Agra (UP Tourism)",
+        "address": "Delhi Gate, near Raja ki Mandi railway station, Agra, Uttar Pradesh 282002",
+        "phone": "0562-2850120",
+        "website": "https://upstdc.co.in/",
+        "note": "State tourism hotel in the city."
+      },
+      {
+        "name": "Hotel Taj Khema (UP Tourism)",
+        "address": "Near the eastern gate of the Taj Mahal, Tajganj, Agra, Uttar Pradesh 282001",
+        "phone": "0562-2230001",
+        "website": "https://upstdc.co.in/",
+        "note": "State tourism hotel a short walk from the Taj Mahal."
+      }
+    ],
+    "sources": [
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Agra-India/Convention-Hotel/Grand-Mercure-Agra-p59104564",
+      "https://www.ihg.com/holidayinn/hotels/gb/en/agra/agrmg/hoteldetail",
+      "https://cvent.com/venues/agra/hotel/mango-hotels-agra-sikandra/venue-806a66d6-4f9f-4bcd-8323-cc77d108ea4e",
+      "https://upstdc.co.in/Web/about_upstdc",
+      "https://upstdc.co.in/Account/ContactUs"
+    ]
+  },
+  "rules": [
+    "Keep to the paths and watch birds from a distance",
+    "Do not feed monkeys or birds",
+    "Watch where you step near the lake: pythons live here",
+    "No plastic or littering",
+    "Do not play loud music"
+  ],
+  "confidence_notes": "Official websites give different hours, so arrive after 08:00 and leave by 17:30. Boat rides are mentioned in many guides, but in November 2026 boating was still only a plan, so do not count on it. The ticket prices have no date and may have gone up, so carry some extra cash. Building work to improve the site is planned. Bear centre visits cannot be arranged at the gate.",
+  "research_notes": "Written 2026-12-31. Area: 7.97 sq km from Incredible India, 7.13 sq km catchment on Wikipedia, Ramsar site 431 ha, original notified 403 ha with expansion to 804 ha in process (https://www.amarujala.com/uttar-pradesh/agra/major-boost-for-agra-ecology-sur-sarovar-bird-sanctuary-to-expand-to-804-hectares-2026-04-29). One travel site says open all year, another says 15 November to 30 June; the two UP pages give no season. Hours: agra.nic.in 07:00-17:30, Incredible India 08:00-18:00. An April 2026 blog gives ₹40 adult and ₹50 car parking. Boating and toy train planned: https://www.amarujala.com/uttar-pradesh/agra/agra-s-keetham-lake-to-be-developed-as-an-eco-tourism-spot-2026-11-03. Bird interpretation centre planned June 2026. Gate coordinates are the sanctuary's own (Wikipedia), not a surveyed gate. 2024 waterbird count: 59 species, 2,330 birds. Mammal list and chances are from general knowledge of the area, no official list seen. Holiday Inn number appears as +91-562-4233333 on two sites. Mango Hotels status in 2026 not confirmed. There is a small Keetham railway station near the lake, but its code and trains were not found. Python count (300+) is from Incredible India.\nChecked 2026-12-31: ubp.uplive.in/zoo/soorsarovar shows an online ticket page, but no government page was found naming it, so official_url stays null.\nChecked 2026-12-31: ₹30 and ₹350 and 07:00–17:30 confirmed on agra.nic.in. Wildlife SOS phone confirmed on its Get Involved page. Open with 28,000 to 30,000 birds on 22 December 2026 (Amar Ujala)."
+}

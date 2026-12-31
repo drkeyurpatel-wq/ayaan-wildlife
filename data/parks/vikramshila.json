@@ -1,0 +1,402 @@
+{
+  "slug": "vikramshila",
+  "name": "Vikramshila Gangetic Dolphin Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary",
+    "Important Bird Area"
+  ],
+  "state": "Bihar",
+  "districts": [
+    "Bhagalpur"
+  ],
+  "center": {
+    "lat": 25.27,
+    "lng": 87.03
+  },
+  "area_sq_km": null,
+  "established": 1991,
+  "summary": "A 60 km stretch of the Ganga from Sultanganj to Kahalgaon, set aside for the Ganges river dolphin, India's national aquatic animal. Visitors watch from the river ghats at Bhagalpur or hire a boat for an hour or two. Dolphins show for only a second when they breathe, so sit still and watch one patch of water.",
+  "forest_types": [
+    "wetland"
+  ],
+  "forest_notes": "A wide river with sandbars, mid-river islands and seasonal floodplain. There is no forest to walk in.",
+  "flagship_species": [
+    "Ganges River Dolphin",
+    "Greater Adjutant",
+    "Smooth-coated Otter"
+  ],
+  "mammals": [
+    {
+      "name": "Ganges River Dolphin",
+      "scientific": "Platanista gangetica",
+      "iucn": "EN",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    }
+  ],
+  "reptiles_and_others": [
+    "Gharial (rarely seen)",
+    "Indian Softshell Turtle",
+    "Indian Peacock Softshell Turtle",
+    "Indian Roofed Turtle",
+    "Indian Flapshell Turtle"
+  ],
+  "birds": {
+    "species_count": 198,
+    "resident": [
+      {
+        "name": "Greater Adjutant",
+        "scientific": "Leptoptilos dubius"
+      },
+      {
+        "name": "Lesser Adjutant",
+        "scientific": "Leptoptilos javanicus"
+      },
+      {
+        "name": "Indian Skimmer",
+        "scientific": "Rynchops albicollis"
+      },
+      {
+        "name": "Pallas's Fish Eagle",
+        "scientific": "Haliaeetus leucoryphus"
+      },
+      {
+        "name": "Black Kite",
+        "scientific": "Milvus migrans"
+      },
+      {
+        "name": "Black-winged Kite",
+        "scientific": "Elanus caeruleus"
+      },
+      {
+        "name": "Shikra",
+        "scientific": "Accipiter badius"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Tibetan Plateau and Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ferruginous Duck",
+        "scientific": "Aythya nyroca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Curlew",
+        "scientific": "Numenius arquata",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Greenshank",
+        "scientific": "Tringa nebularia",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Steppe Eagle",
+        "scientific": "Aquila nipalensis",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asian steppes",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greater Spotted Eagle",
+        "scientific": "Clanga clanga",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Great Crested Grebe",
+        "scientific": "Podiceps cristatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "White Wagtail",
+        "scientific": "Motacilla alba",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://vgds.bihar.gov.in/",
+      "https://www.keybiodiversityareas.org/site/factsheet/18119"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "No official closure is published. The river is high and fast in the monsoon, from July to September, so stay off boats then and watch from the bank.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://vgds.bihar.gov.in/",
+      "https://tourism.bihar.gov.in/en/destinations/bhagalpur/vikramshila-dolphin-sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Barari Ghat, Bhagalpur",
+      "lat": 25.27,
+      "lng": 87.03,
+      "zones": [
+        "River by Bhagalpur city"
+      ],
+      "nearest_railway": {
+        "name": "Bhagalpur Junction",
+        "code": "BGP",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Bhagalpur Junction",
+        "code": "BGP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Deoghar Airport",
+        "iata": "DGH",
+        "distance_km": 123
+      },
+      "highway": "NH 33, on the south bank",
+      "nearest_town": "Bhagalpur"
+    },
+    {
+      "name": "Sultanganj (upstream end)",
+      "lat": 25.25,
+      "lng": 86.74,
+      "zones": [
+        "Upstream end of the sanctuary"
+      ],
+      "nearest_railway": {
+        "name": "Sultanganj",
+        "code": "SGG",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Bhagalpur Junction",
+        "code": "BGP",
+        "distance_km": 24
+      },
+      "nearest_airport": {
+        "name": "Deoghar Airport",
+        "iata": "DGH",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Sultanganj"
+    },
+    {
+      "name": "Kahalgaon (downstream end)",
+      "lat": 25.26,
+      "lng": 87.23,
+      "zones": [
+        "Downstream end of the sanctuary"
+      ],
+      "nearest_railway": {
+        "name": "Kahalgaon",
+        "code": "CLG",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Bhagalpur Junction",
+        "code": "BGP",
+        "distance_km": 25
+      },
+      "nearest_airport": {
+        "name": "Deoghar Airport",
+        "iata": "DGH",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Kahalgaon"
+    }
+  ],
+  "safari": {
+    "types": [
+      "boat",
+      "walking"
+    ],
+    "first_step": "No booking is needed. Go to Barari Ghat in the morning, watch from the bank and agree a boat fare before you board.",
+    "slots": [
+      {
+        "name": "River visit",
+        "time": "09:00–18:00",
+        "months": "Oct–Jun",
+        "note": "Hours from Bihar Tourism. Calm mornings are best for spotting dolphins. Boats have no fixed timetable."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry",
+        "indian_inr": 0,
+        "foreigner_inr": null,
+        "note": "Bihar Tourism lists entry as free. Its older booklet gives ₹25 for Indians and ₹300 for foreign visitors.",
+        "as_of": "Bihar Tourism website, seen December 2026"
+      }
+    ],
+    "extra_costs": "Boat hire is extra and there is no published fare. Agree the price, the time and life jackets for everyone before you leave the bank.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://vgds.bihar.gov.in/",
+      "authority": "Bihar Environment, Forest & Climate Change Department",
+      "note": "This is the sanctuary page of the Bihar government. It mentions forest department boats but gives no fares, timings or booking form. Hire a boat at the ghat, or ask the forest office in Bhagalpur if its boat is running.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://vgds.bihar.gov.in/",
+      "https://tourism.bihar.gov.in/en/destinations/bhagalpur/vikramshila-dolphin-sanctuary",
+      "https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/ready-reckoner-2.pdf",
+      "https://patnapress.com/vikramshila-setu-repairs-traffic-resume-february-1/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Vaibhav",
+        "address": "M.G. Road, Kacheri Chowk, Bhagalpur 812001",
+        "phone": "+91 641 240 1111",
+        "website": null,
+        "note": "City hotel in Bhagalpur."
+      },
+      {
+        "name": "Hotel Rajhans International",
+        "address": "M.G. Road, Kacheri Chowk, Bhagalpur 812001",
+        "phone": "+91 641 240 9411",
+        "website": null,
+        "note": "City hotel in Bhagalpur."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://cvent.com/venues/bhagalpur/hotel/hotel-rajhans-international/venue-531e75e2-e96d-4b2b-be44-b80863b3e17e",
+      "https://www.cvent.com/venues/ru-RU/bhagalpur/hotel/hotel-vaibhav/venue-c40c14de-ce84-4854-a932-b977b2065a58"
+    ]
+  },
+  "rules": [
+    "Everyone in the boat wears a life jacket",
+    "Ask the boatman to stay slow and cut the engine near dolphins",
+    "Do not chase, feed or touch dolphins",
+    "Keep away from sandbars where birds are resting",
+    "Throw nothing into the river"
+  ],
+  "alert": "The Vikramshila Setu bridge at Bhagalpur is closed for repairs. Work is due to finish at the end of January 2027, and traffic may return in early February after a safety test. Earlier dates have slipped. Arrive on the south bank, where Bhagalpur, Sultanganj and Kahalgaon stations are, and do not plan to drive across the river there.",
+  "confidence_notes": "Government pages disagree on entry, which is either free or ₹25 for Indians and ₹300 for foreign visitors, so carry cash. No boat fare is published. Ask two boatmen before you agree, and do not board a boat without life jackets. The forest department boat may not be running. Purnea airport is on the far side of the river, so check the bridge first.",
+  "research_notes": "Official pages were read as search summaries, not opened. BRIDGE: partial collapse 4 May 2026, light vehicles from 7 June on a temporary bridge, full closure from 1 Oct 2026, target moved to 31 Jan 2027 (https://patnapress.com/vikramshila-setu-reconstruction-january-31-reopening-bhagalpur/ ; newsable.asianetnews.com). Remove the alert once it reopens. Free ferries reported 06:00-17:00 on the Barari side. ENTRY: free on the Bihar Tourism page; Ready Reckoner 2.0 gives 25/300, 05:00-17:00 and Banka station, which looks mixed up with the Vikramshila ruins. SEASON: VGDS says October to June; Bihar Tourism September to April. DOLPHINS: about 200 in the sanctuary (2025, Patna Press); 'high' chance assumes a patient watch in the dry season. BIRDS: 198 species (Dey et al. 2014 and the VGDS site). Indian Skimmer, Pallas's Fish Eagle and adjutants breed in the wider area; no sites are given. COORDINATES: Barari from the Wikipedia point for the sanctuary; Sultanganj and Kahalgaon are approximate town positions from general knowledge. AIRPORT: Deoghar about 123 km by road from a travel site; Patna 232 km. Highway NH 33 from Wikipedia. AREA: not found (about 50 sq km is unsourced). Hotel phones are from a venue directory (cvent); Bihar Tourism's booklet also names Hotel Galaxy 16 and Hotel Panchvati, phones not seen. Regional forest office numbers 0641-2400818 and 0641-2301460 come from an unofficial directory, not used. CHECK 31 Dec 2026: ALERT updated: Patna Press, late December 2026, says work ends 30-31 January and traffic returns about 1 February or the first week of February after a load test; earlier targets slipped. Monsoon wording changed: Wikipedia says sightings can be good then, so the reason given is now safety. Free entry and 09:00-18:00 confirmed on Bihar Tourism; an older booklet has ₹25 and ₹300. Unofficial boat fare of ₹500-1,000 seen, not used. Hotel Vaibhav number confirmed; Rajhans number only on one venue site."
+}

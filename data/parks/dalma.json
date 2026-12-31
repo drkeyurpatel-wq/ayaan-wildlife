@@ -1,0 +1,412 @@
+{
+  "slug": "dalma",
+  "name": "Dalma Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary",
+    "Important Bird Area",
+    "Elephant Reserve area"
+  ],
+  "state": "Jharkhand",
+  "districts": [
+    "East Singhbhum",
+    "Seraikela-Kharsawan"
+  ],
+  "center": {
+    "lat": 22.9,
+    "lng": 86.22
+  },
+  "area_sq_km": 193,
+  "established": 1976,
+  "summary": "A forested hill range just outside Jamshedpur, known for the wild elephants that move through it. Visitors drive their own car up the forest road or trek to Dalma hilltop for the view, stopping at the small museum near the Makulakocha gate. Do not count on a jeep safari, and wild elephants are a matter of luck.",
+  "forest_types": [
+    "dry_deciduous"
+  ],
+  "forest_notes": "Dry deciduous forest of the Chota Nagpur hills, with sal and bamboo.",
+  "flagship_species": [
+    "Asian Elephant",
+    "Indian Giant Squirrel",
+    "Sloth Bear"
+  ],
+  "mammals": [
+    {
+      "name": "Northern Plains Grey Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Bengal Monitor Lizard",
+    "Indian Rock Python"
+  ],
+  "birds": {
+    "species_count": 205,
+    "resident": [
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Black-rumped Flameback",
+        "scientific": "Dinopium benghalense"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Red-naped Ibis",
+        "scientific": "Pseudibis papillosa"
+      },
+      {
+        "name": "Asian Woollyneck",
+        "scientific": "Ciconia episcopus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas, Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Taiga Flycatcher",
+        "scientific": "Ficedula albicilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberian taiga",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Brown Shrike",
+        "scientific": "Lanius cristatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and East Asia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asian mountains",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Southern India and Sri Lanka",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://smujo.id/biodiv/article/view/23553",
+      "https://datazone.birdlife.org/species/factsheet/indian-peafowl-pavo-cristatus/details",
+      "http://datazone.birdlife.org/index.php/species/factsheet/asian-woollyneck-ciconia-episcopus/details"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": null,
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://tourism.jharkhand.gov.in/how-to-reach/115/1"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Makulakocha gate",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Forest road and trek to Dalma top",
+        "Museum and forest cottages"
+      ],
+      "nearest_railway": {
+        "name": "Tatanagar Junction",
+        "code": "TATA",
+        "distance_km": 33
+      },
+      "major_railway": {
+        "name": "Tatanagar Junction",
+        "code": "TATA",
+        "distance_km": 33
+      },
+      "nearest_airport": {
+        "name": "Birsa Munda Airport, Ranchi",
+        "iata": "IXR",
+        "distance_km": 120
+      },
+      "highway": "NH 33 (old number), the Jamshedpur–Ranchi road",
+      "nearest_town": "Jamshedpur"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "No booking is needed for a day visit. Go to the Makulakocha gate in the morning and pay there.",
+    "slots": [
+      {
+        "name": "Day visit",
+        "time": "09:00–17:00",
+        "months": "All year",
+        "note": "Hours from Jharkhand Tourism. The cottages start day visits at 10:00. Nobody is let in after 17:00."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per adult",
+        "indian_inr": 10,
+        "foreigner_inr": null,
+        "note": "Children aged 5 to 18 pay ₹5. A later report says entry rose to ₹20.",
+        "as_of": "News report, about October 2023"
+      },
+      {
+        "item": "Car, jeep or minibus",
+        "indian_inr": 600,
+        "foreigner_inr": 600,
+        "note": "For driving up in your own four-wheeler. Same rate for everyone.",
+        "as_of": "News report, about October 2023"
+      },
+      {
+        "item": "Trekking, per person per day",
+        "indian_inr": 50,
+        "foreigner_inr": null,
+        "note": "For people who walk up.",
+        "as_of": "News report, about October 2023"
+      }
+    ],
+    "extra_costs": "Motorcycles and scooters are not allowed up the hill. A guide fee is not published, so ask at the gate.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://forest.jharkhand.gov.in/know-your-division_dalma.aspx",
+      "authority": "Dalma Wildlife Sanctuary (Elephant Project), Jharkhand Forest, Environment & Climate Change Department",
+      "note": "Day visitors pay at the gate. The link is the forest department page, which has office contacts but no online booking. For a forest cottage, call the Jamshedpur office on 0657-2233041. Other websites also sell cottages and gate passes, so ask the office which one is official before you pay.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://forest.jharkhand.gov.in/know-your-division_dalma.aspx",
+      "https://tourism.jharkhand.gov.in/how-to-reach/115/1",
+      "https://www.prabhatkhabar.com/state/jharkhand/jamshedpur/dalma-wildlife-sanctuary-ban-on-carrying-bike-or-scooter-new-rate-applicable-for-tourists-unk",
+      "https://www.dalmawildlife.in/room_booking.php?roomid=41981"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Ramada by Wyndham Jamshedpur",
+        "address": "Holding No. 3, Bistupur, Jamshedpur 831001",
+        "phone": "+91 657 660 5000",
+        "website": "https://www.wyndhamhotels.com/ramada/jamshedpur-india/ramada-jamshedpur/overview",
+        "note": "City hotel in Jamshedpur."
+      },
+      {
+        "name": "The Alcor Hotel",
+        "address": "Plot 4, Ram Das Bhatta, opposite the IOC petrol pump, Bistupur, Jamshedpur",
+        "phone": null,
+        "website": null,
+        "note": "City hotel in Jamshedpur. No phone number is listed."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Makulakocha forest cottages",
+        "address": "Makulakocha, at the sanctuary gate",
+        "phone": "0657-2233041",
+        "website": null,
+        "note": "Forest department cottages and rooms. Check in before 17:00. Phone is the sanctuary office in Jamshedpur."
+      },
+      {
+        "name": "Pindrabera forest rooms",
+        "address": "Pindrabera, inside the sanctuary",
+        "phone": "0657-2233041",
+        "website": null,
+        "note": "Rooms higher up the hill. Phone is the sanctuary office in Jamshedpur."
+      }
+    ],
+    "sources": [
+      "https://forest.jharkhand.gov.in/know-your-division_dalma.aspx",
+      "https://www.prabhatkhabar.com/state/jharkhand/jamshedpur/dalma-forest-cottage-online-booking",
+      "https://www.wyndhamhotels.com/ramada/jamshedpur-india/ramada-jamshedpur/overview",
+      "https://careernext.manipal.edu/content/dam/manipal/mu/mtmc-jamshedpur/images/ezacbic/Hotel%20Name.pdf",
+      "https://www.dalmawildlife.in/room_booking.php?roomid=41981"
+    ]
+  },
+  "rules": [
+    "No motorcycles or scooters on the hill road",
+    "Leave by 17:00",
+    "If you meet elephants, stay in the car and keep well back",
+    "Do not feed langurs or carry loose plastic",
+    "Stay on the trekking path and go with a group"
+  ],
+  "alert": null,
+  "confidence_notes": "The fees come from a 2023 news report and may have gone up, so carry extra cash. Travel guides disagree about whether private cars may drive up and whether a forest jeep is running, so ask the forest office first. Some guides say to avoid July to September, so check before a monsoon trip. The elephants often leave for West Bengal around August and return in winter. Trekkers should ask at the gate whether a herd is near the path.",
+  "research_notes": "Official pages were read as search summaries, not opened. BOOKING: dalmawildlife.in (phone 9304323110) and dalmawildlife.com both sell cottages; Prabhat Khabar says cottages can be booked on Jharkhand Tourism and Dalma Wildlife Sanctuary websites without a clear URL, so neither is linked. Cottage tariffs seen on them: Makulakocha AC cottage 3,000-3,500, AC room 2,000, old rest house 1,000, mud hut 600, Pindrabera AC 4,000 (left out as unconfirmed). PRICES: entry 10 (Prabhat Khabar), 20 in another report; jharkhandpedia claims a 1,000 vehicle safari with guide, unconfirmed; the booking page gives 600 for car/jeep, same for Indians and foreigners, and 800 for heavy vehicles. HOURS: 09:00-17:00 (Jharkhand Tourism) vs 10:00-17:00. SEASON: Jharkhand Tourism lists every month; no monsoon closure found; Betla's Jul-Sep closure not proven to apply here. An old visitor review mentions safaris and the museum being shut for a time. July 2025 fee dispute for pilgrims, waived for those walking. NEWS 2026: herd of 38 elephants back in April after about three years; tiger passed through in Jan 2025 (not listed as a mammal). Ropeway and glass bridge are only plans. FAUNA from the May 2022 waterhole census. Migrants, reptiles and mongoose species are typical of the region, from general knowledge, not matched to the 205-species survey. Area 193-195 sq km; established 1975 or 1976. Ranchi airport about 120 km. Gate coordinates not found. The current highway number is probably NH 18. CHECK 31 Dec 2026: official page and phone 0657-2233041 confirmed. dalmawildlife.in and dalmawildlife.com both present themselves as official; no government page seen names either, so neither is linked. An unofficial guide lists a jeep safari (₹600 online plus ₹2,200 at the gate) and Avenue Mail reported six safari vehicles planned; not confirmed as running, so the \"no regular jeep safari\" claim was softened. July-September closure appears only in unofficial guides; no_official_closure set. Mammals match the 2022 waterhole census."
+}

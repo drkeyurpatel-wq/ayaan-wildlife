@@ -49,7 +49,7 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
         </div>
         {photo ? (
           <figure>
-            <img src={`/photos/${photo.file}.webp`} srcSet={`/photos/${photo.file}-s.webp 480w, /photos/${photo.file}.webp ${photo.width}w`} sizes="(max-width: 860px) 100vw, 50vw" width={photo.width} height={photo.height} alt={photo.alt} fetchPriority="high" />
+            <img src={`/photos/${photo.file}.webp`} srcSet={`/photos/${photo.file}-s.webp 480w, /photos/${photo.file}.webp ${photo.width}w`} sizes="(max-width: 860px) 100vw, 50vw" width={photo.width} height={photo.height} alt={photo.alt} style={{ objectPosition: photo.focus }} fetchPriority="high" />
             <figcaption>{photo.source ? <a href={photo.source} rel="noopener" target="_blank">Photo: {photo.credit}</a> : <>Photo: {photo.credit}</>}{photo.license && <>, {photo.license_url ? <a href={photo.license_url} rel="noopener license" target="_blank">{photo.license}</a> : photo.license}</>}</figcaption>
           </figure>
         ) : <div className="trail" aria-hidden="true">{[0, 1, 2, 3, 4, 5, 6].map((i) => <Track key={i} kind={track} />)}</div>}

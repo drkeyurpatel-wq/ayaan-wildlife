@@ -1,0 +1,474 @@
+{
+  "slug": "shendurney",
+  "name": "Shendurney Wildlife Sanctuary (Thenmala)",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary",
+    "Agasthyamala Biosphere Reserve",
+    "Important Bird Area"
+  ],
+  "state": "Kerala",
+  "districts": [
+    "Kollam"
+  ],
+  "center": {
+    "lat": 8.86,
+    "lng": 77.21
+  },
+  "area_sq_km": 172.4,
+  "established": 1984,
+  "summary": "A forest sanctuary wrapped around the Thenmala reservoir in the southern Western Ghats. It is named after the chengurinji tree, which grows only in this region. Visitors take a boat on the reservoir, join a guided trek or hire a Forest Department jeep. Thenmala, India's first planned ecotourism centre, is at the entrance and suits families.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen",
+    "moist_deciduous",
+    "grassland",
+    "wetland"
+  ],
+  "forest_notes": "Evergreen and semi-evergreen forest with moist deciduous slopes, rare myristica swamps, hill grassland and a large reservoir.",
+  "flagship_species": [
+    "Lion-tailed Macaque",
+    "Asian Elephant",
+    "Great Hornbill",
+    "Nilgiri Langur"
+  ],
+  "mammals": [
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgiri Langur",
+      "scientific": "Semnopithecus johnii",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Lion-tailed Macaque",
+      "scientific": "Macaca silenus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "King Cobra",
+    "Indian Rock Python",
+    "Bengal Monitor"
+  ],
+  "birds": {
+    "species_count": 267,
+    "resident": [
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Malabar Pied Hornbill",
+        "scientific": "Anthracoceros coronatus"
+      },
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "Sri Lanka Frogmouth",
+        "scientific": "Batrachostomus moniliger"
+      },
+      {
+        "name": "White-bellied Treepie",
+        "scientific": "Dendrocitta leucogastra"
+      },
+      {
+        "name": "Nilgiri Wood Pigeon",
+        "scientific": "Columba elphinstonii"
+      },
+      {
+        "name": "Malabar Parakeet",
+        "scientific": "Psittacula columboides"
+      },
+      {
+        "name": "Malabar Whistling Thrush",
+        "scientific": "Myophonus horsfieldii"
+      },
+      {
+        "name": "White-bellied Blue Flycatcher",
+        "scientific": "Cyornis pallidipes"
+      },
+      {
+        "name": "Crimson-backed Sunbird",
+        "scientific": "Leptocoma minima"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Blue Robin",
+        "scientific": "Larvivora brunnea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayan foothills and central India",
+        "flyway": null
+      },
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Large-billed Leaf Warbler",
+        "scientific": "Phylloscopus magnirostris",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Brown-breasted Flycatcher",
+        "scientific": "Muscicapa muttui",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "North-east India and southern China",
+        "flyway": null
+      },
+      {
+        "name": "Forest Wagtail",
+        "scientific": "Dendronanthus indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "East Asia (north-east China, Russian Far East)",
+        "flyway": null
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shendurney_Wildlife_Sanctuary",
+      "https://www.onmanorama.com/lifestyle/news/2022/03/03/annual-survey-records-15-new-species-shendurney-wildlife-sanctuary.html",
+      "http://old.forest.kerala.gov.in/index.php?option=com_content&task=view&id=95&Itemid=282"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": null,
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.keralatourism.org/destination/shenduruney-wildlife-sanctuary-kollam/331/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Thenmala (dam and ecotourism centre)",
+      "lat": 8.95,
+      "lng": 77.07,
+      "zones": [
+        "Thenmala reservoir boating",
+        "Forest treks",
+        "Thenmala ecotourism centre"
+      ],
+      "nearest_railway": {
+        "name": "Thenmala",
+        "code": "TML",
+        "distance_km": 4
+      },
+      "major_railway": {
+        "name": "Kollam Junction",
+        "code": "QLN",
+        "distance_km": 70
+      },
+      "nearest_airport": {
+        "name": "Thiruvananthapuram International",
+        "iata": "TRV",
+        "distance_km": 75
+      },
+      "highway": "NH 744 (Kollam–Madurai) and SH 2 (Thiruvananthapuram–Shenkottai)",
+      "nearest_town": "Punalur (about 20 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "boat",
+      "walking",
+      "jeep"
+    ],
+    "first_step": "Phone the Shendurney booking office to ask which boats and treks are running, then book.",
+    "slots": [
+      {
+        "name": "Boat and jeep trips",
+        "time": "09:00–17:00",
+        "months": "All year",
+        "note": "Boat times change with the water level, so ask for the day's times when you arrive."
+      },
+      {
+        "name": "Guided forest treks",
+        "time": "09:00–16:00",
+        "months": "All year",
+        "note": "Small groups with guides. Start in the morning."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Forest Department boat, half an hour, whole boat (up to 8 people)",
+        "indian_inr": 2000,
+        "foreigner_inr": null,
+        "note": "Charged per boat, not per person. A one-hour trip for 8 people starts at ₹3,000.",
+        "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
+      },
+      {
+        "item": "Forest Department jeep safari, 3 hours, whole jeep",
+        "indian_inr": 3000,
+        "foreigner_inr": null,
+        "note": "Priced for 4 people. One page allows up to 7 in a jeep.",
+        "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
+      },
+      {
+        "item": "Boat ride with sanctuary entrance, Thenmala Ecotourism, adult",
+        "indian_inr": 300,
+        "foreigner_inr": null,
+        "note": "Includes GST. Anyone 137 cm or taller pays the adult rate.",
+        "as_of": "Thenmala Ecotourism tariff, December 2026 (page undated)"
+      },
+      {
+        "item": "Short guided trek with Thenmala Ecotourism, per person",
+        "indian_inr": 125,
+        "foreigner_inr": 190,
+        "note": "Needs at least 5 trekkers, or you pay ₹625 for the group.",
+        "as_of": "Thenmala Ecotourism site, December 2026 (page undated)"
+      },
+      {
+        "item": "Rosemala viewing tower",
+        "indian_inr": 50,
+        "foreigner_inr": 200,
+        "note": "Child ₹50. The tower is about 15 km into the forest from Aryankavu.",
+        "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
+      }
+    ],
+    "extra_costs": "Two different bodies sell trips here. Ask whether sanctuary entry and the guide are included before you pay.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://ecotourism.forest.kerala.gov.in/",
+      "authority": "Shendurney Wildlife Division, Kerala Forest and Wildlife Department",
+      "online": true,
+      "note": "Forest boats, jeeps, treks and camps: +91 8547602931 or 8547602930. Wildlife Warden's office: +91 475 2344600. The Thenmala Ecotourism Promotion Society sells its own boat rides and activities at https://www.thenmalaecotourism.com/ or on +91 475 2344800.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://ecotourism.forest.kerala.gov.in/packageslist/4",
+      "https://ecotourism.forest.kerala.gov.in/packageslist/3",
+      "https://keralaforestecotourism.com/thenmala",
+      "https://keralaforestecotourism.com/app/booking/432/Jeep-safari-(4-persons-for-3-hour)-.html",
+      "https://keralaforestecotourism.com/app/booking/210/blog.html",
+      "https://www.thenmalaecotourism.com/Tariff/Index",
+      "http://www.thenmalaecotourism.com/Ecotourism/SoftTrekking",
+      "https://www.thenmalaecotourism.com/OverNightTrip/Index",
+      "https://www.keralatourism.org/ecotourism/trekking-programs/thenmala-shenduruny/11"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Thenmala Ecotourism stays (tents, dormitory and rooms)",
+        "address": "Thenmala P.O., Kollam 691308",
+        "phone": "+91 475 2344800",
+        "website": "https://www.thenmalaecotourism.com/Tariff/Accomodation",
+        "note": "Run by the state's Thenmala Ecotourism Promotion Society. The tented camp is listed at ₹1,415 for Indian guests and US$23 for foreign guests."
+      },
+      {
+        "name": "Idimuzhanganpara camp (Forest Department)",
+        "address": "Beside the reservoir, Shendurney Wildlife Sanctuary, Thenmala",
+        "phone": "+91 8547602930",
+        "website": "https://ecotourism.forest.kerala.gov.in/",
+        "note": "Reached by boat or on foot. An older page gives ₹7,500 for two people with food."
+      },
+      {
+        "name": "Kurumthotti Top Hut (Forest Department)",
+        "address": "Shendurney Wildlife Sanctuary, Thenmala",
+        "phone": "+91 8547602931",
+        "website": "https://ecotourism.forest.kerala.gov.in/",
+        "note": "A hut in the forest. An older page gives ₹7,500 for two people."
+      }
+    ],
+    "sources": [
+      "https://www.thenmalaecotourism.com/Tariff/Accomodation",
+      "https://www.keralatourism.org/ecotourism/trekking-programs/thenmala-ecopackages/43",
+      "https://www.keralatourism.org/ecotourism/trekking-programs/thenmala-shenduruny/11"
+    ]
+  },
+  "rules": [
+    "Enter the forest only with a guide or on a booked trip",
+    "Wear the life jacket on every boat",
+    "No plastic or littering",
+    "Do not feed monkeys or other animals"
+  ],
+  "confidence_notes": "Prices come from undated pages and two different organisations sell trips, so confirm the price by phone. Forest boats are charged per boat, which is expensive for a small family. The Thenmala Ecotourism boat ride may cost less. Boats can stop when the water is low. The Ambanad to Achankovil forest road nearby was closed to tourists in August 2025, so ask before driving that way.",
+  "research_notes": "ONLINE: one 5-person boat package was marked inactive; others were listed. A 3-hour night jeep safari for 6 people (₹6,000) is also listed; this is not a tiger reserve, but it was left out because its current status could not be confirmed. TEPS tariff: the page shows several ₹300 columns and a ₹625 one, so the foreigner boat rate is unclear and left null; the booking page lists a package with boating at ₹629. HOURS: the TEPS park says 09:00–20:00 all days; Kerala Tourism says boats 08:30–16:30. BIRDS: 267 on Wikipedia citing the sanctuary site; 255 after the 2022 survey; 245 on the old forest page; 295 in a 2026 government order for a wider area. AREA: 171 to 172.4 sq km; one tourism page says 100.32. ESTABLISHED: Wikipedia gives both June and August 1984. STATION: sources disagree between Thenmala, Punalur and Kollam. Private hotels were found only on booking sites without phone numbers, so none are listed. No 2025 or 2026 closure was found. Coordinates, station and airport codes, highway numbers, IUCN categories, some road distances, reptile lists, parts of the mammal and resident bird lists, sighting chances and migrant months are general reference details, approximate, and were not each confirmed on a page. All web facts except those from Wikipedia and incredibleindia.gov.in were read as summaries of the pages, not on the pages themselves. CHECKED 31 Dec 2026: ₹2,000 half-hour and ₹3,000 one-hour boats confirmed on the state site; phone numbers confirmed on Kerala Tourism. One travel guide says there is no official safari, but the state site sells a jeep trip. Elephant and sambar lowered from medium to low as no source shows regular sightings. Achankovil road closure from Onmanorama, 17 August 2025; reopening not seen. Flyways corrected. Centre agrees with Wikipedia."
+}

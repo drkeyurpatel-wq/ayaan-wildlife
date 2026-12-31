@@ -1,0 +1,431 @@
+{
+  "slug": "mehao",
+  "name": "Mehao Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Arunachal Pradesh",
+  "districts": [
+    "Lower Dibang Valley"
+  ],
+  "center": {
+    "lat": 28.16,
+    "lng": 95.94
+  },
+  "area_sq_km": 281.5,
+  "established": 1980,
+  "summary": "Steep, wild forest in the Mishmi Hills above Roing, climbing from warm foothills to cold ridges at about 3,500 m. There are no jeep safaris. Visitors trek to Mehao Lake with a local guide, or look for birds from a car on the mountain road between Roing, Mayodia and Hunli. It is a stronghold of the hoolock gibbon, but the thick forest hides most animals well.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen",
+    "montane_temperate"
+  ],
+  "forest_notes": "Rainforest at the bottom gives way to cooler broadleaf forest and then conifers near the top. Mehao Lake, about 4 sq km, lies in the forest and has no road to it.",
+  "flagship_species": [
+    "Western Hoolock Gibbon",
+    "Mishmi Takin",
+    "Red Panda",
+    "Blyth's Tragopan"
+  ],
+  "mammals": [
+    {
+      "name": "Western Hoolock Gibbon",
+      "scientific": "Hoolock hoolock",
+      "iucn": "EN",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Capped Langur",
+      "scientific": "Trachypithecus pileatus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Malayan Giant Squirrel",
+      "scientific": "Ratufa bicolor",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Mainland Serow",
+      "scientific": "Capricornis sumatraensis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Mishmi Takin",
+      "scientific": "Budorcas taxicolor taxicolor",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Red Goral",
+      "scientific": "Naemorhedus baileyi",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Red Panda",
+      "scientific": "Ailurus fulgens",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Clouded Leopard",
+      "scientific": "Neofelis nebulosa",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Marbled Cat",
+      "scientific": "Pardofelis marmorata",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Leopard Cat",
+      "scientific": "Prionailurus bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Dhole",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "King Cobra",
+    "Python",
+    "Many kinds of butterfly"
+  ],
+  "birds": {
+    "species_count": 200,
+    "resident": [
+      {
+        "name": "Rufous-necked Hornbill",
+        "scientific": "Aceros nipalensis"
+      },
+      {
+        "name": "Blyth's Tragopan",
+        "scientific": "Tragopan blythii"
+      },
+      {
+        "name": "Chestnut-breasted Partridge",
+        "scientific": "Arborophila mandellii"
+      },
+      {
+        "name": "Mishmi Wren-Babbler (Rusty-throated Wren-Babbler)",
+        "scientific": "Spelaeornis badeigularis"
+      },
+      {
+        "name": "Himalayan Monal",
+        "scientific": "Lophophorus impejanus"
+      },
+      {
+        "name": "Red-headed Trogon",
+        "scientific": "Harpactes erythrocephalus"
+      },
+      {
+        "name": "Golden Babbler",
+        "scientific": "Cyanoderma chrysaeum"
+      },
+      {
+        "name": "Blue-winged Minla",
+        "scientific": "Actinodura cyanouroptera"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Asian Fairy-bluebird",
+        "scientific": "Irena puella"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayan hills, moving down for winter",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Rufous-bellied Niltava",
+        "scientific": "Niltava sundara",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Higher Himalayan forest, moving down for winter",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Taiga Flycatcher",
+        "scientific": "Ficedula albicilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "White Wagtail",
+        "scientific": "Motacilla alba",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Northern and central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/arunachal-pradesh/roing/mehao-wildlife-sanctuary",
+      "https://www.natureinfocus.in/guide/mishmi-hills",
+      "https://en.wikipedia.org/wiki/Mehao_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "closed_period": "No official closing dates are confirmed. From May to September heavy rain makes the trek hard and landslides can block the roads. Snow and ice can close the high road near Mayodia in winter.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/arunachal-pradesh/roing/mehao-wildlife-sanctuary",
+      "https://www.natureinfocus.in/guide/mishmi-hills"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Roing (forest office and start point)",
+      "lat": 28.14,
+      "lng": 95.84,
+      "zones": [
+        "Mehao Lake trek",
+        "Roing–Mayodia–Hunli bird road"
+      ],
+      "nearest_railway": {
+        "name": "New Tinsukia Junction",
+        "code": "NTSK",
+        "distance_km": 113
+      },
+      "major_railway": {
+        "name": "New Tinsukia Junction",
+        "code": "NTSK",
+        "distance_km": 113
+      },
+      "nearest_airport": {
+        "name": "Tezu",
+        "iata": "TEI",
+        "distance_km": 59
+      },
+      "highway": "NH 115 and NH 15 from Tinsukia, then NH 313 (Roing–Hunli road)",
+      "nearest_town": "Roing"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Mehao Lake trek",
+        "time": "4 to 7 hours on the trail",
+        "months": "Oct–Apr",
+        "note": "About 12 km on foot. Arunachal Tourism suggests two days, with a night of camping. Go with a local guide, and only if the forest office says the trail is safe. Better for fit older children than for toddlers."
+      },
+      {
+        "name": "Birdwatching along the Roing–Mayodia–Hunli road",
+        "time": null,
+        "months": "Nov–Apr",
+        "note": "By closed car, in daylight. Do not walk away from the car or stop for picnics, because tigers have been seen near this road. Mornings near Mayodia are very cold and can bring snow, ice or fog."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "There is no confirmed entry fee. Travel guides quote ₹20 to ₹50 for Indians and ₹300 to ₹500 for foreigners. Guide, porter, camping gear and car are extra.",
+    "advance_booking_window": null,
+    "first_step": "Get your Inner Line Permit first. Then phone the Roing forest office on 03803-222408 for entry permission and the latest tiger and road advice.",
+    "booking": {
+      "official_url": null,
+      "authority": "Divisional Forest Officer, Mehao Wildlife Sanctuary, Roing (Arunachal Pradesh Forest Department)",
+      "note": "No online booking. The forest office in Roing (03803-222408) gives entry permission. Indians from outside Arunachal Pradesh need an Inner Line Permit from https://eilp.arunachal.gov.in/. Foreign nationals need a Protected Area Permit, normally through a registered tour operator.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://arunachalforests.gov.in/about-the-department/whos-who",
+      "https://arunachalforests.gov.in/wildlife_mehao_ws.html",
+      "https://www.incredibleindia.gov.in/en/arunachal-pradesh/roing/mehao-wildlife-sanctuary",
+      "https://arunachaltourism.com/wp-content/uploads/2021/07/widlife.pdf",
+      "https://www.natureinfocus.in/guide/mishmi-hills",
+      "https://travelsetu.com/guide/mehao-lake-tourism/mehao-lake-faqs",
+      "https://kolleruap.blogspot.com/2025/09/mehao-wildlife-sanctuary-roing.html",
+      "https://eilp.arunachal.gov.in/ilpInfo",
+      "https://arunachaltourism.com/ilp/",
+      "https://printing.arunachal.gov.in/uploads/pdf/69fd9724679ee_1778226980.pdf",
+      "https://www.indiatodayne.in/arunachal-pradesh/story/arunachal-cabinet-tightens-ilp-rules-announces-austerity-measures-and-new-anti-exam-leak-safeguards-1391738-2026-05-14",
+      "https://www.indiatodayne.in/arunachal-pradesh/story/tiger-sightings-trigger-advisory-public-asked-to-avoid-arunachals-mayudia-road-on-foot-and-two-wheelers-1340706-2026-02-03",
+      "https://nenow.in/north-east-news/arunachal-pradesh/arunachal-public-advisory-issued-in-lower-dibang-valley-after-tiger-kills-policeman.html",
+      "https://arunachalobserver.org/2026/12/20/heavy-snowfall-and-black-ice-grip-mayudia-pass-da-issues-advisory/",
+      "https://india.mongabay.com/2021/04/not-two-only-one-species-of-hoolock-gibbon-in-india-study/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Mishmi Hill Camp",
+        "address": "Ezengo, behind Jawaharlal Forest Park, Roing",
+        "phone": "+91 98628 56981",
+        "website": null,
+        "note": "Eco-camp with cottages, often used by birdwatchers."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Mimu",
+        "address": "Near the State Transport Station, Roing",
+        "phone": "03803-222698",
+        "website": null,
+        "note": "Simple town hotel."
+      },
+      {
+        "name": "Hotel Zeemuko",
+        "address": "Near the State Transport Station, Roing",
+        "phone": null,
+        "website": null,
+        "note": "Simple town hotel."
+      },
+      {
+        "name": "Hotel Iya",
+        "address": "Iya Arcade, Lower Market, near Apex Bank, Roing 792110",
+        "phone": null,
+        "website": null,
+        "note": "Simple town hotel in the market."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Mayodia Coffee House",
+        "address": "Near Mayodia Pass, on the Roing–Hunli road",
+        "phone": null,
+        "website": null,
+        "note": "Very basic rooms high on the bird road. Ask in Roing if it is open before you drive up."
+      }
+    ],
+    "sources": [
+      "https://www.indiacustomercare.com/lower-dibang-valley-district-all-important-contact-no",
+      "https://site.outlookindia.com/traveller/?p=47650",
+      "https://www.natureinfocus.in/guide/mishmi-hills"
+    ]
+  },
+  "rules": [
+    "Carry your Inner Line or Protected Area Permit at all times",
+    "Get forest permission in Roing before you enter",
+    "No motorcycles, walking or night travel on the Roing–Mayodia road unless officials say it is safe",
+    "Trek only with a local guide",
+    "Carry warm and waterproof clothes",
+    "Take all rubbish back to Roing",
+    "Do not play bird calls to rare birds"
+  ],
+  "confidence_notes": "We do not know if the February 2026 tiger limits on the Roing–Mayodia road have been lifted, so ask the forest office on 03803-222408. Travel only in daylight. Ask about the entry fee too, and carry cash. Arunachal permit rules were tightened in 2026, so apply early. Landslides, snow and ice can shut the road for days, so leave a spare day. There is nowhere to stay inside the sanctuary.",
+  "research_notes": "Centre and area from Wikipedia. Gate point is Roing town, not a surveyed gate; the sanctuary is about 17 km away. Rail, air distances from the district page as cited by Wikipedia (Dibrugarh DIB is 148 km and has far more flights). Fees conflict: ₹20/₹500 travelsetu, ₹50/₹300 and hours 06:00-17:00 from a blog; a ₹100/₹500 figure belongs to Eaglenest. Bird total: 175 in a 1992 survey, 200+ on Incredible India. Gibbon chance is a judgement: a 2008-09 survey estimated about 157 groups, but most forest is off the road. Species list leans on a camera-trap study of the area (27 species, Frontiers 2023); tiger known from interviews only there, no pictures. Wikipedia also lists sloth bear and slender loris, which look wrong and were left out. The 2022 tourist ban at Mayodia for snow and the March 2025 landslide near Etalin show the road risk. Mishmi Hill Camp phone and Mimu, Zeemuko phones come from directories. The Mishmi Hills guide says a stay permit with photo ID is taken at Roing and is valid 3-4 days. DFO email dfomws@gmail.com on the state site. Private bird guides' mobiles left out. Takin subspecies name follows common use. Checked 31 December 2026: Alert added: head constable killed by a tiger near Mayodia, 2-3 February 2026; no walking or two-wheelers on the 40-65 km stretch until the tiger was caught. One young tigress found shot dead 4-5 February. No report of a lifting order or of the second tiger's capture. Snow and black ice advisory of 19 December 2026: chains compulsory, avoid the pass after dark (Arunachal Observer). First camera-trap photo of a tiger in Mehao was March 2025 (EastMojo), so any older line here that tigers are known only from interviews is out of date. Gibbon changed from eastern to western hoolock: 2021 CCMB genetic study found one species in India, Mishmi Hills included. Hotel Zeemuko mobile removed: only in one unofficial directory. Entry fee conflict (20/500 and 50/300) rechecked, no official figure.",
+  "alert": "A tiger killed a policeman on a motorcycle on the Roing–Mayodia road in February 2026. Officials then told people not to walk or ride two-wheelers there. Ask in Roing for the latest rules before you go. In December 2026 snow and black ice made tyre chains compulsory near the pass."
+}
