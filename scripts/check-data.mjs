@@ -2,6 +2,8 @@
 import fs from "node:fs";
 const FOREST = ["tropical_wet_evergreen","semi_evergreen","moist_deciduous","dry_deciduous","thorn_scrub","grassland","terai_sal","mangrove","wetland","desert","montane_temperate","alpine","shola_grassland","subtropical_pine","coastal_marine","salt_marsh"];
 const dir = "data/parks";
+// Sites that Corbett and Ranthambore name as fake, and one that was taken over. No guide may link to them.
+const UNSAFE = JSON.parse(fs.readFileSync("data/unsafe-sites.json", "utf8"));
 let bad = 0;
 const gaps = [];
 for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".json"))) {
@@ -36,6 +38,7 @@ for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".json"))) {
   if (u && (!site || !/^https?:$/.test(site.protocol) || /\s/.test(u))) say("booking link is not a web address");
   else if (site && !/\.(gov|nic)\.in$/.test(site.hostname) && p.safari.booking.confirmed_official === undefined) say("booking site is not on a government address and confirmed_official is not set");
   if (/this session|firecrawl|search[- ]engine|web[- ]search|search results?|\bextracts?\b|before publishing/i.test(JSON.stringify({ ...p, research_notes: "" }))) say("text mentions how the research was done");
+  for (const [, host] of JSON.stringify(p).matchAll(/https?:\/\/([^\/"\s:?#]+)/gi)) if (UNSAFE.some((x) => host.toLowerCase() === x || host.toLowerCase().endsWith("." + x))) say(`links to ${host}, which is on the unsafe list`);
   if (!p.safari?.last_verified && !p.safari?.collected_on) say("no collected_on date");
   const miss = [];
   if (!u) miss.push("booking link");
