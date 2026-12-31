@@ -4,7 +4,7 @@ import { GALLERY, placeId, shot, shotCount } from "@/lib/gallery";
 
 const TOP = "ayaan-leopards-rock";
 const top = shot(TOP);
-const description = `${shotCount} wildlife photographs by Ayaan Patel: the lions of Gir, the leopards of Jawai, and the tigers of Pench and Tadoba.`;
+const description = `${shotCount} wildlife photographs by Ayaan Patel: the lions of Gir, the leopards of Jawai, and the tigers of Ranthambore, Pench and Tadoba.`;
 export const metadata = {
   title: "Gallery: photographs by Ayaan Patel", description, alternates: { canonical: "/gallery" },
   openGraph: { title: "Photographs by Ayaan Patel", description, images: [{ url: `/photos/${TOP}.webp`, width: top.width, height: top.height, alt: top.alt }] },
