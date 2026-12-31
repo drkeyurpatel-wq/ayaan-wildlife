@@ -1,0 +1,359 @@
+{
+  "slug": "udhwa",
+  "name": "Udhwa Lake Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Ramsar site",
+    "Key Biodiversity Area"
+  ],
+  "state": "Jharkhand",
+  "districts": [
+    "Sahibganj"
+  ],
+  "center": {
+    "lat": 24.98,
+    "lng": 87.82
+  },
+  "area_sq_km": 5.65,
+  "established": 1991,
+  "summary": "Udhwa is Jharkhand's only bird sanctuary, made of two lakes, Pataura and Berhale, near the Ganga. It was named a Ramsar site, a wetland of world importance, in 2025. There is no safari. You walk the lake edge and watch birds from the banks and low hills, ideally with binoculars. Thousands of ducks, gulls and waders spend the winter here. There is also a small nature centre about birds and wetlands.",
+  "forest_types": [
+    "wetland"
+  ],
+  "forest_notes": "Two shallow floodplain lakes joined to the Ganga, with farmland and low hills around them.",
+  "flagship_species": [
+    "Black-necked Stork",
+    "Lesser Adjutant",
+    "Red-crested Pochard"
+  ],
+  "mammals": [],
+  "reptiles_and_others": [
+    "Freshwater fish",
+    "Frogs and water insects"
+  ],
+  "birds": {
+    "species_count": 140,
+    "resident": [
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Grey-headed Swamphen",
+        "scientific": "Porphyrio poliocephalus"
+      },
+      {
+        "name": "Asian Woollyneck",
+        "scientific": "Ciconia episcopus"
+      },
+      {
+        "name": "Lesser Adjutant",
+        "scientific": "Leptoptilos javanicus"
+      },
+      {
+        "name": "Black-necked Stork",
+        "scientific": "Ephippiorhynchus asiaticus"
+      },
+      {
+        "name": "Brahminy Kite",
+        "scientific": "Haliastur indus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Red-crested Pochard",
+        "scientific": "Netta rufina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Pochard",
+        "scientific": "Aythya ferina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black-headed Gull",
+        "scientific": "Chroicocephalus ridibundus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Brown-headed Gull",
+        "scientific": "Chroicocephalus brunnicephalus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Grey-headed Lapwing",
+        "scientific": "Vanellus cinereus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northeast China and Japan",
+        "flyway": null
+      },
+      {
+        "name": "Common Redshank",
+        "scientific": "Tringa totanus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Greenshank",
+        "scientific": "Tringa nebularia",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Sandpiper",
+        "scientific": "Actitis hypoleucos",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Temminck's Stint",
+        "scientific": "Calidris temminckii",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "White Wagtail",
+        "scientific": "Motacilla alba",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Pallas's Fish Eagle",
+        "scientific": "Haliaeetus leucoryphus",
+        "kind": "winter_visitor",
+        "months_present": [
+          12,
+          1,
+          2
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://rsis.ramsar.org/ris/2559",
+      "https://en.wikipedia.org/wiki/Udhwa",
+      "https://forest.jharkhand.gov.in/wings_wildlife_protectedarea_udhwa.aspx",
+      "https://www.keybiodiversityareas.org/en/site/factsheet/18179"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "No official closing dates are published. The Ganga often floods this area in the rains, so June to September is not a good time to visit.",
+    "best_months": [
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://tourism.jharkhand.gov.in/destinationDetails/100",
+      "https://sahibganj.nic.in/places-of-interest/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Pataura Lake",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Pataura Lake",
+        "Berhale Lake",
+        "Nature interpretation centre"
+      ],
+      "nearest_railway": {
+        "name": "Rajmahal",
+        "code": "RJL",
+        "distance_km": 12
+      },
+      "major_railway": {
+        "name": "Sahibganj Junction",
+        "code": "SBG",
+        "distance_km": 42
+      },
+      "nearest_airport": {
+        "name": "Deoghar Airport",
+        "iata": "DGH",
+        "distance_km": null
+      },
+      "highway": "NH 80 to Rajmahal, then local roads",
+      "nearest_town": "Rajmahal"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [],
+    "prices": [],
+    "extra_costs": "No official entry or boat fee is published. Carry some cash in case there is a small charge.",
+    "advance_booking_window": null,
+    "first_step": "Hire a car in Sahibganj or Rajmahal and reach the lake soon after sunrise.",
+    "booking": {
+      "official_url": null,
+      "authority": "Jharkhand Forest Department (Sahebganj Forest Division)",
+      "note": "There is no online booking for visits. Call the forest division on +91 89877 90430 to ask about access, the nature centre and the eco-cottages. Ask about boats too, because lake trips may be stopped while winter birds are present.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://forest.jharkhand.gov.in/know-your-division_sahebganj.aspx",
+      "https://forest.jharkhand.gov.in/en/udhwa-lake-bird-sanctuary",
+      "http://sahibganjforest.in/udhwa_lake.php",
+      "http://sahibganjforest.in/eco_tourism.php",
+      "https://www.prabhatkhabar.com/top-stories/jharkhand-tourism-enjoy-boating-in-udhwa-lake-of-sahibganj-like-dal-lake-of-kashmir-must-visit-once-unk",
+      "https://www.prabhatkhabar.com/top-stories/new-year-2023-picnic-spot-bird-sanctuary-udhwa-lake-foreign-birds-attracting-tourists-photos-grj"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Surya Plaza",
+        "address": "JN Roy Road, opposite Ray Bahadur Building, Sahibganj, Jharkhand 816109",
+        "phone": null,
+        "website": null,
+        "note": "Town hotel in Sahibganj, about an hour or more from the lakes."
+      },
+      {
+        "name": "Nilima Palace",
+        "address": "Subzi Mandi Road, Sahibganj, Jharkhand 816109",
+        "phone": null,
+        "website": null,
+        "note": "Town hotel in Sahibganj."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Udhwa eco-cottages",
+        "address": "Udhwa Lake, Sahibganj district, Jharkhand",
+        "phone": "+91 89877 90430",
+        "website": "http://sahibganjforest.in/accomodation.php",
+        "note": "Forest division cottages, shown at ₹1,500 a day. News reports describe new cottages as still to come, so call the forest division first and have a hotel in mind as well."
+      }
+    ],
+    "sources": [
+      "http://sahibganjforest.in/accomodation.php",
+      "https://forest.jharkhand.gov.in/know-your-division_sahebganj.aspx",
+      "https://www.hotels.com/ho3656817792/",
+      "https://in.hotels.com/ho3667131168"
+    ]
+  },
+  "rules": [
+    "Keep quiet and stay well back from resting birds",
+    "Do not go out on the lake without forest staff",
+    "No picnics with loud music near the water",
+    "Never disturb nests or fishing nets",
+    "Do not fish in the sanctuary",
+    "Take all your rubbish back with you"
+  ],
+  "confidence_notes": "Opening hours, entry fees and boat trips are not published, and reports about boats disagree. Call the forest division before you travel, and plan a visit that works from the bank. Distances from Sahibganj are given as anything from 15 to 42 km, so allow at least an hour and a half by car. Set out early and return before dark, as there is little help nearby.",
+  "research_notes": "Centre is approximate (about 24.98-25.00, 87.82). Ramsar area is 935.5 ha; the sanctuary is 565 ha (Pataura 155, Berhale 410). Ramsar site 2559, announced February 2025 with designation date 8 January 2024. January 2024 waterbird count: 58 wetland species, 18,009 birds, six globally threatened. The 1,500 cottage price is on the division's own page, but that page has placeholder contacts, so it may not be live. DFO number is from the official directory; the division site gives +91 72096 26599. Boats: a January 2023 Prabhat Khabar piece says boats were provided, another says all human activity on the lake is barred while birds are present. Unofficial entry Rs 20-30 left out. September 2026 reports of a clash over fishing at the Pataura lake office and floods in the area. No mammals listed because none were well sourced. Black-necked Stork, Lesser Adjutant and Woollyneck status as residents is from the Ramsar and forest texts; do not publish nest sites. Deoghar airport, NH 80 and station codes are general knowledge. No Sahibganj hotel phone found. Check on 31 Dec 2026: Centre is close to the Wikipedia village point (24.969, 87.856) and fits the lakes. DFO number confirmed on the state forest directory; it is an office contact. A PTI report (about November 2025) says hideouts, watchtowers and forest cottages were sanctioned at Rs 4.98 crore and still to be built, so the cottage note was made weaker. Bird count: Ramsar says over 140, PTI about 160, KBA 83; 140 kept. The division site says the lake is best seen by boat, but no source confirms boats now. No closure found."
+}

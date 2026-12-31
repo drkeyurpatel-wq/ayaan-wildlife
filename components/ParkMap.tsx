@@ -230,11 +230,14 @@ function placeLabels(m: Leaflet.Map, marks: Record<string, Leaflet.Marker>, pins
   for (const { p, c } of [...at].sort((a, b) => knownRank(a.p.slug) - knownRank(b.p.slug) || STATUS_RANK[b.p.status] - STATUS_RANK[a.p.status] || a.p.short.length - b.p.short.length)) {
     const w = p.short.length * 7 + 6, g = across(p) / 2 + 3;
     const right: Box = [c.x + g, c.y - 9, c.x + g + w, c.y + 9], left: Box = [c.x - g - w, c.y - 9, c.x - g, c.y + 9];
-    const free = (b: Box) => b[0] > 2 && b[2] < size.x - 2 && !taken.some((t) => t.slug !== p.slug && hit(b, t.box));
-    const side = free(right) ? "r" : free(left) ? "l" : "";
-    if (side) { const box = side === "r" ? right : left; taken.push({ slug: p.slug + "#", box }); shown.push({ slug: p.slug, box }); }
+    const below: Box = [c.x - w / 2, c.y + g - 2, c.x + w / 2, c.y + g + 16], above: Box = [c.x - w / 2, c.y - g - 16, c.x + w / 2, c.y - g + 2];
+    const free = (b: Box) => b[0] > 2 && b[2] < size.x - 2 && b[1] > 2 && b[3] < size.y - 2 && !taken.some((t) => t.slug !== p.slug && hit(b, t.box));
+    // Beside the pin reads best. Above or below is for well-known parks with neighbours on both sides.
+    const spots: [string, Box][] = [["r", right], ["l", left], ...(isKnown(p.slug) ? [["b", below], ["t", above]] as [string, Box][] : [])];
+    const [side, box] = spots.find(([, b]) => free(b)) ?? ["", right];
+    if (side) { taken.push({ slug: p.slug + "#", box }); shown.push({ slug: p.slug, box }); }
     const node = marks[p.slug]?.getElement();
-    if (node) { node.classList.toggle("lab-r", side === "r"); node.classList.toggle("lab-l", side === "l"); }
+    if (node) for (const s of ["r", "l", "b", "t"]) node.classList.toggle(`lab-${s}`, side === s);
   }
   return shown;
 }

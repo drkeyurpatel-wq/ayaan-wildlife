@@ -1,0 +1,212 @@
+{
+  "slug": "son-gharial",
+  "name": "Son Gharial Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary",
+    "Project Crocodile site"
+  ],
+  "state": "Madhya Pradesh",
+  "districts": [
+    "Sidhi"
+  ],
+  "center": {
+    "lat": 24.28,
+    "lng": 81.45
+  },
+  "area_sq_km": null,
+  "established": 1981,
+  "summary": "This sanctuary is a river, not a forest park. It protects 210 km of the Son, Banas and Gopad rivers for gharials, crocodiles, turtles and Indian Skimmers. There is no safari or confirmed boat ride. A visit means quiet watching from the river bank with binoculars, set up through the Sanjay Tiger Reserve office in Sidhi. It suits patient birdwatchers more than families wanting a day out.",
+  "alert": "No ticket office, boat ride or regular guided tour for visitors is confirmed here. Phone the forest office in Sidhi before you travel.",
+  "forest_types": [
+    "wetland"
+  ],
+  "forest_notes": "Long sandy river with sandbanks and small islands. The protected stretch is 161 km of the Son, 23 km of the Banas and 26 km of the Gopad.",
+  "flagship_species": [
+    "Gharial",
+    "Mugger Crocodile",
+    "Indian Skimmer"
+  ],
+  "mammals": [],
+  "reptiles_and_others": [
+    "Gharial",
+    "Mugger Crocodile",
+    "Narrow-headed Softshell Turtle"
+  ],
+  "birds": {
+    "species_count": 111,
+    "resident": [
+      {
+        "name": "Indian Skimmer",
+        "scientific": "Rynchops albicollis"
+      },
+      {
+        "name": "River Lapwing",
+        "scientific": "Vanellus duvaucelii"
+      },
+      {
+        "name": "Black-bellied Tern",
+        "scientific": "Sterna acuticauda"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau, Ladakh and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://indianbirds.in/pdfs/IB_11_2_DilawarSharma_SonGharialWildlifeSanctuary.pdf",
+      "https://sidhi.nic.in/en/tourist-place/son-gharial-sanctuary/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "No official closing dates are confirmed. The river runs high in the monsoon, about July to September, so stay away then.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://sidhi.nic.in/en/tourist-place/son-gharial-sanctuary/",
+      "https://indianbirds.in/pdfs/IB_11_2_DilawarSharma_SonGharialWildlifeSanctuary.pdf"
+    ]
+  },
+  "gates": [
+    {
+      "name": "River bank visits from Sidhi",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "No ticket gate. The forest office tells you where you may go"
+      ],
+      "nearest_railway": {
+        "name": "Marwasgram",
+        "code": "MWJ",
+        "distance_km": 40
+      },
+      "major_railway": {
+        "name": "Rewa",
+        "code": "REWA",
+        "distance_km": 87
+      },
+      "nearest_airport": {
+        "name": "Rewa Airport",
+        "iata": "REW",
+        "distance_km": null
+      },
+      "highway": "NH 39",
+      "nearest_town": "Sidhi"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Phone the Sanjay Tiger Reserve office in Sidhi and ask for permission and a guide.",
+    "slots": [],
+    "prices": [],
+    "extra_costs": "No official fees are published. Ask the forest office about any entry, guide or camera charge.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Field Director, Sanjay Tiger Reserve, Sidhi (Madhya Pradesh Forest Department)",
+      "note": "There is no online booking. Ask the Field Director's office in Sidhi for permission: 07822-252409 or fdsajnp.sdh@mp.gov.in. Do not pay a website for a boat trip here until the office confirms it.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://sidhi.nic.in/en/tourist-place/son-gharial-sanctuary/",
+      "https://sanjaytigerreserve.org/contact",
+      "https://www.etvbharat.com/hi/state/sidhi-gharial-conservation-campaign-alligators-released-son-river-from-chambal-madhya-pradesh-news-mps26013103617"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "MPT Parsili Resort",
+        "address": "Parsili, Majhauli, Sidhi district 486666, Madhya Pradesh",
+        "phone": "+91 76948 60497",
+        "website": "https://mpstdc.com/accommodation/Parsili/MPT-Parsili-Resort-Parsili",
+        "note": "State tourism resort on the Banas river, close to the Sanjay Dubri forest."
+      },
+      {
+        "name": "Forest rest houses",
+        "address": "Sidhi district, Madhya Pradesh",
+        "phone": "07822-252409",
+        "website": "https://sanjaytigerreserve.org/tourist/stay",
+        "note": "Phone the reserve office in Sidhi and ask which rest house is best for the river. Expect simple rooms."
+      },
+      {
+        "name": "Khokhara village homestays",
+        "address": "Khokhara, Sidhi district, Madhya Pradesh",
+        "phone": null,
+        "website": "https://www.mptourism.com/rtm_village_detail.php/tourism-village-khokara-thadipathar",
+        "note": "Village homestays promoted by the state tourism board. Ask the state helpline, 1800 233 7777, how to book."
+      }
+    ],
+    "sources": [
+      "https://mpstdc.com/accommodation/Parsili/MPT-Parsili-Resort-Parsili",
+      "https://sanjaytigerreserve.org/tourist/stay",
+      "https://www.mptourism.com/rtm_village_detail.php/tourism-village-khokara-thadipathar"
+    ]
+  },
+  "rules": [
+    "Never swim, bathe or wade in the river",
+    "Stay well back from the water because of crocodiles",
+    "Do not walk on sandbanks where birds or turtles rest",
+    "Watch quietly and use binoculars",
+    "No littering"
+  ],
+  "confidence_notes": "Some travel sites describe boat trips and entry fees here, but no government page confirms them. Do not travel until the forest office agrees a place, a time and a guide. People have drowned in this river, so keep children away from the water. Flights to Rewa change often, so also check Prayagraj, about 157 km from Sidhi. If you want an easy river trip with gharials, choose National Chambal instead.",
+  "research_notes": "Centre from Wikipedia. Area: Wikipedia gives 105 sq km from an older book; the district site gives only river length, so area is null. Declared 23 September 1981. The sanctuary also touches Singrauli, Satna and Shahdol in some sources; only Sidhi is backed by an official page. 2025 count in ETV and Amar Ujala: 38 gharials, 74 muggers, 41 skimmers, 4,015 birds. 132 hatchlings in June 2025. A new male from Chambal was released at the end of January 2026. Sand-mining raid April 2026. An undated Patrika story mentions a plan to remove protection from part of the sanctuary; check later. The places where gharials breed and skimmers gather are named on official pages but left out of the visitor text on purpose, including one of the rest-house names. Mammals: no source lists them, so the list is empty. Bird total 111 is from Dilawar and Sharma 2016. Skimmer and tern are treated as residents though they move with river levels. One secondary site says closed July to September; not official, so no_official_closure is true. Third-party fees (100 permit, 2,000 boat) not used. Distances are from Sidhi town (district site). Wading and drowning warning from a news report on a Son river ghat. CHECK 2026-12-31: Centre, year, river lengths, softshell turtle (district site) and office phone confirmed. Area also given as 83.68 sq km in the protected area list, against 105 in Wikipedia, so it stays null. District site says about 101 birds; the published 111 is kept. No boat ride, fee or opening notice found on any government page. No visitor text changed."
+}

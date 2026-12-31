@@ -1,0 +1,374 @@
+{
+  "slug": "phansad",
+  "name": "Phansad Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area"
+  ],
+  "state": "Maharashtra",
+  "districts": [
+    "Raigad"
+  ],
+  "center": {
+    "lat": 18.42,
+    "lng": 72.93
+  },
+  "area_sq_km": 53.59,
+  "established": 1986,
+  "summary": "A thick coastal forest near Murud and Kashid beach, once the hunting ground of the rulers of Janjira. Most people walk the shady trails to the waterholes with a guide, and look for giant squirrels and forest birds. You can also drive in with your own car and a guide. Simple forest huts let you stay the night.",
+  "forest_types": [
+    "semi_evergreen",
+    "moist_deciduous",
+    "dry_deciduous",
+    "grassland"
+  ],
+  "forest_notes": "A mix of evergreen, semi-evergreen and dry forest with grassy clearings called maals. Waterholes, called gaans, draw animals in the dry months. More than 700 kinds of plants grow here.",
+  "flagship_species": [
+    "Indian Giant Squirrel",
+    "Sri Lanka Frogmouth",
+    "Indian Leopard"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Rock Python",
+    "Southern Birdwing butterfly",
+    "Bombay Earth Snake",
+    "Bronzeback tree snake"
+  ],
+  "birds": {
+    "species_count": 200,
+    "resident": [
+      {
+        "name": "Sri Lanka Frogmouth",
+        "scientific": "Batrachostomus moniliger"
+      },
+      {
+        "name": "Spot-bellied Eagle-Owl",
+        "scientific": "Ketupa nipalensis"
+      },
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Malabar Whistling Thrush",
+        "scientific": "Myophonus horsfieldii"
+      },
+      {
+        "name": "White-cheeked Barbet",
+        "scientific": "Psilopogon viridis"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "comes_from": "Southern India and Sri Lanka",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Phansad_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": null,
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://phansadwildlife.org/",
+      "https://phansadwildlife.org/faqs/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Supegaon ticket counter",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Walking trails",
+        "Waterholes",
+        "Forest road"
+      ],
+      "nearest_railway": {
+        "name": "Roha",
+        "code": "ROHA",
+        "distance_km": 30
+      },
+      "major_railway": {
+        "name": "Panvel Junction",
+        "code": "PNVL",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Navi Mumbai International Airport",
+        "iata": "NMI",
+        "distance_km": null
+      },
+      "highway": "Murud–Roha road",
+      "nearest_town": "Murud"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking",
+      "jeep"
+    ],
+    "slots": [
+      {
+        "name": "Morning drive",
+        "time": "06:00–10:00",
+        "months": "All year",
+        "note": "In your own car, with a guide. The booking page says entry starts at 07:00."
+      },
+      {
+        "name": "Afternoon drive",
+        "time": "15:00–18:30",
+        "months": "All year",
+        "note": "In your own car, with a guide."
+      },
+      {
+        "name": "Walking and birdwatching",
+        "time": "08:00–18:00",
+        "months": "All year",
+        "note": "A guide is needed."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, adult",
+        "indian_inr": 60,
+        "foreigner_inr": 120,
+        "note": null,
+        "as_of": "Sanctuary booking website, December 2026"
+      },
+      {
+        "item": "Entry, child aged 5 to 12",
+        "indian_inr": 30,
+        "foreigner_inr": 60,
+        "note": null,
+        "as_of": "Sanctuary booking website, December 2026"
+      },
+      {
+        "item": "Vehicle entry for a forest drive",
+        "indian_inr": 500,
+        "foreigner_inr": null,
+        "note": "You bring your own car. Six vehicles are let in per slot.",
+        "as_of": "Sanctuary booking website, December 2026"
+      },
+      {
+        "item": "Parking, car",
+        "indian_inr": 195,
+        "foreigner_inr": null,
+        "note": "₹50 for a two-wheeler and ₹295 for a bus.",
+        "as_of": "Sanctuary booking website, December 2026"
+      },
+      {
+        "item": "Guide",
+        "indian_inr": 500,
+        "foreigner_inr": null,
+        "note": "One page says this is already part of the drive booking, so ask before you pay.",
+        "as_of": "Sanctuary booking website, December 2026"
+      },
+      {
+        "item": "Still camera",
+        "indian_inr": 195,
+        "foreigner_inr": null,
+        "note": null,
+        "as_of": "Sanctuary booking website, December 2026"
+      },
+      {
+        "item": "Video camera",
+        "indian_inr": 490,
+        "foreigner_inr": null,
+        "note": null,
+        "as_of": "Sanctuary booking website, December 2026"
+      }
+    ],
+    "extra_costs": "Meals are extra at the forest huts, and overnight guests must also buy entry tickets.",
+    "advance_booking_window": "Book ahead for weekends, holidays and the monsoon. Print the receipt, as there is no internet at the gate.",
+    "booking": {
+      "official_url": null,
+      "authority": "Maharashtra Forest Department, Phansad range (Thane Wildlife division)",
+      "note": "The sanctuary asks visitors to book online before they come. No government page names its booking site, so call the Supegaon forest counter first and ask for the right link. The numbers are 93073 55828 and 93094 69719 (WhatsApp).",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Call the Supegaon forest counter to book your entry, guide and any forest hut.",
+    "sources": [
+      "https://phansadwildlife.org/entry-fees/",
+      "https://phansadwildlife.org/nature-experience-safari/",
+      "https://booking.phansadwildlife.org/",
+      "https://booking.phansadwildlife.org/Jeepsy_booking",
+      "https://phansadwildlife.org/faqs/",
+      "https://phansadwildlife.org/contact-us/",
+      "https://sites.google.com/view/phansadwls"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Taj Alibaug Resort & Spa",
+        "address": "Gondhalpada, Alibaug, Raigad, Maharashtra 402209",
+        "phone": "+91 21413 50001",
+        "website": "https://www.tajhotels.com/en-in/hotels/taj-alibaug",
+        "note": "In Alibaug, about 40 minutes' drive from the sanctuary."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Golden Swan Beach Resort",
+        "address": "Darbar Road, opposite the Custom Office, Murud, Maharashtra 402401",
+        "phone": "+91 2144 274078",
+        "website": null,
+        "note": "By Murud beach. Several phone numbers are in use, so try another if this one fails."
+      },
+      {
+        "name": "Sea Shell Resort",
+        "address": "Darbar Road, near the police station, Murud, Maharashtra 402401",
+        "phone": null,
+        "website": null,
+        "note": "In Murud town."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Garambi Hut (forest hut)",
+        "address": "Supegaon, Murud–Roha Road, Murud, Maharashtra 402401",
+        "phone": "+91 93073 55828",
+        "website": null,
+        "note": "Six beds and an attached toilet. ₹2,000 a night in December 2026, without meals."
+      },
+      {
+        "name": "White House (forest hut)",
+        "address": "Supegaon, Murud–Roha Road, Murud, Maharashtra 402401",
+        "phone": "+91 93073 55828",
+        "website": null,
+        "note": "A raised forest house with six beds. ₹2,000 a night in December 2026, without meals."
+      },
+      {
+        "name": "Leopard House (forest hut)",
+        "address": "Supegaon, Murud–Roha Road, Murud, Maharashtra 402401",
+        "phone": "+91 93073 55828",
+        "website": null,
+        "note": "One double bed. ₹2,000 a night in December 2026, without meals."
+      }
+    ],
+    "sources": [
+      "https://phansadwildlife.org/stay/",
+      "https://booking.phansadwildlife.org/HouseBooking",
+      "https://sites.google.com/view/phansadwls",
+      "https://phansadwildlife.org/about-us/",
+      "https://www.tajhotels.com/en-in/hotels/taj-alibaug",
+      "https://www.tajhotels.com/en-in/contact-us?elm=m4",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Murud-Janjira-India/Convention-Hotel/Golden-Swan-Beach-Resort-p50331127",
+      "https://ph.trip.com/hotels/murud-hotel-detail-9835294/sea-shell-resort"
+    ]
+  },
+  "rules": [
+    "Carry a printed booking receipt and government photo ID",
+    "Take a forest guide on trails and drives",
+    "Leave before closing time",
+    "Keep quiet near waterholes",
+    "No plastic or littering",
+    "Do not play recorded calls to birds"
+  ],
+  "confidence_notes": "The sanctuary's own pages do not agree on opening time (06:00, 07:00 or 08:00) or on whether the guide fee is included. Ask both when you book. No monsoon closing date is published, but heavy rain can make the trails unsafe, so call first from June to September. Large animals are seldom seen on a day walk.",
+  "research_notes": "phansadwildlife.org and booking.phansadwildlife.org use the range office's phones and email (rfophansad@gmail.com) and a Forest Department voice, but no .gov.in page naming them was seen, so official_url is null. The booking terms say online only. Older prices seen elsewhere: Rs 30/100, Rs 50/300. Tent: Rs 800 on one page and Rs 600 on another (two people). Area: 53.59 (state working plan), 52 (Outlook), 69.79 (Wikipedia). Open all year is inferred: the FAQ asks for early booking in the monsoon and no closure was found. Gaur and dhole on the Wikipedia list look doubtful for a coastal forest; dhole omitted, gaur kept as rare. A critically endangered vulture is recorded; not listed so nobody goes looking for nests. Resident birds beyond frogmouth and eagle-owl, and the pitta, are typical of the area and need a checklist. Distances to Panvel and the airport not found. No 2025-26 news found. CHECKED 2026-12-31: Entry, guide, vehicle and camera prices re-read on the sanctuary site and they match; parking charges added. Gaur removed: only Wikipedia names it and it looks wrong for this coast. Important Bird Area confirmed by BirdLife. The booking pages carry the Forest Department and Thane Wildlife Division names, but no government page linking to them was found, so official_url stays null. One booking page says private cars may go only as far as the Supegaon car park on an ordinary entry ticket; the drive ticket is separate. Refund rules differ between booking pages. No age limit or weekly closing day found. No 2026 closure found; a May 2026 state circular allows limited monsoon tourism and was challenged in court in July 2026. eBird lists 228 birds. Wikipedia's box says 8,436 ha and 1982; its text says 1986."
+}

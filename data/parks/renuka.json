@@ -1,0 +1,342 @@
+{
+  "slug": "renuka",
+  "name": "Renuka Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Ramsar Wetland (Renuka Lake, 2005)"
+  ],
+  "state": "Himachal Pradesh",
+  "districts": [
+    "Sirmaur"
+  ],
+  "center": {
+    "lat": 30.61,
+    "lng": 77.46
+  },
+  "area_sq_km": 4.03,
+  "established": 1964,
+  "summary": "A small forest around Renuka Lake, the largest natural lake in Himachal and a holy place. There is no jeep safari. Families walk the path round the lake, take a boat, watch birds and visit the small zoo. The tigers here live in the zoo, not in the wild.",
+  "forest_types": [
+    "dry_deciduous",
+    "terai_sal",
+    "wetland"
+  ],
+  "forest_notes": "Dry mixed forest and dry sal on low hills around the lake, at about 670 m.",
+  "flagship_species": [
+    "Barking Deer",
+    "Sambar",
+    "Indian Leopard",
+    "Eurasian Coot"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Common Palm Civet",
+      "scientific": "Paradoxurus hermaphroditus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mahseer and other fish in the lake"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Black Francolin",
+        "scientific": "Francolinus francolinus"
+      },
+      {
+        "name": "Black Drongo",
+        "scientific": "Dicrurus macrocercus"
+      },
+      {
+        "name": "Scarlet Minivet",
+        "scientific": "Pericrocotus speciosus"
+      },
+      {
+        "name": "Himalayan Bulbul",
+        "scientific": "Pycnonotus leucogenys"
+      },
+      {
+        "name": "Yellow-footed Green Pigeon",
+        "scientific": "Treron phoenicopterus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Eurasian Coot",
+        "scientific": "Fulica atra",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Renuka_Sanctuary",
+      "https://rsis.ramsar.org/ris/1571",
+      "https://biosoil.ru/en/biota-environ/publication/2882"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No official closing dates. It is very busy for about five days in November during the Renuka fair.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/himachal-pradesh/kasauli/renukaji-lake",
+      "https://en.wikipedia.org/wiki/Renuka_Lake"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Renuka Lake, Renukaji",
+      "lat": 30.61,
+      "lng": 77.46,
+      "zones": [
+        "Lake path and boats",
+        "Temples",
+        "Renukaji zoo"
+      ],
+      "nearest_railway": {
+        "name": "Ambala Cantt",
+        "code": "UMB",
+        "distance_km": 95
+      },
+      "major_railway": {
+        "name": "Ambala Cantt",
+        "code": "UMB",
+        "distance_km": 95
+      },
+      "nearest_airport": {
+        "name": "Chandigarh",
+        "iata": "IXC",
+        "distance_km": null
+      },
+      "highway": "NH 7 to Nahan, then about 38 km by the Dadahu road",
+      "nearest_town": "Dadahu (Nahan is 38 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "boat",
+      "walking"
+    ],
+    "first_step": "No safari to book. Start early with the walk round the lake, then ask at the zoo for its opening hours.",
+    "slots": [
+      {
+        "name": "Lake path and birdwatching",
+        "time": "Sunrise to sunset",
+        "months": "All year",
+        "note": "The path round the lake is about 2.5 to 3 km and easy for children."
+      },
+      {
+        "name": "Boating",
+        "time": "6:00 am to 6:00 pm",
+        "months": "All year",
+        "note": "Times come from travel guides, so ask at the jetty. Shoes come off because the lake is holy. Wear a life jacket."
+      },
+      {
+        "name": "Renukaji zoo",
+        "time": null,
+        "months": "All year",
+        "note": "Captive animals only. A new tiger enclosure was due to open in early November 2026. Ask for the day's hours."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Boat, 4 seats, half an hour",
+        "indian_inr": 200,
+        "foreigner_inr": null,
+        "note": "From travel guides. Ask the price before you board.",
+        "as_of": "Travel guides, undated"
+      },
+      {
+        "item": "Boat, 6 seats, half an hour",
+        "indian_inr": 300,
+        "foreigner_inr": null,
+        "note": "From travel guides. Ask the price before you board.",
+        "as_of": "Travel guides, undated"
+      },
+      {
+        "item": "Zoo tiger enclosure, adult",
+        "indian_inr": 40,
+        "foreigner_inr": null,
+        "note": "The planned ticket. Children pay ₹20.",
+        "as_of": "November 2026"
+      },
+      {
+        "item": "Entry, per person per day (first 3 days)",
+        "indian_inr": 300,
+        "foreigner_inr": 600,
+        "note": "Statewide rate for Himachal's parks and sanctuaries. School students pay half and under-fives go free. Phone photos are included. Ask at the lake whether you must pay it, as many people come only for the temples.",
+        "as_of": "June 2026"
+      },
+      {
+        "item": "Entry, per person per day (after 3 days)",
+        "indian_inr": 500,
+        "foreigner_inr": 1000,
+        "note": "Same statewide rates.",
+        "as_of": "June 2026"
+      }
+    ],
+    "extra_costs": "The 2026 state rates also list ₹1,000 a day for a light vehicle and ₹2,000 for a heavy one. Cameras other than phones cost extra.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Himachal Pradesh Forest Department, Wildlife Wing (Shimla Wildlife Division)",
+      "note": "There is no online booking. Boats and zoo tickets are bought on the spot. Book your room early for weekends and for the November fair, when the lakeside fills with pilgrims.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.etvbharat.com/en/state/visiting-himachals-wildlife-sanctuaries-and-national-parks-gets-costlier-under-new-rules-enn26061103669",
+      "https://www.southasiatraveljournal.com/himachal-pradesh-doubles-entry-fees-for-wildlife-sanctuaries/",
+      "https://ianslive.in/himachal-congress-govts-decision-to-double-wildlife-parks-fee-sparks-political-storm--20260614160004",
+      "https://refuje.com/blog/himachal-pradesh-permits-2026-guide",
+      "https://www.uniindia.com/north-india/wildlife-hp-adults-renukaji-mini-zoo/235404",
+      "https://www.amarujala.com/himachal-pradesh/sirmour/renukaji-zoo-tiger-pair-bajirao-mastani-open-enclosure-2026-11-03",
+      "https://www.incredibleindia.gov.in/en/himachal-pradesh/kasauli/renukaji-lake",
+      "https://www.gosahin.com/places-to-visit/renuka-lake",
+      "https://2indya.com/?p=11842",
+      "https://himcoste.hp.gov.in/Wetland%20Authority/Renuka%20Wetland/Renuka_Home.aspx",
+      "https://www.onefivenine.com/india/Travel/Place/Renukaji",
+      "https://en.wikipedia.org/wiki/Renuka_Lake",
+      "https://www.tribuneindia.com/news/himachal/renuka-wildlife-sanctuary-area-to-be-denotified-soon-214792"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "P.Vee Resorts",
+        "address": "Renuka, Sirmaur district",
+        "phone": null,
+        "website": null,
+        "note": "Private hotel at Renuka. We have no confirmed phone number."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "HPTDC The Renuka",
+        "address": "Renukaji, Sirmaur district 173022",
+        "phone": "01702-267339",
+        "website": "https://hptdc.hp.gov.in/hotel-detail/28",
+        "note": "State tourism hotel by the lake. The easiest base for families."
+      },
+      {
+        "name": "PWD Rest House, Dadahu",
+        "address": "Dadahu, Sirmaur district",
+        "phone": "01702-222260",
+        "website": "https://hppwd.hp.gov.in/sirmaur-0",
+        "note": "Simple government rooms. The number is the public works office in Nahan that takes bookings."
+      }
+    ],
+    "sources": [
+      "https://hptdc.hp.gov.in/hotel-detail/28",
+      "https://hppwd.hp.gov.in/sirmaur-0",
+      "https://ph.trip.com/hotels/sirmaur-hotel-detail-91574266/pvee-resorts"
+    ]
+  },
+  "rules": [
+    "Take off your shoes in the boats and temples",
+    "Keep children away from the deep edge of the lake",
+    "Do not tease or feed the zoo animals",
+    "No plastic or litter in the lake"
+  ],
+  "wet_kit": [
+    "Life jacket, from the boat operator",
+    "Hat and sunscreen"
+  ],
+  "confidence_notes": "Boat prices and hours come from travel guides and may have gone up. The planned zoo ticket is ₹40 for adults and ₹20 for children, but we could not confirm opening hours or that the ticket has started. Phone your hotel to check. It is also not clear who pays the new state entry fee at the lake. Older guides still describe a lion safari. It has ended.",
+  "research_notes": "Area 4.028 sq km (402.8 ha) from the HP wetland authority; Wikipedia infobox 3.87 sq km and 2013, which looks like the redrawn notification.  Ramsar 20 ha. Chital on the Wikipedia fauna list may refer partly to zoo animals. Species from generic names: 'blue jay' taken as Indian Roller, 'black partridge' as Black Francolin, 'drongo', 'bulbul' and 'green pigeon' given their usual foothill species. Coot season is my reading, not a source. Bird study: 38 species in October 2022 plus 15 from iNaturalist; other sites say more than 100. Tiger pair Bajirao and Mastani; inauguration set for 3 Nov 2026, not confirmed as held. Older zoo hours 9 to 17 and Rs 20/10 tickets from a blog, left out. Last lion died April 2015. Ambala 90 to 120 km in guides, 95 used. Incredible India names Kalka as railhead and Chandigarh as airport (95 to 130 km). June 2026 state rate not confirmed here. P.Vee mobile seen only on a booking site, left out. No bird list for resident water birds was found. Second check, 31 Dec 2026: Established set to 1964 (Tribune: \"Established in 1964\"); gazette date not seen. HPTDC hotel phone confirmed on its own page. Boat prices of Rs 200 and Rs 300 found on two guides, another says Rs 250 to 300. No report found that confirms the tiger enclosure opened or that tickets started. No weekly zoo closing day found."
+}

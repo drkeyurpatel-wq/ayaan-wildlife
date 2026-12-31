@@ -1,0 +1,408 @@
+{
+  "slug": "mouling",
+  "name": "Mouling National Park",
+  "type": "national_park",
+  "designations": [
+    "Part of Dihang-Dibang Biosphere Reserve",
+    "Important Bird Area"
+  ],
+  "state": "Arunachal Pradesh",
+  "districts": [
+    "Upper Siang",
+    "West Siang",
+    "Siang"
+  ],
+  "center": {
+    "lat": 28.58,
+    "lng": 94.87
+  },
+  "area_sq_km": 483,
+  "established": 1986,
+  "summary": "Mouling is a wild, steep forest above the Siang river that very few people ever enter. No road goes into it and there is no safari. The only way in is a guided camping trek from Bomdo or Lissing village, in the dry months, for fit and experienced walkers. Families can still enjoy the edge of it by driving the Siang valley. Ask the forest office if the nature centre at Jengging is open to visitors. Most of the big animals stay hidden.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen",
+    "montane_temperate"
+  ],
+  "forest_notes": "Warm, wet forest in the low valleys that changes to cool hill forest near the 3,064 m Mouling peak.",
+  "flagship_species": [
+    "Takin",
+    "Red Panda",
+    "Rufous-necked Hornbill"
+  ],
+  "mammals": [
+    {
+      "name": "Assamese Macaque",
+      "scientific": "Macaca assamensis",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Capped Langur",
+      "scientific": "Trachypithecus pileatus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Takin",
+      "scientific": "Budorcas taxicolor",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Red Panda",
+      "scientific": "Ailurus fulgens",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Mainland Serow",
+      "scientific": "Capricornis sumatraensis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Leopard Cat",
+      "scientific": "Prionailurus bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Snakes, some of them venomous",
+    "Butterflies",
+    "Hill-stream frogs"
+  ],
+  "birds": {
+    "species_count": 225,
+    "resident": [
+      {
+        "name": "Rufous-necked Hornbill",
+        "scientific": "Aceros nipalensis"
+      },
+      {
+        "name": "Beautiful Nuthatch",
+        "scientific": "Sitta formosa"
+      },
+      {
+        "name": "Blyth's Tragopan",
+        "scientific": "Tragopan blythii"
+      },
+      {
+        "name": "Chestnut-breasted Partridge",
+        "scientific": "Arborophila mandellii"
+      },
+      {
+        "name": "Beautiful Sibia",
+        "scientific": "Heterophasia pulchella"
+      },
+      {
+        "name": "White-naped Yuhina",
+        "scientific": "Yuhina bakeri"
+      },
+      {
+        "name": "Rufous-throated Wren-Babbler",
+        "scientific": "Spelaeornis caudatus"
+      },
+      {
+        "name": "Rusty-bellied Shortwing",
+        "scientific": "Brachypteryx hyperythra"
+      },
+      {
+        "name": "Broad-billed Warbler",
+        "scientific": "Tickellia hodgsoni"
+      },
+      {
+        "name": "Yellow-vented Warbler",
+        "scientific": "Phylloscopus cantator"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Lower hills and plains of India",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Large Hawk-Cuckoo",
+        "scientific": "Hierococcyx sparverioides",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "comes_from": "Winters in southern India and South-east Asia",
+        "flyway": null
+      },
+      {
+        "name": "Olive-backed Pipit",
+        "scientific": "Anthus hodgsoni",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalaya and northern Asia",
+        "flyway": "Himalayan altitudinal"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      3,
+      4
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/mouling-national-park-iba-india",
+      "http://datazone.birdlife.org/index.php/site/factsheet/mouling-national-park-iba-india/text",
+      "https://www.keybiodiversityareas.org/site/factsheet/18049"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "closed_period": "No official closing dates are confirmed. It rains hard from May to September, and trails and roads can wash out.",
+    "best_months": [
+      11,
+      12,
+      1
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://uppersiang.nic.in/places-of-interest/",
+      "https://www.incredibleindia.gov.in/en/arunachal-pradesh/yingkiong/mouling-national-park"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Yingkiong (district town and base)",
+      "lat": 28.61,
+      "lng": 95.05,
+      "zones": [
+        "Siang valley"
+      ],
+      "nearest_railway": {
+        "name": "Murkongselek",
+        "code": "MZS",
+        "distance_km": 165
+      },
+      "major_railway": {
+        "name": "New Tinsukia Junction",
+        "code": "NTSK",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Pasighat",
+        "iata": "IXT",
+        "distance_km": null
+      },
+      "highway": "NH 513 from Pasighat to Yingkiong",
+      "nearest_town": "Yingkiong (about 126 km from Pasighat)"
+    },
+    {
+      "name": "Bomdo village (Ramsing range)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Trek start, Ramsing side"
+      ],
+      "nearest_railway": {
+        "name": "Murkongselek",
+        "code": "MZS",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "New Tinsukia Junction",
+        "code": "NTSK",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Pasighat",
+        "iata": "IXT",
+        "distance_km": null
+      },
+      "highway": "NH 513 along the Siang valley, then local road",
+      "nearest_town": "Yingkiong"
+    },
+    {
+      "name": "Lissing village (Jengging range)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Trek start, Jengging side"
+      ],
+      "nearest_railway": {
+        "name": "Murkongselek",
+        "code": "MZS",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "New Tinsukia Junction",
+        "code": "NTSK",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Pasighat",
+        "iata": "IXT",
+        "distance_km": null
+      },
+      "highway": "NH 513 along the Siang valley, then local road",
+      "nearest_town": "Jengging"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Guided camping trek from Bomdo or Lissing",
+        "time": null,
+        "months": "Nov–Apr",
+        "note": "There are no fixed times or daily trips. You carry all food and tents and camp in the forest. Suitable for fit adults and older teenagers, not young children."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Arunachal tourist Inner Line Permit, applied online",
+        "indian_inr": 300,
+        "foreigner_inr": null,
+        "note": "₹300 for up to 3 days, ₹500 for 4 to 14 days. For Indian visitors from outside the state. Children under 14 are said to go on an adult's permit. The state tightened its permit rules in 2026, so check the rules and amount on eilp.arunachal.gov.in.",
+        "as_of": "October 2026 travel guide"
+      }
+    ],
+    "extra_costs": "There is no confirmed park fee. Guide, porters, tents, food and the car from Pasighat are extra. Agree the full cost before you set out.",
+    "advance_booking_window": null,
+    "first_step": "Get your Inner Line Permit, then email the park office at dfomouling@gmail.com to ask for permission and local guides.",
+    "booking": {
+      "official_url": null,
+      "authority": "Divisional Forest Officer, Mouling National Park, Jengging (Arunachal Pradesh Forest Department)",
+      "note": "No online booking. Ask the forest office at Jengging for permission and guides. Indians from outside Arunachal Pradesh need an Inner Line Permit from https://eilp.arunachal.gov.in/. Foreign nationals need a Protected Area Permit, normally through a registered tour operator.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://arunachalforests.gov.in/wildlife_mouling_np.html",
+      "https://arunachalforests.gov.in/services/forest-wildlife/mouling-national-park",
+      "https://arunachalforests.gov.in/about-the-department/whos-who",
+      "https://www.incredibleindia.gov.in/en/arunachal-pradesh/yingkiong/mouling-national-park",
+      "https://arunachaltourism.com/mouling-national-park/",
+      "https://en.wikipedia.org/wiki/Mouling_National_Park",
+      "https://en.wikipedia.org/wiki/Yingkiong",
+      "https://praveenmusafir.com/arunachal-pradesh/upper-siang/mouling-national-park/",
+      "https://www.indiatodayne.in/arunachal-pradesh/story/frontline-staff-receive-field-gear-to-improve-patrolling-wildlife-monitoring-at-arunachals-mouling-national-park-1327510-2026-01-06",
+      "https://discoverwithdheeraj.com/tawang-arunachal-pradesh-travel-guide-2026/",
+      "https://eilp.arunachal.gov.in/ilpInfo",
+      "https://arunachaltourism.com/ilp/",
+      "https://printing.arunachal.gov.in/uploads/pdf/69fd9724679ee_1778226980.pdf"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hill Top Hotel",
+        "address": "Yingkiong",
+        "phone": null,
+        "website": null,
+        "note": "Simple hotel in the district town."
+      },
+      {
+        "name": "Paljor Hotel",
+        "address": "Yingkiong",
+        "phone": null,
+        "website": null,
+        "note": "Simple hotel in the district town."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Circuit House, Jengging",
+        "address": "Jengging, Upper Siang",
+        "phone": null,
+        "website": null,
+        "note": "Government guest house near the park office. Officials get rooms first, so ask the district office well ahead."
+      },
+      {
+        "name": "Forest Rest House, Ramsing",
+        "address": "Ramsing, Upper Siang",
+        "phone": null,
+        "website": null,
+        "note": "Forest Department rest house. Ask for a room when you ask for park permission."
+      },
+      {
+        "name": "Circuit House, Yingkiong",
+        "address": "Yingkiong",
+        "phone": null,
+        "website": null,
+        "note": "Government guest house in the district town."
+      }
+    ],
+    "sources": [
+      "https://uppersiang.nic.in/places-of-interest/",
+      "https://arunachaltourism.com/wp-content/uploads/2021/07/widlife.pdf",
+      "https://tourmyindia.com/states/arunachalpradesh/yingkiong.html"
+    ]
+  },
+  "rules": [
+    "Never trek without a local guide",
+    "Carry permits, photo ID and several copies",
+    "Wear long socks and boots, as there are leeches and snakes",
+    "Tell the forest office your route and return date",
+    "Ask village leaders before taking photos",
+    "Bring all your rubbish back out"
+  ],
+  "confidence_notes": "Very few visitors come here, so nothing is ready-made. We could not confirm a fee, a trek length or a phone number for the park office. Write at least a month ahead and wait for a clear reply before booking flights. There is little phone signal and no quick medical help. Landslides can close the Siang valley road, so keep two spare days.",
+  "research_notes": "Approach: the forest page and Wikipedia say no road reaches the park. Ranges: Ramsing from Bomdo, Jengging from Lissing. Distances from Pasighat conflict: 185 km and 195 km (park), 197 km (Jengging, odd), 180 km and 126 km (Yingkiong). Along 130 km. Murkongselek 165 km is to Yingkiong. Season: October to first week of January (district site), November to April (Incredible India), November to March (guide). Established 1986 (Wikipedia, others) or 1982. The DFO name and an unlabelled mobile are on state pages; mobile left out as likely personal. The tourism leaflet gives circuit house numbers 09402476002 and 09436-222202 without saying which house, so not used. Coordinates for Bomdo, Lissing and Jengging not found, so null; Yingkiong is the base town, not a gate. Hoolock gibbon and wild dog are on the Incredible India page; hoolock does not occur west of the Siang and Dibang, so left out. Tiger is on the 2004 BirdLife and Wikipedia lists with no recent proof, left out. Takin subspecies here is not certain, so the plain name is used. Bird count about 225 from combined surveys near 2004. Three migrants are general knowledge. January 2026: field gear given to 34 staff at the Nature Interpretation Centre, Jengging; whether the centre has public hours is not confirmed. Districts: Siang was carved out of West and East Siang. No 2025-26 closure found. Scientific names, IUCN statuses, some common birds, migrant months and origins, station and airport codes and highway numbers come from general reference knowledge unless a source is named here. Checked 31 Dec 2026: Centre, area and 1986 date match Wikipedia. Nature centre wording softened because public opening is not confirmed. One blog gives Rs 50 and Rs 300 as the fee and 06:00 to 16:00 as hours, with no official source, so not used. A map listing shows a mobile number for the park office that no official page repeats, so left out. No 2025-26 closure found. Permit fee matches several guides; the state cabinet approved new permit guidelines in May 2026 and no new tourist fee was found; the children rule rests on one guide."
+}

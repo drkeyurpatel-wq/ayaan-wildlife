@@ -1,0 +1,334 @@
+{
+  "slug": "manali",
+  "name": "Manali Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Himachal Pradesh",
+  "districts": [
+    "Kullu"
+  ],
+  "center": {
+    "lat": 32.2733,
+    "lng": 77.125
+  },
+  "area_sq_km": 31.8,
+  "established": 1954,
+  "summary": "Tall deodar forest that starts about 2 km from Manali and climbs to meadows and snow above the Manalsu stream. There is no jeep safari. Most families walk in the woods near the Log Huts and the Hadimba (Dhungri) temple. Fit walkers can climb to the Lama Dugh meadow for the day.",
+  "forest_types": [
+    "montane_temperate",
+    "alpine"
+  ],
+  "forest_notes": "Deodar, blue pine, horse chestnut, walnut and maple lower down, then kharsu oak, fir and high pasture.",
+  "flagship_species": [
+    "Himalayan Monal",
+    "Western Tragopan",
+    "Himalayan Musk Deer",
+    "Himalayan Brown Bear"
+  ],
+  "mammals": [
+    {
+      "name": "Yellow-throated Marten",
+      "scientific": "Martes flavigula",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Masked Palm Civet",
+      "scientific": "Paguma larvata",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Musk Deer",
+      "scientific": "Moschus leucogaster",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Serow",
+      "scientific": "Capricornis sumatraensis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic (Siberian) Ibex",
+      "scientific": "Capra sibirica",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Brown Bear",
+      "scientific": "Ursus arctos isabellinus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Snow Leopard",
+      "scientific": "Panthera uncia",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 149,
+    "resident": [
+      {
+        "name": "Himalayan Monal",
+        "scientific": "Lophophorus impejanus"
+      },
+      {
+        "name": "Koklass Pheasant",
+        "scientific": "Pucrasia macrolopha"
+      },
+      {
+        "name": "Western Tragopan",
+        "scientific": "Tragopan melanocephalus"
+      },
+      {
+        "name": "Himalayan Griffon",
+        "scientific": "Gyps himalayensis"
+      },
+      {
+        "name": "Himalayan Woodpecker",
+        "scientific": "Dendrocopos himalayensis"
+      },
+      {
+        "name": "Yellow-billed Blue Magpie",
+        "scientific": "Urocissa flavirostris"
+      },
+      {
+        "name": "Himalayan Bulbul",
+        "scientific": "Pycnonotus leucogenys"
+      },
+      {
+        "name": "Blue Whistling Thrush",
+        "scientific": "Myophonus caeruleus"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "sources": [
+      "https://www.keybiodiversityareas.org/site/factsheet/18160",
+      "https://datazone.birdlife.org/site/factsheet/manali-wildlife-sanctuary-iba-india/text",
+      "https://en.wikipedia.org/wiki/Manali_Sanctuary",
+      "https://ebird.org/region/L3163318/bird-list?yr=cur"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No official closing dates. Snow covers the higher trails in winter, and heavy rain can make them unsafe in July and August.",
+    "best_months": [
+      5,
+      6,
+      9,
+      10
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://trekking.hp.gov.in/trekdetail/117",
+      "https://www.trawell.in/himachal/manali/manali-wildlife-sanctuary",
+      "https://en.wikipedia.org/wiki/Manali_Sanctuary"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Dhungri (Hadimba temple) and Log Huts paths",
+      "lat": 32.2423,
+      "lng": 77.1874,
+      "zones": [
+        "Deodar forest walks",
+        "Lama Dugh trail"
+      ],
+      "nearest_railway": {
+        "name": "Joginder Nagar (narrow gauge)",
+        "code": "JDNX",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Chandigarh Junction",
+        "code": "CDG",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Kullu–Manali Airport, Bhuntar",
+        "iata": "KUU",
+        "distance_km": null
+      },
+      "highway": "NH 3 to Manali",
+      "nearest_town": "Manali (about 2 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Ask the tourist office in Manali about the trail, then hire a local guide if you plan to go beyond the lower forest.",
+    "slots": [
+      {
+        "name": "Forest walk near Dhungri and the Log Huts",
+        "time": null,
+        "months": "All year",
+        "note": "No fixed hours are confirmed. Go in the morning and come back before dark. Paths can be icy in winter."
+      },
+      {
+        "name": "Day trek to Lama Dugh",
+        "time": null,
+        "months": "May to October",
+        "note": "A steep walk of 5 to 7 hours to a meadow at about 3,000 m. There is no water on the way, so carry your own."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person per day (first 3 days)",
+        "indian_inr": 300,
+        "foreigner_inr": 600,
+        "note": "Statewide rate for Himachal's parks and sanctuaries. School students pay half and under-fives go free. Phone photos are included. Older guides give much lower fees, so ask at the gate.",
+        "as_of": "June 2026"
+      },
+      {
+        "item": "Entry, per person per day (after 3 days)",
+        "indian_inr": 500,
+        "foreigner_inr": 1000,
+        "note": "Same statewide rates.",
+        "as_of": "June 2026"
+      }
+    ],
+    "extra_costs": "The 2026 state rates also list ₹1,000 a day for a light vehicle and ₹2,000 for a heavy one. Cameras other than phones cost extra. A local guide is separate.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Himachal Pradesh Forest Department, Wildlife Wing (Wildlife Division, Kullu)",
+      "note": "There is no online booking. The tourist office on The Mall in Manali (01902-252175) can tell you about trails and guides. Ask the forest staff where the entry fee is paid. Camping needs the forest department's permission.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.etvbharat.com/en/state/visiting-himachals-wildlife-sanctuaries-and-national-parks-gets-costlier-under-new-rules-enn26061103669",
+      "https://www.southasiatraveljournal.com/himachal-pradesh-doubles-entry-fees-for-wildlife-sanctuaries/",
+      "https://ianslive.in/himachal-congress-govts-decision-to-double-wildlife-parks-fee-sparks-political-storm--20260614160004",
+      "https://refuje.com/blog/himachal-pradesh-permits-2026-guide",
+      "https://trekking.hp.gov.in/trekdetail/117",
+      "https://himachaltourism.gov.in/departments-divisions-cells/",
+      "https://en.wikipedia.org/wiki/Manali_Sanctuary",
+      "https://www.trawell.in/himachal/manali/manali-wildlife-sanctuary",
+      "https://tejofy.blogspot.com/2026/01/manali-wildlife-sanctuary-best-time-to_27.html"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The Himalayan",
+        "address": "Hadimba Road, Manali 175131",
+        "phone": "+91 889-400-5999",
+        "website": null,
+        "note": "Hotel on the Hadimba temple road, close to the forest paths."
+      },
+      {
+        "name": "Manuallaya The Resort Spa",
+        "address": "Sunny Side, Chadiyari, Manali 175131",
+        "phone": null,
+        "website": null,
+        "note": "Hill resort near Manali. We have no confirmed phone number."
+      },
+      {
+        "name": "Whitestone Resorts",
+        "address": "Hamta Road, Prini, Manali 175143",
+        "phone": "01902-250321",
+        "website": "https://www.whitestoneresorts.com/contact.html",
+        "note": "Mountain resort about 3 km from Manali."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "HPTDC The Log Huts",
+        "address": "Manali, Kullu district 175131",
+        "phone": "01902-253225",
+        "website": "https://hptdc.hp.gov.in/hotel-detail/3",
+        "note": "State tourism cottages beside the forest. Good for families."
+      },
+      {
+        "name": "HPTDC Hadimba Cottages",
+        "address": "Manali 175131",
+        "phone": "01902-252334",
+        "website": "https://hptdc.hp.gov.in/hotel-detail/6",
+        "note": "State tourism cottages in Manali."
+      },
+      {
+        "name": "HPTDC Hotel Rohtang Manalsu",
+        "address": "Manali 175131",
+        "phone": "01902-252332",
+        "website": null,
+        "note": "State tourism hotel in Manali."
+      }
+    ],
+    "sources": [
+      "https://www.travelweekly-asia.com/Hotels/Manali-India/The-Himalayan-p60905683",
+      "https://www.travelocity.com/Manali-Hotels-Manuallaya-The-Resort-Spa-In-The-Himalayas.h2794324.Hotel-Reviews",
+      "https://www.whitestoneresorts.com/contact.html",
+      "https://hptdc.hp.gov.in/hotel-detail/3",
+      "https://hptdc.hp.gov.in/hotel-detail/4",
+      "https://hptdc.hp.gov.in/hotel-detail/5",
+      "https://hptdc.hp.gov.in/hotel-detail/6",
+      "https://hptdc.hp.gov.in/hotel-detail/64"
+    ]
+  },
+  "rules": [
+    "Stay on the paths and be back before dark",
+    "Do not go above the forest without a guide",
+    "Never play bird calls to draw out pheasants",
+    "No fires",
+    "Carry out all litter"
+  ],
+  "confidence_notes": "It is not clear where the entry fee is collected. State rates from June 2026 are ₹300 for Indians and ₹600 for foreigners, but older guides give ₹10 to ₹100. Some guides give opening hours of 9 am to 6 pm and one says the area is never shut. Ask the tourist office or your hotel first. Big animals here are very hard to see, so come for the forest and the birds.",
+  "research_notes": "Area conflicts: 29 sq km (Wikipedia infobox), 31.8 (Wikipedia text, BirdLife 3,180 ha), 36.4 (KBA page). 149 bird species is for the wider Manali area from a 1981 survey. Monal, tragopan and 'several pheasants' are from sources. Koklass, griffon, woodpecker, magpie, bulbul and whistling thrush rest on known range around Manali and were not checked against the eBird list, so please check. Barking deer comes from tourism pages only. Eighteen larger mammals are recorded for the Manali area but the full list was not seen. Lama Dugh lengths range from 5 to 10 km; the state trekking page showed 2022 dates of 1 May to 31 October. HPTDC phones: 01902-253225 is given for both the Log Huts and Hamta Huts. Bhuntar airport is about 46 to 50 km. The eight HPTDC hotels approved for private partners in August 2026 were not named. Second check, 31 Dec 2026: Centre was the middle of Manali town; moved to the Key Biodiversity Areas central point (32.2733, 77.125). Gate point is now the Hadimba temple (Wikipedia), where the forest path starts. Serow added and black bear confirmed from BirdLife. HPTDC pages confirm 01902-253225 (Log Huts), 252334 (Hadimba) and 252332 (Rohtang Manalsu); tourist office 252175 confirmed by the state tourism site."
+}

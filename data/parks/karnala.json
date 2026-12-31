@@ -1,0 +1,322 @@
+{
+  "slug": "karnala",
+  "name": "Karnala Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Important Bird Area"
+  ],
+  "state": "Maharashtra",
+  "districts": [
+    "Raigad"
+  ],
+  "center": {
+    "lat": 18.91,
+    "lng": 73.1
+  },
+  "area_sq_km": 12.11,
+  "established": 1968,
+  "summary": "A green hill forest just off the Mumbai–Goa highway, about 12 km from Panvel. It was one of the first bird sanctuaries in Maharashtra. You walk here. Short nature trails suit families, and a steep climb leads to Karnala fort with its tall rock pinnacle. Come at opening time for birdsong. Weekends get busy with day trippers.",
+  "forest_types": [
+    "moist_deciduous"
+  ],
+  "forest_notes": "Moist deciduous hill forest with some evergreen patches, growing on the slopes below the fort. It is lush in the monsoon and leafless in places by April.",
+  "flagship_species": [
+    "Malabar Grey Hornbill",
+    "Crimson-backed Sunbird",
+    "Oriental Dwarf Kingfisher"
+  ],
+  "mammals": [
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Rat Snake",
+    "More than 100 kinds of butterfly"
+  ],
+  "birds": {
+    "species_count": 222,
+    "resident": [
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "White-cheeked Barbet",
+        "scientific": "Psilopogon viridis"
+      },
+      {
+        "name": "Malabar Parakeet",
+        "scientific": "Psittacula columboides"
+      },
+      {
+        "name": "Grey-fronted Green Pigeon",
+        "scientific": "Treron affinis"
+      },
+      {
+        "name": "Nilgiri Wood Pigeon",
+        "scientific": "Columba elphinstonii"
+      },
+      {
+        "name": "Crimson-backed Sunbird",
+        "scientific": "Leptocoma minima"
+      },
+      {
+        "name": "Vigors's Sunbird",
+        "scientific": "Aethopyga vigorsii"
+      },
+      {
+        "name": "Malabar Lark",
+        "scientific": "Galerida malabarica"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Oriental Dwarf Kingfisher",
+        "scientific": "Ceyx erithaca",
+        "kind": "summer_visitor",
+        "months_present": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": null,
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Karnala_Bird_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": null,
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": "Monday",
+    "sources": [
+      "https://karnalabirdsanctuary.org/about-us/",
+      "https://karnalabirdsanctuary.org/faqs/",
+      "https://navimumbai.com/karnala-bird-sanctuary-guide/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Main gate on the Mumbai–Goa highway",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Nature trails",
+        "Karnala fort trail"
+      ],
+      "nearest_railway": {
+        "name": "Panvel Junction",
+        "code": "PNVL",
+        "distance_km": 12
+      },
+      "major_railway": {
+        "name": "Panvel Junction",
+        "code": "PNVL",
+        "distance_km": 12
+      },
+      "nearest_airport": {
+        "name": "Navi Mumbai International Airport",
+        "iata": "NMI",
+        "distance_km": null
+      },
+      "highway": "NH 66 (Mumbai–Goa highway)",
+      "nearest_town": "Panvel (about 12 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "07:00–17:30",
+        "months": "All year, closed on Mondays",
+        "note": "Last entry is at 16:00."
+      },
+      {
+        "name": "Fort trail",
+        "time": "07:00–14:30",
+        "months": "All year, closed on Mondays",
+        "note": "The fort closes at 14:30, so start early."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, adult",
+        "indian_inr": 60,
+        "foreigner_inr": 120,
+        "note": null,
+        "as_of": "City guide and sanctuary website, December 2026"
+      },
+      {
+        "item": "Entry, child",
+        "indian_inr": 30,
+        "foreigner_inr": 60,
+        "note": "The age limit is given as 5 to 12 on one page and 6 to 15 on another.",
+        "as_of": "City guide and sanctuary website, December 2026"
+      },
+      {
+        "item": "Parking, car",
+        "indian_inr": 195,
+        "foreigner_inr": null,
+        "note": null,
+        "as_of": "City guide and sanctuary website, December 2026"
+      },
+      {
+        "item": "Parking, two-wheeler",
+        "indian_inr": 50,
+        "foreigner_inr": null,
+        "note": null,
+        "as_of": "City guide and sanctuary website, December 2026"
+      },
+      {
+        "item": "Parking, bus",
+        "indian_inr": 295,
+        "foreigner_inr": null,
+        "note": null,
+        "as_of": "City guide and sanctuary website, December 2026"
+      },
+      {
+        "item": "Still camera",
+        "indian_inr": 195,
+        "foreigner_inr": 390,
+        "note": null,
+        "as_of": "City guide and sanctuary website, December 2026"
+      },
+      {
+        "item": "Video camera",
+        "indian_inr": 490,
+        "foreigner_inr": 975,
+        "note": null,
+        "as_of": "City guide and sanctuary website, December 2026"
+      }
+    ],
+    "extra_costs": "Guides are paid in cash at the gate, so agree the price first. A refundable deposit may be taken for plastic bottles and packets.",
+    "advance_booking_window": "Same-day booking closes at 16:00. Take a printed receipt, as there is no internet at the gate.",
+    "booking": {
+      "official_url": null,
+      "authority": "Maharashtra Forest Department (Thane Wildlife division)",
+      "note": "Entry is meant to be booked online, but the booking page was not opening in late December 2026 and no government page names it. Call the sanctuary on 80878 89507 and ask how to get tickets before you travel.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Call the sanctuary to ask how tickets are being sold and whether children may join you.",
+    "sources": [
+      "https://karnalabirdsanctuary.org/entry-fees/",
+      "https://karnalabirdsanctuary.org/about-us/",
+      "https://karnalabirdsanctuary.org/faqs/",
+      "https://booking.karnalabirdsanctuary.org/",
+      "https://navimumbai.com/karnala-bird-sanctuary-guide/",
+      "https://mumbaitrekizens.in/blog/karnala-fort-trek-guide",
+      "https://www.holidify.com/places/panvel/karnala-bird-sanctuary-sightseeing-5578.html"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Visava Amusement Park & Resort",
+        "address": "Mumbai–Goa Road, near Karnala Bird Sanctuary, Kalhe Gaon, Panvel, Maharashtra 410221",
+        "phone": "+91 88288 15222",
+        "website": "https://www.visavaamusementpark.com/",
+        "note": "A water park with rooms, very close to the sanctuary."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Karnala forest rest house",
+        "address": "Karnala Bird Sanctuary, Panvel, Maharashtra",
+        "phone": "022-27484269",
+        "website": null,
+        "note": "Only two rooms. Ask at least 15 days ahead. The number is from an older guide, so it may have changed."
+      },
+      {
+        "name": "MTDC Kharghar",
+        "address": "Plot No. 10, near Shilp Chowk, Sector 12, Kharghar, Navi Mumbai, Maharashtra 410210",
+        "phone": "+91 90826 83302",
+        "website": "https://www.mtdc.co/en/stays/mtdc-kharghar",
+        "note": "State tourism stay in Navi Mumbai."
+      }
+    ],
+    "sources": [
+      "https://www.visavaamusementpark.com/blog/new-years-eve-2026-near-mumbai/",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Panvel-India/Convention-Hotel/Visava-Amusement-Park-Resort-p59734924",
+      "https://7thtraveler.com/karnala-bird-sanctuary-panvel-timings-entry-fees-information/",
+      "https://www.mtdc.co/en/stays/mtdc-kharghar"
+    ]
+  },
+  "rules": [
+    "Carry government photo ID that matches your booking",
+    "No plastic litter",
+    "No loud music",
+    "Keep to the marked trails",
+    "Never disturb beehives, and skip strong perfume on the fort trail",
+    "Turn back from the fort if the rocks are wet"
+  ],
+  "confidence_notes": "The rules also say every visitor must take a guide. Tickets are meant to be bought online before you come, so do not count on buying one at the gate. Older guides give shorter hours and lower prices. Bees attacked trekkers near the fort in February 2025 and one person died, so keep quiet there and turn back if bees gather.",
+  "research_notes": "karnalabirdsanctuary.org presents itself as the sanctuary's site; no .gov.in page naming it was seen, so official_url is null. navimumbai.com says the booking address did not open on 24 December 2026. Incredible India gives 07:00-16:00. Monday closure from the sanctuary site and two guides, not a government page. Bee attack: https://www.freepressjournal.in/mumbai/navi-mumbai-44-year-old-man-dies-7-injured-after-swarm-of-bees-attacks-tourists-in-karnala-bird-sanctuary-video . Fort was shut in August 2022 over cracks in the wall; 2026 trek guides show it open. May 2026 notice says leopard, barking deer and hare are now rarely seen. Birds: 222 species, 161 resident, 46 winter visitors (Wikipedia); most winter visitors are not named there, so the migrant list is short. Dwarf kingfisher and minivet months are general knowledge. Bonnet macaque inferred. Rest house phone is from an old travel page. Navi Mumbai airport opened 25 December 2025; exact distance not found. No monsoon closure found, so all months are open. Perfume and wet rock advice is common sense, not a posted rule. CHECKED 2026-12-31: Over-16 rule moved to an alert because families would be turned away. Bonnet macaque removed (was inferred); langur lowered to low, no visitor evidence found. Trogon, rufous-bellied eagle and ashy minivet removed: Wikipedia calls them rare sightings. Hours, last entry 16:00, Monday closing, prices and 8087889507 re-read on the sanctuary site and they match. Booking page says there is no offline booking. Bird counts differ: 222 Wikipedia, 187 a later count, 123+ the sanctuary site, 240 eBird. Water-saving dams were built in November 2026; no closure or fort ban found. Wikipedia's box gives 446 sq km, which is wrong; its text says 12.11.",
+  "alert": "The booking rules say visitors must be over 16, although child tickets are also sold. If you are bringing children, call the sanctuary on 80878 89507 before you travel."
+}

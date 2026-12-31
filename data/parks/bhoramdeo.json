@@ -1,0 +1,275 @@
+{
+  "slug": "bhoramdeo",
+  "name": "Bhoramdeo Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary"
+  ],
+  "state": "Chhattisgarh",
+  "districts": [
+    "Kabirdham (Kawardha)"
+  ],
+  "center": {
+    "lat": 22.11,
+    "lng": 81.14
+  },
+  "area_sq_km": 352,
+  "established": 2001,
+  "summary": "Bhoramdeo is a hilly forest beside the old Bhoramdeo temple, on the wildlife corridor between Kanha and Achanakmar. A new jeep safari opened in May 2026 on a route of about 36 km, with local guides. A guided eco trail of about 6 km on foot runs at weekends. Expect forest views, deer and birds. Tigers do pass through, but few visitors will see one. Many families pair the safari with a temple visit.",
+  "alert": "The safari restarted in November 2026, but the official booking site has also shown a notice that bookings are paused. Get a confirmed slot before you travel.",
+  "forest_types": [
+    "moist_deciduous",
+    "dry_deciduous"
+  ],
+  "forest_notes": "Mixed forest of sal, saja and tendu on the Maikal hills.",
+  "flagship_species": [
+    "Gaur",
+    "Indian Leopard",
+    "Sloth Bear",
+    "Bengal Tiger"
+  ],
+  "mammals": [
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Dhole (Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    }
+  ],
+  "reptiles_and_others": [
+    "Monitor lizard"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Malabar Pied Hornbill",
+        "scientific": "Anthracoceros coronatus"
+      },
+      {
+        "name": "Indian Spotted Creeper",
+        "scientific": "Salpornis spilonota"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://birdalliance.in/articles/bhoramdev-bird-survey/",
+      "https://ebird.org/region/IN-CT/illustrated-checklist",
+      "https://en.wikipedia.org/wiki/Bhoramdev_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "The jeep safari stopped from 4 June to early November in 2026. Sanctuaries in Chhattisgarh close from mid-June to 1 October",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://bhoramdevwls.com/",
+      "https://www.amarujala.com/chhattisgarh/bhoramdeo-jungle-safari-becomes-chhattisgarh-s-new-tourist-attraction-attracts-over-480-tourists-in-a-month-2026-06-30",
+      "https://www.amarujala.com/chhattisgarh/all-tiger-reserves-and-sanctuaries-in-chhattisgarh-closed-from-today-forest-safaris-banned-till-october-1-2026-06-16",
+      "https://www.haribhoomi.com/state-local/chhattishgarh/news/bhoramdeo-jungle-safari-reopen-after-monsoon-online-booking-wildlife-tourism-122277",
+      "https://chhattisgarhdailynews.com/kawardha-bhoramdev-eco-trail-2026-will-start-from-4th-july-you-will-get-the-thrill-of-jungle-trek-every-weekend/",
+      "https://yuvachannel.com/eco-tourism-got-new-identity-in-bhoramdev-deputy-chief-minister-inaugurated-van-mahotsav-and-6-km-long-eco-trail/",
+      "https://insighttvnews.com/bhoramdeo-jungle-safari-has-resumed-following-the-monsoon-offering-tourists-a-unique-experience-of-nature-and-adventure/"
+    ],
+    "partly_open": {
+      "months": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "what": "the guided weekend eco trail"
+    }
+  },
+  "gates": [
+    {
+      "name": "Kariyama gate, near Bhoramdeo temple",
+      "lat": 22.12,
+      "lng": 81.15,
+      "zones": [
+        "Main safari gate"
+      ],
+      "nearest_railway": {
+        "name": "Raipur Junction",
+        "code": "R",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Raipur Junction",
+        "code": "R",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Raipur (Swami Vivekananda)",
+        "iata": "RPR",
+        "distance_km": 134
+      },
+      "highway": "NH 30 to Kawardha",
+      "nearest_town": "Kawardha (about 18 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "walking"
+    ],
+    "first_step": "Check that bookings are open on the sanctuary site, then phone to confirm your date.",
+    "slots": [
+      {
+        "name": "Eco trail on foot",
+        "time": "Arrive 08:00, back by 12:30",
+        "months": "Saturday and Sunday, from July 2026",
+        "note": "Starts from the Eco Camp at the Kariyama gate. Phone first in the rains. Safari drive times are not published, so ask when you book."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Guided eco trail on foot, per person",
+        "indian_inr": 1000,
+        "foreigner_inr": null,
+        "note": "About 6 km, 3 to 4 hours. Seats are limited, so register ahead.",
+        "as_of": "July 2026 news reports"
+      }
+    ],
+    "extra_costs": "The jeep safari fare is not confirmed. Ask for the full price of the vehicle, guide and entry before you pay.",
+    "advance_booking_window": "The sanctuary suggests booking about two weeks ahead",
+    "booking": {
+      "official_url": "https://bhoramdevwls.com/",
+      "authority": "Kawardha Forest Division, Chhattisgarh Forest Department",
+      "note": "This is the site named by the state tourism board. It has shown a notice that bookings are paused, so check it first. Carry the same photo ID you booked with. Payments are not refunded. Sanctuary phone: +91 99937 03542. State tourism helpline: 1800 102 6415.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://bhoramdevwls.com/",
+      "https://home.bhoramdevwls.com/",
+      "https://tourism.cgstate.gov.in/blogs/online-booking-bhoramdev-wildlife-sanctuary",
+      "https://www.forest.cg.gov.in/posts/online-booking",
+      "https://www.amarujala.com/chhattisgarh/kabirdham/kabirdham-kabirdham-news-c-1-1-noi1482-4237361-2026-05-03",
+      "https://www.amarujala.com/chhattisgarh/bhoramdeo-jungle-safari-becomes-chhattisgarh-s-new-tourist-attraction-attracts-over-480-tourists-in-a-month-2026-06-30",
+      "https://www.patrika.com/kawardha-news/bhoramdev-wildlife-sanctuary-jungle-safari-reopens-21061805",
+      "https://chhattisgarhdailynews.com/kawardha-bhoramdev-eco-trail-2026-will-start-from-4th-july-you-will-get-the-thrill-of-jungle-trek-every-weekend/",
+      "https://yuvachannel.com/eco-tourism-got-new-identity-in-bhoramdev-deputy-chief-minister-inaugurated-van-mahotsav-and-6-km-long-eco-trail/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Baiga Ethnic Resort",
+        "address": "Sarodha Dadar village, Chilfi, Bodla block, Kabirdham district, Chhattisgarh",
+        "phone": "1800 102 6415",
+        "website": "https://tourism.cgstate.gov.in/",
+        "note": "State tourism resort in the hills near Chilfi. The phone is the state tourism helpline."
+      },
+      {
+        "name": "Bhoramdeo Jungle Retreat",
+        "address": "Chaura village, Bhoramdeo, Kawardha 491995, Chhattisgarh",
+        "phone": null,
+        "website": null,
+        "note": "Small homestay near the temple. Confirm that it is open before you travel."
+      },
+      {
+        "name": "Takshak Eco Farms FarmStay",
+        "address": "Chaura village, Bodla, Kabirdham 491995, Chhattisgarh",
+        "phone": null,
+        "website": "https://rural.tourism.gov.in/Takshak-eco-farms-FarmStay.html",
+        "note": "Farm stay with cottages near the sanctuary."
+      }
+    ],
+    "sources": [
+      "https://tourism.cgstate.gov.in/hotels/hotel-details?hotel_name=Baiga+Ethnic+Resort%2C+Chilfi&check_in_date=2026-05-23&check_out_date=2026-05-24",
+      "https://rural.tourism.gov.in/Takshak-eco-farms-FarmStay.html",
+      "https://www.experiencetravelgroup.com/india/hotel/bhoramdeo-jungle-retreat"
+    ]
+  },
+  "rules": [
+    "Carry the same photo ID you booked with",
+    "Go with a sanctuary guide",
+    "Stay inside the vehicle on safari",
+    "Keep quiet near animals",
+    "No littering"
+  ],
+  "confidence_notes": "News reports in November 2026 say the safari is running again, but the booking site has also shown a pause notice. Do not travel for the safari until you have a confirmed slot, price and time. Ignore older pages with fees from before the 2026 safari began. Raipur is the main airport and station, about 120 to 150 km away, so plan a night nearby. If the safari is off, the temple is still worth the trip.",
+  "research_notes": "Centre from Wikipedia ('Bhoramdev Wildlife Sanctuary'). Gate coordinates are those of the temple (22.12, 81.15), which reports place next to the gate; the exact gate point is not confirmed. Safari opened 2-3 May 2026, paused 4 June for rain, over 480 visitors in the first month. The booking site says visits from 5 November 2026, and Patrika and Haribhoomi report it reopened, but the same booking site also showed bookings paused; the date of that notice is not known. Statewide reopening was 2 October 2026, but this safari returned in November, so October and June are not listed as open. The site also names a Durduri zone. Tiger family seen February 2026 (ETV). Not a tiger reserve: the plan was discussed in 2025 and not notified. Bird totals conflict: 100+ (draft eco-sensitive zone notice), 150+, and 250+ (forest department survey notice), so left null. No migrant list found. Distances conflict: district site says about 150 km to Raipur airport and station from the sanctuary, Wikipedia says 134 km from the temple, another official page about 120 km for the station. Raipur road 116 km from Kawardha. Bilaspur (BSP) is a similar distance. Baiga Ethnic Resort: hut 2,400 and valley view 3,000 on the state site in 2026; a third-party page gives 94248 77975, not used. Older blog fees of 100 and 200 not used. CHECK 2026-12-31: Safari restart confirmed: report of 18 November 2026 quoting the forest officer. The pause notice on bhoramdevwls.com is undated and may be old, so the alert now says both. Eco trail: 6 km, Saturdays and Sundays from July 2026, 1,000 per person (several news reports); start given as 4 or 11 July. It was running while other sanctuaries were shut, so July to October are partly open; no end date found. Sanctuary phone, centre, area and year confirmed. Jeep fare and drive times still not found."
+}

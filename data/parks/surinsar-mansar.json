@@ -1,0 +1,343 @@
+{
+  "slug": "surinsar-mansar",
+  "name": "Surinsar-Mansar Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Ramsar Wetland (Surinsar-Mansar Lakes, 2005)"
+  ],
+  "state": "Jammu and Kashmir",
+  "districts": [
+    "Jammu",
+    "Samba",
+    "Udhampur"
+  ],
+  "center": {
+    "lat": 32.757,
+    "lng": 75.073
+  },
+  "area_sq_km": 97.82,
+  "established": 1990,
+  "summary": "Two holy lakes in the pine hills near Jammu, with forest between them. There is no jeep safari. Families walk the paved path beside Mansar Lake, watch the turtles and fish, take a boat and visit the lakeside temples. Surinsar, the smaller lake, is quieter and has an island full of bats.",
+  "forest_types": [
+    "subtropical_pine",
+    "dry_deciduous",
+    "wetland"
+  ],
+  "forest_notes": "Chir pine and dry scrub forest on low hills around the two lakes.",
+  "flagship_species": [
+    "Nilgai",
+    "Barking Deer",
+    "Indian Leopard",
+    "Indian Flapshell Turtle"
+  ],
+  "mammals": [
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Flapshell Turtle",
+    "Indian Roofed Turtle",
+    "Ganges Softshell Turtle",
+    "Bats on the island in Surinsar Lake"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Common Moorhen",
+        "scientific": "Gallinula chloropus"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Indian Pond Heron",
+        "scientific": "Ardeola grayii"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Mallard",
+        "scientific": "Anas platyrhynchos",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Coot",
+        "scientific": "Fulica atra",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Tufted Duck",
+        "scientific": "Aythya fuligula",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black-necked Grebe",
+        "scientific": "Podiceps nigricollis",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://www.cwejournal.org/vol4no2/wintering-birds-in-and-around-the-vicinity-of-lake-mansar-district-udhampur-jk",
+      "https://rsis.ramsar.org/ris/1573",
+      "https://en.wikipedia.org/wiki/Mansar-Surinsar_Lakes_Wildlife_Sanctuary",
+      "https://jkwildlife.com/wild/pdf/pub/Management%20Plan%20Surinsar-Mansar.pdf"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No official closing dates. May and June are very hot, and July and August are wet.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/jammu-and-kashmir/jammu/mansar-lake",
+      "https://www.incredibleindia.gov.in/en/jammu-and-kashmir/jammu/surinsar-lake"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Mansar Lake",
+      "lat": 32.7,
+      "lng": 75.15,
+      "zones": [
+        "Lakeside path",
+        "Boats",
+        "Temples"
+      ],
+      "nearest_railway": {
+        "name": "Jammu Tawi",
+        "code": "JAT",
+        "distance_km": 49
+      },
+      "major_railway": {
+        "name": "Jammu Tawi",
+        "code": "JAT",
+        "distance_km": 49
+      },
+      "nearest_airport": {
+        "name": "Jammu Airport",
+        "iata": "IXJ",
+        "distance_km": 49
+      },
+      "highway": "The Samba to Udhampur road, about 22 km from Samba on the Jammu to Pathankot highway",
+      "nearest_town": "Samba (22 km)"
+    },
+    {
+      "name": "Surinsar Lake",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Lakeside walk",
+        "Island view"
+      ],
+      "nearest_railway": {
+        "name": "Jammu Tawi",
+        "code": "JAT",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Jammu Tawi",
+        "code": "JAT",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Jammu Airport",
+        "iata": "IXJ",
+        "distance_km": null
+      },
+      "highway": "Hill road from Jammu, about 9 km short of Mansar",
+      "nearest_town": "Jammu"
+    }
+  ],
+  "safari": {
+    "types": [
+      "boat",
+      "walking"
+    ],
+    "first_step": "No safari to book. Start at Mansar Lake in the morning, then ask the wildlife staff before walking into the forest.",
+    "slots": [
+      {
+        "name": "Mansar lakeside walk",
+        "time": null,
+        "months": "All year",
+        "note": "No fixed hours are confirmed. Mornings are cooler and better for birds. Weekends are crowded."
+      },
+      {
+        "name": "Boating on Mansar Lake",
+        "time": null,
+        "months": "All year",
+        "note": "Paddle boats for families. Ask at the jetty for the day's hours and price. Wear a life jacket."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "No lake entry fee is reported. An older guide gives about ₹100 an hour for a four-seat paddle boat, so expect to pay more now. Food, parking and temple offerings are separate.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Department of Wildlife Protection, Jammu and Kashmir (Wildlife Division, Kathua)",
+      "note": "There is no online booking for visits. The lakes and temples are open to walk-in visitors. State wildlife rules from 2024 need a permit to enter a sanctuary, so ask the wildlife staff at Mansar before you leave the lakeside for the forest.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/jammu-and-kashmir/jammu/mansar-lake",
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/mansar-lake-jammus-mansarovar/",
+      "https://samba.gov.in/tourist-places-2/",
+      "https://traveltriangle.com/kashmir-tourism/jammu/places-to-visit/mansar-lake/timings",
+      "https://en.wikipedia.org/wiki/Surinsar_Lake",
+      "https://jkwildlife.com/wild/pdf/pub/Management%20Plan%20Surinsar-Mansar.pdf",
+      "https://www.dailyexcelsior.com/jk-govt-makes-wildlife-protection-rules-2024/",
+      "https://rgp.jk.gov.in/pdf/SRO/SO-2024/S.%20O.%20%20320%20%20%20%202024%20%20%20%20PDF.pdf",
+      "https://thewire.in/government/jammu-and-kashmir-30-tourist-destinations-shut-without-explanation",
+      "https://newsonair.gov.in/protected-areas-in-jammu-and-kashmir-revised-through-immigration-and-foreigners-second-amendment-order-2026/",
+      "https://www.greaterkashmir.com/national/centre-revises-list-of-protected-areas-for-foreign-nationals-in-j-k-ladakh-and-uttarakhand-12935824"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Radisson Blu Jammu",
+        "address": "Radisson Square, Narwal Bala Bypass, Jammu 180006",
+        "phone": "0191-249-0400",
+        "website": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-jammu/contact",
+        "note": "City hotel in Jammu, on the bypass."
+      },
+      {
+        "name": "Hari Niwas Palace",
+        "address": "Palace Road, Jammu 180001",
+        "phone": "0191-254-3303",
+        "website": null,
+        "note": "Heritage hotel in Jammu."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Government tourist complex and huts, Mansar",
+        "address": "On the bank of Mansar Lake, Samba district",
+        "phone": "0191-2579554",
+        "website": null,
+        "note": "Simple rooms and huts by the lake. The number is the state tourism corporation's office in Jammu."
+      }
+    ],
+    "sources": [
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Jammu-India/Convention-Hotel/Radisson-Blu-Jammu-p51275245",
+      "https://www.radissonhotels.com/en-us/hotels/radisson-blu-jammu/contact",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Jammu-India/Convention-Hotel/Hari-Niwas-Palace-p3552127",
+      "https://samba.gov.in/tourist-places-2/",
+      "https://www.outlookindia.com/traveller/ot-getaway-guides/mansar-lake-jammus-mansarovar/",
+      "https://www.indiacustomercare.com/jammu-and-kashmir-tourism"
+    ]
+  },
+  "rules": [
+    "Do not swim or fish in the lakes",
+    "Do not feed bread or packaged snacks to the fish and turtles",
+    "Dress modestly at the temples",
+    "Keep children away from the deep edge",
+    "No plastic or litter"
+  ],
+  "wet_kit": [
+    "Life jacket, from the boat operator",
+    "Hat and sunscreen"
+  ],
+  "confidence_notes": "Boat hours and prices are old, so ask at the jetty. Phone before you plan to stay at Mansar, as the government rooms may have changed. The lakes were not named among the tourist places closed in July 2026, but check the news before you go. Foreign visitors should ask the police whether they need a Protected Area Permit, because parts of Jammu and Samba districts are on the December 2026 list.",
+  "research_notes": "Area 97.82 sq km and SRO 138 of 10 April 1990 from the management plan; one list says 1981. Mansar coordinates from Wikipedia, which gives the same point for Surinsar, so Surinsar is left blank. Road distances conflict: Jammu to Mansar 49 km (Outlook), 62 to 64 elsewhere; Jammu to Surinsar 42 km (Wikipedia) or 24 km (Incredible India); lakes 9 or 16 km apart. Boats Rs 100 an hour, 7 am to 7 pm, from an undated Outlook guide; another site has the lake open 7 am to 5 pm. Hotel Alpine at Mansar 01990-246122 in the same old guide, not used. JKTDC Jammu number appears in the Outlook guide and a directory, not on an official page seen. Bird study of 2004 to 2007: 21 wintering species, falling to only mallard and coot by 2006-07, so tufted duck and black-necked grebe may now be scarce. White-throated Kingfisher and pond heron are my species for 'kingfishers' and 'herons'. Goral from travel sites only. Sources say only \"fox\", so no fox is listed. Swimming and fishing rule follows local religious custom, no official notice seen. Manwal station about 5 km away in one weak source, left out. Press reports say the lakeside path is in poor repair. Second check, 31 Dec 2026: Centre moved from the Ramsar point (32.75, 75.20), which falls outside the sanctuary, to the middle of the bounds in the management plan (32°41' to 32°49' N, 74°59' to 75°09' E). Red Fox removed. Goral is on several general lists, not checked against the plan. No boating at Surinsar according to Daily Excelsior. No closure notice found for either lake."
+}

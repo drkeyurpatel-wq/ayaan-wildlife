@@ -1,0 +1,358 @@
+{
+  "slug": "samaspur",
+  "name": "Samaspur Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Ramsar Site (2019)",
+    "Important Bird Area"
+  ],
+  "state": "Uttar Pradesh",
+  "districts": [
+    "Raebareli"
+  ],
+  "center": {
+    "lat": 26.0,
+    "lng": 81.39
+  },
+  "area_sq_km": 7.99,
+  "established": 1987,
+  "summary": "A chain of six shallow lakes in the farmland of Raebareli district, about 120 km from Lucknow. You visit on foot, walking the lakeside paths and climbing the watchtowers with binoculars. There is no jeep safari and no confirmed boat ride. In winter the lakes can hold tens of thousands of waterbirds, with geese and ducks from the north mixing with resident storks and ibises.",
+  "forest_types": [
+    "wetland"
+  ],
+  "forest_notes": "Six linked shallow lakes named Samaspur, Mamuni, Gorwa Hasanpur, Hakganj, Rohnia and Bisaiya, ringed by marsh, fields and villages.",
+  "flagship_species": [
+    "Greylag Goose",
+    "Sarus Crane",
+    "Painted Stork",
+    "Northern Pintail"
+  ],
+  "mammals": [
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Freshwater turtles",
+    "Twelve kinds of freshwater fish"
+  ],
+  "birds": {
+    "species_count": 250,
+    "resident": [
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Knob-billed Duck",
+        "scientific": "Sarkidiornis melanotos"
+      },
+      {
+        "name": "Lesser Whistling-duck",
+        "scientific": "Dendrocygna javanica"
+      },
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      },
+      {
+        "name": "Sarus Crane",
+        "scientific": "Antigone antigone"
+      },
+      {
+        "name": "Black-necked Stork",
+        "scientific": "Ephippiorhynchus asiaticus"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Greylag Goose",
+        "scientific": "Anser anser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Wigeon",
+        "scientific": "Mareca penelope",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Spoonbill",
+        "scientific": "Platalea leucorodia",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and northern India",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Samaspur_Bird_Sanctuary",
+      "https://www.keybiodiversityareas.org/site/factsheet/18432",
+      "https://raebareli.nic.in/tourist-place/samspur-bird-sanctuary/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "No official closing dates are published. The district website recommends November to March. Most migrants have left by April.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://raebareli.nic.in/tourist-place/samspur-bird-sanctuary/",
+      "https://upecotourism.in/SamaspurBirdSanctuary.aspx"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Samaspur Bird Sanctuary entrance",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Lakeside paths",
+        "Watchtowers",
+        "Bird interpretation centre"
+      ],
+      "nearest_railway": {
+        "name": "Unchahar Junction",
+        "code": "UCR",
+        "distance_km": 14
+      },
+      "major_railway": {
+        "name": "Raebareli Junction",
+        "code": "RBL",
+        "distance_km": 38
+      },
+      "nearest_airport": {
+        "name": "Chaudhary Charan Singh International Airport, Lucknow",
+        "iata": "LKO",
+        "distance_km": 122
+      },
+      "highway": null,
+      "nearest_town": "Rohaniya / Salon"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "No price is published for Samaspur. The official fee at Nawabganj Bird Sanctuary, also in Uttar Pradesh, is ₹30 for Indians and ₹350 for foreigners, but it may be different here. Ask at the gate.",
+        "as_of": "Forest department page for Nawabganj, undated"
+      }
+    ],
+    "extra_costs": "Visitors mention a separate parking charge.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Uttar Pradesh Forest Department, Divisional Forest Officer, Raebareli",
+      "note": "Plan to pay at the gate. Call the forest office in Raebareli on 0535-2208719 to ask about hours, fees and how many birds are in. Avoid ticket websites that are not run by the government.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://upecotourism.in/SamaspurBirdSanctuary.aspx",
+      "http://upforest.gov.in/web/forestnew/FAQ.aspx",
+      "https://upecoboard.up.gov.in/en/article/samaspur-bird-sanctuary"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null,
+    "first_step": "Call the Raebareli forest office about hours and birds, then arrive early on a winter morning with binoculars."
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Surya Hotel",
+        "address": "Raebareli–Lucknow Highway, Civil Lines, Raebareli, Uttar Pradesh",
+        "phone": "0535-2203633",
+        "website": "https://raebareli.nic.in/accommodation/",
+        "note": "Town hotel on the district website."
+      },
+      {
+        "name": "Ganesh Hotel",
+        "address": "Beliganj, near Prabhu Town, Raebareli, Uttar Pradesh",
+        "phone": null,
+        "website": "https://raebareli.nic.in/accommodation/",
+        "note": "Town hotel on the district website. We have no confirmed phone number, so check that it is open."
+      },
+      {
+        "name": "Hotel Shanti Inn",
+        "address": "Prabhu Town, Raebareli, Uttar Pradesh",
+        "phone": null,
+        "website": "https://raebareli.nic.in/accommodation/",
+        "note": "Town hotel on the district website. We have no confirmed phone number, so check that it is open."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Hotel Saras (UPSTDC)",
+        "address": "Malikmau Crossing, Gol Chauraha, Raebareli, Uttar Pradesh 229001",
+        "phone": "0535-2702072",
+        "website": "https://upstdc.co.in/hotels-in-raebareli",
+        "note": "State tourism hotel, about 40 km from the lakes."
+      },
+      {
+        "name": "PWD Inspection House, Salon",
+        "address": "Salon, Raebareli district, Uttar Pradesh",
+        "phone": null,
+        "website": "https://upecoboard.up.gov.in/en/article/samaspur-bird-sanctuary",
+        "note": "Basic government rooms near the lakes. Permission is needed from the Public Works Department."
+      }
+    ],
+    "sources": [
+      "https://upstdc.co.in/hotels-in-raebareli",
+      "https://upstdc.co.in/website/ContactAddress.aspx",
+      "https://raebareli.nic.in/accommodation/",
+      "https://upecoboard.up.gov.in/en/article/samaspur-bird-sanctuary"
+    ]
+  },
+  "rules": [
+    "Leave before sunset",
+    "No smoking or fires",
+    "Keep quiet and wear dull colours",
+    "Do not feed or touch birds, and report sick or dead ones to staff",
+    "Take all litter back with you"
+  ],
+  "confidence_notes": "Opening hours and entry fees are not published for Samaspur. Visitors have complained about high ticket and parking charges, a rough approach road and no running water, so bring drinks and cash. Sources disagree on the distance from Raebareli station, giving 38 to 44 km. We know of no bird flu closure this winter, but call the forest office before a long drive.",
+  "research_notes": "Written 2026-12-31. No December 2026 news specific to Samaspur was found; ETV Bharat (Dec 2025) covered UP's ten Ramsar sites. The ubp.uplive.in ticket page looks official but no government page names it, so it is not given as the booking link; it is in the sources only for the visitor complaint. Rs 30/350 is from a state FAQ that does not name its sanctuary. Bird count: Wikipedia says more than 250, the KBA page 110-plus, Ramsar 75,000-plus individual birds. Small mammals are typical of the district and not from a published list. State page calls the road NH 22, other sources differ, so highway is empty. Wikipedia names Fursatganj as the nearest airport, but it is a training airfield. Dos and don'ts come from upforestwildlife-org.pages.dev, which is a copy, not an official host. PWD permission is standard practice, not stated by the source. Ramsar listing dated 3 Oct 2019, site 2415. Pallas's fish eagle and Egyptian vulture are recorded; not highlighted because they are threatened. Second check 2026-12-31: The Rs 30/350 state FAQ is for Nawabganj Bird Sanctuary, not a general page, so the price note was corrected. ubp.uplive.in link taken out of the visitor sources, as no government page names it. It uses the same page paths as ecotourism.up.gov.in, where no Samaspur ticket page was seen. Nilgai and mongoose lowered to low: the key biodiversity page says no large wild mammal of concern lives here. Phones for the forest office, Surya Hotel and Saras match state and district pages. Centre matches Wikipedia."
+}

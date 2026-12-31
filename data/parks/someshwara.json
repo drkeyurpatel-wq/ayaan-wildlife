@@ -1,0 +1,519 @@
+{
+  "slug": "someshwara",
+  "name": "Someshwara Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary",
+    "Important Bird Area"
+  ],
+  "state": "Karnataka",
+  "districts": [
+    "Udupi",
+    "Shivamogga"
+  ],
+  "center": {
+    "lat": 13.47,
+    "lng": 75.05
+  },
+  "area_sq_km": 314.25,
+  "established": 1974,
+  "summary": "Rainforest below and around the Agumbe Ghat, one of the wettest places in southern India. There is no safari. Visitors drive through the forest on the Udupi–Agumbe road, walk to Kudlu Theertha falls and stay at the state-run Seethanadi Nature Camp, which includes a guided trek. It is good for birds, frogs and rainforest scenery.",
+  "alert": "Kyasanur Forest Disease, also called monkey fever, was spreading in Shivamogga district in December 2026. Ticks in the forest carry it. Use tick repellent, cover arms and legs, keep away from dead monkeys, and ask the forest or health office before any forest walk.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen",
+    "moist_deciduous"
+  ],
+  "forest_notes": "Wet evergreen and semi-evergreen forest on the ghat slopes, with moist deciduous forest lower down along the Sita river.",
+  "flagship_species": [
+    "King Cobra",
+    "Lion-tailed Macaque",
+    "Malabar Trogon",
+    "Great Hornbill"
+  ],
+  "mammals": [
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Black-footed Gray Langur",
+      "scientific": "Semnopithecus hypoleucos",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Lion-tailed Macaque",
+      "scientific": "Macaca silenus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Giant Flying Squirrel",
+      "scientific": "Petaurista philippensis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Dhole",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "King Cobra",
+    "Malabar Pit Viper",
+    "Malabar Gliding Frog",
+    "Mahseer (fish)"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Malabar Pied Hornbill",
+        "scientific": "Anthracoceros coronatus"
+      },
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "Sri Lanka Frogmouth",
+        "scientific": "Batrachostomus moniliger"
+      },
+      {
+        "name": "Malabar Whistling Thrush",
+        "scientific": "Myophonus horsfieldii"
+      },
+      {
+        "name": "Malabar Parakeet",
+        "scientific": "Psittacula columboides"
+      },
+      {
+        "name": "Crimson-backed Sunbird",
+        "scientific": "Leptocoma minima"
+      },
+      {
+        "name": "Flame-throated Bulbul",
+        "scientific": "Rubigula gularis"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Blue Robin",
+        "scientific": "Larvivora brunnea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayan foothills and central India",
+        "flyway": null
+      },
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Large-billed Leaf Warbler",
+        "scientific": "Phylloscopus magnirostris",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Brown-breasted Flycatcher",
+        "scientific": "Muscicapa muttui",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "North-east India and southern China",
+        "flyway": null
+      },
+      {
+        "name": "Forest Wagtail",
+        "scientific": "Dendronanthus indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "East Asia",
+        "flyway": null
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Someshwara_Wildlife_Sanctuary",
+      "https://datazone.birdlife.org/site/factsheet/someshwara-wildlife-sanctuary-iba-india"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "No yearly closing date is announced for the sanctuary. Kudlu Theertha falls shuts in most monsoons and was closed in July 2026. In some years it stays shut until November. Long treks in these hills were stopped in January 2026 because of fire risk, and this can happen again in dry months.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "partly_open": {
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "what": "the Udupi–Agumbe road and the Agumbe viewpoints"
+    },
+    "sources": [
+      "https://www.ibcworldnews.com/news/tourist-entry-banned-at-kudlu-falls-heavy-monsoon-rains",
+      "https://newskarnataka.com/udupi/heavy-vehicles-banned-on-agumbe-ghat-till-september-30/26062026/",
+      "https://trawell.in/karnataka/agumbe/kudlu-theertha-waterfalls",
+      "https://en.wikipedia.org/wiki/Agumbe",
+      "https://www.thehansindia.com/news/cities/bengaluru/first-suspected-monkey-fever-death-reported-in-karnataka-26-cases-detected-in-shivamogga-1156007",
+      "https://newskarnataka.com/health/karnataka-reports-first-suspected-monkey-fever-death-this-season/26122026/",
+      "https://www.deccanherald.com/india/karnataka/trekking-temporarily-banned-in-kudremukh-wildlife-division-to-prevent-forest-fires-3862929",
+      "https://www.thenewsminute.com/karnataka/karnataka-introduces-trekking-sop-in-kudremukh-enforces-new-rules-on-four-trails"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Hebri and Seethanadi",
+      "lat": 13.48,
+      "lng": 75.02,
+      "zones": [
+        "Seethanadi Nature Camp",
+        "Road to Kudlu Theertha falls"
+      ],
+      "nearest_railway": {
+        "name": "Udupi",
+        "code": "UD",
+        "distance_km": 35
+      },
+      "major_railway": {
+        "name": "Udupi",
+        "code": "UD",
+        "distance_km": 35
+      },
+      "nearest_airport": {
+        "name": "Mangaluru International Airport",
+        "iata": "IXE",
+        "distance_km": 75
+      },
+      "highway": "NH 169A (Udupi–Hebri–Agumbe)",
+      "nearest_town": "Hebri"
+    },
+    {
+      "name": "Agumbe",
+      "lat": 13.51,
+      "lng": 75.1,
+      "zones": [
+        "Sunset viewpoint",
+        "Rainforest and waterfalls around Agumbe"
+      ],
+      "nearest_railway": {
+        "name": "Udupi",
+        "code": "UD",
+        "distance_km": 50
+      },
+      "major_railway": {
+        "name": "Udupi",
+        "code": "UD",
+        "distance_km": 50
+      },
+      "nearest_airport": {
+        "name": "Mangaluru International Airport",
+        "iata": "IXE",
+        "distance_km": 94
+      },
+      "highway": "NH 169A (Udupi–Hebri–Agumbe)",
+      "nearest_town": "Agumbe"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Read the tick warning, then ring Jungle Lodges on 080-40554055 about the Seethanadi camp and its guided trek.",
+    "slots": [
+      {
+        "name": "Kudlu Theertha falls walk",
+        "time": "09:00–17:00",
+        "months": "About Nov–May, when the gate is open",
+        "note": "Ask in Hebri first. Go in the morning, as last entry can be at 15:00 or 15:30. The gate shuts in heavy rain or if elephants are near."
+      },
+      {
+        "name": "Morning trek for guests at Seethanadi Nature Camp",
+        "time": "07:30–08:30",
+        "months": "Best Oct–May",
+        "note": "Included in the overnight stay. Boating was paused when last listed."
+      },
+      {
+        "name": "Agumbe sunset viewpoint",
+        "time": "Before sunset",
+        "months": "Best Oct–Feb",
+        "note": "On the ghat road, a short way from Agumbe village. Cloud often hides the view in the rains."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Kudlu Theertha falls, per person",
+        "indian_inr": 50,
+        "foreigner_inr": 100,
+        "note": "Reports range from ₹50 to ₹200 for Indian visitors, so carry extra cash.",
+        "as_of": "Travel guides (undated)"
+      },
+      {
+        "item": "Night at Seethanadi Nature Camp in a tent, per person, two sharing",
+        "indian_inr": 2602,
+        "foreigner_inr": null,
+        "note": "Includes meals, the trek, forest entry and tax. The dormitory starts at ₹2,292. Children aged 5 to 12 pay half.",
+        "as_of": "Jungle Lodges page, December 2026"
+      }
+    ],
+    "extra_costs": "Some travel sites quote a sanctuary entry fee of ₹200 for adults and ₹100 for children on forest walks. A local guide at Agumbe and a car for the day are extra.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Karnataka Forest Department (Karkala)",
+      "online": false,
+      "note": "The Narasimha Parvatha trek near Agumbe needs a Forest Department permit and was not on sale in late November 2026. When open, it is sold on the state trek site, Aranya Vihaara. For other walks, ask the forest office at Hebri or Agumbe. Book the Seethanadi camp with Jungle Lodges on 080-40554055.",
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://www.junglelodges.com/resort/seethanadi-nature-camp/",
+      "https://trawell.in/karnataka/agumbe/kudlu-theertha-waterfalls",
+      "https://praveenmusafir.com/karnataka/agumbe/kudlu-teertha-falls/",
+      "https://exploreudupi.com/attractions/koodlutheertha-falls/",
+      "https://www.udayavani.com/english-news/udupi-koodlu-waterfalls-reopened",
+      "https://www.ibcworldnews.com/news/tourist-entry-banned-at-kudlu-falls-heavy-monsoon-rains",
+      "https://www.trawell.in/karnataka/agumbe/someshwara-wildlife-sanctuary",
+      "https://www.karnataka.com/udupi/someshwara-wildlife-sanctuary",
+      "https://www.wanderophile.com/post/karnataka-trekking-permits"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Mallya Residency",
+        "address": "Opposite the bus stand, Agumbe, Shivamogga district",
+        "phone": null,
+        "website": null,
+        "note": "Simple lodge in the village. No current phone number is published."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Seethanadi Nature Camp (Jungle Lodges and Resorts)",
+        "address": "Hebri, Karkala taluk, Udupi district 576112",
+        "phone": "080-40554055",
+        "website": "https://www.junglelodges.com/resort/seethanadi-nature-camp/",
+        "note": "State-run camp by the Sita river with tents, cottages and a dormitory. The number is the Bengaluru booking office."
+      },
+      {
+        "name": "Kalinga Centre for Rainforest Ecology",
+        "address": "Guddekere, near Agumbe, Shivamogga district",
+        "phone": null,
+        "website": "https://kalingacre.com/",
+        "note": "King cobra research centre with tents and cottages for guests. Book ahead through its website."
+      },
+      {
+        "name": "Dodda Mane",
+        "address": "Main Road, Agumbe, Shivamogga district",
+        "phone": null,
+        "website": null,
+        "note": "Old family house that takes guests. Ask in the village, as no office number is published."
+      }
+    ],
+    "sources": [
+      "https://www.junglelodges.com/resort/seethanadi-nature-camp/",
+      "https://www.enidhi.net/2024/11/kalinga-cre-tent-stay-experience-review.html",
+      "https://www.enidhi.net/2022/08/kalinga-center-rainforest-ecology.html",
+      "https://en.wikipedia.org/wiki/Agumbe"
+    ]
+  },
+  "rules": [
+    "Ask the forest office before walking off the road or the falls path",
+    "Use tick repellent and check everyone for ticks after a walk",
+    "Never touch a dead or sick monkey, and tell forest staff about it",
+    "Do not feed the macaques on the ghat road",
+    "Do not swim at the falls when the water is high"
+  ],
+  "confidence_notes": "Kudlu Theertha falls can shut without notice, and it is not certain that it has reopened since the 2026 rains, so ask in Hebri before driving there. Closing times and fees differ from one guide to another. Forest walks around Agumbe need permission, which can be refused. Heavy vehicles are kept off the ghat road in the monsoon, and landslips can delay cars too.",
+  "research_notes": "ESTABLISHED 1974 at 88.40 sq km, enlarged to 314.25 sq km in December 2011 (Wikipedia). KUDLU: ₹50 (Trawell and others), ₹50/₹25 child/₹100 foreigner (one guide), ₹200 after a 2020 rise (Udayavani), ₹100 (blog). Closing 15:00, 16:00 or 17:00. Closure report dated 6 July 2026; no reopening report seen. SANCTUARY FEE: ₹200/₹100 on travel sites; ₹150/₹1,000 foreigner (Star of Mysore, about 2018); ₹200/₹300 (Deccan Herald, undated). OFFICE: a DCF Karkala number is listed with a malformed code (+91 08 2582 1183), and a Hebri range number +91 8253-262238 in one guide was described as possibly outdated, so neither is shown. SECURITY: police encounter with a Maoist leader near Hebri in November 2024; no current restriction found. CENTRE from Wikipedia lies west of the main forest; the gates are better pins. No bird count found. Agumbe Sunset Point: Wikipedia says ten minutes' walk. Mallya and Dodda Mane numbers seen were old or private mobiles, so left out. KFD in Shivamogga: same sources as the Sharavathi record. Onake Abbi, Jogigundi and Barkana falls have unclear permit rules and are not promoted. Station and airport codes, road distances, gate coordinates, IUCN categories, sighting chances, migrant species and months, and parts of the bird and reptile lists are general reference details, approximate, and were not each confirmed on a page. Web facts other than Wikipedia and incredibleindia.gov.in were read as summaries of the pages, not on the pages themselves. CHECKED 31 Dec 2026: Centre moved from 13.48/74.83 (Wikipedia, on the coastal plain) to 13.47/75.05 (BirdLife and KBA). 'No known online permit' was wrong: Narasimha Parvatha is a permit trek on Aranya Vihaara; one guide updated 29 Nov 2026 says both its routes were off the site. Added the January 2026 fire-season trek stop; 8 trails later resumed under new rules, then rain closures in August 2026. Kudlu months changed from Oct to about Nov; still no reopening report. Monkey fever alert confirmed by December 2026 news."
+}

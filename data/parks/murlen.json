@@ -1,0 +1,378 @@
+{
+  "slug": "murlen",
+  "name": "Murlen National Park",
+  "type": "national_park",
+  "designations": [
+    "Important Bird Area"
+  ],
+  "state": "Mizoram",
+  "districts": [
+    "Champhai"
+  ],
+  "center": {
+    "lat": 23.62,
+    "lng": 93.3
+  },
+  "area_sq_km": 100,
+  "established": 1991,
+  "summary": "Murlen is a quiet hill forest close to the Myanmar border, with old trees so thick that some parts stay dark at midday. There is no jeep safari. Visitors come from Champhai town by hired car and walk with a local guide. Listen for hoolock gibbons calling at dawn and look for forest birds. Large animals are shy and very hard to see, so come for the forest itself.",
+  "forest_types": [
+    "semi_evergreen",
+    "montane_temperate"
+  ],
+  "forest_notes": "Semi-evergreen and hill forest with oak, birch, rhododendron, Khasi pine, bamboo, canes and many orchids.",
+  "flagship_species": [
+    "Western Hoolock Gibbon",
+    "Mrs Hume's Pheasant"
+  ],
+  "mammals": [
+    {
+      "name": "Western Hoolock Gibbon",
+      "scientific": "Hoolock hoolock",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Malayan Giant Squirrel",
+      "scientific": "Ratufa bicolor",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Mainland Serow",
+      "scientific": "Capricornis sumatraensis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Butterflies",
+    "Forest frogs and lizards"
+  ],
+  "birds": {
+    "species_count": 150,
+    "resident": [
+      {
+        "name": "Mrs Hume's Pheasant",
+        "scientific": "Syrmaticus humiae"
+      },
+      {
+        "name": "Grey Sibia",
+        "scientific": "Heterophasia gracilis"
+      },
+      {
+        "name": "White-naped Yuhina",
+        "scientific": "Yuhina bakeri"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Common Hill Myna",
+        "scientific": "Gracula religiosa"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Great Barbet",
+        "scientific": "Psilopogon virens"
+      },
+      {
+        "name": "Golden-throated Barbet",
+        "scientific": "Psilopogon franklinii"
+      },
+      {
+        "name": "Black Eagle",
+        "scientific": "Ictinaetus malaiensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Olive-backed Pipit",
+        "scientific": "Anthus hodgsoni",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalaya and northern Asia",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Taiga Flycatcher",
+        "scientific": "Ficedula albicilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and north-east Asia",
+        "flyway": null
+      },
+      {
+        "name": "Amur Falcon",
+        "scientific": "Falco amurensis",
+        "kind": "passage_migrant",
+        "months_present": [
+          10,
+          11
+        ],
+        "comes_from": "Eastern Siberia and northern China, on the way to southern Africa",
+        "flyway": "Asian–East African Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "sources": [
+      "http://datazone.birdlife.org/index.php/site/factsheet/murlen-national-park-iba-india/text",
+      "https://en.wikipedia.org/wiki/Murlen_National_Park",
+      "https://forest.mizoram.gov.in/page/murlen-national-park",
+      "https://mizoramtourism.com/top-destination/45"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "No official closing dates are confirmed. One guide says the park shuts from July to September. Heavy rain, leeches and landslides make June to September a poor time anyway.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://forest.mizoram.gov.in/page/murlen-national-park",
+      "https://rural.tourism.gov.in/Murlen-National-Park-attraction.html",
+      "https://travelsetu.com/guide/murlen-national-park-tourism",
+      "https://theprint.in/india/mizoram-govt-urges-tourists-to-defer-travel-as-heavy-rain-causes-inundation-landslides/2985037/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Murlen village (start for the park)",
+      "lat": 23.66,
+      "lng": 93.28,
+      "zones": [
+        "Murlen forest walks"
+      ],
+      "nearest_railway": {
+        "name": "Sairang (Aizawl)",
+        "code": "SANG",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Silchar",
+        "code": "SCL",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Lengpui (Aizawl)",
+        "iata": "AJL",
+        "distance_km": null
+      },
+      "highway": "NH 6 from Aizawl to Champhai, then hill road to Murlen",
+      "nearest_town": "Champhai (35 to 65 km, as guides differ)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "06:00–16:00",
+        "months": "Oct–May",
+        "note": "Hours given by the national tourism site, with last entry at 14:00. Other guides say 09:00 to 17:00. Walks are best at first light, so agree the time with the forest staff."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Park entry, per person",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "Websites disagree. They range from free to ₹20, ₹50 and ₹100 for Indians, and ₹200 to ₹500 for foreigners. Ask when you get permission.",
+        "as_of": null
+      },
+      {
+        "item": "Mizoram Inner Line Permit, applied online, up to 15 days",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "For Indian visitors from outside the state. A 2026 travel magazine gives ₹350. An undated state tourism page gives a ₹20 form and a ₹200 fee. Check the amount on ilp.mizoram.gov.in.",
+        "as_of": null
+      }
+    ],
+    "extra_costs": "Car hire from Aizawl or Champhai, a local guide and food are extra. Foreign visitors also pay for a Protected Area Permit. A news report in October 2026 gave the fee as ₹4,000.",
+    "advance_booking_window": null,
+    "first_step": "Get your Inner Line Permit, then ask the wildlife office at Khawzawl for permission and a local guide before you drive to Murlen.",
+    "booking": {
+      "official_url": "https://forest.mizoram.gov.in/page/murlen-national-park",
+      "authority": "Khawzawl Wildlife Division (Mizoram Forest Department)",
+      "note": "The website is for information only. The wildlife office must agree to your visit first. Indians from outside Mizoram need an Inner Line Permit. Apply on ilp.mizoram.gov.in before you travel, because official pages disagree on getting it on arrival. Foreigners need a Protected Area Permit, applied for on indianfrro.gov.in after reaching India.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/mizoram/champhai/murlen-national-park",
+      "https://forest.mizoram.gov.in/page/murlen-national-park",
+      "https://forest.mizoram.gov.in/page/khawzawl-wildlife-division",
+      "https://rural.tourism.gov.in/Murlen-National-Park-attraction.html",
+      "https://mizohican.blogspot.com/2022/05/chp-878-champhai-trip-murlen-vapar.html",
+      "https://tripxl.com/blog/murlen-national-park/",
+      "https://www.gosahin.com/places-to-visit/murlen-national-park",
+      "https://indiwildlife.blogspot.com/2025/10/murlen-national-park-mizoram.html",
+      "https://mizoramtourism.com/about/4",
+      "https://aizawl.nic.in/?p=25118",
+      "https://curlytales.com/india/travel/world-tourism-day-places-in-india-that-require-inner-line-permit-how-to-apply/",
+      "https://eastmojo.com/news/2026/10/06/eastmojo-exclusive-confusion-over-pap-is-ruining-foreigners-trips-to-mizoram/",
+      "https://www.indiatodayne.in/mizoram/story/foreign-nationals-detained-in-mizoram-for-entering-without-pap-slovak-deported-russian-awaiting-exit-1366341-2026-03-27",
+      "https://tourism.mizoram.gov.in/cont/6",
+      "https://aizawl.nic.in/inner-line-permit-branch/",
+      "https://www.indiatodayne.in/mizoram/story/mizoram-cabinet-approves-new-ilp-guidelines-amid-influx-concerns-1393857-2026-05-18"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Holiday Home",
+        "address": "Vengthlang, Champhai",
+        "phone": "+91 3831 234871",
+        "website": null,
+        "note": "Town-centre hotel in Champhai. The number is from the district site."
+      },
+      {
+        "name": "Hotel Chawngthu",
+        "address": "Champhai",
+        "phone": "+91 98625 26788",
+        "website": null,
+        "note": "Hotel in Champhai named on the district site."
+      },
+      {
+        "name": "Hotel Hranga Plaza",
+        "address": "Vengthlang, Champhai",
+        "phone": "+91 98631 19341",
+        "website": null,
+        "note": "Hotel in Champhai on the state tourism list."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Tourist Lodge, Champhai",
+        "address": "Champhai",
+        "phone": "+91 3831 235866",
+        "website": "https://mizoramtourism.com/booking",
+        "note": "Government lodge with rooms and a cottage. An older page gives a different number."
+      },
+      {
+        "name": "Hlunbuang Homestay",
+        "address": "Chawngtlai, Champhai district",
+        "phone": "+91 98623 59133",
+        "website": null,
+        "note": "Village homestay on the state tourism list."
+      },
+      {
+        "name": "Education Inn",
+        "address": "Champhai",
+        "phone": "+91 3831 234377",
+        "website": null,
+        "note": "Simple inn run by the state Education Department."
+      }
+    ],
+    "sources": [
+      "https://champhai.nic.in/accommodation/",
+      "https://protocol.mizoram.gov.in/page/hotels-and-restaurants",
+      "https://tourism.mizoram.gov.in/page/list-of-hotels-other-accommodations",
+      "https://tourism.mizoram.gov.in/cont/34",
+      "https://tourism.mizoram.gov.in/post/mandatory-booking-of-tourist-lodges"
+    ]
+  },
+  "rules": [
+    "Carry your permits and photo ID",
+    "Walk only with a local guide, as it is easy to get lost in the thick forest",
+    "Stay away from the Myanmar border",
+    "No plastic, and take all your rubbish back",
+    "Speak softly near gibbons and never copy their calls",
+    "Carry food, water, warm clothes and basic medicines"
+  ],
+  "confidence_notes": "One local visitor says ordinary people may not enter without permission, so settle this with the forest office before you travel. The fee is not confirmed. Champhai is about a day's drive from Aizawl, and the last stretch to Murlen is rough. Foreigners should have the permit settled before booking flights. The park is near the Myanmar border, so check local news and official travel advice.",
+  "research_notes": "Area: Forest Department says 100 sq km notified in 2003; Wikipedia says 200 and 1991 (its text also says 100). 1991 is kept as first declaration. Distance from Aizawl 240-245 km. Champhai to Murlen: 35, 42 and 65 km in different sources. Hours 06:00-16:00, last entry 14:00 from Incredible India; others 07:00-16:00 with a Monday closure, 09:00-17:00. No official weekly closure found. Much of Mizoram rests on Sundays, not confirmed for this park. The Khawzawl wildlife officer's mobile is on a state contact list; left out because it looks personal, and directory numbers for the park (0389 2333475, 03831 235084) conflict and are unofficial. Two different Champhai lodge numbers: 03831-23866 (district, a digit short) and 03831-235866 (protocol wing, used). A forest rest house or campsite in the park is claimed only by Tripoto, so not listed. Soil Rest House number has too many digits, not used. Tiger is on old lists and left out. Golden langur on Incredible India is wrong. Blyth's Tragopan is only possible per BirdLife and Dark-rumped Swift unseen in its survey, so both left out. No checklist seen: barbets, black eagle and all three migrants are general knowledge. Bird count: more than 150. No 2026 closure or security order for Murlen found. Border pass rules at Zokhawthar affect crossing only. Scientific names, IUCN statuses, some common birds, migrant months and origins, station and airport codes and highway numbers come from general reference knowledge unless a source is named here. Second check, 31 Dec 2026: ILP price set to null: Rs 350 (magazine) against Rs 20 plus Rs 200 (state tourism page). Aizawl district page says no ILP at check gates; state tourism page lists arrival points (Vairengte, Bairabi, Sairang, Lengpui, Kanhmun). New ILP guidelines were approved on 18 May 2026, details not seen. KBA central point is 23.689, 93.331, close to ours, with an area of about 91.8 sq km. A camera-trap study (Mongabay, 2022) recorded barking deer, wild boar, clouded leopard, Assamese macaque and yellow-throated marten. No 2026 closure found."
+}

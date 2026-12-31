@@ -1,0 +1,436 @@
+{
+  "slug": "mount-manipur",
+  "name": "Mount Manipur National Park (formerly Mount Harriet)",
+  "type": "national_park",
+  "designations": [
+    "National Park",
+    "Important Bird Area",
+    "Key Biodiversity Area"
+  ],
+  "state": "Andaman and Nicobar Islands",
+  "districts": [
+    "South Andaman"
+  ],
+  "center": {
+    "lat": 11.72,
+    "lng": 92.73
+  },
+  "area_sq_km": 46.62,
+  "established": 1987,
+  "summary": "A forested hill across the harbour from Sri Vijaya Puram (Port Blair), known as Mount Harriet until it was renamed in October 2021. There is no safari here. You drive or walk up to the hilltop at about 365 m, look out over the sea and islands, watch endemic Andaman birds and butterflies, and can walk about 3 km through the forest to the Kala Pathar rocks if the path is open.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen",
+    "coastal_marine"
+  ],
+  "forest_notes": "Andaman tropical evergreen and hilltop evergreen forest with tall dipterocarp trees, and littoral forest along the rocky eastern shore.",
+  "flagship_species": [
+    "Andaman Woodpecker",
+    "Andaman Serpent Eagle",
+    "Andaman Wild Pig"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Andaman Wild Pig",
+      "scientific": "Sus scrofa andamanensis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Black-eared Flying Fox",
+      "scientific": "Pteropus melanotus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Andaman Masked Palm Civet",
+      "scientific": "Paguma larvata tytleri",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Andaman Rat",
+      "scientific": "Rattus stoicus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Water Monitor",
+    "Andaman bullfrog",
+    "Many butterflies",
+    "Forest snakes and lizards"
+  ],
+  "birds": {
+    "species_count": 122,
+    "resident": [
+      {
+        "name": "Andaman Woodpecker",
+        "scientific": "Dryocopus hodgei"
+      },
+      {
+        "name": "Andaman Drongo",
+        "scientific": "Dicrurus andamanensis"
+      },
+      {
+        "name": "Andaman Treepie",
+        "scientific": "Dendrocitta bayleii"
+      },
+      {
+        "name": "Andaman Serpent Eagle",
+        "scientific": "Spilornis elgini"
+      },
+      {
+        "name": "Andaman Green Pigeon",
+        "scientific": "Treron chloropterus"
+      },
+      {
+        "name": "Andaman Wood Pigeon",
+        "scientific": "Columba palumboides"
+      },
+      {
+        "name": "Andaman Cuckoo-Dove",
+        "scientific": "Macropygia rufipennis"
+      },
+      {
+        "name": "Andaman Bulbul",
+        "scientific": "Brachypodius fuscoflavescens"
+      },
+      {
+        "name": "Andaman Coucal",
+        "scientific": "Centropus andamanensis"
+      },
+      {
+        "name": "White-headed Starling",
+        "scientific": "Sturnia erythropygia"
+      },
+      {
+        "name": "Long-tailed Parakeet",
+        "scientific": "Psittacula longicauda"
+      },
+      {
+        "name": "Red-breasted Parakeet",
+        "scientific": "Psittacula alexandri"
+      },
+      {
+        "name": "Asian Glossy Starling",
+        "scientific": "Aplonis panayensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Brown Shrike",
+        "scientific": "Lanius cristatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and north-east Asia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Asian Brown Flycatcher",
+        "scientific": "Muscicapa dauurica",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and north-east Asia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Forest Wagtail",
+        "scientific": "Dendronanthus indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Eastern Asia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Arctic Warbler",
+        "scientific": "Phylloscopus borealis",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Northern Siberia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Northern Asia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Barn Swallow",
+        "scientific": "Hirundo rustica",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Northern Asia",
+        "flyway": "East Asian–Australasian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/mount-harriet-national-park-iba-india",
+      "https://www.keybiodiversityareas.org/site/factsheet/18012",
+      "https://forest.and.nic.in/Forest_upload/file.php?id=Mjgy",
+      "https://tourism.andamannicobar.gov.in/userpages/admin/docuploads/1758531821_Bird%20watching%20trail%2019.09.2025.pdf",
+      "https://en.wikipedia.org/wiki/List_of_birds_of_the_Andaman_and_Nicobar_Islands"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is published. Forest paths are slippery in the rains, from about May to October, and can have leeches at any time of year.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/andaman-and-nicobar-islands/sri-vijaya-puram/mount-manipur-national-park",
+      "https://tourism.andamannicobar.gov.in/experience_details.php?data=1W4vfH8EHFGlj2zM0K9ejzIP39hB5H5v1g-3wMG1rWpKoNc8lEF38HE"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Hilltop viewpoint, reached from Bambooflat and Hope Town",
+      "lat": 11.72,
+      "lng": 92.73,
+      "zones": [
+        "Hilltop viewpoint and guest house",
+        "Kala Pathar path",
+        "Madhuban path"
+      ],
+      "nearest_railway": null,
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Veer Savarkar International, Sri Vijaya Puram (Port Blair)",
+        "iata": "IXZ",
+        "distance_km": 55
+      },
+      "highway": "NH 4 (Andaman Trunk Road), then the hill road",
+      "nearest_town": "Bambooflat. It is about 55 km by road from Port Blair, or about 15 km using the ferry from Chatham wharf to Bambooflat. There is no railway in the islands."
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "No booking is needed. Take the ferry from Chatham wharf to Bambooflat, hire a vehicle there and pay at the park gate.",
+    "slots": [
+      {
+        "name": "Day visit to the hilltop",
+        "time": "07:00–17:00",
+        "months": "All year",
+        "note": "Go early for birds and clear views."
+      },
+      {
+        "name": "Walk to Kala Pathar",
+        "time": null,
+        "months": "Best Nov–Apr",
+        "note": "About 3 km through forest from the hilltop. Rated easy. Ask at the gate if the path is open."
+      },
+      {
+        "name": "Long trek between the hilltop and Madhuban",
+        "time": null,
+        "months": "Best Nov–Apr",
+        "note": "About 16 km and hard going, so not for small children. Visitors in January 2026 said forest trekking was not allowed. Ask the forest staff first, and do not go without a guide."
+      }
+    ],
+    "prices": [
+      {
+        "item": "National park or sanctuary entry, per adult per day",
+        "indian_inr": 50,
+        "foreigner_inr": 500,
+        "note": "Paid at the forest office or the gate. Many travel sites quote ₹25 for Indians and ₹250 for foreigners, which may be older rates.",
+        "as_of": "Forest Department fee list, undated"
+      },
+      {
+        "item": "Entry for a child, per day",
+        "indian_inr": 0,
+        "foreigner_inr": 200,
+        "note": "Free for Indian children aged 5 to 12. The foreign child rate is for children up to 12.",
+        "as_of": "Forest Department fee list, undated"
+      },
+      {
+        "item": "Car or jeep entry, per day",
+        "indian_inr": 30,
+        "foreigner_inr": 30,
+        "note": "Two-wheelers ₹20, buses and trucks ₹100.",
+        "as_of": "Forest Department fee list, undated"
+      }
+    ],
+    "extra_costs": "The ferry, the vehicle up the hill and any guide cost extra. Some travel sites also list a camera fee of ₹25.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://forest.and.nic.in/WebPages/EntryPermit.html",
+      "authority": "Department of Environment and Forests, Andaman and Nicobar Administration",
+      "note": "The link is the Forest Department's page on permits and fees. It does not sell tickets online. The entry permit is given at the forest office or the gate when you pay. Carry photo ID for everyone.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://forest.and.nic.in/WebPages/EntryPermit.html",
+      "https://www.incredibleindia.gov.in/en/andaman-and-nicobar-islands/sri-vijaya-puram/mount-manipur-national-park",
+      "https://southandaman.nic.in/tourist-place/mount-harriet/",
+      "https://forest.and.nic.in/Forest_upload/file.php?id=Mjgy",
+      "https://www.tripadvisor.com/Attraction_Review-g297584-d2369429-Reviews-Mount_Manipur_National_Park-Port_Blair_South_Andaman_Island_Andaman_and_Nicobar_I.html",
+      "https://andamanchronicle.net/birding-trekking-programme-organised-at-mt-manipur-as-part-of-72nd-wildlife-week/",
+      "https://www.trawell.in/andaman-nicobar/andaman-islands/mount-harriet-national-park-port-blair"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Welcomhotel Bay Island",
+        "address": "Marine Hill, Port Blair 744101",
+        "phone": "+91 3192 234101",
+        "website": null,
+        "note": "Harbour-side hotel in the city. The number comes from a hotel directory, so check it."
+      },
+      {
+        "name": "Sinclairs Bayview",
+        "address": "South Point, Port Blair 744106",
+        "phone": "+91 3192 227937",
+        "website": null,
+        "note": "Sea-facing hotel in the city. The number comes from a hotel directory, so check it."
+      },
+      {
+        "name": "Peerless Sarovar Portico",
+        "address": "Corbyn's Cove Road, Port Blair 744101",
+        "phone": "+91 3192 229311",
+        "website": null,
+        "note": "Beach hotel at Corbyn's Cove. The number comes from a hotel directory, so check it."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Andaman Residency",
+        "address": "J N Road, Goalghar, Port Blair 744101",
+        "phone": "+91 3192 242200",
+        "website": null,
+        "note": "City hotel. The number comes from a hotel directory, so check it."
+      },
+      {
+        "name": "Hotel Hari International",
+        "address": "Bhathu Basti, Garacharma, Port Blair 744105",
+        "phone": "+91 3192 251234",
+        "website": null,
+        "note": "Hotel on the south side of the city. The number comes from a hotel directory, so check it."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Megapode Resort (ANIIDCO)",
+        "address": "Sri Vijaya Puram (Port Blair)",
+        "phone": "+91 3192 231664",
+        "website": "https://aniidco.and.nic.in/megapode-resort.php",
+        "note": "Government resort in the city. The number is the ANIIDCO reservation line."
+      },
+      {
+        "name": "Forest Guest House, Mount Manipur",
+        "address": "On the hilltop inside the park",
+        "phone": null,
+        "website": null,
+        "note": "Day visitors can rest here. Ask the Forest Department at Haddo if overnight stays are allowed."
+      }
+    ],
+    "sources": [
+      "https://www.northstarmeetingsgroup.com/Meeting-Event-Venues/Port-Blair-India/Convention-Hotel/Welcomhotel-Bay-Island-p56496756",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Port-Blair-India/Convention-Hotel/Sinclairs-Bay-View-p2539085",
+      "https://www.northstarmeetingsgroup.com/Meeting-Event-Venues/Port-Blair-India/Convention-Hotel/Peerless-Sarovar-Portico-Port-Blair-p52760590",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Port-Blair-India/Convention-Hotel/Andaman-Residency-p4398750",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Port-Blair-India/Convention-Hotel/Hotel-Hari-International-p4390365",
+      "https://aniidco.and.nic.in/megapode-resort.php",
+      "https://tourism.andamannicobar.gov.in/accommodation.php",
+      "https://southandaman.nic.in/tourist-place/mount-harriet/"
+    ]
+  },
+  "rules": [
+    "Carry photo ID for the entry permit",
+    "Stay on the marked paths",
+    "Leave the park before closing time",
+    "Take all plastic and litter back with you",
+    "Do not pick plants or catch butterflies"
+  ],
+  "confidence_notes": "The Forest Department's fee list has no date, and travel sites quote lower fees, so carry some extra cash. Visitors in January 2026 said trekking through the forest was not allowed. Ask at the gate before you set out on any path. Check the last ferry back from Bambooflat when you cross.",
+  "research_notes": "Coordinates, highway number, scientific names and IUCN categories are general reference knowledge, not read on a cited page. Name: renamed 17 Oct 2021; tourism site still files it under both names. Area 46.62 sq km (Forest Dept plan); Incredible India and Wikipedia's 4.62 looks like a slip. Established: 1987 is from Wikipedia's national park list; other dates seen are 1969, 1979 and 1996. Bird count: Forest plan 122, KBA 86 and Incredible India 'over 90'. Peak height 365 m (district) or 383 m. Fees 50/500 are on the Forest Department page for 'other' sanctuaries and parks (outside the marine and small-island group); page undated and read only as quoted text. Hours 07:00–17:00 are from Incredible India; the forest plan says sunrise to sunset. The plan also says visitors are accompanied by Range staff, not confirmed in practice. Permit conflict: the tourism site says no special permit, the Forest Department issues an entry permit at the gate; treated as the same thing. January 2026 Tripadvisor review says the forest trek was prohibited; the Forest Division ran a birding and trekking event there on 5 Oct 2026. Feral elephants are mentioned in older sources and left out. Migrants are regional winter visitors, not confirmed for this park. Airport distance 55 km is the road figure from Port Blair. Checked 31 Dec 2026: Centre matches Wikipedia (11.716, 92.734). Fees 50/500/200 and vehicles 20/30/100 seen quoted from the Forest Department permit page; the older Citizen Charter lists Rs 20 for a car. January 2026 trek ban made plainer in the slot and confidence note; whether it still holds is not known. Leech wording widened from reviews."
+}

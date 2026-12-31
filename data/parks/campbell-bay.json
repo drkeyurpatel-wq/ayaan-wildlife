@@ -1,0 +1,370 @@
+{
+  "slug": "campbell-bay",
+  "name": "Campbell Bay National Park",
+  "type": "national_park",
+  "designations": [
+    "National Park",
+    "Part of the Great Nicobar Biosphere Reserve",
+    "Important Bird Area"
+  ],
+  "state": "Andaman and Nicobar Islands",
+  "districts": [
+    "Nicobar"
+  ],
+  "center": {
+    "lat": 7.11,
+    "lng": 93.76
+  },
+  "area_sq_km": 426.23,
+  "established": 1992,
+  "summary": "A remote rainforest park in the north of Great Nicobar, India's southernmost large island. This is not an easy family trip. It takes more than a day by ship from Port Blair, there is no safari, and you may enter the forest only with a forest guide or official approval. Most visitors stay in Campbell Bay town and go on guided nature and bird walks if the forest office agrees.",
+  "alert": "Since March 2026, visitors have needed a tribal pass for the road south to Indira Point and Galathea Bay, and police cases have been filed over visits there. This was still so in late April, and we know of no change since. Do not plan on going there. Ask the administration what is open to visitors before you book a ship or helicopter.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "mangrove",
+    "coastal_marine"
+  ],
+  "forest_notes": "Tropical evergreen rainforest with tree ferns and ground orchids, and mangroves and coastal forest near the shore.",
+  "flagship_species": [
+    "Nicobar Long-tailed Macaque",
+    "Nicobar Megapode",
+    "Nicobar Treeshrew"
+  ],
+  "mammals": [
+    {
+      "name": "Nicobar Long-tailed Macaque",
+      "scientific": "Macaca fascicularis umbrosa",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nicobar Treeshrew",
+      "scientific": "Tupaia nicobarica",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Nicobar Shrew",
+      "scientific": "Crocidura nicobarica",
+      "iucn": "CR",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Dugong",
+      "scientific": "Dugong dugon",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Saltwater Crocodile",
+    "Water Monitor",
+    "Robber Crab (Coconut Crab)",
+    "Reticulated Python",
+    "Leatherback Turtle",
+    "Olive Ridley Turtle"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Nicobar Megapode",
+        "scientific": "Megapodius nicobariensis"
+      },
+      {
+        "name": "Nicobar Parakeet",
+        "scientific": "Psittacula caniceps"
+      },
+      {
+        "name": "Nicobar Pigeon",
+        "scientific": "Caloenas nicobarica"
+      },
+      {
+        "name": "Nicobar Sparrowhawk",
+        "scientific": "Accipiter butleri"
+      },
+      {
+        "name": "Great Nicobar Serpent Eagle",
+        "scientific": "Spilornis klossi"
+      },
+      {
+        "name": "Nicobar Imperial Pigeon",
+        "scientific": "Ducula nicobarica"
+      },
+      {
+        "name": "Hooded Pitta",
+        "scientific": "Pitta sordida"
+      },
+      {
+        "name": "White-headed Starling",
+        "scientific": "Sturnia erythropygia"
+      },
+      {
+        "name": "Andaman Boobook",
+        "scientific": "Ninox affinis"
+      },
+      {
+        "name": "Andaman Wood Pigeon",
+        "scientific": "Columba palumboides"
+      },
+      {
+        "name": "White-bellied Sea Eagle",
+        "scientific": "Icthyophaga leucogaster"
+      },
+      {
+        "name": "Pacific Reef Heron",
+        "scientific": "Egretta sacra"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Whimbrel",
+        "scientific": "Numenius phaeopus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Common Sandpiper",
+        "scientific": "Actitis hypoleucos",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Northern Asia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Pacific Golden Plover",
+        "scientific": "Pluvialis fulva",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberian tundra",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Brown Shrike",
+        "scientific": "Lanius cristatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and north-east Asia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Northern Asia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Barn Swallow",
+        "scientific": "Hirundo rustica",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Northern Asia",
+        "flyway": "East Asian–Australasian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/great-nicobar-little-nicobar-iba-india",
+      "https://www.keybiodiversityareas.org/en/site/factsheet/18004",
+      "https://en.wikipedia.org/wiki/Campbell_Bay_National_Park",
+      "https://www.outlookindia.com/traveller/10-reasons-to-visit-the-lesser-known-campbell-bay-national-park-in-andaman-and-nicobar-islands",
+      "https://en.wikipedia.org/wiki/List_of_birds_of_the_Andaman_and_Nicobar_Islands"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "No official closing dates are published. Tourism officials suggest October to May. Rough seas can stop ships at other times.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://tourism.andamannicobar.gov.in/nature_details.php?data=QNbT3umatM3ZgaFnjvenN2tHND3wx8TgYEu5G0XSA9pSlTPfTKCcnsVQ",
+      "https://tourism.andamannicobar.gov.in/islands_details.php?data=1A_fv7wQnEtktZBNDZKLd_AcTLFJWy_Qd3l-2-b0WxzUY9nxBWR0k26Z"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Campbell Bay town (arrange forest permission here)",
+      "lat": 7.0,
+      "lng": 93.93,
+      "zones": [
+        "Guided forest walks, if approved"
+      ],
+      "nearest_railway": null,
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Veer Savarkar International, Sri Vijaya Puram (Port Blair)",
+        "iata": "IXZ",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Campbell Bay. From Port Blair the ship takes about 31 to 36 hours, and longer if it stops at other islands. A small helicopter service has very few seats. There is no railway in the islands."
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Ask the administration in Port Blair which permit you need, before you book a ship or helicopter seat. Then see the forest office in Campbell Bay for permission and a guide.",
+    "slots": [
+      {
+        "name": "Guided forest or bird walk",
+        "time": "07:00–17:00",
+        "months": "Oct–May",
+        "note": "These are the hours given by the tourism department. Entry is only with a forest guide or official approval, and permission is not certain."
+      }
+    ],
+    "prices": [
+      {
+        "item": "National park or sanctuary entry, per adult per day",
+        "indian_inr": 50,
+        "foreigner_inr": 500,
+        "note": "Paid at the forest office or the gate. This is the general rate for national parks. One travel guide says there is no fee here, so ask the forest office.",
+        "as_of": "Forest Department fee list, undated"
+      },
+      {
+        "item": "Entry for a child, per day",
+        "indian_inr": 0,
+        "foreigner_inr": 200,
+        "note": "Free for Indian children aged 5 to 12. The foreign child rate is for children up to 12.",
+        "as_of": "Forest Department fee list, undated"
+      }
+    ],
+    "extra_costs": "The ship or helicopter, guide, vehicle and room all cost extra. No official guide rate is published.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://forest.and.nic.in/WebPages/EntryPermit.html",
+      "authority": "Department of Environment and Forests, Andaman and Nicobar Administration",
+      "note": "The link is the Forest Department's page on permits and fees. You cannot book a visit online. The tourism department says Indian and foreign visitors both need a permit for Great Nicobar, but other official pages differ. Get the answer in writing before you travel.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://forest.and.nic.in/WebPages/EntryPermit.html",
+      "https://tourism.andamannicobar.gov.in/nature_details.php?data=QNbT3umatM3ZgaFnjvenN2tHND3wx8TgYEu5G0XSA9pSlTPfTKCcnsVQ",
+      "https://tourism.andamannicobar.gov.in/nature_details.php?data=l17ICwq3HVrn1Foeglbfc4JLv1_f7a1-H6UWCZ3vVx_tlzS5MVz6ETGt",
+      "https://nicobars.andaman.nic.in/how-to-reach/",
+      "https://tourism.andamannicobar.gov.in/userpages/admin/whatsnewfile/2026030570Restricted%20Area%20Permit.pdf",
+      "https://go2andaman.com/great-nicobar/",
+      "https://andamansheekha.com/154624/",
+      "https://andamansheekha.com/155237/",
+      "https://nicobartimes.com/local-news/indira-point-travel-curbs-not-new-de-notification-of-tribal-reserve-stretch-the-only-solution/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "APWD Guest House, Campbell Bay",
+        "address": "Campbell Bay, Great Nicobar",
+        "phone": null,
+        "website": "https://raga.andamannicobar.gov.in/room-rent",
+        "note": "Government guest house. It has been listed as under repair, so confirm before you travel."
+      },
+      {
+        "name": "Panchayat Guest House, Campbell Bay",
+        "address": "Campbell Bay, Great Nicobar",
+        "phone": null,
+        "website": "https://raga.andamannicobar.gov.in/room-rent",
+        "note": "Local council guest house used by tourists. Reserve your beds before you leave Port Blair."
+      }
+    ],
+    "sources": [
+      "https://raga.andamannicobar.gov.in/room-rent",
+      "https://apwd.and.nic.in/LeftMenu/GuestHouses.htm",
+      "https://go2andaman.com/great-nicobar/"
+    ]
+  },
+  "rules": [
+    "Never enter a tribal reserve, and do not photograph or approach tribal people",
+    "Go into the forest only with a forest guide or official approval",
+    "Do not swim near creeks and river mouths, because crocodiles live here",
+    "Do not collect shells, coral, crabs or plants",
+    "Carry photo ID and all permits at all times",
+    "Take all plastic and litter back with you"
+  ],
+  "confidence_notes": "Official pages disagree on who needs a permit, and foreign visitors may not be allowed on the government ship this far south. Forest permission can be refused after you arrive. Ships and helicopters often change their timings, so keep several spare days. This remote trip does not suit small children.",
+  "research_notes": "Coordinates, highway number, scientific names and IUCN categories are general reference knowledge, not read on a cited page. Is it open? Tourists allowed on Great Nicobar since January 2023 (Outlook Traveller, 14 Aug 2023); tourism department park page says open all days 07:00–17:00 with forest guides or official approval. A travel site says permits are rarely granted to casual tourists. Permit conflict: tourism page wants a permit for Indians and foreigners; Nicobar district page exempts Campbell Bay from the landing permit; shipping citizen charter exempts Campbell Bay from the tribal pass; the March 2026 RAP notice frees 29 islands for foreigners, with Great Nicobar on the list as given by go2andaman, but still requires separate approval for forests, sanctuaries and tribal reserves. go2andaman says ships do not take foreigners beyond Hut Bay. Indira Point curbs: FIR in March 2026, tribal pass run by the SDM office, reported April 2026; no later update found, so recheck before publishing changes. Much of the island's coast is tribal reserve, so no beach or village is suggested. Ship time: 31–36 hours, 24–32 hours, or 4–5 days in different sources. No phone is given: 03193-264264 is quoted both for the Assistant Commissioner and, with other digits, for the APWD guest house. Fee is the general Forest Department rate, not confirmed for this park. Migrants are regional winter visitors. The large Great Nicobar development project may change access. Hooded Pitta was photographed at Campbell Bay (2025). Macaque status is that of the subspecies. Checked 31 Dec 2026: Tribal pass rule confirmed in three local reports (March to 21 April 2026); no later update found, and the alert now says so. Hours, guide rule and permit for Indians and foreigners confirmed on the tourism page. Fee 50/500 is the general rate only."
+}

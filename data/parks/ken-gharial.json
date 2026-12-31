@@ -1,0 +1,298 @@
+{
+  "slug": "ken-gharial",
+  "name": "Ken Gharial Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary"
+  ],
+  "state": "Madhya Pradesh",
+  "districts": [
+    "Chhatarpur",
+    "Panna"
+  ],
+  "center": {
+    "lat": 24.89,
+    "lng": 80.08
+  },
+  "area_sq_km": 45.2,
+  "established": 1981,
+  "summary": "Ken Gharial Sanctuary follows the Ken river below Raneh Falls, about 20 km from Khajuraho. You buy a ticket at the Raneh Falls gate, look into the deep granite canyon, then drive a few kilometres of forest road with a forest guide to viewpoints over the river. It was made for gharials, but very few are left and many visitors see none. Come for the canyon, and treat a gharial or crocodile as a bonus.",
+  "forest_types": [
+    "dry_deciduous",
+    "wetland"
+  ],
+  "forest_notes": "Dry forest beside the Ken river, with a canyon of pink, grey and black granite about 5 km long and 30 m deep.",
+  "flagship_species": [
+    "Gharial",
+    "Mugger Crocodile",
+    "Egyptian Vulture"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Grey Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    }
+  ],
+  "reptiles_and_others": [
+    "Gharial (very few, often not seen)",
+    "Mugger Crocodile"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Egyptian Vulture",
+        "scientific": "Neophron percnopterus"
+      },
+      {
+        "name": "Indian Vulture",
+        "scientific": "Gyps indicus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Himalayan Griffon",
+        "scientific": "Gyps himalayensis",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya and Tibetan Plateau",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://roundglasssustain.com/travel/ken-gharial-sanctuary-guide",
+      "https://datazone.birdlife.org/site/factsheet/panna-national-park-iba-india/text"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "The gharial area closes in the monsoon, about July to September. Exact dates are not published",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": "Wednesday afternoon, from 12:00",
+    "partly_open": {
+      "months": [
+        7,
+        8,
+        9
+      ],
+      "what": "Raneh Falls viewpoints"
+    },
+    "sources": [
+      "https://www.mptourism.com/raneh-falls-near-khajuralo-and-panna.html",
+      "https://roundglasssustain.com/travel/ken-gharial-sanctuary-guide"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Raneh Falls gate",
+      "lat": 24.88,
+      "lng": 80.04,
+      "zones": [
+        "Raneh Falls canyon viewpoints",
+        "Forest road to the Ken river viewpoints"
+      ],
+      "nearest_railway": {
+        "name": "Khajuraho",
+        "code": "KURJ",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Satna Junction",
+        "code": "STA",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Khajuraho",
+        "iata": "HJR",
+        "distance_km": 20
+      },
+      "highway": "Off NH 39",
+      "nearest_town": "Khajuraho (about 20 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "walking"
+    ],
+    "first_step": "Buy your ticket at the Raneh Falls gate and take a forest guide there.",
+    "slots": [
+      {
+        "name": "Open hours",
+        "time": "06:00–18:00",
+        "months": "October to June",
+        "note": "Wednesday until 12:00 only. Arrive before 17:00."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry on foot",
+        "indian_inr": 50,
+        "foreigner_inr": null,
+        "note": "Per person.",
+        "as_of": "MP Tourism guide, about 2024"
+      },
+      {
+        "item": "Car entry",
+        "indian_inr": 300,
+        "foreigner_inr": null,
+        "note": "Per car. Some visitors report paying more.",
+        "as_of": "MP Tourism guide, about 2024"
+      },
+      {
+        "item": "Two-wheeler entry",
+        "indian_inr": 100,
+        "foreigner_inr": null,
+        "note": null,
+        "as_of": "Older Panna Tiger Reserve page, about 2021"
+      },
+      {
+        "item": "Guide",
+        "indian_inr": 125,
+        "foreigner_inr": null,
+        "note": "A guide is needed for the forest road. Some visitors paid 150.",
+        "as_of": "Older Panna Tiger Reserve page, about 2021"
+      }
+    ],
+    "extra_costs": "You can use your own car or a hired auto or taxi from Khajuraho. Agree the waiting time and fare before you leave.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Panna Tiger Reserve, Madhya Pradesh Forest Department",
+      "note": "There is no confirmed online ticket for this sanctuary. Tickets are sold at the Raneh Falls gate. Panna Tiger Reserve office: 07732-252135. State tourism helpline: 1800 233 7777.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.mptourism.com/raneh-falls-near-khajuralo-and-panna.html",
+      "https://roundglasssustain.com/travel/ken-gharial-sanctuary-guide",
+      "https://www.pannatigerreserve.in/tourism/tourist_info.htm",
+      "https://www.pannatigerreserve.in/How%20to%20visit%20park.htm",
+      "https://www.pannatigerreserve.in/contact.htm",
+      "https://www.incredibleindia.gov.in/en/madhya-pradesh/khajuraho/raneh-falls",
+      "https://www.lonelyplanet.com/points-of-interest/ken-gharial-sanctuary/1294282"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The LaLiT Temple View Khajuraho",
+        "address": "Opposite Circuit House, Khajuraho 471606, Madhya Pradesh",
+        "phone": "+91 7686 272111",
+        "website": "https://www.thelalit.com/the-lalit-khajuraho/contact-us/",
+        "note": "Hotel near the Western Group of Temples."
+      },
+      {
+        "name": "Clarks Khajuraho",
+        "address": "Bamitha Road, Khajuraho Airport Area, Khajuraho 471606, Madhya Pradesh",
+        "phone": "07686-297002",
+        "website": "https://www.hotelclarks.com/khajuraho/contact-us.html",
+        "note": "Hotel on the airport road."
+      }
+    ],
+    "budget": [
+      {
+        "name": "MPT Payal",
+        "address": "Bypass, Rajnagar Road, Khajuraho 471606, Madhya Pradesh",
+        "phone": "+91 78801 08584",
+        "website": "https://mpstdc.com/accommodation/Khajuraho/MPT-Payal-Khajuraho",
+        "note": "State tourism hotel near the Western Group of Temples."
+      },
+      {
+        "name": "MPT Jhankar",
+        "address": "Khajuraho Airport Road, Sevagram, Khajuraho 471606, Madhya Pradesh",
+        "phone": "+91 78801 08586",
+        "website": "https://mpstdc.com/accommodation/Khajuraho/MPT-Jhankar-Khajuraho",
+        "note": "State tourism hotel in Khajuraho."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Raneh Falls Eco Jungle Camp",
+        "address": "Raneh Falls, Chhatarpur district, Madhya Pradesh",
+        "phone": "93403 24473",
+        "website": "https://ecotourism.mponline.gov.in/destinations/explore/raneh-falls",
+        "note": "Three cottages run by the state eco-tourism board, right by the falls. Bookings help: 0755-6720200."
+      },
+      {
+        "name": "Jungle Joy Homestay",
+        "address": "Basata village, near Khajuraho, Madhya Pradesh",
+        "phone": null,
+        "website": "https://www.mptourism.com/rtm_village_detail.php?village_id=basata",
+        "note": "Village homestay promoted by the state tourism board. Helpline: 1800 233 7777."
+      }
+    ],
+    "sources": [
+      "https://www.thelalit.com/the-lalit-khajuraho/contact-us/",
+      "https://www.hotelclarks.com/khajuraho/contact-us.html",
+      "https://mpstdc.com/accommodation/Khajuraho/MPT-Payal-Khajuraho",
+      "https://mpstdc.com/accommodation/Khajuraho/MPT-Jhankar-Khajuraho",
+      "https://ecotourism.mponline.gov.in/destinations/explore/raneh-falls",
+      "https://www.mptourism.com/rtm_village_detail.php?village_id=basata"
+    ]
+  },
+  "rules": [
+    "Stay behind the railings at the canyon",
+    "Never swim or wade in the river",
+    "Take a forest guide on the forest road",
+    "Hold children by the hand near the edge",
+    "No littering"
+  ],
+  "confidence_notes": "Prices are from about 2021 to 2024 and visitors have paid different amounts, so ask for the full car and guide price at the gate. The fee for foreign visitors is not confirmed. MP Tourism says the sanctuary closes in the monsoon, but another guide says it stays open all year. From July to September, plan only for the falls and phone first. A boat ride is mentioned on some pages, so do not count on it.",
+  "research_notes": "Centre from Wikipedia; Raneh Falls 24.88, 80.04 used for the ticket gate. Run by Panna Tiger Reserve. Hours and prices of 50 per person and 300 per car: MP Tourism blog (about August 2024). Hours 06:00-18:00 with last entry 17:00 also in the Roundglass guide (September 2023). Incredible India says only 'daylight hours'. Reviewers report cars 300 to 600. Lonely Planet says no extra ticket for the gharial area. The falls are said to be free with a full Panna round permit; not shown as it is old. July to September: partly_open for the falls rests on tourism pages and visitor reviews that praise the falls in the rains and on one 2016 review that found the gharial side shut. Gharial count: Down to Earth (old) gave 10 adults; no recent count found. The Ken-Betwa dam upstream is under way and may change the river. No bird checklist or eBird hotspot was found: vultures are from the Roundglass guide, peafowl from visitor reviews. Mammals come from visitor reviews. An older reserve page gives a different camp phone, 94247 91283; the eco-tourism portal number is used. Clarks also lists 079 0990 2902. NH 39 taken from the Panna record. CHECK 2026-12-31: Minibus price removed: the old reserve page gives 600 under Pandav Falls in one version and Raneh in another. Guide fee: 125 on the reserve page and a recent review, 150 in others. Payal and Jhankar phones replaced with the property numbers on the state hotel site (old landlines not seen there). Wednesday 12:00 close, 50 and 300 fees and the monsoon closure confirmed on MP Tourism. MP Tourism mentions a seasonal boat ride; not confirmed. A 2026 review says no gharials are left; summary already warns. No closure linked to the dam work found."
+}

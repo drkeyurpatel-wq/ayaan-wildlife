@@ -1,0 +1,317 @@
+{
+  "slug": "rollapadu",
+  "name": "Rollapadu Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Key Biodiversity Area"
+  ],
+  "state": "Andhra Pradesh",
+  "districts": [
+    "Nandyal"
+  ],
+  "center": {
+    "lat": 15.74,
+    "lng": 78.37
+  },
+  "area_sq_km": 6.14,
+  "established": 1988,
+  "summary": "Rollapadu is a small, open grassland where blackbuck graze and harriers hunt in winter. It was set up in 1988 to protect the Great Indian Bustard, but that bird has not been seen here for years, so do not come expecting it. Visitors ride through the grassland with forest staff, walk and birdwatch. You can also stay in simple forest department cottages, with meals and the safari included.",
+  "forest_types": [
+    "grassland",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Gently rolling dry grassland with patches of thorn scrub, in a low-rainfall area between Kurnool and Nandyal.",
+  "flagship_species": [
+    "Blackbuck",
+    "Indian Wolf",
+    "Montagu's Harrier"
+  ],
+  "mammals": [
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Russell's viper",
+    "Indian cobra",
+    "Saw-scaled viper",
+    "Bengal monitor"
+  ],
+  "birds": {
+    "species_count": 132,
+    "resident": [
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Short-toed Snake Eagle",
+        "scientific": "Circaetus gallicus"
+      },
+      {
+        "name": "Indian Courser",
+        "scientific": "Cursorius coromandelicus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Montagu's Harrier",
+        "scientific": "Circus pygargus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Demoiselle Crane",
+        "scientific": "Grus virgo",
+        "kind": "winter_visitor",
+        "months_present": [
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greater Flamingo",
+        "scientific": "Phoenicopterus roseus",
+        "kind": "winter_visitor",
+        "months_present": [
+          12,
+          1,
+          2
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rollapadu_Wildlife_Sanctuary",
+      "https://www.keybiodiversityareas.org/site/factsheet/18029",
+      "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/two-wildlife-sanctuaries-fail-to-fulfil-purpose-in-ap-1888613"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": null,
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://nstr.co.in/rollapadu-jungle-safari/",
+      "https://www.incredibleindia.gov.in/en/andhra-pradesh/kurnool/rollapadu-wildlife-sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Rollapadu forest camp and visitor entrance",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Grassland safari",
+        "Birdwatching walks"
+      ],
+      "nearest_railway": {
+        "name": "Nandyal Junction",
+        "code": "NDL",
+        "distance_km": 40
+      },
+      "major_railway": {
+        "name": "Kurnool City",
+        "code": "KRNT",
+        "distance_km": 45
+      },
+      "nearest_airport": {
+        "name": "Kurnool Airport (Orvakal)",
+        "iata": "KJB",
+        "distance_km": null
+      },
+      "highway": "NH 40 (Kurnool–Nandyal), then local roads through Midthur",
+      "nearest_town": "Nandikotkur"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Day visit",
+        "time": "07:00–18:00",
+        "months": "All year",
+        "note": "Early morning and late afternoon are best for birds and blackbuck. One travel guide gives 09:00 to 18:30, so ask before an early start."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Cottage package for two, one night, with meals and grassland safari",
+        "indian_inr": 4500,
+        "foreigner_inr": null,
+        "note": "Another page on the same official site still shows ₹4,000. An extra person is ₹1,500.",
+        "as_of": "Official site, seen December 2026"
+      },
+      {
+        "item": "Shared room package, per person, with meals and grassland ride",
+        "indian_inr": 1500,
+        "foreigner_inr": null,
+        "note": "Non-AC shared room.",
+        "as_of": "Official site, seen December 2026"
+      }
+    ],
+    "extra_costs": "Day visitors may pay a small entry fee, a camera fee and a safari charge at the camp. No current official amount is published, so ask first and carry cash.",
+    "advance_booking_window": null,
+    "first_step": "Call the forest camp to book a cottage or ask about a day safari.",
+    "booking": {
+      "official_url": "https://rollapadu.nstr.co.in/booking/",
+      "authority": "Andhra Pradesh Forest Department (Project Tiger Circle, Srisailam)",
+      "note": "The overnight packages include the grassland safari. Check-in is 12:00 and check-out is 11:00. For a day visit without a room, phone the camp first on 77021 07892.",
+      "confirmed_official": true,
+      "online": true
+    },
+    "sources": [
+      "https://rollapadu.nstr.co.in/booking/",
+      "https://rollapadu.nstr.co.in/shop/",
+      "https://rollapadu.nstr.co.in/product/rollapadu-wildlife-sanctuary-package-1/",
+      "https://nstr.co.in/rollapadu-jungle-safari/",
+      "https://nstr.co.in/stay-in-jungle-camps/",
+      "https://nstr.co.in/old-rollapadu-jungle-safari/",
+      "https://www.incredibleindia.gov.in/en/andhra-pradesh/kurnool/rollapadu-wildlife-sanctuary",
+      "https://www.trawell.in/andhra/kurnool/rollapadu-wildlife-sanctuary"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Suraj Grand Hotel",
+        "address": "Nandyal Bus Stand Road, Srinivasa Nagar, opposite the Municipal Office, Nandyal, Andhra Pradesh 518501",
+        "phone": null,
+        "website": null,
+        "note": "City hotel in Nandyal, about 40 km away."
+      },
+      {
+        "name": "Hotel DR Indraaprasthaa",
+        "address": "Padmavati Nagar Road, Nandyal, Andhra Pradesh 518501",
+        "phone": null,
+        "website": null,
+        "note": "City hotel in Nandyal, about 40 km away."
+      },
+      {
+        "name": "Hotel Shobha",
+        "address": "2-415 N.K. Road, near Padmavathi Nagar, Nandyal, Andhra Pradesh 518501",
+        "phone": null,
+        "website": null,
+        "note": "City hotel about 3 km from Nandyal station."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Rollapadu forest camp",
+        "address": "Rollapadu Wildlife Sanctuary, Midthur mandal, Nandyal district, Andhra Pradesh",
+        "phone": "+91 77021 07892",
+        "website": "https://rollapadu.nstr.co.in/booking/",
+        "note": "Forest department cottages and shared rooms at the sanctuary. Meals and the grassland safari are included."
+      }
+    ],
+    "sources": [
+      "https://rollapadu.nstr.co.in/booking/",
+      "https://nstr.co.in/rollapadu-jungle-safari/",
+      "https://www.kayak.com/Nandyal-Hotels-Suraj-Grand-Hotel.2992178.ksp",
+      "https://www.expedia.com/Nandyal-Hotels-DR-INDRAPRASTHAA.h42568330.Hotel-Information"
+    ]
+  },
+  "rules": [
+    "Stay on the track and with forest staff",
+    "Never chase blackbuck, and keep the vehicle slow",
+    "Keep well back from birds on the ground",
+    "Watch where you step, because vipers live in the grass",
+    "Carry water and a hat, as there is almost no shade",
+    "Take all your rubbish back with you"
+  ],
+  "confidence_notes": "Room prices differ between two pages of the official site, so confirm the total before you pay. Day safari and entry charges are not published. Phone the camp a day or two ahead to check that a vehicle and guide will be there. Do this above all from July to September, when forest safaris in the nearby tiger reserve stop and rain can make tracks muddy. The Great Indian Bustard has gone from this grassland.",
+  "research_notes": "The KBA factsheet point (15.75, 78.45) is coarse and was replaced, see below. Gate coordinates not sourced, left null. Area: 6.14 sq km (Wikipedia) versus 9.37 sq km (NSTR site) and 5.2 sq km (KBA polygon). Species count 132 Wikipedia; about 150 KBA. Bustard: WII 2020-25 evaluation reported by Deccan Chronicle says declined beyond recovery; The Hindu Feb 2024 also none. KBA mentions a major harrier roost: location deliberately not given. Months for flamingo, crane and goose are typical, not site-specific. All-year opening is inferred: no closure found, and a July-September closure on the NSTR booking page is stated for Bairluty, not Rollapadu. NH 40, NDL, KRNT and KJB are general knowledge; Kurnool airport distance conflicts (37 km and 120 km) so left null. Nandyal hotel details come from single travel listings. Unofficial entry fees Rs 20-50 and camera Rs 50-100 left out; older official safari rate Rs 500 per trip and camera Rs 500 on the old NSTR page. Check on 31 Dec 2026: Centre moved to 15.74, 78.37: Zoos' Print Journal gives 15 45 N, 78 22 E and a map plus code decodes to the same spot. Main package price set to 4,500 (product page and Rollapadu safari page); 4,000 is on the shop page. Indian Fox lowered to rare, since Wikipedia says none seen in recent years. Lesser Florican removed from the bird list: Wikipedia says not seen in recent years, Deccan Chronicle says only sometimes reported. Hotel mobile number removed, it came only from one hotel booking listing. NSTR core closes 1 July to 30 September (Deccan Chronicle); not stated for Rollapadu, so a warning was added. The Nandyal district website names nstr.co.in for the sister camp at Bairluty, and that site lists Rollapadu."
+}

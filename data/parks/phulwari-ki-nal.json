@@ -1,0 +1,297 @@
+{
+  "slug": "phulwari-ki-nal",
+  "name": "Phulwari ki Nal Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Rajasthan",
+  "districts": [
+    "Udaipur"
+  ],
+  "center": {
+    "lat": 24.22,
+    "lng": 73.25
+  },
+  "area_sq_km": 511.41,
+  "established": 1983,
+  "summary": "A large, quiet forest of hills and streams in the southern Aravallis, near the Gujarat border. There is no regular jeep safari. Visitors walk forest trails around Panarwa with a guide, or join a Forest Department day tour from Udaipur. It is known for flying squirrels, forest birds and lush monsoon scenery.",
+  "forest_types": [
+    "dry_deciduous",
+    "moist_deciduous"
+  ],
+  "forest_notes": "Mixed teak, bamboo and old mahua trees at about 600 to 900 metres, greener than most of Rajasthan.",
+  "flagship_species": [
+    "Indian Giant Flying Squirrel",
+    "Indian Leopard",
+    "Four-horned Antelope (Chousingha)"
+  ],
+  "mammals": [
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Giant Flying Squirrel",
+      "scientific": "Petaurista philippensis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Spotted Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Star Tortoise",
+    "Indian Chameleon",
+    "Bengal Monitor",
+    "Indian Rock Python"
+  ],
+  "birds": {
+    "species_count": 202,
+    "resident": [
+      {
+        "name": "Large-tailed Nightjar",
+        "scientific": "Caprimulgus macrurus"
+      },
+      {
+        "name": "White-naped Tit",
+        "scientific": "Machlolophus nuchalis"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/phulwari-wildlife-sanctuary-iba-india",
+      "https://en.wikipedia.org/wiki/Phulwari_ki_Nal_Wildlife_Sanctuary",
+      "https://datazone.birdlife.org/site/factsheet/phulwari-wildlife-sanctuary-iba-india/text"
+    ]
+  },
+  "season": {
+    "open_months": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "No yearly closure is published. April to June is very hot, so few people go then.",
+    "best_months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://udaipurtimes.com/travel-and-tourism/a-golden-opportunity-to-visit-in-monsoon!-7-eco-tour/cid18930616.htm",
+      "https://en.wikipedia.org/wiki/Phulwari_ki_Nal_Wildlife_Sanctuary",
+      "https://www.indianpanorama.in/experiences/nature-wildlife/wildlife/phulwari-ki-nal-wildlife-sanctuary.php"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Panarwa",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Panarwa forest trails"
+      ],
+      "nearest_railway": {
+        "name": "Udaipur City",
+        "code": "UDZ",
+        "distance_km": 116
+      },
+      "major_railway": {
+        "name": "Udaipur City",
+        "code": "UDZ",
+        "distance_km": 116
+      },
+      "nearest_airport": {
+        "name": "Maharana Pratap Airport, Udaipur",
+        "iata": "UDR",
+        "distance_km": null
+      },
+      "highway": "Road from Udaipur via Jhadol",
+      "nearest_town": "Jhadol, about 52 km away"
+    },
+    {
+      "name": "Kotra (sanctuary headquarters)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Kotra side",
+        "Mamer"
+      ],
+      "nearest_railway": {
+        "name": "Abu Road",
+        "code": "ABR",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Udaipur City",
+        "code": "UDZ",
+        "distance_km": 120
+      },
+      "nearest_airport": {
+        "name": "Maharana Pratap Airport, Udaipur",
+        "iata": "UDR",
+        "distance_km": null
+      },
+      "highway": "NH 927A (Swaroopganj to Kotra and Kherwara)",
+      "nearest_town": "Kotra"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Forest Department day tour from Udaipur",
+        "time": "Starts 06:00, returns by evening",
+        "months": "Chosen dates, mainly from July",
+        "note": "Starts at the Forest Department office, Chetak Circle, Udaipur. The 06:00 start is from 2024, so confirm it when you book."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Forest Department day tour, per person",
+        "indian_inr": 2000,
+        "foreigner_inr": null,
+        "note": "Includes air-conditioned bus, guide, forest fees, breakfast, lunch and tea. Runs on chosen dates only.",
+        "as_of": "July 2026"
+      },
+      {
+        "item": "Entry, per person",
+        "indian_inr": 165,
+        "foreigner_inr": null,
+        "note": "Statewide rate for parks and sanctuaries other than Ranthambore and Keoladeo. Foreigners: ₹1,010 is reported for other parks, but one guide gives ₹610 for ordinary sanctuaries, so ask at the gate. Students ₹65.",
+        "as_of": "From 1 April 2026, for two years"
+      }
+    ],
+    "extra_costs": "If you go on your own, a local guide and your vehicle are extra. Carry food, water and cash.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Rajasthan Forest Department, Wildlife Division, Udaipur",
+      "note": "No official online booking page is known. Ask for tour dates and permission at the Forest Department office, Chetak Circle, Udaipur, before you travel. Rest houses inside the sanctuary also need permission from the department. Carry photo ID.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Ask the Forest Department office in Udaipur for the next tour date, or for permission and a guide.",
+    "sources": [
+      "https://udaipurtimes.com/travel-and-tourism/a-golden-opportunity-to-visit-in-monsoon!-7-eco-tour/cid18930616.htm",
+      "https://udaipurtimes.com/travel-and-tourism/forest-department-to-conduct-eco-tour-every-sunday/cid14897612.htm",
+      "https://udaipurtimes.com/news/forest-department-eco-tours-udaipur-every-sunday/cid15348904.htm",
+      "https://theprint.in/india/jungle-safari-in-rajasthan-to-become-costly-from-april-1/2893461/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Forest Rest House, Panarwa",
+        "address": "Panarwa, Udaipur district, Rajasthan",
+        "phone": null,
+        "website": null,
+        "note": "Forest Department rest house. Ask the Udaipur office for permission."
+      },
+      {
+        "name": "Forest Rest House, Mamer",
+        "address": "Mamer, Udaipur district, Rajasthan",
+        "phone": null,
+        "website": null,
+        "note": "Forest Department rest house. Ask the Udaipur office for permission."
+      },
+      {
+        "name": "RTDC Hotel Kajri, Udaipur",
+        "address": "Shastri Circle, Udaipur, Rajasthan 313001",
+        "phone": "0294-2410501",
+        "website": null,
+        "note": "State tourism hotel in Udaipur city."
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Phulwari_ki_Nal_Wildlife_Sanctuary",
+      "https://www.indiacustomercare.com/rajasthan-tourism-development-corporation-ltd-rtdc-contact-no",
+      "https://hotelsrajasthan.net/udaipurhotels/rtdchotelkajri.html"
+    ]
+  },
+  "rules": [
+    "Walk with a guide and stay on the trail",
+    "Ask before photographing people in the villages",
+    "Carry your litter out",
+    "Do not light fires",
+    "Leave the forest before dark"
+  ],
+  "confidence_notes": "This is a remote forest with few facilities, so do not turn up without a plan. Fees, hours and rest house bookings are not clearly published. Confirm them with the Forest Department in Udaipur first. Day tours run only on some dates, mostly in the monsoon, and the last known ones were in July 2026. The roads are slow, so allow more than three hours each way from Udaipur.",
+  "research_notes": "AREA 511.41 sq km, declared 6 October 1983. TOURS: the 18 July 2026 eco-tour article gives ₹2,000. In 2024 tours ran on Sundays at 06:00 and news gave 7568348678 and wilddweller.com for booking; that is a private operator, so it is left out of the visitor text. FEES: an older report gives ₹130 Indian, ₹50 student, ₹500 foreigner; the statewide ₹165 is used. One travel site describes a \"tribal jeep safari\" at ₹2,000 to ₹4,000 depending on the village; not confirmed, so left out. MONSOON: the July 2025 jeep-safari closure names Jaisamand, Kumbhalgarh and Bassi, not Phulwari, and tours run here in the monsoon. HOURS: travel guides say 06:00 to 20:30, not official. MAMMALS: jackal, fox, hyena, sloth bear and boar from a travel guide; no leopard, squirrel or chevrotain numbers. FOREST: teak, bamboo and mahua from general descriptions. BIRDS: 202 species (Sharma 2002, via BirdLife); no species list seen, so migrants are left empty; peafowl assumed as widespread. ROAD: Panarwa is 116 km from Udaipur; Indian Panorama says 83 km to the sanctuary via NH 58. Coordinates of Panarwa and Kotra gates not found. Distance from Abu Road to Kotra not found. CHECKED 31 Dec 2026: CROCODILE removed: a survey of the sanctuary's reptiles (1986 to 1995) did not support it. MAMMALS: leopard, sloth bear, jackal, hyena, fox and boar are on the BirdLife list, but that is from 2004. BOOKING: the state booking portal showed no page for Phulwari. TOUR price of ₹2,000 confirmed in the July 2026 article. AREA and position confirmed; the Forest Department plan puts Kotra 123 km from Udaipur. PHONE: the department's list has only mobiles for the Udaipur wildlife office, so none is shown. Python and monitor are not confirmed by a site list."
+}

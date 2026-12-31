@@ -1,0 +1,397 @@
+{
+  "slug": "keshopur",
+  "name": "Keshopur Chhamb Community Reserve",
+  "type": "conservation_reserve",
+  "designations": [
+    "Community Reserve",
+    "Ramsar Site",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Punjab",
+  "districts": [
+    "Gurdaspur"
+  ],
+  "center": {
+    "lat": 32.09,
+    "lng": 75.4
+  },
+  "area_sq_km": 3.44,
+  "established": 2007,
+  "summary": "A patchwork of marshes, fish ponds and lotus fields owned by five villages near Gurdaspur. It was India’s first community reserve. Visitors watch birds on foot from farm roads and watch towers. In winter, thousands of ducks and flocks of Common Cranes arrive, and Sarus Cranes live here all year.",
+  "forest_types": [
+    "wetland",
+    "grassland"
+  ],
+  "forest_notes": "Natural marsh with reeds, mixed with fish ponds and fields of lotus and water chestnut.",
+  "flagship_species": [
+    "Sarus Crane",
+    "Common Crane",
+    "Spotted Pond Turtle"
+  ],
+  "mammals": [
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Hog Deer",
+      "scientific": "Axis porcinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Spotted Pond Turtle"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Sarus Crane",
+        "scientific": "Antigone antigone"
+      },
+      {
+        "name": "Woolly-necked Stork",
+        "scientific": "Ciconia episcopus"
+      },
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      },
+      {
+        "name": "Grey-headed Swamphen",
+        "scientific": "Porphyrio poliocephalus"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Red-wattled Lapwing",
+        "scientific": "Vanellus indicus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Common Crane",
+        "scientific": "Grus grus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Wigeon",
+        "scientific": "Mareca penelope",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau, Ladakh and Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Pochard",
+        "scientific": "Aythya ferina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Lapwing",
+        "scientific": "Vanellus vanellus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Steppe Eagle",
+        "scientific": "Aquila nipalensis",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asian grasslands",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eastern Imperial Eagle",
+        "scientific": "Aquila heliaca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and southern Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greater Spotted Eagle",
+        "scientific": "Clanga clanga",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://www.tribuneindia.com/news/amritsar/keshopurs-bird-paradise-a-marsh-made-in-heaven/",
+      "https://roundglasssustain.com/habitats/keshopur-miani-wetland",
+      "https://rsis.ramsar.org/ris/2414",
+      "https://www.tribuneindia.com/news/punjab/why-migratory-birds-skipped-punjabs-key-wetlands-like-harike-and-keshopur/",
+      "https://wildlife.punjab.gov.in/protected-wetland-detail/150003"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "No yearly closure is published. The big flocks are only here in winter.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": "Sunday, according to the Punjab wildlife department page",
+    "no_official_closure": true,
+    "sources": [
+      "https://wildlife.punjab.gov.in/protected-area-detail/10015",
+      "https://roundglasssustain.com/habitats/keshopur-miani-wetland"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Keshopur village side (information centre and watch towers)",
+      "lat": 32.09,
+      "lng": 75.4,
+      "zones": [
+        "Keshopur marsh",
+        "Watch towers"
+      ],
+      "nearest_railway": {
+        "name": "Gurdaspur",
+        "code": "GSP",
+        "distance_km": 7
+      },
+      "major_railway": {
+        "name": "Amritsar Junction",
+        "code": "ASR",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Sri Guru Ram Dass Jee International Airport, Amritsar",
+        "iata": "ATQ",
+        "distance_km": null
+      },
+      "highway": "NH 54 (Amritsar to Pathankot) through Gurdaspur",
+      "nearest_town": "Gurdaspur, about 7 km away"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Birdwatching on foot",
+        "time": "09:30–17:00",
+        "months": "Year-round, best November to February",
+        "note": "Monday to Saturday. There is no jeep safari and no boat. Permission is needed first."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "No entry fee is published. Ask when you call for permission.",
+        "as_of": "Seen December 2026"
+      }
+    ],
+    "extra_costs": "Bring your own vehicle, binoculars, water and snacks. There is little on site.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Divisional Forest Officer (Wildlife), Pathankot, Punjab Department of Forests and Wildlife Preservation",
+      "note": "There is no online booking. Call the DFO (Wildlife), Pathankot, on 9803941000 for permission before you travel, and ask about the state of the road. Carry photo ID.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Call the wildlife office in Pathankot for permission before you travel.",
+    "sources": [
+      "https://wildlife.punjab.gov.in/protected-area-detail/10015",
+      "https://wildlife.punjab.gov.in/tourism_page/4/protected-area-detail/10015"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Punjabiyat",
+        "address": "Village Gunopur, P.O. Saidowal Khurd, Gurdaspur district, Punjab 143528",
+        "phone": "+91 98187 05508",
+        "website": null,
+        "note": "Small farm lodge with cottages among the fields."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel R.K. Regency",
+        "address": "Gurdaspur, Punjab",
+        "phone": "01874-325343",
+        "website": null,
+        "note": "Two-star hotel named on the district website."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "PWD Rest House, Gurdaspur",
+        "address": "Gurdaspur, Punjab",
+        "phone": "01874-241214",
+        "website": null,
+        "note": "Government rest house. Call ahead to ask if visitors can stay."
+      }
+    ],
+    "sources": [
+      "https://www.kayak.com/Gurdaspur-Hotels-Punjabiyat-Near-Amritsar.2304982.ksp",
+      "https://gurdaspur.nic.in/rest-houses-hotels/",
+      "https://gurdaspur.nic.in/telephone-directory/"
+    ]
+  },
+  "rules": [
+    "Get permission before you visit",
+    "Watch from the roads and towers, not the fields",
+    "Ask before walking on farm land or fish pond banks",
+    "Keep well back from cranes, and never chase them for a photo",
+    "No littering or loud noise"
+  ],
+  "confidence_notes": "Reports from the last few years describe narrow, broken roads, missing signs and an information centre that is not in use. Arrive in daylight, use a small car and ask in Gurdaspur for the way to Keshopur village. The official page says the reserve is shut on Sunday, though the marsh lies among open village land. Call first if you can only come on a Sunday. No entry fee is published, so ask about that too.",
+  "research_notes": "STATUS: community reserve notified 25 June 2007, Ramsar site 2414 (26 September 2019), 343.9 hectares. COUNTS: January 2026 count 10,450 waterbirds, down from 13,675 of 78 species in 2025; 441 common cranes. CONDITION: January 2026 Tribune report says the ₹5 crore information centre has been unused since 2016; another reports encroachment, dilapidated roads and missing signboards. CONTACT: 9803941000 is the number the state wildlife page prints for the DFO post. SPECIES: the state page names hog deer, Indian pangolin and wild boar as using the wetland as a corridor and claims 16 mammal and 434 bird species; a Tribune article says 199 birds. The figures conflict, so species_count is null. Jackal, mongoose and jungle cat are likely but no source lists them, so they are left out. Swamphen, spot-billed duck, kingfisher and lapwing are widespread wetland birds of Punjab, not from a site list. DISTANCE: sources give 3, 6 and 10 km from Gurdaspur; 6 km used. Amritsar is roughly 70 to 85 km. HOTELS: Punjabiyat phone is from a hotel directory; R.K. Regency has a second number 221700. The \"no boat\" note means none was found. CHECKED 31 Dec 2026: DISTANCE changed from 6 to 7 km, the state page's figure. PHONE 9803941000 confirmed on two state pages as the Pathankot wildlife office number. HOURS and Sunday closure confirmed on the state tourism page. BIRDS: woolly-necked stork and greater spotted eagle added from the Ramsar summary. MAMMALS: hog deer, pangolin and boar confirmed on the state wetland page as passing through. COUNTS: 10,450 birds in January 2026 confirmed; floods in 2025 were blamed for the drop. Punjabiyat lodge: no 2026 check possible."
+}

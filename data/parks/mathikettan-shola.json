@@ -1,0 +1,391 @@
+{
+  "slug": "mathikettan-shola",
+  "name": "Mathikettan Shola National Park",
+  "type": "national_park",
+  "designations": [
+    "National Park",
+    "Important Bird Area"
+  ],
+  "state": "Kerala",
+  "districts": [
+    "Idukki"
+  ],
+  "center": {
+    "lat": 9.98,
+    "lng": 77.24
+  },
+  "area_sq_km": 12.82,
+  "established": 2003,
+  "summary": "A small, misty hill forest near Pooppara, about an hour's drive from Munnar. Its name is linked to losing your way, because the paths are so confusing. There is no safari and no walking in alone. The only visit is a guided trek of about three hours with the Forest Department, best for older children who walk well.",
+  "forest_types": [
+    "shola_grassland",
+    "tropical_wet_evergreen",
+    "semi_evergreen"
+  ],
+  "forest_notes": "Dense shola and evergreen hill forest with open grassland on the ridges.",
+  "flagship_species": [
+    "Asian Elephant",
+    "White-bellied Sholakili",
+    "Black-and-orange Flycatcher"
+  ],
+  "mammals": [
+    {
+      "name": "Nilgiri Langur",
+      "scientific": "Semnopithecus johnii",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Nilgiri Marten",
+      "scientific": "Martes gwatkinsii",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Large-scaled Pit Viper",
+    "Many butterflies",
+    "Leeches on wet trails"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Black-and-orange Flycatcher",
+        "scientific": "Ficedula nigrorufa"
+      },
+      {
+        "name": "Nilgiri Flycatcher",
+        "scientific": "Eumyias albicaudatus"
+      },
+      {
+        "name": "White-bellied Sholakili",
+        "scientific": "Sholicola albiventris"
+      },
+      {
+        "name": "Palani Laughingthrush",
+        "scientific": "Montecincla fairbanki"
+      },
+      {
+        "name": "Nilgiri Wood Pigeon",
+        "scientific": "Columba elphinstonii"
+      },
+      {
+        "name": "Malabar Whistling Thrush",
+        "scientific": "Myophonus horsfieldii"
+      },
+      {
+        "name": "Grey-headed Canary-flycatcher",
+        "scientific": "Culicicapa ceylonensis"
+      },
+      {
+        "name": "Yellow-browed Bulbul",
+        "scientific": "Acritillas indica"
+      },
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "Malabar Parakeet",
+        "scientific": "Psittacula columboides"
+      },
+      {
+        "name": "Grey-headed Bulbul",
+        "scientific": "Brachypodius priocephalus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Blue Robin",
+        "scientific": "Larvivora brunnea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Large-billed Leaf Warbler",
+        "scientific": "Phylloscopus magnirostris",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://www.onmanorama.com/lifestyle/news/2020/03/02/new-bird-species-butterflies-munnar-fauna-list-wildlife-survey.html",
+      "https://www.onmanorama.com/lifestyle/news/2022/10/03/endemic-butterflies-among-major-sightings-munnar-faunal-survey.html",
+      "https://datazone.birdlife.org/site/factsheet/mathikettan-shola-national-park-iba-india"
+    ]
+  },
+  "season": {
+    "open_months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "No yearly closing date is announced. From June to August heavy rain, leeches and landslips make trekking a poor idea. Treks around Munnar were stopped for some days in August 2026.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://www.trawell.in/kerala/munnar/mathikettan-shola-national-park",
+      "https://theprint.in/india/keralas-idukki-withdraws-tourism-curbs-as-heavy-rain-subsides/3010489/",
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/353"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Pooppara side (forest office arranges the start point)",
+      "lat": 9.98,
+      "lng": 77.2,
+      "zones": [
+        "Guided shola trek"
+      ],
+      "nearest_railway": {
+        "name": "Theni",
+        "code": "TENI",
+        "distance_km": 60
+      },
+      "major_railway": {
+        "name": "Ernakulam Junction",
+        "code": "ERS",
+        "distance_km": 150
+      },
+      "nearest_airport": {
+        "name": "Cochin International",
+        "iata": "COK",
+        "distance_km": 135
+      },
+      "highway": "NH 85 (Kochi–Munnar–Bodimettu) to Pooppara, then the Kumily road",
+      "nearest_town": "Pooppara"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Ring the Forest Department on 8547603199 on a weekday to ask if the Mathikettan trek is running, then book.",
+    "slots": [
+      {
+        "name": "Guided shola trek",
+        "time": "About 3 hours, between 08:00 and 14:00",
+        "months": "Best Nov–Feb",
+        "note": "The forest office sets the start time and meeting point. Phone between 10:00 and 17:30, Monday to Friday."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Mathikettan Shola trek, adult",
+        "indian_inr": 400,
+        "foreigner_inr": 750,
+        "note": "Ask if the park entry fee is included.",
+        "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
+      }
+    ],
+    "extra_costs": "A jeep or taxi from Munnar or Pooppara is extra. Travel guides mention a separate park entry fee but do not agree on the amount.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://ecotourism.forest.kerala.gov.in/",
+      "authority": "Munnar Wildlife Division, Kerala Forest and Wildlife Department",
+      "online": true,
+      "note": "The trek is listed on the state's forest tourism site, but an older page showed booking as closed. Ring 8547603199 before you pay. Book at least a day ahead. The office is shut on Saturday and Sunday. The Munnar Wildlife Warden is on +91 4865 231587.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/353",
+      "https://keralaforestecotourism.com/mathikettansholanationalpark",
+      "https://www.trawell.in/kerala/munnar/mathikettan-shola-national-park",
+      "https://www.keralatourism.org/ecotourism/contact-us"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Club Mahindra Mount Serene, Munnar",
+        "address": "Chinnakanal village, Suryanelli (via), Idukki 685618",
+        "phone": "+91 4868 257777",
+        "website": "https://keralatourism.org/hotels/club-mahindra-mount-serene-munnar/2558",
+        "note": "Family resort in the tea hills at Chinnakanal."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "The Homestead Munnar",
+        "address": "Chinnakanal, Idukki",
+        "phone": "9447512117",
+        "website": "https://www.keralatourism.org/homestays/the-homestead-munnar/6220",
+        "note": "Gold-rated homestay listed by Kerala Tourism."
+      },
+      {
+        "name": "Gap Retreat Homestay",
+        "address": "Chinnakanal, Idukki",
+        "phone": "7760994304",
+        "website": "https://www.keralatourism.org/where-to-stay/download_approved_list/4",
+        "note": "Gold-rated homestay on the Kerala Tourism approved list."
+      },
+      {
+        "name": "Emmanuel Homestay",
+        "address": "Suryanelli, Chinnakanal, Idukki",
+        "phone": "9447943433",
+        "website": "https://www.keralatourism.org/where-to-stay/download_approved_list/4",
+        "note": "Silver-rated homestay on the Kerala Tourism approved list."
+      }
+    ],
+    "sources": [
+      "https://keralatourism.org/hotels/club-mahindra-mount-serene-munnar/2558",
+      "https://www.keralatourism.org/homestays/the-homestead-munnar/6220",
+      "https://www.keralatourism.org/where-to-stay/download_approved_list/4"
+    ]
+  },
+  "rules": [
+    "Enter only with a Forest Department guide",
+    "Stay close to the group, as it is easy to get lost",
+    "Do not walk or ride at dawn, dusk or night around Chinnakanal, because wild elephants use the roads",
+    "Wear leech socks in wet weather",
+    "No plastic, fires or loud music"
+  ],
+  "confidence_notes": "It is not certain that the trek runs every day, so do not drive here without a confirmed booking. Keep a second plan in Munnar. Wild elephants have killed people around Pooppara and Chinnakanal, so ask your hotel about safe routes and stay off the roads after dark. The highway from Kochi to Munnar reopened in December 2026 with one lane at the landslip. Allow extra time.",
+  "research_notes": "ESTABLISHED: notified 21 November 2003 (Wikipedia); Kerala Tourism says 2008. BOOKING: the state site lists ₹400/₹750; the older department site says Booking Closed; the state page was not opened directly, so online booking is assumed from the listing. FEES in guides: ₹40/₹500 or ₹23/₹300. CLOSED MONTHS: no official closure found; trips halted early August 2026 (about 10 days) then lifted. BIRDS: 62 or 66 species on one 2020 survey of Mathikettan, too low to show as a total; the whole Munnar landscape had 184 in 2022 and 245 in 2020. Bird list is typical of the Munnar sholas. Tiger, leopard and Nilgiri Marten were recorded across the Munnar landscape, not certainly inside this park. STATION: Wikipedia names Tiruvalla; Theni and Bodinayakkanur in Tamil Nadu are nearer; distances estimated. COORDINATES: Pooppara estimated; the trek start point was not found. ROAD: Adimali–Munnar stretch closed from October 2026, reopened about 1 December 2026 (Onmanorama, 2 December 2026). Homestay mobiles are published by Kerala Tourism. Station and airport codes, road distances, gate coordinates, IUCN categories, sighting chances, migrant species and months, and parts of the bird and reptile lists are general reference details, approximate, and were not each confirmed on a page. Web facts other than Wikipedia and incredibleindia.gov.in were read as summaries of the pages, not on the pages themselves. CHECKED 31 Dec 2026: Centre moved from 10.03/77.13 (Wikipedia, near Munnar town) to 9.98/77.24, between Pooppara, Santhanpara and Bodimettu; BirdLife gives 9.98 N. Important Bird Area added, with three birds from its list. Nilgiri Langur lowered to low and taken off the headline animals: only general guides name it here. Trek ₹400/₹750, 08:00 to 14:00, 3 hours and 8547603199 confirmed on the state forest tourism site; it blocks bookings within 22 hours of the start. Homestead number changed to 9447512117, which is on both Kerala Tourism pages. Elephant deaths near Pooppara and Chinnakanal reported in August and December 2026."
+}

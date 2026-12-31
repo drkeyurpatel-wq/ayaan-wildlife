@@ -1,0 +1,332 @@
+{
+  "slug": "kutch-bustard",
+  "name": "Kutch Bustard Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Gujarat",
+  "districts": [
+    "Kachchh"
+  ],
+  "center": {
+    "lat": 23.2,
+    "lng": 68.7
+  },
+  "area_sq_km": 2.03,
+  "established": 1992,
+  "summary": "A very small patch of fenced grassland near Naliya in western Kutch, also called Lala–Parjan Sanctuary and set aside for the great Indian bustard. Only about three of these birds, all female, are thought to be left in the wild in Gujarat, so please do not expect to see one. What you can enjoy is a quiet winter morning of harriers, larks, sandgrouse and wide open grass. There is no safari.",
+  "forest_types": [
+    "grassland",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Flat, dry grassland with scattered thorn bushes. It looks empty at first, but many rare birds live only in open land like this.",
+  "flagship_species": [
+    "Great Indian Bustard",
+    "Macqueen's Bustard"
+  ],
+  "mammals": [
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chinkara (Indian Gazelle)",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Desert Cat (Asiatic Wildcat)",
+      "scientific": "Felis lybica ornata",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Caracal",
+      "scientific": "Caracal caracal",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Spiny-tailed Lizard"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Great Indian Bustard",
+        "scientific": "Ardeotis nigriceps"
+      },
+      {
+        "name": "Black Francolin",
+        "scientific": "Francolinus francolinus"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "Chestnut-bellied Sandgrouse",
+        "scientific": "Pterocles exustus"
+      },
+      {
+        "name": "Indian Courser",
+        "scientific": "Cursorius coromandelicus"
+      },
+      {
+        "name": "White-naped Tit",
+        "scientific": "Machlolophus nuchalis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Macqueen's Bustard",
+        "scientific": "Chlamydotis macqueenii",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and the north",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Montagu's Harrier",
+        "scientific": "Circus pygargus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and the north",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Pallid Harrier",
+        "scientific": "Circus macrourus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and the north",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Crane",
+        "scientific": "Grus grus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and the north",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eastern Imperial Eagle",
+        "scientific": "Aquila heliaca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and the north",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Stoliczka's (White-browed) Bushchat",
+        "scientific": "Saxicola macrorhynchus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Other dry parts of north-west India",
+        "flyway": null
+      },
+      {
+        "name": "Lesser Florican",
+        "scientific": "Sypheotides indicus",
+        "kind": "summer_visitor",
+        "months_present": [
+          7,
+          8,
+          9
+        ],
+        "comes_from": null,
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kutch_Bustard_Sanctuary",
+      "https://forests.gujarat.gov.in/bustard-sanctuary.htm"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "1 April – 31 October. This is longer than the usual monsoon closure in Gujarat.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://forests.gujarat.gov.in/indian-bustard-eng.htm",
+      "https://gujarattourism.com/kutch-zone/kutch/naliya---the-great-indian-bustard-sanctuary.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Naliya side",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Fenced grassland, with permission only"
+      ],
+      "nearest_railway": {
+        "name": "Bhuj",
+        "code": "BHUJ",
+        "distance_km": 110
+      },
+      "major_railway": {
+        "name": "Bhuj",
+        "code": "BHUJ",
+        "distance_km": 110
+      },
+      "nearest_airport": {
+        "name": "Bhuj Airport",
+        "iata": "BHJ",
+        "distance_km": 110
+      },
+      "highway": "Bhuj–Naliya road",
+      "nearest_town": "Naliya (about 20 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [],
+    "prices": [],
+    "extra_costs": "No official fee list is published. You will need your own car, or a hired car and driver from Bhuj. Carry food and water.",
+    "advance_booking_window": "Ask the Bhuj forest office well before you travel. Do not turn up without permission.",
+    "booking": {
+      "official_url": null,
+      "authority": "Gujarat Forest Department, Kutch West division, Bhuj",
+      "note": "There is no online booking. Ask the Kutch West forest office in Bhuj for permission before you travel. Call 02832-231500 or 02832-230766.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Call the Kutch West forest office in Bhuj and ask if visitors are being let in.",
+    "sources": [
+      "https://forests.gujarat.gov.in/bustard-sanctuary.htm",
+      "https://forests.gujarat.gov.in/narayan-sarovar-sanctuary.htm",
+      "https://forests.gujarat.gov.in/indian-bustard-eng.htm"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The Fern Residency Bhuj",
+        "address": "Plot No. 14-15, Madhapar Highway, Bhuj–Anjar Road, Madhapar, Bhuj, Gujarat 370020",
+        "phone": "+91 98799 48053",
+        "website": "https://www.fernhotels.com/metro-getaway-cities/the-fern-residency-bhuj",
+        "note": "In Bhuj, about 110 km away."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Navkar Residency",
+        "address": "Hari Krishna Chambers, Station Road, opposite State Bank of India, Lal Tekri, Bhuj, Gujarat",
+        "phone": "+91 95377 58883",
+        "website": null,
+        "note": "In Bhuj, about 110 km from the sanctuary."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Centre for Desert & Ocean (CEDO)",
+        "address": "13 Umiya Nagar, Moti Virani, Nakhatrana taluka, Kutch, Gujarat",
+        "phone": null,
+        "website": null,
+        "note": "Homestay for birdwatchers, run by naturalists. It is inland near Nakhatrana. Ask them about grassland birding with permission."
+      }
+    ],
+    "sources": [
+      "https://www.fernhotels.com/metro-getaway-cities/the-fern-residency-bhuj",
+      "https://au.trip.com/hotels/kutch-hotel-detail-14258839/hotel-navkar-residency",
+      "https://gujarattourism.com/kutch-zone/kutch/centre-for-desert---ocean.html"
+    ]
+  },
+  "rules": [
+    "Get permission before you enter",
+    "Never go looking for a bustard or its nest",
+    "If you see a bustard, stay far back and leave quietly",
+    "Do not share the place of any bustard sighting online",
+    "Stay on the tracks and never drive on the grass",
+    "No drones and no recorded bird calls"
+  ],
+  "confidence_notes": "This is a very sensitive time for the bustards here, with new chicks being raised. Entry could be stopped at short notice, so call the forest office first. The November to March opening dates come from an older official page. No current fee or visiting hours are published. If you are not let in, enjoy the birds from public roads instead.",
+  "research_notes": "Centre coordinates rounded to one decimal on purpose; no bustard locations given. Opening dates from the Forest Department page 'The Story of the Great Indian Bustard' (undated, old). 2026: about 3 wild females left in Gujarat; first jumpstart chick hatched 26 March and was missing in April; second hatched 21 May; soft release centre inaugurated at Naliya 14 Sept 2026 (theprint.in, deshgujarat.com/2026/09/14/great-indian-bustard-gujarat-targets-30-bird-viable-population-500-sq-km-habitat/); four chicks due from Rajasthan (deshgujarat.com/2026/11/10/gujarat-to-receive-four-great-indian-bustard-chicks-from-rajasthan/). No visitor restriction notice found. Two office numbers appear on two Forest Department pages. The permit requirement comes from a blog. Year: 1992 used, page also shows 1965. Naliya has a rebuilt railway (trial run May 2025) but no regular passenger service could be confirmed. Harrier and fox species are inferred from group names. Drones/calls rules are good practice, not a published rule. CHECKED 2026-12-31: Hotel Navkar Residency was listed as in Naliya; its listing gives Station Road, Lal Tekri, Bhuj, 5 km from Bhuj airport. Corrected. Hariom Hotel removed: it is on the Nirona road about 37 km from Bhuj, nowhere near Naliya. Airport distance 94 km was the figure for Naliya town; Wikipedia gives 110 km from Bhuj. Alternative name moved from designations to the summary. Lesser florican taken out of the headline species: it comes in the monsoon, when the sanctuary is shut. Stoliczka's bushchat is a bird of India's own dry north-west, not a Central Asian migrant. 1 Nov-31 Mar opening confirmed on the Forest Department page. TravelTriangle gives 07:00-18:00 and Rs 50/25, another site says free; no official source, left out. About three females confirmed by ThePrint 2026. No regular Naliya passenger train could be confirmed."
+}

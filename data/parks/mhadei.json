@@ -1,0 +1,524 @@
+{
+  "slug": "mhadei",
+  "name": "Mhadei Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary",
+    "Important Bird Area",
+    "Proposed Tiger Reserve"
+  ],
+  "state": "Goa",
+  "districts": [
+    "North Goa"
+  ],
+  "center": {
+    "lat": 15.57,
+    "lng": 74.17
+  },
+  "area_sq_km": 208.5,
+  "established": 1999,
+  "summary": "A large, quiet forest in Sattari, in the hills of north-east Goa. There is no jeep safari and no big visitor gate. People come to walk with a local guide, watch birds around Chorla Ghat and see waterfalls after the rains. The first stop is the forest office in Valpoi, where you ask for permission and a guide.",
+  "forest_types": [
+    "moist_deciduous",
+    "semi_evergreen",
+    "tropical_wet_evergreen"
+  ],
+  "forest_notes": "Moist deciduous and semi-evergreen forest with patches of evergreen forest in the valleys. The Mhadei river, called the Mandovi lower down, runs through it.",
+  "flagship_species": [
+    "Malabar Grey Hornbill",
+    "Great Hornbill",
+    "Gaur",
+    "King Cobra"
+  ],
+  "mammals": [
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Black-footed Gray Langur",
+      "scientific": "Semnopithecus hypoleucos",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Dhole",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Gray Slender Loris",
+      "scientific": "Loris lydekkerianus",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "King Cobra",
+    "Indian Rock Python",
+    "Malabar Pit Viper",
+    "Malabar Gliding Frog",
+    "Southern Birdwing (butterfly)"
+  ],
+  "birds": {
+    "species_count": 255,
+    "resident": [
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Malabar Pied Hornbill",
+        "scientific": "Anthracoceros coronatus"
+      },
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Nilgiri Wood Pigeon",
+        "scientific": "Columba elphinstonii"
+      },
+      {
+        "name": "Malabar Parakeet",
+        "scientific": "Psittacula columboides"
+      },
+      {
+        "name": "Grey-headed Bulbul",
+        "scientific": "Brachypodius priocephalus"
+      },
+      {
+        "name": "Rufous Babbler",
+        "scientific": "Argya subrufa"
+      },
+      {
+        "name": "White-bellied Blue Flycatcher",
+        "scientific": "Cyornis pallidipes"
+      },
+      {
+        "name": "Crimson-backed Sunbird",
+        "scientific": "Leptocoma minima"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Blue Robin",
+        "scientific": "Larvivora brunnea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayan foothills and central India",
+        "flyway": null
+      },
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Large-billed Leaf Warbler",
+        "scientific": "Phylloscopus magnirostris",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Brown-breasted Flycatcher",
+        "scientific": "Muscicapa muttui",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "North-east India and southern China",
+        "flyway": null
+      },
+      {
+        "name": "Forest Wagtail",
+        "scientific": "Dendronanthus indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "East Asia",
+        "flyway": null
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mhadei_Wildlife_Sanctuary",
+      "https://www.incredibleindia.gov.in/en/goa/goa/mhadei-wildlife-sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "From June to September most trails are unsafe, and only the managed waterfalls are open to visitors. They close too in heavy rain. In July 2023 Goa shut all its sanctuaries for a time after drownings.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "partly_open": {
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "what": "the Charavne, Pali and Naneli waterfalls, with forest staff or a trained guide,"
+    },
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/goa/goa/mhadei-wildlife-sanctuary",
+      "https://www.thegoan.net/goa-news/all-forest-development-corporationmanaged-waterfalls-open-to-visitors-chairperson/150487.html",
+      "https://www.thegoan.net/goa-news/waterfalls-now-in-full-glory-across-sattari/150513.html",
+      "https://www.thegoan.net/goa-news/tonir-waterfall-declared-out-of-bounds-for-visitors-forest-dept/152424.html",
+      "https://www.thegoan.net/goa-news/forest-dept-books-8-for-illegal-entry-in-jalvani-waterfall-area/149966.html",
+      "https://www.thegoan.net/goa-news/5-booked-for-illegal-entry-into-barazan-waterfall-/150421.html",
+      "https://www.thestatesman.com/india/goa-prohibits-entry-to-wildlife-sanctuaries-waterfalls-1503199629.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Valpoi (forest office)",
+      "lat": 15.53,
+      "lng": 74.13,
+      "zones": [
+        "Forest permission and guides",
+        "Sattari waterfalls"
+      ],
+      "nearest_railway": {
+        "name": "Thivim",
+        "code": "THVM",
+        "distance_km": 35
+      },
+      "major_railway": {
+        "name": "Madgaon Junction",
+        "code": "MAO",
+        "distance_km": 65
+      },
+      "nearest_airport": {
+        "name": "Manohar International Airport, Mopa",
+        "iata": "GOX",
+        "distance_km": 55
+      },
+      "highway": "State roads from Mapusa and Ponda",
+      "nearest_town": "Valpoi"
+    },
+    {
+      "name": "Chorla Ghat",
+      "lat": 15.65,
+      "lng": 74.12,
+      "zones": [
+        "Hill forest and birdwatching"
+      ],
+      "nearest_railway": {
+        "name": "Thivim",
+        "code": "THVM",
+        "distance_km": 45
+      },
+      "major_railway": {
+        "name": "Madgaon Junction",
+        "code": "MAO",
+        "distance_km": 80
+      },
+      "nearest_airport": {
+        "name": "Manohar International Airport, Mopa",
+        "iata": "GOX",
+        "distance_km": 60
+      },
+      "highway": "Panaji–Belagavi road over Chorla Ghat",
+      "nearest_town": "Sankhali (Sanquelim)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Phone the Valpoi forest office on 0832-2374223, or visit it, to ask which trails are open and to arrange a guide.",
+    "slots": [
+      {
+        "name": "Guided forest walk",
+        "time": "08:00–17:00",
+        "months": "Oct–May",
+        "note": "Get permission at the Valpoi forest office first. Start early for birds.",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "name": "Managed waterfalls in Sattari",
+        "time": null,
+        "months": "Jun–Sep",
+        "note": "Charavne, Pali and Naneli, only with trained guides or forest staff. They shut in heavy rain. Ask the Goa Forest Development Corporation on 0832-2421728.",
+        "in_months": [
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "name": "White-water rafting on the Mhadei river",
+        "time": "About 10:00 and 15:00",
+        "months": "Monsoon only, roughly Jun–Sep",
+        "note": "Run by a private company with Goa Tourism, outside the walking trails. The lowest age differs from trip to trip, often between 10 and 14, so ask before you book.",
+        "in_months": [
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": 30,
+        "foreigner_inr": null,
+        "note": "Not an official price. One travel site says entry is free. Ask at the Valpoi office.",
+        "as_of": "Travel blog, November 2025"
+      },
+      {
+        "item": "Rafting on the Mhadei river, per person",
+        "indian_inr": 1800,
+        "foreigner_inr": null,
+        "note": "Other prices from about ₹1,000 to ₹1,900 are quoted. Ask what is included.",
+        "as_of": "Outlook Traveller page (undated)"
+      }
+    ],
+    "extra_costs": "A local guide and a car for the day are extra. A camera fee of about ₹50 to ₹100 has been reported.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Goa Forest Department, Wildlife and Eco-tourism (North)",
+      "online": false,
+      "note": "Permission is given in person, not online. Valpoi forest range office: 0832-2374223. Range office for the sanctuary, also in Valpoi: 7798986154, which may have changed. Head office for sanctuaries, Panaji: 0832-2229701.",
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://forest.goa.gov.in/sites/default/files/2022-05/cc_0.pdf",
+      "https://forest.goa.gov.in/node/1189",
+      "https://indiwildlife.blogspot.com/2025/11/mhadei-wildlife-sanctuary-goa.html",
+      "https://www.thrillophilia.com/attractions/mhadei-wildlife-sanctuary-goa",
+      "https://www.thegoan.net/goa-news/all-forest-development-corporationmanaged-waterfalls-open-to-visitors-chairperson/150487.html",
+      "https://www.thegoan.net/goa-news/waterfalls-now-in-full-glory-across-sattari/150513.html",
+      "https://www.outlookindia.com/traveller/destinations/goa-rafting-on-the-mhadei-river/"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Wildernest Nature Resort",
+        "address": "Off Sankhali, Chorla Ghats, Goa",
+        "phone": "+91 831 4207954",
+        "website": "https://www.wildernest-goa.com/",
+        "note": "Eco-resort in the hills next to the sanctuary, well known for birds. The phone is answered 10:00–19:00."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Forest Rest House, Valpoi",
+        "address": "Valpoi, Sattari, North Goa",
+        "phone": "0832-2374723",
+        "website": null,
+        "note": "Simple government rooms. Bookings go through the North Goa forest office in Ponda on 0832-2312095."
+      },
+      {
+        "name": "Cajueiro Homestead",
+        "address": "Advoi village, Sattari, North Goa",
+        "phone": null,
+        "website": "https://www.responsibletourismindia.com/stay/cajueiro-homestead/232",
+        "note": "Farm stay on a cashew plantation. No phone number is published."
+      }
+    ],
+    "sources": [
+      "https://www.wildernest-goa.com/contact-us/",
+      "https://forest.goa.gov.in/sites/default/files/2022-05/cc_0.pdf",
+      "https://forest.goa.gov.in/node/1175",
+      "https://www.responsibletourismindia.com/stay/cajueiro-homestead/232"
+    ]
+  },
+  "rules": [
+    "Get permission at the Valpoi forest office before entering the forest",
+    "Walk with a local guide",
+    "Never enter closed waterfalls. Jalvani, Tonir and Barazan are off limits",
+    "Do not swim when the water is brown or rising",
+    "Carry all plastic back out"
+  ],
+  "confidence_notes": "Rules here change with the weather and are not posted online, so ring the Valpoi office a day before. Reports disagree about the entry fee. Some waterfalls are closed, and visitors have been booked for going in. A plan to make this a tiger reserve is still before the Supreme Court, and access could change if it goes ahead.",
+  "research_notes": "TIMING: Incredible India shows 12 PM–11:59 PM, clearly a placeholder, so not used. 08:00–17:00 is from the blog; Thrillophilia says 08:00–17:30 and no fee. 2017 Forest charter lists a general ₹20 adult sanctuary fee but does not name Mhadei. TIGER RESERVE: Bombay HC order July 2023; SC status quo Sept 2025; CEC (Nov 2025) proposed a phased reserve leaving Mhadei out for now; nothing notified as far as found (last item early/mid 2026). ESTABLISHED: 18 May 1999 on Wikipedia, gazette 3 June 1999 in Goemkarponn. OPEN MONTHS: Incredible India says all year; June–Sept treated as partly open because only managed waterfalls were reported open in 2026. Waterfall articles are from late June to August 2026 (Tonir 9 Aug 2026); no fee found. RFO number 7798986154 is an official-post mobile in the department charter (2022) and may have changed. Rafting price and times undated. Threatened-vulture breeding details seen in a source were deliberately left out. Swapnagandha Resort (sister of Wildernest, in Maharashtra) not listed. Station and airport codes, road distances, gate coordinates, IUCN categories, sighting chances, migrant species and months, and parts of the bird and reptile lists are general reference details, approximate, and were not each confirmed on a page. Web facts other than Wikipedia and incredibleindia.gov.in were read as summaries of the pages, not on the pages themselves. CHECKED 31 Dec 2026: Centre, area, year and 255 birds match Wikipedia. 7798986154 is in the department citizen's charter as the Mhadei range officer's post; kept, but the landline is now first because a 2023 state plan gives another mobile. Rafting age 'about 12' softened: operators say 10 to 16. Price range widened. Added the Goa Forest Development Corporation helpline for the managed waterfalls. Entry ₹30 still rests on one blog; the charter's general sanctuary fee is ₹20 adult, ₹10 child. Tiger reserve: no final Supreme Court ruling found."
+}

@@ -1,0 +1,513 @@
+{
+  "slug": "peechi-vazhani",
+  "name": "Peechi-Vazhani Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary",
+    "Important Bird Area"
+  ],
+  "state": "Kerala",
+  "districts": [
+    "Thrissur"
+  ],
+  "center": {
+    "lat": 10.48,
+    "lng": 76.45
+  },
+  "area_sq_km": 125,
+  "established": 1958,
+  "summary": "Forest around the Peechi and Vazhani dams, a short drive from Thrissur. There is no jeep safari. Visitors join a guided forest walk, take a short coracle ride on the reservoir or enjoy the garden at Peechi dam. Walks range from an easy 3 km to a full-day hill hike, so it works for a half-day family trip.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen",
+    "moist_deciduous",
+    "wetland"
+  ],
+  "forest_notes": "Mostly moist deciduous forest, with evergreen and semi-evergreen patches and two reservoirs. The highest point is Ponmudi, at about 900 m.",
+  "flagship_species": [
+    "Asian Elephant",
+    "Gaur",
+    "Malabar Trogon",
+    "Malabar Grey Hornbill"
+  ],
+  "mammals": [
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Nilgiri Langur",
+      "scientific": "Semnopithecus johnii",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "King Cobra",
+    "Indian Rock Python",
+    "Bengal Monitor",
+    "Many butterflies and dragonflies"
+  ],
+  "birds": {
+    "species_count": 177,
+    "resident": [
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Malabar Parakeet",
+        "scientific": "Psittacula columboides"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "White-cheeked Barbet",
+        "scientific": "Psilopogon viridis"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "Stork-billed Kingfisher",
+        "scientific": "Pelargopsis capensis"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Blue Robin",
+        "scientific": "Larvivora brunnea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayan foothills and central India",
+        "flyway": null
+      },
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Large-billed Leaf Warbler",
+        "scientific": "Phylloscopus magnirostris",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Brown-breasted Flycatcher",
+        "scientific": "Muscicapa muttui",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "North-east India and southern China",
+        "flyway": null
+      },
+      {
+        "name": "Forest Wagtail",
+        "scientific": "Dendronanthus indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "East Asia",
+        "flyway": null
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/peechi--vazhani-wildlife-sanctuary-iba-india",
+      "https://www.onmanorama.com/news/kerala/2026/10/17/peechi-wildlife-survey-records-395-species-adds-36-to-list.html",
+      "https://en.wikipedia.org/wiki/Peechi-Vazhani_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is announced. Walks and boat rides can stop for some days in heavy monsoon rain, or when there is a fire risk in the dry months. Trekking in the hills of Thrissur district was stopped for a time around 1 August 2026 because of rain.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/133",
+      "https://keralaforestecotourism.com/peechi_vazhanithrissur",
+      "https://forest.kerala.gov.in/index.php/thrissur/peechi-vazhani"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Peechi dam and forest office",
+      "lat": 10.53,
+      "lng": 76.37,
+      "zones": [
+        "Guided forest walks",
+        "Coracle rides",
+        "Dam garden"
+      ],
+      "nearest_railway": {
+        "name": "Thrissur",
+        "code": "TCR",
+        "distance_km": 22
+      },
+      "major_railway": {
+        "name": "Ernakulam Junction",
+        "code": "ERS",
+        "distance_km": 90
+      },
+      "nearest_airport": {
+        "name": "Cochin International",
+        "iata": "COK",
+        "distance_km": 75
+      },
+      "highway": "NH 544 (turn off at Pattikkad)",
+      "nearest_town": "Thrissur (about 22 km)"
+    },
+    {
+      "name": "Vazhani dam",
+      "lat": 10.64,
+      "lng": 76.31,
+      "zones": [
+        "Dam and garden"
+      ],
+      "nearest_railway": {
+        "name": "Thrissur",
+        "code": "TCR",
+        "distance_km": 25
+      },
+      "major_railway": {
+        "name": "Ernakulam Junction",
+        "code": "ERS",
+        "distance_km": 95
+      },
+      "nearest_airport": {
+        "name": "Cochin International",
+        "iata": "COK",
+        "distance_km": 75
+      },
+      "highway": "State roads from Wadakkanchery",
+      "nearest_town": "Wadakkanchery"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking",
+      "boat"
+    ],
+    "first_step": "Ring the Wildlife Warden's office at Peechi on 0487-2699017 to ask which walks and coracle rides are running.",
+    "slots": [
+      {
+        "name": "Guided forest walks",
+        "time": "08:00–16:00",
+        "months": "All year, best Oct–Feb",
+        "note": "Choose from about 2 hours to a full day. Start early for birds."
+      },
+      {
+        "name": "Coracle ride at Peechi dam",
+        "time": "08:00–16:00",
+        "months": "All year, if water and weather allow",
+        "note": "A 20 or 40 minute ride in a round boat."
+      },
+      {
+        "name": "Peechi dam garden",
+        "time": "08:00–18:30",
+        "months": "All year",
+        "note": "Run by the irrigation department, with its own ticket. Some guides give 09:00–17:00 and closed on Mondays, so check first."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Sanctuary entry, adult",
+        "indian_inr": 20,
+        "foreigner_inr": 150,
+        "note": "Child under 12 pays ₹10.",
+        "as_of": "Kerala Forest Department page (undated)"
+      },
+      {
+        "item": "Nasika trek, from",
+        "indian_inr": 1200,
+        "foreigner_inr": null,
+        "note": "Extra people cost about ₹300 each. Ask how many the base price covers.",
+        "as_of": "Kerala Forest Ecotourism site, December 2026 (page undated)"
+      },
+      {
+        "item": "Bison trail, 3 km, about 2 hours, from",
+        "indian_inr": 800,
+        "foreigner_inr": null,
+        "note": "Another page gives ₹400 per person. Ask if this is per person or per group.",
+        "as_of": "Older Kerala Forest Ecotourism site (undated)"
+      },
+      {
+        "item": "Trogon trail, about 3 hours, per person",
+        "indian_inr": 500,
+        "foreigner_inr": null,
+        "note": "A good choice for birdwatchers.",
+        "as_of": "Older Kerala Forest Ecotourism site (undated)"
+      },
+      {
+        "item": "Coracle ride, 20 minutes, up to 4 people, from",
+        "indian_inr": 400,
+        "foreigner_inr": null,
+        "note": "Priced per boat.",
+        "as_of": "Older Kerala Forest Ecotourism site (undated)"
+      },
+      {
+        "item": "Peechi dam garden, adult",
+        "indian_inr": 20,
+        "foreigner_inr": null,
+        "note": "Child ₹10. This may have changed.",
+        "as_of": "2019 news report"
+      }
+    ],
+    "extra_costs": "Longer hikes to Dam valley (from ₹1,200) and Moodal hill (from ₹2,000) are also listed. Parking and food are extra.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://ecotourism.forest.kerala.gov.in/",
+      "authority": "Peechi Wildlife Division, Kerala Forest and Wildlife Department",
+      "online": true,
+      "note": "Look for the Peechi-Vazhani trekking centre on the state site. The Wildlife Warden's office at Peechi is on 0487-2699017. Phone first, because not every trail on the older pages may still be running.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://forest.kerala.gov.in/index.php/thrissur/peechi-vazhani",
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/133",
+      "https://keralaforestecotourism.com/peechi_vazhanithrissur",
+      "https://www.onmanorama.com/travel/travel-news/2019/08/24/peechi-dam-thrissur-renovated-garden-park.html"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Rayirath Heritage Ayur Resort",
+        "address": "Near Rayirath Garden, Pattikkad, Thrissur 680652",
+        "phone": "+91 487 2282916",
+        "website": "https://www.keralatourism.org/ayurveda-centres/rayirath-heritage-ayur-resort/57",
+        "note": "Ayurveda resort near the Peechi turning on the highway."
+      }
+    ],
+    "budget": [
+      {
+        "name": "KTDC Tamarind Easy Hotel, Thrissur",
+        "address": "Near Indoor Stadium, Thrissur 680020",
+        "phone": "+91 487 2332333",
+        "website": "https://www.ktdc.com/tamarind/thrissur",
+        "note": "State tourism hotel in the city, about 22 km from Peechi."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "KFRI Guest House",
+        "address": "Kerala Forest Research Institute, Peechi, Thrissur",
+        "phone": "+91 487 2690350",
+        "website": "https://www.kfri.res.in/facilities/guest-house.asp",
+        "note": "Mainly for visiting researchers. Ask at least a week ahead if other guests can stay."
+      }
+    ],
+    "sources": [
+      "https://www.keralatourism.org/ayurveda-centres/rayirath-heritage-ayur-resort/57",
+      "https://www.ktdc.com/tamarind/thrissur",
+      "https://www.kfri.res.in/facilities/guest-house.asp"
+    ]
+  },
+  "rules": [
+    "Enter the forest only with a forest guide",
+    "Wear the life jacket on the coracle",
+    "Do not swim in the reservoir",
+    "No plastic or littering",
+    "Keep quiet and stay well back from elephants"
+  ],
+  "confidence_notes": "Several prices are old and some pages disagree, so confirm by phone and ask if the price is per person or per group. Coracle rides depend on the water level. Older guides mention motor boats at Peechi, but these stopped years ago. The Marottichal waterfall trek nearby was closed in 2018, so do not plan on it without asking.",
+  "research_notes": "AREA 125 sq km and 1958 from Wikipedia (Peechi Dam page). BIRDS: 177 from a 1991 survey quoted by BirdLife; the October 2026 survey counted 165 birds, 174 butterflies and 56 odonates across Peechi-Vazhani, Chimmony and Chulannur, with tiger, leopard, elephant and gaur seen. COORDINATES: Peechi dam from Wikipedia; Vazhani estimated. NASIKA: base ₹1,200 and extra ₹300 as summarised; meaning of the extra not certain. The state booking page was not opened directly. DAM GARDEN hours and price are from 2019. Motor boating had been stopped about 11 years by 2019. Marottichal/Ilanjippara trek status after 2018 unknown. KTDC page prints PIN 650 020, corrected to 680020 as on another listing. Rayirath: Kerala Tourism ayurveda listing. No 2025 or 2026 closure was found. The fire-season remark is general Kerala practice, not specific to this sanctuary. Station and airport codes, road distances, gate coordinates, IUCN categories, sighting chances, migrant species and months, and parts of the bird and reptile lists are general reference details, approximate, and were not each confirmed on a page. Web facts other than Wikipedia and incredibleindia.gov.in were read as summaries of the pages, not on the pages themselves. CHECKED 31 Dec 2026: Butterfly line removed: 174 was the total for three sanctuaries, not this one. Entry ₹20/₹10/₹150 and 0487-2699017 confirmed on the Kerala Forest Department page; coracle rides at Peechi confirmed on the state forest tourism site. Bison trail: official pages disagree (from ₹800, or ₹400 Indian and ₹600 foreign adult). Garden hours and Monday closing differ between guides. Added the August 2026 trekking stop in Thrissur. Centre, dams, area and year match Wikipedia."
+}

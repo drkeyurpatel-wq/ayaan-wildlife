@@ -1,0 +1,314 @@
+{
+  "slug": "chandra-prabha",
+  "name": "Chandra Prabha Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Uttar Pradesh",
+  "districts": [
+    "Chandauli"
+  ],
+  "center": {
+    "lat": 24.95,
+    "lng": 83.17
+  },
+  "area_sq_km": 78,
+  "established": 1957,
+  "summary": "A hilly dry forest about 65 to 70 km from Varanasi, best known for the Rajdari and Devdari waterfalls. There is no jeep safari. Families drive in for the day, buy a ticket at the gate, picnic, and walk between the two falls and their viewpoints. The falls are strongest during and just after the monsoon. Winter is better for walking and birds. Animals are shy, so come for the scenery first.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Dry mixed forest and scrub on the Naugarh and Vijaigarh hills at the northern edge of the Kaimur Range, cut by the Karamnasha and Chandraprabha rivers.",
+  "flagship_species": [
+    "Indian Leopard",
+    "Sambar",
+    "Chital (Spotted Deer)",
+    "Chinkara"
+  ],
+  "mammals": [
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chinkara",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Rock Python"
+  ],
+  "birds": {
+    "species_count": 150,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Greater Coucal",
+        "scientific": "Centropus sinensis"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Spotted Owlet",
+        "scientific": "Athene brama"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/uttar-pradesh/varanasi/chandra-prabha-wildlife-sanctuary",
+      "https://en.wikipedia.org/wiki/Chandra_Prabha_Wildlife_Sanctuary",
+      "https://upecoboard.up.gov.in/en/article/chandra-prabha-wildlife-sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No closing dates. The forest department says it is open all year, though another of its pages gives 15 November to 30 June as the season. Take care near the falls in the monsoon.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "http://www.upforest.gov.in/StaticPages/chandraprabha_Faq.aspx",
+      "http://upforest.gov.in/web/ForestNew/upfd_Chandraprabha.aspx",
+      "https://www.amarujala.com/uttar-pradesh/chandauli/rajdari-devdari-bathing-is-prohibited-in-the-waterfall-premises-action-will-be-taken-if-alcohol-is-consumed-chandauli-news-c-189-1-svns1010-133562-2025-07-12",
+      "https://www.etvbharat.com/hi/state/october-3-public-holidays-up-tourist-places-mirzapur-sonbhadra-chandauli-vindham-falls-lakhaniya-dari-charkhari-barua-sagar-ups26092601115"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Chandraprabha Dam gate (main entrance)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Rajdari waterfall",
+        "Devdari waterfall"
+      ],
+      "nearest_railway": {
+        "name": "Pandit Deen Dayal Upadhyaya Junction",
+        "code": "DDU",
+        "distance_km": 50
+      },
+      "major_railway": {
+        "name": "Varanasi Junction",
+        "code": "BSB",
+        "distance_km": 67
+      },
+      "nearest_airport": {
+        "name": "Lal Bahadur Shastri International Airport, Varanasi",
+        "iata": "VNS",
+        "distance_km": 65
+      },
+      "highway": null,
+      "nearest_town": "Chakia"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "06:00–17:00",
+        "months": "All year",
+        "note": "From the national tourism site. Entry is in daylight only."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person, first 3 days",
+        "indian_inr": 30,
+        "foreigner_inr": 350,
+        "note": "Buy at the main gate. Indian children under 5 go free. Tickets cannot be cancelled or moved to another day.",
+        "as_of": "Forest department website, undated"
+      },
+      {
+        "item": "Each extra day, per person",
+        "indian_inr": 20,
+        "foreigner_inr": 175,
+        "note": "Same official list.",
+        "as_of": "Forest department website, undated"
+      },
+      {
+        "item": "Two-wheeler",
+        "indian_inr": 10,
+        "foreigner_inr": null,
+        "note": "Vehicle entry.",
+        "as_of": "Forest department website, undated"
+      },
+      {
+        "item": "Jeep or car",
+        "indian_inr": 50,
+        "foreigner_inr": null,
+        "note": "Vehicle entry.",
+        "as_of": "Forest department website, undated"
+      },
+      {
+        "item": "Bus",
+        "indian_inr": 100,
+        "foreigner_inr": null,
+        "note": "Vehicle entry.",
+        "as_of": "Forest department website, undated"
+      }
+    ],
+    "extra_costs": "There are separate charges for cameras. Ask at the gate before you take out a large camera.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Uttar Pradesh Forest Department, Kashi Wildlife Division, Ramnagar, Varanasi",
+      "note": "No booking is needed for a day visit. Buy tickets at the main gate near Chandraprabha Dam. Indians need photo ID and foreigners need a passport. Only the forest rest house and dormitory need booking, through the Kashi Wildlife Division office in Ramnagar.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "http://www.upforest.gov.in/StaticPages/chandraprabha_Faq.aspx",
+      "https://www.incredibleindia.gov.in/en/uttar-pradesh/varanasi/chandra-prabha-wildlife-sanctuary",
+      "https://yappe.in/uttar-pradesh/chandauli/rajdari-waterfall/357959",
+      "https://www.amarujala.com/uttar-pradesh/chandauli/four-tourist-sites-were-spruced-up-at-a-cost-of-6-crore-70-percent-of-the-facilities-have-been-destroyed-within-two-years-chandauli-news-c-189-1-svns1010-154919-2026-09-21",
+      "https://www.etvbharat.com/hi/state/chandauli-rajdari-devdari-aurwatand-chhanpatar-to-become-major-eco-tourism-hubs-up-ups26120206298"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null,
+    "first_step": "Hire a car in Varanasi for the day, carry photo ID, food and water, and buy your ticket at the gate."
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Taj Ganges, Varanasi",
+        "address": "Nadesar Grounds, Varanasi, Uttar Pradesh 221002",
+        "phone": "+91 542-6660066",
+        "website": "https://www.tajhotels.com/en-in/hotels/taj-ganges-varanasi",
+        "note": "City hotel, about two hours from the falls."
+      },
+      {
+        "name": "Taj Nadesar Palace, Varanasi",
+        "address": "Nadesar Palace Grounds, Varanasi, Uttar Pradesh 221002",
+        "phone": "+91 542-6660002",
+        "website": "https://www.tajhotels.com/en-in/hotels/taj-nadesar-palace-varanasi",
+        "note": "Palace hotel, about two hours from the falls."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Rajdari forest rest house and dormitory",
+        "address": "Rajdari, Chandra Prabha Wildlife Sanctuary, Chandauli district, Uttar Pradesh",
+        "phone": null,
+        "website": "http://www.upforest.gov.in/StaticPages/chandraprabha_Faq.aspx",
+        "note": "Basic rooms by the falls. Book at the Kashi Wildlife Division office, Ramnagar, Varanasi, and check that rooms are usable."
+      },
+      {
+        "name": "Dilkusha Forest Rest House",
+        "address": "Chakia, Chandauli district, Uttar Pradesh",
+        "phone": null,
+        "website": "https://upecoboard.up.gov.in/en/article/chandra-prabha-wildlife-sanctuary",
+        "note": "Forest rest house about 18 km from the sanctuary. We have no confirmed phone number, so check that it is open."
+      }
+    ],
+    "sources": [
+      "http://www.upforest.gov.in/StaticPages/chandraprabha_Faq.aspx",
+      "https://upecoboard.up.gov.in/en/article/chandra-prabha-wildlife-sanctuary",
+      "https://www.tajhotels.com/en-in/hotels/taj-ganges-varanasi",
+      "https://www.tajhotels.com/en-in/hotels/taj-nadesar-palace-varanasi"
+    ]
+  },
+  "rules": [
+    "Carry photo ID, or a passport if you are a foreign visitor",
+    "Do not bathe at Rajdari or Devdari: it is banned and dangerous",
+    "No alcohol",
+    "Hold children's hands near the falls and cliff edges",
+    "Keep food away from monkeys",
+    "Do not bring single-use plastic, and take all litter home",
+    "Leave before dark"
+  ],
+  "confidence_notes": "A 2026 report said most visitor facilities at the falls were broken and toilets had no water, so bring what you need. In December 2026 the state was seeking a private company to run the site, so prices and services may change. One visitor page quotes ₹50 a person, ₹100 for a car and 08:00 to 16:00. Carry extra cash and arrive by mid-morning.",
+  "research_notes": "Written 2026-12-31. Centre is approximate: Wikipedia's 25.70, 83.27 is far north of the sanctuary (it falls near Ghazipur), so a point in the hills south of Chakia was used from general map knowledge. It needs checking on a map. Gate coordinates left empty. Camera fees on the official FAQ were garbled (figures of 3,500 and 7,000 appear), so not listed. Private operation tender for 15 years, bids due 11 Dec 2026: etvbharat.com ups26120206298; result unknown. Broken facilities: amarujala.com Chandauli 2026-09-21. A leopard from Dudhwa was released in the sanctuary in July 2026 (amarujala.com, 2026-07-01). The national tourism page still mentions lions and gharials; lions were introduced in 1958 and gone by 1970, so they are left out. Blackbuck is on several lists but not included. Rhesus macaque and the named birds are typical of the area and the falls are known for monkeys; no published bird list was seen, so no migrants are listed. Dormitories and a cottage appear in the tender. Second check 2026-12-31: Season corrected: the official FAQ says open round the year with July to February best, while the department page says 15 November to 30 June. Earlier version showed July to October as falls only, which no source says. Photo ID rule added from the FAQ. Centre confirmed: a Botanical Survey of India study puts the sanctuary between 24.87 and 25.07 N, 83.06 and 83.38 E. Monkeys at the falls are mentioned in several visitor reviews. Taj numbers are the same digits, written with the Varanasi code 542; Taj Ganges restaurant pages show 6660001."
+}

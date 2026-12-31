@@ -1,0 +1,434 @@
+{
+  "slug": "hastinapur",
+  "name": "Hastinapur Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area",
+    "Contains the Haiderpur Ramsar wetland",
+    "Renamed State Wildlife Barasingha Sanctuary in 2023"
+  ],
+  "state": "Uttar Pradesh",
+  "districts": [
+    "Meerut",
+    "Muzaffarnagar",
+    "Bijnor",
+    "Amroha",
+    "Hapur"
+  ],
+  "center": {
+    "lat": 29.17,
+    "lng": 78.1
+  },
+  "area_sq_km": 2073,
+  "established": 1986,
+  "summary": "A huge stretch of Ganga floodplain, grassland and farmland north-east of Delhi. There is no single gate and no organised safari. Most visitors go birdwatching on foot at the Haiderpur wetland beside the Bijnor barrage, or stop at Hastinapur town for its Jain temples and the forest nearby. Winter is the time to come, when thousands of ducks and geese are on the water. Swamp deer, river dolphins and gharials live here too, but you need patience and luck to see them.",
+  "forest_types": [
+    "grassland",
+    "wetland",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Tall wet grassland, sandbanks, marshes and patches of scrub along the Ganga, mixed with villages and a great deal of farmland.",
+  "flagship_species": [
+    "Swamp Deer (Barasingha)",
+    "Ganges River Dolphin",
+    "Gharial",
+    "Sarus Crane"
+  ],
+  "mammals": [
+    {
+      "name": "Swamp Deer (Barasingha)",
+      "scientific": "Rucervus duvaucelii",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Ganges River Dolphin",
+      "scientific": "Platanista gangetica",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Hog Deer",
+      "scientific": "Axis porcinus",
+      "iucn": "EN",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Gharial",
+    "Mugger Crocodile",
+    "Indian Rock Python",
+    "Freshwater turtles"
+  ],
+  "birds": {
+    "species_count": 320,
+    "resident": [
+      {
+        "name": "Sarus Crane",
+        "scientific": "Antigone antigone"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Pied Kingfisher",
+        "scientific": "Ceryle rudis"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Spotted Owlet",
+        "scientific": "Athene brama"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibet, Mongolia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Demoiselle Crane",
+        "scientific": "Grus virgo",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Mongolia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Haiderpur_Wetland",
+      "https://en.wikipedia.org/wiki/Hastinapur_Wildlife_Sanctuary",
+      "https://www.keybiodiversityareas.org/site/factsheet/18418",
+      "https://www.amarujala.com/uttar-pradesh/bijnor/the-ganges-is-abuzz-with-migratory-birds-while-gharials-bask-in-the-sun-on-the-riverbanks-bijnor-news-c-27-1-smrt1004-199304-2026-12-27"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "No official closing dates are published. The state eco-tourism page gives 15 November to 15 March as the best time. Summer is very hot and the river floods in the monsoon.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://upecotourism.in/Hastinapur.aspx",
+      "https://upecoboard.up.gov.in/en/article/hastinapur-wildlife-sanctuary"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Haiderpur wetland, near the Bijnor barrage",
+      "lat": 29.38,
+      "lng": 78.03,
+      "zones": [
+        "Haiderpur wetland trails"
+      ],
+      "nearest_railway": {
+        "name": "Bijnor",
+        "code": "BJO",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Muzaffarnagar",
+        "code": null,
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Indira Gandhi International Airport, Delhi",
+        "iata": "DEL",
+        "distance_km": null
+      },
+      "highway": "Meerut–Pauri highway",
+      "nearest_town": "Bijnor"
+    },
+    {
+      "name": "Hastinapur town side",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Hastinapur forest and Jain temples"
+      ],
+      "nearest_railway": {
+        "name": "Meerut City Junction",
+        "code": null,
+        "distance_km": 42
+      },
+      "major_railway": {
+        "name": "Meerut City Junction",
+        "code": null,
+        "distance_km": 42
+      },
+      "nearest_airport": {
+        "name": "Indira Gandhi International Airport, Delhi",
+        "iata": "DEL",
+        "distance_km": 140
+      },
+      "highway": "Meerut–Pauri highway",
+      "nearest_town": "Hastinapur"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [],
+    "prices": [
+      {
+        "item": "Entry",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "No official fee is published. One travel guide says entry is free. Ask the Meerut forest office.",
+        "as_of": "Travel guide, undated"
+      }
+    ],
+    "extra_costs": "You need your own car or a taxi, as the sites are far apart.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Uttar Pradesh Forest Department, Conservator of Forests, Meerut",
+      "note": "There is no safari to book. Before you go, ask the forest office at 223/1 Civil Lines, Meerut, on 0121-2664726 whether you need permission for the part you want to see.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://upecotourism.in/Hastinapur.aspx",
+      "https://upecoboard.up.gov.in/en/article/hastinapur-wildlife-sanctuary",
+      "https://trawell.in/uttar-pradesh/hastinapur/hastinapur-wildlife-sanctuary",
+      "https://www.birdingplaces.eu/en/birdingplaces/india/haiderpur-wetland"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null,
+    "first_step": "Pick one place, such as the Haiderpur wetland, then call the Meerut forest office before you drive out."
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Country Inn & Suites by Radisson, Meerut",
+        "address": "Shopprix Mall, opposite Dainik Jagran, Meerut, Uttar Pradesh 250002",
+        "phone": "0121-7101600",
+        "website": null,
+        "note": "City hotel about 40 km from Hastinapur."
+      },
+      {
+        "name": "Hotel Bravura Resort",
+        "address": "Delhi–Roorkee Bypass, Partapur, Meerut, Uttar Pradesh 250103",
+        "phone": "0121-6601855",
+        "website": null,
+        "note": "Resort on the Delhi side of Meerut."
+      },
+      {
+        "name": "Hotel Crystal Palace",
+        "address": "Jawahar Quarters, Jawahar Nagar, Meerut, Uttar Pradesh 250001",
+        "phone": "0121-4001000",
+        "website": null,
+        "note": "Hotel in Meerut city."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Jambudweep complex dharamshala",
+        "address": "Jambudweep, Hastinapur, Meerut district, Uttar Pradesh",
+        "phone": null,
+        "website": null,
+        "note": "Jain pilgrim rooms in Hastinapur town. Expect vegetarian food and temple rules. We have no confirmed phone number, so check that it is open."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Hastinapur forest rest house",
+        "address": "Hastinapur, Meerut district, Uttar Pradesh",
+        "phone": null,
+        "website": "https://upecotourism.in/Hastinapur.aspx",
+        "note": "Two rooms. Ask the Divisional Director, Social Forestry Division, 223/1 Civil Lines, Meerut."
+      }
+    ],
+    "sources": [
+      "https://meerut.nic.in/where-to-stay/",
+      "https://www.cvent.com/venues/meerut/hotel/country-inn-suites-by-radisson-meerut/venue-e4178843-de92-4c66-ac66-a5f1a57f23e4",
+      "https://www.jainheritagecentres.com/jainism-in-india/uttar-pradesh/hastinapur/accommdation/",
+      "https://upecotourism.in/Hastinapur.aspx"
+    ]
+  },
+  "rules": [
+    "Stay on paths and embankments, and keep well back from the river edge",
+    "Do not touch or handle dead or sick birds",
+    "Keep your distance from deer, gharials and nesting birds",
+    "Respect farmland and ask before you cross fields",
+    "Take all litter back with you"
+  ],
+  "confidence_notes": "No official entry fee or opening hours are published, and guides disagree. Some websites mention jeep safaris and boat rides, but we could not confirm either, so do not pay for one in advance. Newer signs may say State Wildlife Barasingha Sanctuary. Bird flu checks were under way in Muzaffarnagar district in December 2026, with no closure announced. Ask the forest office before you travel.",
+  "research_notes": "Written 2026-12-31. No official page gives fee or hours. trawell.in says free, 06:00-17:00; other guides 07:00-18:00 or sunrise-sunset, so no slot was entered. One visitor report says the Meerut forest office wanted permission. Boundary cut from 2,073 to about 1,095 sq km was reported in older Amar Ujala stories; final status unknown, so the old area is used. 2023 renaming: amarujala.com/uttar-pradesh/bijnor/bijnor-hastinapur-sanctuary-now-will-be-known-as-state-wild-life-barasingha-sanctuary-2023-08-25. Bird count of 320 is Haiderpur's (Wikipedia: over 320; Amar Ujala Dec 2026: over 300); Wikipedia gives 117 and the KBA page about 180 for the whole sanctuary. Haiderpur gate coordinate is the wetland's Wikipedia point, not a gate. Hapur versus Ghaziabad: older lists say Ghaziabad. State page calls the road NH 119, probably the old number, so only the road name is given. Codes for Meerut City and Muzaffarnagar not seen in a source. The state board gives Bijnor 37 km and Muzaffarnagar 50 km from the sanctuary, but not from which point. Bravura and Crystal Palace also list mobiles, left out. Bird flu samples: amarujala Muzaffarnagar 2026-12-28 (86 samples). A Haiderpur nature trail, watchtower and interpretation work was reported in October 2026. Second check 2026-12-31: Price date wording simplified. Area: press and tribunal papers say the 1986 notice for 2,073 sq km was only preliminary and that 1,094 sq km was proposed (2022); no final notice seen, so 2,073 kept. Office phone 0121-2664726 is given for the Conservator of Forest, Meerut, on the state eco-tourism pages for Okhla and Surajpur, not on the Hastinapur page. Hotel phones for Bravura and Crystal Palace match meerut.nic.in. Haiderpur was once closed for bird flu about six years ago; no closure seen this winter. Centre matches Wikipedia."
+}

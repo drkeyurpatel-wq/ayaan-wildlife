@@ -1,0 +1,341 @@
+{
+  "slug": "askot",
+  "name": "Askot Musk Deer Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area"
+  ],
+  "state": "Uttarakhand",
+  "districts": [
+    "Pithoragarh"
+  ],
+  "center": {
+    "lat": 30.12,
+    "lng": 80.65
+  },
+  "area_sq_km": 600,
+  "established": 1986,
+  "summary": "A big, wild mountain sanctuary near the Nepal and Tibet borders, rising from warm valleys to snow peaks. There is no jeep safari. Visitors base themselves around Askot, Didihat or Dharchula and explore on foot with a local guide, on day walks for birds and butterflies or on longer treks. It was set up for the shy musk deer, which almost no visitor sees. Come for forests, pheasants and views.",
+  "forest_types": [
+    "subtropical_pine",
+    "montane_temperate",
+    "alpine"
+  ],
+  "forest_notes": "Sal and pine in the low valleys, then oak and rhododendron, then birch, alpine meadow and snow, from about 600 m to nearly 6,900 m.",
+  "flagship_species": [
+    "Himalayan Musk Deer",
+    "Snow Leopard",
+    "Himalayan Monal",
+    "Cheer Pheasant"
+  ],
+  "mammals": [
+    {
+      "name": "Himalayan Gray Langur",
+      "scientific": "Semnopithecus schistaceus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Yellow-throated Marten",
+      "scientific": "Martes flavigula",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Himalayan Tahr",
+      "scientific": "Hemitragus jemlahicus",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Bharal (Blue Sheep)",
+      "scientific": "Pseudois nayaur",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Himalayan Serow",
+      "scientific": "Capricornis sumatraensis thar",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Musk Deer",
+      "scientific": "Moschus leucogaster",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Snow Leopard",
+      "scientific": "Panthera uncia",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "More than 90 kinds of butterfly recorded at a 2026 nature festival"
+  ],
+  "birds": {
+    "species_count": 200,
+    "resident": [
+      {
+        "name": "Himalayan Monal",
+        "scientific": "Lophophorus impejanus"
+      },
+      {
+        "name": "Koklass Pheasant",
+        "scientific": "Pucrasia macrolopha"
+      },
+      {
+        "name": "Cheer Pheasant",
+        "scientific": "Catreus wallichii"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Chukar Partridge",
+        "scientific": "Alectoris chukar"
+      },
+      {
+        "name": "Himalayan Snowcock",
+        "scientific": "Tetraogallus himalayensis"
+      },
+      {
+        "name": "Himalayan Griffon",
+        "scientific": "Gyps himalayensis"
+      },
+      {
+        "name": "Blue Whistling Thrush",
+        "scientific": "Myophonus caeruleus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "summer_visitor",
+        "months_present": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Western Ghats and peninsular India",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Blue-capped Rock Thrush",
+        "scientific": "Monticola cinclorhyncha",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Western Ghats",
+        "flyway": "Himalayan altitudinal"
+      }
+    ],
+    "best_birding_months": [
+      4,
+      5,
+      6,
+      10
+    ],
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/uttarakhand/pithoragarh/askot-wildlife-sanctuary",
+      "https://www.keybiodiversityareas.org/site/factsheet/18442",
+      "https://datazone.birdlife.org/site/factsheet/askot-wildlife-sanctuary-and-goriganga-basin-iba-india",
+      "https://en.wikipedia.org/wiki/Askot_Musk_Deer_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "closed_period": "No official closing dates are published. Snow blocks the high ground in winter, and landslides often cut mountain roads in July and August.",
+    "best_months": [
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/uttarakhand/pithoragarh/askot-wildlife-sanctuary",
+      "https://pithoragarh.nic.in/tourist-place/askot-sanctuary/"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Askot town",
+      "lat": 29.77,
+      "lng": 80.35,
+      "zones": [
+        "Askot day walks",
+        "Treks from Didihat and Dharchula side"
+      ],
+      "nearest_railway": {
+        "name": "Tanakpur",
+        "code": "TPU",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Kathgodam",
+        "code": "KGM",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Pantnagar",
+        "iata": "PGH",
+        "distance_km": null
+      },
+      "highway": "Pithoragarh–Dharchula road",
+      "nearest_town": "Askot"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "Sunrise to sunset",
+        "months": "All year",
+        "note": "From the national tourism site."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Forest entry permit, per person",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "No official fee is published. Travel guides quote anything from free to about ₹500 a person. Ask the forest office in Pithoragarh.",
+        "as_of": "Travel guides, undated"
+      }
+    ],
+    "extra_costs": "A local guide, a taxi and camping gear cost extra. Agree the price before you start.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Pithoragarh Forest Division, Uttarakhand Forest Department",
+      "note": "Ask the forest office in Pithoragarh for permission before you walk in. For border areas beyond Dharchula or Munsiyari you also need an Inner Line Permit from the SDM office there. Carry photo ID.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/uttarakhand/pithoragarh/askot-wildlife-sanctuary",
+      "https://pithoragarh.nic.in/tourist-place/askot-sanctuary/",
+      "https://uttarakhandtriptrek.com/askot-musk-deer-sanctuary-faqs/",
+      "https://travelsetu.com/guide/askot-wildlife-sanctuary-tourism/askot-wildlife-sanctuary-faqs",
+      "https://www.amarujala.com/uttarakhand/pithoragarh/online-application-for-innerline-permit-pithoragarh-news-hld4678080126"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null,
+    "first_step": "Visit or call the forest office in Pithoragarh for permission, and hire a local guide before you walk in."
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Askotias Himalayan Guest House",
+        "address": "Askote, Didihat, Pithoragarh district, Uttarakhand 262543",
+        "phone": null,
+        "website": null,
+        "note": "A small guest house with two rooms. We have no confirmed phone number, so check that it is open."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "KMVN Tourist Rest House, Pithoragarh",
+        "address": "Chandaak Road, Pithoragarh, Uttarakhand 262501",
+        "phone": "86500 02538",
+        "website": "https://www.kmvn.in/hotels/trh-pithoragarh",
+        "note": "State tourism rest house, about 54 km from the sanctuary."
+      },
+      {
+        "name": "KMVN Tourist Rest House, Dharchula",
+        "address": "Dharchula, Pithoragarh district, Uttarakhand 262545",
+        "phone": "05967-222557",
+        "website": "https://www.kmvn.in/hotels/trh-dharchula",
+        "note": "State tourism rest house in the border town of Dharchula."
+      },
+      {
+        "name": "KMVN Tourist Rest House, Didihat",
+        "address": "Main Market, Didihat, Pithoragarh district, Uttarakhand",
+        "phone": null,
+        "website": "https://www.kmvn.in/",
+        "note": "State tourism rest house. Book through the state tourism site."
+      }
+    ],
+    "sources": [
+      "https://www.kmvn.in/hotels/trh-pithoragarh",
+      "https://www.kmvn.in/hotels/trh-dharchula",
+      "https://www.kmvn.in/booking?offset=32",
+      "https://www.euttaranchal.com/hotels/askotias-himalayan-guest-house-askote.php"
+    ]
+  },
+  "rules": [
+    "Get forest permission before you enter",
+    "Walk with a local guide and be back before dark",
+    "Never light fires: forest fires burned here in April 2026",
+    "Do not buy musk or any wild animal product, and report poaching",
+    "Carry photo ID, as this is a border district",
+    "Take warm clothes and all your litter back"
+  ],
+  "confidence_notes": "No official fee or permit rule is published for Askot. It is also unclear which walks need an Inner Line Permit, so ask both the forest office and the SDM office. Flights between Dehradun and Pithoragarh began in March 2026, but mountain weather often disrupts them. Allow a spare day for road blocks, and carry cash.",
+  "research_notes": "Written 2026-12-31. The area of 600 sq km is approximate. Forest fires: etvbharat.com uts26042402199. Nature festival, April 2026 (92 butterflies, 45 birds): amarujala.com Pithoragarh 2026-04-23 and 2026-04-25. Musk deer poachers were arrested in the Munsiyari area in December 2026. Naini Saini (Pithoragarh) Airport, NNS, has had Alliance Air flights from 26 March 2026 (newsonair.gov.in); current winter schedule unknown, so Pantnagar, named by the national tourism page, is given as the airport. Distances from the railheads were not confirmed for Askot town. Town coordinates are Askot's from Wikipedia, not a gate. Tiger and brown bear appear on Wikipedia's list and are left out as unlikely. Migrant flycatcher and rock thrush are typical Kumaon summer visitors, not from an Askot list. Inner Line Permit application details changed in 2026 for Adi Kailash; fees quoted by agents vary widely. The Didihat number seen was on a third-party directory only. Travel guides quote Rs 150 adult and Rs 75 child, others Rs 100/50 or free. Second check 2026-12-31: Area of 600 sq km confirmed by the 25 July 2013 notice quoted in a Wildlife Institute of India report; the 454.65 sq km figure from December 2021 is for the eco-sensitive zone around it. Centre matches Wikipedia. Price note widened: guides range from free to Rs 500 a person, one adds Rs 600 for foreigners and a guide at Rs 500-800 a day. Didihat rest house link changed from a page of a booking list to the KMVN home page. Both KMVN phones match KMVN or other listings."
+}

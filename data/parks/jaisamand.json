@@ -1,0 +1,365 @@
+{
+  "slug": "jaisamand",
+  "name": "Jaisamand Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Rajasthan",
+  "districts": [
+    "Salumbar",
+    "Udaipur"
+  ],
+  "center": {
+    "lat": 24.27,
+    "lng": 74.0
+  },
+  "area_sq_km": 52.34,
+  "established": 1957,
+  "summary": "Dry wooded hills beside Jaisamand Lake, a huge lake made by a marble dam in the 17th century. Visitors take a three-hour jeep safari on forest tracks, then walk along the dam to enjoy the lake. Langurs, nilgai and wild boar are the likeliest sightings. Leopards live here but are seldom seen.",
+  "forest_types": [
+    "dry_deciduous",
+    "wetland"
+  ],
+  "forest_notes": "Teak and mixed dry forest on low Aravalli hills, with the open water of the lake below.",
+  "flagship_species": [
+    "Indian Leopard",
+    "Mugger Crocodile",
+    "Bar-headed Goose"
+  ],
+  "mammals": [
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Chinkara (Indian Gazelle)",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile",
+    "Indian Star Tortoise",
+    "Bengal Monitor",
+    "Indian Rock Python"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Red-wattled Lapwing",
+        "scientific": "Vanellus indicus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Eurasian Coot",
+        "scientific": "Fulica atra",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia (some stay all year)",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau, Ladakh and Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greylag Goose",
+        "scientific": "Anser anser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/jaisamand-lake-and-wildlife-sanctuary-iba-india",
+      "https://en.wikipedia.org/wiki/Dhebar_Lake"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "Jeep safaris stop from 1 July to 30 September for the monsoon.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://udaipurtimes.com/travel-and-tourism/jeep-safari-resumes-in-jaisamand-sanctuary-after-3-months/cid19322077.htm",
+      "https://udaipurtimes.com/wild-life/no-jungle-safari-in-udaipur-sanctuaries/cid17001759.htm",
+      "https://udaipurtimes.com/travel-and-tourism/a-golden-opportunity-to-visit-in-monsoon!-7-eco-tour/cid18930616.htm"
+    ],
+    "partly_open": {
+      "months": [
+        7,
+        8,
+        9
+      ],
+      "what": "the lake front, the dam and places on Forest Department day tours"
+    }
+  },
+  "gates": [
+    {
+      "name": "Chandaji ka Guda forest post (safari tickets)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "14 km track",
+        "23 km track"
+      ],
+      "nearest_railway": {
+        "name": "Udaipur City",
+        "code": "UDZ",
+        "distance_km": 58
+      },
+      "major_railway": {
+        "name": "Udaipur City",
+        "code": "UDZ",
+        "distance_km": 58
+      },
+      "nearest_airport": {
+        "name": "Maharana Pratap Airport, Udaipur",
+        "iata": "UDR",
+        "distance_km": null
+      },
+      "highway": "Udaipur to Banswara road",
+      "nearest_town": "Jaisamand. Salumbar is about 19 km from the lake"
+    },
+    {
+      "name": "Jaisamand Lake and dam",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Lake front"
+      ],
+      "nearest_railway": {
+        "name": "Udaipur City",
+        "code": "UDZ",
+        "distance_km": 58
+      },
+      "major_railway": {
+        "name": "Udaipur City",
+        "code": "UDZ",
+        "distance_km": 58
+      },
+      "nearest_airport": {
+        "name": "Maharana Pratap Airport, Udaipur",
+        "iata": "UDR",
+        "distance_km": null
+      },
+      "highway": "Udaipur to Banswara road",
+      "nearest_town": "Jaisamand"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep"
+    ],
+    "slots": [
+      {
+        "name": "Morning jeep safari",
+        "time": "06:00–09:00",
+        "months": "October to June",
+        "note": "Reach the ticket post early. A jeep takes up to six people."
+      },
+      {
+        "name": "Evening jeep safari",
+        "time": "16:00–19:00",
+        "months": "October to June",
+        "note": "In midwinter it gets dark before 19:00, so ask about the last start."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Jeep safari, per person",
+        "indian_inr": 670,
+        "foreigner_inr": 1095,
+        "note": "Students pay ₹575. Up to six people share a jeep. In 2024 the fare included the entry ticket and eco charge, so ask before paying for entry again.",
+        "as_of": "October 2026"
+      },
+      {
+        "item": "Entry, per person",
+        "indian_inr": 165,
+        "foreigner_inr": null,
+        "note": "This may already be inside the safari fare. Statewide rate for parks and sanctuaries other than Ranthambore and Keoladeo. Foreigners: ₹1,010 is reported for other parks, but one guide gives ₹610 for ordinary sanctuaries, so ask at the gate. Students ₹65.",
+        "as_of": "From 1 April 2026, for two years"
+      },
+      {
+        "item": "Forest Department day tour from Udaipur, per person",
+        "indian_inr": 1750,
+        "foreigner_inr": null,
+        "note": "Includes bus, guide, forest fees, breakfast, lunch and tea. Runs on chosen dates only.",
+        "as_of": "July 2026"
+      }
+    ],
+    "extra_costs": "A guide may be charged on top of the jeep. There is no food inside, so carry water and snacks.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://obms-tourist.rajasthan.gov.in/place-details/Jaisamand-Wildlife-Sanctuary-Udaipur",
+      "authority": "Rajasthan Forest Department",
+      "note": "This is the Rajasthan government's booking site. It lists two safari routes here, 14 km and 23 km. Tickets are also sold at the Chandaji ka Guda forest post, so you can go there if the site shows no seats. Carry photo ID for everyone.",
+      "confirmed_official": true,
+      "online": true
+    },
+    "first_step": "Check the state booking site for a safari, or go early to the Chandaji ka Guda forest post for tickets.",
+    "sources": [
+      "https://obms-tourist.rajasthan.gov.in/place-details/Jaisamand-Wildlife-Sanctuary-Udaipur",
+      "https://udaipurtimes.com/travel-and-tourism/jeep-safari-resumes-in-jaisamand-sanctuary-after-3-months/cid19322077.htm",
+      "https://udaipurtimes.com/travel-and-tourism/jaisamand-jeep-safari-to-begin-from-october-1/cid15365810.htm",
+      "https://udaipurtimes.com/travel-and-tourism/udaipur-jeep-safaris-to-resume-from-october-1/cid15445476.htm",
+      "https://theprint.in/india/jungle-safari-in-rajasthan-to-become-costly-from-april-1/2893461/",
+      "https://udaipurtimes.com/travel-and-tourism/a-golden-opportunity-to-visit-in-monsoon!-7-eco-tour/cid18930616.htm"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Jaisamand Island Resort",
+        "address": "Island 1, Jaisamand Lake, Udaipur to Banswara Road, Rajasthan",
+        "phone": "+91 99282 40555",
+        "website": null,
+        "note": "On an island in the lake, reached by boat."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "RTDC Hotel Kajri, Udaipur",
+        "address": "Shastri Circle, Udaipur, Rajasthan 313001",
+        "phone": "0294-2410501",
+        "website": null,
+        "note": "State tourism hotel in Udaipur city."
+      }
+    ],
+    "sources": [
+      "https://bharatonline.com/hotels/udaipur/jaisamand-island-resort.php",
+      "https://www.travelweekly-asia.com/Hotels/Udaipur-India/Jaisamand-Island-Resort-p8447855",
+      "https://www.indiacustomercare.com/rajasthan-tourism-development-corporation-ltd-rtdc-contact-no",
+      "https://hotelsrajasthan.net/udaipurhotels/rtdchotelkajri.html"
+    ]
+  },
+  "rules": [
+    "Stay in the jeep on the forest tracks",
+    "Do not feed the monkeys or deer",
+    "Keep back from the water, as crocodiles live in the lake",
+    "Carry your litter out",
+    "Keep voices low"
+  ],
+  "confidence_notes": "Safari prices and times come from a local news report on the October 2026 reopening, so check them when you book. Few jeeps go out on some days, so arrive early or visit with a group. Local boats sometimes run on the lake. Some were seized in January 2025 for poor safety gear, so ride only if everyone gets a life jacket. If the island resort does not answer, try +91 98297 93113.",
+  "research_notes": "AREA: 52.34 sq km (reference sites); others give 160 or 162 sq km; BirdLife uses 73 sq km for the lake plus sanctuary. ESTABLISHED: 1957 from a travel site, 1955 elsewhere. FARES: the Udaipur Times Hindi article gives no year; dated October 2026 by its age and article number. The 2024 fare was ₹649 with evening slot 16:00-18:00. ENTRY ₹165 is the statewide figure and may already be inside the ₹670. LEOPARD: March 2024 camera-trap record was the first in nearly ten months. COUNTS: 2024 report: 40 chital, 20 sambar, 160 nilgai, 9 chinkara. BIRDS: coot (20,000 to 25,000, 2003), bar-headed and greylag goose are from BirdLife; the four residents are common, widespread species of the area and are not from a site list. Over 200 species claimed, no checklist seen. STATION: Udaipur City is the station named by the national tourism site; a closer stop on the Udaipur to Himmatnagar line may exist, not checked. Ticket post coordinates and highway number not found. Zip line, trail and cafeteria were planned in March 2025, status unknown. Airport distance not found. CHECKED 31 Dec 2026: BOOKING: state portal page names Jaisamand and its two routes; link added, page seen only as a summary. TRACK: portal says 23 km, news says 22 km; 23 used. ENTRY: 2024 report says the ₹649 fare included jeep, entry ticket and eco charge. GATE: lake gate had the lake-centre position, set to null. CENTRE: BirdLife gives 24.2747, 73.8778 for lake plus sanctuary, the reference page 24.27, 74.00; both approximate, left at 74.00 as it fits the 19 km from Salumbar. PARTLY OPEN added: only jeep safaris stop in the monsoon and a day tour here was sold in July 2026. BOATS: news of January 2025 reports boats seized for missing safety gear; earlier wording on no boats replaced. Area 52.34 confirmed by the Forest Department list. Entry is barred to visitors during the yearly waterhole count in May (2024 report). CHANCES: only about 160 nilgai and 40 chital were counted in 2024, so nilgai lowered to medium and chital to low."
+}

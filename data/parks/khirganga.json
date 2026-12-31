@@ -1,0 +1,300 @@
+{
+  "slug": "khirganga",
+  "name": "Khirganga National Park",
+  "type": "national_park",
+  "designations": [
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Himachal Pradesh",
+  "districts": [
+    "Kullu"
+  ],
+  "center": {
+    "lat": 32.0,
+    "lng": 77.67
+  },
+  "area_sq_km": 710,
+  "established": 2010,
+  "summary": "High mountains at the head of the Parvati valley, rising to more than 5,800 m. There is no jeep safari. Nearly everyone comes for the day trek from Barshaini to the Kheerganga meadow and its hot spring. It is a long, steep day, best for fit families with older children.",
+  "alert": "Overnight camping at Kheerganga has been banned since July 2024. You must walk up and back in one day. Reports of the forest order say you must start before 10 am and head down by 2 pm.",
+  "forest_types": [
+    "montane_temperate",
+    "alpine"
+  ],
+  "forest_notes": "Oak and maple, then pine, deodar and fir, with alpine meadows and glaciers above.",
+  "flagship_species": [
+    "Snow Leopard",
+    "Himalayan Brown Bear",
+    "Himalayan Tahr",
+    "Himalayan Monal"
+  ],
+  "mammals": [
+    {
+      "name": "Yellow-throated Marten",
+      "scientific": "Martes flavigula",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Himalayan Tahr",
+      "scientific": "Hemitragus jemlahicus",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bharal (Blue Sheep)",
+      "scientific": "Pseudois nayaur",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Musk Deer",
+      "scientific": "Moschus leucogaster",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Brown Bear",
+      "scientific": "Ursus arctos isabellinus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Snow Leopard",
+      "scientific": "Panthera uncia",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Himalayan Monal",
+        "scientific": "Lophophorus impejanus"
+      },
+      {
+        "name": "Koklass Pheasant",
+        "scientific": "Pucrasia macrolopha"
+      },
+      {
+        "name": "Western Tragopan",
+        "scientific": "Tragopan melanocephalus"
+      },
+      {
+        "name": "Cheer Pheasant",
+        "scientific": "Catreus wallichii"
+      },
+      {
+        "name": "Himalayan Snowcock",
+        "scientific": "Tetraogallus himalayensis"
+      },
+      {
+        "name": "Golden Eagle",
+        "scientific": "Aquila chrysaetos"
+      },
+      {
+        "name": "White-cheeked Tit",
+        "scientific": "Aegithalos leucogenys"
+      },
+      {
+        "name": "White-throated Tit",
+        "scientific": "Aegithalos niveogularis"
+      },
+      {
+        "name": "Orange Bullfinch",
+        "scientific": "Pyrrhula aurantiaca"
+      },
+      {
+        "name": "Spectacled Finch",
+        "scientific": "Callacanthis burtoni"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/khirganga-national-park-iba-india/details",
+      "https://en.wikipedia.org/wiki/Khirganga_National_Park",
+      "https://www.incredibleindia.gov.in/en/himachal-pradesh/kullu/khirganga-national-park",
+      "https://peakvisor.com/park/khirganga-national-park.html"
+    ]
+  },
+  "season": {
+    "open_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "closed_period": "No official closing dates. Snow and ice make the trail risky from December to March. July and August bring landslides and slippery paths, so avoid them.",
+    "best_months": [
+      5,
+      6,
+      9,
+      10
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.zingbus.com/blog/kheerganga-trek-guide/",
+      "https://suzutravels.com/kasol-in-december/",
+      "https://refuje.com/blog/kheerganga-ban-explained-2026"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Barshaini (Parvati valley trailhead)",
+      "lat": 32.0,
+      "lng": 77.44,
+      "zones": [
+        "Kheerganga trail by Nakthan village",
+        "Kheerganga trail by Kalga village"
+      ],
+      "nearest_railway": {
+        "name": "Joginder Nagar (narrow gauge)",
+        "code": "JDNX",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Chandigarh Junction",
+        "code": "CDG",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Kullu–Manali Airport, Bhuntar",
+        "iata": "KUU",
+        "distance_km": null
+      },
+      "highway": "NH 3 to Bhuntar, then the Manikaran link road to Barshaini, about 16 km beyond Kasol",
+      "nearest_town": "Manikaran"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Plan a day trek. Sleep near Barshaini, register at the check post and start walking early.",
+    "slots": [
+      {
+        "name": "Day trek to Kheerganga",
+        "time": "Start before 10:00 am, head down by 2:00 pm",
+        "months": "April to November",
+        "note": "A full day on foot from Barshaini. The Nakthan path is the most used. Ask at the check post which path is open."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Trek registration at Barshaini, per person",
+        "indian_inr": 100,
+        "foreigner_inr": null,
+        "note": "Reported by travel guides. Some say ₹50 or nothing, so carry cash.",
+        "as_of": "2026 travel guides"
+      },
+      {
+        "item": "Entry, per person per day (first 3 days)",
+        "indian_inr": 300,
+        "foreigner_inr": 600,
+        "note": "Statewide rate for Himachal's parks and sanctuaries. School students pay half and under-fives go free. Phone photos are included. Trek guides do not mention it at Barshaini, so ask at the check post.",
+        "as_of": "June 2026"
+      },
+      {
+        "item": "Entry, per person per day (after 3 days)",
+        "indian_inr": 500,
+        "foreigner_inr": 1000,
+        "note": "Same statewide rates.",
+        "as_of": "June 2026"
+      }
+    ],
+    "extra_costs": "The 2026 state rates also list ₹1,000 a day for a light vehicle and ₹2,000 for a heavy one. Cameras other than phones cost extra. Local taxis from Kasol, a guide and food are separate.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Himachal Pradesh Forest Department, Wildlife Wing",
+      "note": "There is no online booking for the day trek. Register at the check post in Barshaini and carry photo ID. Do not pay anyone who offers a night in a tent at Kheerganga, because camping there is banned. Ask the forest department before any longer trek into the park.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.etvbharat.com/en/state/visiting-himachals-wildlife-sanctuaries-and-national-parks-gets-costlier-under-new-rules-enn26061103669",
+      "https://www.southasiatraveljournal.com/himachal-pradesh-doubles-entry-fees-for-wildlife-sanctuaries/",
+      "https://ianslive.in/himachal-congress-govts-decision-to-double-wildlife-parks-fee-sparks-political-storm--20260614160004",
+      "https://refuje.com/blog/himachal-pradesh-permits-2026-guide",
+      "https://www.tribuneindia.com/news/himachal/camping-prohibited-in-kullus-kheerganga-area-638633",
+      "https://refuje.com/blog/kheerganga-ban-explained-2026",
+      "https://refuje.com/blog/kheerganga-trek-2026-hot-spring-closed",
+      "https://www.zingbus.com/blog/kheerganga-trek-guide/",
+      "https://discoverwithdheeraj.com/kheerganga-trek-travel-guide-beginners/",
+      "https://himtrails.in/trek/kheerganga-trek/",
+      "https://traveltriangle.com/blog/kheerganga-trek/",
+      "https://banbanjara.com/kheerganga-trekking-distance-guide",
+      "https://thenewshimachal.com/?p=58396"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Parvati Kuteer Riverside Resort",
+        "address": "Kasol, Kullu district",
+        "phone": null,
+        "website": null,
+        "note": "Riverside rooms in Kasol, about 16 km from the trailhead. We have no confirmed phone number."
+      },
+      {
+        "name": "The Hosteller Kasol, Riverside",
+        "address": "Near Kasol, Kullu district",
+        "phone": null,
+        "website": null,
+        "note": "Hostel with a riverside setting. Check the age rule for children before you book."
+      },
+      {
+        "name": "Hotel Kasol Inn",
+        "address": "Manikaran Road, Kasol 175105",
+        "phone": null,
+        "website": null,
+        "note": "Roadside hotel in Kasol. We have no confirmed phone number."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://ph.trip.com/hotels/kasol-hotel-detail-6520405/parvati-kuteer",
+      "https://ph.trip.com/hotels/manikaran-hotel-detail-103412107/the-hosteller-kasol-riverside",
+      "https://in.hotels.com/ho4067937760"
+    ]
+  },
+  "rules": [
+    "No overnight camping at Kheerganga",
+    "Register at Barshaini and carry photo ID",
+    "Turn back in time to reach the road before dark",
+    "Do not trek in heavy rain or snow",
+    "Never enter the Parvati river",
+    "Bring all plastic back down"
+  ],
+  "confidence_notes": "Do not make the trip only for the hot spring. A 2026 guide says bathing is closed, another says there is now a covered bathing area, and others describe open pools. Ask in Kasol before you go. Guides also disagree on the walk, from 9 to 15 km each way, so plan for the longest. Fees differ too, so carry cash.",
+  "research_notes": "Camping ban: Tribune, July 2024, FIR for violators; guides up to November 2026 say it still holds, but no official 2026 notice was seen. The 10 am and 2 pm limits come from The News Himachal report of the forest order (July 2024) and from guides. Hot spring status conflicts between guides, no official notice. Area 710 sq km (Wikipedia), 70,500 ha (BirdLife). Altitude given as 1,500 or 2,000 m up to 5,810 m. Barshaini coordinates follow an existing finished guide for the Great Himalayan National Park. The Kheerganga meadow is near 31.99, 77.51. One guide gives 6 km for the trek, clearly too short. The June 2026 state rate is not confirmed here. Bird count of over 200 species comes from a weak source, left out. Cheer, tragopan, tits, bullfinch and spectacled finch are BirdLife trigger species. Kasol hotel phones conflict or come only from booking sites, left out. December to March left out of open months on guide advice only. Permission for longer treks is general forest rule, not seen in a park notice. Second check, 31 Dec 2026: Centre matches Wikipedia (32.005, 77.666). No Kullu trekking ban for December 2026 found. No source seen that says whether the meadow lies inside the park line."
+}

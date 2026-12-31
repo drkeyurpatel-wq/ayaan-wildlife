@@ -1,0 +1,388 @@
+{
+  "slug": "suhelwa",
+  "name": "Suhelwa Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area"
+  ],
+  "state": "Uttar Pradesh",
+  "districts": [
+    "Balrampur",
+    "Shravasti"
+  ],
+  "center": {
+    "lat": 27.86,
+    "lng": 82.1
+  },
+  "area_sq_km": 452,
+  "established": 1988,
+  "alert": "The sanctuary closes from 25 December to 5 January every year, and again from 16 June to 14 November. Do not plan a visit on those dates.",
+  "summary": "A long, narrow sal forest on the Nepal border, also spelled Sohelwa or Suhaildev. There is no jeep safari yet. Visitors buy a permit from the range office and drive in with their own small car, or go to the Jarwa eco-tourism site, which has a nature trail, a watchtower facing the Nepal hills and a play area. The forest is known for leopards, but you are more likely to see deer, monkeys and birds.",
+  "forest_types": [
+    "terai_sal",
+    "moist_deciduous",
+    "grassland"
+  ],
+  "forest_notes": "Sal with sheesham, khair, teak, asna, jamun and haldu, in the Bhabar and Terai belt below the Nepal hills, with several small reservoirs.",
+  "flagship_species": [
+    "Indian Leopard",
+    "Bengal Tiger",
+    "Chital (Spotted Deer)"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Indian Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Rock Python",
+    "Mugger Crocodile"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Sarus Crane",
+        "scientific": "Antigone antigone"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Indian Pond Heron",
+        "scientific": "Ardeola grayii"
+      },
+      {
+        "name": "Little Grebe",
+        "scientific": "Tachybaptus ruficollis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibet, Mongolia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greylag Goose",
+        "scientific": "Anser anser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://www.keybiodiversityareas.org/site/factsheet/18438",
+      "https://balrampur.nic.in/places-of-interest/",
+      "https://www.amarujala.com/uttar-pradesh/balrampur/sohelwa-forest-is-full-of-rare-animals-and-birds-balrampur-news-c-99-1-brp1010-146431-2026-04-16",
+      "https://upecotourism.in/SuhelwaWildlifeSanctuary.aspx"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "16 June – 14 November, and again from 25 December – 5 January every year",
+    "best_months": [
+      11,
+      12,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://shravasti.nic.in/tourist-place/suhaildev-wildlife-sanctuary/",
+      "https://balrampur.nic.in/places-of-interest/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Tulsipur range entry",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Tulsipur range",
+        "Jarwa eco-tourism site"
+      ],
+      "nearest_railway": {
+        "name": "Tulsipur",
+        "code": "TLR",
+        "distance_km": 20
+      },
+      "major_railway": {
+        "name": "Gonda Junction",
+        "code": "GD",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Chaudhary Charan Singh International Airport, Lucknow",
+        "iata": "LKO",
+        "distance_km": 230
+      },
+      "highway": null,
+      "nearest_town": "Tulsipur"
+    },
+    {
+      "name": "East Suhelwa range entry",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "East Suhelwa range"
+      ],
+      "nearest_railway": {
+        "name": "Balrampur",
+        "code": "BLP",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Gonda Junction",
+        "code": "GD",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Chaudhary Charan Singh International Airport, Lucknow",
+        "iata": "LKO",
+        "distance_km": 230
+      },
+      "highway": null,
+      "nearest_town": "Balrampur"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "07:00–18:00",
+        "months": "15 Nov – 24 Dec and 6 Jan – 15 Jun",
+        "note": "From the Balrampur district website.",
+        "in_months": [
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": 30,
+        "foreigner_inr": 350,
+        "note": "Buy at the range office before you enter.",
+        "as_of": "Balrampur district website, undated"
+      }
+    ],
+    "extra_costs": "Bring your own vehicle. Only small four-seat private cars are allowed in. No price is published for the Jarwa site.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Uttar Pradesh Forest Department, Suhelwa Wildlife Division, Balrampur",
+      "note": "Range officers at East Suhelwa, West Suhelwa, Bankatwa and Tulsipur give the entry permit. Indians need photo ID and foreigners need a passport. The division office in Balrampur is on 05263-233842.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://balrampur.nic.in/places-of-interest/",
+      "https://shravasti.nic.in/tourist-place/suhaildev-wildlife-sanctuary/",
+      "https://upecotourism.in/SuhelwaWildlifeSanctuary.aspx",
+      "https://www.amarujala.com/uttar-pradesh/balrampur/over-150-leopards-in-sohelwa-safari-awaits-despite-approval-balrampur-news-c-99-slko1029-156366-2026-10-14",
+      "https://www.amarujala.com/uttar-pradesh/balrampur/jarwa-eco-tourism-site-will-start-from-6-november-balrampur-news-c-99-1-brp1008-116282-2024-10-24"
+    ],
+    "collected_on": "2026-12-31",
+    "last_verified": null,
+    "first_step": "Check that your dates are outside the closed periods, then call the forest division in Balrampur about the entry permit."
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Pathik",
+        "address": "Veer Vinay Chauraha, Balrampur, Uttar Pradesh",
+        "phone": null,
+        "website": "https://balrampur.nic.in/accommodation/",
+        "note": "Town hotel on the district website. We have no confirmed phone number, so check that it is open."
+      },
+      {
+        "name": "Hotel Maya",
+        "address": "Near the stadium ground, Balrampur, Uttar Pradesh",
+        "phone": null,
+        "website": "https://balrampur.nic.in/accommodation/",
+        "note": "Town hotel on the district website. We have no confirmed phone number, so check that it is open."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Rahi Tourist Bungalow, Balrampur",
+        "address": "Bahraich Road, Pahalwara, Balrampur, Uttar Pradesh 271201",
+        "phone": "05263-232456",
+        "website": "https://upstdc.co.in/hotels-in-balrampur",
+        "note": "State tourism hotel. The easiest base for families."
+      },
+      {
+        "name": "Forest rest houses (Suhelwa, Virpur, Jarwa, Janakpur, Nandmarha and Pipra)",
+        "address": "Inside and around the sanctuary, Balrampur and Shravasti districts, Uttar Pradesh",
+        "phone": null,
+        "website": "https://upecoboard.up.gov.in/en/article/suhaildev-wildlife-sanctuary",
+        "note": "Basic forest department rooms. Book ahead through the division office in Balrampur."
+      }
+    ],
+    "sources": [
+      "https://upstdc.co.in/hotels-in-balrampur",
+      "https://upstdc.co.in/Web/ContactAddress",
+      "https://balrampur.nic.in/accommodation/",
+      "https://upecoboard.up.gov.in/en/article/suhaildev-wildlife-sanctuary"
+    ]
+  },
+  "rules": [
+    "Do not go in during the closed periods",
+    "Carry photo ID, or a passport if you are a foreign visitor",
+    "Stay in your car except at the Jarwa site or where staff allow walking",
+    "Do not walk near the forest or fields at dawn, dusk or night: leopards live close to villages",
+    "Do not cross into Nepal through the forest"
+  ],
+  "confidence_notes": "A leopard safari has been approved but had not started by October 2026, so ignore offers of one. The Jarwa canteen has been shut at times, so carry food and water. It is not clear if Jarwa follows the same closing dates as the rest of the sanctuary. Leopards and a tiger were reported near villages in autumn 2026. Call the Balrampur office before you set out.",
+  "research_notes": "Written 2026-12-31. Founding year: 1988 is widely given, Wikipedia says 1998. Closure dates come from the Shravasti district page, which contradicts itself slightly by calling 15 November to 15 June best while closing 25 December to 5 January inside it. Hours and fee come from the Balrampur page, undated. Cameras recorded 150-plus leopards (Amar Ujala, Oct 2026). Jarwa: opened 6 Nov 2024, reported 3 lakh-plus visitors, canteen to be run by a women's group (Amar Ujala, 9 Sept 2026). The walking type refers to the Jarwa nature track, described as 5 km. Resident and winter birds and langur, macaque and muntjac are typical Terai species, not from a published Suhelwa list; the list needs checking. Crocodiles near the reservoirs: Amar Ujala 14 Sept 2026. Shravasti Airport is nearer than Lucknow, but regular flights were not confirmed, so Lucknow is given with Wikipedia's 230 km. Range officers' mobiles are on the state page but left out. Balrampur is 56 to 66 km from the sanctuary depending on source. The bungalow number is from the state tourism corporation. Second check 2026-12-31: Closing dates, hours, fee, ID and four-seat car rule match shravasti.nic.in and balrampur.nic.in; trawell.in gives 06:00-18:00. Alert reworded so it does not go out of date on 6 January. Rhesus macaque lowered from high to medium: the state page only says monkeys of different types. Birds changed to the state eco-tourism list; pintail, coucal, kingfisher and owlet removed as unsourced for Suhelwa. Peafowl, junglefowl and hornbill are still typical species only. Exam-notes sites say Suhelwa may become a tiger reserve; no approval seen, so not mentioned. Some sources add Gonda district. Centre matches Wikipedia."
+}

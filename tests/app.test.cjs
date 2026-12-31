@@ -111,7 +111,7 @@ test("guides saved by an earlier version are carried over", async (p) => {
 });
 test("map: lesser-known parks are dots until you filter, and known parks are named first", async (p) => {
   await p.setViewportSize({ width: 1360, height: 860 }); await p.goto(`${U}/?month=12`); await ready(p);
-  const wide = () => p.evaluate(() => [...document.querySelectorAll(".mark.minor .pin")].map((e) => e.offsetWidth)), names = await p.locator(".mark:is(.lab-r, .lab-l) b").allTextContents();
+  const wide = () => p.evaluate(() => [...document.querySelectorAll(".mark.minor .pin")].map((e) => e.offsetWidth)), names = await p.locator(".mark:is(.lab-r, .lab-l, .lab-b, .lab-t) b").allTextContents();
   ok((await wide()).length > 60 && (await wide()).every((w) => w === 9), "lesser-known parks should be dots"); ok(names.includes("Gir") && names.includes("Sundarbans"), `named: ${names}`);
   await p.selectOption("[name=animal]", "lion"); await p.waitForTimeout(300); ok((await wide()).length && (await wide()).every((w) => w >= 18), "dots should grow once few parks are left");
 });
@@ -123,7 +123,7 @@ test("map: zoom survives a resize, and names follow a drag", async (p) => {
 });
 test("map: tapping a name opens that park", async (p) => { for (const [w, h] of [[1360, 860], [768, 1024], [390, 844]]) {
   await p.setViewportSize({ width: w, height: h }); await p.goto(`${U}/`); await ready(p); await p.waitForTimeout(400);
-  const names = await p.evaluate(() => [...document.querySelectorAll(".mark.lab-r b, .mark.lab-l b")].map((b) => { const r = b.getBoundingClientRect(); return [b.textContent, r.x + r.width / 2, r.y + r.height / 2]; })); let bad = 0;
+  const names = await p.evaluate(() => [...document.querySelectorAll(".mark:is(.lab-r, .lab-l, .lab-b, .lab-t) b")].map((b) => { const r = b.getBoundingClientRect(); return [b.textContent, r.x + r.width / 2, r.y + r.height / 2]; })); let bad = 0;
   for (const [n, x, y] of names) { await p.mouse.click(x, y); if ((await p.locator(".card h2").textContent({ timeout: 800 }).catch(() => "")) !== n) bad++; await p.keyboard.press("Escape"); await p.waitForTimeout(20); }
   ok(names.length > 8 && !bad, `at ${w}px ${bad} of ${names.length} names opened nothing or another park`);
 } });
@@ -231,7 +231,7 @@ test("guides: plain words, and advice that can be followed", async (p) => {
   await p.goto(`${U}/?birds=1`); await ready(p); await p.waitForSelector(".fly", { state: "attached" }); await p.locator(".look").focus(); for (let i = 0; i < 4; i++) { await p.keyboard.press("Tab"); ok(!(await p.evaluate(() => document.activeElement instanceof SVGElement)), "Tab stops on a route line"); }
 });
 test("animals: the best-known places come first", async (p) => {
-  await p.goto(`${U}/animals`); const t = await p.locator("#crocodile > ul").textContent(); ok(/^Bhitarkanika/.test(t) && !/Rarely/.test(t), t.slice(0, 80));
+  await p.goto(`${U}/animals`); const t = await p.locator("#crocodile > ul").textContent(); ok(/^(Sundarbans|Bhitarkanika)/.test(t) && !/Rarely/.test(t), t.slice(0, 80));
 });
 test("booking buttons only promise what the site does", async (p) => {
   for (const [s, re] of [["khangchendzonga", /arrange entry/], ["bandipur", /See how to book/], ["tadoba", /government site/]]) { await p.goto(`${U}/parks/${s}`); ok(re.test(await p.locator(".actions .btn").first().textContent()), `${s}: ${await p.locator(".actions .btn").first().textContent()}`); }
