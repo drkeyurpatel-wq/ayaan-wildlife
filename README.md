@@ -47,8 +47,9 @@ the official source. Each park page lists what could not be confirmed.
 
 ## Adding a photo
 
-Put `<name>.webp` (1600 px wide) and `<name>-s.webp` (480 px wide) in `public/photos/`, with all
-embedded data removed, location above all. Then add the park to `data/photos.json`:
+Run `node scripts/add-photo.mjs path/to/picture.jpg gir`. It writes a large and a small copy to `public/photos/`
+with all embedded data removed, location above all, and prints their size. Then add the park to `data/photos.json`
+(create the file if it is not there):
 
 ```json
 { "gir": { "file": "gir", "alt": "A lioness on a forest track", "credit": "Ayaan Patel", "width": 1600, "height": 1067 } }
