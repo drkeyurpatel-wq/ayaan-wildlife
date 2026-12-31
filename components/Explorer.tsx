@@ -16,7 +16,7 @@ const NONE: Filters = { q: "", animal: "", state: "", forest: "", type: "" };
 const KEYS = Object.keys(NONE) as (keyof Filters)[];
 const SCROLL = "wild-india-scroll";
 
-export default function Explorer({ parks }: { parks: ParkIndex[] }) {
+export default function Explorer({ parks, his }: { parks: ParkIndex[]; his: string[] }) {
   const [f, setF] = useState<Filters>(NONE);
   const [month, setMonth] = useState(0);
   const [flyways, setFlyways] = useState(false);
@@ -171,6 +171,10 @@ export default function Explorer({ parks }: { parks: ParkIndex[] }) {
 
       <section className="panel" aria-label="Find a park" ref={panel}>
         <h1>{title}</h1>
+        <p className="by">
+          <Link href="/gallery" prefetch={false} className="by-pics" aria-label="Ayaan&apos;s photo gallery">{his.map((f) => <img key={f} src={`/photos/${f}-s.webp`} width={480} height={320} alt="" />)}</Link>
+          <span>A guide by <Link href="/about" prefetch={false}>Ayaan Patel</Link>, who has photographed wildlife since he was eight.</span>
+        </p>
         <label className="search"><span className="sr">Search a park, state, animal or bird</span>
           <input type="search" name="q" value={f.q} onChange={(e) => set("q", e.target.value)} placeholder="Search a park, state, animal or bird" enterKeyHint="search" autoComplete="off" />
         </label>

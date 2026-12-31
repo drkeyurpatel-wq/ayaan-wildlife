@@ -166,6 +166,10 @@ nav.tabs { display: none; }
 .search input::placeholder { color: var(--soft); opacity: 1; }
 .filters { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
 .pick.set select { border: 2px solid var(--best); font-weight: 650; }
+.by { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .8rem; margin: .9rem 0 0; font-size: .95rem; line-height: 1.4; }
+.by > span { flex: 1 1 10rem; }
+.by-pics { flex: none; display: grid; grid-template-columns: repeat(2, 3.6rem); gap: .2rem; border-radius: .3rem; overflow: hidden; }
+.by-pics img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; background: var(--closed); }
 .count { display: flex; align-items: center; justify-content: space-between; min-height: 2.75rem; margin: .5rem 0 .2rem; }
 .empty { padding: 1.2rem 0; }
 .results li { content-visibility: auto; contain-intrinsic-size: auto 7rem; border-top: 1px solid var(--rule); }
@@ -216,6 +220,8 @@ nav.tabs { display: none; }
 .shots a, .lead a, .his a { display: block; border-radius: .3rem; overflow: hidden; background: var(--closed); }
 .shots a:hover img, .lead a:hover img { filter: brightness(1.08); }
 .shots img { width: 100%; aspect-ratio: var(--r); }
+.shots figure:only-child { max-width: min(40rem, var(--w)); }
+html:has(.viewer[open]) { overflow: hidden; }
 /* The first photo runs off both sides of the screen, so its focus ring is drawn inside it. */
 .lead a:focus-visible { position: relative; outline: 0; }
 .lead a:focus-visible::after { content: ""; position: absolute; inset: 0; border: 3px solid var(--focus); box-shadow: inset 0 0 0 3px var(--paper); }
@@ -228,11 +234,11 @@ nav.tabs { display: none; }
 .gallery .page > .note { margin-top: 2.6rem; }
 .jumps { display: flex; flex-wrap: wrap; gap: 0 1.4rem; }
 .jumps a { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 600; }
-.viewer { width: 100vw; max-width: none; height: 100dvh; max-height: none; margin: 0; padding: .8rem .8rem calc(.8rem + env(safe-area-inset-bottom)); border: 0; background: #14100c; color: #f6e7bf; }
+.viewer { width: 100vw; max-width: none; height: 100dvh; max-height: none; margin: 0; padding: .8rem .8rem calc(.8rem + env(safe-area-inset-bottom)); border: 0; background: #14100c; color: #f6e7bf; overscroll-behavior: contain; touch-action: pinch-zoom; }
 .viewer[open] { display: grid; grid-template-rows: minmax(0, 1fr) auto; grid-template-columns: minmax(0, 1fr) auto; gap: .8rem 1.4rem; }
 .viewer::backdrop { background: #14100c; }
 .framed { grid-column: 1 / -1; display: grid; place-items: center; container-type: size; }
-.viewer img { width: min(100cqw, 100cqh * var(--r), var(--w)); max-width: none; height: auto; aspect-ratio: var(--r); background-size: 100% 100%; }
+.viewer img { width: min(100cqw, 100cqh * var(--r), 1.5 * var(--w)); max-width: none; height: auto; aspect-ratio: var(--r); background-size: 100% 100%; }
 .viewer p { margin: 0; align-self: center; font-weight: 600; line-height: 1.3; }
 .viewer small { display: block; margin-top: .15rem; font-weight: 400; color: #d3bf94; }
 .keys { display: flex; gap: .5rem; align-self: end; }
@@ -330,9 +336,11 @@ details[open] > summary::before { content: "–"; }
 .sources li a { display: inline-flex; align-items: center; min-height: 2.2rem; overflow-wrap: anywhere; }
 
 /* Animals */
+.planner section h3 { margin: 1.4rem 0 .5rem; }
 .faces { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem .8rem; margin-bottom: .9rem; }
 .faces a { font-weight: 650; line-height: 1.25; text-decoration: none; }
-.faces img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; margin-bottom: .4rem; border-radius: .3rem; background: var(--closed); }
+.faces span { display: block; overflow: hidden; margin-bottom: .4rem; border-radius: .3rem; background: var(--closed); }
+.faces img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
 .faces a:hover img { filter: brightness(1.08); }
 .prints { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.6rem; }
 .prints a { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.75rem; padding: 0 .9rem; border: 1px solid var(--field); border-radius: 2rem; text-decoration: none; }
@@ -372,16 +380,18 @@ details[open] > summary::before { content: "–"; }
   .stage:has(.card) .flykey { visibility: visible; }
 }
 /* Also for a phone held sideways: wide, but with no height to spare. */
+@media (max-width: 860px) and (orientation: portrait) {
+  .viewer[open] { grid-template-columns: minmax(0, 1fr); }
+  .keys { justify-content: space-between; }
+  .keys button { padding: 0 .4rem; }
+  .keys button:not(:has(svg)) { flex: 1; max-width: 12rem; }
+}
 @media (max-width: 860px), (max-height: 500px) {
   html { scroll-padding-bottom: calc(4.6rem + env(safe-area-inset-bottom)); }
   .stage { display: flex; flex-direction: column; }
   .flykey { order: 1; max-height: none; border-bottom: 1px solid var(--rule); }
   body { padding-bottom: calc(3.9rem + env(safe-area-inset-bottom)); }
   .faces { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .viewer[open] { grid-template-columns: minmax(0, 1fr); }
-  .keys { justify-content: space-between; }
-  .keys button { padding: 0 .4rem; }
-  .keys button:not(:has(svg)) { flex: 1; max-width: 12rem; }
   nav.top { display: none; }
   nav.tabs { position: fixed; inset: auto 0 0; z-index: 1200; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); padding-bottom: env(safe-area-inset-bottom); background: var(--bar); color: var(--barink); }
   nav.tabs a { display: grid; justify-items: center; align-content: center; gap: .1rem; height: 3.9rem; font-size: min(.9rem, 5vw); font-weight: 550; line-height: 1.2; text-decoration: none; color: inherit; }
@@ -396,7 +406,7 @@ details[open] > summary::before { content: "–"; }
   .page, .park { padding-inline: 1rem; }
   .page { padding-top: 1.5rem; }
   .hero { padding: .4rem 0 1.2rem; gap: 1.1rem; }
-  .hero.has-photo { grid-template-columns: minmax(0, 1fr); }
+  .hero.has-photo { grid-template-columns: minmax(0, 1fr); padding-top: 0; }
   .hero figure { margin-inline: -1rem; order: -1; }
   .hero figure img { border-radius: 0; }
   figcaption { padding-inline: 1rem; }

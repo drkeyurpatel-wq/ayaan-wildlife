@@ -39,7 +39,7 @@ self.addEventListener("message", (e) => {
       await four(todo, async (u) => {
         const park = !SHELL.includes(u);
         // Once the device is out of space, do not spend the visitor's data on the rest.
-        try { if (full) throw new Error("full"); await savePage(u); if (park) done++; } catch (x) { if (x.name === "QuotaExceededError") full = true; if (park) failed++; }
+        try { if (full) throw new Error("full"); await savePage(u, true); if (park) done++; } catch (x) { if (x.name === "QuotaExceededError") full = true; if (park) failed++; }
         if (park) tell(false);
       });
       await tell(true);
@@ -81,12 +81,16 @@ async function cacheFirst(req, name) {
 
 /** Saving a guide keeps only the small photo, to spare the visitor's data. Without signal it stands in for the big one. */
 async function photo(req, url) {
-  const c = await caches.open(PHOTOS), small = await c.match(url.pathname.replace(/(-s)?\.webp$/, "-s.webp"));
-  if (!small || (await c.match(req))) return cacheFirst(req, PHOTOS);
-  if (Date.now() < weakUntil) return small;
-  const net = cacheFirst(req, PHOTOS).then((r) => (r.ok ? r : small), () => small);
+  // "?full" is the full-screen viewer asking. It shows the small photo while it waits, so it can wait for the big one.
+  const c = await caches.open(PHOTOS), key = url.pathname, hit = (await c.match(key)) || (await older(key));
+  if (hit) return hit;
+  const small = await c.match(key.replace(/(-[sm])?\.webp$/, "-s.webp"));
+  if (small && Date.now() < weakUntil) return small;
+  const net = fetch(req).then(async (r) => { if (r.ok) await c.put(key, r.clone()).catch(() => {}); return r; });
+  if (!small) return net;
+  const safe = net.then((r) => (r.ok ? r : small), () => small);
   // Not patient(): a big photo is slow on a fair connection too, and must not mark the signal as weak.
-  return Promise.race([net, new Promise((r) => setTimeout(r, PATIENCE, small))]);
+  return url.searchParams.has("full") ? safe : Promise.race([safe, new Promise((r) => setTimeout(r, PATIENCE, small))]);
 }
 
 /** Fresh data if it answers. If this page is saved and nothing comes back, fail quickly: the app
@@ -168,14 +172,15 @@ async function saveFile(u, name) {
   await c.put(plain(u), res);
 }
 
-async function savePage(u) {
+async function savePage(u, all) {
   const res = await fetch(u, { cache: "no-cache", signal: AbortSignal.timeout(STALL) });
   if (!res.ok) throw new Error(String(res.status));
-  await storePage(u, res);
+  await storePage(u, res, all);
 }
 
-/** Store a page with everything it needs. The page itself goes in last. */
-async function storePage(u, res) {
+/** Store a page with everything it needs. The page itself goes in last. Its photos are kept for a park guide and
+    the few on the first screen; the gallery's only when the visitor asks to save everything (`all`). */
+async function storePage(u, res, all) {
   const html = await res.clone().text();
   const files = new Set(html.match(/\/_next\/static\/[^"'\\\s<>)]+/g) || []);
   const photos = new Set(html.match(/\/photos\/[\w-]+-s\.webp/g) || []);
@@ -188,7 +193,7 @@ async function storePage(u, res) {
   }));
   await (await caches.open(PAGES)).put(u, res);
   // A missing photo should not stop a guide being saved, or keep anyone waiting for it.
-  if (u.startsWith("/parks/")) await Promise.all([...photos].map((f) => saveFile(f, PHOTOS).catch(() => {})));
+  if (all || u === "/" || u.startsWith("/parks/")) await Promise.all([...photos].map((f) => saveFile(f, PHOTOS).catch(() => {})));
 }
 
 async function trim(name) {

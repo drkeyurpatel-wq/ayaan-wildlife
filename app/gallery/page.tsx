@@ -7,7 +7,7 @@ const top = shot(TOP);
 const description = `${shotCount} wildlife photographs by Ayaan Patel: the lions of Gir, the leopards of Jawai, and the tigers of Ranthambore, Pench and Tadoba.`;
 export const metadata = {
   title: "Gallery: photographs by Ayaan Patel", description, alternates: { canonical: "/gallery" },
-  openGraph: { title: "Photographs by Ayaan Patel", description, images: [{ url: `/photos/${TOP}.webp`, width: top.width, height: top.height, alt: top.alt }] },
+  openGraph: { type: "website", siteName: "Wild India", url: "/gallery", title: "Photographs by Ayaan Patel", description, images: [{ url: `/photos/${TOP}.webp`, width: top.width, height: top.height, alt: top.alt }] },
 };
 
 export default function Gallery() {

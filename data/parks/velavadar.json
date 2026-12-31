@@ -322,25 +322,51 @@
         "name": "Morning (winter)",
         "time": "06:30–11:30",
         "months": "16 Oct – end Feb",
-        "note": "Treat these times as approximate."
+        "note": "Treat these times as approximate.",
+        "in_months": [
+          1,
+          2,
+          10,
+          11,
+          12
+        ]
       },
       {
         "name": "Afternoon (winter)",
         "time": "14:00–19:00",
         "months": "16 Oct – end Feb",
-        "note": "Treat these times as approximate. In practice entry ends at dusk."
+        "note": "Treat these times as approximate. In practice entry ends at dusk.",
+        "in_months": [
+          1,
+          2,
+          10,
+          11,
+          12
+        ]
       },
       {
         "name": "Morning (summer)",
         "time": "06:00–11:00",
         "months": "1 Mar – 15 Jun",
-        "note": null
+        "note": null,
+        "in_months": [
+          3,
+          4,
+          5,
+          6
+        ]
       },
       {
         "name": "Afternoon (summer)",
         "time": "14:30–19:30",
         "months": "1 Mar – 15 Jun",
-        "note": null
+        "note": null,
+        "in_months": [
+          3,
+          4,
+          5,
+          6
+        ]
       }
     ],
     "prices": [

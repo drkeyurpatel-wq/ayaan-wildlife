@@ -333,25 +333,51 @@
         "name": "Morning (winter)",
         "time": "06:00–09:00",
         "months": "Oct–Feb",
-        "note": "Operator timings, not government slots; they shift with sunrise."
+        "note": "Operator timings, not government slots; they shift with sunrise.",
+        "in_months": [
+          1,
+          2,
+          10,
+          11,
+          12
+        ]
       },
       {
         "name": "Morning (summer)",
         "time": "05:00–08:00",
         "months": "Mar–Jun",
-        "note": "Operator timings."
+        "note": "Operator timings.",
+        "in_months": [
+          3,
+          4,
+          5,
+          6
+        ]
       },
       {
         "name": "Evening (winter)",
         "time": "15:30–18:30",
         "months": "Oct–Feb",
-        "note": "Operator timings; they shift with sunset."
+        "note": "Operator timings; they shift with sunset.",
+        "in_months": [
+          1,
+          2,
+          10,
+          11,
+          12
+        ]
       },
       {
         "name": "Evening (summer)",
         "time": "17:00–20:00",
         "months": "Mar–Jun",
-        "note": "Operator timings."
+        "note": "Operator timings.",
+        "in_months": [
+          3,
+          4,
+          5,
+          6
+        ]
       }
     ],
     "prices": [

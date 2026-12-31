@@ -303,6 +303,23 @@ test("gallery: every photo loads, opens large, and gives the keyboard back", asy
   const r = await p.evaluate(() => { const i = document.querySelector(".viewer img").getBoundingClientRect(); return i.top >= 0 && i.bottom <= innerHeight && i.right <= innerWidth && Math.abs(i.width / i.height - 1600 / 1067) < .02; }); ok(r, "the big photo is cut off or stretched");
   await p.keyboard.press("Escape"); ok(!(await p.locator(".viewer[open]").count()), "Escape did not close it"); ok(await first.evaluate((e) => e === document.activeElement), "lost the place on the page");
 });
+test("gallery: Back closes the photo, and you return to the one you were looking at", async (p) => {
+  await p.goto(`${U}/`); await ready(p); await p.goto(`${U}/gallery`);
+  const start = p.locator("#gir a[data-shot]").first(); await start.click(); const y = await p.evaluate(() => scrollY);
+  await p.mouse.move(400, 300); await p.mouse.wheel(0, 900); await p.waitForTimeout(250); ok(Math.abs(await p.evaluate(() => scrollY) - y) < 2, "the page moved behind the photo");
+  for (let i = 0; i < 12; i++) await p.keyboard.press("ArrowRight");
+  const name = (await p.locator(".viewer p").evaluate((e) => e.firstChild.textContent)); await p.goBack(); await p.waitForTimeout(300);
+  ok(new URL(p.url()).pathname === "/gallery" && !(await p.locator(".viewer[open]").count()), "Back left the gallery");
+  const now = () => p.evaluate(() => { const a = document.activeElement, r = a.getBoundingClientRect(); return { text: a.closest("figure")?.textContent, seen: r.bottom > 0 && r.top < innerHeight }; });
+  let n = await now(); ok(n.text === name && n.seen, `returned to ${JSON.stringify(n)}, not ${name}`);
+  await p.keyboard.press("Enter"); await p.click(".keys button:text('Close')"); await p.waitForTimeout(300); n = await now(); ok(n.text === name && n.seen, "Close lost the place");
+  await p.goBack(); await p.waitForTimeout(300); ok(new URL(p.url()).pathname === "/", "closing left an extra step behind for Back");
+});
+test("planner shows only the timings for the chosen month", async (p) => {
+  await p.goto(`${U}/plan?park=gir`); await p.waitForSelector(".verdict"); const text = () => p.locator(".plan .lines").textContent();
+  await p.selectOption("select >> nth=1", "12"); ok(/winter/.test(await text()) && !/summer/.test(await text()), "summer timings in December");
+  await p.selectOption("select >> nth=1", "4"); ok(/summer/.test(await text()) && !/winter/.test(await text()), "winter timings in April");
+});
 test("gallery: photos open on a park page and on the About page too", async (p) => {
   await p.setViewportSize({ width: 390, height: 844 });
   for (const u of ["/parks/jawai", "/about"]) { await p.goto(U + u); await p.locator("a[data-shot]").first().click(); ok(await p.locator(".viewer img").isVisible(), `${u} did not open it`); ok(await p.evaluate(() => document.querySelector(".keys").getBoundingClientRect().bottom <= innerHeight), "the buttons are off the screen"); await p.click(".keys button:text('Close')"); ok(!(await p.locator(".viewer[open]").count()), "Close did nothing"); }
@@ -334,6 +351,9 @@ test("offline: saved guides open styled, by tapping and by address", async (p, c
   await p.reload(); await ready(p);
   await p.locator(".results a").nth(30).click(); await p.waitForURL(/parks/, { timeout: 8000 }); await p.waitForSelector(".hero h1");
   ok((await p.evaluate(() => getComputedStyle(document.querySelector(".bar")).backgroundColor)) === "rgb(43, 29, 18)", "guide opened without its styles");
+  for (const u of ["/", "/gallery", "/animals"]) {
+    await p.goto(U + u); await p.waitForSelector("main img"); const lost = await p.locator("main img").evaluateAll(async (l) => { const bad = []; for (const i of l) { i.loading = "eager"; await i.decode().catch(() => {}); if (!i.naturalWidth) bad.push(i.currentSrc); } return bad; }); ok(!lost.length, `${u} offline, broken: ${lost}`);
+  }
   await p.goto(`${U}/plan?park=gir`); await p.waitForSelector(".verdict");
   await p.goto(`${U}/parks/not-a-park`); ok(/not saved here/.test(await p.textContent("h1")), "no offline message for an unsaved page");
 });

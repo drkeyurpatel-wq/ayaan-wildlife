@@ -10,6 +10,7 @@ import { allParks, getPark, photoOf, shortOf } from "@/lib/parks";
 import { bookingKind, isGov, isWeb } from "@/lib/booking";
 import { STATUS_LABEL, keyFor, status } from "@/lib/season";
 import { GALLERY, shotsFor } from "@/lib/gallery";
+import { src, srcSet } from "@/lib/sizes";
 import { SITE } from "@/lib/site";
 import { trackFor } from "@/lib/tracks";
 import type { Animal, Gate, Migrant, Park, Station, Stay } from "@/lib/types";
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const photo = photoOf(p.slug), title = `${shortOf(p)}, ${p.state}: when to go and how to book`;
   return {
     title, description: p.summary, alternates: { canonical: `/parks/${p.slug}` },
-    openGraph: { title, description: p.summary, images: photo ? [{ url: `/photos/${photo.file}.webp`, width: photo.width, height: photo.height, alt: photo.alt }] : [{ url: "/og.png", width: 1200, height: 630 }] },
+    openGraph: { type: "website", siteName: "Wild India", url: `/parks/${p.slug}`, title, description: p.summary, images: photo ? [{ url: `/photos/${photo.file}.webp`, width: photo.width, height: photo.height, alt: photo.alt }] : [{ url: "/og.png", width: 1200, height: 630 }] },
   };
 }
 
@@ -51,7 +52,7 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
         </div>
         {photo ? (
           <figure>
-            <img src={`/photos/${photo.file}.webp`} srcSet={`/photos/${photo.file}-s.webp 480w, /photos/${photo.file}.webp ${photo.width}w`} sizes="(max-width: 860px) 100vw, 50vw" width={photo.width} height={photo.height} alt={photo.alt} style={{ objectPosition: photo.focus }} fetchPriority="high" />
+            <img src={src(photo.file)} srcSet={srcSet(photo.file, photo.width)} sizes="(max-width: 860px) 100vw, 50vw" width={photo.width} height={photo.height} alt={photo.alt} style={{ objectPosition: photo.focus }} fetchPriority="high" />
             <figcaption>{photo.source ? <a href={photo.source} rel="noopener" target="_blank">Photo: {photo.credit}</a> : <>Photo: {photo.credit}</>}{photo.license && <>, {photo.license_url ? <a href={photo.license_url} rel="noopener license" target="_blank">{photo.license}</a> : photo.license}</>}</figcaption>
           </figure>
         ) : <div className="trail" aria-hidden="true">{[0, 1, 2, 3, 4, 5, 6].map((i) => <Track key={i} kind={track} />)}</div>}
@@ -145,7 +146,7 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
 
       {shots.length > 0 && (
         <section id="photos">
-          <h2>Ayaan&apos;s photos from {short}</h2>
+          <h2>Ayaan&apos;s {shots.length === 1 ? "photo" : "photos"} from {short}</h2>
           <Shots list={shots}><Rows list={shots} /></Shots>
           <p><Link className="go" href={`/gallery#${p.slug}`} prefetch={false}>{all > shots.length + 1 ? `See all ${all} from ${short}` : "See the whole gallery"}</Link></p>
         </section>

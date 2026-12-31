@@ -9,9 +9,9 @@ import { trackFor } from "@/lib/tracks";
 export const metadata = { title: "Which animal do you want to see?", description: "Pick an animal and see which Indian parks give you the best chance of finding it.", alternates: { canonical: "/animals" } };
 const FIRST = 5;
 /** The pictures at the top: Ayaan's where he has one, otherwise the credited photo from that park's guide. `at` keeps the animal in view. */
-const FACES: { key: string; his?: string; park?: string; at?: string }[] = [
+const FACES: { key: string; his?: string; park?: string; at?: string; zoom?: number }[] = [
   { key: "tiger", his: "tadoba" }, { key: "lion", his: "ayaan-lion-evening", at: "70% 50%" }, { key: "leopard", his: "ayaan-leopard-cave", at: "80% 50%" },
-  { key: "elephant", park: "anamalai" }, { key: "rhino", park: "kaziranga" }, { key: "gaur", his: "ayaan-gaur", at: "75% 50%" }, { key: "sloth-bear", his: "ayaan-sloth-bear" },
+  { key: "elephant", park: "anamalai" }, { key: "rhino", park: "kaziranga", at: "2% 68%", zoom: 2.2 }, { key: "gaur", his: "ayaan-gaur", at: "75% 50%" }, { key: "sloth-bear", his: "ayaan-sloth-bear" },
   { key: "blackbuck", park: "velavadar" }, { key: "wild-ass", park: "little-rann-of-kutch" }, { key: "crocodile", his: "ayaan-crocodile-jawai", at: "60% 60%" },
 ];
 
@@ -21,7 +21,7 @@ export default function Animals() {
     ...a, track: trackFor([a.label]),
     parks: parks.filter((p) => p.animals[a.key]).sort((x, y) => CHANCE_RANK[y.animals[a.key]] - CHANCE_RANK[x.animals[a.key]] || knownRank(x.slug) - knownRank(y.slug) || x.short.localeCompare(y.short)),
   })).filter((a) => a.parks.length);
-  const faces = FACES.flatMap(({ key, his, park, at }) => { const a = rows.find((r) => r.key === key), x = his ? shot(his) : photoOf(park!); return a && x ? [{ a, x, at, park }] : []; });
+  const faces = FACES.flatMap(({ key, his, park, at, zoom }) => { const a = rows.find((r) => r.key === key), x = his ? shot(his) : photoOf(park!); return a && x ? [{ a, x, at, park, zoom }] : []; });
   const lent = faces.flatMap(({ a, park }) => { const x = park ? photoOf(park) : null; return x?.source ? [{ a, x }] : []; });
   const item = (key: string, p: (typeof parks)[number]) => (
     <li key={p.slug}><Link href={`/parks/${p.slug}`} prefetch={false}>{p.short}<small>{p.state}</small></Link><span className={`chance c-${p.animals[key]}`}>{CHANCE[p.animals[key]]}</span></li>
@@ -31,10 +31,10 @@ export default function Animals() {
     <main className="page">
       <h1>Which animal do you want to see?</h1>
       <p className="lede">Choose an animal to see the parks where it lives, best chances first. “Lives here” means we found nothing on how often it is seen there.</p>
-      <nav className="faces" aria-label="Animals with a photo">{faces.map(({ a, x, at }) => (
+      <nav className="faces" aria-label="Animals with a photo">{faces.map(({ a, x, at, zoom }) => (
         <a key={a.key} href={`#${a.key}`}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={`/photos/${x.file}-s.webp`} width={480} height={320} style={{ objectPosition: at }} alt="" />
+          <span><img src={`/photos/${x.file}${zoom ? "" : "-s"}.webp`} width={480} height={320} style={zoom ? { transformOrigin: at, transform: `scale(${zoom})` } : { objectPosition: at }} alt="" /></span>
           {a.label.replace(/ \(.*/, "")}
         </a>
       ))}</nav>
