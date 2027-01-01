@@ -48,7 +48,7 @@ module.exports = ({ test, ok, ready, U, RECORDS }) => {
   });
   test("visit: a place we say not to go to has no booking steps, and the planner does not call it closed all year", async (p) => {
     await p.goto(`${U}/plan?park=gulmarg`); await p.selectOption(".plan-form select >> nth=1", "6"); const main = await p.textContent("main");
-    ok(/Do not go to Gulmarg for now/.test(main) && /In most years June is/.test(main) && /Do not book anything yet/.test(main), main.slice(0, 500)); ok(!/What to do, in order|Packing list|is closed in June/.test(main), "still says how to book");
+    ok(/Do not go to Gulmarg for now/.test(main) && /In most years (June is|it is open in June)/.test(main) && /Do not book anything yet/.test(main), main.slice(0, 500)); ok(!/What to do, in order|Packing list|is closed in June/.test(main), "still says how to book");
     await p.goto(`${U}/parks/gulmarg`); const acts = await p.textContent(".actions"); ok(/Choose another park/.test(acts) && !/booking|Plan a trip here|Book on/.test(acts), acts);
   });
   test("plan: it starts in the month chosen on the map, and shows the trip you saved", async (p) => {

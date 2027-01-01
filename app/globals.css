@@ -455,3 +455,4 @@ details[open] > summary::before { content: "–"; }
 @media (prefers-reduced-motion: reduce) { .fly-on { animation: none; } }
 @media (prefers-reduced-motion: no-preference) { .mark .pin { transition: transform .15s; } }
 @media print { .bar, nav.tabs, .jump, .actions, .gate-map { display: none; } }
+.plan .alert + .row { margin-top: 1.2rem; }
