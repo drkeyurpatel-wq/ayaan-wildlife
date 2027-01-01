@@ -197,7 +197,17 @@ async function storePage(u, res, all) {
   if (all || u === "/" || u.startsWith("/parks/")) await Promise.all([...photos].map((f) => saveFile(f, PHOTOS).catch(() => {})));
 }
 
+let trimmed = false;
 async function trim(name) {
   const c = await caches.open(name), ks = await c.keys();
-  if (ks.length > LIMIT[name]) await Promise.all(ks.slice(0, ks.length - LIMIT[name]).map((k) => c.delete(k)));
+  if (ks.length <= LIMIT[name] || (name === STATIC && trimmed)) return;
+  const needed = new Set();
+  if (name === STATIC) {
+    // The oldest files are the ones every page shares, so keep whatever a saved page still asks for. Reading them all takes a while: once is enough.
+    trimmed = true;
+    const pages = await caches.open(PAGES);
+    for (const k of await pages.keys()) for (const f of (await (await pages.match(k, { ignoreVary: true })).text()).match(/\/_next\/static\/[^"'\\\s<>)]+/g) || []) needed.add(plain(f));
+  }
+  const spare = ks.filter((k) => !needed.has(new URL(k.url).pathname) && !/\.(css|woff2)$/.test(new URL(k.url).pathname));
+  await Promise.all(spare.slice(0, ks.length - LIMIT[name]).map((k) => c.delete(k)));
 }

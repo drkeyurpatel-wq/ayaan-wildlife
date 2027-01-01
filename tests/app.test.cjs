@@ -409,6 +409,32 @@ test("no place has a cut-off name", async (p) => {
   await p.goto(`${U}/`); await ready(p); const names = await p.locator(".r-name").allTextContents(), all = RECORDS.map((r) => r.name).join(" ").toLowerCase().split(/[^a-z']+/);
   const bad = names.filter((n) => !/ islets$|\)$/.test(n)).filter((n) => { const last = n.toLowerCase().split(/[^a-z']+/).filter(Boolean).pop(); return last && !all.includes(last); }); ok(bad.length <= 4, `cut off: ${bad}`);
 });
+test("pages may not send anything to another site, and nothing they need is blocked", async (p) => {
+  const blocked = []; p.on("console", (m) => { if (/Content Security Policy/.test(m.text())) blocked.push(m.text().slice(0, 160)); });
+  const r = await p.goto(`${U}/parks/gir`); ok(/connect-src 'self' https:\/\/tile/.test(r.headers()["content-security-policy"] || ""), "no policy is sent");
+  for (const u of ["/", "/about", "/gallery", "/journal", "/checklist?park=gir", "/trip", "/plan?park=gir"]) { await p.goto(U + u); await p.waitForTimeout(700); }
+  ok(!blocked.length, blocked[0]);
+  ok(await p.evaluate(() => fetch("https://example.com/").then(() => false, () => true)), "a page could send things out");
+});
+test("offline: the store of files never drops one that a saved page needs", async (p) => {
+  await p.goto(`${U}/`); await worker(p); await p.goto(`${U}/journal`); await p.waitForTimeout(1500);
+  const lost = await p.evaluate(async () => {
+    const c = await caches.open("wild-static-v2"), pages = await caches.open("wild-pages-v2");
+    for (let i = 0; i < 320; i++) await c.put(`/_next/static/old/${i}.js`, new Response("old"));
+    await fetch("/_next/static/new.js").catch(() => {}); // a miss, so nothing is trimmed yet
+    const real = [...(await (await pages.match("/journal", { ignoreVary: true })).text()).matchAll(/\/_next\/static\/[^"'\\\s<>)]+\.js/g)].map((m) => m[0]);
+    await c.delete(real[0]); await fetch(real[0]); await new Promise((r) => setTimeout(r, 1500));
+    const kept = (await c.keys()).map((k) => new URL(k.url).pathname);
+    return { size: kept.length, lost: real.filter((f) => !kept.includes(f)) };
+  });
+  ok(!lost.lost.length, `dropped ${lost.lost[0]}`); ok(lost.size <= 340, `nothing was trimmed: ${lost.size}`);
+});
+test("park guide: thin air, the last stretch and the tick list are easy to find", async (p) => {
+  await p.goto(`${U}/parks/gir`); ok(await p.locator(".actions a[href='/checklist?park=gir']").count(), "no tick list button");
+  const high = RECORDS.find((r) => r.high_m), walk = RECORDS.find((r) => r.last_part);
+  if (high) { await p.goto(`${U}/parks/${high.slug}`); ok(/air is thin/.test(await p.textContent("main")), `${high.slug} says nothing about thin air`); }
+  if (walk) { await p.goto(`${U}/parks/${walk.slug}`); ok((await p.textContent("#reach")).includes(walk.last_part), `${walk.slug} does not say how to go the last part`); }
+});
 // Newer parts of the app keep their tests in tests/parts, one file each.
 for (const f of require("node:fs").readdirSync(require("node:path").join(__dirname, "parts")).filter((x) => x.endsWith(".cjs"))) require(`./parts/${f}`)({ test, ok, ready, until, count, worker, kept, middleman, U, RECORDS, COUNT });
 test("missing pages and bad addresses get a helpful page", async (p) => { const r = await p.goto(`${U}/parks/atlantis`); ok(r.status() === 404 && /No tracks/.test(await p.textContent("h1")), "default 404"); });

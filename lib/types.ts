@@ -82,5 +82,5 @@ export interface Photo {
 export interface ParkIndex {
   slug: string; name: string; short: string; state: string; type: string; lat: number; lng: number; track: Track;
   forest_types: string[]; flagship: string[]; animals: Record<string, Chance>;
-  open_months: number[]; best_months: number[]; no_official_closure?: boolean; partly_open?: PartlyOpen; photo: string | null; focus?: string; access?: Access["status"]; alert?: boolean; alert_stop?: boolean;
+  open_months: number[]; best_months: number[]; no_official_closure?: boolean; partly_open?: PartlyOpen; photo: string | null; focus?: string; access?: Access["status"]; alert?: boolean; alert_stop?: boolean; closed_dates?: [string, string][];
 }

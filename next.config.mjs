@@ -1,3 +1,9 @@
+// What pages may load and where they may send things. If anything ever slipped a script into a page, it still could not
+// send a visitor's journal to another site. The close-up gate maps come from OpenStreetMap; everything else is our own.
+const MAPS = "https://tile.openstreetmap.org", dev = process.env.NODE_ENV !== "production";
+const CSP = ["default-src 'self'", `script-src 'self' 'unsafe-inline'${dev ? " 'unsafe-eval'" : ""}`, "style-src 'self' 'unsafe-inline'", `img-src 'self' data: blob: ${MAPS}`, `connect-src 'self' ${MAPS}${dev ? " ws:" : ""}`,
+  "object-src 'none'", "frame-src 'none'", "frame-ancestors 'self'", "form-action 'self'", "base-uri 'none'"].join("; ");
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
@@ -5,6 +11,7 @@ const nextConfig = {
   async headers() {
     return [
       { source: "/:path*", headers: [
+        { key: "Content-Security-Policy", value: CSP },
         { key: "X-Content-Type-Options", value: "nosniff" },
         { key: "X-Frame-Options", value: "SAMEORIGIN" },
         { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
