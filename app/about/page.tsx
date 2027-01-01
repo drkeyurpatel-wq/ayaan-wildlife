@@ -1,13 +1,26 @@
 import { srcSet } from "@/lib/sizes";
 import Link from "next/link";
-import Shots from "@/components/Shots";
+import Shots, { Rows } from "@/components/Shots";
+import Track from "@/components/Track";
 import { shot, shotCount } from "@/lib/gallery";
 import { allParks, covered, photoOf, shortOf } from "@/lib/parks";
 
 export const metadata = { title: "About the guide and Ayaan Patel", description: "Who is behind Wild India, where the park details come from, how far to trust them, and how to use the guide without signal.", alternates: { canonical: "/about" } };
 
-/** Four of Ayaan's photos for his profile; the rest are in the gallery. `at` moves the crop to the animal. */
-const HIS: { file: string; at?: string }[] = [{ file: "ayaan-leopard-cave" }, { file: "tadoba" }, { file: "ayaan-three-cubs", at: "50% 40%" }, { file: "ayaan-sarus", at: "50% 45%" }];
+/** Ayaan's years with a camera, oldest first. The photos come from data/gallery.json. */
+const YEARS: { grade: string; when: string; title: string; text: string; files: string[] }[] = [
+  { grade: "Grade 5", when: "2022", title: "A tiger looks back", files: ["ayaan-tiger-stare", "tadoba"],
+    text: "In May, in the dry forest of Ranthambore, a tiger lying in the shade looked straight into his lens. In June, in Tadoba, another walked down the road towards him." },
+  { grade: "Grade 7", when: "2024", title: "Two forests, one month", files: [],
+    text: "In May he went to Gir for its lions and then straight on to Jawai, where leopards live among granite hills. To keep a long lens steady there, he lay flat on the ground and rested it on a rock." },
+  { grade: "Grade 8", when: "2025", title: "A leopard overhead", files: ["ayaan-leopard-branch", "ayaan-kingfisher"],
+    text: "In Pench that May he photographed a leopard on a branch, a tiger in tall dry grass, a peacock in full display and a kingfisher." },
+  { grade: "Grade 9", when: "2026", title: "Back to the lions", files: ["ayaan-cubs-yawn", "ayaan-lion-evening"],
+    text: "In May he returned to Gir. The lion at the top of this page is from that trip, and so are these." },
+  { grade: "Grade 10", when: "now", title: "A map for everyone else", files: [],
+    text: "In August 2026 he entered his photographs in the Wildlens Initiative contest. And he had the idea for this guide, so that anyone can plan a trip like his." },
+];
+const YEAR_SHOTS = YEARS.flatMap((y) => y.files.map(shot));
 /** The parks Ayaan has been to. Add one here after each trip. */
 const VISITED = [
   { slug: "gir", name: "Gir" }, { slug: "tadoba", name: "Tadoba" }, { slug: "jawai", name: "Jawai" }, { slug: "corbett", name: "Corbett" },
@@ -30,12 +43,32 @@ export default function About() {
         <h2 id="ayaan">Ayaan Patel</h2>
         <p className="role">Creator of Wild India and wildlife photographer, Ahmedabad</p>
         <p className="lede">From a safari vehicle in Gir, Ayaan watched a male Asiatic lion at a waterhole, close enough to hear it breathe.</p>
-        <p>He is in Grade 10 and has photographed wildlife since he was eight. He is self-taught, and has worked in seven parks so far: among the leopards of Jawai&apos;s granite hills and the lions of Gir, in the tiger forests of Tadoba, Pench and Ranthambore, and from the foothills of Corbett to the Kabini river in the south.</p>
-        <figure>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/photos/ayaan-at-work.webp" srcSet={srcSet("ayaan-at-work", 1351)} sizes="(max-width: 48rem) 100vw, 46rem" width={1351} height={900} loading="lazy" alt="Ayaan lying on the ground beside a jeep, steadying a camera with a long lens on a rock" />
-          <figcaption>Ayaan at work in Jawai, May 2024</figcaption>
-        </figure>
+        <p>He was eight when he began photographing wildlife, and he taught himself. He is in Grade 10 now and has worked in seven parks, from the foothills of Corbett to the Kabini river in the south. This is how a boy with a camera came to imagine a map of wild India.</p>
+        <h3>From Grade 5 to Grade 10</h3>
+        <Shots list={YEAR_SHOTS}>
+          <ol className="years">
+            {YEARS.map((y) => (
+              <li key={y.grade}>
+                <Track kind="paw" />
+                <p className="when"><b>{y.grade}</b>, {y.when}</p>
+                <h4>{y.title}</h4>
+                <p>{y.text}</p>
+                {y.grade === "Grade 7" && <>
+                  <figure>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src="/photos/ayaan-at-work.webp" srcSet={srcSet("ayaan-at-work", 1351)} sizes="(max-width: 48rem) 100vw, 43rem" width={1351} height={900} loading="lazy" alt="Ayaan lying on the ground beside a jeep, steadying a camera with a long lens on a rock" />
+                    <figcaption>Ayaan at work in Jawai, May 2024</figcaption>
+                  </figure>
+                  <figure>
+                    <video src="/videos/ayaan-lion-walking.mp4" poster="/photos/ayaan-lion-walking.webp" width={1280} height={720} controls muted playsInline preload="none" aria-label="A male Asiatic lion walks towards the camera. No sound." />
+                    <figcaption>A male lion walks towards the camera, Gir, May 2024. Six seconds, no sound. Video: Ayaan Patel</figcaption>
+                  </figure>
+                </>}
+                {y.files.length > 0 && <Rows list={y.files.map(shot)} />}
+              </li>
+            ))}
+          </ol>
+        </Shots>
         <h3>From a handwritten file to a map</h3>
         <p>Ayaan has compiled a file, by hand, on nearly 190 species of birds, reptiles, amphibians and spiders, with pencil sketches.</p>
         <p>Anyone planning a safari needs to know which month to go, which gate to use and which booking site is the real one. The answers are scattered over dozens of websites, and they often disagree. Putting them on one map was Ayaan&apos;s idea. He decided what it should show and which parks should come first.</p>
@@ -44,23 +77,8 @@ export default function About() {
         <h3>Away from the forest</h3>
         <p>At tennis practice, Ayaan noticed how fast the drinking water warmed up. His answer was CoolNest, a reusable sleeve that keeps a bottle cool. His team of four built a working prototype and finished third of 13 teams in TiE Young Entrepreneurs, Product and Concept, in 2025–26.</p>
         <p>He has played tennis since he was six and has reached five semi-finals in Gujarat State Ranking tournaments. He also paints: about 50 of his abstract works are on display at Health1 hospital in Shilaj, Ahmedabad.</p>
-        <figure>
-          <video src="/videos/ayaan-lion-walking.mp4" poster="/photos/ayaan-lion-walking.webp" width={1280} height={720} controls muted playsInline preload="none" aria-label="A male Asiatic lion walks towards the camera. No sound." />
-          <figcaption>A male lion walks towards the camera, Gir, May 2024. Six seconds, no sound. Video: Ayaan Patel</figcaption>
-        </figure>
-        <figure>
-          <Shots list={HIS.map((x) => shot(x.file))}>
-            <div className="his">
-              {HIS.map(({ file, at }) => { const x = shot(file); return (
-                <a key={file} href={`/photos/${file}.webp`} data-shot={file}>
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={`/photos/${file}.webp`} srcSet={srcSet(file, x.width)} sizes="(max-width: 48rem) 50vw, 23rem" width={x.width} height={x.height} style={{ objectPosition: at }} loading="lazy" alt={x.alt} />
-                </a>
-              ); })}
-            </div>
-          </Shots>
-          <figcaption>A leopard in Jawai, a tiger in Tadoba, lion cubs in Gir and sarus cranes in Jawai. Photos: Ayaan Patel</figcaption>
-        </figure>
+        <h3>If you are in Grade 5 now</h3>
+        <p>You do not need a long lens to begin. Choose a park near you, go in a good month, and write down everything you see, including the birds. <Link href="/checklist">Tick off your first animal</Link>, or <Link href="/journal">start a journal</Link>. It is free, and it works without signal.</p>
         <p><Link className="btn" href="/gallery">See his gallery of {shotCount} photos</Link></p>
         <p className="been"><b>Parks he has visited:</b> {VISITED.map((v, i) => <span key={v.slug}>{i ? ", " : ""}<Link href={`/parks/${v.slug}`} prefetch={false}>{v.name}</Link></span>)}</p>
       </section>

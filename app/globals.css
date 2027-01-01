@@ -214,8 +214,14 @@ nav.tabs, .about-link { display: none; }
 .maker figure:first-child { margin-top: 0; }
 .maker figure img, .maker video { display: block; width: 100%; height: auto; border-radius: .4rem; }
 .maker figure figcaption { margin: .5rem 0 0; padding: 0; font-size: .95rem; color: var(--soft); }
-.maker .his { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
-.maker .his img { height: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.years { list-style: none; margin: 1rem 0 2rem; padding: 0; }
+.years li { position: relative; padding: 0 0 2rem 2.9rem; }
+.years li:not(:last-child)::before { content: ""; position: absolute; left: .78rem; top: 2.3rem; bottom: .3rem; border-left: 3px dotted var(--best); }
+.years .track { position: absolute; left: 0; top: .1rem; width: 1.7rem; height: 1.7rem; color: var(--besttext); }
+.years .when { margin: 0; color: var(--besttext); }
+.years h4 { margin: .1rem 0 .3rem; font-size: 1.3rem; line-height: 1.25; }
+.years h4 + p { margin: 0 0 1rem; }
+.years .shots figure { margin: 0; }
 .maker h3 { margin: 1.6rem 0 .4rem; font-size: 1.25rem; }
 .maker .been { margin: 1.2rem 0 0; }
 .lede { font-size: 1.2rem; line-height: 1.5; max-width: 62ch; margin: .8rem 0 1.4rem; }
@@ -223,7 +229,7 @@ nav.tabs, .about-link { display: none; }
 /* Photos. Every picture keeps its own shape, and lib/gallery.ts works out its share of the row. */
 .shots { --gap: .6rem; display: flex; flex-wrap: wrap; gap: 1.1rem var(--gap); max-width: none; }
 .shots figure { flex: none; width: calc((100% - var(--dg) * var(--gap)) * var(--d) - .1px); }
-.shots a, .lead a, .his a { display: block; border-radius: .3rem; overflow: hidden; background: var(--closed); }
+.shots a, .lead a { display: block; border-radius: .3rem; overflow: hidden; background: var(--closed); }
 .shots a:hover img, .lead a:hover img { filter: brightness(1.08); }
 .shots img { width: 100%; aspect-ratio: var(--r); }
 .shots figure:only-child { max-width: min(40rem, var(--w)); }
