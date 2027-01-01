@@ -1,1 +1,1 @@
-export const SITE = "https://wildindia.app";
+export const SITE = "https://www.wildindia.app";

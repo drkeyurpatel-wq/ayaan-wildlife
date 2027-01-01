@@ -62,12 +62,12 @@ module.exports = ({ test, ok, ready, until, U, RECORDS }) => {
     ok((await first("વાઘ")).length > 30, "the Gujarati word finds no tigers"); ok((await first("हिरन")).length > 100, "the Hindi word finds no deer");
     await first("zzzz"); ok(!/filter/.test(await p.textContent(".empty")), "speaks of a filter that is not set"); ok(await p.locator("a[href='#save']").first().isVisible(), "no way to the offline box");
   });
-  test("address: links to the first address lead to the same page on wildindia.app, and no page names the old one", async (p) => {
+  test("address: links to the first address lead to the same page on www.wildindia.app, and no page names the old one", async (p) => {
     const ask = (path, host) => new Promise((done, fail) => { const at = new URL(U); require("http").get({ hostname: at.hostname, port: at.port, path, headers: { host } }, (r) => { r.resume(); done(r); }).on("error", fail); });
-    const old = await ask("/parks/gir?a=1", "ayaan-wildlife.vercel.app"); ok(old.statusCode === 308 && old.headers.location === "https://wildindia.app/parks/gir?a=1", `${old.statusCode} ${old.headers.location}`);
-    ok((await ask("/parks/gir", "wildindia.app")).statusCode === 200, "the new address is sent away too");
+    const old = await ask("/parks/gir?a=1", "ayaan-wildlife.vercel.app"); ok(old.statusCode === 308 && old.headers.location === "https://www.wildindia.app/parks/gir?a=1", `${old.statusCode} ${old.headers.location}`);
+    ok((await ask("/parks/gir", "www.wildindia.app")).statusCode === 200, "the new address is sent away too");
     for (const u of ["/", "/parks/gir", "/sitemap.xml", "/robots.txt"]) { const t = await (await p.request.get(U + u)).text(); ok(!t.includes("ayaan-wildlife.vercel.app"), `${u} still names the old address`); }
-    await p.goto(`${U}/parks/gir`); ok((await p.getAttribute("link[rel=canonical]", "href")) === "https://wildindia.app/parks/gir", "wrong canonical address");
+    await p.goto(`${U}/parks/gir`); ok((await p.getAttribute("link[rel=canonical]", "href")) === "https://www.wildindia.app/parks/gir", "wrong canonical address");
   });
   test("visit: no trek is offered where the park gives no permits, and each such place says who to ask", async (p) => {
     for (const [slug, who] of [["govind", /Purola/], ["kibber", /01900-202509/], ["pin-valley", /01900-202509/]]) ok(at(slug).alert_stop && at(slug).alert_check_by && who.test(at(slug).alert), `${slug} should stop, say who to ask and have a day to look again`);

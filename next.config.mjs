@@ -10,7 +10,7 @@ const nextConfig = {
   poweredByHeader: false,
   // The site's first address. Old links and bookmarks lead to the same page at the new one.
   async redirects() {
-    return [{ source: "/:path*", has: [{ type: "host", value: "ayaan-wildlife.vercel.app" }], destination: "https://wildindia.app/:path*", permanent: true }];
+    return [{ source: "/:path*", has: [{ type: "host", value: "ayaan-wildlife.vercel.app" }], destination: "https://www.wildindia.app/:path*", permanent: true }];
   },
   async headers() {
     return [
