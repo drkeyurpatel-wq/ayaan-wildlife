@@ -10,7 +10,7 @@ import type { Access, Gate, PartlyOpen, Slot } from "@/lib/types";
 interface P {
   slug: string; name: string; short: string; state: string; lat: number; lng: number; forest_types: string[]; open_months: number[]; best_months: number[]; no_official_closure?: boolean; partly_open?: PartlyOpen;
   closed_period: string | null; weekly_closure: string | null; birding_months: number[]; types: string[]; slots: Slot[];
-  window: string | null; booking_kind: "none" | "doubt" | "info" | "book"; booking_url: string | null; booking_note: string | null; gate: Gate | null; flagship: string[]; first_step?: string; stays: number; access?: Access["status"]; access_note?: string; alert?: string; wet_kit?: string[];
+  window: string | null; booking_kind: "none" | "doubt" | "info" | "book"; booking_url: string | null; booking_note: string | null; gate: Gate | null; flagship: string[]; first_step?: string; stays: number; access?: Access["status"]; alert_stop?: boolean; access_note?: string; alert?: string; wet_kit?: string[];
 }
 const KEY = "wild-india-plan";
 
