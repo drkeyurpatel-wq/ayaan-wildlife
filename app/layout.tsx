@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Anek_Latin } from "next/font/google";
 import Link from "next/link";
 import { LookSwitch, Nav } from "@/components/Nav";
+import PageSlot from "@/components/PageSlot";
 import SwRegister from "@/components/SwRegister";
 import { SITE } from "@/lib/site";
 import "./globals.css";
@@ -38,7 +39,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Link href="/about" className="about-link" prefetch={false}>About</Link>
           <LookSwitch />
         </header>
-        <div id="content" tabIndex={-1}>{children}</div>
+        <div id="content" tabIndex={-1}><PageSlot>{children}</PageSlot></div>
         <Nav place="tabs" />
         <SwRegister />
       </body>
