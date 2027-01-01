@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.wildindia",
+      "sha256_cert_fingerprints": [
+        "37:FE:E1:D5:1D:92:01:BC:3C:7F:56:4F:C1:0D:78:4B:82:C3:BE:34:48:D7:41:23:AE:61:9E:63:AB:87:46:2A"
+      ]
+    }
+  }
+]

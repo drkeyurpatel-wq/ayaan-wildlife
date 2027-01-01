@@ -12,7 +12,7 @@ import { bookingKind, isGov, isWeb } from "@/lib/booking";
 import { STATUS_LABEL, closureLabel, keyFor, status } from "@/lib/season";
 import { GALLERY, shotsFor } from "@/lib/gallery";
 import { src, srcSet } from "@/lib/sizes";
-import { SITE } from "@/lib/site";
+import { EMAIL, SITE, canWrite, reportPark } from "@/lib/site";
 import { checklist } from "@/lib/wildlife";
 import type { Animal, Gate, Migrant, Park, Station, Stay } from "@/lib/types";
 
@@ -106,7 +106,7 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
 
       {has.safari && <section id="safari">
         <h2>{way ? "Visiting" : "Safari and booking"}</h2>
-        <p className="check">{p.safari.last_verified ? `Checked against the official page on ${fmt(p.safari.last_verified)}. ` : p.safari.compared_on ? `Partly checked against official pages on ${fmt(p.safari.compared_on)}. Some details could not be confirmed. ` : `Collected from web searches${p.safari.collected_on ? ` on ${fmt(p.safari.collected_on)}` : ""} and not yet checked against the official page. `}Confirm timings, prices and phone numbers before you travel or pay.</p>
+        <p className="check">{p.safari.last_verified ? `Checked against the official page on ${fmt(p.safari.last_verified)}. ` : p.safari.compared_on ? `Partly checked against official pages on ${fmt(p.safari.compared_on)}. Some details could not be confirmed. ` : `Collected from web searches${p.safari.collected_on ? ` on ${fmt(p.safari.collected_on)}` : ""} and not yet checked against the official page. `}Confirm timings, prices and phone numbers before you travel or pay.{canWrite && <> <a href={reportPark(shortOf(p), p.slug)}>Tell us if something has changed</a>.</>}</p>
         <dl className="rows">
           <div><dt>{kind === "info" ? "Official site" : "Where to book"}</dt><dd>
             {bookUrl ? <><a href={bookUrl} rel="noopener" target="_blank">{host(bookUrl)}</a>{book.authority && kind !== "doubt" ? `, run by ${book.authority}` : ""}{!isGov(bookUrl) && <small>This is not a .gov.in address. {book.confirmed_official ? "We believe the park or its forest department runs it" : "We could not confirm who runs it"}, {officePhone(p) ? "so call the park office before you pay." : "and we found no phone number for the park office. Ask your hotel or the office itself before you pay."}</small>}</> : saysNone(book.note) ? book.note : "No official online booking found."}
@@ -131,8 +131,8 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
       {has.reach && <section id="reach">
         <h2>Getting there</h2>
         {p.last_part && <p><strong>The last part:</strong> {p.last_part}</p>}
-        {gates.length > 0 && <GateMap center={[p.center.lat, p.center.lng]} gates={gates.map((g) => ({ n: g.n, name: g.name, lat: g.lat, lng: g.lng }))} />}
-        {gates.length > 0 && <p className="note">The numbers match the gates below. The dark dot is the middle of the park.</p>}
+        {gates.length > 0 && <GateMap park={shortOf(p)} center={[p.center.lat, p.center.lng]} gates={gates.map((g) => ({ n: g.n, name: g.name, lat: g.lat, lng: g.lng }))} />}
+        {gates.length > 0 && <p className="note">The numbers match the gates below. If you see a dark dot, it marks the middle of the park.</p>}
         {p.gates.length ? (
           <div className="gates">{p.gates.map((g, i) => (
             <article key={g.name} id={`gate-${i + 1}`}>
@@ -214,6 +214,13 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
         {p.confidence_notes && <details><summary>What we could not confirm</summary><p>{p.confidence_notes}</p></details>}
         {sources.length > 0 && <details><summary>{sources.length} sources</summary><p className="note">Some of these are private travel sites. {kind === "book" ? `Book only through the link under ${way ? "Visiting" : "Safari and booking"}.` : "Do not book or pay through them unless the park office says so."}</p><ul className="sources">{sources.map((s) => <li key={s}><a href={s} rel="noopener nofollow" target="_blank">{host(s)}</a></li>)}</ul></details>}
       </section>
+
+      {canWrite && <section className="tell">
+        <h2>Something wrong or out of date?</h2>
+        <p>If you have been here, you may know better than we do. We check every correction before we change a guide.</p>
+        <p><a className="btn quiet" href={reportPark(shortOf(p), p.slug)}>Email a correction</a></p>
+        <p className="note">This opens your email app. You can also write to {EMAIL}.</p>
+      </section>}
     </main>
   );
 }

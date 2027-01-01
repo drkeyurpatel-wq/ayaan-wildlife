@@ -36,6 +36,8 @@ real browser (it needs Playwright installed), including offline use. It deploys 
 | `lib/stamp.ts` | The park stamps, worked out from each park's name. |
 | `lib/trip.ts`, `components/trip/` | Trips to several parks, with the best order found exactly. |
 | `lib/geo.ts`, `components/NearMe.tsx` | Distances, rough driving times and "Near me". |
+| `lib/gateStyle.ts`, `components/GateMap.tsx` | The close-up gate maps. See `docs/decisions/0002`. |
+| `android/` | How the Android app is built, and everything for its store page. |
 | `public/sw.js` | Saves pages on the device so the guide works without signal. |
 
 ## Adding or correcting a park

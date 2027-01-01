@@ -21,6 +21,8 @@ self.addEventListener("install", (e) => {
 });
 self.addEventListener("activate", (e) => {
   e.waitUntil(self.clients.claim());
+  // Pictures from the map supplier used before 2027 are never asked for again.
+  e.waitUntil(caches.open(TILES).then(async (c) => { for (const k of await c.keys()) if (k.url.startsWith("https://tile.openstreetmap.org/")) await c.delete(k); }));
 });
 
 self.addEventListener("message", (e) => {
@@ -52,7 +54,7 @@ self.addEventListener("fetch", (e) => {
   const req = e.request;
   if (req.method !== "GET") return;
   const url = new URL(req.url);
-  if (url.hostname === "tile.openstreetmap.org") return e.respondWith(cacheFirst(req, TILES));
+  if (url.hostname === "tiles.openfreemap.org") return e.respondWith(ground(req, url));
   if (url.origin !== location.origin) return;
   if (url.pathname.startsWith("/videos/")) return; // Too big to keep on a phone; the still picture shows instead.
   if (req.headers.get("RSC") || url.searchParams.has("_rsc")) {
@@ -77,6 +79,22 @@ async function cacheFirst(req, name) {
   if (hit) return hit;
   const res = await fetch(req);
   if (res.ok) { await c.put(key, res.clone()).catch(() => {}); trim(name); }
+  return res;
+}
+
+/** The close-up gate maps. The supplier's map has a new address every week, so tiles are kept under an address without the week:
+    a park someone has looked at still has its map without signal, whichever week that was. */
+async function ground(req, url) {
+  const c = await caches.open(TILES);
+  if (url.pathname === "/planet") {
+    const net = fetch(req).then(async (r) => { if (r.ok) await c.put(req.url, r.clone()).catch(() => {}); return r; });
+    const had = await c.match(req.url);
+    return had ? patient(net.catch(() => had), had) : net;
+  }
+  const key = url.origin + url.pathname.replace(/^\/planet\/[^/]+\//, "/planet/"), hit = await c.match(key, { ignoreVary: true });
+  if (hit) return hit;
+  const res = await fetch(req);
+  if (res.ok) { await c.put(key, res.clone()).catch(() => {}); trim(TILES); }
   return res;
 }
 

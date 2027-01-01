@@ -316,10 +316,12 @@ tbody th small, tbody th em { display: block; font-weight: 400; }
 .scroll td { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .gate-map { height: 21rem; border-radius: .5rem; background: var(--closed); margin-bottom: 1.4rem; font: inherit; z-index: 0; }
 .gate-map .leaflet-control-attribution { font: .8rem/1.5 var(--font), sans-serif; background: #fffdf6; color: #2b1d12; }
-:root[data-theme="night"] .gate-map .leaflet-tile-pane { filter: brightness(.72) saturate(.75); }
 .gate-map .gate-tip { white-space: normal; width: max-content; max-width: 8.5rem; text-align: center; padding: .15rem .4rem; line-height: 1.15; background: #fffdf6; color: #2b1d12; }
 .spot { display: block; width: 16px; height: 16px; border: 3px solid #fffdf6; border-radius: 50%; background: #2b1d12; box-shadow: 0 0 0 1px #2b1d12; }
 .spot.gate { display: inline-grid; place-items: center; width: 28px; height: 28px; border-width: 2px; background: #c9400b; color: #fffaf0; font: 750 14px/1 var(--font), sans-serif; }
+:root[data-theme="night"] .gate-map .leaflet-control-attribution { background: #172c35; color: #e9efe6; }
+:root[data-theme="night"] .gate-map .leaflet-control-attribution a { color: #8fdcf0; }
+.gate-map.named .spot.middle { display: none; }
 .gates h3 .spot { margin-right: .5rem; vertical-align: -.2em; }
 .gates { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); gap: 1.6rem 2.2rem; }
 .gates h3 { margin-top: 0; }

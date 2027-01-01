@@ -1,23 +1,45 @@
 "use client";
 import { useEffect, useRef } from "react";
 import "leaflet/dist/leaflet.css";
+import { gateStyle } from "@/lib/gateStyle";
+
+const MAPS = "https://tiles.openfreemap.org/planet";
+const CREDIT = '<a href="https://openfreemap.org">OpenFreeMap</a> &copy; <a href="https://www.openmaptiles.org/">OpenMapTiles</a> Data from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>';
 
 /** Names come from researched data, so they go in as text and never as markup. */
 const text = (s: string) => { const el = document.createElement("span"); el.textContent = s; return el; };
 
-export default function GateMap({ center, gates }: { center: [number, number]; gates: { n: number; name: string; lat: number; lng: number }[] }) {
+/** The ground under the pins. It is drawn here, on the visitor's device, so it follows the day or night look. */
+async function drawGround(L: typeof import("leaflet"), map: import("leaflet").Map, park: string, gone: () => boolean) {
+  (window as unknown as { L: unknown }).L = L; // The drawing library looks for Leaflet here.
+  const [kit, about] = await Promise.all([import("protomaps-leaflet"), fetch(MAPS).then((r) => r.json() as Promise<{ tiles: string[] }>)]);
+  if (gone()) return;
+  const family = getComputedStyle(document.body).fontFamily;
+  let layer: import("leaflet").Layer | undefined;
+  const draw = () => {
+    const next = kit.leafletLayer({ url: about.tiles[0], maxDataZoom: 14, attribution: CREDIT, ...gateStyle(kit, document.documentElement.dataset.theme === "night", family, park, () => map.getContainer().classList.add("named")) }) as unknown as import("leaflet").Layer;
+    layer?.remove(); layer = next.addTo(map);
+  };
+  draw();
+  const eye = new MutationObserver(draw);
+  eye.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+  return eye;
+}
+
+export default function GateMap({ park, center, gates }: { park: string; center: [number, number]; gates: { n: number; name: string; lat: number; lng: number }[] }) {
   const el = useRef<HTMLDivElement>(null);
   useEffect(() => {
-    let map: import("leaflet").Map | undefined, dead = false;
+    let map: import("leaflet").Map | undefined, dead = false, eye: MutationObserver | undefined;
     import("leaflet").then((mod) => {
       if (dead || !el.current) return;
       const L = mod.default ?? mod;
       map = L.map(el.current, { scrollWheelZoom: false, dragging: !window.matchMedia("(pointer: coarse)").matches }).setView(center, 9);
       // One finger scrolls the page; two fingers or the buttons move the map.
       map.attributionControl.setPrefix(false);
-      L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors', crossOrigin: true, maxZoom: 18 }).addTo(map);
+      map.setMaxZoom(16);
+      drawGround(L, map, park, () => dead).then((o) => { if (dead) o?.disconnect(); else eye = o; }, () => { /* No signal: the gates still show where they are from each other. */ });
       const pts: [number, number][] = [center];
-      L.marker(center, { icon: L.divIcon({ className: "", html: '<span class="spot"></span>', iconSize: [16, 16] }), interactive: false, keyboard: false }).addTo(map);
+      L.marker(center, { icon: L.divIcon({ className: "", html: '<span class="spot middle"></span>', iconSize: [16, 16] }), interactive: false, keyboard: false }).addTo(map);
       for (const g of gates) {
         pts.push([g.lat, g.lng]);
         const mk = L.marker([g.lat, g.lng], { icon: L.divIcon({ className: "", html: `<span class="spot gate" aria-hidden="true">${g.n}</span>`, iconSize: [28, 28] }), title: `Gate ${g.n}: ${g.name}`, alt: `Gate ${g.n}: ${g.name}`, riseOnHover: true })
@@ -27,7 +49,7 @@ export default function GateMap({ center, gates }: { center: [number, number]; g
       }
       if (pts.length > 1) map.fitBounds(L.latLngBounds(pts).pad(0.1), { maxZoom: 11, padding: [28, 28], animate: false });
     });
-    return () => { dead = true; map?.stop().remove(); };
+    return () => { dead = true; eye?.disconnect(); map?.stop().remove(); };
     // The lists come fresh on every render but never change for a park.
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
   return <div ref={el} className="gate-map" role="region" aria-label="Map of entry gates" />;

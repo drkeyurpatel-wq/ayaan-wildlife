@@ -4,6 +4,7 @@ import Shots, { Rows } from "@/components/Shots";
 import Track from "@/components/Track";
 import { shot, shotCount } from "@/lib/gallery";
 import { allParks, covered, photoOf, shortOf } from "@/lib/parks";
+import { EMAIL, canWrite, sayAnything } from "@/lib/site";
 
 export const metadata = { title: "About the guide and Ayaan Patel", description: "Who is behind Wild India, where the park details come from, how far to trust them, and how to use the guide without signal.", alternates: { canonical: "/about" } };
 
@@ -92,6 +93,7 @@ export default function About() {
       <p>The official count changes as new places are declared, and published lists disagree by one or two. A few places do not let visitors in, and for about {Math.round(allParks().filter((p) => p.access?.status === "unclear").length / 10) * 10} small sanctuaries and islands we could not confirm that they do. Their guides are short and say so.</p>
       <h2>Where the information comes from</h2>
       <p>Each park guide is put together from public web pages: forest department and tiger reserve sites, official booking portals, bird checklists and established travel references. The sources are listed at the foot of every guide, with the date the safari details were collected. Most details came from web searches and have not yet been checked against the official page; each guide says which.</p>
+      <p>Wild India is an independent guide. It is not run by, or linked to, any government department, and it does not sell permits.</p>
       <p>Safari timings, prices and booking rules change every season, and sometimes at short notice. Treat them as a planning aid and confirm on the official site before you pay for anything. Where something could not be confirmed, the guide says so instead of guessing.</p>
       <h2>Booking links</h2>
       <p>We link only to sites we believe the park or its forest department runs, and we say so when the address is not a .gov.in one. Many travel agents run sites that look official; if a site asks for a service fee on top of the permit price, it is probably one of them.</p>
@@ -113,10 +115,16 @@ export default function About() {
       <p>The routes on the map show the general direction birds travel. They are drawn from published flyway descriptions and are not tracking data.</p>
       <h2>Using it without signal</h2>
       <p>Add the site to your phone&apos;s home screen and press <Link href="/#save">Save all guides</Link> below the list of parks while you still have a connection. The guides and the India map will then open inside the park, where there is usually no signal. Close-up gate maps are kept only for parks you have already looked at.</p>
+      {canWrite && <>
+      <h2 id="tell">Tell us what you think</h2>
+      <p>Is a price wrong, is a park missing, or did something not work? Tell us. Every guide has a link for corrections, and we check each one before we change anything. If you are a child, ask a grown-up to write for you.</p>
+      <p><a className="btn quiet" href={sayAnything}>Write to us</a></p>
+      <p className="note">This opens your email app. You can also write to {EMAIL}.</p>
+      </>}
       <h2>Your journal and your privacy</h2>
       <p>There are no accounts, no ads and no trackers. Your journal, your photos and your trip stay on your own phone. <Link href="/privacy" prefetch={false}>Read what stays private</Link>.</p>
       <h2>The map</h2>
-      <p>The India map is drawn from Natural Earth outlines, using the version that follows the Indian view of the country’s borders. It is a picture for finding parks, not a legal boundary map. The close-up maps of park gates come from OpenStreetMap contributors, who draw their own boundaries.</p>
+      <p>The India map is drawn from Natural Earth outlines, using the version that follows the Indian view of the country’s borders. It is a picture for finding parks, not a legal boundary map. The close-up maps of park gates use data from OpenStreetMap contributors, served by OpenFreeMap. The park edges on them are drawn by those contributors, so treat them as a guide. We leave country and state borders off those maps.</p>
     </main>
   );
 }

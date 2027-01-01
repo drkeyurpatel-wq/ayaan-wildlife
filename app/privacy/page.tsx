@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { EMAIL, canWrite, writeTo } from "@/lib/site";
 
 export const metadata: Metadata = { title: "Privacy policy", description: "Wild India has no accounts, no ads and no trackers. Your journal, trip and choices stay on your device.", alternates: { canonical: "/privacy" } };
 
@@ -18,16 +19,19 @@ export default function Privacy() {
       <h2>Who else is involved</h2>
       <ul className="rules">
         <li>Vercel is the company whose computers send you these pages. Like any website host, it sees the internet address of your connection, the pages you open and the kind of browser you use. We do not use this to find out who you are.</li>
-        <li>The close-up maps of park gates load from OpenStreetMap, which then sees the address of your connection and the part of the map you look at.</li>
+        <li>The close-up maps of park gates load from OpenFreeMap, which then sees the address of your connection and the part of the map you look at.</li>
         <li>Links to booking sites, hotels, maps and photo pages open other websites. They have their own rules.</li>
       </ul>
       <h2>How long it is kept, and how to erase it</h2>
-      <p>We keep nothing about you, so there is nothing for us to delete. What is on your device stays there until you erase it, or until your browser clears it.</p>
+      <p>{canWrite && "Unless you email us, "}{canWrite ? "we" : "We"} keep nothing about you, so there is nothing for us to delete. What is on your device stays there until you erase it, or until your browser clears it.</p>
       <p>To empty the journal, open <Link href="/journal#keep" prefetch={false}>your journal</Link> and choose “Erase my journal” at the end of the page. To remove everything, clear the data for this website in your browser&apos;s settings. If Wild India is on your home screen, remove it from there too.</p>
       <h2>Children</h2>
       <p>Children can use all of Wild India without giving a name, an age, an email address or anything else.</p>
       <h2>Questions</h2>
-      <p>Write to us on the <a href="https://github.com/drkeyurpatel-wq/ayaan-wildlife/issues" rel="noopener" target="_blank">questions page of this project on GitHub</a>. Anyone can read what is written there, so leave out personal details.</p>
+      {canWrite ? <>
+      <p>Write to <a href={writeTo("Wild India: privacy", [])}>{EMAIL}</a>.</p>
+      <p>When you email us, we see your address and what you write. We use them only to answer you and to correct the guides, and we do not pass them on. Google runs our mailbox, so it stores the message too. Ask us to delete your message, and we will. Children should ask a grown-up to write for them.</p>
+      </> : <p>Write to us on the <a href="https://github.com/drkeyurpatel-wq/ayaan-wildlife/issues" rel="noopener" target="_blank">questions page of this project on GitHub</a>. Anyone can read what is written there, so leave out personal details.</p>}
       <p className="note">Last changed on 1 January 2027.</p>
     </main>
   );
