@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Anek_Latin } from "next/font/google";
 import Link from "next/link";
+import Logo from "@/components/Logo";
 import { LookSwitch, Nav } from "@/components/Nav";
 import PageSlot from "@/components/PageSlot";
 import SwRegister from "@/components/SwRegister";
@@ -34,7 +35,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <a className="skip" href="#content">Skip to content</a>
         <header className="bar">
-          <Link href="/" className="brand">Wild India</Link>
+          <Link href="/" className="brand"><Logo /></Link>
           <Nav place="top" />
           <Link href="/about" className="about-link" prefetch={false}>About</Link>
           <LookSwitch />

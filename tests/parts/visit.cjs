@@ -62,6 +62,15 @@ module.exports = ({ test, ok, ready, until, U, RECORDS }) => {
     ok((await first("વાઘ")).length > 30, "the Gujarati word finds no tigers"); ok((await first("हिरन")).length > 100, "the Hindi word finds no deer");
     await first("zzzz"); ok(!/filter/.test(await p.textContent(".empty")), "speaks of a filter that is not set"); ok(await p.locator("a[href='#save']").first().isVisible(), "no way to the offline box");
   });
+  test("logo: it says the name, leads home, and leaves room for the rest of the bar on a small phone", async (p) => {
+    for (const w of [320, 390, 1360]) {
+      await p.setViewportSize({ width: w, height: 740 }); await p.goto(`${U}/about`); const brand = p.locator(".bar a.brand"), box = await brand.locator("svg").boundingBox();
+      ok(box.height > 24 && box.width > 120, `the logo is ${box.width} by ${box.height} at ${w}`); ok((await p.getByRole("link", { name: "Wild India", exact: true }).count()) === 1, "the logo has no name");
+      const bar = await p.evaluate(() => [...document.querySelectorAll(".bar > *")].map((e) => e.getBoundingClientRect()).filter((r) => r.width).map((r) => [r.left, r.right])); ok(bar.every(([, right], i) => right <= w + 1 && (!i || bar[i - 1][1] <= bar[i][0] + 1)), `the bar overlaps at ${w}: ${JSON.stringify(bar)}`);
+      await brand.click(); await p.waitForURL(`${U}/`);
+    }
+    for (const f of ["icon.svg", "icon-192.png", "icon-512.png", "icon-mask.png", "apple-touch-icon.png", "og.png"]) ok((await p.request.get(`${U}/${f}`)).ok(), `${f} is missing`);
+  });
   test("address: links to the first address lead to the same page on www.wildindia.app, and no page names the old one", async (p) => {
     const ask = (path, host) => new Promise((done, fail) => { const at = new URL(U); require("http").get({ hostname: at.hostname, port: at.port, path, headers: { host } }, (r) => { r.resume(); done(r); }).on("error", fail); });
     const old = await ask("/parks/gir?a=1", "ayaan-wildlife.vercel.app"); ok(old.statusCode === 308 && old.headers.location === "https://www.wildindia.app/parks/gir?a=1", `${old.statusCode} ${old.headers.location}`);

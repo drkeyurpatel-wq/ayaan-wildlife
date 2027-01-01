@@ -1,3 +1,4 @@
+import { LOGO_BOX, logo } from "@/lib/logo";
 import { DATE_LINES, planStamp, rimBottom, rimTop, stampRings, type StampFor } from "@/lib/stamp";
 import { TRACK_SVG, type Track } from "@/lib/tracks";
 import { dayMonthYear, many } from "./bits";
@@ -27,9 +28,9 @@ const colour = (name: string) => getComputedStyle(document.documentElement).getP
 const font = (weight: number, size: number, narrow = true) => `${weight} ${narrow ? "condensed " : ""}${size}px ${getComputedStyle(document.body).fontFamily}`;
 
 /** A small drawing as an image. It holds no letters, because an image cannot use the page's font. */
-async function drawing(inside: string, box: number, size: number, ink: string): Promise<HTMLImageElement> {
-  const img = new Image(size, size);
-  img.src = `data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 ${box} ${box}" color="${ink}" fill="${ink}">${inside}</svg>`)}`;
+async function drawing(inside: string, box: number, size: number, ink: string, wide = box): Promise<HTMLImageElement> {
+  const long = Math.round((size * wide) / box), img = new Image(long, size);
+  img.src = `data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${long}" height="${size}" viewBox="0 0 ${wide} ${box}" color="${ink}" fill="${ink}">${inside}</svg>`)}`;
   await img.decode();
   return img;
 }
@@ -168,8 +169,8 @@ export async function drawPicture(c: HTMLCanvasElement, p: Picture, shape: Shape
 
   const foot = high - look.foot, light = colour("--barink"), big = shape === "tall" ? 1.25 : 1, mid = foot + 38 * big * big;
   g.fillStyle = colour("--bar"); g.fillRect(0, foot, WIDE, look.foot);
-  g.drawImage(await drawing(TRACK_SVG.paw, 24, 96, light), EDGE, mid - 19 * big, 36 * big, 36 * big);
-  g.fillStyle = light; g.textAlign = "left"; g.font = font(800, 36 * big); g.fillText("Wild India", EDGE + 50 * big, mid + 12 * big);
-  g.textAlign = "right"; g.font = font(500, 30 * big, false); g.fillText("wildindia.app", WIDE - EDGE, mid + 11 * big);
+  const logoHigh = 58 * big;
+  g.drawImage(await drawing(logo("#f0a63c"), LOGO_BOX.high, 176, light, LOGO_BOX.wide), EDGE - 4, mid - logoHigh * 0.56, (logoHigh * LOGO_BOX.wide) / LOGO_BOX.high, logoHigh);
+  g.fillStyle = light; g.textAlign = "right"; g.font = font(500, 30 * big, false); g.fillText("wildindia.app", WIDE - EDGE, mid + 11 * big);
   if (shape === "tall") { g.globalAlpha = 0.16; await trail(g, "paw", foot + 168, 54, light); g.globalAlpha = 1; }
 }
