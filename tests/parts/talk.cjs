@@ -3,6 +3,15 @@ const fs = require("node:fs"), path = require("node:path");
 const ROOT = path.join(__dirname, "../..");
 // A piece of the real map around Gir (data: OpenStreetMap contributors), so the tests need no outside connection.
 const GROUND = require("node:zlib").gunzipSync(fs.readFileSync(path.join(ROOT, "tests/fixtures/gir.pbf.gz")));
+/** One small map tile with five villages in it, written by hand: the same kind of file the supplier sends. */
+const VILLAGES = (() => {
+  const num = (n) => { const o = []; for (; n > 127; n = Math.floor(n / 128)) o.push((n % 128) | 128); o.push(n); return Buffer.from(o); }, zig = (n) => (n << 1) ^ (n >> 31);
+  const part = (field, body) => { const b = typeof body === "string" ? Buffer.from(body) : body; return Buffer.concat([num((field << 3) | 2), num(b.length), b]); }, value = (field, n) => Buffer.concat([num(field << 3), num(n)]);
+  const rows = [["Tenga", 400, 400], ["\u5e9f\u56ca\u5806\u9519", 1200, 800, 1], ["\u8fea\u5f53", 2000, 1600, 1], ["\u1019\u103c\u102d\u102f\u1037", 2800, 2400], ["\u0b95\u0bbf\u0bb0\u0bbe\u0bae\u0bae\u0bcd", 3400, 3200]];
+  const words = ["town", ...rows.map((r) => r[0])];
+  const feature = ([name, x, y, english]) => part(2, Buffer.concat([part(2, Buffer.concat([0, 0, 1, words.indexOf(name), ...(english ? [2, words.indexOf(name)] : [])].map(num))), value(3, 1), part(4, Buffer.concat([num(9), num(zig(x)), num(zig(y))]))]));
+  return part(3, Buffer.concat([part(1, "place"), ...rows.map(feature), ...["class", "name", "name:en"].map((k) => part(3, k)), ...words.map((w) => part(4, part(1, w))), value(5, 4096), value(15, 2)]));
+})();
 
 module.exports = ({ test, ok, until, worker, kept, U, RECORDS }) => {
   /** Stands in for the map supplier. `asked` collects every address that was asked for. */
@@ -37,6 +46,20 @@ module.exports = ({ test, ok, until, worker, kept, U, RECORDS }) => {
     // A week later the supplier gives a new address, and then the signal goes.
     week.now = "20270108_000000_pt"; await c.route(/openfreemap\.org\/planet\/.+/, (r) => r.abort());
     await p.goto(`${U}/parks/gir`); await p.locator(".gate-map").scrollIntoViewIfNeeded(); await drawn(p); ok((await p.evaluate(painted)).colours > 8, "the kept map is empty");
+  });
+  test("gate map: the first page ever opened keeps its map, and a broken supplier does not hide it", async (p, c) => {
+    await supplier(c); await p.goto(`${U}/parks/gir`); await worker(p); await p.locator(".gate-map").scrollIntoViewIfNeeded(); await drawn(p);
+    await until(p, async () => { const k = (await caches.keys()).find((x) => x.startsWith("wild-tiles")); return k && (await (await caches.open(k)).keys()).length > 2; }, null, 15000); await kept(p, "/parks/gir");
+    await c.route("https://tiles.openfreemap.org/**", (r) => r.fulfill({ status: 503, headers: { "access-control-allow-origin": "*" }, body: "busy" })); await p.reload();
+    await p.locator(".gate-map").scrollIntoViewIfNeeded(); await drawn(p); ok((await p.evaluate(painted)).colours > 8, "a busy supplier emptied a map that is on the device");
+  });
+  test("gate map: writes names in Latin letters only, and says the pins are approximate", async (p, c) => {
+    const drew = []; await p.exposeFunction("drew", (s) => { drew.push(s); });
+    await p.addInitScript(() => { const was = CanvasRenderingContext2D.prototype.fillText; CanvasRenderingContext2D.prototype.fillText = function (s, ...a) { window.drew(s); return was.call(this, s, ...a); }; });
+    // Real names from the map data: villages in Arunachal Pradesh that it knows only in Chinese, and others in Burmese and Tamil.
+    await supplier(c); await c.route(/openfreemap\.org\/planet\/.+/, (r) => r.fulfill({ headers: { "access-control-allow-origin": "*" }, contentType: "application/x-protobuf", body: VILLAGES })); await p.goto(`${U}/parks/eaglenest`);
+    await p.locator(".gate-map").scrollIntoViewIfNeeded(); await drawn(p); await p.waitForTimeout(500); ok(drew.includes("Tenga"), `no names were drawn: ${drew.slice(0, 5)}`);
+    const odd = drew.filter((s) => /(?!\p{Script=Latin})\p{L}/u.test(s)); ok(!odd.length, `drew ${odd.slice(0, 5).join(", ")}`); ok(/approximate/.test(await p.textContent("#getting-there, main")), "the page does not say that the pins are approximate");
   });
   test("gate map: with no map data the gates still show", async (p, c) => {
     await c.route("https://tiles.openfreemap.org/**", (r) => r.abort()); await p.goto(`${U}/parks/gir`); await p.waitForSelector(".gate-map .spot.gate", { state: "attached" }); await p.waitForTimeout(800);

@@ -12,6 +12,7 @@ import { ANIMALS, CHANCE, CHANCE_RANK, FOREST, MONTHS, MONTHS_LONG, TYPE } from 
 import { FLYWAYS } from "@/lib/flyways";
 import { distanceKm } from "@/lib/geo";
 import { STATUS_RANK, keyFor, say, status } from "@/lib/season";
+import { spokenSearch, type Spoken } from "@/lib/spoken";
 import type { ParkIndex } from "@/lib/types";
 
 interface Filters { q: string; animal: string; state: string; forest: string; type: string }
@@ -28,6 +29,7 @@ export default function Explorer({ parks, his, official }: { parks: ParkIndex[];
   const [active, setActive] = useState<string | null>(null);
   const [hover, setHover] = useState<string | null>(null);
   const [species, setSpecies] = useState<Record<string, string> | null>(null);
+  const [book, setBook] = useState<Spoken | null>(null);
   const [loaded, setLoaded] = useState(false);
   const [unfolded, setUnfolded] = useState(false); // on phones the four menus are folded away behind one button
   const near = useNearMe(parks);
@@ -104,6 +106,13 @@ export default function Explorer({ parks, his, official }: { parks: ParkIndex[];
     fetch("/species.json").then((r) => (r.ok ? r.json() : {})).then((d) => { if (!dead) setSpecies(d); }).catch(() => {});
     return () => { dead = true; };
   }, [needle, species]);
+  const hindi = inHindi(f.q);
+  useEffect(() => {
+    if (!hindi || book) return;
+    let dead = false;
+    fetch("/spoken.json").then((r) => (r.ok ? r.json() : null)).then((d) => { if (!dead && d) setBook(d); }).catch(() => {});
+    return () => { dead = true; };
+  }, [hindi, book]);
 
   const states = useMemo(() => [...new Set(parks.map((p) => p.state))].sort(), [parks]);
   const forests = useMemo(() => Object.keys(FOREST).filter((k) => parks.some((p) => p.forest_types.includes(k))), [parks]);
@@ -113,23 +122,27 @@ export default function Explorer({ parks, his, official }: { parks: ParkIndex[];
   const far = useMemo(() => new Map(from ? parks.map((p) => [p.slug, distanceKm(from.spot, p)]) : []), [parks, from]);
   const shown = useMemo(() => {
     // Hindi and Gujarati letters are turned into English ones, and then compared loosely: काजीरंगा finds Kaziranga.
-    const hindi = inHindi(f.q), read = (s: string) => (hindi ? sound(plain(s)) : plain(s));
-    const words = read(f.q).split(/\s+/).filter(Boolean);
+    const read = (s: string) => (hindi ? sound(plain(s)) : plain(s));
     // Near but closed is no use, so inside each group of distances the places that are open come first.
     const shut = (p: ParkIndex) => (STATUS_RANK[status(p, month)] < STATUS_RANK.part ? 1 : 0);
     const byDistance = (a: ParkIndex, b: ParkIndex) => { const [x, y] = [far.get(a.slug)!, far.get(b.slug)!]; return bandOf(x) - bandOf(y) || shut(a) - shut(b) || x - y; };
     // " gir national park gujarat ...": a word fits when a name starts with it. "sher" must not find "kingfisher".
-    const text = new Map(words.length ? parks.map((p) => [p.slug, ` ${read(`${p.name} ${p.short} ${p.state} ${p.flagship.join(" ")} ${species?.[p.slug] ?? ""}`)}`]) : []);
-    const starts = (p: ParkIndex) => words.every((w) => text.get(p.slug)!.includes(` ${w}`));
-    // People also write "nalsarovar" for Nal Sarovar, or remember only the middle of a name.
-    const joined = words.join(""), inside = (p: ParkIndex) => words.every((w) => text.get(p.slug)!.includes(w)) || (joined.length > 3 && plain(`${p.name} ${p.short}`).replaceAll(" ", "").includes(joined));
-    const fits = parks.some(starts) ? (p: ParkIndex) => starts(p) || (joined.length > 3 && plain(p.short).replaceAll(" ", "").startsWith(joined)) : inside;
+    const text = new Map(needle ? parks.map((p) => [p.slug, ` ${read(`${p.name} ${p.short} ${p.state} ${p.flagship.join(" ")} ${species?.[p.slug] ?? ""}`)}`]) : []);
+    const seek = (q: string) => {
+      const words = read(q).split(/\s+/).filter(Boolean); if (!words.length) return new Set<string>();
+      const starts = (p: ParkIndex) => words.every((w) => text.get(p.slug)!.includes(` ${w}`));
+      // People also write "nalsarovar" for Nal Sarovar, or remember only the middle of a name.
+      const joined = words.join(""), inside = (p: ParkIndex) => words.every((w) => text.get(p.slug)!.includes(w)) || (joined.length > 3 && plain(`${p.name} ${p.short}`).replaceAll(" ", "").includes(joined));
+      const fits = parks.some(starts) ? (p: ParkIndex) => starts(p) || (joined.length > 3 && plain(p.short).replaceAll(" ", "").startsWith(joined)) : inside;
+      return new Set(parks.filter(fits).map((p) => p.slug));
+    };
+    const { fits, named } = needle && hindi && book ? spokenSearch(f.q, book, parks, seek) : { fits: needle ? seek(f.q) : null, named: new Set<string>() };
     return parks
       .filter((p) => (!only || (p.access !== "no_visits" && p.access !== "unclear")) &&
         (!f.state || p.state === f.state) && (!f.forest || p.forest_types.includes(f.forest)) && (!f.type || p.type === f.type) &&
-        (!f.animal || p.animals[f.animal]) && (!words.length || fits(p)))
-      .sort((a, b) => (from ? byDistance(a, b) : 0) || STATUS_RANK[status(b, month)] - STATUS_RANK[status(a, month)] || (f.animal ? CHANCE_RANK[b.animals[f.animal]] - CHANCE_RANK[a.animals[f.animal]] : 0) || knownRank(a.slug) - knownRank(b.slug) || a.short.localeCompare(b.short));
-  }, [parks, needle, species, f, month, only, from, far]);
+        (!f.animal || p.animals[f.animal]) && (!fits || fits.has(p.slug)))
+      .sort((a, b) => (from ? byDistance(a, b) : 0) || Number(named.has(b.slug)) - Number(named.has(a.slug)) || STATUS_RANK[status(b, month)] - STATUS_RANK[status(a, month)] || (f.animal ? CHANCE_RANK[b.animals[f.animal]] - CHANCE_RANK[a.animals[f.animal]] : 0) || knownRank(a.slug) - knownRank(b.slug) || a.short.localeCompare(b.short));
+  }, [parks, needle, hindi, book, species, f, month, only, from, far]);
   const groups = useMemo(() => {
     if (!from) return [{ name: "", list: shown }];
     const all: { name: string; list: ParkIndex[] }[] = [];

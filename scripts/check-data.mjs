@@ -124,6 +124,18 @@ function checkFiles(name, say, width) {
     for (let i = 12; i + 8 <= b.length; i += 8 + b.readUInt32LE(i + 4) + (b.readUInt32LE(i + 4) & 1)) if (/^(EXIF|XMP )$/.test(b.toString("latin1", i, i + 4))) say(`${f} still holds camera details, which may include the location`);
   }
 }
+// The names in Hindi and Gujarati letters must belong to something that exists.
+{
+  const s = JSON.parse(fs.readFileSync("data/spoken.json", "utf8")), kinds = JSON.parse(fs.readFileSync("data/wildlife.json", "utf8")).kinds;
+  const records = fs.readdirSync("data/parks").filter((f) => f.endsWith(".json")), states = new Set(records.map((f) => JSON.parse(fs.readFileSync(`data/parks/${f}`, "utf8")).state));
+  const real = { states: (k) => states.has(k), parks: (k) => records.includes(`${k}.json`), kinds: (k) => Object.hasOwn(kinds, k) };
+  for (const [part, known] of Object.entries(real)) for (const [k, names] of Object.entries(s[part])) {
+    if (!known(k)) { bad++; console.log(`data/spoken.json: there is no "${k}" in ${part}`); }
+    for (const n of names) if (!/^([\u0900-\u097f\u200c\u200d\s-]+|[\u0a80-\u0aff\u200c\u200d\s-]+)$/.test(n)) { bad++; console.log(`data/spoken.json: "${n}" (${k}) is not all Hindi or all Gujarati letters`); }
+  }
+  for (const st of states) if (!s.states[st]) { bad++; console.log(`data/spoken.json: add the Hindi and Gujarati names of "${st}"`); }
+}
+
 // The tick lists: every animal a record names must belong to a kind in data/wildlife.json, or be ruled out there.
 {
   const file = "data/wildlife.json", raw = fs.readFileSync(file, "utf8"), w = JSON.parse(raw), say = (m) => { bad++; console.log(`${file}: ${m}`); };

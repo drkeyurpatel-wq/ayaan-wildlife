@@ -5,6 +5,7 @@ import { LAST_PARK, NAME_MOST, NOTE_MOST, edit, newId, readJournal, recall, reme
 import { Dialog, longDay, useBlobUrl, type Told } from "./bits";
 import type { Kinds, Place } from "./data";
 import { find, findable, inHindi, isFamily, isNamed, plain, sound } from "./find";
+import { letters } from "@/lib/spoken";
 import { shrink, takenOn } from "./photo";
 
 const ELSEWHERE = "*elsewhere";
@@ -131,6 +132,9 @@ export default function EntryDialog({ kinds, parks, entry, start, tell, onClose,
   const sure = useMemo(() => {
     const first = kinds?.words.find((w) => w.key === kindOptions[0]?.key);
     if (!first) return true;
+    // A name in Hindi or Gujarati letters that only one animal has, or only one of those that live here.
+    const called = inHindi(text) ? kinds!.words.filter((w) => w.said?.includes(letters(text))).map((w) => w.key) : [], here = called.filter((id) => local.includes(id));
+    if (called.includes(first.key) && (called.length === 1 || here.length === 1)) return true;
     // "Saanp" fits many snakes. But where only one kind of bear lives, "bhalu" is that one.
     if (isFamily(text)) return sound(first.hindi ?? "") === sound(plain(text)) && kindOptions.filter((o) => local.includes(o.key)).length === 1;
     return !inHindi(text) || isNamed(text, first); // a Hindi word that only comes near may mean something else

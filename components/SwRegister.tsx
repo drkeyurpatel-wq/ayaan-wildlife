@@ -16,7 +16,7 @@ export default function SwRegister() {
     const keep = async () => {
       if (!navigator.serviceWorker.controller) return;
       await import("leaflet").catch(() => {});
-      navigator.serviceWorker.controller?.postMessage({ type: "keep", page: window.location.pathname, urls: performance.getEntriesByType("resource").map((r) => r.name).filter((u) => u.includes("/_next/static/")) });
+      navigator.serviceWorker.controller?.postMessage({ type: "keep", page: window.location.pathname, urls: performance.getEntriesByType("resource").map((r) => r.name).filter((u) => u.includes("/_next/static/") || u.startsWith("https://tiles.openfreemap.org/")) });
     };
     const t = setTimeout(keep, 4000);
     navigator.serviceWorker.addEventListener("controllerchange", keep);

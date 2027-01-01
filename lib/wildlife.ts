@@ -1,4 +1,5 @@
 import rules from "@/data/wildlife.json";
+import spoken from "@/data/spoken.json";
 import { CHANCE_RANK } from "./labels";
 import { allParks, shortOf } from "./parks";
 import type { Bird, Chance, Park } from "./types";
@@ -8,7 +9,7 @@ import type { Checklist, Kind } from "./wildlife-types";
 // The records name one animal in several ways ("Leopard", "Indian Leopard"). data/wildlife.json says which
 // names belong together, so that a life list never counts the same animal twice. See data/SCHEMA.md.
 
-type Rule = Omit<Kind, "id"> & { sci_too?: string[]; names?: string[] };
+type Rule = Omit<Kind, "id" | "said"> & { sci_too?: string[]; names?: string[] };
 const KINDS = rules.kinds as Record<string, Rule>;
 const TEXTS = rules.texts as Record<string, string[]>;
 const CAPTIVE_AT = rules.captive_at as Record<string, string[]>;
@@ -79,7 +80,7 @@ export function checklist(): Checklist {
     parks[p.slug] = { n: shortOf(p), s: p.state, k: rows.map((r) => r.i), ...(c.length && { c: Object.fromEntries(c) }), ...(m.length && { m: Object.fromEntries(m) }) };
   }
   cache = {
-    kinds: ids.map((id) => { const { name, sci, group, track, photo, hindi, names = [] } = KINDS[id], also = names.filter((n) => !name.includes(n)).join(", "); return { id, name, ...(sci && { sci }), group, track, ...(photo && { photo }), ...(also && { also }), ...(hindi && { hindi }) }; }),
+    kinds: ids.map((id) => { const { name, sci, group, track, photo, hindi, names = [] } = KINDS[id], also = names.filter((n) => !name.includes(n)).join(", "); const said = (spoken.kinds as Record<string, string[]>)[id]; return { id, name, ...(said && { said }), ...(sci && { sci }), group, track, ...(photo && { photo }), ...(also && { also }), ...(hindi && { hindi }) }; }),
     parks,
   };
   return cache;

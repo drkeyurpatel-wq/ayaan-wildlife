@@ -8,7 +8,7 @@ export default function Privacy() {
   return (
     <main className="page prose">
       <h1>Privacy policy</h1>
-      <p className="lede">Wild India has no accounts, no ads and no trackers. What you write down stays on your own device, and we never see it. This page is the privacy policy of the Wild India website and app.</p>
+      <p className="lede">Wild India has no accounts, no ads and no trackers. What you write down stays on your own device, and we never see it. This page is the privacy policy of the Wild India website and app, made by Ayaan Patel in Ahmedabad, India.</p>
       <h2>What is kept on your device</h2>
       <p>Your journal with its photos, your trip and packing list, and small choices such as the night colours. A sighting you have not finished is kept until you close the tab. Your browser also keeps copies of the guides, so they open without signal. None of this is sent to us or to anyone else.</p>
       <p>When you add a photo to the journal, we make a smaller copy and leave out the place stored inside the file. The photo in your gallery does not change.</p>
@@ -22,6 +22,8 @@ export default function Privacy() {
         <li>The close-up maps of park gates load from OpenFreeMap, which then sees the address of your connection and the part of the map you look at.</li>
         <li>Links to booking sites, hotels, maps and photo pages open other websites. They have their own rules.</li>
       </ul>
+      <h2>How it is kept safe</h2>
+      <p>Pages, photos and maps reach you over an encrypted connection. Your journal is as safe as your device, so use a screen lock. In the Android app, your phone&apos;s browser keeps the journal, just as on the website.</p>
       <h2>How long it is kept, and how to erase it</h2>
       <p>{canWrite && "Unless you email us, "}{canWrite ? "we" : "We"} keep nothing about you, so there is nothing for us to delete. What is on your device stays there until you erase it, or until your browser clears it.</p>
       <p>To empty the journal, open <Link href="/journal#keep" prefetch={false}>your journal</Link> and choose “Erase my journal” at the end of the page. To remove everything, clear the data for this website in your browser&apos;s settings. If Wild India is on your home screen, remove it from there too.</p>

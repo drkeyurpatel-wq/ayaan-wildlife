@@ -41,6 +41,14 @@ const VERSION = { appVersionCode: 1, appVersion: "1.0.0" };
     const now = was.split(here).join(SITE).split("jcenter()").join("mavenCentral()");
     if (now !== was) fs.writeFileSync(at, now);
   }
+  // The start screen follows a phone that is set to dark. The tool knows only one colour, so the two are written here.
+  const gradle = path.join(OUT, "app/build.gradle"), line = 'resValue "color", "backgroundColor", twaManifest.backgroundColor';
+  const text = fs.readFileSync(gradle, "utf8"); if (!text.includes(line)) throw new Error("The tool has changed: set the start screen's colour another way.");
+  fs.writeFileSync(gradle, text.replace(line, "// backgroundColor is in res/values and res/values-night"));
+  for (const [dir, colour] of [["values", "#FBF6E9"], ["values-night", "#0F1F27"]]) {
+    const at = path.join(OUT, "app/src/main/res", dir); fs.mkdirSync(at, { recursive: true });
+    fs.writeFileSync(path.join(at, "start.xml"), `<?xml version="1.0" encoding="utf-8"?>\n<resources><color name="backgroundColor">${colour}</color></resources>\n`);
+  }
   console.log(`Made ${path.relative(process.cwd(), OUT)}, version ${VERSION.appVersion} (${VERSION.appVersionCode})`);
   process.exit(0);
 })().catch((e) => { console.error(e); process.exit(1); });

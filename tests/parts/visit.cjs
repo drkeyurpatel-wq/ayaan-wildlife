@@ -55,6 +55,15 @@ module.exports = ({ test, ok, ready, until, U, RECORDS }) => {
     await p.goto(`${U}/`); await ready(p); await p.click(".months button[aria-label=November]"); await p.goto(`${U}/plan?park=gir`); await until(p, () => document.querySelectorAll(".plan-form select")[1].value === "11").catch(() => { throw new Error("forgot the month"); });
     await p.goto(`${U}/trip?stops=gir.2,jawai.1&from=ahmedabad`); await p.waitForSelector("#stops"); await p.goto(`${U}/plan`); await p.waitForSelector(".your-trip"); const line = await p.textContent(".your-trip"); ok(/Gir/.test(line) && /Jawai/.test(line), line); await p.click(".your-trip a"); await p.waitForSelector("#stops");
   });
+  test("search: every state, the well-known parks and the animals are found in Hindi and in Gujarati letters", async (p) => {
+    await p.goto(U); const all = await p.evaluate(() => fetch("/spoken.json").then((r) => r.json())), records = RECORDS; const wrong = [];
+    const found = async (q) => { await p.fill("[name=q]", q); await p.waitForTimeout(25); return p.$$eval(".results li a", (x) => x.map((e) => e.getAttribute("href").slice(7))); };
+    await found("गुजरात"); await until(p, () => document.querySelectorAll(".results li").length > 3 && document.querySelectorAll(".results li").length < 60);
+    for (const [state, names] of Object.entries(all.states)) for (const q of [names[0], names.at(-1)]) { const want = records.filter((r) => r.state === state).map((r) => r.slug), got = await found(q); if (got.length !== want.length || !want.every((s) => got.includes(s))) wrong.push(`${q} (${state}): ${got.length} of ${want.length}`); }
+    for (const [q, slug] of [["रणथंभौर", "ranthambore"], ["સુંદરવન", "sundarbans"], ["કાઝીરંગા", "kaziranga"], ["ગીર", "gir"], ["भरतपुर पक्षी अभयारण्य", "keoladeo"], ["कान्हा टाइगर रिजर्व", "kanha"], ["ગીર રાષ્ટ્રીય ઉદ્યાન", "gir"], ["રીંછ", ""], ["કાળિયાર", ""], ["ગેંડો", ""]]) { const got = await found(q); if (slug ? got[0] !== slug : got.length < 4) wrong.push(`${q}: ${got.slice(0, 3)}`); }
+    const both = await found("गुजरात शेर"); if (!both.includes("gir") || both.some((s) => records.find((r) => r.slug === s).state !== "Gujarat")) wrong.push(`a state and an animal: ${both.slice(0, 4)}`);
+    ok(!wrong.length, wrong.slice(0, 8).join("; "));
+  });
   test("search: one-word park names, Hindi animals, and no letters from the middle of other words", async (p) => {
     await p.goto(`${U}/`); await ready(p); const first = async (typed) => { await p.fill("[name=q]", typed); await p.waitForTimeout(700); return p.locator(".results .r-name").allTextContents(); };
     ok((await first("nalsarovar"))[0]?.includes("Nal Sarovar"), "nalsarovar is not found"); const sher = await first("sher"); ok(sher.length && sher.length < 12 && sher[0].includes("Gir"), `sher finds ${sher.length}: ${sher.slice(0, 4)}`); ok((await first("bagh")).length > 30, "bagh finds no tigers"); ok((await first("fisher")).length > 5, "the middle of a name finds nothing");

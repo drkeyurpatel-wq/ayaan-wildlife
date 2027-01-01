@@ -6,9 +6,10 @@
 const V = "v2";
 const PAGES = `wild-pages-${V}`, STATIC = `wild-static-${V}`, PHOTOS = `wild-photos-${V}`, TILES = `wild-tiles-${V}`;
 const SHELL = ["/", "/animals", "/plan", "/trip", "/journal", "/checklist", "/gallery", "/about", "/privacy", "/offline"];
-const EXTRAS = ["/map/india-1.json", "/species.json", "/checklist.json", "/manifest.webmanifest", "/icon.svg"];
-const LISTS = ["/species.json", "/checklist.json"]; // these change with the guides, so they are kept like pages
+const EXTRAS = ["/map/india-1.json", "/species.json", "/spoken.json", "/checklist.json", "/manifest.webmanifest", "/icon.svg"];
+const LISTS = ["/species.json", "/spoken.json", "/checklist.json"]; // these change with the guides, so they are kept like pages
 const LIMIT = { [STATIC]: 300, [TILES]: 400 };
+const MAPS = "tiles.openfreemap.org";
 const DAY = 864e5, PATIENCE = 4000, STALL = 25000;
 let weakUntil = 0; // set when the network has just failed to answer, so nobody waits twice
 
@@ -30,6 +31,7 @@ self.addEventListener("message", (e) => {
   // Files the page loaded before this worker took over (the map code is one of them).
   if (d.type === "keep" && Array.isArray(d.urls)) e.waitUntil((async () => {
     await Promise.all(d.urls.filter(isStatic).map((u) => saveFile(u, STATIC).catch(() => {})));
+    await Promise.all(d.urls.filter((u) => new URL(u, location.origin).hostname === MAPS).map((u) => ground(new Request(u), new URL(u)).catch(() => {})));
     if (typeof d.page === "string") await keepPage(d.page);
     await carryOver();
   })());
@@ -54,7 +56,7 @@ self.addEventListener("fetch", (e) => {
   const req = e.request;
   if (req.method !== "GET") return;
   const url = new URL(req.url);
-  if (url.hostname === "tiles.openfreemap.org") return e.respondWith(ground(req, url));
+  if (url.hostname === MAPS) return e.respondWith(ground(req, url));
   if (url.origin !== location.origin) return;
   if (url.pathname.startsWith("/videos/")) return; // Too big to keep on a phone; the still picture shows instead.
   if (req.headers.get("RSC") || url.searchParams.has("_rsc")) {
@@ -87,9 +89,10 @@ async function cacheFirst(req, name) {
 async function ground(req, url) {
   const c = await caches.open(TILES);
   if (url.pathname === "/planet") {
-    const net = fetch(req).then(async (r) => { if (r.ok) await c.put(req.url, r.clone()).catch(() => {}); return r; });
     const had = await c.match(req.url);
-    return had ? patient(net.catch(() => had), had) : net;
+    const net = fetch(req).then(async (r) => { if (r.ok) await c.put(req.url, r.clone()).catch(() => {}); return r; });
+    // Not patient(): a slow map supplier says nothing about the visitor's own signal.
+    return had ? Promise.race([net.then((r) => (r.ok ? r : had), () => had), new Promise((r) => setTimeout(r, PATIENCE, had))]) : net;
   }
   const key = url.origin + url.pathname.replace(/^\/planet\/[^/]+\//, "/planet/"), hit = await c.match(key, { ignoreVary: true });
   if (hit) return hit;

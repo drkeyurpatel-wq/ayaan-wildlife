@@ -35,7 +35,11 @@ export function Nav({ place }: { place: "top" | "tabs" }) {
 const BAR = { day: "#2b1d12", night: "#0a1720" };
 export function LookSwitch() {
   const [night, setNight] = useState(false);
-  useEffect(() => { setNight(document.documentElement.dataset.theme === "night"); }, []);
+  useEffect(() => {
+    const on = document.documentElement.dataset.theme === "night"; setNight(on);
+    // The colour of the phone's own bar at the top. The page arrives with the day colour.
+    if (on) document.querySelector('meta[name="theme-color"]')?.setAttribute("content", BAR.night);
+  }, []);
   const flip = () => {
     const next = night ? "day" : "night";
     document.documentElement.dataset.theme = next;

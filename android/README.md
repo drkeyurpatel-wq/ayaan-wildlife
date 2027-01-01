@@ -22,11 +22,12 @@ be: it is public. The owner keeps them. If they are lost, Google can reset the u
 ## The link between the site and the app
 
 `public/.well-known/assetlinks.json` names the app and the keys it may be signed with. Without the right key there, the app
-still works, but with a browser bar at the top. It needs two:
+still works, but with a browser bar at the top. It needs:
 
 1. our upload key, which is there, for the `.apk` tried directly on a phone;
-2. Google's own signing key, for everyone who installs from the store. It is shown in the Play Console only after the
-   first upload, under **App integrity → App signing**. Add it to the same list.
+2. Google's own signing keys, for everyone who installs from the store. A new app gets up to three, and different phones
+   check different ones, so **all** of them go in the same list. They are in the Play Console after the first upload:
+   **Protected with Play → Play Store distribution → Go to Play app signing → App signing key**.
 
 ## The store page
 

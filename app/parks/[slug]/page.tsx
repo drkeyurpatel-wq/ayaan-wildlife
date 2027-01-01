@@ -132,7 +132,7 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
         <h2>Getting there</h2>
         {p.last_part && <p><strong>The last part:</strong> {p.last_part}</p>}
         {gates.length > 0 && <GateMap park={shortOf(p)} center={[p.center.lat, p.center.lng]} gates={gates.map((g) => ({ n: g.n, name: g.name, lat: g.lat, lng: g.lng }))} />}
-        {gates.length > 0 && <p className="note">The numbers match the gates below. If you see a dark dot, it marks the middle of the park.</p>}
+        {gates.length > 0 && <p className="note">The numbers match the gates below. Their places are approximate and can be a kilometre off, so ask the park office where to report. If you see a dark dot, it marks the middle of the park.</p>}
         {p.gates.length ? (
           <div className="gates">{p.gates.map((g, i) => (
             <article key={g.name} id={`gate-${i + 1}`}>

@@ -2,6 +2,28 @@
 
 Everything here is ready to copy. The pictures are in this folder.
 
+## Creating the app
+
+| Box | Answer |
+|---|---|
+| App name | Wild India: Parks & Journal |
+| Package name | `app.wildindia` (type it exactly: it can never be changed) |
+| Default language | English (India) |
+| App or game | App |
+| Free or paid | Free |
+| Email for users | hello@wildindia.app |
+
+## The account
+
+| Box | Answer |
+|---|---|
+| Account type | Yourself (personal) |
+| Developer name (public) | Wild India |
+| Developer email (public) | hello@wildindia.app |
+| Contact email (only Google sees it) | Your own |
+
+Google also shows the account holder's legal name and country. It shows the home address only if the app earns money.
+
 ## Main store listing
 
 **App name** (30 characters at most; this is 27)
@@ -14,7 +36,7 @@ Everything here is ready to copy. The pictures are in this folder.
 
 **Full description** (4,000 at most)
 
-> Which park is good this month? Is it open? How do you book, and how do you get there? Wild India answers these for 565 national parks, sanctuaries and other wild places in India.
+> Which park is good this month? Is it open? How do you book, and how do you get there? Wild India has guides to 565 national parks, sanctuaries and other wild places in India. The well-known parks have full details. For about 130 small ones we could not confirm that visitors are let in, and their guides say so.
 >
 > FIND A PARK
 > • A map of India that shows which parks are open and at their best in each month
@@ -24,8 +46,8 @@ Everything here is ready to copy. The pictures are in this folder.
 >
 > READ ITS GUIDE
 > • Animals and birds you may see
-> • Safari times, prices and where to book
-> • Gates, with the nearest station, airport and highway
+> • Safari times, prices and where to book, where we could find them
+> • Gates on a map, with the nearest station, airport and highway
 > • Places to stay, for different budgets
 > • Closed months and days, and warnings that matter
 >
@@ -43,13 +65,18 @@ Everything here is ready to copy. The pictures are in this folder.
 > Save the guides before you leave. The guides, the India map and your journal then work inside the park.
 >
 > FREE AND PRIVATE
-> No ads, no account and no tracking. Your journal stays on your phone, and we never see it. Uninstalling your browser or clearing its data erases the journal, so save a backup from time to time.
+> No ads, no account and no tracking. Your journal stays on your phone, and we never see it. It is kept by your phone's browser, so save a backup before you change browsers or clear the browser's data.
 >
 > WHO MADE IT
 > Wild India was created by Ayaan Patel, a student and wildlife photographer from Ahmedabad. Many of the photos are his own.
 >
-> PLEASE CHECK BEFORE YOU TRAVEL
-> Wild India is an independent guide. It is not run by, or linked to, any government department, and it does not sell permits. Times, prices and rules change. Each guide names its sources and says what we could not confirm, so check with the park before you pay or travel.
+> WHERE THE FACTS COME FROM
+> Wild India is an independent guide. It does not represent any government or department, and it does not sell permits. Park facts come from public sources, including:
+> • Ministry of Environment, Forest and Climate Change: https://moef.gov.in
+> • National Tiger Conservation Authority: https://ntca.gov.in
+> • Incredible India: https://www.incredibleindia.gov.in
+> • State forest department and tiger reserve websites
+> Every guide links to its own sources and says what we could not confirm. Times, prices and rules change, so check with the park before you pay or travel.
 >
 > Found a mistake? Write to hello@wildindia.app.
 
@@ -101,4 +128,5 @@ email app. If the app ever gains accounts, shared sightings or visitor counts, t
 ### Government information
 
 Google asks apps that show government information to name the source and to say that they do not represent the government.
-The description says so, and every guide lists its sources.
+It wants the sources in the
+description itself, which is why three web addresses are there. Every guide also lists its own.
