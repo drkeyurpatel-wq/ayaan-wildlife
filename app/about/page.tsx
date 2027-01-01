@@ -29,7 +29,7 @@ export default function About() {
         </figure>
         <h2 id="ayaan">Ayaan Patel</h2>
         <p className="role">Creator of Wild India and wildlife photographer, Ahmedabad</p>
-        <p className="lede">At a waterhole in Gir, Ayaan came face to face with a male Asiatic lion, close enough to hear it breathe.</p>
+        <p className="lede">From a safari vehicle in Gir, Ayaan watched a male Asiatic lion at a waterhole, close enough to hear it breathe.</p>
         <p>He is in Grade 10 and has photographed wildlife since he was eight. He is self-taught, and has worked in seven parks so far: among the leopards of Jawai&apos;s granite hills and the lions of Gir, in the tiger forests of Tadoba, Pench and Ranthambore, and from the foothills of Corbett to the Kabini river in the south.</p>
         <figure>
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -43,7 +43,7 @@ export default function About() {
         <p>The code was written with Claude, an AI assistant, following his decisions.</p>
         <h3>Away from the forest</h3>
         <p>At tennis practice, Ayaan noticed how fast the drinking water warmed up. His answer was CoolNest, a reusable sleeve that keeps a bottle cool. His team of four built a working prototype and finished third of 13 teams in TiE Young Entrepreneurs, Product and Concept, in 2025–26.</p>
-        <p>He has played tennis since he was six and has reached five semi-finals in Gujarat State Ranking tournaments. He also paints: about 50 of his abstract works are on display.</p>
+        <p>He has played tennis since he was six and has reached five semi-finals in Gujarat State Ranking tournaments. He also paints: about 50 of his abstract works are on display at Health1 hospital in Shilaj, Ahmedabad.</p>
         <figure>
           <video src="/videos/ayaan-lion-walking.mp4" poster="/photos/ayaan-lion-walking.webp" width={1280} height={720} controls muted playsInline preload="none" aria-label="A male Asiatic lion walks towards the camera. No sound." />
           <figcaption>A male lion walks towards the camera, Gir, May 2024. Six seconds, no sound. Video: Ayaan Patel</figcaption>

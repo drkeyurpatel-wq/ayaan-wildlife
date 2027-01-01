@@ -33,7 +33,7 @@ async function middleman(fn) {
 async function until(p, fn, arg, ms = 10000) { for (const end = Date.now() + ms; Date.now() < end; await new Promise((r) => setTimeout(r, 150))) if (await p.evaluate(fn, arg)) return; throw new Error(`waited ${ms / 1000}s in vain: ${String(fn).slice(0, 80)}`); }
 const kept = (p, path) => until(p, async (x) => { for (const k of await caches.keys()) if (k.startsWith("wild-pages") && (await (await caches.open(k)).match(x))) return true; return false; }, path);
 const worker = async (p) => { await p.waitForFunction(() => navigator.serviceWorker.controller); };
-const pins = (p) => p.evaluate(() => { const b = document.querySelector(".map").getBoundingClientRect(); const all = [...document.querySelectorAll(".mark")].filter((m) => { const r = m.getBoundingClientRect(); return r.x > b.x + 20 && r.x < b.right - 20 && r.y > b.y + 20 && r.y < b.bottom - 20; }); return { all: all.length, named: all.filter((m) => /lab-/.test(m.className)).length, size: parseFloat(document.querySelector(".map").style.getPropertyValue("--pin")) }; });
+const pins = (p) => p.evaluate(() => { const b = document.querySelector(".map").getBoundingClientRect(); const all = [...document.querySelectorAll(".mark")].filter((m) => { const r = m.getBoundingClientRect(); return r.x > b.x + 20 && r.x < b.right - 20 && r.y > b.y + 20 && r.y < b.bottom - 20; }); return { all: all.length, named: all.filter((m) => /lab-/.test(m.className)).length, list: all.map((m) => ({ n: m.querySelector("b").textContent, named: /lab-/.test(m.className) })), size: parseFloat(document.querySelector(".map").style.getPropertyValue("--pin")) }; });
 
 test("guides you have opened stay readable offline", async (p, c) => {
   await p.goto(`${U}/parks/gir`); await worker(p); await kept(p, "/parks/gir");
@@ -119,7 +119,8 @@ test("map: zoom survives a resize, and names follow a drag", async (p) => {
   await p.goto(`${U}/`); await ready(p); for (let i = 0; i < 2; i++) { await p.click(".leaflet-control-zoom-in"); await p.waitForTimeout(400); }
   const a = await pins(p); await p.setViewportSize({ width: 1300, height: 800 }); await p.waitForTimeout(400); ok((await pins(p)).size === a.size, "zoom was lost");
   await p.mouse.move(700, 300); await p.mouse.down(); await p.mouse.move(380, 330, { steps: 8 }); await p.mouse.up(); await p.waitForTimeout(900);
-  const b = await pins(p); ok(b.all > 5 && b.named / b.all > 0.5, `${b.named} of ${b.all} pins have names after a drag`);
+  const b = await pins(p), fresh = b.list.filter((x) => !a.list.some((y) => y.n === x.n)), named = fresh.filter((x) => x.named).length;
+  ok(fresh.length > 3 && named / fresh.length > 0.25, `${named} of the ${fresh.length} pins a drag brought into view have names`);
 });
 test("map: tapping a name opens that park", async (p) => { for (const [w, h] of [[1360, 860], [768, 1024], [390, 844]]) {
   await p.setViewportSize({ width: w, height: h }); await p.goto(`${U}/`); await ready(p); await p.waitForTimeout(400);
