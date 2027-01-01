@@ -1,0 +1,241 @@
+{
+  "slug": "anamudi-shola",
+  "name": "Anamudi Shola National Park",
+  "type": "national_park",
+  "designations": [],
+  "state": "Kerala",
+  "districts": [
+    "Idukki"
+  ],
+  "center": {
+    "lat": 10.21,
+    "lng": 77.2
+  },
+  "area_sq_km": 7.5,
+  "established": 2003,
+  "covers": [
+    {
+      "kind": "national_park",
+      "name": "Anamudi Shola National Park"
+    }
+  ],
+  "access": {
+    "status": "permission",
+    "note": "There are no day visits. Only guests who book a forest department tent at Pazhathottam can go in."
+  },
+  "summary": "A small national park of cool, mossy shola forest in the high hills beyond Munnar. It is made of three sholas named Mannavan, Idivara and Pullardi. Day visitors are not allowed in, but the forest department rents a few tents at Pazhathottam.",
+  "forest_types": [
+    "montane_temperate",
+    "shola_grassland"
+  ],
+  "forest_notes": "Mountain shola forest at about 2,150 to 2,300 metres, known for a rare tree fern.",
+  "flagship_species": [
+    "Gaur",
+    "Asian Elephant"
+  ],
+  "mammals": [
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Nilgiri Tahr",
+      "scientific": "Nilgiritragus hylocrius",
+      "iucn": "EN"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Indian Giant Flying Squirrel",
+      "scientific": "Petaurista philippensis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    },
+    {
+      "name": "Dhole",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN"
+    },
+    {
+      "name": "Nilgiri Langur",
+      "scientific": "Semnopithecus johnii",
+      "iucn": "VU"
+    },
+    {
+      "name": "Nilgiri Marten",
+      "scientific": "Martes gwatkinsii",
+      "iucn": "VU"
+    },
+    {
+      "name": "Indian Muntjac (Barking Deer)",
+      "scientific": "Muntiacus muntjak",
+      "iucn": "LC"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU"
+    },
+    {
+      "name": "Stripe-necked Mongoose",
+      "scientific": "Urva vitticollis",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [
+    "Crinita tree fern (Cyathea crinita)"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Nilgiri Wood Pigeon",
+        "scientific": "Columba elphinstonii"
+      },
+      {
+        "name": "Malabar Parakeet",
+        "scientific": "Psittacula columboides"
+      },
+      {
+        "name": "Black-and-orange Flycatcher",
+        "scientific": "Ficedula nigrorufa"
+      },
+      {
+        "name": "Nilgiri Flycatcher",
+        "scientific": "Eumyias albicaudatus"
+      },
+      {
+        "name": "White-bellied Blue Flycatcher",
+        "scientific": "Cyornis pallidipes"
+      },
+      {
+        "name": "Nilgiri Pipit",
+        "scientific": "Anthus nilghiriensis"
+      },
+      {
+        "name": "Crimson-backed Sunbird",
+        "scientific": "Leptocoma minima"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": [
+      "https://moef.gov.in/uploads/2021/01/eravikulam.pdf"
+    ]
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": "No yearly closure is published. Check the booking calendar.",
+    "best_months": [],
+    "weekly_closure": null,
+    "sources": [
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/360"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Pazhathottam",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Forest department tents"
+      ],
+      "nearest_railway": null,
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Cochin International",
+        "iata": "COK",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Munnar (the park is about 53 km away)"
+    }
+  ],
+  "safari": {
+    "types": [],
+    "first_step": "Look for a free date for the Pazhathottam tents on the state forest site.",
+    "slots": [
+      {
+        "name": "Overnight tent stay",
+        "time": "14:00 to 10:30 next day",
+        "months": "When dates are open for booking",
+        "note": "There are two tents."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Jungle tent at Pazhathottam, one night",
+        "indian_inr": 3060,
+        "foreigner_inr": 4670,
+        "note": "The page does not say clearly if this is per person or per tent. Check before you pay.",
+        "as_of": "Forest department site, January 2027 (page undated)"
+      }
+    ],
+    "extra_costs": null,
+    "advance_booking_window": "Booking closes 23 hours before the 14:00 check-in.",
+    "booking": {
+      "official_url": "https://ecotourism.forest.kerala.gov.in/propertydetail/360",
+      "authority": "Munnar Wildlife Division, Kerala Forest and Wildlife Department",
+      "note": "Jungle tent 1 is at this link and tent 2 is listed beside it. To ask about the stay, ring the Munnar booking number on +91 8547603199 or the Wildlife Warden, Munnar, on +91 4865 231587.",
+      "confirmed_official": true,
+      "online": true
+    },
+    "sources": [
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/360",
+      "https://ecotourism.forest.kerala.gov.in/searchlistpage/107",
+      "https://www.keralatourism.org/ecotourism/destinations/anamudi-shola",
+      "https://www.keralatourism.org/ecotourism/contact-us",
+      "https://moef.gov.in/uploads/2021/01/eravikulam.pdf"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null,
+    "compared_on": "2027-01-01"
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Jungle tents, Pazhathottam",
+        "address": "Pazhathottam, Anamudi Shola National Park, Idukki",
+        "phone": "+91 8547603199",
+        "website": "https://ecotourism.forest.kerala.gov.in/propertydetail/360",
+        "note": "Two forest department tents. Nights are very cold in winter."
+      }
+    ],
+    "sources": [
+      "https://ecotourism.forest.kerala.gov.in/propertydetail/360",
+      "https://ecotourism.forest.kerala.gov.in/searchlistpage/107"
+    ]
+  },
+  "rules": [
+    "Do not enter the shola without forest staff",
+    "No plastic and no loud music",
+    "Carry warm clothes"
+  ],
+  "confidence_notes": "The state tourism page says entry is not allowed, while the forest department sells tent stays here, so ring before you book. The size is given as 7.5 sq km in most places and 33.45 sq km in a central government notice. Anamudi peak is not in this park. It is in Eravikulam National Park, which is better for a family day out.",
+  "research_notes": "IUCN categories, scientific names and migrant months follow the finished records and were not each confirmed for this place. POSITION is approximate: no source gives a park centre. One butterfly site places Mannavan Shola at 10.2658/77.2092 (1,660 m, lower than the park); another site gives a rough 10 05 N, 77 04 E that looks wrong. 10.20/77.20 is the hill area near Kanthalloor and Pazhathottam between Eravikulam, Kurinjimala and Pambadum Shola, in Idukki. ACCESS conflict: Kerala Tourism page says \"Entry to this park is not allowed\"; the state forest site sells Jungle tent 1 (360, read) and 2 (361) named Anamudi Shola National Park, at Pazhathottam. Price fields: \"entry fee 3060\" and \"Foreign Adult 4670\". Official because Pambadum Shola record already confirms the same site. Warmth and cold-night advice is general. Spotted deer, grizzled giant squirrel and langur in Wikipedia come from a weak site and do not fit 2,200 m, left out. Year: draft notice November 2003.\nCHECKED 1 Jan 2027: position confirmed by the central eco-sensitive zone notice (read): 10 09 58 to 10 14 52 N, 77 09 23 to 77 14 42 E, midpoint 10.21/77.20. It is no longer an estimate.\nCHECKED 1 Jan 2027: the same notice gives 33.45 sq km for the three reserve forests against 7.5 elsewhere; 7.5 kept, conflict told to visitors.\nCHECKED 1 Jan 2027: added seven mammals and seven birds from that notice; removed moist deciduous forest, which does not fit it. The elephant is not in the notice and rests on Wikipedia.\nCHECKED 1 Jan 2027: booking page 360 opened again: same tent, prices Rs 3,060 and Rs 4,670 and phone. Its description text wrongly speaks of Pampadum Shola.\nCHECKED 1 Jan 2027: compared_on set, as times and prices were compared with the live state forest booking page; entry rules are not fully confirmed there."
+}

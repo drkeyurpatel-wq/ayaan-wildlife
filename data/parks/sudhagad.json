@@ -1,0 +1,168 @@
+{
+  "slug": "sudhagad",
+  "name": "Sudhagad Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Maharashtra",
+  "districts": [
+    "Raigad",
+    "Pune"
+  ],
+  "center": {
+    "lat": 18.54,
+    "lng": 73.32
+  },
+  "area_sq_km": 77.13,
+  "established": 2014,
+  "summary": "Forested Western Ghats hills around the old Sudhagad fort near Pali. Most people come for the Andharban trail, a walk through dark, dense forest from Pimpri. Since August 2026 only the first 2.2 km has been open. You must book ahead, take a guide, and be at least 16 years old.",
+  "forest_types": [
+    "moist_deciduous",
+    "semi_evergreen"
+  ],
+  "forest_notes": "Dense hill forest on steep slopes, with streams and waterfalls in the rains and open grassy flats higher up.",
+  "flagship_species": [],
+  "mammals": [],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": []
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No fixed closed season, but trails shut at short notice in heavy rain. Landslides closed the Andharban trail in July 2026. Only a 2.2 km stretch from Pimpri reopened on 15 August 2026.",
+    "best_months": [
+      10,
+      11,
+      12
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.outlooktraveller.com/destinations/planning-the-andharban-trek-heres-what-to-know-before-you-go",
+      "https://www.punekarnews.in/pune-andharban-trek-reopens-after-monsoon-closure-online-registration-made-mandatory/",
+      "https://www.punekarnews.in/pune-andharban-nature-trail-closed-indefinitely-after-heavy-rains-trigger-landslides-and-bridge-collapse-kundalika-valley-open/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Andharban check post, Pimpri",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Andharban trail"
+      ],
+      "nearest_railway": {
+        "name": "Pune Junction",
+        "code": "PUNE",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Pune Junction",
+        "code": "PUNE",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Pune Airport",
+        "iata": "PNQ",
+        "distance_km": null
+      },
+      "highway": "Pune–Mulshi–Tamhini Ghat road",
+      "nearest_town": "Mulshi"
+    },
+    {
+      "name": "Sudhagad fort footpath, near Pali",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Sudhagad fort"
+      ],
+      "nearest_railway": null,
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Navi Mumbai International Airport",
+        "iata": "NMI",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Pali (fort about 11 km east)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Andharban trail entry",
+        "time": "06:00–11:30",
+        "months": "When the trail is open",
+        "note": "Everyone must be out by 16:30. These times were published for the full trail, so check your booking."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Refundable deposit for each plastic item",
+        "indian_inr": 50,
+        "foreigner_inr": null,
+        "note": "Paid back when you bring the item out again.",
+        "as_of": "August 2025"
+      }
+    ],
+    "extra_costs": "A guide for the Andharban trail is compulsory and is paid in cash. Ask the rate at the start.",
+    "advance_booking_window": "Book at least a day ahead. Booking for a day closes at midnight the night before. About 700 people a day are allowed.",
+    "booking": {
+      "official_url": null,
+      "authority": "Maharashtra Forest Department, Deputy Conservator of Forests (Wildlife), Thane",
+      "note": "Booking online before you come is compulsory. Newspapers give the address booking.andharban.org, but no government page we have seen names it, so treat it as unofficial. It asks for an Aadhaar or PAN. Check with the forest office before you upload an ID. Bring a printed receipt and the same photo ID.",
+      "confirmed_official": false,
+      "online": true
+    },
+    "first_step": "Ask the forest office how much of the Andharban trail is open, then book online. Everyone must be 16 or older.",
+    "sources": [
+      "https://booking.andharban.org/",
+      "https://www.outlooktraveller.com/destinations/planning-the-andharban-trek-heres-what-to-know-before-you-go",
+      "https://www.punekarnews.in/pune-andharban-trek-reopens-after-monsoon-closure-online-registration-made-mandatory/",
+      "https://www.punekarnews.in/andharban-trek-kundalika-valley-reopen-with-strict-entry-caps-online-booking-mandatory/",
+      "https://indiahikes.com/documented-trek/andharban-trek",
+      "https://en.wikipedia.org/wiki/Sudhagad"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "A guide is compulsory on the Andharban trail.",
+    "Children under 16 are not allowed on the Andharban trail.",
+    "Enter only at the Pimpri check post. Do not go past the open 2.2 km.",
+    "Carry out every piece of plastic."
+  ],
+  "confidence_notes": "The last news on the open stretch is from August 2026, so ask if more has opened. The trail price appears only after you fill in the booking form, and guides are paid in cash. The map pin marks Sudhagad fort, not the exact middle of the sanctuary. The Andharban start at Pimpri is well to the south-east.",
+  "research_notes": "Position: Sudhagad fort, 18.5388, 73.3204 (Wikipedia, seen quoted; Indianetzone agrees), rounded. The fort is inside Raigad district. No official outline of the sanctuary was found, so the true centre could be several km away, most likely south-east towards Andharban. Andharban's start at Pimpri is in Pune district. News reports say the trail is inside Sudhagad sanctuary, not Tamhini; no government page confirms. Declared 27 Aug 2014. No species list for this sanctuary was found anywhere, so the animal lists are empty on purpose; leopard is likely but unsourced. Forest types are our reading of trek descriptions and the neighbouring Tamhini notification. Booking page read on 1 Jan 2027: says Andharban Trek Started and bookings open, next-day bookings close at midnight, 16 and above only, Aadhaar or PAN, no offline booking, no internet at the gate. 700 people a day per Outlook Traveller, August 2026. Punekar News pages seen only as quotes. Closure start given as 9 July or 14 July 2026. Plastic deposit is a 2025 figure. Fort trek details are thin and no fee was found. Checked 1 Jan 2027: Main error fixed: the record sold a 13 km walk to Bhira Dam, but by order of the Deputy Conservator of Forests (Wildlife), Thane, only 2.2 km one way from Pimpri reopened on 15 Aug 2026 (Punekar News, 18 Aug 2026, opened in full). Advice to arrange a car at Bhira removed. Pune district added: the Alibag and Roha forest working plans (search excerpts only) split the sanctuary between Alibag, Pune and Roha divisions. Booking link set to null because no government page names booking.andharban.org; the page opened normally on 1 Jan 2027, carries the department's name and asks for Aadhaar or PAN. Kundalika Valley removed from the gate, as it was reported open separately.",
+  "alert": "Only the first 2.2 km of the Andharban trail, from Pimpri, was open after the 2026 landslides. The long walk down to Bhira was still closed in the last news we have. Under 16s are not allowed, and you must book online first.",
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Sudhagad Wildlife Sanctuary"
+    }
+  ]
+}

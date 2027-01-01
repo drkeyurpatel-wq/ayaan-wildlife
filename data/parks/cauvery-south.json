@@ -1,0 +1,233 @@
+{
+  "slug": "cauvery-south",
+  "name": "Cauvery South Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Tamil Nadu",
+  "districts": [
+    "Krishnagiri",
+    "Dharmapuri"
+  ],
+  "center": {
+    "lat": 12.19,
+    "lng": 77.73
+  },
+  "area_sq_km": 686.41,
+  "established": 2022,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Cauvery South Wildlife Sanctuary"
+    }
+  ],
+  "access": {
+    "status": "permission",
+    "note": "To walk in the forest, book a guided Forest Department trek ahead on the Trek Tamil Nadu site. Do not go in on your own."
+  },
+  "summary": "Dry forest along the Cauvery where the river enters Tamil Nadu, upstream of Hogenakkal. Otters, crocodiles and large soft-shelled turtles live in the river, and elephants cross between the hills. There is no jeep safari that we know of. Visitors can walk the riverside on a guided Forest Department trek from Biligundulu.",
+  "forest_types": [
+    "dry_deciduous"
+  ],
+  "forest_notes": "Thick dry forest on low hills, with tall trees along the river.",
+  "flagship_species": [
+    "Smooth-coated Otter",
+    "Asian Elephant",
+    "Grizzled Giant Squirrel"
+  ],
+  "mammals": [
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN"
+    },
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Grizzled Giant Squirrel",
+      "scientific": "Ratufa macroura",
+      "iucn": "NT"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [
+    "Marsh Crocodile (Mugger)",
+    "Leith's Softshell Turtle"
+  ],
+  "birds": {
+    "species_count": 238,
+    "resident": [
+      {
+        "name": "Lesser Fish Eagle",
+        "scientific": "Icthyophaga humilis"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": [
+      "https://www.deccanchronicle.com/nation/in-other-news/091122/cauvery-south-wildlife-sanctuary-notified.html",
+      "https://en.wikipedia.org/wiki/Cauvery_South_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "The guided treks shut for about two months from 15 February, when forest fires are likely.",
+    "best_months": [
+      11,
+      12,
+      1
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://trektamilnadu.com/page/faq"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Biligundulu forest staff quarters",
+      "lat": 12.19,
+      "lng": 77.73,
+      "zones": [
+        "Riverside trek to Rasimanal"
+      ],
+      "nearest_railway": {
+        "name": "Hosur",
+        "code": "HSRA",
+        "distance_km": 60
+      },
+      "major_railway": {
+        "name": "KSR Bengaluru",
+        "code": "SBC",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Kempegowda International Airport, Bengaluru",
+        "iata": "BLR",
+        "distance_km": 91
+      },
+      "highway": "Hosur to Denkanikottai and Anchetty, then local roads",
+      "nearest_town": "Anchetty"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Biligundulu to Rasimanal guided trek",
+        "time": "About 5 hours",
+        "months": "Mid-Apr to mid-Feb",
+        "note": "Rated moderate. About 14 km there and back beside the Cauvery. The return can be hot, so carry plenty of water. Be at the meeting point 30 minutes early.",
+        "in_months": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Biligundulu to Rasimanal guided trek, adult",
+        "indian_inr": 1299,
+        "foreigner_inr": null,
+        "note": "Plus 5% GST. Reduced from ₹1,799. Guide, permit, insurance and snacks included.",
+        "as_of": "Trek Tamil Nadu site, January 2027 (page undated)"
+      },
+      {
+        "item": "Biligundulu to Rasimanal guided trek, ages 6 to 17",
+        "indian_inr": 899,
+        "foreigner_inr": null,
+        "note": "Plus 5% GST.",
+        "as_of": "Trek Tamil Nadu site, January 2027 (page undated)"
+      }
+    ],
+    "extra_costs": "You pay for your own transport to Biligundulu. An older eco tourism listing also shows round-boat rides there. We could not confirm that they still run, so ask by phone.",
+    "advance_booking_window": null,
+    "first_step": "Book the Biligundulu to Rasimanal guided trek.",
+    "booking": {
+      "official_url": "https://trektamilnadu.com/",
+      "authority": "Tamil Nadu Forest Department",
+      "note": "This site books the guided trek only. Solo treks are not allowed, and a group of five is advised. Phone 74189 94333 for questions.",
+      "confirmed_official": true,
+      "online": true
+    },
+    "sources": [
+      "https://trektamilnadu.com/trail/biligundulu-rasimanal",
+      "https://trektamilnadu.com/pdf/trail_jul_2026.pdf",
+      "https://trektamilnadu.com/page/faq",
+      "https://www.forests.tn.gov.in/pages/view/online-services",
+      "https://deccanherald.com/india/tamil-nadu-notifies-reserve-forests-in-two-districts-as-cauvery-south-wildlife-sanctuary-1160557.html"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null,
+    "compared_on": "2027-01-01"
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Walk only with the forest guide and stay with the group",
+    "No fires, smoking, alcohol or music",
+    "Carry no single-use plastic and bring your rubbish back",
+    "Do not bathe in streams or the river on the trek",
+    "Keep well away from elephants and gaur",
+    "Stay back from the water's edge, because crocodiles live in the river"
+  ],
+  "confidence_notes": "The map pin marks the trek start at Biligundulu, not the middle of the sanctuary. The children's ticket starts at age six, but 14 km in the heat is a lot for a young child. The site's general rules allow children aged nine and under only on easy trails, so phone first. River levels can rise quickly.",
+  "research_notes": "POSITION: Wikipedia gives 12.344, 78.017, which lies beside Palacode, east of Cauvery North and away from the river, so it was not used. Centre set by estimate at 12.20, 77.78: between Biligundlu village (12.186, 77.732, Wikipedia) and the southern boundary points of Cauvery North in Biligundulu reserve forest (12.26 N, 77.82 E). It should be checked on a map. TRAIL: Deccan Herald lists parts of Biligundlu, where the Cauvery enters the state, among the 15 reserve forests. The Cauvery North boundary runs north of the river at about 12.25 to 12.27 N. So the riverside trail is taken to lie here; the trek site never names the sanctuary. CHILDREN: trail page prices ages 6 to 17, site FAQ says under-10s only on easy routes; conflict passed on to visitors. At least 35 mammals and 238 birds from the state press release (Deccan Chronicle, Nov 2022). Leopards and tigers: release says tigers are returning to the area and leopards benefit, not a count. Turtle, otter, crocodile from the same release; squirrel, antelope and fish eagle from Wikipedia; Gaur, Chital, Boar, elephant from the trek page. best_months is a judgement. IUCN categories and HSRA are general reference. Hogenakkal is next door but outside the facts checked, so no boat details given. Area 686.405 in the order. The Trek Atlas names Hotel Tamil Nadu as nearby lodging without an address, so left out. Trek reviews run to September 2026.\nCHECK 2027-01-01:\n- Trek page opened: prices, ages, 14 km, 5 hours, distances and meeting point match. Slot times and closing dates are not on it, so compared_on is set and last_verified stays null.\n- Centre moved from the estimate (12.20, 77.78) to Biligundulu (12.19, 77.73). News reports place the sanctuary in Anchetty, Urigam and Jawalagiri ranges, which lie west and north-west of the old point, and name part of Biligundlu forest in it.\n- tnfdsutrula.com lists a Biligundulu Eco-tourism Centre with coracle rides at Rs 200 and parking fees. The page would not open and no government page naming that site is known, so no price or link is shown.\n- Hogenakkal coracle rides were stopped several times in 2026 when the river was high.\n- No 2026 closure of this trek found; reviews run to September 2026."
+}

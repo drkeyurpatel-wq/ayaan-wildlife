@@ -1,0 +1,290 @@
+{
+  "slug": "vijai-sagar",
+  "name": "Vijai Sagar Wildlife Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [],
+  "state": "Uttar Pradesh",
+  "districts": [
+    "Mahoba"
+  ],
+  "center": {
+    "lat": 25.3,
+    "lng": 79.91
+  },
+  "area_sq_km": 2.62,
+  "established": 1990,
+  "alert": null,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Vijai Sagar Wildlife Sanctuary"
+    }
+  ],
+  "summary": "A quiet lake near Mahoba, made by the Chandela kings about a thousand years ago and now a bird sanctuary. About 200 kinds of birds have been seen here. Ducks and geese arrive from November, and the winter months are the best time to come.",
+  "forest_types": [
+    "wetland"
+  ],
+  "forest_notes": "An old man-made lake with trees and low hills of Bundelkhand around it.",
+  "flagship_species": [
+    "Sarus Crane",
+    "Painted Stork",
+    "Northern Pintail"
+  ],
+  "mammals": [
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 200,
+    "resident": [
+      {
+        "name": "Sarus Crane",
+        "scientific": "Antigone antigone"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Eurasian Spoonbill",
+        "scientific": "Platalea leucorodia"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      },
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica"
+      },
+      {
+        "name": "Cotton Pygmy Goose",
+        "scientific": "Nettapus coromandelianus"
+      },
+      {
+        "name": "Little Grebe",
+        "scientific": "Tachybaptus ruficollis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Greylag Goose",
+        "scientific": "Anser anser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Red-crested Pochard",
+        "scientific": "Netta rufina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Coot",
+        "scientific": "Fulica atra",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia (some stay all year)",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      12,
+      1
+    ],
+    "sources": [
+      "https://upecoboard.up.gov.in/en/article/vijay-sagar-bird-sanctuary",
+      "https://upecotourism.in/VijaySagar.aspx",
+      "https://en.wikipedia.org/wiki/Vijai_Sagar_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "No official closing dates are published. Winter birds come from November and start to leave in March.",
+    "best_months": [
+      12,
+      1
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://upecoboard.up.gov.in/en/article/vijay-sagar-bird-sanctuary",
+      "https://upecotourism.in/VijaySagar.aspx"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Vijay Sagar lake, Mahoba",
+      "lat": null,
+      "lng": null,
+      "zones": [],
+      "nearest_railway": {
+        "name": "Mahoba Junction",
+        "code": null,
+        "distance_km": 10
+      },
+      "major_railway": {
+        "name": "Mahoba Junction",
+        "code": null,
+        "distance_km": 10
+      },
+      "nearest_airport": {
+        "name": "Khajuraho",
+        "iata": "HJR"
+      },
+      "highway": null,
+      "nearest_town": "Mahoba"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://ecotourism.up.gov.in/zoo/vijaysagar?category=4&destinationId=122",
+      "authority": "Uttar Pradesh Forest Department, Mahoba",
+      "note": "Tickets cannot be booked online yet. The state wildlife site has a page for this lake, but its ticket button says \"Coming Soon\". Ask the forest office in Mahoba about entry and the rest house, or call the Kaimoor Wild Life Division on 05442-253126.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://upecoboard.up.gov.in/en/article/vijay-sagar-bird-sanctuary",
+      "https://upecotourism.in/VijaySagar.aspx",
+      "https://ecotourism.up.gov.in/zoo/vijaysagar?category=4&destinationId=122"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null,
+    "first_step": "Go early on a December or January morning, and ask in Mahoba about the birds first."
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Forest Department Rest House, Vijay Sagar",
+        "address": "Vijay Sagar, Mahoba",
+        "phone": null,
+        "website": null,
+        "note": "Ask the forest office in Mahoba before you travel."
+      },
+      {
+        "name": "Tourist Bungalow, Mahoba",
+        "address": "Mahoba, Uttar Pradesh",
+        "phone": null,
+        "website": null,
+        "note": "State tourist bungalow in town. Check that it is open."
+      }
+    ],
+    "sources": [
+      "https://upecoboard.up.gov.in/en/article/vijay-sagar-bird-sanctuary",
+      "https://upecotourism.in/VijaySagar.aspx"
+    ]
+  },
+  "rules": [
+    "Keep quiet and wear dull colours",
+    "Do not feed or chase birds",
+    "Lake edges can be soft and deep, so keep children close",
+    "Take all litter back with you"
+  ],
+  "confidence_notes": "No entry fee or opening hours are published. Sources give different distances from town, from 4 to 10 km, so ask for Vijay Sagar Pakshi Vihar when you get a car. Bird numbers depend on the water and the cold.",
+  "research_notes": "Position: Wikipedia, 25.298,79.913, just outside Mahoba town.\nAccess left out because state pages invite visitors and give a season and stays, and the state bird festival was held here on 1 to 3 Feb 2023. No visitor evidence from 2025 or 2026 was found, and no closure either.\nSpecies count is the state's round figure ('nearly 200'). Airport is 97 km on one state page and 70 km on another. Station code not confirmed. National list spells it Vijai; the state spells it Vijay.\nCHECKED 2027-01-01:\n- Opened the state wildlife ticket site: page exists, tickets 'Coming Soon', watchtower and resting sheds listed. Added as the official page, online false.\n- Airport distance removed: state pages give 70 and 97 km.\n- That page's Black-necked Crane and hornbills are not believable here and stay out.\n- Open supported by the state season (November to March) and facilities. No closure found."
+}

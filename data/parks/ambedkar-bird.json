@@ -1,0 +1,359 @@
+{
+  "slug": "ambedkar-bird",
+  "name": "Dr. Bhimrao Ambedkar Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [],
+  "state": "Uttar Pradesh",
+  "districts": [
+    "Pratapgarh"
+  ],
+  "center": {
+    "lat": 25.66,
+    "lng": 81.54
+  },
+  "area_sq_km": 4.27,
+  "established": 2003,
+  "alert": null,
+  "access": {
+    "status": "unclear",
+    "note": "There is no sign yet that it is set up for visitors. Ask the Pratapgarh forest office through the free helpline, 1926. Samaspur Bird Sanctuary in Raebareli district takes visitors."
+  },
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Dr. Bhimrao Ambedkar Bird Sanctuary"
+    }
+  ],
+  "summary": "Benti lake and the ponds around it lie by the Ganga, about 13 km from Kunda town in Pratapgarh district. Ducks, geese and pelicans come in winter, and Sarus Cranes and storks live here. Ask before you travel, as it may not be open to visitors.",
+  "forest_types": [
+    "wetland"
+  ],
+  "forest_notes": "Shallow lakes with lotus and water weeds, set among farmland on the Ganga plain.",
+  "flagship_species": [
+    "Sarus Crane",
+    "Greylag Goose",
+    "Great White Pelican"
+  ],
+  "mammals": [],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Sarus Crane",
+        "scientific": "Antigone antigone"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Woolly-necked Stork",
+        "scientific": "Ciconia episcopus"
+      },
+      {
+        "name": "Black-necked Stork",
+        "scientific": "Ephippiorhynchus asiaticus"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Red-naped Ibis",
+        "scientific": "Pseudibis papillosa"
+      },
+      {
+        "name": "Glossy Ibis",
+        "scientific": "Plegadis falcinellus"
+      },
+      {
+        "name": "Eurasian Spoonbill",
+        "scientific": "Platalea leucorodia"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Purple Heron",
+        "scientific": "Ardea purpurea"
+      },
+      {
+        "name": "Indian Pond Heron",
+        "scientific": "Ardeola grayii"
+      },
+      {
+        "name": "Grey-headed Swamphen",
+        "scientific": "Porphyrio poliocephalus"
+      },
+      {
+        "name": "Black-winged Stilt",
+        "scientific": "Himantopus himantopus"
+      },
+      {
+        "name": "Pheasant-tailed Jacana",
+        "scientific": "Hydrophasianus chirurgus"
+      },
+      {
+        "name": "Bronze-winged Jacana",
+        "scientific": "Metopidius indicus"
+      },
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      },
+      {
+        "name": "Knob-billed Duck",
+        "scientific": "Sarkidiornis melanotos"
+      },
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Great White Pelican",
+        "scientific": "Pelecanus onocrotalus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greylag Goose",
+        "scientific": "Anser anser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Wigeon",
+        "scientific": "Mareca penelope",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Siberia and northern Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Garganey",
+        "scientific": "Spatula querquedula",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Red-crested Pochard",
+        "scientific": "Netta rufina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Pochard",
+        "scientific": "Aythya ferina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Coot",
+        "scientific": "Fulica atra",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Siberia (some stay all year)",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [],
+    "sources": [
+      "https://upecoboard.up.gov.in/en/article/dr-bhimrao-ambedkar-bird-sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": null,
+    "best_months": [],
+    "weekly_closure": null,
+    "sources": [
+      "https://upecoboard.up.gov.in/en/article/dr-bhimrao-ambedkar-bird-sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Benti lake, near Kunda",
+      "lat": null,
+      "lng": null,
+      "zones": [],
+      "nearest_railway": {
+        "name": "Kunda Harnamganj",
+        "code": null,
+        "distance_km": 13
+      },
+      "major_railway": {
+        "name": "Prayagraj Junction",
+        "code": null,
+        "distance_km": 48
+      },
+      "nearest_airport": {
+        "name": "Prayagraj Airport",
+        "iata": "IXD",
+        "distance_km": 75
+      },
+      "highway": null,
+      "nearest_town": "Kunda"
+    }
+  ],
+  "safari": {
+    "types": [],
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Uttar Pradesh Forest Department, Pratapgarh",
+      "note": "There is no ticket or booking site. Call the free forest helpline, 1926, and ask for the Pratapgarh forest office.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://upecoboard.up.gov.in/en/article/dr-bhimrao-ambedkar-bird-sanctuary",
+      "http://upforest.gov.in/web/forestnew/FAQ.aspx",
+      "https://odishatv.in/news/migratory-birds-flock-ambedkar-sanctuary-3022"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Keep quiet and wear dull colours",
+    "Do not feed or chase birds",
+    "Lake edges can be soft and deep, so keep children close",
+    "Take all litter back with you"
+  ],
+  "confidence_notes": "An older news report said the sanctuary was not yet fully developed or open to tourists, and nothing newer says it has opened. The pin is approximate, so ask for directions to Benti lake from Kunda. Some lists put this sanctuary in Raebareli, but it is in Pratapgarh. No fee or hours are published.",
+  "research_notes": "Position: ESTIMATED, no published point for the lake. Official page: south of Kunda, beside the Ganga, 13 km from town. Kunda is 25.72,81.52 and Bhadri (next to Benti) 25.683,81.568 on Wikipedia. Wikipedia's own pin for Benti (25.916,81.861) is about 40 km away near Pratapgarh town and contradicts its text, so it was not used. Please check on a map.\nNational list says Raebareli; official page, Wikipedia and postal code say Pratapgarh.\nAn undated Odisha TV report says it was 'yet to be fully developed and opened for tourists'; nothing newer either way.\nBird list is from the official page, with its spellings corrected. Official page calls the station 'Kunda Junction'; station codes not confirmed. Helpline 1926 from the state FAQ.\nCHECKED 2027-01-01:\n- Access stays unclear. Three searches found nothing newer than the undated 'not yet opened' report, which visitors are now told about.\n- Best birding months emptied: general, not sourced for this lake. Winter months on each duck are general too.\n- Pin kept: within about 0.1 degree of Kunda, Bhadri and the official description. No second source for the lake itself."
+}

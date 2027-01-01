@@ -1,0 +1,382 @@
+{
+  "slug": "pakhibitan",
+  "name": "Pakhibitan Wildlife Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [],
+  "state": "West Bengal",
+  "districts": [
+    "Jalpaiguri"
+  ],
+  "center": {
+    "lat": 26.75,
+    "lng": 88.58
+  },
+  "area_sq_km": 14.09,
+  "established": 2011,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Pakhibitan Wildlife Sanctuary"
+    }
+  ],
+  "summary": "The wide, quiet water behind the Teesta Barrage at Gajoldoba, an easy day trip from Siliguri. In winter, flocks of geese and ducks rest on its sandbanks and channels. You go out at dawn in a small wooden boat rowed by a local boatman. On a clear morning you may see Kangchenjunga behind the birds.",
+  "forest_types": [
+    "wetland",
+    "grassland"
+  ],
+  "forest_notes": "River channels, sandbanks and reeds behind a barrage, with the Baikunthapur forest close by.",
+  "flagship_species": [
+    "Ruddy Shelduck",
+    "Bar-headed Goose"
+  ],
+  "mammals": [
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 124,
+    "resident": [
+      {
+        "name": "River Lapwing",
+        "scientific": "Vanellus duvaucelii"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibet, Mongolia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greylag Goose",
+        "scientific": "Anser anser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Merganser",
+        "scientific": "Mergus merganser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Red-crested Pochard",
+        "scientific": "Netta rufina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ferruginous Duck",
+        "scientific": "Aythya nyroca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Tufted Duck",
+        "scientific": "Aythya fuligula",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Wigeon",
+        "scientific": "Mareca penelope",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Great Crested Grebe",
+        "scientific": "Podiceps cristatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Lapwing",
+        "scientific": "Vanellus vanellus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black Stork",
+        "scientific": "Ciconia nigra",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://natureinfocus.in/guide/gajoldoba/",
+      "https://www.threatenedtaxa.org/index.php/JoTT/article/view/9032",
+      "https://roundglasssustain.com/travel/gajoldoba"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "One bird guide says it can be visited all year. West Bengal closes its sanctuaries from 16 June to 15 September, and we cannot confirm whether that covers the boats here. The river is high then, so do not plan a monsoon trip.",
+    "best_months": [
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://natureinfocus.in/guide/gajoldoba/",
+      "https://www.millenniumpost.in/bengal/tourist-activities-in-natl-parks-wildlife-sanctuaries-suspended-for-3-months-568005"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Gajoldoba, Teesta Barrage",
+      "lat": 26.751,
+      "lng": 88.575,
+      "zones": [
+        "Boat channels behind the barrage"
+      ],
+      "nearest_railway": null,
+      "major_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bagdogra (Siliguri)",
+        "iata": "IXB",
+        "distance_km": 52
+      },
+      "highway": "Canal road from Siliguri to the Teesta Barrage",
+      "nearest_town": "Siliguri (guides give 30 to 45 km by road)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "boat"
+    ],
+    "slots": [
+      {
+        "name": "Boat birdwatching",
+        "time": "07:00–15:00",
+        "months": "Nov–Mar",
+        "note": "Be at the boats by 7 am. A country boat takes two visitors."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry",
+        "indian_inr": 0,
+        "foreigner_inr": null,
+        "note": "No entry or camera fee was charged when this was reported.",
+        "as_of": "Nature inFocus guide, December 2020"
+      },
+      {
+        "item": "Country boat for two, about 6 hours",
+        "indian_inr": 2000,
+        "foreigner_inr": null,
+        "note": "The same guide gives a range of ₹2,000 to ₹2,500. Expect to pay more now, and agree the price first.",
+        "as_of": "Nature inFocus guide, December 2020"
+      }
+    ],
+    "extra_costs": "Car from Siliguri. Carry cash, as card payment is unlikely.",
+    "advance_booking_window": null,
+    "first_step": "Stay in Siliguri or Gajoldoba the night before, and ask your hotel to arrange a boatman for 7 am.",
+    "booking": {
+      "official_url": null,
+      "authority": "West Bengal Forest Department",
+      "note": "No official booking site is confirmed for the boats. They are hired from local boatmen at the barrage. Ask for a life jacket for every person before you get in.",
+      "online": false,
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://natureinfocus.in/guide/gajoldoba/",
+      "https://roundglasssustain.com/travel/gajoldoba",
+      "https://www.threatenedtaxa.org/index.php/JoTT/article/view/9032",
+      "https://theprint.in/india/mortar-shells-drifted-down-floodwater-of-teesta-river-defused-in-bengal/1801842",
+      "https://india.mongabay.com/2024/03/sikkim-flood-drowned-farming-and-fishing-in-west-bengal/",
+      "https://www.outlookindia.com/amp/story/national/west-bengal-boy-killed-5-injured-as-mortar-shell-carried-by-floodwaters-explodes-news-322810"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Bhorer Alo tourism complex",
+        "address": "Gajoldoba, near the Teesta Barrage, Jalpaiguri district",
+        "phone": null,
+        "website": null,
+        "note": "Cottages in the state tourism complex by the water."
+      }
+    ],
+    "sources": [
+      "https://natureinfocus.in/guide/gajoldoba/"
+    ]
+  },
+  "rules": [
+    "Wear a life jacket on the boat",
+    "Ask the boatman to keep well back from resting flocks",
+    "Stay seated in the boat",
+    "No loud music or drones",
+    "Take your litter home",
+    "Do not pick up metal objects on the sandbanks"
+  ],
+  "confidence_notes": "Boat prices and times are from 2020, so expect changes. Life jackets may not be available. If there are none for your children, watch from the bank. Floods in October 2023 carried army shells down the Teesta and one killed a child, so never let children touch metal objects on the sandbanks. Winter fog can hide the birds until late morning. Gunfire from an army practice range nearby is normal.",
+  "research_notes": "NO WIKIPEDIA ARTICLE. POSITION: 26.751N, 88.575E from the Journal of Threatened Taxa study area. YEAR: national list 2011; other writing says declared 2016. STATUS: news says forest land transfer completed (https://www.millenniumpost.in/bengal/land-transfer-for-pakhibitan-wildlife-sanctuary-completed-606410). Nothing found on 2025-26 visitor rules, tickets or a boat limit by the forest department. COUNT 124 from the JoTT abstract; other writers say 120 or 150. PRICES old (2020). Boatmen's private numbers left out on purpose. Smew reported but left out as a rarity. Only River Lapwing is named as a resident in the sources seen. Wintering months general. NGT reported to have stopped some building at the tourism hub. SECOND CHECK 2027-01-01: Position confirmed: Wikipedia puts Gajoldoba at 26.7515, 88.5856, about 1 km from the pin. Shell warning added from October 2023 news: shells were found along the Teesta in Jalpaiguri and a child was killed. No finds reported in 2025-26. Distances conflict (New Jalpaiguri 25 km or 33 km; Siliguri up to 45 km), so the station distance was emptied and the town distance given as a range. No 2026 rules, tickets, boat ban or closure found. Bhorer Alo is still listed as a state tourism property; not confirmed open."
+}

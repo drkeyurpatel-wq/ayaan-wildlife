@@ -1,0 +1,172 @@
+{
+  "slug": "galathea-np",
+  "name": "Galathea National Park",
+  "covers": [
+    {
+      "kind": "national_park",
+      "name": "Galathea National Park"
+    }
+  ],
+  "type": "national_park",
+  "designations": [
+    "National Park",
+    "Part of the Great Nicobar Biosphere Reserve"
+  ],
+  "state": "Andaman and Nicobar Islands",
+  "districts": [
+    "Nicobar"
+  ],
+  "center": {
+    "lat": 6.923,
+    "lng": 93.833
+  },
+  "area_sq_km": 110,
+  "established": 1992,
+  "summary": "A rainforest park in the south of Great Nicobar, India's southernmost large island. It is very hard to reach: more than a day by ship from Port Blair, then a road that now needs a tribal pass. We do not suggest it for a family trip.",
+  "access": {
+    "status": "permission",
+    "note": "You need the Forest Department's permit, and since March 2026 a tribal pass for the road south as well. The sub-divisional magistrate's office gives the pass. Either can be refused, and no time limit is published."
+  },
+  "alert": "Since March 2026, visitors have needed a tribal pass for the road south to Indira Point and Galathea Bay, and police cases have been filed over visits there. This was still so in late April, and we know of no change since. Do not plan a trip to this park until the administration confirms what is open.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "coastal_marine"
+  ],
+  "forest_notes": "Dense tropical rainforest, with coastal forest near the shore.",
+  "flagship_species": [
+    "Nicobar Megapode",
+    "Robber Crab (Coconut Crab)",
+    "Nicobar Pigeon"
+  ],
+  "mammals": [
+    {
+      "name": "Nicobar Long-tailed Macaque",
+      "scientific": "Macaca fascicularis umbrosa",
+      "iucn": "VU"
+    },
+    {
+      "name": "Nicobar Treeshrew",
+      "scientific": "Tupaia nicobarica",
+      "iucn": "EN"
+    }
+  ],
+  "reptiles_and_others": [
+    "Robber Crab (Coconut Crab)",
+    "Saltwater Crocodile",
+    "Water Monitor",
+    "Reticulated Python"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Nicobar Megapode",
+        "scientific": "Megapodius nicobariensis"
+      },
+      {
+        "name": "Nicobar Pigeon",
+        "scientific": "Caloenas nicobarica"
+      },
+      {
+        "name": "Nicobar Sparrowhawk",
+        "scientific": "Accipiter butleri"
+      },
+      {
+        "name": "Andaman Wood Pigeon",
+        "scientific": "Columba palumboides"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/great-nicobar-little-nicobar-iba-india",
+      "https://forest.and.nic.in/WebPages/Placesofinterest.html"
+    ]
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": "No visitor season is published for this park. Tourism officials suggest October to May for Great Nicobar.",
+    "best_months": [],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://tourism.andamannicobar.gov.in/nature_details.php?data=l17ICwq3HVrn1Foeglbfc4JLv1_f7a1-H6UWCZ3vVx_tlzS5MVz6ETGt"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Campbell Bay town (forest office and permits)",
+      "lat": 7.0,
+      "lng": 93.93,
+      "zones": [],
+      "nearest_railway": null,
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Veer Savarkar International, Sri Vijaya Puram (Port Blair)",
+        "iata": "IXZ",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Campbell Bay. The ship from Port Blair takes about 31 to 36 hours. There is no railway in the islands."
+    }
+  ],
+  "safari": {
+    "types": [],
+    "first_step": "Ask the administration in Port Blair if the road south is open to visitors, before you book a ship.",
+    "slots": [],
+    "prices": [
+      {
+        "item": "Sanctuary or national park entry, per adult per day",
+        "indian_inr": 50,
+        "foreigner_inr": 500,
+        "note": "The general rate for national parks. Another official paper could mean ₹75 (₹1,000 for foreign visitors) here, so ask the forest office.",
+        "as_of": "Forest Department fee list, undated, seen December 2026"
+      },
+      {
+        "item": "Entry for a child, per day",
+        "indian_inr": 0,
+        "foreigner_inr": 200,
+        "note": "Free for Indian children aged 5 to 12.",
+        "as_of": "Forest Department fee list, undated, seen December 2026"
+      }
+    ],
+    "extra_costs": "The ship from Port Blair costs about ₹3,800 to ₹4,600, says the tourism department, and takes 31 to 36 hours. A helicopter, guide, vehicle and room all cost extra. No official guide rate is published.",
+    "advance_booking_window": "Apply early. The Forest Department says a permit can take up to 15 days from your application.",
+    "booking": {
+      "official_url": "https://forest.and.nic.in/WebPages/EntryPermit.html",
+      "authority": "Department of Environment and Forests, Andaman and Nicobar Administration",
+      "note": "The link is the Forest Department's page on permits and fees. You cannot book online. Apply in person or in writing, and carry photo ID.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://forest.and.nic.in/WebPages/EntryPermit.html",
+      "https://forest.and.nic.in/WebPages/Placesofinterest.html",
+      "https://tourism.andamannicobar.gov.in/nature_details.php?data=l17ICwq3HVrn1Foeglbfc4JLv1_f7a1-H6UWCZ3vVx_tlzS5MVz6ETGt",
+      "https://nicobars.andaman.nic.in/how-to-reach/",
+      "https://tourism.andamannicobar.gov.in/userpages/admin/whatsnewfile/2026030570Restricted%20Area%20Permit.pdf",
+      "https://go2andaman.com/great-nicobar/",
+      "https://andamansheekha.com/154624/",
+      "https://andamansheekha.com/155237/",
+      "https://nicobartimes.com/local-news/indira-point-travel-curbs-not-new-de-notification-of-tribal-reserve-stretch-the-only-solution/"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Never enter a tribal reserve, and do not photograph or approach tribal people",
+    "Go into the forest only with a forest guide or official approval",
+    "Do not swim near creeks and river mouths, because crocodiles live here",
+    "Do not collect shells, coral, crabs or plants",
+    "Carry photo ID and all permits at all times",
+    "Take all plastic and litter back with you"
+  ],
+  "confidence_notes": "Official pages disagree on who needs a permit for Great Nicobar. Large building works planned on the island may also change what is open. Get a clear answer in writing from the administration in Port Blair before you pay for a ship.",
+  "research_notes": "Position: Wikipedia (6.923, 93.833), on Great Nicobar, Nicobar district. Fee is the general park rate (the 2018 gazette could be read as ₹75/₹1,000 for an 'Island National Park'; the forest page rate for other parks is used). Tribal pass and police cases: local reports March to April 2026, taken over from the finished campbell-bay record with its sources; no later news known. Species list comes from the BirdLife page for the whole of Great and Little Nicobar, plus the Forest Department's list for this park (megapode, robber crab, Nicobar pigeon), so macaque, treeshrew, sparrowhawk, python etc. are for the island, not confirmed for this park alone. No visitor entry point, timings or guide rule found. Open months left empty because nothing shows visitors getting in now. CHECKED 2027-01-01: Access note now says who gives the tribal pass (Andaman Sheekha, 9 and 21 April 2026, both opened). Fee note now warns of the 2018 gazette's 'Island National Park' rate of ₹75/₹1,000. Nothing found after late April 2026 that lifts or changes the pass rule. Whether passes are being given to tourists is not shown by any source."
+}

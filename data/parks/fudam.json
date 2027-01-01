@@ -1,0 +1,274 @@
+{
+  "slug": "fudam",
+  "name": "Fudam Bird Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Dadra and Nagar Haveli and Daman and Diu",
+  "districts": [
+    "Diu"
+  ],
+  "center": {
+    "lat": 20.72,
+    "lng": 70.96
+  },
+  "area_sq_km": 2.18,
+  "established": 1991,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Fudam Bird Sanctuary"
+    }
+  ],
+  "summary": "A small mangrove wetland in the creek between Diu Island and Gujarat. Flamingos, pelicans and many shorebirds come here in winter, and there is a watchtower to see them from. Short boat rides run when the tide is right.",
+  "forest_types": [
+    "mangrove",
+    "wetland",
+    "coastal_marine"
+  ],
+  "forest_notes": "Mangroves, mudflats and marsh along a tidal creek.",
+  "flagship_species": [
+    "Greater Flamingo",
+    "Painted Stork"
+  ],
+  "mammals": [
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 200,
+    "resident": [
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Black-winged Stilt",
+        "scientific": "Himantopus himantopus"
+      },
+      {
+        "name": "Striated Heron",
+        "scientific": "Butorides striata"
+      },
+      {
+        "name": "Indian Cormorant",
+        "scientific": "Phalacrocorax fuscicollis"
+      },
+      {
+        "name": "Red-wattled Lapwing",
+        "scientific": "Vanellus indicus"
+      },
+      {
+        "name": "Greater Flamingo",
+        "scientific": "Phoenicopterus roseus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Grey Plover",
+        "scientific": "Pluvialis squatarola",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Arctic Russia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Curlew Sandpiper",
+        "scientific": "Calidris ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Arctic Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Sanderling",
+        "scientific": "Calidris alba",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Arctic Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Turnstone",
+        "scientific": "Arenaria interpres",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Arctic Russia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://www.forests.ddd.gov.in/fudam-bird-sanctuary",
+      "https://en.wikipedia.org/wiki/Fudam_Bird_Sanctuary",
+      "https://timesofindia.indiatimes.com/city/rajkot/famed-for-cocktail-coast-diu-a-haven-for-108-bird-species-too/articleshow/118539240.cms"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "No yearly closing dates are published. Boats may not run in the off season.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://www.forests.ddd.gov.in/fudam-bird-sanctuary",
+      "https://diu.gov.in/tourist-place/bird-sanctuary/",
+      "https://timesofindia.indiatimes.com/city/rajkot/famed-for-cocktail-coast-diu-a-haven-for-108-bird-species-too/articleshow/118539240.cms",
+      "https://wanderlog.com/place/details/800181/fudam-bird-sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Fudam watchtower and boat point",
+      "lat": 20.7128,
+      "lng": 70.9602,
+      "zones": [
+        "Wetland and creek"
+      ],
+      "nearest_railway": {
+        "name": "Delwada",
+        "code": null,
+        "distance_km": 8
+      },
+      "major_railway": {
+        "name": "Veraval Junction",
+        "code": null,
+        "distance_km": 90
+      },
+      "nearest_airport": {
+        "name": "Diu Airport",
+        "iata": "DIU",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Diu"
+    }
+  ],
+  "safari": {
+    "types": [
+      "Boat ride",
+      "Watchtower birdwatching",
+      "Walking path"
+    ],
+    "slots": [],
+    "prices": [],
+    "extra_costs": "Visitors have reported paying about ₹500 for a boat with up to five people, by card only. This is not an official price, so check it.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://www.forests.ddd.gov.in/fudam-bird-sanctuary",
+      "authority": "Forest Department, Dadra and Nagar Haveli and Daman and Diu",
+      "note": "The forest department's page for Fudam has a WhatsApp ticket link. Use it to ask for the boat times on your day, as they change with the tide.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "first_step": "Ask the forest department for the day's tide and boat times before you set out.",
+    "sources": [
+      "https://www.forests.ddd.gov.in/fudam-bird-sanctuary",
+      "https://diu.gov.in/tourist-place/bird-sanctuary/",
+      "https://wanderlog.com/place/details/800181/fudam-bird-sanctuary"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The Fort House Diu, IHCL SeleQtions",
+        "address": "Fort Road, Diu",
+        "phone": "+91 2875 252801",
+        "website": null,
+        "note": "In Diu town. The number is from a directory, so confirm it."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Cidade de Diu",
+        "address": "Behind Hotel Samrat, near the vegetable market, Diu 362520",
+        "phone": "+91 2875 254443",
+        "website": null,
+        "note": "In Diu town. The number is from a directory, so confirm it."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Diu-India/Convention-Hotel/The-Fort-House-Diu-IHCL-Seleqtions-p61136711",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Diu-India/Convention-Hotel/Hotel-Cidade-de-Diu-p3560260"
+    ]
+  },
+  "rules": [
+    "Keep quiet on the boat",
+    "Wear a life jacket",
+    "Carry a hat and sunscreen, as there is little shade",
+    "No littering"
+  ],
+  "confidence_notes": "Opening hours and prices are not published officially, and visitors report different times. Come early in the morning. Boats run only when the tide suits, so ask first. One visitor thought small children might not be allowed on the boat, as noise scares the birds. Ask about this before you promise a ride.",
+  "research_notes": "Open: the Forest Department page says it can be reached by boat and the Diu district page names the watchtower. Position: Fudam village 20.7128, 70.9602 (Wikipedia), used for the gate; the centre is moved slightly north to the creek, 20.72, 70.96. internationalparks.org gives 20.71, 70.925. All are on or beside Diu Island. Area and year are from the national list (2.18 sq km, 1991); the forest page says 244.59 hectares, proposed 1991 and finally notified 2006. Over 200 species is the forest page figure; the February 2025 count found 108 species across Diu's wetlands, not only Fudam. Visitor reports: Rs 500 a boat, 30 to 40 minutes, closes 16:30; other sites say 08:00 to 18:00 or 07:00 to 17:30. Station codes for Delwada and Veraval not looked up with a source. The Delwada line was metre gauge and may be changing. Months for waders are typical for western India. DIU code is general knowledge. Hotel landlines are from a meetings directory. Life jacket rule is ours. CHECK 1 Jan 2027 (second checker): Nothing visitors see was changed. Forest Department page opened: reached by boat, over 200 bird species, jackal, nilgai, jungle cat, wild boar and porcupine, and a WhatsApp ticket link. It gives no hours or prices. One visitor reported boats 08:30 to 12:30 and 13:30 to 16:00; unofficial, so left out."
+}

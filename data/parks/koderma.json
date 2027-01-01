@@ -1,0 +1,192 @@
+{
+  "slug": "koderma",
+  "name": "Koderma Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Jharkhand",
+  "districts": [
+    "Koderma"
+  ],
+  "center": {
+    "lat": 24.54,
+    "lng": 85.58
+  },
+  "area_sq_km": 177.35,
+  "established": 1985,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Koderma Wildlife Sanctuary"
+    }
+  ],
+  "access": {
+    "status": "unclear",
+    "note": "You can drive the highway and visit the hill temple. Entry hours, tickets and safaris for the forest are not confirmed, so ask the Hazaribagh Wildlife Division first."
+  },
+  "summary": "Hilly dry forest with many small streams, on the edge of the plateau where Jharkhand drops to the plains of Bihar. The Patna to Ranchi highway runs through it. Leopards, sloth bears, deer and sometimes elephants use the forest. Many people climb the long flight of steps to the Dhwajadhari hill temple, but visitor rules for the forest itself are not clear.",
+  "forest_types": [
+    "dry_deciduous"
+  ],
+  "forest_notes": "Sal, palash, mahua and salai forest on low hills cut by streams.",
+  "flagship_species": [
+    "Indian Leopard",
+    "Sloth Bear"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [
+    "Python",
+    "Cobra",
+    "Krait"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Indian Paradise Flycatcher",
+        "scientific": "Terpsiphone paradisi"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": [
+      "https://forest.jharkhand.gov.in/wings_wildlife_protectedarea_koderma.aspx"
+    ]
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": null,
+    "best_months": [],
+    "weekly_closure": null,
+    "sources": []
+  },
+  "gates": [
+    {
+      "name": "Koderma town",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Dhwajadhari hill temple",
+        "Meghatari"
+      ],
+      "nearest_railway": {
+        "name": "Koderma Junction",
+        "code": "KQR",
+        "distance_km": 10
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Ranchi (Birsa Munda)",
+        "iata": "IXR",
+        "distance_km": 175
+      },
+      "highway": "NH 20 (old NH 31), the Patna to Ranchi road",
+      "nearest_town": "Koderma"
+    }
+  ],
+  "safari": {
+    "types": [],
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "first_step": "Contact the Hazaribagh Wildlife Division and ask whether a guided visit is possible on your dates.",
+    "booking": {
+      "official_url": "https://forest.jharkhand.gov.in/know-your-division_hazaribaghwildlife.aspx",
+      "authority": "Hazaribagh Wildlife Division, Jharkhand Forest Department",
+      "note": "The link is the forest department page with office contacts. It takes no online booking. Ask about permission and guides on 89877 90209 or at dfo-wlhaz@gov.in.",
+      "online": false,
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://forest.jharkhand.gov.in/wings_wildlife_protectedarea_koderma.aspx",
+      "https://koderma.nic.in/tourist-place/koderma-wildlife-sanctuary/",
+      "https://forest.jharkhand.gov.in/know-your-division_hazaribaghwildlife.aspx",
+      "https://koderma.nic.in/tourist-place-category/religious",
+      "https://theprint.in/india/wild-elephant-tramples-2-persons-to-death-in-jharkhands-koderma/2889263",
+      "https://www.lokmattimes.com/national/two-killed-in-fresh-elephant-attack-in-jharkhands-koderma-herd-wreaks-havoc-in-seraikela/"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Do not leave the highway for the forest without permission",
+    "Do not stop on blind bends",
+    "Never walk towards elephants",
+    "Do not feed monkeys",
+    "No littering"
+  ],
+  "confidence_notes": "Wild elephants killed four people in Koderma district in March and April 2026. Ask locally where the herds are, and never stop to watch them on foot. Some travel sites show entry fees and safari times for this sanctuary. We cannot confirm any of them, so do not pay anyone in advance. Drive the hill section in daylight, as it is steep and busy with trucks.",
+  "research_notes": "POSITION: Wikipedia text gives 24.541328,85.576184, north of Koderma town and inside the district. AREA: national list 177.35; district site and Wikipedia 150.62; kept the list figure. STATION distance 10 km (forest page) or 20 km (district site). FEES of ₹50 and ₹500 on a travel site were not used. WATCH TOWERS at Dhwajadhari Pahar, Meghatari and Taraghati and a rest house at Meghatari per Wikipedia citing a forest PDF; no booking route seen. ROAD now NH 20, source says NH-31. Wolf from a December 2022 news report cited by Wikipedia. Vulture named on the forest page without a species. Hill temple access is general knowledge plus the forest division page.\nSecond check, 1 January 2027:\n- Access stays unclear: no entry rule, ticket or ban found.\n- Elephant deaths added to the visitor note: two in March 2026 (PTI, ThePrint) and two at a Jainagar brick kiln in April 2026 (Lokmat Times), all in the district and none reported inside the sanctuary.\n- Hill temple now sourced: the district site calls it a religious tourist spot with 777 steps, 9 to 10 km from the station.\n- Four-horned antelope added, named as a special attraction on the forest page.\n- Station distance (10 or 20 km) taken out of the visitor note to keep it short."
+}

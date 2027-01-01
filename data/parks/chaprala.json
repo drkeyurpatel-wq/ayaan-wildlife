@@ -1,0 +1,327 @@
+{
+  "slug": "chaprala",
+  "name": "Chaprala Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife sanctuary (1986)"
+  ],
+  "state": "Maharashtra",
+  "districts": [
+    "Gadchiroli"
+  ],
+  "center": {
+    "lat": 19.61,
+    "lng": 79.86
+  },
+  "area_sq_km": 134.78,
+  "established": 1986,
+  "summary": "A quiet teak forest beside the river, where the Wardha and Wainganga meet to become the Pranhita. Buses and hired cars reach Chaprala village inside the sanctuary from Chamorshi. There is no published safari or ticket, so come for the river, the birds and the forest, and arrange things with the forest office first.",
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Chaprala Wildlife Sanctuary"
+    }
+  ],
+  "forest_types": [
+    "dry_deciduous",
+    "grassland"
+  ],
+  "forest_notes": "Dry teak forest with stretches of grassland and thick green growth along the river. In the rains the river backs up into the streams, bringing fish, prawns and turtles. Murgikunta, Raikonta and Komatkunta are small lakes inside.",
+  "flagship_species": [
+    "Indian Giant Squirrel",
+    "Bengal Tiger"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Dhole (Asiatic Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Desert Cat (Asiatic Wildcat)",
+      "scientific": "Felis lybica ornata",
+      "iucn": "LC"
+    },
+    {
+      "name": "Small Indian Civet",
+      "scientific": "Viverricula indica",
+      "iucn": "LC"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC"
+    },
+    {
+      "name": "Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Madras Treeshrew",
+      "scientific": "Anathana ellioti",
+      "iucn": "NT"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Rock Python",
+    "Bengal Monitor"
+  ],
+  "birds": {
+    "species_count": 193,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Grey Heron",
+        "scientific": "Ardea cinerea"
+      },
+      {
+        "name": "Red-naped Ibis",
+        "scientific": "Pseudibis papillosa"
+      },
+      {
+        "name": "Sarus Crane",
+        "scientific": "Antigone antigone"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Asia and Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Asia and Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Bluethroat",
+        "scientific": "Luscinia svecica",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black-tailed Godwit",
+        "scientific": "Limosa limosa",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern and central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://moef.gov.in/uploads/2019/02/chaprala.pdf",
+      "https://maharashtratourism.gov.in/wildlife/chaparala-wildlife-sanctuary/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "No confirmed dates. State tourism pages suggest it may close from July to September and on Mondays, so ask first. The river also floods into the forest streams in the rains.",
+    "best_months": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://gadchiroli.gov.in/tourist-place/chaprala-wildlife-sanctuary/",
+      "https://maharashtratourism.gov.in/wildlife/chaparala-wildlife-sanctuary/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Chaprala village",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Village and forest guest house inside the sanctuary"
+      ],
+      "nearest_railway": {
+        "name": "Ballarpur",
+        "code": null,
+        "distance_km": 70
+      },
+      "major_railway": {
+        "name": "Ballarpur",
+        "code": null,
+        "distance_km": 70
+      },
+      "nearest_airport": {
+        "name": "Dr. Babasaheb Ambedkar International Airport, Nagpur",
+        "iata": "NAG",
+        "distance_km": 230
+      },
+      "highway": "Local road from Chamorshi, 14 km. Gadchiroli is 44 km away",
+      "nearest_town": "Chamorshi"
+    }
+  ],
+  "safari": {
+    "types": [],
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Maharashtra Forest Department, Field Director, Tadoba Andhari Tiger Reserve",
+      "note": "There is no online ticket or safari booking. The state tourism site mentions a forest guest house at Chaprala that must be arranged in advance through the forest department. Do not pay a website for a safari here.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Ask the forest department about entry and the guest house, then hire a car from Chandrapur or Gadchiroli.",
+    "sources": [
+      "https://gadchiroli.gov.in/tourist-place/chaprala-wildlife-sanctuary/",
+      "https://maharashtratourism.gov.in/wildlife/chaparala-wildlife-sanctuary/",
+      "https://moef.gov.in/uploads/2019/02/chaprala.pdf",
+      "https://www.newsonair.gov.in/gadchiroli-declared-naxalite-free-after-major-arrests-and-surrenders-under-operation-antim-prahar/",
+      "https://www.thehitavada.com/Encyc/2025/3/24/Fadnavis-for-plan-to-prevent-tiger-attacks-on-humans-in-Gadchiroli.html"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Forest guest house, Chaprala",
+        "address": "Chaprala, Chamorshi taluka, Gadchiroli district",
+        "phone": null,
+        "website": null,
+        "note": "Arrange in advance through the forest department. No phone number or price is published."
+      }
+    ],
+    "sources": [
+      "https://maharashtratourism.gov.in/wildlife/chaparala-wildlife-sanctuary/"
+    ]
+  },
+  "rules": [
+    "Do not walk into the forest without forest staff. Tigers, leopards and bears live here.",
+    "Stay well back from the river, above all in the rains.",
+    "Leave before dusk.",
+    "Take all litter home."
+  ],
+  "confidence_notes": "Entry fees, hours and jeeps are not published, so ask the forest office before you plan a day around it. The guest house may be full, so keep a hotel in Chandrapur as your plan. Tigers have killed people elsewhere in Gadchiroli district. The district also has a history of armed conflict. In May 2026 police said no active group was left, but check local advice before you go.",
+  "research_notes": "Position: middle of the sanctuary boundary points in the central gazette notification (19.52 to 19.70 N, 79.80 to 79.95 E). No Wikipedia page. Access left open because the district and state tourism pages both send ordinary visitors there by bus and hired car to a village inside the sanctuary; no page states a fee, hours or permit rule. Bird count: 193 in the gazette, 131 on the state tourism page. District page says control lies with the Tadoba field director; older pages say Allapalli or Gadchiroli, so no named officer is given. Nagpur distance: 230 km (district) or 243 km (state). A travel blog gives 6:00 to 19:00, not used. open_months is a judgement from official advice to avoid the rains. Code for Ballarpur (Balharshah) station left blank as no source was seen. Migratory months and origins are general knowledge used in other records, not from the gazette. Checked 1 Jan 2027: District and state tourism pages opened: both send ordinary visitors here, so access stays open. Possible July to September and Monday closure added from search excerpts of a state tourism wildlife page, and no_official_closure removed. Field Director, Tadoba named from the district page. Tiger caution added: several fatal attacks in the district in 2025 and 2026, none found at Chaprala."
+}

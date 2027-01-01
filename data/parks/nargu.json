@@ -1,0 +1,245 @@
+{
+  "slug": "nargu",
+  "name": "Nargu Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area (BirdLife)",
+    "Key Biodiversity Area"
+  ],
+  "state": "Himachal Pradesh",
+  "districts": [
+    "Mandi"
+  ],
+  "center": {
+    "lat": 31.96,
+    "lng": 76.97
+  },
+  "area_sq_km": 132.37,
+  "established": 1962,
+  "summary": "Mountain forest across the Uhl river from Barot, a small trout-fishing village in Mandi. There are no jeeps and no main gate. Families can stay in Barot and take a short forest walk with a local guide, while fit trekkers go higher.",
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Nargu Wildlife Sanctuary"
+    }
+  ],
+  "forest_types": [
+    "montane_temperate",
+    "alpine"
+  ],
+  "forest_notes": "Deodar, fir, oak, walnut, maple and rhododendron, rising from about 970 m to over 4,000 m.",
+  "flagship_species": [
+    "Himalayan Monal",
+    "Asiatic Black Bear"
+  ],
+  "mammals": [
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    },
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Himalayan Musk Deer",
+      "scientific": "Moschus leucogaster",
+      "iucn": "EN"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Yellow-throated Marten",
+      "scientific": "Martes flavigula",
+      "iucn": "LC"
+    },
+    {
+      "name": "Masked Palm Civet",
+      "scientific": "Paguma larvata",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Himalayan Monal",
+        "scientific": "Lophophorus impejanus"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Chukar Partridge",
+        "scientific": "Alectoris chukar"
+      },
+      {
+        "name": "Black Francolin",
+        "scientific": "Francolinus francolinus"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nargu_Wildlife_Sanctuary",
+      "https://www.keybiodiversityareas.org/site/factsheet/18161"
+    ]
+  },
+  "season": {
+    "open_months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "closed_period": "No official closing dates found. Snow can block roads from December to February, and July and August can bring landslides.",
+    "best_months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://discoverwithdheeraj.com/barot-village-himachal-travel-guide/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Barot village (no gate)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Forest walks across the Uhl river",
+        "Higher treks towards Kullu"
+      ],
+      "nearest_railway": {
+        "name": "Joginder Nagar (narrow gauge)",
+        "code": "JDNX",
+        "distance_km": 40
+      },
+      "major_railway": {
+        "name": "Chandigarh Junction",
+        "code": "CDG",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Kangra Airport, Gaggal",
+        "iata": "DHM",
+        "distance_km": 97
+      },
+      "highway": "About 66 km by road from Mandi",
+      "nearest_town": "Joginder Nagar"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Book a stay in Barot first, then ask the forest staff there about entry and a guide.",
+    "slots": [
+      {
+        "name": "Forest walk from Barot",
+        "time": null,
+        "months": "March to June and September to November",
+        "note": "Go in the morning with a local guide, and be back well before dark."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person per day (first 3 days)",
+        "indian_inr": 300,
+        "foreigner_inr": 600,
+        "note": "Statewide rate for Himachal's parks and sanctuaries. School students pay half and under-fives go free. Phone photos are included.",
+        "as_of": "June 2026"
+      },
+      {
+        "item": "Entry, per person per day (after 3 days)",
+        "indian_inr": 500,
+        "foreigner_inr": 1000,
+        "note": "Same statewide rates.",
+        "as_of": "June 2026"
+      }
+    ],
+    "extra_costs": "The 2026 state rates also list ₹1,000 a day for a light vehicle and ₹2,000 for a heavy one. A professional still camera costs extra, so ask if yours counts. Guides, porters and local taxis are separate.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Divisional Forest Officer (Wildlife), Kullu, Himachal Pradesh Forest Department",
+      "note": "There is no online booking. Ask the Forest Department in Barot or Joginder Nagar about entry, fees and a guide before you cross the river and walk in.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://eiacp.moef.gov.in/file/PA_Information_WLS1764326529117658.pdf",
+      "https://moef.gov.in/uploads/2022/03/Final-Notification-Nargu.pdf",
+      "https://discoverwithdheeraj.com/barot-village-himachal-travel-guide/",
+      "https://www.keybiodiversityareas.org/site/factsheet/18161",
+      "https://en.wikipedia.org/wiki/Nargu_Wildlife_Sanctuary",
+      "https://www.etvbharat.com/en/state/visiting-himachals-wildlife-sanctuaries-and-national-parks-gets-costlier-under-new-rules-enn26061103669",
+      "https://www.southasiatraveljournal.com/himachal-pradesh-doubles-entry-fees-for-wildlife-sanctuaries/",
+      "https://spitiwildlifedivision.in/wp-content/uploads/2026/07/Permission-Proforma-1.pdf"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "PWD Rest House, Barot",
+        "address": "Barot, Mandi district",
+        "phone": "01908-260665",
+        "website": null,
+        "note": "Booked through the tehsil office in Paddhar, whose number this is, according to a travel guide."
+      },
+      {
+        "name": "Forest Rest House, Barot",
+        "address": "Barot, Mandi district",
+        "phone": "01908-222079",
+        "website": null,
+        "note": "Booked through the Forest Department in Joginder Nagar, whose number this is, according to a travel guide."
+      }
+    ],
+    "sources": [
+      "https://discoverwithdheeraj.com/barot-village-himachal-travel-guide/"
+    ]
+  },
+  "rules": [
+    "Walk with a local guide",
+    "Make noise on forest paths so you do not surprise a bear",
+    "Keep children away from the river edge",
+    "Carry all rubbish back"
+  ],
+  "confidence_notes": "We could not confirm where the entry fee is collected, so carry cash and ask the forest staff in Barot. Rest house bookings go through offices in other towns, so phone ahead. Snow can block the roads in winter.",
+  "research_notes": "Centre is the middle of the four boundary limits in the gazette (N 32°06'49\", E 77°04'50\", S 31°48'42\", W 76°51'31\"), Mandi district; KBA point 31.9383, 76.9842 agrees. The national list gives 1962; the present notification is 1999 at 278 sq km, cut to 132.37 in 2013. It sits in Mandi but is run from Kullu. Access treated as open: a 2026 Barot guide sends visitors across the river into the sanctuary and a state trek list includes a climb to Nargu Top; that guide says no permit is needed for Barot, and no official page covers the sanctuary itself. Season months from the same guide. Distances from Barot: Joginder Nagar 40 km, Gaggal 97 km, Bhuntar 127 km; the gazette and Wikipedia give slightly different figures. Rest house phones are office landlines printed in the 2026 guide, not checked with the offices. Tragopan and Cheer are unconfirmed here and left out. Sources only say palm civet; shown as Masked Palm Civet, the hill species. A winter storm in February 2025 brought travel warnings for Barot. CHECK 1 January 2027: rest house numbers could not be matched with an official list, so each note now says they come from a travel guide. The Mandi winter limits of December 2026 cover Gohar and Seraj, not Barot. Bear or leopard attacks and closures at Barot: none found."
+}

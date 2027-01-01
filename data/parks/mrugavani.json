@@ -1,0 +1,222 @@
+{
+  "slug": "mrugavani",
+  "name": "Mrugavani National Park",
+  "type": "national_park",
+  "designations": [
+    "National park (1994)"
+  ],
+  "state": "Telangana",
+  "districts": [
+    "Ranga Reddy"
+  ],
+  "center": {
+    "lat": 17.355,
+    "lng": 78.338
+  },
+  "area_sq_km": 3.6,
+  "established": 1994,
+  "summary": "A small deer park at Chilkur on the edge of Hyderabad, good for a half day with children. Hundreds of chital live here, and a short vehicle ride, a watchtower and shady picnic spots make it easy. Come for the deer, not for big cats.",
+  "covers": [
+    {
+      "kind": "national_park",
+      "name": "Mrugavani National Park"
+    }
+  ],
+  "forest_types": [
+    "dry_deciduous",
+    "grassland"
+  ],
+  "forest_notes": "Dry forest, open grass and rocky ground.",
+  "flagship_species": [
+    "Chital (Spotted Deer)"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU"
+    },
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [
+    "Bengal Monitor",
+    "Indian Rock Python",
+    "Russell's Viper"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Red-wattled Lapwing",
+        "scientific": "Vanellus indicus"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/telangana/hyderabad/mrugavani-national-park",
+      "https://telanganatoday.com/make-plans-for-weekend-picnics-at-this-national-park-in-hyderabad"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is published. April and May are very hot, so go in the morning.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": "Monday",
+    "sources": [
+      "https://www.hyderabadtourism.travel/mrugavani-national-park-hyderabad",
+      "https://telanganatoday.com/make-plans-for-weekend-picnics-at-this-national-park-in-hyderabad",
+      "https://www.incredibleindia.gov.in/en/telangana/hyderabad/mrugavani-national-park"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Main entrance, Chilkur",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Vehicle ride",
+        "Walking paths, watchtower and picnic area"
+      ],
+      "nearest_railway": {
+        "name": "Hyderabad Deccan",
+        "code": "HYB",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Hyderabad Deccan",
+        "code": "HYB",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Rajiv Gandhi International, Hyderabad",
+        "iata": "HYD",
+        "distance_km": null
+      },
+      "highway": "Local road to Chilkur, near the Chilkur Balaji Temple",
+      "nearest_town": "Chilkur, Moinabad"
+    }
+  ],
+  "safari": {
+    "types": [
+      "bus",
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Park visit",
+        "time": "09:00–17:00",
+        "months": "All year, closed on Mondays",
+        "note": "Ask at the gate when the next vehicle ride leaves."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": 40,
+        "foreigner_inr": null,
+        "note": "A 2022 news report gave ₹30 for an adult and ₹15 for a child.",
+        "as_of": "City tourism guide, undated, seen January 2027, not an official list"
+      },
+      {
+        "item": "Vehicle ride, per person",
+        "indian_inr": 70,
+        "foreigner_inr": null,
+        "note": "A 2022 news report gave ₹50.",
+        "as_of": "City tourism guide, undated, seen January 2027, not an official list"
+      }
+    ],
+    "extra_costs": "In 2022 a whole open vehicle for 20 people cost ₹750. Ask at the gate if this is still offered.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Telangana Forest Department",
+      "note": "Tickets are sold at the gate. We know of no official online booking, so do not pay a website.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "No booking is needed. Reach the gate soon after 09:00 on any day except Monday and ask for the next vehicle ride.",
+    "sources": [
+      "https://www.hyderabadtourism.travel/mrugavani-national-park-hyderabad",
+      "https://www.incredibleindia.gov.in/en/telangana/hyderabad/mrugavani-national-park",
+      "https://telanganatoday.com/make-plans-for-weekend-picnics-at-this-national-park-in-hyderabad",
+      "https://en.wikipedia.org/wiki/Mrugavani_National_Park",
+      "https://telanganatoday.com/watch-leopard-captured-at-forest-trek-park-set-for-release-in-nalgondas-kambalpally-forest"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Do not feed the deer.",
+    "Keep small children beside you, and leave before closing time.",
+    "Stay on the paths and watch for snakes.",
+    "Leave speakers at home.",
+    "Take all litter home."
+  ],
+  "confidence_notes": "Prices differ from one guide to another, so carry some extra cash. The vehicle ride may wait for enough people or not run on a quiet weekday, so ask at the gate when you arrive. A leopard was caught at the Forest Trek Park in Chilkur in July 2025 and moved away. That park was closed for a few days, so check the news before you set out.",
+  "research_notes": "Position: Wikipedia 17.355, 78.338; Incredible India gives 17.354, 78.335. Both are at Chilkur in Ranga Reddy district. National list has no year or area for it; 1994 and 3.6 sq km are from Wikipedia and other guides, while a caretaker told Telangana Today it began in 1988. Prices: Rs 40 and Rs 70 from a private city guide, undated; Rs 30, Rs 15 and Rs 50 in Aug 2022 news; Rs 10 to 20 on older guides; Rs 300 jeep on an October 2025 blog. No official price list was found. Number of chital: about 350 (Incredible India) or 400 deer in all (2022 news). A news headline from about October 2026 reports prehistoric grooves and rock art found in the park; article not opened. best_months follows other Hyderabad park records. Hare from a news report of rabbits. CHECK 2027-01-01: The line that the park has no big cats was wrong as a promise: a leopard roamed the Chilkur side for 23 days and was caught on 31 July 2025 at the separate Forest Trek Park; officials said seven leopards were rescued around ICRISAT, Chilkur and Shamshabad in two years. Calm line and a rule for children added. Incredible India page opened: 09:00 to 17:00, guided safari, watchtower, chital, blackbuck, barking deer, sambar, boar, jungle cat and mongoose all confirmed; it gives no price and no Monday closure, which comes from other guides. No 2026 closure and no official price list found."
+}

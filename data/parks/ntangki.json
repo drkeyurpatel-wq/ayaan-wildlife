@@ -15,7 +15,7 @@
   },
   "area_sq_km": 202,
   "established": 1993,
-  "alert": "This park is not open for casual visits. You need written permission from the wildlife authorities in Dimapur, and in December 2025 a local youth group from the villages around the park banned picnics inside it.",
+  "alert": "In December 2025 a local youth group from the villages around the park banned picnics inside it.",
   "summary": "Nagaland's only national park, a lowland forest joined to Assam's Dhansiri forest, with gibbons, elephants and hornbills. It is also spelled Intanki. There is no safari and no regular tourist trail. A few naturalists walk here with forest staff after getting written permission, so treat it as a special trip and not a day out. Most families see Nagaland's wildlife more easily elsewhere.",
   "forest_types": [
     "semi_evergreen",
@@ -267,7 +267,7 @@
         "item": "Nagaland Inner Line Permit, tourist, 30 days",
         "indian_inr": 200,
         "foreigner_inr": 500,
-        "note": "A small online payment charge is added. Foreigners usually need a Protected Area Permit as well.",
+        "note": "A small online payment charge is added. Foreigners need a Protected Area Permit as well.",
         "as_of": "Nagaland permit website, undated"
       }
     ],
@@ -345,5 +345,15 @@
     "Carry your permits and photo ID"
   ],
   "confidence_notes": "It is not clear how often tourists are given permission, so have a second plan. No phone number for the park office is confirmed. Armed groups have been active in Peren district, and an armed threat was reported near Jalukie in September 2026. Ask the district administration or police about safety before you go, and avoid travelling after dark. We do not suggest this park for young children.",
-  "research_notes": "No finished Nagaland record existed to reuse. Access: Eastern Mirror reports entry barred without prior written permission (undated, seems 2011-2017), an October 2017 report says Section 27 of the Wildlife Protection Act was invoked, a visitor review says it is not normally open, and a 2022 Nagaland Information Commission filing says the public are not allowed in. Forest Department page promotes eco-tourism potential but gives no visit procedure. SoI circular: Nagaland Post, 16 December 2025. Travel sites claiming daily 06:00-16:00 opening were not used. Entry fee conflict: 100/500, 50/100, about 5 US dollars, free. The park office is run by a Director (named in an October 2026 Eastern Mirror report). ILP: Rs 200 domestic for 30 days, foreigner Rs 300 (Dimapur DC order May 2025, and the fee page cited on Wikipedia) or Rs 500 (CM statement and later guidelines). PAP: February 2026 Dimapur police notice says it is mandatory, relaxed from 26 November to 15 December each year by one report and 1 to 10 December by another. Golden langur, sloth bear and tiger appear on Wikipedia and travel pages. Golden langur does not live in Nagaland, and the others have no recent proof that could be found, so all were left out. Coordinates: Wikipedia shows two points, and the one inside the park was used. Railway distance uses the 40 km given for the range office from Dimapur. BirdLife says no bird checklist exists. Area 202 sq km (forest department) or 200. Kalij, racket-tailed drongo, serpent eagle and capped langur are from general knowledge. Scientific names, IUCN statuses, some common birds, migrant months and origins, station and airport codes and highway numbers come from general reference knowledge unless a source is named here. Checked 31 December 2026: Permission rule, December 2025 picnic ban and September 2026 armed threat confirmed; no reopening found in 2026. Booking note now says the forest page is for information only. OFFICIAL PAGES READ 31 Dec 2026: ilp.nagaland.gov.in/fees: domestic tourist 200, foreigner 500, 30 days, notice of 14 Aug 2025. Forest page (30 Jun 2025) gives directorinp@gmail.com and a phone number with a digit missing; no fees or hours. SECOND CHECK 31 Dec 2026: Fees page shows 200 and 500 for 30 days but has no date of its own. The August 2025 date belongs to other notices listed beside it."
+  "research_notes": "No finished Nagaland record existed to reuse. Access: Eastern Mirror reports entry barred without prior written permission (undated, seems 2011-2017), an October 2017 report says Section 27 of the Wildlife Protection Act was invoked, a visitor review says it is not normally open, and a 2022 Nagaland Information Commission filing says the public are not allowed in. Forest Department page promotes eco-tourism potential but gives no visit procedure. SoI circular: Nagaland Post, 16 December 2025. Travel sites claiming daily 06:00-16:00 opening were not used. Entry fee conflict: 100/500, 50/100, about 5 US dollars, free. The park office is run by a Director (named in an October 2026 Eastern Mirror report). ILP: Rs 200 domestic for 30 days, foreigner Rs 300 (Dimapur DC order May 2025, and the fee page cited on Wikipedia) or Rs 500 (CM statement and later guidelines). PAP: February 2026 Dimapur police notice says it is mandatory, relaxed from 26 November to 15 December each year by one report and 1 to 10 December by another. Golden langur, sloth bear and tiger appear on Wikipedia and travel pages. Golden langur does not live in Nagaland, and the others have no recent proof that could be found, so all were left out. Coordinates: Wikipedia shows two points, and the one inside the park was used. Railway distance uses the 40 km given for the range office from Dimapur. BirdLife says no bird checklist exists. Area 202 sq km (forest department) or 200. Kalij, racket-tailed drongo, serpent eagle and capped langur are from general knowledge. Scientific names, IUCN statuses, some common birds, migrant months and origins, station and airport codes and highway numbers come from general reference knowledge unless a source is named here. Checked 31 December 2026: Permission rule, December 2025 picnic ban and September 2026 armed threat confirmed; no reopening found in 2026. Booking note now says the forest page is for information only. OFFICIAL PAGES READ 31 Dec 2026: ilp.nagaland.gov.in/fees: domestic tourist 200, foreigner 500, 30 days, notice of 14 Aug 2025. Forest page (30 Jun 2025) gives directorinp@gmail.com and a phone number with a digit missing; no fees or hours. SECOND CHECK 31 Dec 2026: Fees page shows 200 and 500 for 30 days but has no date of its own. The August 2025 date belongs to other notices listed beside it.",
+  "access": {
+    "status": "permission",
+    "note": "You need written permission from the wildlife authorities in Dimapur before you go. It can be refused."
+  },
+  "covers": [
+    {
+      "kind": "national_park",
+      "name": "Inangki National Park"
+    }
+  ]
 }

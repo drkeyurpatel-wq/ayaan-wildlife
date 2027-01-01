@@ -2,8 +2,13 @@
 import fs from "node:fs";
 const FOREST = ["tropical_wet_evergreen","semi_evergreen","moist_deciduous","dry_deciduous","thorn_scrub","grassland","terai_sal","mangrove","wetland","desert","montane_temperate","alpine","shola_grassland","subtropical_pine","coastal_marine","salt_marsh"];
 const dir = "data/parks";
-// Sites that Corbett and Ranthambore name as fake, and one that was taken over. No guide may link to them.
+// One spelling each, because the state filter goes by the exact words.
+const STATES = ["Andaman and Nicobar Islands", "Andhra Pradesh", "Arunachal Pradesh", "Assam", "Bihar", "Chandigarh", "Chhattisgarh", "Dadra and Nagar Haveli and Daman and Diu", "Delhi", "Goa", "Gujarat", "Haryana", "Himachal Pradesh", "Jammu and Kashmir", "Jharkhand", "Karnataka", "Kerala", "Ladakh", "Lakshadweep", "Madhya Pradesh", "Maharashtra", "Manipur", "Meghalaya", "Mizoram", "Nagaland", "Odisha", "Puducherry", "Punjab", "Rajasthan", "Sikkim", "Tamil Nadu", "Telangana", "Tripura", "Uttar Pradesh", "Uttarakhand", "West Bengal"];
+// Sites that Corbett and Ranthambore name as fake, and real ones that were taken over or hacked. No guide may link to them.
 const UNSAFE = JSON.parse(fs.readFileSync("data/unsafe-sites.json", "utf8"));
+// The environment ministry's table of February 2025 (eiacp.moef.gov.in). Every place on it has exactly one guide.
+const OFFICIAL = { national_park: 106, wildlife_sanctuary: 574 };
+const covered = { national_park: new Map(), wildlife_sanctuary: new Map() };
 let bad = 0;
 const gaps = [];
 for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".json"))) {
@@ -12,6 +17,7 @@ for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".json"))) {
   try { p = JSON.parse(fs.readFileSync(`${dir}/${f}`, "utf8")); } catch (e) { say("not valid JSON"); continue; }
   if (p.slug + ".json" !== f) say("slug does not match file name");
   for (const k of ["name", "state", "type", "summary"]) if (!p[k]) say(`missing ${k}`);
+  if (p.state && !STATES.includes(p.state)) say(`unknown state "${p.state}"`);
   const c = p.center;
   const at = (v) => typeof v === "number" && Number.isFinite(v);
   if (!at(c?.lat) || !at(c?.lng) || c.lat < 6 || c.lat > 37 || c.lng < 68 || c.lng > 98) { say("centre is missing, not a number, or outside India"); continue; }
@@ -40,12 +46,21 @@ for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".json"))) {
   if (/this session|firecrawl|search[- ]engine|web[- ]search|search results?|\bextracts?\b|before publishing/i.test(JSON.stringify({ ...p, research_notes: "" }))) say("text mentions how the research was done");
   for (const [, host] of JSON.stringify(p).matchAll(/https?:\/\/([^\/"\s:?#]+)/gi)) if (UNSAFE.some((x) => host.toLowerCase() === x || host.toLowerCase().endsWith("." + x))) say(`links to ${host}, which is on the unsafe list`);
   if (!p.safari?.last_verified && !p.safari?.collected_on) say("no collected_on date");
+  const way = p.access;
+  if (way && (!["permission", "no_visits", "unclear"].includes(way.status) || !way.note)) say("access needs a status (permission, no_visits or unclear) and a note");
+  if (way?.status === "no_visits" && (p.season?.open_months?.length || p.safari?.slots?.length || u)) say("access is no_visits, but it lists open months, timings or a booking link");
+  for (const x of p.covers ?? []) {
+    if (!covered[x?.kind] || !x.name) { say("every place in covers needs a kind and a name"); continue; }
+    if (x.beyond) continue;
+    const had = covered[x.kind].get(x.name.toLowerCase());
+    if (had) say(`"${x.name}" is also covered by ${had}`); else covered[x.kind].set(x.name.toLowerCase(), f);
+  }
   const miss = [];
   if (!u) miss.push("booking link");
   if (!p.safari?.prices?.length) miss.push("prices");
   if (!p.safari?.slots?.some((s) => s.time)) miss.push("timings");
   if (!p.season?.open_months?.length) miss.push("open months");
-  if (miss.length) gaps.push(`${p.name}: no ${miss.join(", ")}`);
+  if (miss.length && !["no_visits", "unclear"].includes(way?.status)) gaps.push(`${p.name}: no ${miss.join(", ")}`);
 }
 // Photos: every one needs its files, a description and a credit, and must not say where it was taken.
 const list = "data/photos.json", photos = fs.existsSync(list) ? JSON.parse(fs.readFileSync(list, "utf8")) : {};
@@ -73,6 +88,7 @@ function checkFiles(name, say, width) {
     for (let i = 12; i + 8 <= b.length; i += 8 + b.readUInt32LE(i + 4) + (b.readUInt32LE(i + 4) & 1)) if (/^(EXIF|XMP )$/.test(b.toString("latin1", i, i + 4))) say(`${f} still holds camera details, which may include the location`);
   }
 }
+for (const [k, n] of Object.entries(OFFICIAL)) if (covered[k].size !== n) { console.log(`The guides cover ${covered[k].size} places of the kind ${k}; the official table has ${n}`); bad++; }
 console.log(`\n${Object.keys(photos).length} park photos, ${shots.length} gallery photos and ${fs.readdirSync(dir).length} parks checked, ${bad} problems.`);
 if (gaps.length) console.log(`\nStill to find:\n- ${gaps.join("\n- ")}`);
 process.exit(bad ? 1 : 0);

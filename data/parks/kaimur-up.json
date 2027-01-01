@@ -1,0 +1,189 @@
+{
+  "slug": "kaimur-up",
+  "name": "Kaimoor Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Uttar Pradesh",
+  "districts": [
+    "Mirzapur",
+    "Sonbhadra"
+  ],
+  "center": {
+    "lat": 24.66,
+    "lng": 82.74
+  },
+  "area_sq_km": 500.73,
+  "established": 1982,
+  "alert": null,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Kaimoor Wildlife Sanctuary"
+    }
+  ],
+  "summary": "A long belt of dry forest, cliffs and grassland across Mirzapur and Sonbhadra, known for Blackbuck. The state ecotourism board lists watchtowers, old rock paintings and simple forest rest houses for visitors. The Salkhan fossil park, about 12 km from Robertsganj, lies right beside it. There is no ticket site or organised jeep safari, so speak to the forest office first.",
+  "forest_types": [
+    "dry_deciduous",
+    "grassland"
+  ],
+  "forest_notes": "Mixed dry forest of mahua, dhak, bamboo, khair and dhau on the Kaimur hills.",
+  "flagship_species": [
+    "Blackbuck",
+    "Chinkara (Indian Gazelle)"
+  ],
+  "mammals": [
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC"
+    },
+    {
+      "name": "Chinkara (Indian Gazelle)",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU"
+    }
+  ],
+  "reptiles_and_others": [
+    "Python"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": []
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "The state gives the visiting season as 15 November to 15 June.",
+    "best_months": [
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://upecoboard.up.gov.in/en/article/kaimoor-wildlife-sanctuary",
+      "https://upecotourism.in/KaimoorWildlife.aspx"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Robertsganj side",
+      "lat": null,
+      "lng": null,
+      "zones": [],
+      "nearest_railway": {
+        "name": "Sonbhadra (Robertsganj)",
+        "code": null,
+        "distance_km": 5
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Lal Bahadur Shastri International Airport, Varanasi",
+        "iata": "VNS",
+        "distance_km": 116
+      },
+      "highway": "UP State Highway 5A",
+      "nearest_town": "Robertsganj"
+    }
+  ],
+  "safari": {
+    "types": [],
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Divisional Forest Officer, Kaimoor Wild Life Division, Mirzapur",
+      "note": "There is no online booking. Call the division on 05442-253126 or write to dfokaimoor@yahoo.co.in. Ask about fees, the best way in, vehicles and rest houses.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://upecoboard.up.gov.in/en/article/kaimoor-wildlife-sanctuary",
+      "https://upecotourism.in/KaimoorWildlife.aspx",
+      "https://upecoboard.up.gov.in/en/article/bsip",
+      "https://en.wikipedia.org/wiki/Salkhan_Fossils_Park"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null,
+    "first_step": "Call the Kaimoor Wild Life Division in Mirzapur on 05442-253126 before you fix a date."
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Forest Department Rest House, Harra (Halia)",
+        "address": "Harra, Halia range, Mirzapur district",
+        "phone": null,
+        "website": null,
+        "note": "Two rooms. Ask the Kaimoor Wild Life Division."
+      },
+      {
+        "name": "Tourist Hut, Mahuria",
+        "address": "Mahuria, Kaimoor Wildlife Sanctuary",
+        "phone": null,
+        "website": null,
+        "note": "One room. Ask the Kaimoor Wild Life Division."
+      }
+    ],
+    "sources": [
+      "https://upecoboard.up.gov.in/en/article/kaimoor-wildlife-sanctuary",
+      "https://upecotourism.in/KaimoorWildlife.aspx"
+    ]
+  },
+  "rules": [
+    "Do not enter the forest without the forest office's leave",
+    "Do not go in after dark",
+    "Keep a safe distance from wild animals and never feed them",
+    "Take all litter back with you"
+  ],
+  "confidence_notes": "This sanctuary is spread over two districts, so the map pin is only its rough middle. Ask the forest office which side to come to. No fee is published. A separate Kaimur sanctuary across the border in Bihar is often mixed up with this one.",
+  "research_notes": "Position: midpoint of the official extent (82°20' to 83°08' E, 24°28' to 24°52' N). Wikipedia's point is 24.685,83.068, close to Robertsganj. The sanctuary is a broken, narrow strip, so the midpoint may fall just outside it.\nAccess left out because two state tourism pages give a season, watchtowers and rest houses. No first-hand proof of current visits. Incredible India gives 06:00 to 17:00, but that page was not opened, so it is left out; worth a check. A blog's Rs 20 fee is not official and is left out.\nState page mixes in facts from Bihar's Kaimur (1,342 sq km, Karkat and Telhar falls, tigers); not used. Gharial also claimed by the page, left out as doubtful.\nEco-sensitive zone notified 20 March 2017. No 2025 or 2026 closure found.\nCHECKED 2027-01-01:\n- Both state pages opened: season 15 November to 15 June, best February and March, watchtowers, rest houses, phone and email all match. Access left open on that.\n- Added the Salkhan fossil park (state ecotourism board and Wikipedia, read as excerpts).\n- No recent first-hand visit, fee or 2025-26 closure found. Bihar's Kaimur tiger reserve news is about a different sanctuary."
+}

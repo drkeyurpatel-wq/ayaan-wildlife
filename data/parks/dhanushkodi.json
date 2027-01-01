@@ -1,0 +1,280 @@
+{
+  "slug": "dhanushkodi",
+  "name": "Dhanushkodi Greater Flamingo Sanctuary",
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Dhanushkodi Greater Flamingo Sanctuary",
+      "beyond": true
+    }
+  ],
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife sanctuary (2025)",
+    "Inside the Gulf of Mannar Biosphere Reserve"
+  ],
+  "state": "Tamil Nadu",
+  "districts": [
+    "Ramanathapuram"
+  ],
+  "center": {
+    "lat": 9.22,
+    "lng": 79.36
+  },
+  "area_sq_km": 5.25,
+  "established": 2025,
+  "summary": "A shallow lagoon and sandy shore on the road from Rameswaram to Dhanushkodi, the ghost town wrecked by the 1964 cyclone. In good winters, thousands of Greater Flamingos feed here. There is no safari and no gate. Families drive out along the sea road, watch the birds from the roadside, see the ruins and carry on to the tip of the island at Arichal Munai.",
+  "forest_types": [
+    "coastal_marine",
+    "wetland",
+    "mangrove"
+  ],
+  "forest_notes": "Salty lagoon and mudflats with mangroves, between two seas.",
+  "flagship_species": [
+    "Greater Flamingo"
+  ],
+  "mammals": [],
+  "reptiles_and_others": [
+    "Sea turtles"
+  ],
+  "birds": {
+    "species_count": 128,
+    "resident": [],
+    "migratory": [
+      {
+        "name": "Greater Flamingo",
+        "scientific": "Phoenicopterus roseus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Gujarat, including the Gulf of Kutch area",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Lesser Sand Plover",
+        "scientific": "Charadrius mongolus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Bar-tailed Godwit",
+        "scientific": "Limosa lapponica",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Arctic Siberia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://www.nepjol.info/index.php/njz/article/download/81380/62472/234503",
+      "https://www.dailythanthi.com/news/tamilnadu/pink-flamingos-from-gujarat-migrate-to-tamil-nadu-after-8-years",
+      "https://www.threatenedtaxa.org/index.php/JoTT/article/view/8921",
+      "https://www.thehawk.in/news/india/tn-notifies-greater-flamingo-sanctuary-at-dhanushkodi"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is published. Police shut the road without notice when the sea is rough.",
+    "best_months": [
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://www.nepjol.info/index.php/njz/article/download/81380/62472/234503",
+      "https://www.dtnext.in/news/tamilnadu/tn-coasts-on-alert-for-swell-surge-police-bar-tourists-from-dhanushkodi"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Kothandaramaswamy Temple and lagoon",
+      "lat": 9.2333,
+      "lng": 79.348,
+      "zones": [
+        "Flamingos from the roadside in winter"
+      ],
+      "nearest_railway": {
+        "name": "Rameswaram",
+        "code": "RMM",
+        "distance_km": 13
+      },
+      "major_railway": {
+        "name": "Madurai Junction",
+        "code": "MDU",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Madurai",
+        "iata": "IXM",
+        "distance_km": null
+      },
+      "highway": "NH 87",
+      "nearest_town": "Rameswaram"
+    },
+    {
+      "name": "Arichal Munai (the tip of the island)",
+      "lat": 9.152,
+      "lng": 79.446,
+      "zones": [
+        "Viewpoint and beach, past the Dhanushkodi ruins"
+      ],
+      "nearest_railway": {
+        "name": "Rameswaram",
+        "code": "RMM",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Madurai Junction",
+        "code": "MDU",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Madurai",
+        "iata": "IXM",
+        "distance_km": null
+      },
+      "highway": "NH 87",
+      "nearest_town": "Rameswaram"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Ask in Rameswaram that morning if the Dhanushkodi road is open and how far your car may go. Then set off early.",
+    "slots": [
+      {
+        "name": "Dhanushkodi road",
+        "time": "06:00–17:00",
+        "months": "All year",
+        "note": "Visitor guides give these checkpost hours, and a few say 07:00. Some say you may stay until 18:00, but plan to be on your way back by 17:00. Nobody may stay overnight."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry to the road and beach",
+        "indian_inr": 0,
+        "foreigner_inr": null,
+        "note": "Visitor guides say entry is free, though some mention a vehicle charge of ₹20 to ₹50 at the checkpost. No sanctuary ticket is published.",
+        "as_of": "Travel guides, seen January 2027"
+      },
+      {
+        "item": "Car parking at Arichal Munai",
+        "indian_inr": 50,
+        "foreigner_inr": null,
+        "note": "About this much. Parking may move to Kambipadu soon.",
+        "as_of": "Travel guide, 2026"
+      },
+      {
+        "item": "State bus to Arichal Munai, per person",
+        "indian_inr": 30,
+        "foreigner_inr": null,
+        "note": "Ask where the bus stops and when the last one leaves. Some guides give up to ₹50.",
+        "as_of": "Dinamalar newspaper, November 2026"
+      }
+    ],
+    "extra_costs": "Autos, taxis and jeeps from Rameswaram cost extra. Agree the full price and the waiting time first.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Tamil Nadu Forest Department",
+      "note": "No booking is needed now. The Forest Department plans to stop cars and state buses at Kambipadu, by the ruins, and run its own buses for the last 5 km. In December 2026 it said this was weeks away. No fare was announced. An online vehicle pass was ordered in 2025, so ask if it has started.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.dailythanthi.com/news/tamilnadu/putting-an-end-to-traffic-congestion-at-arichalmunai-in-dhanushkodi-a-new-plan-to-be-implemented-soon",
+      "https://www.dailythanthi.com/news/tamilnadu/when-will-the-special-buses-to-arichalmunai-operate-tourists-are-waiting",
+      "https://www.dinamalar.com/news/tamil-nadu-district-news-ramanathapuram/day-after-diwali-news-go-for-a-low-budget-picnic-in-dhanushkodi/4370829",
+      "https://www.dtnext.in/news/tamilnadu/tn-coasts-on-alert-for-swell-surge-police-bar-tourists-from-dhanushkodi",
+      "https://en.wikipedia.org/wiki/Dhanushkodi",
+      "https://en.wikipedia.org/wiki/Kothandaramaswamy_Temple",
+      "https://tripsaffron.com/blog/rameshwaram/rameswaram-to-dhanushkodi-distance-taxi-fare-timings",
+      "https://megazinetemple.com/dhanushkodi/",
+      "https://travelescape.in/dhanushkodi-travel-guide/",
+      "https://www.dtnext.in/news/tamilnadu/after-ooty-and-kodaikanal-e-pass-to-be-mandatory-for-entry-into-arichal-munai-in-dhanushkodi-825592",
+      "https://khanlist.com/story/video-new-year-rush-sparks-3-km-traffic-jam-in-tamil-nadus-d4d7170e"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Daiwik Hotels Rameswaram",
+        "address": "Madurai–Dhanushkodi highway, near the bus stand, Rameswaram, Tamil Nadu 623526",
+        "phone": "+91 95855 50637",
+        "website": null,
+        "note": "On the main highway into town. Phone is from a town directory."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Hotel Tamil Nadu, Rameswaram (state tourism hotel)",
+        "address": "Rameswaram, Tamil Nadu 623526",
+        "phone": "04573-221064",
+        "website": null,
+        "note": "Run by the state tourism corporation. Phone is from a town directory."
+      }
+    ],
+    "sources": [
+      "https://www.tnurbantree.tn.gov.in/rameswaram/hotels/"
+    ]
+  },
+  "rules": [
+    "Watch flamingos from the road and never walk or drive towards them",
+    "No drones and no shouting to make the birds fly",
+    "Keep out of the water, because the currents at the tip are strong",
+    "Keep cars off the sand and mud",
+    "Take every bottle and wrapper back with you",
+    "Be off the road before dark"
+  ],
+  "confidence_notes": "Flamingo numbers change every winter with the water, so you may see thousands or only a few. Police can shut the road without warning. They turned visitors back for rough seas in August 2026. On 31 December 2026 they did so after noon, because of a 3 km queue and a VIP visit. Go early on a weekday and keep a spare day. Opening hours come from visitor guides, not an official notice.",
+  "research_notes": "POSITION: a 2025 study gives the lagoon (Kothandaramar / Dhanushkodi lagoon, used for the same area) as 9.2331, 79.3481; Wikipedia gives the temple there as 9.2333, 79.348 and Dhanushkodi Beach as 9.215, 79.359. Centre 9.22, 79.36 is a point between them, in Rameswaram taluk, Ramanathapuram district. No boundary map was seen. Arichal Munai point is Wikipedia's Dhanushkodi coordinate. AREA 524.7 ha (one report 524.78), notified June 2025 (order reported 4 or 5 June). ACCESS: left out because ordinary visitors drive there daily (Daily Thanthi 18 December 2026; New Year jam report 31 December 2026). VEHICLES: until late December 2026 cars, vans, autos and buses reached Arichal Munai. Daily Thanthi, 18 December 2026: ban on all tourist vehicles and state buses beyond Kambipadu 'in a few weeks', 8 Forest Department CNG buses ready, parking for 200 under construction. CHECK AGAIN SOON. An earlier Dinamalar report floated ₹50 a head. An e-pass was ordered in March 2025; no proof it is in force. HOURS, parking and bus fares come from travel sites and were read only as excerpts; they conflict (17:00 or 18:00; some say the bus stops at the village). FLAMINGOS: study says the whole winter, mostly January to March, with peaks of 6,040 to 7,200 in February and March at two lagoons together; Daily Thanthi 2 November 2026 says birds from Gujarat had arrived in numbers, Dhanushkodi included. Lesser Flamingo is named in the 2025 notification reports, but the study finds it mainly at Pulicat, so it is not listed. Plover and godwit: study of four Gulf of Mannar lagoons including this one; their months and origins follow the finished Gulf of Mannar and Malvan records. Herons, egrets and sandpipers are named only as groups. The state tourism page for Dhanushkodi now opens the home page. The district page lists Dhanushkodi but was not opened. Warning about currents and swimming rests on general safety advice. Distances to Madurai left empty. The New Year item is from a news copy site. CHECKED 2027-01-01: Daily Thanthi 18 December 2026 opened and confirmed. Its 30 October 2026 story (opened) says the 8 buses had stood unused for over two months, so 'weeks away' may slip; nothing found shows the change has begun. Kambipadu parking is opposite the old railway station, so the ruins stay reachable by car. Bus fare ₹30 now rests on Dinamalar, 8 November 2026 (opened). New Year item opened: India Today text, entry stopped after 12 noon at the Puthuroad checkpost, citing crowds and a Governor's visit. Swell closure was 19 August 2026 (DT Next, excerpt). Daily Thanthi's flamingo story is headlined as a return from Gujarat after 8 years and lists Dhanushkodi among several sites; it is a single report and no December 2026 count was found. Daiwik moved from budget to premium, because booking sites mostly call it 4-star at about ₹5,000 to ₹7,000; booking sites also give 04573-223222. Rameswaram to Arichal Munai is about 25 km per Daily Thanthi."
+}

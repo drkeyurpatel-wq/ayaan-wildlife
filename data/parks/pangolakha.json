@@ -1,0 +1,277 @@
+{
+  "slug": "pangolakha",
+  "name": "Pangolakha Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Sikkim",
+  "districts": [
+    "Pakyong"
+  ],
+  "center": {
+    "lat": 27.25,
+    "lng": 88.78
+  },
+  "area_sq_km": 128,
+  "established": 2002,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Pangolakha Wildlife Sanctuary"
+    }
+  ],
+  "access": {
+    "status": "permission",
+    "note": "You need a permit for this border road. Indian visitors get one in Rongli or through a tour operator. Most guides say foreign visitors are not allowed here, so ask a registered operator before you plan."
+  },
+  "summary": "High forest and bare ridges on the Old Silk Route in east Sikkim, close to the borders with China and Bhutan. Red pandas, Himalayan monals and even a tiger at 3,640 metres have been recorded. Visitors see it from the road and from villages such as Zuluk, Padamchen and Lungthung. Everyone needs a permit, and parts near the border are under army control.",
+  "forest_types": [
+    "montane_temperate",
+    "alpine"
+  ],
+  "forest_notes": "Oak, rhododendron and conifer forest climbing to alpine meadows and lakes, from about 1,500 to 4,900 metres.",
+  "flagship_species": [
+    "Red Panda",
+    "Himalayan Monal"
+  ],
+  "mammals": [
+    {
+      "name": "Red Panda",
+      "scientific": "Ailurus fulgens",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Snow Leopard",
+      "scientific": "Panthera uncia",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Himalayan Musk Deer",
+      "scientific": "Moschus leucogaster",
+      "iucn": "EN"
+    },
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT"
+    },
+    {
+      "name": "Yellow-throated Marten",
+      "scientific": "Martes flavigula",
+      "iucn": "LC"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Himalayan Monal",
+        "scientific": "Lophophorus impejanus"
+      },
+      {
+        "name": "Blood Pheasant",
+        "scientific": "Ithaginis cruentus"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Fire-tailed Myzornis",
+        "scientific": "Myzornis pyrrhoura"
+      },
+      {
+        "name": "Himalayan White-browed Rosefinch",
+        "scientific": "Carpodacus thura"
+      },
+      {
+        "name": "Asian Barred Owlet",
+        "scientific": "Glaucidium cuculoides"
+      },
+      {
+        "name": "Rufous Sibia",
+        "scientific": "Heterophasia capistrata"
+      },
+      {
+        "name": "Brown Dipper",
+        "scientific": "Cinclus pallasii"
+      },
+      {
+        "name": "Bay Woodpecker",
+        "scientific": "Blythipicus pyrrhotis"
+      },
+      {
+        "name": "Rusty-flanked Treecreeper",
+        "scientific": "Certhia nipalensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Hen Harrier",
+        "scientific": "Circus cyaneus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "sources": [
+      "https://roundglasssustain.com/habitats/pangolakha-wildlife-sanctuary",
+      "https://en.wikipedia.org/wiki/Pangolakha_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "No official closing dates are given. Heavy rain from June to September causes landslides, and snow can shut the road in winter.",
+    "best_months": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://roundglasssustain.com/habitats/pangolakha-wildlife-sanctuary",
+      "https://kolleruap.blogspot.com/2026/02/pangolakha-wildlife-sanctuary-sikkim.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Zuluk (Dzuluk) on the Old Silk Route",
+      "lat": 27.25,
+      "lng": 88.78,
+      "zones": [
+        "Padamchen",
+        "Lungthung",
+        "Gnathang",
+        "Kupup"
+      ],
+      "nearest_railway": null,
+      "major_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Bagdogra (Siliguri)",
+        "iata": "IXB",
+        "distance_km": null
+      },
+      "highway": "Old Silk Route road from Rongli",
+      "nearest_town": "Rongli"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [],
+    "prices": [
+      {
+        "item": "Sanctuary entry, per person",
+        "indian_inr": 100,
+        "foreigner_inr": 500,
+        "note": "State rate for all wildlife sanctuaries. Children under 10 and students pay ₹50. A DSLR camera is ₹200.",
+        "as_of": "State forest fee notice, September 2024"
+      },
+      {
+        "item": "Sikkim visitor entry fee, per person",
+        "indian_inr": 50,
+        "foreigner_inr": 50,
+        "note": "A separate state fee, usually collected by your hotel. It lasts up to 30 days. Children under five are free.",
+        "as_of": "Since March 2025"
+      }
+    ],
+    "extra_costs": "A local taxi for the Silk Route, and your permit. Sikkim raised its tourist vehicle entry fees from 1 January 2027, so ask whether the price you are quoted includes them.",
+    "advance_booking_window": null,
+    "first_step": "Ask a homestay in Zuluk, Padamchen or Lungthung, or a registered tour operator, to arrange the permit and a local car.",
+    "booking": {
+      "official_url": null,
+      "authority": "Government of Sikkim. Road permits are issued at the tourism permit office in Rongli, and the Forest Department permits walks in the sanctuary",
+      "note": "Carry photo ID. Permit rules are changing, so confirm them the day before. Do not go to the Doka La or Cho La battlefield sites without the separate permit they need.",
+      "online": false,
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://roundglasssustain.com/habitats/pangolakha-wildlife-sanctuary",
+      "https://m.sikkimexpress.com/article/tourism-permit-office-at-rongli-for-dzuluk-nathu-la-visitors/96505",
+      "https://theprint.in/india/battlefield-spots-doka-la-cho-la-in-sikkim-to-open-for-domestic-tourists-from-oct-1-1-next-cs/2750825",
+      "http://www.sikkimforest.gov.in/docs/Forest%20Royalty%20Rates%20and%20Fees%20Sep%202024.pdf",
+      "https://theprint.in/india/sikkim-govt-starts-charging-rs-50-as-entry-fees-for-tourists/2548479",
+      "https://www.outlooktraveller.com/News/sikkim-to-increase-tourist-vehicle-entry-fees-from-january-1-2027-check-new-charges",
+      "https://www.indiatodayne.in/sikkim/story/sikkim-ends-offline-permits-for-foreign-tourists-mandates-online-clearance-1328387-2026-01-08",
+      "https://moef.gov.in/uploads/2019/10/S.O.-358-06.02.2014Draft-ESZ-Notification-on-Pangolakha-Wildlife-Sanctuary-Sikkim.pdf",
+      "https://en.wikivoyage.org/wiki/Sikkim_Silk_Route"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Village homestays in Padamchen and Lungthung",
+        "address": "Old Silk Route, Pakyong district, Sikkim",
+        "phone": null,
+        "website": null,
+        "note": "Simple family homestays inside or beside the sanctuary. Ask your tour operator for one that is open."
+      }
+    ],
+    "sources": [
+      "https://roundglasssustain.com/habitats/pangolakha-wildlife-sanctuary"
+    ]
+  },
+  "rules": [
+    "Carry your permit and photo ID at all times",
+    "Do not photograph army posts, bridges or soldiers",
+    "Do not leave the road without forest permission",
+    "Do not follow or feed wild animals",
+    "Bring back all your litter"
+  ],
+  "confidence_notes": "This is a sensitive border, and the army or weather can close the road without notice. Keep a spare day. Zuluk is at about 2,900 metres and the road goes much higher, so climb slowly and ask a doctor before taking babies or anyone with heart or breathing problems. Ask about snow before travelling from December to March.",
+  "research_notes": "POSITION: Zuluk village (Wikipedia 27.2510,88.7750), which Roundglass places in the sanctuary, used as the visitor pin. Wikipedia's sanctuary point 27.34,88.76 is a round figure very near Tsomgo in Gangtok district. AREA: list 128; Wikipedia and Roundglass 124. DISTRICT: list says East Sikkim; now Pakyong. PERMIT: Sikkim Express report of the Rongli permit office; ThePrint on Doka La and Cho La says one-night homestay booking needed for those. Integrated online permits planned from January 2027. FOREIGNERS: a blog says PAP through agents; finished Kyongnosla record says foreigners may go only to Tsomgo. FEES: state notice, not confirmed on this road. VEHICLE FEE: whether it applies on the Silk Route not confirmed. TIGER: BNHS camera trap December 2023, per Roundglass. Hen Harrier season general. No camera-trap or den places given. SITE: fees on a 2026 blog ignored. SECOND CHECK 2027-01-01: Position now well supported: the state bird-area paper gives the sanctuary as 27 08 03 to 27 21 59 N and 88 41 28 to 88 55 23 E, and the central 2014 eco-sensitive zone draft gives nearly the same limits. The pin 27.25, 88.78 is close to the middle. Both known from excerpts. Wikipedia 27.34, 88.76 is near the north-west edge. Foreigners: Wikivoyage and one permit guide say not allowed; one tour page says allowed as far as Zuluk. January 2026 reports say foreigners now apply online only, and name Tsomgo, Yumthang and Zero Point, not Zuluk. Note made firmer. No report found of the Silk Route being closed in late 2026."
+}

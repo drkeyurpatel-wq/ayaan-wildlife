@@ -1,0 +1,206 @@
+{
+  "slug": "palkot",
+  "name": "Palkot Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Jharkhand",
+  "districts": [
+    "Gumla",
+    "Simdega"
+  ],
+  "center": {
+    "lat": 22.88,
+    "lng": 84.63
+  },
+  "area_sq_km": 182.83,
+  "established": 1990,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Palkot Wildlife Sanctuary"
+    }
+  ],
+  "summary": "Rocky sal hills south of Gumla, best known for sloth bears. Most of the forest is hard to reach, so day visitors keep to the area around Palkot village. There you can see the Gobar Silli balancing rock, Tapkara dam, and springs in the hill above the village. There is no safari, and most visitors are local people.",
+  "forest_types": [
+    "dry_deciduous"
+  ],
+  "forest_notes": "Sal, mahua, asan and kusum forest on flat-topped hills and rocky plateaus.",
+  "flagship_species": [
+    "Sloth Bear"
+  ],
+  "mammals": [
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [
+    "Python"
+  ],
+  "birds": {
+    "species_count": 153,
+    "resident": [
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Asian Koel",
+        "scientific": "Eudynamys scolopaceus"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": [
+      "https://forest.jharkhand.gov.in/wings_wildlife_protectedarea_palkot.aspx",
+      "https://forest.jharkhand.gov.in/know-your-division_ranchiwildlife.aspx",
+      "https://en.wikipedia.org/wiki/Palkot_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "The forest department lists no closing season. Ask first in the rains, when paths and rocks are slippery.",
+    "best_months": [],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://forest.jharkhand.gov.in/wings_wildlife_protectedarea_palkot.aspx",
+      "https://forest.jharkhand.gov.in/know-your-division_ranchiwildlife.aspx"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Palkot village",
+      "lat": 22.88,
+      "lng": 84.645,
+      "zones": [
+        "Gobar Silli rock",
+        "Tapkara dam",
+        "Palkot hill"
+      ],
+      "nearest_railway": null,
+      "major_railway": {
+        "name": "Ranchi Junction",
+        "code": "RNC",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Ranchi (Birsa Munda)",
+        "iata": "IXR",
+        "distance_km": null
+      },
+      "highway": "Gumla to Simdega road",
+      "nearest_town": "Gumla (about 25 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Day visit",
+        "time": null,
+        "months": "All year",
+        "note": "Arrive in the morning and leave the hill well before sunset, when bears become active."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "Car from Ranchi or Gumla. Buses run from Ranchi to Gumla and on to Palkot.",
+    "advance_booking_window": null,
+    "first_step": "Call the wildlife office in Ranchi, then hire a car in Gumla for the day.",
+    "booking": {
+      "official_url": "https://forest.jharkhand.gov.in/know-your-division_ranchiwildlife.aspx",
+      "authority": "Wildlife Division, Ranchi, Jharkhand Forest Department",
+      "note": "The link is the forest department page with office contacts. It takes no online booking. Ask about a local guide on 87892 37458 or at dfo-wildlife@gov.in.",
+      "online": false,
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://forest.jharkhand.gov.in/wings_wildlife_protectedarea_palkot.aspx",
+      "https://forest.jharkhand.gov.in/know-your-division_ranchiwildlife.aspx",
+      "https://theprint.in/india/jharkhand-declared-maoist-free-in-2026-after-scrubbing-red-rebels-off-saranda-stronghold/3138180/",
+      "https://www.lokmattimes.com/national/rampaging-elephants-kill-seven-in-jharkhands-gumla-and-simdega"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Do not go into caves or rock gaps, as bears use them",
+    "Walk in a group and talk, so you do not surprise a bear",
+    "Be off the hill before sunset",
+    "Do not feed the monkeys",
+    "Keep away from the dam edge"
+  ],
+  "confidence_notes": "No entry fee or opening hours are published. Sloth bears can be dangerous if surprised, so keep children close and never explore the hill alone. Elephants pass through for part of the year and killed several people in this area in March 2025, so ask locally before you walk. Jharkhand declared itself free of Maoist groups in 2026, but check with the forest office or Gumla police before you go.",
+  "research_notes": "ACCESS left open because the forest page says the whole area is open for tourism, though mostly hard to reach, and local visitors use the Palkot beat. POSITION: middle of the official extent (22°45' to 23°00' N, 84°30' to 84°45' E), which falls by Palkot village (Wikipedia map 22.88,84.645). Wikipedia's sanctuary point 22.72,84.56 is south of that extent. AREA: list 182.83, forest page 183.18. BIRDS 153 on one forest page, 124 on another. MONTHS: no season given, so all months listed; not proof of monsoon access. CAVES known for bears are not named on purpose. RNC station is general knowledge. Ranchi about 92 km. Elephants are only passing through. Phone and email from the forest department's Ranchi Wildlife page.\nSecond check, 1 January 2027:\n- Open confirmed: the forest page says the whole area is open for tourism but mostly inaccessible, and that only the Palkot beat draws local tourists.\n- Elephant deaths of March 2025 added: seven people in Gumla and Simdega in four days, one in the Palkot police area (Lokmat Times).\n- Sighting chances removed, no source gives them.\n- No bear attack or closure reported in 2026 was found."
+}

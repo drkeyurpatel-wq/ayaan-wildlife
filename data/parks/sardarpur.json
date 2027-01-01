@@ -1,0 +1,160 @@
+{
+  "slug": "sardarpur",
+  "name": "Sardarpur Wildlife Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary (1983)",
+    "Important Bird Area"
+  ],
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Sardarpur Wildlife Sanctuary"
+    }
+  ],
+  "state": "Madhya Pradesh",
+  "districts": [
+    "Dhar"
+  ],
+  "center": {
+    "lat": 22.75,
+    "lng": 74.91
+  },
+  "area_sq_km": null,
+  "established": 1983,
+  "access": {
+    "status": "unclear",
+    "note": "We know of no gate, ticket or rule that lets visitors in, and much of the area is now private farmland. Ask the forest office in Dhar before you travel."
+  },
+  "alert": "Most of this sanctuary was handed back to farmers in 2025, and very few Lesser Floricans have been seen here in recent years. Do not travel only to see one.",
+  "summary": "Sardarpur is open grassland and farmland in Dhar district, set aside in 1983 for the Lesser Florican, a small and very rare bustard called kharmor in Hindi. Most of the land was handed back to farmers in 2025. We know of no gate, ticket or trail, so ask the forest office before you visit.",
+  "forest_types": [
+    "grassland",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Open grass and scrub mixed with crop fields and small seasonal ponds.",
+  "flagship_species": [
+    "Lesser Florican",
+    "Pallid Harrier"
+  ],
+  "mammals": [],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 81,
+    "resident": [
+      {
+        "name": "Red-necked Falcon",
+        "scientific": "Falco chicquera"
+      },
+      {
+        "name": "Short-toed Snake Eagle",
+        "scientific": "Circaetus gallicus"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Lesser Florican",
+        "scientific": "Sypheotides indicus",
+        "kind": "summer_visitor",
+        "months_present": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "comes_from": "Arrives with the rains from other parts of India",
+        "flyway": null
+      },
+      {
+        "name": "Montagu's Harrier",
+        "scientific": "Circus pygargus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Europe and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Pallid Harrier",
+        "scientific": "Circus macrourus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://www.freepressjournal.in/indore/indore-over-81-bird-species-spotted-at-sardarpur-sanctuary-in-first-ever-survey",
+      "https://en.wikipedia.org/wiki/Sardarpur_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": "Madhya Pradesh closes its parks and sanctuaries from 1 July to 30 September for the monsoon.",
+    "best_months": [],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.deccanchronicle.com/nation/madhya-pradesh-to-hike-entry-fees-for-tiger-reserves-and-national-parks-from-october-1-1889258"
+    ]
+  },
+  "gates": [],
+  "safari": {
+    "types": [],
+    "first_step": "Ask the Dhar Forest Division whether birdwatchers may visit and where they may stand.",
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Madhya Pradesh Forest Department, Dhar Forest Division",
+      "note": "We know of no ticket counter or online booking. Ask the forest office in Dhar or Sardarpur. Madhya Pradesh Tourism can help you find the right office on 1800 233 7777.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.freepressjournal.in/indore/over-200-sq-km-of-kharmor-sanctuary-land-returned-to-farmers-in-mps-dhar",
+      "https://en.wikipedia.org/wiki/Sardarpur_Wildlife_Sanctuary",
+      "https://www.mptourism.com/media/media_category&type=1"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Never walk into the grass in the monsoon",
+    "Do not play bird calls",
+    "Ask farmers before you step into a field",
+    "Do not share the location of any florican you see"
+  ],
+  "confidence_notes": "Reports disagree on how much of the sanctuary is left after the 2025 change, from about 17 to 132 sq km, so we do not give a size, and the map point is approximate. We found no ticket price, visiting hours or rest house. Birds of prey in winter are a more realistic reason to come than the florican, and only for keen birdwatchers.",
+  "research_notes": "Older held-back draft brought up to date on 1 January 2027: full official name, covers and access added; open months, best months, walking type and the gate entry removed because nothing shows that the public is let in. The old gate entry listed Meghnagar (MGN), Indore Junction (INDB), Indore airport (IDR) and NH 47 from general map knowledge only. Position from Wikipedia (22.747, 74.913), Dhar district. National list still gives 348.12 sq km. Free Press Journal, 6 July 2025 (read in full): about 216 sq km turned into revenue land, 132 left. Wikipedia: about 16.82 sq km left. Area left null for that reason. 81 bird species is the 2021 survey figure; 24 more were reported in 2024. Floricans: 11 in 2019, 6 in 2020. A BNHS status report of 11 July 2026 is online (bnhs.org) but was not read. Red-necked Falcon and Short-toed Snake Eagle from the old draft were kept. No florican location given on purpose. MP Tourism number: seen in a summary of the official mptourism.com media page and used in finished Madhya Pradesh records. CHECKED 2027-01-01: BirdLife page removed from bird sources: it now gives a page-not-found error. Birds re-checked against the Free Press Journal survey story of 14 January 2021: 81 species, red-necked falcon, both harriers and short-toed snake eagle confirmed; Indian roller added. Position rests on Wikipedia alone and the boundary changed in 2025, so the point is now called approximate. No visitor rule found; access stays unclear."
+}

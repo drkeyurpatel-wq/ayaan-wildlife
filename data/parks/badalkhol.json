@@ -1,0 +1,238 @@
+{
+  "slug": "badalkhol",
+  "name": "Badalkhol Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary (1975)"
+  ],
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Badalkhol Wildlife Sanctuary"
+    }
+  ],
+  "state": "Chhattisgarh",
+  "districts": [
+    "Jashpur"
+  ],
+  "center": {
+    "lat": 22.93,
+    "lng": 83.82
+  },
+  "area_sq_km": 104.45,
+  "established": 1975,
+  "access": {
+    "status": "unclear",
+    "note": "The district lists this as a place to visit, but we know of no gate, ticket or entry rule. Ask the forest office in Jashpur before you travel, and ask if elephants are nearby."
+  },
+  "alert": "Wild elephants use these forests, and people in Jashpur district have been killed by them in recent years. Ask the forest office before you set out, stay off forest paths and leave before dark.",
+  "summary": "Badalkhol is a small hill forest in Jashpur district, once the hunting ground of the local royal family. Sal trees cover much of it, and the Eib and Dorki rivers run past. People do come here in the hot months, but there is no safari that we know of, so speak to the forest office first. Wild elephants use these forests.",
+  "forest_types": [
+    "moist_deciduous",
+    "dry_deciduous"
+  ],
+  "forest_notes": "Moist and dry deciduous forest with a lot of sal, over low hills.",
+  "flagship_species": [
+    "Asian Elephant",
+    "Sloth Bear"
+  ],
+  "mammals": [
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Chinkara (Indian Gazelle)",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC"
+    },
+    {
+      "name": "Dhole",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura"
+      },
+      {
+        "name": "Indian Paradise Flycatcher",
+        "scientific": "Terpsiphone paradisi"
+      },
+      {
+        "name": "Brown Fish Owl",
+        "scientific": "Ketupa zeylonensis"
+      },
+      {
+        "name": "Jungle Owlet",
+        "scientific": "Glaucidium radiatum"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Badalkhol_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": "All tiger reserves and sanctuaries in Chhattisgarh close for the monsoon. In 2026 the closure ran from 16 June to 1 October.",
+    "best_months": [],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.amarujala.com/chhattisgarh/all-tiger-reserves-and-sanctuaries-in-chhattisgarh-closed-from-today-forest-safaris-banned-till-october-1-2026-06-16"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Sanctuary approach on the Jashpur to Ambikapur road",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Forest area, no marked zones"
+      ],
+      "nearest_railway": {
+        "name": "Ambikapur",
+        "code": "ABKP",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Ranchi Junction",
+        "code": "RNC",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Birsa Munda Airport, Ranchi",
+        "iata": "IXR",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Bagicha (about 15 km)"
+    }
+  ],
+  "safari": {
+    "types": [],
+    "first_step": "Ask the forest office in Jashpur whether you may go in, and ask if elephants are nearby.",
+    "slots": [],
+    "prices": [],
+    "extra_costs": "You need your own or a hired car.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Chhattisgarh Forest Department, Jashpur Forest Division",
+      "note": "We know of no ticket counter or online booking. Ask the forest office in Jashpur. The Chhattisgarh Tourism helpline on 1800 102 6415 can help you find the right office.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://jashpur.nic.in/en/tourist-place/badalkhol-abhyaran/",
+      "https://tourism.cgstate.gov.in/",
+      "https://moef.gov.in/uploads/2017/06/Badalkhol%20Wildlife%20Sanctuary%2C%20Chhattisgarh.pdf",
+      "https://telanganatoday.com/couple-killed-in-elephant-attack-in-balrampur-2nd-case-in-chhattisgarh-in-3-days"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Forest Department houses, Kurhatipana",
+        "address": "Kurhatipana village, inside the sanctuary, Jashpur district",
+        "phone": null,
+        "website": null,
+        "note": "Named by the district website. Ask the forest office in Jashpur whether they are open to visitors."
+      }
+    ],
+    "sources": [
+      "https://jashpur.nic.in/en/tourist-place/badalkhol-abhyaran/"
+    ]
+  },
+  "rules": [
+    "Ask the forest office before you enter",
+    "If elephants are near, turn back and give them a wide berth",
+    "Leave before dark"
+  ],
+  "confidence_notes": "The district page is some years old, so entry rules, the forest houses and road conditions all need a call first. We could not confirm a fee, opening hours or a guide. Ranchi railway station is about 150 km from Jashpur town. Closing and opening dates can shift with the rains.",
+  "research_notes": "Position from Wikipedia (22.96, 83.92), close to an iFoundButterflies point (22.8960, 83.9158), both in Jashpur district; internationalparks.org gives 22.65, 83.60, treated as an outlier. Access set to permission because the district website (read in full) lists it as a tourist place, says tourists come in the summer holidays and names forest houses at Kurhatipana; the permission step itself is our inference from it being a forest department sanctuary. Open months are the statewide season outside the monsoon closure, not a Badalkhol notice. Best months follow other Chhattisgarh records. Species from Wikipedia; it also lists tiger, left out because no recent record was seen. Elephant: Wikipedia, district page photos, and it is part of the Surguja-Jashpur elephant reserve per Sanctuary Asia (summary only). Barred owlet on Wikipedia taken as Jungle Owlet. Station codes and airport from finished records or general knowledge. Jashpur forest office confirmed: the 2016 notification names the Divisional Forest Officer, Jashpur. Helpline from finished Chhattisgarh records; only a customer-care directory was seen confirming it today, so check it on the official site. CHECKED 2027-01-01: Access changed from permission to unclear: no source says a permit is needed or given; the old status was inference. Open and best months removed: they were a statewide guess, not sourced for this place. Centre moved from 22.96, 83.92 (on the eastern edge) to 22.93, 83.82, the middle of the boundary points in the draft eco-sensitive zone notification of 2016 (22.874 to 22.991 N, 83.736 to 83.932 E). Elephant alert added: the notification says migratory elephants use the sanctuary, and PTI (June 2026) lists Jashpur among the districts worst hit by elephant conflict. No 2026 death inside Badalkhol was found."
+}

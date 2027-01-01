@@ -1,0 +1,346 @@
+{
+  "slug": "chitrangudi",
+  "name": "Chitrangudi Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Ramsar wetland (No. 2491)"
+  ],
+  "state": "Tamil Nadu",
+  "districts": [
+    "Ramanathapuram"
+  ],
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Chitrangudi Bird Sanctuary"
+    }
+  ],
+  "access": {
+    "status": "unclear",
+    "note": "No official entry rule is published. One travel guide says you may need the Forest Department's leave. Ring the Wildlife Warden's office on 04567-230079 first."
+  },
+  "center": {
+    "lat": 9.32,
+    "lng": 78.49
+  },
+  "area_sq_km": 0.48,
+  "established": 1989,
+  "summary": "A village irrigation tank near Mudukulathur, known for pelicans, storks, herons and ibises in a wet winter. It has not filled for some years, and it was dry and empty of birds in late December 2026. No official visiting hours or entry rules are published, so ask the forest office before you go.",
+  "forest_types": [
+    "wetland",
+    "thorn_scrub"
+  ],
+  "forest_notes": "A crescent-shaped village tank with babul and mesquite trees, and tamarind, neem and palmyra along the bank.",
+  "flagship_species": [
+    "Spot-billed Pelican",
+    "Painted Stork",
+    "Asian Openbill"
+  ],
+  "mammals": [],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 122,
+    "resident": [
+      {
+        "name": "Spot-billed Pelican",
+        "scientific": "Pelecanus philippensis"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Glossy Ibis",
+        "scientific": "Plegadis falcinellus"
+      },
+      {
+        "name": "Red-naped Ibis",
+        "scientific": "Pseudibis papillosa"
+      },
+      {
+        "name": "Eurasian Spoonbill",
+        "scientific": "Platalea leucorodia"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Grey Heron",
+        "scientific": "Ardea cinerea"
+      },
+      {
+        "name": "Purple Heron",
+        "scientific": "Ardea purpurea"
+      },
+      {
+        "name": "Black-crowned Night Heron",
+        "scientific": "Nycticorax nycticorax"
+      },
+      {
+        "name": "Little Egret",
+        "scientific": "Egretta garzetta"
+      },
+      {
+        "name": "Great Egret",
+        "scientific": "Ardea alba"
+      },
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      },
+      {
+        "name": "Knob-billed Duck",
+        "scientific": "Sarkidiornis melanotos"
+      },
+      {
+        "name": "Grey-headed Swamphen",
+        "scientific": "Porphyrio poliocephalus"
+      },
+      {
+        "name": "Pheasant-tailed Jacana",
+        "scientific": "Hydrophasianus chirurgus"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Mongolia, Tibet and Ladakh",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Wigeon",
+        "scientific": "Mareca penelope",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Garganey",
+        "scientific": "Spatula querquedula",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Wood Sandpiper",
+        "scientific": "Tringa glareola",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blue-tailed Bee-eater",
+        "scientific": "Merops philippinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern India",
+        "flyway": null
+      },
+      {
+        "name": "Barn Swallow",
+        "scientific": "Hirundo rustica",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas and northern Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://peerj.com/articles/18899",
+      "https://tamilnadutourisminfo.com/chitrangudi-bird-sanctuary/",
+      "https://en.wikipedia.org/wiki/Chitrangudi_Bird_Sanctuary",
+      "https://www.dinamalar.com/news/tamil-nadu-district-news-ramanathapuram/chithirangudi-bird-sanctuary/4416345"
+    ]
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": "One travel guide says it is open all year, but no official page confirms this. After good rain, water birds come from about November to March. The tank holds water only when enough rain falls.",
+    "best_months": [],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.dinamalar.com/news/tamil-nadu-district-news-ramanathapuram/chithirangudi-bird-sanctuary/4416345",
+      "https://tamilnadutourisminfo.com/chitrangudi-bird-sanctuary/",
+      "https://en.wikipedia.org/wiki/Chitrangudi_Bird_Sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Chitrangudi village tank",
+      "lat": 9.32,
+      "lng": 78.49,
+      "zones": [
+        "Tank bank"
+      ],
+      "nearest_railway": {
+        "name": "Paramakkudi",
+        "code": "PMK",
+        "distance_km": 34
+      },
+      "nearest_airport": {
+        "name": "Madurai",
+        "iata": "IXM",
+        "distance_km": 96
+      },
+      "highway": "Local road from Mudukulathur",
+      "nearest_town": "Mudukulathur (about 5 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Ring the Wildlife Warden's office on 04567-230079 to ask if the tank has water and birds, and if you need leave to visit.",
+    "slots": [],
+    "prices": [],
+    "extra_costs": "No entry fee is published. You need a car or an auto from Mudukulathur.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Wildlife Warden, Gulf of Mannar Biosphere Reserve, Ramanathapuram, Tamil Nadu Forest Department",
+      "note": "There is no online booking and no ticket site. One guide says visitors may need the Forest Department's leave, so ring the Wildlife Warden's office on 04567-230079 first. It looks after several sanctuaries, so give the name of the village.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://tamilnadutourisminfo.com/chitrangudi-bird-sanctuary/",
+      "https://en.wikipedia.org/wiki/Chitrangudi_Bird_Sanctuary",
+      "https://sivaganga.nic.in/tourist-place/vettangudi-bird-sanctuary/",
+      "https://www.forests.tn.gov.in/pages/view/BirdSanctuaries",
+      "https://www.dinamalar.com/news/tamil-nadu-district-news-ramanathapuram/chithirangudi-bird-sanctuary/4416345",
+      "https://www.dinamalar.com/news/tamil-nadu-district-news-ramanathapuram/chithirangudi-sanctuary-waterfall-canal-is-deserted-without-the-presence-of-birds/4315119"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "PWD Rest House, Mudukulathur",
+        "address": "Mudukulathur, Ramanathapuram district",
+        "phone": null,
+        "website": null,
+        "note": "Government rest house named in travel guides. Ask in advance, as rooms are not promised to visitors."
+      },
+      {
+        "name": "Forest Rest House, Sayalgudi",
+        "address": "Sayalgudi, Ramanathapuram district",
+        "phone": null,
+        "website": null,
+        "note": "Forest Department rest house. Ask the Wildlife Warden first."
+      }
+    ],
+    "sources": [
+      "https://tamilnadutourisminfo.com/chitrangudi-bird-sanctuary/",
+      "https://en.wikipedia.org/wiki/Chitrangudi_Bird_Sanctuary"
+    ]
+  },
+  "rules": [
+    "Stay on the bank and keep well back from trees with birds on them",
+    "Speak softly and keep children close to the water's edge",
+    "Keep dogs away from the tank",
+    "Take all plastic back with you"
+  ],
+  "confidence_notes": "No visiting hours or fee are published, and guides differ on whether you need the forest office's leave. News reports in September and December 2026 said the channel that feeds the tank is choked and the birds have stopped coming. The bird list here is from a survey in 2022-23. Kanjirankulam is close by, so ask about both tanks in one call.",
+  "research_notes": "POSITION: 9.3228/78.4867 on Wikipedia, 9 deg 19' N 78 deg 28' E in PeerJ 18899, and 9.33/78.48 on BirdLife for both tanks together; all in Mudukulathur taluk, Ramanathapuram. AREA: 47.63 ha in the forest and research sources; a Ramsar listing shows 260.5 ha, not explained. ACCESS: unclear. Wikipedia and a private guide updated February 2026 say it is open all year, but the same guide says permission may be needed, and no official page on entry was opened. If an official page confirms open entry, set open months to all year and drop the access field. DISTANCES: Paramakkudi 34 km and Madurai airport 96 km from tamilnadutourisminfo.com; 110 to 120 km to Madurai on others. Mudukulathur is 4 km on one line and 10 km on another; BirdLife says about 5 km. STAYS: both rest houses are from older guides and may no longer take visitors. Species list and total are from a one-year survey, April 2022 to March 2023 (PeerJ 18899, read in full). Months, origin and flyway of winter birds are general reference details, not from the survey. Phone 04567-230079 is on the Sivaganga district page (Vettangudi, same warden) and on old university pages; the spelling of the office address differs, so no address is given. Ramsar pages could not be opened from India or elsewhere outside two countries until 4 January 2027. CHECKED 1 January 2027. Alert, summary and season rewritten from two Dinamalar reports (read, Tamil): 5 September 2026 and 29 December 2026. Both say the tank has not filled for some years and no birds come. The Forest Department still keeps up a viewing shelter. Best months removed, as the usual season is failing. Forest Department page (read) lists it, Ramsar site, no visitor rules. Take the alert out once the tank fills again. PHONE: 04567-230079 is also on the Ramanathapuram district who's who page for the Wildlife Warden (seen as a summary).",
+  "alert": "The tank was dry and had no water birds in late December 2026, in what should be the best season. Do not make a special trip before you ring the forest office."
+}

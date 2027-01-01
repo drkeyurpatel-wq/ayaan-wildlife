@@ -1,0 +1,288 @@
+{
+  "slug": "kaimur",
+  "name": "Kaimur Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Bihar",
+  "districts": [
+    "Kaimur",
+    "Rohtas"
+  ],
+  "center": {
+    "lat": 25.05,
+    "lng": 83.5
+  },
+  "area_sq_km": 1504.96,
+  "established": 1979,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Kaimur Wildlife Sanctuary"
+    }
+  ],
+  "summary": "Bihar's largest sanctuary, a high plateau of dry forest cut by gorges and waterfalls. Families come in the rains for Karkatgarh, Tutla Bhawani, Telhar Kund and other falls. Leopards, sloth bears and deer live in the forest, and the state wants to make it a tiger reserve. There is no jeep safari yet.",
+  "forest_types": [
+    "dry_deciduous"
+  ],
+  "forest_notes": "Dry mixed forest, sal, salai and bamboo on the Kaimur and Rohtas plateaus.",
+  "flagship_species": [
+    "Indian Leopard",
+    "Sloth Bear"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Four-horned Antelope",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN"
+    }
+  ],
+  "reptiles_and_others": [
+    "Crocodiles in the Karmanasa river",
+    "Indian rock python",
+    "Cobra",
+    "Krait"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "Indian Paradise Flycatcher",
+        "scientific": "Terpsiphone paradisi"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kaimur_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "closed_period": "No yearly closing dates are published. Forest staff shut the waterfalls to visitors when the water is too strong. From March to May the falls are weak and it is very hot.",
+    "best_months": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://tourism.bihar.gov.in/en/destinations/kaimur/karakatgarh",
+      "https://tourism.bihar.gov.in/en/circuits/eco-circuit",
+      "https://en.wikipedia.org/wiki/Kaimur_Wildlife_Sanctuary",
+      "https://news4nation.com/bihar/sasaram/tutla-bhawani-waterfall-in-spate-entry-of-tourists-banned-due-to-threat-to-life-914418"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Karkatgarh waterfall, Chainpur",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Kaimur district"
+      ],
+      "nearest_railway": {
+        "name": "Bhabua Road",
+        "code": "BBU",
+        "distance_km": null
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Varanasi",
+        "iata": "VNS",
+        "distance_km": null
+      },
+      "highway": "From NH 19 at Mohania through Bhabua and Chainpur",
+      "nearest_town": "Bhabua"
+    },
+    {
+      "name": "Tutla Bhawani waterfall, Tilothu",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Rohtas district"
+      ],
+      "nearest_railway": {
+        "name": "Sasaram",
+        "code": "SSM",
+        "distance_km": null
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Varanasi",
+        "iata": "VNS",
+        "distance_km": null
+      },
+      "highway": "From NH 19 at Sasaram",
+      "nearest_town": "Sasaram"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Karkatgarh waterfall",
+        "time": "06:00–18:00",
+        "months": "Jun–Feb",
+        "note": "Strongest in July and August."
+      },
+      {
+        "name": "Tutla Bhawani waterfall",
+        "time": "06:00–18:00",
+        "months": "Jun–Feb",
+        "note": "There is a temple beside the falls."
+      },
+      {
+        "name": "Kashish waterfall",
+        "time": "06:00–18:00",
+        "months": "Jun–Feb",
+        "note": "A tall fall in Rohtas district."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, Karkatgarh and Kashish waterfalls",
+        "indian_inr": 0,
+        "foreigner_inr": null,
+        "note": "Bihar Tourism lists entry as free. Parking and local rides cost extra.",
+        "as_of": "Bihar Tourism website, seen January 2027"
+      },
+      {
+        "item": "Entry, Tutla Bhawani waterfall",
+        "indian_inr": 30,
+        "foreigner_inr": null,
+        "note": "From a newspaper. Bihar Tourism's own pages say ₹10 or free, so carry small change.",
+        "as_of": "June 2026 news report"
+      }
+    ],
+    "extra_costs": "Taxi or auto from Bhabua for Karkatgarh, or from Sasaram for Tutla Bhawani.",
+    "advance_booking_window": null,
+    "first_step": "Pick one side. Stay in Bhabua for Karkatgarh, or in Sasaram for Tutla Bhawani, and hire a taxi for the day.",
+    "booking": {
+      "official_url": null,
+      "authority": "Bihar Department of Environment, Forest and Climate Change, Kaimur and Rohtas divisions",
+      "note": "No booking is needed for the waterfalls. There is no official safari booking, so ignore any site that sells a Kaimur tiger safari. Ask the forest office before going beyond the waterfall areas.",
+      "online": false,
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://tourism.bihar.gov.in/en/destinations/kaimur/karakatgarh",
+      "https://tourism.bihar.gov.in/en/circuits/eco-circuit",
+      "https://www.insightsonindia.com/2025/12/31/kaimur-wildlife-sanctuary-2/",
+      "https://www.prabhatkhabar.com/state/bihar/sasaram/action-against-picnics-kaimur-wildlife-sanctuary",
+      "https://indianmasterminds.com/news/kaimur-waterfalls-ban-bihar-230423/",
+      "https://www.prabhatkhabar.com/state/bihar/bihar-top-5-tourist-places-summer-vacation-kakolat-waterfall-valmiki-tiger-reserve-rajgir"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "Hotel Kohinoor",
+        "address": "Bhabua, Kaimur district",
+        "phone": null,
+        "website": null,
+        "note": "Named on the Bihar Tourism page for Karkatgarh."
+      },
+      {
+        "name": "Hotel Aryavart",
+        "address": "Ramgarh Road, Mohania, Kaimur district",
+        "phone": null,
+        "website": null,
+        "note": "Near the highway and Bhabua Road station."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://tourism.bihar.gov.in/en/destinations/kaimur/karakatgarh"
+    ]
+  },
+  "rules": [
+    "No picnics, cooking, fires or plastic bags",
+    "Stay out of the water at Karkatgarh, as crocodiles live in the river",
+    "Never swim or stand below a waterfall in the rains",
+    "Stay behind the railings and off wet rocks",
+    "Do not go into the forest without permission",
+    "Leave before dark"
+  ],
+  "confidence_notes": "Water can rise suddenly after rain in the hills, and visitors have had to be rescued at Tutla Bhawani. Keep children well back, and leave at once if the water turns muddy. The forest department has banned picnics, cooking and fires in the sanctuary, with extra staff at New Year. The falls are far apart, so do not try to see them all in one day.",
+  "research_notes": "POSITION: Wikipedia 25.05,83.50, on the plateau in Kaimur district south of Bhabua. Waterfall coordinates not found, so left null. TIGER RESERVE: NTCA in-principle approval; Bihar approved a revised proposal in late December 2025; a November 2024 Rajya Sabha answer lists it among approved sites; no final notification found by 1 January 2027, so it is not called a tiger reserve. TIGER: passing animals only, chance set to rare. HOURS AND FREE ENTRY from the Bihar Tourism eco-circuit page, undated. Telhar Kund has its own Bihar Tourism page, not read. Hotels are on the Bihar Tourism page; its phone number lacks an area code, so left out. BIRDS: Wikipedia's wetland list is unsourced and left out. Roads and VNS airport are general knowledge. PAST MAOIST ACTIVITY in Rohtas: no 2026 report seen either way. CHECKED 1 JANUARY 2027:\n- News found: the forest department bans picnics, cooking, fires, polythene and stunt videos at falls in the sanctuary (Indian Masterminds, 2026; Prabhat Khabar, New Year 2027). Added to the rules.\n- Crocodile warning added for Karkatgarh, which the state is developing as a crocodile reserve.\n- Tutla Bhawani fee added: 30 rupees in a June 2026 newspaper, against 10 or free on Bihar Tourism pages.\n- Closures and rescues at Tutla Bhawani after rain added.\n- Still no final tiger reserve notification found."
+}

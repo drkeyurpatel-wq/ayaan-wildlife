@@ -1,0 +1,210 @@
+{
+  "slug": "chintamoni-kar",
+  "name": "Chintamoni Kar Wildlife Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [],
+  "state": "West Bengal",
+  "districts": [
+    "South 24 Parganas"
+  ],
+  "center": {
+    "lat": 22.43,
+    "lng": 88.4
+  },
+  "area_sq_km": 0.07,
+  "established": 1982,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Chintamoni Kar Wildlife Sanctuary"
+    }
+  ],
+  "summary": "A pocket of old mango orchard and bamboo at Narendrapur, on the southern edge of Kolkata. Local people still call it Kayaler Bagan. It is tiny, but its shady paths are full of woodpeckers, owls, orioles, butterflies and orchids. It makes an easy half-day walk for a family, with no vehicle safari.",
+  "forest_types": [
+    "moist_deciduous"
+  ],
+  "forest_notes": "An old orchard gone wild, with huge mango trees, bamboo, ferns and orchids.",
+  "flagship_species": [
+    "Brown Fish Owl",
+    "Orange-headed Thrush"
+  ],
+  "mammals": [],
+  "reptiles_and_others": [
+    "Blue Mormon and other butterflies",
+    "Common Jezebel butterfly",
+    "Many kinds of spider"
+  ],
+  "birds": {
+    "species_count": 150,
+    "resident": [
+      {
+        "name": "Brown Fish Owl",
+        "scientific": "Ketupa zeylonensis"
+      },
+      {
+        "name": "Orange-headed Thrush",
+        "scientific": "Geokichla citrina"
+      },
+      {
+        "name": "Stork-billed Kingfisher",
+        "scientific": "Pelargopsis capensis"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Fulvous-breasted Woodpecker",
+        "scientific": "Dendrocopos macei"
+      },
+      {
+        "name": "Streak-throated Woodpecker",
+        "scientific": "Picus xanthopygaeus"
+      },
+      {
+        "name": "Rufous Woodpecker",
+        "scientific": "Micropternus brachyurus"
+      },
+      {
+        "name": "Black-hooded Oriole",
+        "scientific": "Oriolus xanthornus"
+      },
+      {
+        "name": "Common Emerald Dove",
+        "scientific": "Chalcophaps indica"
+      },
+      {
+        "name": "Shikra",
+        "scientific": "Accipiter badius"
+      },
+      {
+        "name": "Little Spiderhunter",
+        "scientific": "Arachnothera longirostra"
+      },
+      {
+        "name": "Rufous Treepie",
+        "scientific": "Dendrocitta vagabunda"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chintamoni_Kar_Bird_Sanctuary",
+      "https://indiwildlife.blogspot.com/2025/12/chintamoni-kar-bird-sanctuary-kolkata.html"
+    ]
+  },
+  "season": {
+    "open_months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "West Bengal closes its sanctuaries to visitors from 16 June to 15 September. Some guides say this one stays open all year, so ask before a monsoon visit.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.millenniumpost.in/bengal/tourist-activities-in-natl-parks-wildlife-sanctuaries-suspended-for-3-months-568005",
+      "https://indiwildlife.blogspot.com/2025/12/chintamoni-kar-bird-sanctuary-kolkata.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Narendrapur entrance",
+      "lat": 22.4295,
+      "lng": 88.4007,
+      "zones": [
+        "Forest paths on foot"
+      ],
+      "nearest_railway": {
+        "name": "Narendrapur",
+        "code": null,
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Sealdah (Kolkata)",
+        "code": "SDAH",
+        "distance_km": 15
+      },
+      "nearest_airport": {
+        "name": "Kolkata (Netaji Subhas Chandra Bose)",
+        "iata": "CCU",
+        "distance_km": 25
+      },
+      "highway": "Through Garia from the EM Bypass",
+      "nearest_town": "Narendrapur, about 20 km from central Kolkata"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Day visit",
+        "time": "07:00–17:00",
+        "months": "Mid-September to mid-June",
+        "note": "Unofficial hours from visitor guides. Come before 10 am for birds. Allow about two hours."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": 100,
+        "foreigner_inr": null,
+        "note": "Other reports give ₹50 or ₹120, so carry extra cash.",
+        "as_of": "State list of 2023-24, charged again since September 2026"
+      }
+    ],
+    "extra_costs": "Auto or taxi from Garia or Narendrapur station.",
+    "advance_booking_window": null,
+    "first_step": "Take the metro or a local train to Garia or Narendrapur, then an auto to the gate.",
+    "booking": {
+      "official_url": null,
+      "authority": "West Bengal Forest Department, South 24 Parganas Division",
+      "note": "No booking is needed for a day visit. Tickets are sold at the gate.",
+      "online": false,
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://kolkatatourism.travel/chintamani-kar-bird-sanctuary-kolkata",
+      "https://www.millenniumpost.in/bengal/hike-in-rates-jungle-trips-to-cost-more-from-now-532779",
+      "https://www.millenniumpost.in/bengal/bengal-forests-reopen-for-tourists-after-monsoon-break-entry-fee-restored-676286",
+      "https://indiwildlife.blogspot.com/2025/12/chintamoni-kar-bird-sanctuary-kolkata.html",
+      "https://kolleruap.blogspot.com/2025/09/chintamoni-kar-bird-sanctuary-ckbs.html"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Stay on the paths",
+    "No picnics or loud music",
+    "Do not use recorded bird calls",
+    "Do not touch nests, orchids or butterflies",
+    "Carry water and take your litter home"
+  ],
+  "confidence_notes": "Hours come from visitor guides, and reports of the ticket price differ, so reach the gate before 3 pm with some extra cash. Snakes live here and some paths are narrow. Wear closed shoes and keep small children beside you. Bring mosquito repellent.",
+  "research_notes": "POSITION: Wikipedia 22.4295,88.4007, matches Narendrapur. YEAR: list and Wikipedia 1982; Wildlife Wing page says notified 8 September 2004 as Narendrapur Wildlife Sanctuary and renamed 21 October 2005. OFFICIAL PAGE https://www.wildbengal.com/chintamonikar-wls.php gave 7 am to 5 pm throughout the year but was a dead page when opened on 2027-01-01; text known only from an excerpt. CLOSURE: state monsoon order is for all parks and sanctuaries; whether it is applied here is not confirmed, so the careful version is used. FEE ₹100 on Kolkata Tourism and in state list; ₹120 in a February 2026 traveller blog. WEEKLY closing day: none found. Airport 25 km and 150 species from a blog. Snakes and mosquito advice is general. Narendrapur station code not confirmed. SECOND CHECK 2027-01-01: The old forest page gives a 404 error with and without www, so it was removed from the sources. Hours now rest on 2025 blogs (7 to 5 in one, 7 to 5:30 in another) and a Kolkata listing (from 6 am in summer). Fee conflict widened: ₹50 on two pages, ₹100 on two, ₹120 on one. No 2026 notice on closure or reopening names this sanctuary."
+}

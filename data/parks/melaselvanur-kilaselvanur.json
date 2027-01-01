@@ -1,0 +1,317 @@
+{
+  "slug": "melaselvanur-kilaselvanur",
+  "name": "Melaselvanur-Kilaselvanur Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [],
+  "state": "Tamil Nadu",
+  "districts": [
+    "Ramanathapuram"
+  ],
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Melaselvanur-Kilaselvanur Bird Sanctuary"
+    }
+  ],
+  "access": {
+    "status": "unclear",
+    "note": "No entry rules or hours are published for these village tanks. Ring the Wildlife Warden's office on 04567-230079 before you travel."
+  },
+  "center": {
+    "lat": 9.22,
+    "lng": 78.55
+  },
+  "area_sq_km": 5.93,
+  "established": 2010,
+  "summary": "Two village tanks near Sayalgudi that together make the largest bird sanctuary in Ramanathapuram district. Pelicans, painted storks, openbills, ibises and egrets gather here after good rain, but few had come by the end of November 2026. No visiting hours or entry rules are published, so ask the forest office before you go.",
+  "forest_types": [
+    "wetland",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Shallow, seasonal village tanks with babul and mesquite trees.",
+  "flagship_species": [
+    "Painted Stork",
+    "Spot-billed Pelican",
+    "Asian Openbill"
+  ],
+  "mammals": [],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 117,
+    "resident": [
+      {
+        "name": "Spot-billed Pelican",
+        "scientific": "Pelecanus philippensis"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Glossy Ibis",
+        "scientific": "Plegadis falcinellus"
+      },
+      {
+        "name": "Red-naped Ibis",
+        "scientific": "Pseudibis papillosa"
+      },
+      {
+        "name": "Eurasian Spoonbill",
+        "scientific": "Platalea leucorodia"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Grey Heron",
+        "scientific": "Ardea cinerea"
+      },
+      {
+        "name": "Purple Heron",
+        "scientific": "Ardea purpurea"
+      },
+      {
+        "name": "Black-crowned Night Heron",
+        "scientific": "Nycticorax nycticorax"
+      },
+      {
+        "name": "Little Egret",
+        "scientific": "Egretta garzetta"
+      },
+      {
+        "name": "Great Egret",
+        "scientific": "Ardea alba"
+      },
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      },
+      {
+        "name": "Knob-billed Duck",
+        "scientific": "Sarkidiornis melanotos"
+      },
+      {
+        "name": "Grey-headed Swamphen",
+        "scientific": "Porphyrio poliocephalus"
+      },
+      {
+        "name": "Pheasant-tailed Jacana",
+        "scientific": "Hydrophasianus chirurgus"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Garganey",
+        "scientific": "Spatula querquedula",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Little Stint",
+        "scientific": "Calidris minuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Arctic Russia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Wood Sandpiper",
+        "scientific": "Tringa glareola",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blue-tailed Bee-eater",
+        "scientific": "Merops philippinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern India",
+        "flyway": null
+      },
+      {
+        "name": "Barn Swallow",
+        "scientific": "Hirundo rustica",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas and northern Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://peerj.com/articles/18899",
+      "https://agritech.tnau.ac.in/forestry/forestry_ecotourism_mela.html",
+      "https://en.wikipedia.org/wiki/Melaselvanur-Kilaselvanur_Bird_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": "No visiting season is published. Water birds are here mainly from October to February, and only when the tanks have filled.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://agritech.tnau.ac.in/forestry/forestry_ecotourism_mela.html",
+      "https://peerj.com/articles/18899",
+      "https://www.dinamalar.com/news/tamil-nadu-district-news-ramanathapuram/there-is-less-inflow-of-exotic-birds-to-the-melachellavanur-sanctuary/4390263"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Melaselvanur village tanks",
+      "lat": 9.22,
+      "lng": 78.55,
+      "zones": [
+        "Tank bank"
+      ],
+      "nearest_railway": {
+        "name": "Ramanathapuram",
+        "code": "RMD",
+        "distance_km": 45
+      },
+      "nearest_airport": {
+        "name": "Madurai",
+        "iata": "IXM",
+        "distance_km": 130
+      },
+      "highway": "Local roads from Sayalgudi",
+      "nearest_town": "Sayalgudi (about 12 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Ring the Wildlife Warden's office on 04567-230079 to ask if visitors are welcome and if the tanks have water.",
+    "slots": [],
+    "prices": [],
+    "extra_costs": "No entry fee is published.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Wildlife Warden, Gulf of Mannar Biosphere Reserve, Ramanathapuram, Tamil Nadu Forest Department",
+      "note": "There is no online booking and no ticket site. Ring the Wildlife Warden's office on 04567-230079 before you travel. The office is in Ramanathapuram and looks after several sanctuaries, so give the name of the village.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://agritech.tnau.ac.in/forestry/forestry_ecotourism_mela.html",
+      "https://en.wikipedia.org/wiki/Melaselvanur-Kilaselvanur_Bird_Sanctuary",
+      "https://sivaganga.nic.in/tourist-place/vettangudi-bird-sanctuary/",
+      "https://www.forests.tn.gov.in/pages/view/BirdSanctuaries",
+      "https://www.dinamalar.com/news/tamil-nadu-district-news-ramanathapuram/there-is-less-inflow-of-exotic-birds-to-the-melachellavanur-sanctuary/4390263"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Stay on the bank and keep well back from trees with birds on them",
+    "Speak softly and keep children close to the water's edge",
+    "Keep dogs away from the tank",
+    "Take all plastic back with you"
+  ],
+  "confidence_notes": "Nothing official says whether visitors can simply walk up to the tanks, and no hours or fee are published. A news report at the end of November 2026 said rain was short and birds were turning back for lack of water. Ring the Wildlife Warden's office first. Simple lodges are in Sayalgudi, and Ramanathapuram has more choice.",
+  "research_notes": "NAME: also written Melselvanoor-Kelselvanoor, Mela Selvanoor and Keela Selvanoor. POSITION: 9.2156/78.5519 on Wikipedia; PeerJ 18899 gives 9 deg 12' to 13' N, 78 deg 32' to 34' E, so the point sits inside that range, in Ramanathapuram district. YEAR: 2010 on the national list; 1998 on Wikipedia and older guides. AREA: 593.08 ha; PeerJ gives a 429.15 ha farmed area served. ACCESS: a university eco-tourism page gives a best season and lodging, but no page states an entry rule, so unclear. Largest in the district follows from the areas of the five sanctuaries in PeerJ. Station 45 km and airport 130 km from the university page; lodges there are not named, so none is listed. Species list and total are from a one-year survey, April 2022 to March 2023 (PeerJ 18899, read in full). Months, origin and flyway of winter birds are general reference details, not from the survey. Phone 04567-230079 is on the Sivaganga district page (Vettangudi, same warden) and on old university pages; the spelling of the office address differs, so no address is given. Ramsar pages could not be opened from India or elsewhere outside two countries until 4 January 2027. CHECKED 1 January 2027. Added the Dinamalar report of 30 November 2026 (read, Tamil): fewer birds, too little water, season October to February. Forest Department page (read): 593 ha, 2010, no visitor rules. Still the largest in the district: the Dhanushkodi flamingo sanctuary of 2025 is 524.7 ha. PHONE: 04567-230079 is also on the Ramanathapuram district who's who page for the Wildlife Warden (seen as a summary)."
+}

@@ -1,0 +1,178 @@
+{
+  "slug": "kusheshwar-asthan",
+  "name": "Kusheshwar Asthan Bird Wildlife Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [],
+  "state": "Bihar",
+  "districts": [
+    "Darbhanga"
+  ],
+  "center": {
+    "lat": 25.83,
+    "lng": 86.3
+  },
+  "area_sq_km": 29.21,
+  "established": 1994,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Kusheshwar Asthan Bird Wildlife Sanctuary"
+    }
+  ],
+  "summary": "A low, flooded landscape of ponds and marshes around a famous Shiva temple, in the far south-east of Darbhanga district. Waterbirds feed here among the villages in winter. People live and farm across the sanctuary, so it feels like countryside more than a park. Come for the temple and a quiet look at the water.",
+  "forest_types": [
+    "wetland",
+    "grassland"
+  ],
+  "forest_notes": "Shallow waterlogged land, ponds and grass fed by monsoon floods from the Kamla river.",
+  "flagship_species": [
+    "Lesser Adjutant"
+  ],
+  "mammals": [],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Lesser Adjutant",
+        "scientific": "Leptoptilos javanicus"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Grey Heron",
+        "scientific": "Ardea cinerea"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Tibet, Mongolia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/kusheshwarsthan-iba-india",
+      "https://tourism.bihar.gov.in/en/destinations/darbhanga/kusheshwar-asthan",
+      "https://en.wikipedia.org/wiki/Kusheshwar_Asthan_Bird_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "No official closing dates are given. Floods can cut roads and villages from June to September.",
+    "best_months": [
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://tourism.bihar.gov.in/en/destinations/darbhanga/kusheshwar-asthan",
+      "https://en.wikipedia.org/wiki/Kusheshwar_Asthan_Bird_Sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Kusheshwar Asthan temple and lake",
+      "lat": 25.83,
+      "lng": 86.3,
+      "zones": [
+        "Temple",
+        "Lake edge"
+      ],
+      "nearest_railway": null,
+      "major_railway": {
+        "name": "Darbhanga Junction",
+        "code": "DBG",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Darbhanga",
+        "iata": "DBR",
+        "distance_km": null
+      },
+      "highway": "Road from Darbhanga through Biraul",
+      "nearest_town": "Kusheshwar Asthan"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Lake-side birdwatching",
+        "time": null,
+        "months": "Nov–Feb",
+        "note": "Go once the morning fog lifts."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "Bus or hired car from Darbhanga. A car is easier, as you can stop where you see birds.",
+    "advance_booking_window": null,
+    "first_step": "Hire a car in Darbhanga for the day and ask the driver which lakes still have water.",
+    "booking": {
+      "official_url": null,
+      "authority": "Bihar Department of Environment, Forest and Climate Change, Darbhanga",
+      "note": "No ticket or booking is confirmed for the bird areas. No official boat service is confirmed, so do not rely on one.",
+      "online": false,
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://tourism.bihar.gov.in/en/destinations/darbhanga/kusheshwar-asthan",
+      "https://datazone.birdlife.org/site/factsheet/kusheshwarsthan-iba-india"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Do not buy wild birds, alive or cooked",
+    "Ask before crossing fields and ponds",
+    "Keep back from feeding flocks",
+    "Dress modestly at the temple"
+  ],
+  "confidence_notes": "Some years there are few birds, because the wetlands have shrunk and trapping was common. Old guides promise Siberian cranes, but that bird no longer comes to India. The temple gets very crowded on Mondays in the month of Shravan and at Shivaratri. Stay in Darbhanga, where hotels are easier to find.",
+  "research_notes": "ACCESS left open because the temple and villages are public and Bihar Tourism promotes the lake; no separate sanctuary entrance known. POSITION: Wikipedia 25.8314,86.3042, which fits about 60 km from Darbhanga. BirdLife and KBA give 26.1667,86.0417, only about 15 km from Darbhanga, which does not fit their own text. AREA: list 29.21, others 29.17 to 29.32. BIRDS: Lesser Adjutant is the BirdLife trigger species; others from Wikipedia via travel writing. Siberian Crane left out as historic. Cultivation inside the sanctuary reported by Dainik Bhaskar. State waterbird count planned for February 2027. Temple crowd days and road through Biraul are general knowledge. CHECKED 1 JANUARY 2027:\n- Access left open: the temple, town and roads are public and Bihar Tourism promotes the place. No sanctuary ticket or gate found.\n- Dalmatian pelican removed, and bar-headed goose no longer a headline bird: both rest on Wikipedia quoting a travel site.\n- Position kept: Wikipedia's sanctuary and town points (25.83, 86.30 and 25.80, 86.29) agree and fit the 62 km road distance from Darbhanga; BirdLife's point does not.\n- No 2026 bird count found. Speakers at a local protest claimed migrating birds no longer come; unproved."
+}

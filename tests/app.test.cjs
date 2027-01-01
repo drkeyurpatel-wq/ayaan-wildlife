@@ -112,7 +112,7 @@ test("guides saved by an earlier version are carried over", async (p) => {
 test("map: lesser-known parks are dots until you filter, and known parks are named first", async (p) => {
   await p.setViewportSize({ width: 1360, height: 860 }); await p.goto(`${U}/?month=12`); await ready(p);
   const wide = () => p.evaluate(() => [...document.querySelectorAll(".mark.minor .pin")].map((e) => e.offsetWidth)), names = await p.locator(".mark:is(.lab-r, .lab-l, .lab-b, .lab-t) b").allTextContents();
-  ok((await wide()).length > 60 && (await wide()).every((w) => w === 9), "lesser-known parks should be dots"); ok(names.includes("Gir") && names.includes("Sundarbans"), `named: ${names}`);
+  ok((await wide()).length > 60 && (await wide()).every((w) => w === 8), "lesser-known parks should be dots"); ok(["Gir", "Sundarbans", "Ranthambore", "Kanha", "Kaziranga", "Corbett"].every((n) => names.includes(n)), `named: ${names}`);
   await p.selectOption("[name=animal]", "lion"); await p.waitForTimeout(300); ok((await wide()).length && (await wide()).every((w) => w >= 18), "dots should grow once few parks are left");
 });
 test("map: zoom survives a resize, and names follow a drag", async (p) => {
@@ -214,7 +214,7 @@ test("planner: right hours for the month, right first step, right clothes", asyn
   t = await plan("sultanpur", 1); ok(/Arrange entry first/.test(t) && !/sell out/.test(t), "Sultanpur is not a safari");
   t = await plan("sanjay-gandhi", 1); ok(!/woollen/.test(t), "woollen cap in Mumbai"); t = await plan("eravikulam", 1); ok(!/altitude/.test(t), "altitude tablets in Kerala");
   t = await plan("kanha", 1); ok(/woollen/.test(t), "no warm clothes for Kanha"); t = await plan("pin-valley", 1); ok(/off season/.test(t) && !/is closed/.test(t), "Pin Valley is not officially closed");
-  const names = (await p.locator("select >> nth=0").locator("option").allTextContents()).slice(1); ok(names.join() === [...names].sort((a, b) => a.localeCompare(b)).join(), "park menu is out of order");
+  const names = (await p.locator("select >> nth=0").locator("option").allTextContents()).slice(1); const place = (n) => n.slice(0, n.lastIndexOf(",")); ok(names.map(place).join() === names.map(place).sort((a, b) => a.localeCompare(b)).join(), "park menu is out of order");
 });
 test("planner: what is partly open, what to do first, what to wear, and warnings", async (p) => {
   const plan = async (park, m) => { await p.goto(`${U}/plan?park=${park}`); await p.waitForSelector(".verdict"); await p.selectOption("select >> nth=1", String(m)); return p.locator(".plan").textContent(); };
@@ -360,6 +360,30 @@ test("offline: saved guides open styled, by tapping and by address", async (p, c
   }
   await p.goto(`${U}/plan?park=gir`); await p.waitForSelector(".verdict");
   await p.goto(`${U}/parks/not-a-park`); ok(/not saved here/.test(await p.textContent("h1")), "no offline message for an unsaved page");
+});
+const RECORDS = require("node:fs").readdirSync(require("node:path").join(__dirname, "../data/parks")).map((f) => JSON.parse(require("node:fs").readFileSync(require("node:path").join(__dirname, "../data/parks", f), "utf8")));
+const way = (s) => RECORDS.filter((r) => r.access?.status === s);
+test("places that do not let visitors in say so, and are not offered as a trip", async (p) => {
+  const no = way("no_visits")[0], ask = way("unclear")[0], permit = way("permission")[0];
+  for (const [r, words] of [[no, "Not open to visitors"], [ask, "could not confirm"], [permit, "need a permit"]]) {
+    await p.goto(`${U}/parks/${r.slug}`); ok((await p.locator(".alert").first().textContent()).includes(words), `${r.slug} does not say "${words}"`);
+    ok(!/Not recorded|Not found|not known yet/.test(await p.textContent("main")), `${r.slug} shows an empty label`);
+  }
+  await p.goto(`${U}/parks/${no.slug}`); ok(!(await p.locator(".actions").count()), "a closed place offers a trip");
+  await p.goto(`${U}/plan`); const list = await p.locator("select").first().locator("option").evaluateAll((l) => l.map((o) => o.value)); ok(list.includes(ask.slug) && !list.includes(no.slug), "the planner offers a closed place");
+});
+test("the list can leave out places that do not let visitors in", async (p) => {
+  await p.goto(`${U}/`); await ready(p); ok((await count(p)) === COUNT, "not every place is listed");
+  await p.getByLabel("Only places that let visitors in").check(); const left = COUNT - way("no_visits").length - way("unclear").length; await until(p, (n) => document.querySelectorAll(".results li").length === n, left);
+  await p.reload(); await ready(p); await until(p, (n) => document.querySelectorAll(".results li").length === n, left); ok(await p.getByLabel("Only places that let visitors in").isChecked(), "the choice was lost");
+});
+test("search finds a guide by any official place it covers", async (p) => {
+  const both = RECORDS.find((r) => r.slug === "satpura"), name = both.covers.find((c) => /Bori/.test(c.name)).name;
+  await p.goto(`${U}/`); await ready(p); await p.fill("[name=q]", name); await p.waitForSelector(".results a[href='/parks/satpura']"); await until(p, () => document.querySelectorAll(".results li").length < 4);
+});
+test("no place has a cut-off name", async (p) => {
+  await p.goto(`${U}/`); await ready(p); const names = await p.locator(".r-name").allTextContents(), all = RECORDS.map((r) => r.name).join(" ").toLowerCase().split(/[^a-z']+/);
+  const bad = names.filter((n) => !/ islets$|\)$/.test(n)).filter((n) => { const last = n.toLowerCase().split(/[^a-z']+/).filter(Boolean).pop(); return last && !all.includes(last); }); ok(bad.length <= 4, `cut off: ${bad}`);
 });
 test("missing pages and bad addresses get a helpful page", async (p) => { const r = await p.goto(`${U}/parks/atlantis`); ok(r.status() === 404 && /No tracks/.test(await p.textContent("h1")), "default 404"); });
 

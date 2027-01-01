@@ -1,0 +1,250 @@
+{
+  "slug": "chincholi",
+  "name": "Chincholi Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Karnataka",
+  "districts": [
+    "Kalaburagi"
+  ],
+  "center": {
+    "lat": 17.5,
+    "lng": 77.5
+  },
+  "area_sq_km": 134.88,
+  "established": 2011,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Chincholi Wildlife Sanctuary"
+    }
+  ],
+  "access": {
+    "status": "permission",
+    "note": "People do visit the Chandrampalli reservoir side, but forest treks need a permit and a guide. Look for Kalaburagi district on the state trek site, or ask the Chincholi or Kalaburagi forest office before you travel."
+  },
+  "summary": "Chincholi is a surprising patch of green in the dry north-east of Karnataka, next to the Telangana border. It has forested hills, seasonal waterfalls and the Chandrampalli reservoir, and people come to walk and enjoy the view. Forest treks need the Forest Department’s permit, and visitor facilities are basic.",
+  "forest_types": [
+    "dry_deciduous",
+    "moist_deciduous"
+  ],
+  "forest_notes": "Dry and moist deciduous forest with teak and acacia plantations, sandalwood and red sanders. Chandrampalli and four smaller dams lie among the hills.",
+  "flagship_species": [
+    "Indian Wolf",
+    "Striped Hyena",
+    "Blackbuck"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    },
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 35,
+    "resident": [
+      {
+        "name": "Plum-headed Parakeet",
+        "scientific": "Psittacula cyanocephala"
+      },
+      {
+        "name": "Black-winged Kite",
+        "scientific": "Elanus caeruleus"
+      },
+      {
+        "name": "Black Drongo",
+        "scientific": "Dicrurus macrocercus"
+      },
+      {
+        "name": "Black-hooded Oriole",
+        "scientific": "Oriolus xanthornus"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": [
+      "https://karnatakatourism.org/en/experiences/chincholi-wildlife-sanctuary/",
+      "https://moef.gov.in/uploads/2019/08/chincholi-1.pdf"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is published. Treks can be stopped in the dry months because of fire, and paths are slippery in the rains.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://karnatakatourism.org/en/experiences/chincholi-wildlife-sanctuary/",
+      "https://www.telangana360.com/2024/11/chincholi-wildlife-sanctuary-gottam.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Chandrampalli side, reached from Chincholi town",
+      "lat": 17.5,
+      "lng": 77.5,
+      "zones": [
+        "Chandrampalli reservoir",
+        "Gottamgotta trail"
+      ],
+      "nearest_railway": {
+        "name": "Humnabad",
+        "code": null,
+        "distance_km": 58
+      },
+      "major_railway": {
+        "name": "Kalaburagi",
+        "code": null,
+        "distance_km": 100
+      },
+      "nearest_airport": {
+        "name": "Kalaburagi Airport",
+        "iata": "GBI",
+        "distance_km": 89
+      },
+      "highway": "State roads from Kalaburagi and Humnabad",
+      "nearest_town": "Chincholi"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Chandrampalli to Gottamgotta trail",
+        "time": null,
+        "months": "Best November to February",
+        "note": "Needs a forest permit, and a guide is compulsory on official treks in Karnataka. Ask for the start time."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "No official fee is published. Ask the forest office when you request the permit.",
+    "advance_booking_window": "1 to 30 days ahead",
+    "first_step": "Check the state trek site for the Chandrampalli nature trail, or ask the Chincholi forest office for leave to walk.",
+    "booking": {
+      "official_url": "https://aranyavihaara.karnataka.gov.in/",
+      "authority": "Karnataka Forest Department, Kalaburagi",
+      "note": "This is the Forest Department’s own trek site. It lists Kalaburagi district, and trek guides say the trail there is Chandrampalli. Check that it is open on your date. Carry the original ID used for booking. Cancelling within 7 days of the trek gets no refund.",
+      "confirmed_official": true,
+      "online": true
+    },
+    "sources": [
+      "https://karnatakatourism.org/en/experiences/chincholi-wildlife-sanctuary/",
+      "https://www.deccanherald.com/india/karnataka/chincholi-wildlife-sanctuary-discovering-kalyana-karnatakas-hidden-mini-malnad-4066886",
+      "https://www.telangana360.com/2024/11/chincholi-wildlife-sanctuary-gottam.html",
+      "https://indiahikes.com/blog/karnataka-treks-permit-process",
+      "https://aranyavihaara.karnataka.gov.in/",
+      "https://www.deccanherald.com/india/karnataka/following-recent-incidents-karnataka-rolls-out-trekking-sop-with-mandatory-guides-gps-tracking-3971081"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null,
+    "compared_on": "2027-01-01"
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Do not enter the forest without a permit.",
+    "Do not swim in the reservoir or below the waterfalls.",
+    "No fires or smoking.",
+    "Carry your plastic back.",
+    "Start back well before dark."
+  ],
+  "confidence_notes": "No hours or fees could be confirmed, and facilities are few. Chincholi town has only a few simple hotels, so many visitors stay in Kalaburagi, about 100 km away. Waterfalls run only during and after the rains. The map point is approximate, so ask for the meeting place. Take food and water, and do not count on a phone signal in the forest.",
+  "research_notes": "Position: Wikipedia gives a rounded 17.5, 77.5. It lies in Chincholi taluk, north-east of Chincholi town (17.46, 77.42) towards the Telangana border, but it is not an exact centre; the gazette coordinate table is on later pages I did not read. Gazette S.O. 2893(E), 9 August 2019: five blocks, 134.88 sq km, mammals and birds used here. Four-horned antelope from Karnataka Tourism, pangolin and waterfalls from Deccan Herald, 9 July 2026. Wikipedia also cites dhole; left out as doubtful. Gazette common langur left out because the species is unclear. Chandrampalli nature trail on the state trek site comes from a trek company page, not seen on the site itself. Best months from telangana360 (winter). Station codes left null because I did not see them in a source; GBI is general knowledge. A zipline over Kotwal Nala appears in a 2026 photo caption, no other detail. CHECK 2027-01-01: State trek site opened (copy of 31 December 2026): Kalaburagi is one of the eight districts in its trek list, booking is 1 to 30 days ahead, original ID needed, 50% refund up to 8 days before and none within 7 days (rules from 15 July 2026). The trail names load only after a district is chosen, so Chandrampalli itself was still not seen there. Link kept. Added the compulsory guide rule (17 April 2026). Map point still rests on Wikipedia alone; now said to visitors. Chandrampalli village is about 9 km from Chincholi town. Deccan Herald, 9 July 2026, confirms the place, reservoir and area; most of it is for subscribers."
+}

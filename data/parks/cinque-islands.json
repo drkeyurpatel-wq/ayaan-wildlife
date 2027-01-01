@@ -1,0 +1,172 @@
+{
+  "slug": "cinque-islands",
+  "name": "Cinque Islands Wildlife Sanctuary",
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Cinque Islands Wildlife Sanctuary"
+    }
+  ],
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary"
+  ],
+  "state": "Andaman and Nicobar Islands",
+  "districts": [
+    "South Andaman"
+  ],
+  "center": {
+    "lat": 11.29,
+    "lng": 92.707
+  },
+  "area_sq_km": 9.51,
+  "established": 1987,
+  "summary": "Two forested islands south of Port Blair, joined by a strip of sand, with clear water and coral reefs. North Cinque takes up to 100 visitors a day, when the port clears boats to sail. Nobody lives there, and you cannot stay the night.",
+  "access": {
+    "status": "permission",
+    "note": "Day trips to North Cinque only, with a registered boat operator. The operator gets the permit for you from the tourism office in Port Blair, at least a day before."
+  },
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "mangrove",
+    "coastal_marine"
+  ],
+  "forest_notes": "Evergreen and beach forest with some mangrove, ringed by coral reefs.",
+  "flagship_species": [
+    "Coral reefs",
+    "Sea turtles"
+  ],
+  "mammals": [],
+  "reptiles_and_others": [
+    "Coral reefs",
+    "Sea turtles",
+    "Reef fishes"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": []
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "Open all year, seven days a week, when the port clears boats to sail. The sea is roughest in the monsoon, from about May to September.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://tourism.andamannicobar.gov.in/userpages/admin/docuploads/1758541501_Final%20SOP%20for%20Cinque%20Island.pdf",
+      "https://southeastasiapilot.com/THE-ANDAMAN-ISLANDS.pdf"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Port Blair (Sri Vijaya Puram), tourism office single window",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "North Cinque"
+      ],
+      "nearest_railway": null,
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Veer Savarkar International, Sri Vijaya Puram (Port Blair)",
+        "iata": "IXZ",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Sri Vijaya Puram (Port Blair), about 37 km north by sea. There is no railway in the islands."
+    }
+  ],
+  "safari": {
+    "types": [
+      "boat",
+      "walking"
+    ],
+    "first_step": "Choose a registered boat operator in Port Blair a few days ahead, and give them your ID details for the permit.",
+    "slots": [
+      {
+        "name": "Day trip to North Cinque",
+        "time": "07:00–15:00",
+        "months": "All year, weather allowing",
+        "note": "Arrive from 07:00 and leave by 15:00. At most 100 visitors a day. Snorkelling, diving, kayaking and guided walks are allowed in marked areas."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Visitor permit, per person aged 12 and over",
+        "indian_inr": 100,
+        "foreigner_inr": 1000,
+        "note": "The boat trip is extra.",
+        "as_of": "Tourism department rules, about September 2025"
+      },
+      {
+        "item": "Visitor permit, child under 12",
+        "indian_inr": null,
+        "foreigner_inr": 500,
+        "note": "No charge is listed for Indian children under 12.",
+        "as_of": "Tourism department rules, about September 2025"
+      }
+    ],
+    "extra_costs": "The boat, snorkel gear and diving cost extra. Breaking a rule costs ₹1,000 each time.",
+    "advance_booking_window": "The operator must send in passenger details at least one day before.",
+    "booking": {
+      "official_url": "https://tourism.andamannicobar.gov.in/userpages/admin/docuploads/1758541501_Final%20SOP%20for%20Cinque%20Island.pdf",
+      "authority": "Directorate of Information, Publicity and Tourism, Andaman and Nicobar Administration",
+      "note": "The link is the official rule sheet. You cannot book online. The permit window at the tourism office in Port Blair opens daily, 08:30 to 17:00, with a break from 13:00 to 13:30. Foreign visitors apply online through the Forest Department, and may also need leave from the tribal welfare office.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://tourism.andamannicobar.gov.in/userpages/admin/docuploads/1758541501_Final%20SOP%20for%20Cinque%20Island.pdf",
+      "https://tourism.andamannicobar.gov.in/userpages/admin/docuploads/1762837887_Eco-Tourism.pdf",
+      "https://forest.and.nic.in/WebPages/Placesofinterest.html",
+      "https://forest.and.nic.in/WebPages/EntryPermit.html",
+      "https://en.wikipedia.org/wiki/Cinque_Islands",
+      "https://www.sciengine.com/doi/pdf/207C6B29B5844799985AF62C6F16208C",
+      "https://go2andaman.com/andaman-nicobar-islands/visa-entry-permits/"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null,
+    "compared_on": "2027-01-01"
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "No camping, fires, loud music or pets",
+    "Do not feed animals or touch coral",
+    "Swim and dive only at the marked spots",
+    "Take all litter back with you",
+    "Listen to the lifeguards and forest guards"
+  ],
+  "wet_kit": [
+    "Swimwear and reef-safe sunscreen",
+    "Sandals that can get wet"
+  ],
+  "confidence_notes": "Permits for these islands were stopped some years ago, and day trips were allowed again under rules from about September 2025. We cannot confirm how often boats go, so ask two or three operators before you plan a day around it. No official boat fare is published. There are no shops, so carry food and water. Landing is by small dinghy, which can be hard for small children.",
+  "research_notes": "Position: middle of North Cinque (11.314, 92.714) and South Cinque (11.27, 92.70), Wikipedia, backed by a 2019 atlas (11.317, 92.713 and 11.268, 92.698). South of Rutland, South Andaman district. All visitor rules, hours, fees and limits are from the tourism department's standard procedure for Cinque Island, about September 2025; not checked that trips were running in December 2026. The general forest fee (₹75/₹1,000) differs from the ₹100/₹1,000 in that document, which is used here. Best months: a cruising guide's general advice for the Andamans. SECOND CHECK 2027-01-01: The official rule sheet was opened in full (7 pages). Fees, hours, 100-visitor limit, one-day notice, day visits only and the ₹1,000 fine all match. compared_on set, but last_verified left null because the sheet is about 15 months old and nothing shows trips running now. Giant groupers and reef sharks removed: no source found. Turtles are named by dive and travel pages. Swimming is not in the list of allowed activities, so it was taken out of the slot note. Lunch break added. go2andaman (December 2026) says foreigners also need leave from the Secretary (Tribal Welfare); the rule sheet does not mention it. An operator page says permits were stopped in 2019. Rule sheet area 9.53 sq km; national list 9.51 kept."
+}

@@ -1,0 +1,182 @@
+{
+  "slug": "interview-island",
+  "name": "Interview Island Wildlife Sanctuary",
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Interview Island Wildlife Sanctuary"
+    }
+  ],
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary",
+    "Key Biodiversity Area"
+  ],
+  "state": "Andaman and Nicobar Islands",
+  "districts": [
+    "North and Middle Andaman"
+  ],
+  "center": {
+    "lat": 12.88,
+    "lng": 92.7
+  },
+  "area_sq_km": 133.87,
+  "established": 1987,
+  "summary": "The largest island sanctuary in the Andamans, off the west coast near Mayabunder. It is known for elephants that were brought in for timber work and later left to live wild. Only day visits with a forest permit are possible.",
+  "access": {
+    "status": "permission",
+    "note": "You need the Forest Department's permit before you go. Ask at the forest office in Mayabunder. Visits are by day only, in a private boat from Mayabunder. Nobody may stay the night."
+  },
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen",
+    "mangrove",
+    "coastal_marine"
+  ],
+  "forest_notes": "Evergreen and semi-evergreen forest inside, with mangroves and beach forest round the edge and reefs offshore.",
+  "flagship_species": [
+    "Asian Elephant",
+    "Andaman Teal"
+  ],
+  "mammals": [
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Andaman Wild Pig",
+      "scientific": "Sus scrofa andamanensis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Andaman Masked Palm Civet",
+      "scientific": "Paguma larvata tytleri",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [
+    "Saltwater Crocodile",
+    "Giant clams",
+    "Coral reefs"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Andaman Teal",
+        "scientific": "Anas albogularis"
+      },
+      {
+        "name": "Andaman Crake",
+        "scientific": "Rallina canningi"
+      },
+      {
+        "name": "Andaman Boobook",
+        "scientific": "Ninox affinis"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": [
+      "https://www.keybiodiversityareas.org/site/factsheet/18005"
+    ]
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": "No visitor season is published. The sea is calmest from November to April. The monsoon brings rough seas and heavy rain from about May.",
+    "best_months": [],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://southeastasiapilot.com/THE-ANDAMAN-ISLANDS.pdf"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Mayabunder (private boats)",
+      "lat": null,
+      "lng": null,
+      "zones": [],
+      "nearest_railway": null,
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Veer Savarkar International, Sri Vijaya Puram (Port Blair)",
+        "iata": "IXZ",
+        "distance_km": null
+      },
+      "highway": "NH 4 (Andaman Trunk Road)",
+      "nearest_town": "Mayabunder, in the north of Middle Andaman. There is no railway in the islands."
+    }
+  ],
+  "safari": {
+    "types": [],
+    "first_step": "See the forest office in Mayabunder about the permit. Hire a boat only once you have it.",
+    "slots": [],
+    "prices": [
+      {
+        "item": "Entry to an island sanctuary or marine park, per adult per day",
+        "indian_inr": 75,
+        "foreigner_inr": 1000,
+        "note": "Paid to the Forest Department. Boat hire is extra.",
+        "as_of": "Forest Department fee list, undated, seen December 2026"
+      },
+      {
+        "item": "Entry for a child, per day",
+        "indian_inr": 0,
+        "foreigner_inr": 500,
+        "note": "Free for Indian children aged 5 to 12.",
+        "as_of": "Forest Department fee list, undated, seen December 2026"
+      },
+      {
+        "item": "Forest Department charge for a boat, per day",
+        "indian_inr": 2500,
+        "foreigner_inr": 5000,
+        "note": "Charged for each vessel, Indian or foreign. Ask the boat owner if it is in the fare.",
+        "as_of": "Forest Department fee list, undated, seen December 2026"
+      }
+    ],
+    "extra_costs": null,
+    "advance_booking_window": "Apply early. The Forest Department says a permit can take up to 15 days from your application.",
+    "booking": {
+      "official_url": "https://forest.and.nic.in/WebPages/EntryPermit.html",
+      "authority": "Department of Environment and Forests, Andaman and Nicobar Administration",
+      "note": "The link is the Forest Department's page on permits and fees. You cannot book online. Apply in person or in writing, and carry photo ID.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://forest.and.nic.in/WebPages/EntryPermit.html",
+      "https://forest.and.nic.in/WebPages/Placesofinterest.html",
+      "https://tourism.andamannicobar.gov.in/userpages/admin/whatsnewfile/2026030570Restricted%20Area%20Permit.pdf",
+      "https://www.keybiodiversityareas.org/site/factsheet/18005",
+      "https://wanderon.in/blogs/interview-island-in-andaman",
+      "https://andamanislands.com/blog/detail/interview-island-at-mayabunder-island",
+      "https://scroll.in/article/1070511",
+      "https://en.wikivoyage.org/wiki/Andaman_and_Nicobar_Islands",
+      "https://tourism.andamannicobar.gov.in/userpages/admin/docuploads/1758530095_A%20&%20N%20Watersports%20Guidelines-2015.pdf"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Carry the permit and photo ID",
+    "Walk only with forest staff, and keep far from elephants",
+    "Do not swim near creeks and mangroves, because crocodiles live here",
+    "Leave the island before dark",
+    "Take all plastic and litter back with you"
+  ],
+  "confidence_notes": "The boat can take up to three hours each way across open sea, so this does not suit small children. There is no set boat fare. Few elephants are left: counts range from about a dozen to over thirty. They are wild and dangerous on foot. Saltwater crocodiles live around the island.",
+  "research_notes": "Position: Wikipedia (12.88, 92.70), matching a 2019 atlas (12.893, 92.688) and close to the KBA page (12.938, 92.709). West of Mayabunder, North and Middle Andaman. Elephant numbers: 70+ on the forest page (old), 30-35 in a 2001 study, about a dozen suggested by Scroll. Day visit, private boat and no night stay come from two travel sites, not an official page. Fee is the general island sanctuary rate. An old list gives it as a day-visit island for foreigners; the March 2026 notice does not name islands. Swiftlet sites deliberately not mentioned. CHECKED 2027-01-01: Day-visit status now also rests on an official page: the island list in the tourism department's 2015 water sports guidelines. The 1960s date for bringing in the elephants removed: that decade is when they were left behind, and it was not clearly sourced. Travel sites disagree on where the permit is given (Mayabunder or Port Blair). Mayabunder is the local office and has more sources."
+}

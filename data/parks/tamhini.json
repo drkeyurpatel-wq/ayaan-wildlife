@@ -1,0 +1,190 @@
+{
+  "slug": "tamhini",
+  "name": "Tamhini Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Maharashtra",
+  "districts": [
+    "Pune",
+    "Raigad"
+  ],
+  "center": {
+    "lat": 18.42,
+    "lng": 73.43
+  },
+  "area_sq_km": 49.62,
+  "established": 2013,
+  "summary": "Steep green hills and valleys in the Western Ghats, around the famous Tamhini Ghat road near Mulshi. Leopards, civets and barking deer live here, with forest birds such as the Malabar whistling thrush. You can enjoy the views from the public road, but you need the Forest Department's permission to walk into the sanctuary.",
+  "forest_types": [
+    "moist_deciduous",
+    "semi_evergreen"
+  ],
+  "forest_notes": "Western hill forest with mango, jamun, anjani, karvi and other trees and shrubs. It is at its greenest from July to October.",
+  "flagship_species": [
+    "Indian Leopard",
+    "Malabar Whistling Thrush"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Small Indian Civet",
+      "scientific": "Viverricula indica",
+      "iucn": "LC"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Malabar Whistling Thrush",
+        "scientific": "Myophonus horsfieldii"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Brahminy Kite",
+        "scientific": "Haliastur indus"
+      },
+      {
+        "name": "Black-winged Kite",
+        "scientific": "Elanus caeruleus"
+      },
+      {
+        "name": "Red-wattled Lapwing",
+        "scientific": "Vanellus indicus"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": [
+      "https://moef.gov.in/uploads/2021/03/tamhini.pdf",
+      "https://vajiramandravi.com/current-affairs/tamhini-wildlife-sanctuary/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Forest trails have been closed in the monsoon. In 2024 they were shut until 30 September. Ask for this year's dates.",
+    "best_months": [],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.lokmattimes.com/pune/pune-tourism-temporary-ban-in-bhimashankar-and-tamhini-sanctuaries-during-monsoon-till-september-30-a505",
+      "https://curlytales.com/pune-tamhini-sanctuary-closed-till-september-30-forest-dept-restricts-access-after-2-tourist-deaths"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Tamhini Ghat road, Mulshi side",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Tamhini Ghat"
+      ],
+      "nearest_railway": {
+        "name": "Pune Junction",
+        "code": "PUNE",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Pune Junction",
+        "code": "PUNE",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Pune Airport",
+        "iata": "PNQ",
+        "distance_km": null
+      },
+      "highway": "Pune–Mulshi–Kolad road",
+      "nearest_town": "Mulshi"
+    }
+  ],
+  "safari": {
+    "types": [],
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Maharashtra Forest Department, Pune",
+      "note": "There is no ticket website for this sanctuary. Ask the forest office in Pune or the range staff at Tamhini for leave before you walk any trail inside it.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://moef.gov.in/uploads/2021/03/tamhini.pdf",
+      "https://www.lokmattimes.com/pune/pune-tourism-temporary-ban-in-bhimashankar-and-tamhini-sanctuaries-during-monsoon-till-september-30-a505",
+      "https://curlytales.com/pune-tamhini-sanctuary-closed-till-september-30-forest-dept-restricts-access-after-2-tourist-deaths",
+      "https://www.thebridgechronicle.com/amp/story/news/tamhini-ghat-plus-valley-tourist-entry-banned-due-to-monsoon-hazards"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Do not enter the forest without the Forest Department's permission. You can be fined or charged under wildlife law.",
+    "Stay out of streams, pools and waterfalls in the rains. People have died here."
+  ],
+  "confidence_notes": "Rules and closing dates change each monsoon, often at short notice. Check with the forest office in Pune before any walk. We could not confirm an entry fee. The well-known Andharban trail close by has its own compulsory booking. See our Sudhagad guide for that.",
+  "research_notes": "Position: centre of the four extreme points in Table A of the final eco-sensitive zone notification of 25 Feb 2021 (18.35 to 18.486 N, 73.366 to 73.498 E). National list gives Pune; the notification says Pune and Raigad, so both are listed. Closures: 2024 ban to 30 September after two deaths at Plus Valley (several newspapers). For 2026 the closure of 1 July to 30 September rests on a holiday-home blog and a news headline that were not confirmed by an official notice. Permission status rests on 2024 notices saying entry without permission is prohibited; outside the closure it is not certain how strictly this applies to day trekkers. No official fee found. Best months are our reading: after the closure and before the heat. Forest types mapped from the notification's 'Western sub tropical hill forests' (8A/C2), which has no exact match in the allowed list. Birds: notification plus an exam-coaching article for the thrush, serpent eagle and junglefowl. Golden oriole and Indian pitta also named there, left out because their months are not given. Langur species: source says western Hanuman langur. Checked 1 Jan 2027: Removed a holiday-home blog and the 2026 closing dates that rested only on it. Best months emptied, as no source gives them for this sanctuary. Open months are inferred from the 2024 closure. Closing text now says 2024, the last year confirmed by newspapers.",
+  "access": {
+    "status": "permission",
+    "note": "Anyone may drive the public ghat road, but walking into the sanctuary needs the Forest Department's permission. Ask the forest office in Pune. Trails have been shut in the monsoon."
+  },
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Tamhini Wildlife Sanctuary"
+    }
+  ]
+}

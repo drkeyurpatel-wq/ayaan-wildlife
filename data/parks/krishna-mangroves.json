@@ -1,0 +1,224 @@
+{
+  "slug": "krishna-mangroves",
+  "name": "Krishna Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Andhra Pradesh",
+  "districts": [
+    "Krishna",
+    "Bapatla"
+  ],
+  "center": {
+    "lat": 15.77,
+    "lng": 80.94
+  },
+  "area_sq_km": 194.81,
+  "established": 1989,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Krishna Wildlife Sanctuary"
+    }
+  ],
+  "access": {
+    "status": "unclear",
+    "note": "It is not clear whether or how visitors may enter. Ask the Forest Department in Machilipatnam before you travel. Hamsaladeevi beach, next to the sanctuary, can be visited."
+  },
+  "summary": "The Krishna river meets the Bay of Bengal here in a maze of muddy creeks and mangrove trees. It is a home of the fishing cat and the smooth-coated otter. There is no safari, ticket gate or regular visitor boat, and it is not clear how the public may enter. Most families see only the edge, from the beach at Hamsaladeevi next door.",
+  "forest_types": [
+    "mangrove",
+    "coastal_marine",
+    "wetland"
+  ],
+  "forest_notes": "Mangrove forest on the islands and creeks of the Krishna delta. Large areas of bare mudflat have been replanted in recent years.",
+  "flagship_species": [
+    "Fishing Cat",
+    "Smooth-coated Otter"
+  ],
+  "mammals": [
+    {
+      "name": "Fishing Cat",
+      "scientific": "Prionailurus viverrinus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [
+    "Estuarine Crocodile",
+    "Olive Ridley Turtle",
+    "Indian Rock Python",
+    "Spectacled Cobra",
+    "Russell's Viper",
+    "Checkered Keelback"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Black-capped Kingfisher",
+        "scientific": "Halcyon pileata"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Spot-billed Pelican",
+        "scientific": "Pelecanus philippensis"
+      },
+      {
+        "name": "Little Egret",
+        "scientific": "Egretta garzetta"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Eurasian Spoonbill",
+        "scientific": "Platalea leucorodia",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greater Flamingo",
+        "scientific": "Phoenicopterus roseus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "White Wagtail",
+        "scientific": "Motacilla alba",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Krishna_Wildlife_Sanctuary",
+      "https://en.wikipedia.org/wiki/Godavari%E2%80%93Krishna_mangroves"
+    ]
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": "No official opening dates are published. Cyclones can hit this coast from October to December.",
+    "best_months": [],
+    "weekly_closure": null,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Krishna_Wildlife_Sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Hamsaladeevi, beside the sanctuary near Koduru",
+      "lat": 15.98,
+      "lng": 81.1,
+      "zones": [
+        "River mouth and beach"
+      ],
+      "nearest_railway": {
+        "name": "Machilipatnam",
+        "code": "MTM",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Vijayawada Junction",
+        "code": "BZA",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Vijayawada International Airport",
+        "iata": "VGA",
+        "distance_km": null
+      },
+      "highway": "NH 216 to Avanigadda, then local roads through Koduru",
+      "nearest_town": "Avanigadda"
+    }
+  ],
+  "safari": {
+    "types": [],
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "first_step": "Ask the Forest Department in Machilipatnam if visitors are allowed and who can take you.",
+    "booking": {
+      "official_url": null,
+      "authority": "Andhra Pradesh Forest Department",
+      "note": "No ticket office or online booking is known. Ask the Forest Department in Machilipatnam about leave to enter. The department's head office number is 0863-2377500.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://krishna.ap.gov.in/eco-tourism/",
+      "https://www.incredibleindia.gov.in/en/andhra-pradesh/machilipatnam/hamsaladeevi",
+      "https://lighthouse.nic.in/vishakhapatnam/nagayalanka-lighthouse",
+      "https://en.wikipedia.org/wiki/Machilipatnam_Test_Range_Project",
+      "https://www.drishtiias.com/daily-updates/daily-news-analysis/extension-of-krishna-wildlife-sanctuary",
+      "https://forests.ap.gov.in/",
+      "https://moef.gov.in/uploads/2019/10/krishna-1.pdf"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Wear life jackets on every boat, and do not board if there are none.",
+    "Stay back from the water's edge in the creeks. Crocodiles are on the official animal list.",
+    "Do not swim at the river mouth, where currents are strong.",
+    "Never walk alone into the mud or mangroves, as tides come in fast.",
+    "Do not cut or break mangrove trees and roots.",
+    "Take all your rubbish back with you."
+  ],
+  "confidence_notes": "Hamsaladeevi beach is beside the sanctuary, not a way in. It has few facilities, so bring water and leave before dark. A defence missile test range has been approved near Nagayalanka, on this same coast, and some areas may be off limits. Do not hire a boat into the creeks without asking the Forest Department first.",
+  "research_notes": "Very thin official visitor information. UNDP feature July 2026: 694 ha of mudflat restored inside the sanctuary. Fishing cat records mostly from 2013-14, several outside the boundary; otter records 2015-16 in creeks. Estuarine crocodile claimed by some guides but doubtful, left out. Bird list combines the Wikipedia sanctuary page, the ecoregion page and the AP Forest Department indicator species. 2018 tented huts at Navalanka: Deccan Chronicle Jan 2018. Machilipatnam to Hamsaladeevi about 30 km. Centre from Wikipedia; Hamsaladeevi and Nagayalanka coordinates from Wikipedia. Station codes, NH 216 general knowledge. Bapatla district inferred from 2022 redistricting of the old Guntur side. CHECK 2026-12-31: no evidence of a regular visitor boat in 2025 or 2026; krishna.php on the forest site opens an error page; 0863-2377500 confirmed on the AP Forest home page. UPDATE 2027-01-01: year 1989 from the national list, backed by a news explainer that says declared in 1989. access set to unclear; Nagayalanka boat slot, launch gate, hotels and open months taken out because nothing shows that visitors may enter. Golden Jackal and sighting chances taken out, no source found. Missile range: Cabinet Committee on Security approval 10 October 2024 (Wikipedia), ground-breaking and mangrove clearance reported 2018-19; present state not found. A November 2025 travel blog says the Forest Department and local operators arrange boat rides, without any contact, permit or date: https://indiwildlife.blogspot.com/2025/11/krishna-wildlife-sanctuary-andhra.html. The national list names Guntur and Krishna; Bapatla holds the old Guntur coast since 2022. Official forest site could not be opened today. Hamsaladeevi station and airport distances not found. CHECK 2027-01-01: Estuarine crocodile, olive ridley turtle and rhesus macaque added from the central notification for the sanctuary's protection zone; the earlier note that called the crocodile doubtful is out of date. Water safety rule added. Place confirmed: the notification gives 15.70 to 16.00 N and 80.77 to 81.13 E, 194.81 sq km, Krishna and Guntur districts; the pin is inside and Hamsaladeevi is at the north-east edge. Year: national list says 1989, the notification says declared by order of 27 June 1998; 1989 kept as the list figure. No Hamsaladeevi closure found for 2026. The district eco-tourism page would not open because of a certificate fault, so it could not be checked again."
+}

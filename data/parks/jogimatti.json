@@ -1,0 +1,251 @@
+{
+  "slug": "jogimatti",
+  "name": "Jogimatti Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Karnataka",
+  "districts": [
+    "Chitradurga"
+  ],
+  "center": {
+    "lat": 14.17,
+    "lng": 76.39
+  },
+  "area_sq_km": 100.48,
+  "established": 2015,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Jogimatti Wildlife Sanctuary"
+    }
+  ],
+  "summary": "Jogimatti is a cool, windy hill forest just south of Chitradurga town, with a hilltop viewpoint at about 1,200 metres. Families drive up for the view and a short walk, and often stop at the small Aadumalleshwara zoo at the foot of the hills. Sloth bears, leopards and wolves live here but are seldom seen.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub",
+    "grassland"
+  ],
+  "forest_notes": "Dry forest, scrub and grass on rolling hills, with windmills on some ridges.",
+  "flagship_species": [
+    "Sloth Bear",
+    "Indian Leopard",
+    "Indian Peafowl"
+  ],
+  "mammals": [
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Indian Eagle-Owl",
+        "scientific": "Bubo bengalensis"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "Yellow-throated Bulbul",
+        "scientific": "Pycnonotus xantholaemus"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Black-winged Kite",
+        "scientific": "Elanus caeruleus"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": [
+      "https://moef.gov.in/uploads/2021/12/jogimatti.pdf",
+      "https://www.trawell.in/karnataka/chitradurga/jogimatti-wildlife-sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is published. Forest roads can be shut when the fire risk is high in the dry months.",
+    "best_months": [],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.trawell.in/karnataka/chitradurga/jogimatti-wildlife-sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Jogimatti road, from Chitradurga town",
+      "lat": 14.197,
+      "lng": 76.405,
+      "zones": [
+        "Hilltop viewpoint",
+        "Aadumalleshwara zoo"
+      ],
+      "nearest_railway": {
+        "name": "Chitradurga",
+        "code": "CTA",
+        "distance_km": 6
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Shivamogga Airport",
+        "iata": "RQY",
+        "distance_km": null
+      },
+      "highway": "NH 48 (Bengaluru to Hubballi)",
+      "nearest_town": "Chitradurga"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Jogimatti hill visit",
+        "time": "10:00–17:00",
+        "months": "All year",
+        "note": "Start down in good time, before the gate shuts."
+      },
+      {
+        "name": "Aadumalleshwara zoo",
+        "time": "09:30–17:30",
+        "months": "All year",
+        "note": "Closed on Tuesdays."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Jogimatti entry, per adult",
+        "indian_inr": 25,
+        "foreigner_inr": null,
+        "note": "Child: ₹10. Car: ₹50.",
+        "as_of": "Travel guide updated December 2026. Not an official list"
+      },
+      {
+        "item": "Aadumalleshwara zoo, per adult",
+        "indian_inr": 40,
+        "foreigner_inr": null,
+        "note": "Child: ₹20. Parking: ₹50.",
+        "as_of": "Travel guide, seen January 2027. Not an official list"
+      }
+    ],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "first_step": "Base yourself in Chitradurga, see the fort in the morning, and drive up to Jogimatti in the afternoon.",
+    "booking": {
+      "official_url": null,
+      "authority": "Karnataka Forest Department, Chitradurga",
+      "note": "No official online booking is known. Pay at the gate and carry cash. There is no jeep safari.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.trawell.in/karnataka/chitradurga/jogimatti-wildlife-sanctuary",
+      "https://www.trawell.in/karnataka/chitradurga/aadumalleshwara-temple-zoo"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Hotel Mayura Yatrinivas (KSTDC)",
+        "address": "Next to Maharani College, opposite the fort, Chitradurga, Karnataka 577501",
+        "phone": "+91 80 4334 4334",
+        "website": "https://kstdc.co/?p=428",
+        "note": "State tourism hotel close to the fort. The number is the KSTDC central line."
+      }
+    ],
+    "sources": [
+      "https://kstdc.co/?p=428",
+      "https://uk.trip.com/hotels/chitradurga-hotel-detail-10026106/kstdc-hotel-mayura-yatrinivas",
+      "https://www.indiacustomercare.com/karnataka-state-tourism-dev-corp-kstdc-no-080-4334-4334"
+    ]
+  },
+  "rules": [
+    "Stay on the road and the main paths. Bears and leopards live here.",
+    "Leave the hill before dusk.",
+    "No fires, smoking or alcohol.",
+    "Do not feed the monkeys.",
+    "Carry your plastic back."
+  ],
+  "confidence_notes": "The hours and fees come from a travel guide, not an official notice, and another listing shows an earlier opening time. Carry extra cash and ask the Chitradurga forest office before a long drive. Longer treks may need the Forest Department’s leave. Do not expect to see large animals on a day visit.",
+  "research_notes": "Position: OpenStreetMap scrub area named Jogimatti WLS, centre 14.177, 76.389; Wikipedia 14.1625, 76.3975. Gate point is the map position on the trawell page (14.197, 76.405). The gazette text on page 1 gives latitude 13 34 and longitude 76 17, which does not fit Chitradurga taluk and looks like a misprint. Gazette S.O. 5251(E), 17 December 2021; state notification FEE 77 FWH 2015, 23 December 2015; two blocks, Jogimatti and Kinnedlu. Mammals from the gazette. trawell also claims black panther, gaur and giant squirrel: left out as unlikely and unsupported. Gazette lists common langur, left out because the species is not clear. Station code CTA from railway timetable sites. Mayura hotel phone numbers conflict between listings. Shivamogga airport is nearest on the map; flights are few, so Bengaluru may suit many visitors better. CHECK 2027-01-01: Independent look-ups found no official hours or fees and no 2025 or 2026 closure notice. Some listings show the watchtower from 6 am, so the note now says guides differ. Position, district, area and 2015 date agree across two sources."
+}

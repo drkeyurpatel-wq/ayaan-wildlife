@@ -1,0 +1,218 @@
+{
+  "slug": "yadahalli",
+  "name": "Yadahalli Chinkara Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Karnataka",
+  "districts": [
+    "Bagalkot"
+  ],
+  "center": {
+    "lat": 16.33,
+    "lng": 75.51
+  },
+  "area_sq_km": 96.36,
+  "established": 2015,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Yadahalli Chinkara Wildlife Sanctuary"
+    }
+  ],
+  "access": {
+    "status": "permission",
+    "note": "Day visits are allowed with permission taken in advance. Ask the Karnataka Forest Department in Bilagi or Bagalkot before you travel."
+  },
+  "summary": "Yadahalli was the first sanctuary in Karnataka made for the chinkara, a small and very shy gazelle. It is open scrub and rocky grassland in Bagalkot district, good for raptors and quiet walks at dawn. You need the Forest Department’s permission before you visit, and there is no regular safari.",
+  "forest_types": [
+    "thorn_scrub",
+    "grassland",
+    "dry_deciduous"
+  ],
+  "forest_notes": "Open thorn scrub, grassland and low rocky hills between the Krishna and Ghataprabha rivers.",
+  "flagship_species": [
+    "Chinkara (Indian Gazelle)",
+    "Indian Wolf",
+    "Yellow-throated Bulbul"
+  ],
+  "mammals": [
+    {
+      "name": "Chinkara (Indian Gazelle)",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Small Indian Civet",
+      "scientific": "Viverricula indica",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 173,
+    "resident": [
+      {
+        "name": "Yellow-throated Bulbul",
+        "scientific": "Pycnonotus xantholaemus"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": [
+      "https://moef.gov.in/uploads/2021/02/yadahili-chinkara.pdf",
+      "https://karnatakatourism.org/en/experiences/yadahalli-chinkara-wildlife-sanctuary/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is published.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://karnatakatourism.org/en/experiences/yadahalli-chinkara-wildlife-sanctuary/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Sanctuary area, reached from Bagalkot with permission",
+      "lat": 16.33,
+      "lng": 75.51,
+      "zones": [
+        "Scrub and grassland"
+      ],
+      "nearest_railway": {
+        "name": "Bagalkot",
+        "code": "BGK",
+        "distance_km": null
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Hubballi Airport",
+        "iata": "HBX",
+        "distance_km": 170
+      },
+      "highway": "NH 52",
+      "nearest_town": "Bilagi. Bagalkot, about 60 km away, is larger"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Day visit with permission",
+        "time": "09:00–18:00",
+        "months": "Best October to February",
+        "note": "These hours are on the national tourism site. Follow the times on your permission."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "No fee is published. Ask when you take permission.",
+    "advance_booking_window": null,
+    "first_step": "Write to or visit the forest office in Bilagi or Bagalkot for permission, and ask for a guard to go with you.",
+    "booking": {
+      "official_url": null,
+      "authority": "Karnataka Forest Department, Bagalkot",
+      "note": "There is no online booking. Take permission from the forest office in Bilagi or Bagalkot first, and ask whether a guard can walk with you.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://karnatakatourism.org/en/experiences/yadahalli-chinkara-wildlife-sanctuary/",
+      "https://www.incredibleindia.gov.in/en/karnataka/bagalkote/yadahalli-chinkara-wildlife-sanctuary",
+      "https://www.deccanherald.com/science/conserving-elusive-chinkaras-2014958"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null,
+    "compared_on": "2027-01-01"
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Do not enter without permission.",
+    "Do not chase the gazelles or drive off the track.",
+    "Keep quiet and stay with the forest guard.",
+    "No plastic, fires or smoking."
+  ],
+  "confidence_notes": "No contact number, fee or meeting point is published, so settle these with the forest office before you leave home. Chinkara are few and run at the first sign of people, so you may see none. There is hardly any shade. Hotels are in Bagalkot.",
+  "research_notes": "Position: middle of the limits in the central gazette, S.O. 787(E), 19 February 2021: 16.300 to 16.350 N, 75.440 to 75.588 E, in Bilagi and Mudhol taluks. Wikipedia pin 16.379, 75.448 is Yadahalli village, outside those limits. State notification FEE 204 FWL 2015, 23 December 2015; Wikipedia says 2016. Gazette area 96.3691 sq km, 173 birds, 16 reptiles. Gazette species list used; otter and common langur left out as the species is unclear. Hours 9 to 18 are as shown for the Incredible India page, not read in full. About 92 chinkara in 2022 (Wikipedia, press). Bagalkot station code left null, not seen in a source. CHECK 2027-01-01: Incredible India page opened: 9 am to 6 pm confirmed, station Bagalkot (BGK), its map data gives 16.36, 75.47, within 5 km of our pin. It says nothing of permission; that comes from Karnataka Tourism. Nearest town corrected to Bilagi, where the press reports a range forest office. It also names sloth bear, spotted deer and barking deer; not added, as the gazette list was preferred. No 2025 or 2026 entry notice found."
+}

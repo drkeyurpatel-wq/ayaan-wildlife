@@ -1,0 +1,295 @@
+{
+  "slug": "vaduvoor",
+  "name": "Vaduvoor Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Ramsar Site (2022)",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Tamil Nadu",
+  "districts": [
+    "Thiruvarur"
+  ],
+  "center": {
+    "lat": 10.7,
+    "lng": 79.32
+  },
+  "area_sq_km": 1.28,
+  "established": 1999,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Vaduvoor Bird Sanctuary"
+    }
+  ],
+  "summary": "A big village lake between Thanjavur and Mannargudi that fills with ducks, storks and ibises each winter. More than 20,000 birds can be here in November and December. You walk the bank and climb two watchtowers, which makes it an easy outing with children.",
+  "forest_types": [
+    "wetland"
+  ],
+  "forest_notes": "An irrigation lake fed by the Mettur canals, with rice fields all round.",
+  "flagship_species": [
+    "Black-headed Ibis",
+    "Painted Stork",
+    "Spot-billed Pelican"
+  ],
+  "mammals": [],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Spot-billed Pelican",
+        "scientific": "Pelecanus philippensis"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Eurasian Spoonbill",
+        "scientific": "Platalea leucorodia"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Pheasant-tailed Jacana",
+        "scientific": "Hydrophasianus chirurgus"
+      },
+      {
+        "name": "River Tern",
+        "scientific": "Sterna aurantia"
+      },
+      {
+        "name": "Eurasian Coot",
+        "scientific": "Fulica atra"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Wigeon",
+        "scientific": "Mareca penelope",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Mongolia and the Tibetan Plateau",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://tiruvarur.nic.in/tourist-place/vaduvoor-birds-sanctuary/",
+      "https://agritech.tnau.ac.in/forestry/forestry_ecotourism_vaduvoor.html",
+      "https://www.dtnext.in/news/tamilnadu/avians-spotted-in-abundance-round-the-year-at-vaduvoor-bird-sanctuary-752354"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "closed_period": "No yearly closing date is announced. The lake usually holds water from November to April, and most birds come from October to February.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://tiruvarur.nic.in/tourist-place/vaduvoor-birds-sanctuary/",
+      "https://agritech.tnau.ac.in/forestry/forestry_ecotourism_vaduvoor.html",
+      "https://www.dtnext.in/news/tamilnadu/avians-spotted-in-abundance-round-the-year-at-vaduvoor-bird-sanctuary-752354",
+      "https://en.wikipedia.org/wiki/Vaduvoor_Bird_Sanctuary"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Vaduvoor Lake",
+      "lat": 10.7,
+      "lng": 79.32,
+      "zones": [
+        "Lake bank",
+        "Two watchtowers",
+        "Small park"
+      ],
+      "nearest_railway": {
+        "name": "Mannargudi",
+        "code": "MQ",
+        "distance_km": 14
+      },
+      "major_railway": {
+        "name": "Thanjavur Junction",
+        "code": "TJ",
+        "distance_km": 25
+      },
+      "nearest_airport": {
+        "name": "Tiruchirappalli",
+        "iata": "TRZ",
+        "distance_km": 85
+      },
+      "highway": "SH 63, the Thanjavur to Mannargudi road",
+      "nearest_town": "Mannargudi (14 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Birdwatching from the bank and towers",
+        "time": "Daylight hours",
+        "months": "Oct–Apr",
+        "note": "No official hours are published. Early morning and late afternoon are best. In 2023 bicycles were available, and binoculars could be had on request."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "No official fee is published. Carry small change, as travel blogs disagree on whether there is a ticket.",
+    "advance_booking_window": null,
+    "first_step": "Check water and bird numbers, then just go.",
+    "booking": {
+      "official_url": null,
+      "authority": "Wildlife Warden, Nagapattinam, Tamil Nadu Forest Department",
+      "note": "No booking is needed for a day visit. For questions, phone the Wildlife Warden in Nagapattinam on 04365-253092. The number comes from an older listing. Ask there about staying overnight at the lake.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://tiruvarur.nic.in/tourist-place/vaduvoor-birds-sanctuary/",
+      "https://agritech.tnau.ac.in/forestry/forestry_ecotourism_vaduvoor.html",
+      "https://www.dtnext.in/news/tamilnadu/avians-spotted-in-abundance-round-the-year-at-vaduvoor-bird-sanctuary-752354",
+      "https://tamilnadu-favtourism.blogspot.com/2015/11/kallaperambur-lake-bird-sanctuary.html",
+      "https://www.forests.tn.gov.in/pages/view/BirdSanctuaries"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Hotel Sangam",
+        "address": "Trichy Road, Thanjavur 613007",
+        "phone": "+91 4362 239451",
+        "website": null,
+        "note": "Comfortable hotel in Thanjavur, about 25 km away. The number comes from a hotel directory, so check it."
+      },
+      {
+        "name": "Hotel Svatma",
+        "address": "4/1116 Blake Higher Secondary School Road, Thanjavur 613001",
+        "phone": "+91 4362 273222",
+        "website": null,
+        "note": "Heritage hotel in a restored mansion. The number comes from a hotel directory, so check it."
+      },
+      {
+        "name": "Hotel Oriental Towers",
+        "address": "2889 Srinivasam Pillai Road, Thanjavur 613001",
+        "phone": "+91 4362 230450",
+        "website": null,
+        "note": "Large city hotel. The number comes from a hotel directory, so check it."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Lakshmi Hotel",
+        "address": "44P and 45P Trichy Road, Thanjavur 613007",
+        "phone": "+91 4362 278161",
+        "website": null,
+        "note": "Simple hotel. The number comes from a local directory, so check it."
+      },
+      {
+        "name": "Ashoka Lodge",
+        "address": "93 Abraham Pandithar Road, near the old bus stand, Thanjavur 613001",
+        "phone": "+91 4362 276940",
+        "website": null,
+        "note": "Basic lodge. The number comes from a local directory, so check it."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Basic overnight rooms at the sanctuary",
+        "address": "Vaduvoor Lake, Mannargudi taluk, Thiruvarur district",
+        "phone": null,
+        "website": null,
+        "note": "The district says there are basic facilities to stay overnight. Ask the Wildlife Warden first."
+      },
+      {
+        "name": "Hotel Tamil Nadu, Thanjavur (TTDC)",
+        "address": "Gandhiji Road, Graham Nagar, Thanjavur 613001",
+        "phone": null,
+        "website": null,
+        "note": "State tourism hotel in the centre. Book through Tamil Nadu Tourism."
+      }
+    ],
+    "sources": [
+      "https://tiruvarur.nic.in/tourist-place/vaduvoor-birds-sanctuary/",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Thanjavur-India/Convention-Hotel/Hotel-Sangam-p2334330",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Thanjavur-India/Convention-Hotel/Hotel-Svatma-p52987640",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Thanjavur-India/Convention-Hotel/Hotel-Oriental-Towers-p4380167",
+      "https://yappe.in/tamil-nadu/thanjavur/lakshmi-hotel/98634",
+      "https://yappe.in/tamil-nadu/thanjavur/ashoka-lodge/62588",
+      "https://ph.trip.com/hotels/thanjavur-hotel-detail-96141830/ttdc-hotel-tamilnadu-thanjavur"
+    ]
+  },
+  "rules": [
+    "Stay on the bank, paths and towers",
+    "Keep quiet near feeding birds",
+    "Do not fly drones",
+    "Take your rubbish home"
+  ],
+  "confidence_notes": "Hours and any entry fee are not stated on official pages, and travel blogs do not agree. Bird numbers depend on canal water and rain, and the 2026 monsoon was weak in parts of Tamil Nadu. Phone before a long drive.",
+  "research_notes": "POSITION: Wikipedia 10.6989, 79.3225; fits 25 km from Thanjavur, 14 km from Mannargudi. YEAR: list 1991; district page, Wikipedia and the wetland document say 1999. Area 128.10 ha. NUMBERS: district says over 20,000 in November and December; DT Next December 2023 says 30,000 to 50,000 from October to February and about 158 species, not shown as official. FEES: blogs give Rs 20 and Rs 10 with 6 am to 6 pm, or free; no official source, so none shown. Mannargudi station distance uses the town's 14 km. Thiruvarur page distance to the airport 85 km, TNAU says Trichy 75 km. Hotels reused from the Karaivetti guide with their sources. MQ is general reference. The weak monsoon line rests on reports about Vedanthangal and Ramanathapuram district; no report for Vaduvoor this winter was found. Duck months are general reference. CHECKED 1 January 2027. YEAR changed from 1991 to 1999: the Forest Department page, the district page and the wetland plan all say 1999; only the national list says 1991. The Forest Department page (read) says over 40,000 migratory birds a year and puts it in Thanjavur district; the district page shows it is in Thiruvarur. Access stays open: district page, 2023 news report and older visits. A 2022 Daily Thanthi report gives 9 am to 6 pm (summary); it does not match other hours, so none shown."
+}

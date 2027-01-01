@@ -1,0 +1,81 @@
+{
+  "slug": "kamala",
+  "name": "Kamala Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary"
+  ],
+  "state": "Arunachal Pradesh",
+  "districts": [
+    "Upper Subansiri"
+  ],
+  "center": {
+    "lat": 27.99,
+    "lng": 94.22
+  },
+  "area_sq_km": 77.61,
+  "established": 2015,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Kamala Wildlife Sanctuary"
+    }
+  ],
+  "access": {
+    "status": "unclear",
+    "note": "No visitor rules are published. Ask the forest office in Daporijo before you travel."
+  },
+  "summary": "Kamala is a small, little-known forest sanctuary in Upper Subansiri district, set up in 2015. The nearest town is Daporijo. No visitor gate, ticket or tour is published, so it is not a place to turn up at without asking first.",
+  "forest_types": [],
+  "forest_notes": null,
+  "flagship_species": [],
+  "mammals": [],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": []
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": null,
+    "best_months": [],
+    "weekly_closure": null,
+    "sources": []
+  },
+  "gates": [],
+  "safari": {
+    "types": [],
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Arunachal Pradesh forest department, Daporijo",
+      "note": "No visitor booking is published. Indians from outside Arunachal Pradesh need an Inner Line Permit from eilp.arunachal.gov.in to enter the state. Foreigners need a Protected Area Permit. Neither one is a permit for the sanctuary itself.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://arunachalforests.gov.in/wildlife.html",
+      "https://en.wikipedia.org/wiki/Kamala_Wildlife_Sanctuary",
+      "https://eilp.arunachal.gov.in/ilpInfo",
+      "https://arunachaltourism.com/ilp/",
+      "https://cag.gov.in/ae/arunachal-pradesh/en/page-ae-arunachal-pradesh-page-agae-itanagar-listofforestdivisionswithcode"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [],
+  "confidence_notes": "The pin marks Daporijo, the nearest town, and not the sanctuary. Do not use it to find a gate. Do not mix it up with Kamlang Tiger Reserve, which is far away in the east of the state.",
+  "research_notes": "POSITION WEAK: the pin is Daporijo town (27.986, 94.221 per Wikipedia for the town), not the sanctuary. The Wikipedia position for the sanctuary (27.64, 96.63) is wrong: it falls near Kamlang in the far east, not in Upper Subansiri. No gazette map or eco-sensitive zone notice found. Name, year and area match the state forest list. The animal list on Wikipedia (snow leopard, tiger, gibbon, great hornbill and others for a 78 sq km area) has no good source and may be mixed up with Kamlang, so no animals are listed. Forest types left out for the same reason. Not the same as Kamlang Tiger Reserve, and not connected in any source with the Kamala hydro project. CHECK 1 January 2027: Two more searches found no gazette map, position or visitor rule. A government list of forest divisions confirms a forest office at Daporijo; added as a source. Pin kept on the town."
+}

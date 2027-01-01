@@ -1,0 +1,188 @@
+{
+  "slug": "shivaram",
+  "name": "Shivaram Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife sanctuary (1978)"
+  ],
+  "state": "Telangana",
+  "districts": [
+    "Mancherial",
+    "Peddapalli"
+  ],
+  "center": {
+    "lat": 18.68,
+    "lng": 79.74
+  },
+  "area_sq_km": 29.81,
+  "established": 1978,
+  "summary": "A small river sanctuary on the Godavari, set up in 1978 to protect marsh crocodiles. About 100 live here, and they often rest on the sandbanks. Visitors come to Shivvaram village to look for them, but facilities are few, so do not expect a full day out.",
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Shivaram Wildlife Sanctuary"
+    }
+  ],
+  "forest_types": [
+    "dry_deciduous",
+    "wetland"
+  ],
+  "forest_notes": "Riverside forest with teak, rocks and wide sandbanks along the Godavari. Otters and many water birds live here too.",
+  "flagship_species": [
+    "Mugger (Marsh Crocodile)"
+  ],
+  "mammals": [
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Dhole (Asiatic Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger (Marsh Crocodile)",
+    "Freshwater turtles"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shivaram_Wildlife_Sanctuary",
+      "https://telanganatoday.com/shivvaram-sanctuary-could-become-major-tourist-spot-experts"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No closing season is published. Keep away when the Godavari is high in the rains.",
+    "best_months": [],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://telanganatoday.com/boat-ride-facility-resumes-in-shivvaram-crocodile-sanctuary",
+      "https://telanganatoday.com/shivvaram-sanctuary-could-become-major-tourist-spot-experts"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Shivvaram village",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "River viewpoint and boat point"
+      ],
+      "nearest_railway": {
+        "name": "Mancherial",
+        "code": "MCI",
+        "distance_km": 40
+      },
+      "major_railway": {
+        "name": "Mancherial",
+        "code": "MCI",
+        "distance_km": 40
+      },
+      "nearest_airport": {
+        "name": "Rajiv Gandhi International Airport, Hyderabad",
+        "iata": "HYD",
+        "distance_km": null
+      },
+      "highway": "Indaram to Shivvaram road from Mancherial, or by Chennur, Asnad and Somanpalli",
+      "nearest_town": "Mancherial (about 40 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Telangana Forest Department, Mancherial",
+      "note": "There is no online ticket, and no fee is published. Ask the district forest office in Mancherial if the boat and the guided walk are running.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Ask the district forest office in Mancherial if the boat is running, then hire a car from Mancherial for the day.",
+    "sources": [
+      "https://telanganatoday.com/boat-ride-facility-resumes-in-shivvaram-crocodile-sanctuary",
+      "https://telanganatoday.com/shivvaram-sanctuary-could-become-major-tourist-spot-experts",
+      "https://telanganatoday.com/tourism-team-visits-crocodile-sanctuary-yellampalli-gandhari-khilla-in-mancherial",
+      "https://en.wikipedia.org/wiki/Shivaram_Wildlife_Sanctuary",
+      "https://moef.gov.in/uploads/2017/06/siwaram.pdf",
+      "https://telanganatoday.com/plans-to-develop-gandhari-khilla-shivvaram-crocodile-sanctuary-remain-on-papers",
+      "https://telanganatoday.com/this-trainee-ias-officers-efforts-to-beautify-crocodile-wildlife-sanctuary-in-mancherial-draws-tourists"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Stay well back from the water's edge. Crocodiles can move very fast.",
+    "Never swim, wade or wash in the river here.",
+    "Hold small children's hands at all times.",
+    "Wear a life jacket in any boat."
+  ],
+  "confidence_notes": "The forest department restarted boat rides in July 2023 and made a walking path of about 2 km, but it is not clear if either runs today. In February 2026 officials were still planning basic facilities. Ask before you go, carry water and food, and plan to leave before dark. There is nowhere known to stay at the site.",
+  "research_notes": "Position: 18.705, 79.697 from Wikipedia; fits Shivvaram village in Jaipur mandal, Mancherial district, across the Godavari from Manthani in Peddapalli district. Area: 29.81 in the national list, 36.29 in Telangana Today and on Wikipedia. Access left open because the district forest officer in July 2023 described boats, a guided path and tourists, and the paper calls it a major tourist spot; no fee, hours or current boat status found. Crocodile numbers: about 100 (Nov 2025), but the 2023 report said 50 to 60 in the past and only about five seen. Wikipedia's harpy eagles and macaws are plainly wrong and were left out. Otter species not stated. best_months left empty as no source gives them. Peddapalli as second district is inferred from the old Karimnagar listing. CHECK 2027-01-01: Centre moved from 18.705, 79.697 to 18.68, 79.74, the middle of the boundary points in the central notification (Siwaram (Crocodile) Wildlife Sanctuary); the old pin was also inside. Area 29.81 sq km, 1978 and Peddapalli as second district confirmed by that notification. Leopard, blackbuck and python taken out: only on a Wikipedia list that also names birds not found in India. Wild dog, four-horned antelope, fox, jackal and turtles added from the notification. Open access kept: a 2.2 km guided track with signboards was made in 2023 (Telangana Today, 18 Aug 2024) and the paper reports tourists from several districts. Boats after July 2023 not confirmed. No crocodile attack reports found here. Distance from Mancherial is given as 40 to 50 km in different reports."
+}

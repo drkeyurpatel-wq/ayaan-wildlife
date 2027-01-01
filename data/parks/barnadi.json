@@ -1,0 +1,211 @@
+{
+  "slug": "barnadi",
+  "name": "Barnadi Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary"
+  ],
+  "state": "Assam",
+  "districts": [
+    "Udalguri",
+    "Baksa"
+  ],
+  "center": {
+    "lat": 26.81,
+    "lng": 91.74
+  },
+  "area_sq_km": 26.22,
+  "established": 1980,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Barnadi Wildlife Sanctuary"
+    }
+  ],
+  "summary": "Barnadi, also spelt Bornadi, is a small foothill sanctuary on the Bhutan border. It was set up to protect the tiny pygmy hog and the hispid hare, which were found again here in 1971 after people feared they had died out. Small groups do visit, but there are no regular safaris, and rooms and basic services are lacking.",
+  "forest_types": [
+    "grassland"
+  ],
+  "forest_notes": "Foothill forest and tall grassland beside the Bornadi river. The grassland has shrunk over the years.",
+  "flagship_species": [
+    "Hispid Hare",
+    "Asian Elephant",
+    "Capped Langur"
+  ],
+  "mammals": [
+    {
+      "name": "Hispid Hare",
+      "scientific": "Caprolagus hispidus",
+      "iucn": "EN"
+    },
+    {
+      "name": "Pygmy Hog",
+      "scientific": "Porcula salvania",
+      "iucn": "EN"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Dhole",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Hog Deer",
+      "scientific": "Axis porcinus",
+      "iucn": "EN"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC"
+    },
+    {
+      "name": "Capped Langur",
+      "scientific": "Trachypithecus pileatus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Bengal Slow Loris",
+      "scientific": "Nycticebus bengalensis",
+      "iucn": "EN"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 200,
+    "resident": [
+      {
+        "name": "White-capped Redstart",
+        "scientific": "Phoenicurus leucocephalus"
+      },
+      {
+        "name": "Red-billed Blue Magpie",
+        "scientific": "Urocissa erythroryncha"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "sources": [
+      "https://www.tourism.bodoland.gov.in/discover-bodoland/attractions/bornadi-wildlife-sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "closed_period": null,
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://www.tourism.bodoland.gov.in/discover-bodoland/attractions/bornadi-wildlife-sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Rajagarh side",
+      "lat": null,
+      "lng": null,
+      "zones": [],
+      "nearest_railway": {
+        "name": "Rangiya Junction",
+        "code": "RNY",
+        "distance_km": 55
+      },
+      "major_railway": {
+        "name": "Guwahati",
+        "code": "GHY",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Guwahati (Lokpriya Gopinath Bordoloi International)",
+        "iata": "GAU",
+        "distance_km": 107
+      },
+      "highway": null,
+      "nearest_town": "Tangla (about 30 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep"
+    ],
+    "slots": [],
+    "prices": [],
+    "extra_costs": "A vehicle and guide are extra. No official rate is published, so agree the price first.",
+    "advance_booking_window": null,
+    "first_step": "Contact the forest office or Bodoland Tourism and ask for leave to enter, a guide and a vehicle. Book your car only after they agree.",
+    "booking": {
+      "official_url": "https://www.tourism.bodoland.gov.in/discover-bodoland/attractions/bornadi-wildlife-sanctuary",
+      "authority": "Assam forest department, Barnadi range, and Bodoland Tourism",
+      "note": "The website is for information only and visits cannot be booked on it. Ask the forest staff for leave and a vehicle before you go. Indian visitors need no Inner Line Permit for Assam.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://www.tourism.bodoland.gov.in/discover-bodoland/attractions/bornadi-wildlife-sanctuary",
+      "https://www.sentinelassam.com/north-east-india-news/assam-news/assams-bornadi-sanctuary-emerges-as-a-biodiversity-haven-for-international-tourists",
+      "https://nenow.in/north-east-news/assam/shrinking-grasslands-barnadi-wildlife-sanctuary-posing-threat-pygmy-hog-population.html",
+      "https://en.wikipedia.org/wiki/Bornadi_Wildlife_Sanctuary",
+      "https://udalguri.assam.gov.in/tourist-place-detail/271"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [],
+  "confidence_notes": "Do not expect to see a pygmy hog. One report says none has been recorded here since 1994. The district website says it closes at 5 pm. Entry fees and safari rates are not published, so arrange the visit with the forest office first. Stay in Tangla, Udalguri or Guwahati. The Bhutan border is next to the forest, so stay with your guide.",
+  "research_notes": "Position from Wikipedia (26 48 21 N, 91 44 25 E), which fits Udalguri and Baksa. The national list still says Darrang, the old district. Access left out because the Sentinel reported on 24 Dec 2026 that a group from England took a gypsy safari on 20 Dec 2026 and a group from Israel came days earlier, and the Bodoland tourism site promotes visits. No official fee, permit rule or hours found; two Assam government pages would not open. Rhinoceros is on the tourism page but no good source supports it, so it is left out. Golden langur, hoolock gibbon and white-winged duck on Wikipedia are doubtful and left out. Pygmy hog: one report says none recorded since 1994. Forest type: only grassland is named, as no source gives the class of the woodland. Bird count of over 200 comes from the tourism site. CHECK 1 January 2027: Udalguri district page read: it says \"Closes 5 pm\"; added, as the record said hours were not published. That page looks copied from a search listing and gives no fees, so last_verified stays empty. Key Biodiversity Areas gives 26.793, 91.730, close to the pin. December 2026 foreign group visits confirmed by a second news report."
+}

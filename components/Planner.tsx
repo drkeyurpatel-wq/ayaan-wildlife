@@ -4,12 +4,12 @@ import { useEffect, useMemo, useState } from "react";
 import { MONTHS_LONG, monthList } from "@/lib/labels";
 import { railOf } from "@/lib/labels";
 import { status } from "@/lib/season";
-import type { Gate, PartlyOpen, Slot } from "@/lib/types";
+import type { Access, Gate, PartlyOpen, Slot } from "@/lib/types";
 
 interface P {
   slug: string; name: string; short: string; state: string; lat: number; lng: number; forest_types: string[]; open_months: number[]; best_months: number[]; no_official_closure?: boolean; partly_open?: PartlyOpen;
   closed_period: string | null; weekly_closure: string | null; birding_months: number[]; types: string[]; slots: Slot[];
-  window: string | null; booking_kind: "none" | "doubt" | "info" | "book"; booking_url: string | null; booking_note: string | null; gate: Gate | null; flagship: string[]; first_step?: string; alert?: string; wet_kit?: string[];
+  window: string | null; booking_kind: "none" | "doubt" | "info" | "book"; booking_url: string | null; booking_note: string | null; gate: Gate | null; flagship: string[]; first_step?: string; access?: Access["status"]; access_note?: string; alert?: string; wet_kit?: string[];
 }
 const KEY = "wild-india-plan";
 
@@ -69,8 +69,9 @@ export default function Planner({ parks }: { parks: P[] }) {
       {!park ? <p className="empty">Choose a park to start your plan.</p> : (
         <div className="plan">
           <section className={`verdict s-${st}`}>
-            <h2>{st === "best" ? `${MONTHS_LONG[month - 1]} is one of the best months for ${park.short}.` : st === "open" ? `${park.short} is open in ${MONTHS_LONG[month - 1]}, though it is not the peak season.` : st === "part" ? `In ${MONTHS_LONG[month - 1]} only ${park.partly_open!.what} at ${park.short} can be visited.` : st === "closed" ? `${park.short} is closed in ${MONTHS_LONG[month - 1]}.` : st === "off" ? `${MONTHS_LONG[month - 1]} is off season at ${park.short}. We found no official closing date, so ask before you go.` : `We do not have season dates for ${park.short} yet.`}</h2>
-            <p>Best months: {monthList(park.best_months)}. {park.no_official_closure ? "Main season" : "Open"}: {monthList(park.open_months)}.{park.closed_period ? ` ${park.no_official_closure ? "Off season" : "Closed"}: ${stop(park.closed_period)}` : ""}{park.weekly_closure ? ` Weekly closure: ${stop(park.weekly_closure)}` : ""}</p>
+            <h2>{st === "best" ? `${MONTHS_LONG[month - 1]} is one of the best months for ${park.short}.` : st === "open" ? `${park.short} is open in ${MONTHS_LONG[month - 1]}, though it is not the peak season.` : st === "part" ? `In ${MONTHS_LONG[month - 1]} only ${park.partly_open!.what} at ${park.short} can be visited.` : st === "closed" ? `${park.short} is closed in ${MONTHS_LONG[month - 1]}.` : st === "off" ? `${MONTHS_LONG[month - 1]} is off season at ${park.short}. We found no official closing date, so ask before you go.` : park.access === "unclear" ? `We could not confirm that ${park.short} lets visitors in.` : `We do not have season dates for ${park.short} yet.`}</h2>
+            {park.access_note && <p><b>{park.access === "permission" ? "You need a permit." : "Ask before you travel."}</b> {park.access_note}</p>}
+            {(park.open_months.length > 0 || park.best_months.length > 0 || !park.access) && <p>Best months: {monthList(park.best_months)}. {park.no_official_closure ? "Main season" : "Open"}: {monthList(park.open_months)}.{park.closed_period ? ` ${park.no_official_closure ? "Off season" : "Closed"}: ${stop(park.closed_period)}` : ""}{park.weekly_closure ? ` Weekly closure: ${stop(park.weekly_closure)}` : ""}</p>}
             {focus === "birding" && park.birding_months.length > 0 && <p>{park.birding_months.includes(month) ? `${MONTHS_LONG[month - 1]} is a good month for birds here.` : `For birds, come in ${monthList(park.birding_months)}.`}</p>}
           </section>
 

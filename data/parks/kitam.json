@@ -1,0 +1,231 @@
+{
+  "slug": "kitam",
+  "name": "Kitam Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [],
+  "state": "Sikkim",
+  "districts": [
+    "Namchi"
+  ],
+  "center": {
+    "lat": 27.12,
+    "lng": 88.35
+  },
+  "area_sq_km": 6,
+  "established": 2005,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Kitam Bird Sanctuary"
+    }
+  ],
+  "summary": "A small, warm sal forest above the Rangit river in south Sikkim, between Namchi and Melli. It is the state's low-altitude bird sanctuary, so the birds here differ from those of the high mountains. More than 200 kinds have been recorded, along with many butterflies. You explore on foot from Kitam and Sumbuk villages, where families run village tourism.",
+  "forest_types": [
+    "moist_deciduous",
+    "subtropical_pine"
+  ],
+  "forest_notes": "Sal forest with shrubs and some pine, from about 365 to 975 metres above the Rangit and Manpur rivers.",
+  "flagship_species": [
+    "Indian Peafowl",
+    "Kalij Pheasant"
+  ],
+  "mammals": [
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC"
+    },
+    {
+      "name": "Assamese Macaque",
+      "scientific": "Macaca assamensis",
+      "iucn": "NT"
+    },
+    {
+      "name": "Masked Palm Civet",
+      "scientific": "Paguma larvata",
+      "iucn": "LC"
+    },
+    {
+      "name": "Small Indian Civet",
+      "scientific": "Viverricula indica",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [
+    "Many kinds of butterfly"
+  ],
+  "birds": {
+    "species_count": 200,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Scarlet Minivet",
+        "scientific": "Pericrocotus speciosus"
+      },
+      {
+        "name": "Common Green Magpie",
+        "scientific": "Cissa chinensis"
+      },
+      {
+        "name": "Himalayan Flameback",
+        "scientific": "Dinopium shorii"
+      },
+      {
+        "name": "Great Barbet",
+        "scientific": "Psilopogon virens"
+      },
+      {
+        "name": "Black Bulbul",
+        "scientific": "Hypsipetes leucocephalus"
+      },
+      {
+        "name": "Himalayan Bulbul",
+        "scientific": "Pycnonotus leucogenys"
+      },
+      {
+        "name": "Indian White-eye",
+        "scientific": "Zosterops palpebrosus"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/rural-tourism/kitam",
+      "https://en.wikipedia.org/wiki/Kitam_Bird_Sanctuary",
+      "https://kolleruap.blogspot.com/2025/10/kitam-bird-sanctuary-sikkim.html"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "No official closing dates are given. June to September brings heavy rain, and paths can be hard to use.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/rural-tourism/kitam"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Kitam village",
+      "lat": 27.12,
+      "lng": 88.35,
+      "zones": [
+        "Forest trails on foot"
+      ],
+      "nearest_railway": null,
+      "major_railway": {
+        "name": "New Jalpaiguri Junction",
+        "code": "NJP",
+        "distance_km": 98
+      },
+      "nearest_airport": {
+        "name": "Bagdogra (Siliguri)",
+        "iata": "IXB",
+        "distance_km": null
+      },
+      "highway": "NH 10 from Siliguri, then the hill road between Melli and Namchi",
+      "nearest_town": "Namchi (about 19 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Birdwatching walk",
+        "time": null,
+        "months": "Oct–May",
+        "note": "Start soon after sunrise, when the birds are busiest. Ask at the village for a local guide."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Sanctuary entry, per person",
+        "indian_inr": 100,
+        "foreigner_inr": 500,
+        "note": "State rate for all wildlife sanctuaries. Children under 10 and students pay ₹50. A DSLR camera is ₹200.",
+        "as_of": "State forest fee notice, September 2024"
+      },
+      {
+        "item": "Sikkim visitor entry fee, per person",
+        "indian_inr": 50,
+        "foreigner_inr": 50,
+        "note": "A separate state fee, usually collected by your hotel. It lasts up to 30 days. Children under five are free.",
+        "as_of": "Since March 2025"
+      }
+    ],
+    "extra_costs": "A taxi from Namchi and a local guide. Agree both prices before you start.",
+    "advance_booking_window": null,
+    "first_step": "Call a homestay or taxi operator in Namchi and ask them to arrange a local bird guide in Kitam.",
+    "booking": {
+      "official_url": null,
+      "authority": "Sikkim Forest and Environment Department, Namchi",
+      "note": "We know of no online booking. Ask about tickets, permission and guides in Kitam village, or at the forest office in Namchi, before you walk in.",
+      "online": false,
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/rural-tourism/kitam",
+      "http://www.sikkimforest.gov.in/docs/Forest%20Royalty%20Rates%20and%20Fees%20Sep%202024.pdf",
+      "https://theprint.in/india/sikkim-govt-starts-charging-rs-50-as-entry-fees-for-tourists/2548479"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Stay on the paths",
+    "Keep quiet and do not play bird calls",
+    "Do not pick plants or catch butterflies",
+    "Take all litter home"
+  ],
+  "confidence_notes": "The entry price is the state rate for every sanctuary in Sikkim. Some travel sites show ₹100 for adults and ₹50 for children, and give opening hours that do not agree. Carry small notes and go in the morning. Homestays exist in and around Kitam, but we cannot confirm a phone number, so Namchi is the safer base.",
+  "research_notes": "ACCESS left open: Incredible India promotes it as a rural tourism site and travel sites describe ordinary visits; no official visitor page for the sanctuary seen. POSITION: Incredible India map point 27.1211,88.3522, rounded; Wikipedia gives a whole-minute 27.10,88.333, which is at the river border. YEAR: list and Wikipedia 2005; Incredible India 2006. HEIGHT: 1,200 to 3,200 feet on Incredible India and Wikipedia (one blog wrongly says metres). FEES: state notice of September 2024, not confirmed at Kitam. HOURS: unofficial 6 to 6 or 8 to 6, left out. DISTANCES: Siliguri and NJP 98 km per Incredible India; Namchi 13 or 19 km. Airport Pakyong (PYG) also near but flights unreliable, not checked. Bird names from Wikipedia and a 2025 blog (https://kolleruap.blogspot.com/2025/10/kitam-bird-sanctuary-sikkim.html). SECOND CHECK 2027-01-01: Access kept open: Incredible India promotes visits and several travel pages describe a ticket. One older travel listing says permission is needed, so visitors are told to ask about it. Fee: two travel pages show ₹100 for adults; a 2025 blog says there is no large fee. Position: Incredible India 27.12, 88.35 and Wikipedia 27.10, 88.33 are about 3 km apart. No closure, conflict or disaster news for Kitam found for 2025-26."
+}

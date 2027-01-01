@@ -1,0 +1,236 @@
+{
+  "slug": "semarsot",
+  "name": "Semarsot Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife Sanctuary (1978)"
+  ],
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Semarsot Wildlife Sanctuary"
+    }
+  ],
+  "state": "Chhattisgarh",
+  "districts": [
+    "Balrampur-Ramanujganj"
+  ],
+  "center": {
+    "lat": 23.54,
+    "lng": 83.53
+  },
+  "area_sq_km": 430.35,
+  "established": 1978,
+  "alert": "Wild elephants move through Balrampur district, and a couple were killed by one in the Rajpur area in June 2026. Ask the forest office about elephants before you set out, and turn back if any are near.",
+  "summary": "Semarsot is a large sal and bamboo forest in the far north of Chhattisgarh, on the road from Ambikapur to Ramanujganj. Leopards, gaur, sloth bears and deer live here, and Pawai waterfall lies inside. The district says it is open to visitors from November to June. We know of no jeep safari, so call the forest office first and bring your own car.",
+  "forest_types": [
+    "moist_deciduous",
+    "dry_deciduous"
+  ],
+  "forest_notes": "Sal forest and mixed deciduous forest with bamboo, and greener strips along the rivers.",
+  "flagship_species": [
+    "Gaur",
+    "Sloth Bear",
+    "Indian Leopard"
+  ],
+  "mammals": [
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Chinkara (Indian Gazelle)",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC"
+    },
+    {
+      "name": "Dhole",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Semarsot_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "All tiger reserves and sanctuaries in Chhattisgarh close for the monsoon. In 2026 the closure ran from 16 June to 1 October.",
+    "best_months": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.amarujala.com/chhattisgarh/all-tiger-reserves-and-sanctuaries-in-chhattisgarh-closed-from-today-forest-safaris-banned-till-october-1-2026-06-16",
+      "https://balrampur.gov.in/en/places-of-interest/",
+      "https://surguja.gov.in/en/wild-life/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Sanctuary approach on the Ambikapur to Ramanujganj road",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Forest area, no marked zones"
+      ],
+      "nearest_railway": {
+        "name": "Ambikapur",
+        "code": "ABKP",
+        "distance_km": 58
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Maa Mahamaya Airport, Ambikapur",
+        "iata": "AHA",
+        "distance_km": null
+      },
+      "highway": "NH 343 (Ambikapur to Ramanujganj)",
+      "nearest_town": "Balrampur"
+    }
+  ],
+  "safari": {
+    "types": [],
+    "first_step": "Call or visit the forest office in Ambikapur or Balrampur to ask about the best road in and whether elephants are near.",
+    "slots": [],
+    "prices": [],
+    "extra_costs": "You need your own or a hired car.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Chhattisgarh Forest Department, Balrampur and Surguja",
+      "note": "We know of no ticket counter or online booking. The district website lists the forest office in Ambikapur on 07774-240765, but the page is old. The Chhattisgarh Tourism helpline on 1800 102 6415 can help you find the right office.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://balrampur.gov.in/en/places-of-interest/",
+      "https://surguja.gov.in/en/wild-life/",
+      "https://wiki.aaroads.com/wiki/National_Highway_343_(India)",
+      "https://tourism.cgstate.gov.in/",
+      "https://balrampur.gov.in/en/tourist-place/pawai-waterfall/",
+      "https://moef.gov.in/uploads/2017/06/Semarsot%20Wildlife%20Sanctuary%2C%20CHHATTISGARH.pdf",
+      "https://telanganatoday.com/couple-killed-in-elephant-attack-in-balrampur-2nd-case-in-chhattisgarh-in-3-days"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Forest inspection house, Semarsot",
+        "address": "Semarsot, Balrampur-Ramanujganj district",
+        "phone": null,
+        "website": null,
+        "note": "Built for night stays, says the district website. Ask the forest office whether it is open and how to book."
+      }
+    ],
+    "sources": [
+      "https://balrampur.gov.in/en/places-of-interest/"
+    ]
+  },
+  "rules": [
+    "Ask the forest office before you enter",
+    "Stay in or close to your car unless a guide says you may walk",
+    "If elephants are near, turn back and give them a wide berth",
+    "Give gaur and bears plenty of space",
+    "Leave before dark"
+  ],
+  "confidence_notes": "The official pages are some years old, so check the season, the phone number and the inspection house before you set out. We could not confirm a fee, gate hours, a guide or a vehicle for hire. Ambikapur has hotels and is the safer base. In 2026 the state closed all sanctuaries from 16 June, so do not count on late June.",
+  "research_notes": "Position from Wikipedia (23.54, 83.53), in Balrampur-Ramanujganj district; internationalparks.org gives 23.55, 83.40, which agrees. The Surguja district page prints 22 45 N, 84 E, which falls in another district and was not used. National list says Surguja; the area moved to Balrampur-Ramanujganj when that district was made in 2012. Balrampur district page (read in full): 58 km along the Ambikapur to Ramanujganj road, open November to June, inspection house, watch tower. Surguja page (read in full): about 50 km from Ambikapur, best January to May, office phone; a home number on the page was left out. It lists one tiger and 19 leopards from the 1997 count, so tiger is left out as out of date. Elephants: part of the Surguja-Jashpur elephant reserve per other sources (summary only), and now confirmed by the 2016 notification. NH 343 from a road wiki; widening work was under way in 2026. The district page says it is open and asks for no permit. Station code and airport from finished Chhattisgarh records. Helpline from finished Chhattisgarh records; only a customer-care directory was seen confirming it today, so check it on the official site. CHECKED 2027-01-01: Access field removed (ordinary visitors go in): the Balrampur district pages say it is open to tourists November to June and describe people visiting Pawai waterfall inside it; no source asks for a permit. Asking the forest office stays as advice. Position confirmed by the draft eco-sensitive zone notification of 2016 (zone 23.443 to 23.619 N, 83.301 to 83.736 E). Asian elephant and striped hyena added from that notification. Elephant alert added: PTI via Telangana Today, 9 June 2026, couple killed near Kundi village, Rajpur range. Pawai waterfall added from its official page (last 1.5 km on foot)."
+}

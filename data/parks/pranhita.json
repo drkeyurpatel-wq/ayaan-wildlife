@@ -1,0 +1,258 @@
+{
+  "slug": "pranhita",
+  "name": "Pranhita Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife sanctuary (2014)"
+  ],
+  "state": "Maharashtra",
+  "districts": [
+    "Gadchiroli"
+  ],
+  "center": {
+    "lat": 19.15,
+    "lng": 80.03
+  },
+  "area_sq_km": 420.06,
+  "established": 2014,
+  "summary": "A large, remote forest along the Pranhita river in the far south of Gadchiroli district, facing Telangana. It is home to giant squirrels, gaur, sloth bears and otters, and it joins the Kolamarka forest, known for its wild buffaloes. There are no known visitor gates or safaris.",
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Pranhita Wildlife Sanctuary"
+    }
+  ],
+  "access": {
+    "status": "unclear",
+    "note": "No visitor gates, fees or rules are published, and the area is remote. Ask the forest office at Sironcha or Allapalli. Tadoba is the nearest big park with regular safaris."
+  },
+  "forest_types": [
+    "moist_deciduous",
+    "dry_deciduous"
+  ],
+  "forest_notes": "A mix of moist and dry forest with bamboo, running down to the river.",
+  "flagship_species": [
+    "Indian Giant Squirrel",
+    "Sloth Bear",
+    "Gaur"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Wild Water Buffalo",
+      "scientific": "Bubalus arnee",
+      "iucn": "EN"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    },
+    {
+      "name": "Dhole (Asiatic Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Small Indian Civet",
+      "scientific": "Viverricula indica",
+      "iucn": "LC"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC"
+    },
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC"
+    },
+    {
+      "name": "Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC"
+    },
+    {
+      "name": "Madras Treeshrew",
+      "scientific": "Anathana ellioti",
+      "iucn": "NT"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "Indian Paradise Flycatcher",
+        "scientific": "Terpsiphone paradisi"
+      },
+      {
+        "name": "Black-naped Monarch",
+        "scientific": "Hypothymis azurea"
+      },
+      {
+        "name": "Red-naped Ibis",
+        "scientific": "Pseudibis papillosa"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibet and Mongolia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [],
+    "sources": [
+      "https://moef.gov.in/uploads/2020/09/pranhita.pdf"
+    ]
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": "No opening dates are published.",
+    "best_months": [],
+    "weekly_closure": null,
+    "sources": [
+      "https://moef.gov.in/uploads/2020/09/pranhita.pdf"
+    ]
+  },
+  "gates": [],
+  "safari": {
+    "types": [],
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Maharashtra Forest Department, Sironcha and Allapalli divisions",
+      "note": "There is no ticket, gate or booking site for this sanctuary. Ask the forest offices at Sironcha or Allapalli.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://moef.gov.in/uploads/2020/09/pranhita.pdf",
+      "https://theprint.in/india/maharashtra-wildlife-board-approves-sanctuary-status-for-two-forest-areas-14-conservation-reserves/3081977/",
+      "https://www.newsonair.gov.in/gadchiroli-declared-naxalite-free-after-major-arrests-and-surrenders-under-operation-antim-prahar/",
+      "https://theprint.in/india/woman-killed-two-others-injured-in-elephant-attack-in-gadchiroli/2058834"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Do not enter the forest without the forest office's leave.",
+    "Do not travel on forest roads after dark.",
+    "Stay out of the river, which floods in the rains.",
+    "Wild elephants sometimes pass through this district. If you see one, stay far back and leave."
+  ],
+  "confidence_notes": "We do not advise a family trip here. No fees, jeeps or visitor rooms are published, and the forest is remote. The district has a long history of armed conflict. In May 2026 police said no active group was left, but they still watch the borders. Tadoba is the better choice for a safari.",
+  "research_notes": "Position: middle of the sanctuary boundary points in the central gazette notification (19.00 to 19.30 N, 79.91 to 80.23 E). Wikipedia's pin (19.80, 80.15) is about 70 km too far north and must not be used. Across the river from Pranahita Wildlife Sanctuary in Telangana, which has its own record. The state wildlife board approved turning the neighbouring Kolamarka Conservation Reserve into a sanctuary (ThePrint, article seen in summary only); not known if it is notified. Wild buffalo is on the gazette's mammal list, but the known animals are at Kolamarka. Vultures occur but are left out on purpose. Nothing found on tourism. CHECK 2027-01-01: Elephant rule added: people in Gadchiroli district were killed by wild elephants in 2024, and tuskers were reported on the Pranahita bank that year (news summaries). Position, names and access checked again; no change. No visitor set-up found for 2026."
+}

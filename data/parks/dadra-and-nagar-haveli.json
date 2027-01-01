@@ -1,0 +1,216 @@
+{
+  "slug": "dadra-and-nagar-haveli",
+  "name": "Dadra and Nagar Haveli Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Dadra and Nagar Haveli and Daman and Diu",
+  "districts": [
+    "Dadra and Nagar Haveli"
+  ],
+  "center": {
+    "lat": 20.177,
+    "lng": 73.037
+  },
+  "area_sq_km": 92.16,
+  "established": 2000,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Dadra and Nagar Haveli Wildlife Sanctuary"
+    }
+  ],
+  "summary": "Green forest south of Silvassa, near the Madhuban Dam lake. Families visit two parts of it: the Satmalia Deer Park, with deer and antelope, and the Vasona Lion Safari, where Asiatic lions live in a large enclosure. Rides in both are in forest department vehicles.",
+  "forest_types": [
+    "moist_deciduous"
+  ],
+  "forest_notes": "Hill forest with mud tracks and a waterhole.",
+  "flagship_species": [
+    "Chital (Spotted Deer)",
+    "Blackbuck",
+    "Sambar"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC"
+    },
+    {
+      "name": "Chinkara",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU"
+    }
+  ],
+  "reptiles_and_others": [
+    "Pythons",
+    "The Asiatic lions at Vasona are kept in an enclosure. There are no wild lions here."
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Black-rumped Flameback",
+        "scientific": "Dinopium benghalense"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://forests.ddd.gov.in/satmaliya-deer-park",
+      "https://dnh.gov.in/tourist-place/satmalia-deer-sanctuary/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "closed_period": "No yearly closing dates are published. Ask before a monsoon trip.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://forests.ddd.gov.in/satmaliya-deer-park",
+      "https://forests.ddd.gov.in/Vasona-Lion-Safari",
+      "https://www.incredibleindia.gov.in/en/dadra-and-nagar-haveli-and-daman-and-diu/silvassa/satmaliya-deer-park"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Satmalia Deer Park, Silvassa–Khanvel road",
+      "lat": 20.178,
+      "lng": 73.027,
+      "zones": [
+        "Satmalia Deer Park"
+      ],
+      "nearest_railway": {
+        "name": "Vapi",
+        "code": "VAPI",
+        "distance_km": null
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Surat Airport",
+        "iata": "STV",
+        "distance_km": null
+      },
+      "highway": "Silvassa–Khanvel road",
+      "nearest_town": "Silvassa"
+    },
+    {
+      "name": "Vasona Lion Safari, about 10 km from Silvassa",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Lion enclosure, 20 hectares"
+      ],
+      "nearest_railway": {
+        "name": "Vapi",
+        "code": "VAPI",
+        "distance_km": null
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Surat Airport",
+        "iata": "STV",
+        "distance_km": null
+      },
+      "highway": "Silvassa–Khanvel road",
+      "nearest_town": "Silvassa"
+    }
+  ],
+  "safari": {
+    "types": [
+      "Forest department van ride"
+    ],
+    "slots": [
+      {
+        "name": "Satmalia Deer Park",
+        "time": "08:00 – 18:00",
+        "months": "All months listed",
+        "note": "Hours from the national tourism site. Only one van goes in each hour, so come early."
+      },
+      {
+        "name": "Vasona Lion Safari",
+        "time": "09:00 – 17:00",
+        "months": "All months listed",
+        "note": "Hours from the district website. The ride lasts about 30 minutes."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "The national tourism site lists ₹25 for Indians and ₹100 for foreign visitors at the deer park, and ₹100 for a movie camera. The page has no date, so expect to pay more.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://forests.ddd.gov.in/Vasona-Lion-Safari",
+      "authority": "Forest Department, Dadra and Nagar Haveli and Daman and Diu",
+      "note": "The forest department's website has a WhatsApp ticket link on its park pages. Ask there whether it covers the day and park you want. Ask too whether tickets are sold at the gate.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "first_step": "Check the day's timings and tickets through the forest department's website before you leave.",
+    "sources": [
+      "https://forests.ddd.gov.in/satmaliya-deer-park",
+      "https://forests.ddd.gov.in/destinations/9",
+      "https://forests.ddd.gov.in/Vasona-Lion-Safari",
+      "https://dnh.gov.in/tourist-place/vasona-lion-safari/",
+      "https://dnh.gov.in/tourist-place/satmalia-deer-sanctuary/",
+      "https://www.incredibleindia.gov.in/en/dadra-and-nagar-haveli-and-daman-and-diu/silvassa/satmaliya-deer-park"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Stay inside the vehicle",
+    "Do not feed or call to the animals",
+    "Keep voices low",
+    "No littering"
+  ],
+  "confidence_notes": "The ticket prices we know of are old, and no current official price is published for Vasona. Some visitors say the parks close on Mondays, so check before a Monday trip. The number of visitors each day is limited at the deer park, so go early.",
+  "research_notes": "Open to the public: two Forest Department pages and two district pages describe rides. Sanctuary centre 20.177, 73.037 from Wikipedia; deer park gate 20.178, 73.027 from the page data of the national tourism site; Silvassa is 20.271, 73.005. Area 92.16 from the national list; Wikipedia says 97. District site says Silvassa is 18 km from Vapi. Vasona is 20 hectares on the forest site, 20 acres on the district site. Monday closing and prices of Rs 50 or Rs 100 appear only on travel sites. The booking page opens on the Daman aviary (Rs 100 adult, closed Monday); whether it also sells Vasona or Satmalia was not tested, so online is false. Open months October to May are our suggestion, not official. Forest type is our reading of the area, not from a source. Deer park animals may be fenced in; the pages do not say. Asiatic Lion is not in the mammal list because it is captive. Khanvel Resort phone is a mobile on booking sites, left out. CHECK 1 Jan 2027 (second checker): Open to visitors confirmed again on the Forest Department pages for Vasona and Satmaliya. Khanvel Resort removed, as only a booking site supports it and it has no usable phone number. Another page on the national tourism site is reported to give 06:30 to 19:30 for Satmalia; the 08:00 to 18:00 hours were kept. No 2026 closure found."
+}

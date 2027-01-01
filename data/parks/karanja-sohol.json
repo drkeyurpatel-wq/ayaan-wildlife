@@ -1,0 +1,252 @@
+{
+  "slug": "karanja-sohol",
+  "name": "Karanja Sohol Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Wildlife sanctuary (2000)"
+  ],
+  "state": "Maharashtra",
+  "districts": [
+    "Washim",
+    "Yavatmal"
+  ],
+  "center": {
+    "lat": 20.44,
+    "lng": 77.55
+  },
+  "area_sq_km": 18.32,
+  "established": 2000,
+  "summary": "A small patch of grassland and dry forest near Karanja town, set aside for blackbuck. In winter, water birds come to the Adan reservoir beside it. No entry rules are published, so ask the forest office before you go.",
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Karanja Sohol Wildlife Sanctuary"
+    }
+  ],
+  "access": {
+    "status": "unclear",
+    "note": "No entry rules, fees or hours are published. Ask the forest office in Karanja or Washim before you travel."
+  },
+  "forest_types": [
+    "dry_deciduous",
+    "grassland"
+  ],
+  "forest_notes": "Open grass and dry forest on land that drains into the Adan reservoir.",
+  "flagship_species": [
+    "Blackbuck"
+  ],
+  "mammals": [
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC"
+    },
+    {
+      "name": "Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 151,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Grey Heron",
+        "scientific": "Ardea cinerea"
+      },
+      {
+        "name": "Indian Pond Heron",
+        "scientific": "Ardeola grayii"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Woolly-necked Stork",
+        "scientific": "Ciconia episcopus"
+      },
+      {
+        "name": "Red-naped Ibis",
+        "scientific": "Pseudibis papillosa"
+      },
+      {
+        "name": "Black-winged Kite",
+        "scientific": "Elanus caeruleus"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "Red-wattled Lapwing",
+        "scientific": "Vanellus indicus"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Common Hoopoe",
+        "scientific": "Upupa epops"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Demoiselle Crane",
+        "scientific": "Grus virgo",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Mongolia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and Tibet",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black Redstart",
+        "scientific": "Phoenicurus ochruros",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and the Himalayas",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://moef.gov.in/uploads/2019/10/karanja-shool.pdf",
+      "https://en.wikipedia.org/wiki/Karanja_Sohol_Wildlife_Sanctuary",
+      "https://doaj.org/article/788cf76516c54222bef7d91ffebb3b73"
+    ]
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": "No opening dates are published. Water birds visit from about November to March.",
+    "best_months": [],
+    "weekly_closure": null,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Karanja_Sohol_Wildlife_Sanctuary"
+    ]
+  },
+  "gates": [],
+  "safari": {
+    "types": [],
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Maharashtra Forest Department",
+      "note": "There is no online ticket, and no fee or opening hours are published. Ask the forest office in Karanja or Washim before you go.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://moef.gov.in/uploads/2019/10/karanja-shool.pdf",
+      "https://en.wikipedia.org/wiki/Karanja_Sohol_Wildlife_Sanctuary",
+      "https://timesofindia.indiatimes.com/city/nagpur/black-bucks-make-a-comeback-in-karanja-sohal-park/articleshow/59853311.cms"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Ask first if you may enter, and never chase blackbuck.",
+    "Keep quiet near the water.",
+    "Take all litter home."
+  ],
+  "confidence_notes": "The sanctuary is about 7 km from Karanja town, and a state highway runs through it. Blackbuck moved out some years ago when bushes covered the grass. News in 2017 said they were returning, so you may not see any. Do not rely on hours or prices from travel blogs. Katepurna near Akola is easier for a family visit.",
+  "research_notes": "Position: middle of the sanctuary boundary points in the central gazette notification (20.42 to 20.46 N, 77.49 to 77.60 E). Wikipedia gives a rough 20.40, 77.50. National list says Akola district; the gazette says Washim and Yavatmal. Gazette name is Karanja Sohal Blackbuck Wildlife Sanctuary, notified 7 Dec 2000; Wikipedia says 27 Feb 2000. Blackbuck decline from a 2016 report shared in a mailing list; return from a 2017 Times of India headline, article not opened. A January 2026 travel blog describes visits but has wrong dates, so it was not used. Managing office unclear: Akola Wildlife or Washim division. Nearest railway said to be Murtizapur, distance unknown. Migratory months and origins are general knowledge used in other records. CHECK 2027-01-01: Bird count changed from 75 (uncited, Wikipedia) to 151, from a 2023 survey in Environment Conservation Journal run with the wildlife department; the same paper gives the state highway. First rule no longer suggests that vehicles and tracks are open to visitors. No official entry rules or 2025 to 2026 danger news found."
+}

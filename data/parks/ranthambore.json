@@ -573,5 +573,19 @@
     "Tickets are non-refundable and cannot be passed to someone else"
   ],
   "confidence_notes": "The timings, weekly closures and booking dates are on the official booking site. It shows fares only while you book, so the fares here come from news reports of the April 2026 rise. Check the price on the booking site before you pay. Phones are not allowed in the core zones.",
-  "research_notes": "Area: Wikipedia gives 1,334 sq km for the reserve including Kailadevi and Sawai Man Singh sanctuaries (core about 275 sq km); an NTCA report gives 1,473 sq km (1,113 core + 360 buffer); the national park proper is about 274.5 sq km. Tiger reserve year is 1973 in most sources, 1974 on Wikipedia. Weekly closure: one travel site says the park is closed every Wednesday; not confirmed, so left null. Safari timings come from a hotel page, not the department. Gate names, gate coordinates, the Jaipur airport distance and the highway were not found on any page — left null (centre point is approximate). Advance-booking window conflicts (90 vs 365 days). Official booking system is uncertain between FMDSS, OBMS and booking.forestrajasthan.com — see booking.note. Mammal list and sighting chances, and all migrant birds except Black Stork (BirdLife: 30–40 winter here) and Sarus Crane (BirdLife: resident), are from general knowledge of the region rather than a park list; check against the eBird hotspot list. Bird count: eBird hotspot 342, BirdLife 272 (older). Budget hotels were not checked for ratings; no homestay with a verifiable address was found. Official check, 31 December 2026: the OBMS booking site was refusing visits, so nothing here has been compared with an official page. Second check, 31 December 2026: the booking site's home page was refused, and no Ranthambore page address was known, so still nothing official has been compared. Third check, 31 December 2026: forest.rajasthan.gov.in links Ranthambore bookings to forestrajasthan.com. Timings, weekly closures, booking calendar and ID rules read there. Fares are not published outside checkout, so last_verified stays null."
+  "research_notes": "Area: Wikipedia gives 1,334 sq km for the reserve including Kailadevi and Sawai Man Singh sanctuaries (core about 275 sq km); an NTCA report gives 1,473 sq km (1,113 core + 360 buffer); the national park proper is about 274.5 sq km. Tiger reserve year is 1973 in most sources, 1974 on Wikipedia. Weekly closure: one travel site says the park is closed every Wednesday; not confirmed, so left null. Safari timings come from a hotel page, not the department. Gate names, gate coordinates, the Jaipur airport distance and the highway were not found on any page — left null (centre point is approximate). Advance-booking window conflicts (90 vs 365 days). Official booking system is uncertain between FMDSS, OBMS and booking.forestrajasthan.com — see booking.note. Mammal list and sighting chances, and all migrant birds except Black Stork (BirdLife: 30–40 winter here) and Sarus Crane (BirdLife: resident), are from general knowledge of the region rather than a park list; check against the eBird hotspot list. Bird count: eBird hotspot 342, BirdLife 272 (older). Budget hotels were not checked for ratings; no homestay with a verifiable address was found. Official check, 31 December 2026: the OBMS booking site was refusing visits, so nothing here has been compared with an official page. Second check, 31 December 2026: the booking site's home page was refused, and no Ranthambore page address was known, so still nothing official has been compared. Third check, 31 December 2026: forest.rajasthan.gov.in links Ranthambore bookings to forestrajasthan.com. Timings, weekly closures, booking calendar and ID rules read there. Fares are not published outside checkout, so last_verified stays null.",
+  "covers": [
+    {
+      "kind": "national_park",
+      "name": "Ranthambore National Park"
+    },
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Sawai Madhopur Wildlife Sanctuary"
+    },
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Sawai Man Singh Wildlife Sanctuary"
+    }
+  ]
 }

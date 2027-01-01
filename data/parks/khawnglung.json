@@ -1,0 +1,196 @@
+{
+  "slug": "khawnglung",
+  "name": "Khawnglung Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Mizoram",
+  "districts": [
+    "Serchhip",
+    "Hnahthial"
+  ],
+  "center": {
+    "lat": 23.13,
+    "lng": 92.89
+  },
+  "area_sq_km": 35,
+  "established": 2000,
+  "summary": "Khawnglung is a forested mountain with sheer cliffs, about 1,300 m high. A village once stood on top, using the cliffs as its fort, until it was destroyed in a raid in the 1800s. You reach it by a walk of about 10 km, and you must contact the forest office first. It suits older children and keen walkers.",
+  "access": {
+    "status": "permission",
+    "note": "The Lunglei district website tells visitors to contact the state forest department first. Ask the Deputy Conservator of Forests (Wildlife), Aizawl, before you travel."
+  },
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Khawnglung Wildlife Sanctuary"
+    }
+  ],
+  "forest_types": [
+    "semi_evergreen"
+  ],
+  "forest_notes": "Semi-evergreen hill forest on steep slopes and ridges, rich in ferns.",
+  "flagship_species": [
+    "Western Hoolock Gibbon"
+  ],
+  "mammals": [
+    {
+      "name": "Western Hoolock Gibbon",
+      "scientific": "Hoolock hoolock",
+      "iucn": "EN"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": []
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "No official closing dates are published. April to September is hot and then very wet, and trails get slippery.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": "Closed on Sunday, says the national tourism site",
+    "no_official_closure": true,
+    "sources": [
+      "https://lunglei.nic.in/tourist-place/khawnglung-wildllife-sanctuary/",
+      "https://www.incredibleindia.gov.in/en/mizoram/lunglei/khawnglung-wildlife-sanctuary",
+      "https://theprint.in/india/mizoram-govt-urges-tourists-to-defer-travel-as-heavy-rain-causes-inundation-landslides/2985037/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Villages around the hill (Pangzawl, Rawpui, Bungtlang and others)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Walk to the old village site"
+      ],
+      "nearest_railway": {
+        "name": "Sairang (Aizawl)",
+        "code": "SANG",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Silchar",
+        "code": "SCL",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Lengpui (Aizawl)",
+        "iata": "AJL",
+        "distance_km": 193.6
+      },
+      "highway": "NH 2 south from Aizawl, then hill roads",
+      "nearest_town": "Lunglei (about 87 km), Aizawl (about 140 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "09:00–17:00",
+        "months": "Oct–Mar",
+        "note": "Hours from the national tourism site. Closed on Sunday. The walk in is about 10 km, so agree an early start."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Mizoram Inner Line Permit, applied online, up to 15 days",
+        "indian_inr": 350,
+        "foreigner_inr": null,
+        "note": "For Indian visitors from outside the state. Check the amount on ilp.mizoram.gov.in.",
+        "as_of": "September 2026 travel magazine"
+      },
+      {
+        "item": "Sanctuary entry",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "No official fee is published. Ask when you apply for permission.",
+        "as_of": null
+      }
+    ],
+    "extra_costs": "A hired car, a local guide and all your food are extra. Foreign visitors also pay for a Protected Area Permit. A news report in October 2026 gave the fee as ₹4,000.",
+    "advance_booking_window": null,
+    "first_step": "Get your Inner Line Permit, then ask the wildlife office in Aizawl for leave and a guide.",
+    "booking": {
+      "official_url": null,
+      "authority": "Deputy Conservator of Forests (Wildlife), Aizawl, Mizoram Forest Department",
+      "note": "There is no online booking. Write to or visit the wildlife office in Aizawl for leave and a guide. Indians from outside Mizoram need an Inner Line Permit, so apply on ilp.mizoram.gov.in before you travel. Foreigners need a Protected Area Permit, applied for on indianfrro.gov.in after reaching India.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://lunglei.nic.in/tourist-place/khawnglung-wildllife-sanctuary/",
+      "https://www.incredibleindia.gov.in/en/mizoram/lunglei/khawnglung-wildlife-sanctuary",
+      "https://en.wikipedia.org/wiki/Khawnglung_Wildlife_Sanctuary",
+      "https://mizoramtourism.com/about/4",
+      "https://curlytales.com/india/travel/world-tourism-day-places-in-india-that-require-inner-line-permit-how-to-apply/",
+      "https://eastmojo.com/news/2026/10/06/eastmojo-exclusive-confusion-over-pap-is-ruining-foreigners-trips-to-mizoram/"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Tourist Lodge, Serchhip",
+        "address": "Serchhip",
+        "phone": null,
+        "website": null,
+        "note": "State tourism lodge on the road from Aizawl. Ask how far it is from your starting village."
+      }
+    ],
+    "sources": [
+      "https://serchhip.nic.in/accommodation/"
+    ]
+  },
+  "rules": [
+    "Carry your permits and photo ID",
+    "Walk only with forest staff or a local guide",
+    "Keep quiet and never play calls to gibbons or birds",
+    "Take all your rubbish back with you"
+  ],
+  "confidence_notes": "The hours come from the national tourism site and may not be checked often, so confirm them when you ask for permission. Official pages place the sanctuary in different districts: Lunglei or Serchhip. Heavy rain and landslides led the state to ask tourists to put off trips in July 2026.",
+  "research_notes": "Position is the middle of the range on the Lunglei district page (23 07 to 23 09 N, 92 52 to 92 54 E); Wikipedia and Incredible India give 23.123, 92.945, about 6 km east. National list says Serchhip; Lunglei district and Wikipedia say Lunglei. Hnahthial was carved from Lunglei in 2019 and its villages Pangzawl and Rawpui are on the fringe (general knowledge), so Serchhip and Hnahthial are listed. Area 35 on the national list, 35.75 on the Lunglei page. 140 km from Aizawl, 86.8 km and 3 hours from Lunglei, Lengpui 193.6 km, Silchar rail 461 km. Statewide permit, fee and railway facts are reused from the finished Mizoram guides. IUCN statuses and scientific names are general reference knowledge. CHECKED 1 JANUARY 2027:\n- Permission kept: the Lunglei district page says visitors have to contact the forest department, and Incredible India prints visiting hours. Note reworded to say exactly that.\n- Position kept: Incredible India and Wikidata give 23.12, 92.95, within 0.06 degree.\n- The eco-sensitive zone notification and the state forest page could not be opened, so the position was compared with other sources only."
+}

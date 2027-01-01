@@ -1,0 +1,127 @@
+{
+  "slug": "lippa-asrang",
+  "name": "Lippa Asrang Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area (BirdLife)",
+    "Key Biodiversity Area"
+  ],
+  "state": "Himachal Pradesh",
+  "districts": [
+    "Kinnaur"
+  ],
+  "center": {
+    "lat": 31.73,
+    "lng": 78.35
+  },
+  "area_sq_km": 31,
+  "established": 2001,
+  "summary": "High, dry mountain country above Lippa village in Kinnaur, mostly over 4,000 m, where a camera caught a snow leopard in 2018. Most of it has long been described as closed to tourists, and very few people go. It is not a family trip.",
+  "alert": "Floods put the bridge at Lippa village under water and formed a lake there in July 2026, after a similar flood in September 2025. Avoid the monsoon months and check the road before any trip.",
+  "access": {
+    "status": "unclear",
+    "note": "Most of the sanctuary has been described as closed to tourists, and we could not confirm the present rule. Ask the wildlife staff in Kinnaur before you travel. Foreign visitors need a permit for Lippa and Asrang."
+  },
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Lippa Asrang Wildlife Sanctuary"
+    }
+  ],
+  "forest_types": [
+    "desert",
+    "alpine"
+  ],
+  "forest_notes": "Cold desert plateau with thin alpine plants, from about 4,000 m to just over 5,000 m.",
+  "flagship_species": [
+    "Snow Leopard",
+    "Asiatic (Siberian) Ibex"
+  ],
+  "mammals": [
+    {
+      "name": "Snow Leopard",
+      "scientific": "Panthera uncia",
+      "iucn": "VU"
+    },
+    {
+      "name": "Asiatic (Siberian) Ibex",
+      "scientific": "Capra sibirica",
+      "iucn": "NT"
+    },
+    {
+      "name": "Bharal (Blue Sheep)",
+      "scientific": "Pseudois nayaur",
+      "iucn": "LC"
+    },
+    {
+      "name": "Himalayan Musk Deer",
+      "scientific": "Moschus leucogaster",
+      "iucn": "EN"
+    },
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT"
+    },
+    {
+      "name": "Himalayan Brown Bear",
+      "scientific": "Ursus arctos isabellinus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": [
+      "https://www.keybiodiversityareas.org/site/factsheet/18158"
+    ]
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": null,
+    "best_months": [],
+    "weekly_closure": null,
+    "sources": []
+  },
+  "gates": [],
+  "safari": {
+    "types": [],
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Himachal Pradesh Forest Department, Wildlife Wing",
+      "note": "There is no online booking. Ask the Forest Department's wildlife staff in Kinnaur before you plan anything here. The district tourism office at Reckong Peo, 01786-222253, can explain the permit that foreign visitors need.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://eiacp.moef.gov.in/file/PA_Information_WLS1764326529117658.pdf",
+      "https://www.keybiodiversityareas.org/site/factsheet/18158",
+      "https://sandrp.in/2026/07/22/july-2026-recurring-artificial-lake-floods-lippa-in-sutlej-basin/",
+      "https://www.gktoday.in/snow-leopard-spotted-lippa-asra-wildlife-sanctuary-himachal-pradesh/",
+      "https://hpkinnaur.nic.in/tourism-guide/"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [],
+  "confidence_notes": "The closed-to-tourists note is old, and we could not confirm the rule today. Lippa village flooded in both 2025 and 2026, so check the road and the bridge before you set out.",
+  "research_notes": "Centre is the KBA point (31.7288, 78.3458), Morang tehsil, Kinnaur, close to Lippa village. KBA text: most of the sanctuary closed to tourists, few visitors, road to Jangi then on foot; undated, so access is unclear rather than no_visits. Floods: SANDRP, 22 July 2026, flash flood on 9 July 2026, artificial lake and submerged bridge; road later restored, lake partly breached; the same happened in September 2025. Snow leopard camera record from 2018 news. KBA also mentions feral yak. No bird list with a good source. Official Kinnaur page lists villages in the Morang and Pooh areas under foreigner permits; exact rule for Lippa not confirmed. CHECK 1 January 2027: the district's official tourist page was opened: it names both Lippa and Asarang among places where foreigners need a Protected Area Permit, and gives the office number used. Alert reworded to match reports (bridge under water, lake formed). KBA text is a 2004 assessment resting on a 1990 directory, so too old for no_visits. No news after 22 July 2026 on the lake."
+}

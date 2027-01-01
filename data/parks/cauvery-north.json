@@ -1,0 +1,295 @@
+{
+  "slug": "cauvery-north",
+  "name": "Cauvery North Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Nilgiri-Eastern Ghats Elephant Reserve"
+  ],
+  "state": "Tamil Nadu",
+  "districts": [
+    "Krishnagiri",
+    "Dharmapuri"
+  ],
+  "center": {
+    "lat": 12.41,
+    "lng": 77.87
+  },
+  "area_sq_km": 504.33,
+  "established": 2014,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Cauvery North Wildlife Sanctuary"
+    }
+  ],
+  "access": {
+    "status": "permission",
+    "note": "To walk in the forest, book a guided Forest Department trek ahead on the Trek Tamil Nadu site. The district also lists an eco tourism park at Aiyur with cottages and watchtowers. Ask the forest office in Hosur if it is open before you go."
+  },
+  "summary": "Hilly elephant forest in the Melagiri Hills, between Hosur and the Cauvery river. It joins the forests of Bannerghatta and Karnataka's Cauvery sanctuary, so elephants move freely between the two states. There is no jeep safari that we know of. Visitors can book a hard guided trek to Guthirayan Peak.",
+  "forest_types": [
+    "dry_deciduous",
+    "moist_deciduous"
+  ],
+  "forest_notes": "Dry mixed forest with thick bamboo, and moister forest on the higher hills.",
+  "flagship_species": [
+    "Asian Elephant",
+    "Grizzled Giant Squirrel",
+    "Four-horned Antelope (Chousingha)"
+  ],
+  "mammals": [
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Dhole (Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU"
+    },
+    {
+      "name": "Grizzled Giant Squirrel",
+      "scientific": "Ratufa macroura",
+      "iucn": "NT"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU"
+    },
+    {
+      "name": "Black-naped Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 272,
+    "resident": [
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "Red Spurfowl",
+        "scientific": "Galloperdix spadicea"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "Jungle Bush Quail",
+        "scientific": "Perdicula asiatica"
+      },
+      {
+        "name": "Painted Bush Quail",
+        "scientific": "Perdicula erythrorhyncha"
+      },
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica"
+      },
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [],
+    "sources": [
+      "https://moef.gov.in/uploads/2019/10/cauvery-north.pdf"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "The guided treks shut for about two months from 15 February, when forest fires are likely.",
+    "best_months": [
+      11,
+      12,
+      1
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://trektamilnadu.com/page/faq"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Aiyur Ecotourism Centre, near Denkanikottai",
+      "lat": 12.434,
+      "lng": 77.855,
+      "zones": [
+        "Meeting point for the Guthirayan Peak trek"
+      ],
+      "nearest_railway": {
+        "name": "Hosur",
+        "code": "HSRA",
+        "distance_km": 56
+      },
+      "major_railway": {
+        "name": "KSR Bengaluru",
+        "code": "SBC",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Kempegowda International Airport, Bengaluru",
+        "iata": "BLR",
+        "distance_km": 129
+      },
+      "highway": "Hosur to Denkanikottai road, then forest roads",
+      "nearest_town": "Denkanikottai (33 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Guthirayan Peak guided trek",
+        "time": "About 6 hours",
+        "months": "Mid-Apr to mid-Feb",
+        "note": "Rated tough. About 11 km there and back, up to 1,402 m. Best for fit teenagers and adults. Be at the meeting point 30 minutes early.",
+        "in_months": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Guthirayan Peak guided trek, adult",
+        "indian_inr": 1599,
+        "foreigner_inr": null,
+        "note": "Plus 5% GST. Reduced from ₹2,159. Guide, permit, insurance and snacks included.",
+        "as_of": "Trek Tamil Nadu site, January 2027 (page undated)"
+      },
+      {
+        "item": "Guthirayan Peak guided trek, ages 12 to 17",
+        "indian_inr": 1199,
+        "foreigner_inr": null,
+        "note": "Plus 5% GST.",
+        "as_of": "Trek Tamil Nadu site, January 2027 (page undated)"
+      }
+    ],
+    "extra_costs": "You pay for your own transport to the start. One trekker in July 2026 found that the walk begins about 17 km beyond the Aiyur check post and that no vehicle was provided, so ask first.",
+    "advance_booking_window": null,
+    "first_step": "Book the Guthirayan Peak guided trek, then arrange a car.",
+    "booking": {
+      "official_url": "https://trektamilnadu.com/",
+      "authority": "Tamil Nadu Forest Department",
+      "note": "This site books the guided trek only. Solo treks are not allowed, and a group of five is advised. Phone 74189 94333 to confirm the meeting point and road.",
+      "confirmed_official": true,
+      "online": true
+    },
+    "sources": [
+      "https://trektamilnadu.com/trail/guthirayan-peak",
+      "https://trektamilnadu.com/pdf/trail_jul_2026.pdf",
+      "https://trektamilnadu.com/page/faq",
+      "https://www.forests.tn.gov.in/pages/view/online-services",
+      "https://trektamilnaduatlas.com/",
+      "https://krishnagiri.nic.in/tourist-place/aiyur-eco-tourism-park/"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null,
+    "compared_on": "2027-01-01"
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Walk only with the forest guide and stay with the group",
+    "No fires, smoking, alcohol or music",
+    "Carry no single-use plastic and bring your rubbish back",
+    "Do not bathe in streams or the river on the trek",
+    "Keep well away from elephants and gaur"
+  ],
+  "confidence_notes": "The trek follows the hills at the southern end of the sanctuary. One trekker found no signs at the start, so confirm the meeting point by phone. This is a long, steep day out and not suited to young children. We could not confirm prices, booking or current opening for the Aiyur park.",
+  "research_notes": "POSITION: centre from Wikipedia (12.41, 77.87), inside the official limits in the 2019 eco-sensitive zone notification (12.2557 to 12.6846 N, 77.5812 to 77.9739 E). Aiyur gate point is an estimate from that notification's Aiyur Extension boundary points (about 12.45, 77.86). TRAIL: the same notification says the sanctuary boundary meets Gutirayan malai in Gutirayan Reserved Forest, its south-east corner, so the Guthirayan Peak trail belongs here, though the trek site never names the sanctuary. SPECIES: 468 plants, 36 mammals, 272 birds, and the named species, from the notification; Gaur, Chital and Wild Boar from the trek page. The notification gives 493.33 sq km in Denkanikottai taluk (Krishnagiri) and 11 sq km in Palacode taluk (Dharmapuri). best_months is a judgement (cool months), not from a source. Shoveler months, IUCN categories and station code HSRA are general reference. The Aiyyur Glass House is named as nearby lodging with no address or phone found, so left out. Official forest department page for the sanctuary did not open. Reviews of the trek run to August 2026. 17 km start point comes from a July 2026 review. Aiyur day visits without the trek not confirmed. trektamilnaduatlas.com link is the home page of the page read.\nCHECK 2027-01-01:\n- Trek page opened: prices, ages, 11 km, 6 hours, 1,402 m, distances and Aiyur meeting point all match. Slot times and closing dates are not on it, so compared_on is set and last_verified stays null.\n- The old text said a trek is the only way in. The district site lists Aiyur Eco Tourism Park (cottages, dormitory, watchtowers, play area) made by the forest department; added with a warning. The page is undated.\n- Aiyur point moved from the estimate to the district site's map point 12.4336, 77.8547.\n- 2019 central notification opened: limits, area, bird count and animals confirmed. It names the Nilgiri-Eastern Ghats Elephant Reserve; designation made exact.\n- 17 km report comes from one review, so the wording was changed from some trekkers to one trekker.\n- The 15 February to 15 April fire closure matches the state's 2018 trekking rules in the news.\n- A 2025 route called Aiyur Sami Lake appears on other sites but not on the July 2026 route list, so left out."
+}
