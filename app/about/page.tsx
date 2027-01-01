@@ -66,7 +66,7 @@ export default function About() {
       </section>
       <h2>What is covered</h2>
       <p>India has about 106 national parks and 574 wildlife sanctuaries. The {n} guides here stand for {covered("national_park")} of those parks and {covered("wildlife_sanctuary")} of those sanctuaries, because one guide often covers several that lie together. Some other good places for wildlife, such as conservation reserves and lakes, have guides too.</p>
-      <p>The official count changes as new places are declared, and published lists disagree by one or two. Many small sanctuaries and islands have no visitor entry. Their guides are short and say so.</p>
+      <p>The official count changes as new places are declared, and published lists disagree by one or two. A few places do not let visitors in, and for about {Math.round(allParks().filter((p) => p.access?.status === "unclear").length / 10) * 10} small sanctuaries and islands we could not confirm that they do. Their guides are short and say so.</p>
       <h2>Where the information comes from</h2>
       <p>Each park guide is put together from public web pages: forest department and tiger reserve sites, official booking portals, bird checklists and established travel references. The sources are listed at the foot of every guide, with the date the safari details were collected. Most details came from web searches and have not yet been checked against the official page; each guide says which.</p>
       <p>Safari timings, prices and booking rules change every season, and sometimes at short notice. Treat them as a planning aid and confirm on the official site before you pay for anything. Where something could not be confirmed, the guide says so instead of guessing.</p>

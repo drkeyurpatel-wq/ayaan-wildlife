@@ -3,13 +3,13 @@ import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { MONTHS_LONG, monthList } from "@/lib/labels";
 import { railOf } from "@/lib/labels";
-import { status } from "@/lib/season";
+import { closureLabel, status } from "@/lib/season";
 import type { Access, Gate, PartlyOpen, Slot } from "@/lib/types";
 
 interface P {
   slug: string; name: string; short: string; state: string; lat: number; lng: number; forest_types: string[]; open_months: number[]; best_months: number[]; no_official_closure?: boolean; partly_open?: PartlyOpen;
   closed_period: string | null; weekly_closure: string | null; birding_months: number[]; types: string[]; slots: Slot[];
-  window: string | null; booking_kind: "none" | "doubt" | "info" | "book"; booking_url: string | null; booking_note: string | null; gate: Gate | null; flagship: string[]; first_step?: string; access?: Access["status"]; access_note?: string; alert?: string; wet_kit?: string[];
+  window: string | null; booking_kind: "none" | "doubt" | "info" | "book"; booking_url: string | null; booking_note: string | null; gate: Gate | null; flagship: string[]; first_step?: string; stays: number; access?: Access["status"]; access_note?: string; alert?: string; wet_kit?: string[];
 }
 const KEY = "wild-india-plan";
 
@@ -39,7 +39,7 @@ export default function Planner({ parks }: { parks: P[] }) {
 
   const park = parks.find((p) => p.slug === slug);
   const list = useMemo(() => (park ? packing(park, month, focus) : []), [park, month, focus]);
-  const st = park ? status(park, month) : null;
+  const st = park ? status({ ...park, alert: !!park.alert }, month) : null, closure = park ? closureLabel({ ...park, alert: !!park.alert }) : null, unsure = park?.access === "unclear";
   // Some parks change their hours with the season. Show only the ones that apply.
   const seasonal = !!park?.slots.some((s) => s.in_months), slots = park?.slots.filter((s) => (s.in_months ? s.in_months.includes(month) : st !== "part")) ?? [];
   const untimed = seasonal && !slots.length && st !== "part" && st !== "closed" && st !== "off";
@@ -71,7 +71,7 @@ export default function Planner({ parks }: { parks: P[] }) {
           <section className={`verdict s-${st}`}>
             <h2>{st === "best" ? `${MONTHS_LONG[month - 1]} is one of the best months for ${park.short}.` : st === "open" ? `${park.short} is open in ${MONTHS_LONG[month - 1]}, though it is not the peak season.` : st === "part" ? `In ${MONTHS_LONG[month - 1]} only ${park.partly_open!.what} at ${park.short} can be visited.` : st === "closed" ? `${park.short} is closed in ${MONTHS_LONG[month - 1]}.` : st === "off" ? `${MONTHS_LONG[month - 1]} is off season at ${park.short}. We found no official closing date, so ask before you go.` : park.access === "unclear" ? `We could not confirm that ${park.short} lets visitors in.` : `We do not have season dates for ${park.short} yet.`}</h2>
             {park.access_note && <p><b>{park.access === "permission" ? "You need a permit." : "Ask before you travel."}</b> {park.access_note}</p>}
-            {(park.open_months.length > 0 || park.best_months.length > 0 || !park.access) && <p>Best months: {monthList(park.best_months)}. {park.no_official_closure ? "Main season" : "Open"}: {monthList(park.open_months)}.{park.closed_period ? ` ${park.no_official_closure ? "Off season" : "Closed"}: ${stop(park.closed_period)}` : ""}{park.weekly_closure ? ` Weekly closure: ${stop(park.weekly_closure)}` : ""}</p>}
+            {(park.open_months.length > 0 || park.best_months.length > 0 || !park.access || closure || park.weekly_closure) && <p>{park.best_months.length > 0 || !park.access ? `Best months${unsure ? ", if visitors are let in" : ""}: ${monthList(park.best_months)}. ` : ""}{!unsure && (park.open_months.length > 0 || !park.access) ? `${park.no_official_closure ? "Main season" : "Open"}: ${monthList(park.open_months)}.` : ""}{closure ? ` ${closure === "Good to know" ? "" : `${closure}: `}${stop(park.closed_period!)}` : ""}{park.weekly_closure ? ` Weekly closure: ${stop(park.weekly_closure)}` : ""}</p>}
             {focus === "birding" && park.birding_months.length > 0 && <p>{park.birding_months.includes(month) ? `${MONTHS_LONG[month - 1]} is a good month for birds here.` : `For birds, come in ${monthList(park.birding_months)}.`}</p>}
           </section>
 
@@ -81,8 +81,8 @@ export default function Planner({ parks }: { parks: P[] }) {
             <h2>What to do, in order</h2>
             <ol className="steps">
               <li><strong>{firstStep(park)}</strong> {park.window ? `${stop(park.window)} ` : ""}{park.booking_kind === "book" ? <><a href={park.booking_url!} target="_blank" rel="noopener">Open the booking site</a>. </> : park.booking_kind === "info" ? <><a href={park.booking_url!} target="_blank" rel="noopener">Visit the official site</a>. </> : park.booking_kind === "doubt" ? <><Link href={`/parks/${park.slug}#safari`} prefetch={false}>Read how to book safely</Link>. </> : ""}{park.booking_note || (park.booking_kind === "none" ? "We found no online booking; see the park guide for how to arrange entry." : "")}</li>
-              <li><strong>Then book travel.</strong> {park.gate ? <>For {park.gate.name}: {railOf(park.gate) ? `train to ${railOf(park.gate)!.name}${km(railOf(park.gate)!.distance_km)}` : "no railway station found"}; {park.gate.nearest_airport?.name ? `fly to ${park.gate.nearest_airport.name}${km(park.gate.nearest_airport.distance_km)}` : "no airport found"}.</> : "See the park guide for stations and airports."}</li>
-              <li><strong>Then a place to stay</strong> near the gate you will use. <Link href={`/parks/${park.slug}#stay`} prefetch={false}>See places to stay</Link></li>
+              <li><strong>{unsure ? "Once you have a clear yes, book travel." : "Then book travel."}</strong> {park.gate ? <>For {park.gate.name}: {railOf(park.gate) ? `train to ${railOf(park.gate)!.name}${km(railOf(park.gate)!.distance_km)}` : "no railway station found"}; {park.gate.nearest_airport?.name ? `fly to ${park.gate.nearest_airport.name}${km(park.gate.nearest_airport.distance_km)}` : "no airport found"}.</> : "We have no station or airport details for this place yet."}</li>
+              <li><strong>Then a place to stay</strong>{park.stays ? <> near the gate you will use. <Link href={`/parks/${park.slug}#stay`} prefetch={false}>See places to stay</Link></> : ". We have none listed here yet, so look in the nearest town."}</li>
               <li><strong>Carry photo ID</strong>, the same one if you booked ahead. It is checked at the gate.</li>
             </ol>
             {slots.length > 0 && st !== "closed" && (<>
@@ -113,6 +113,7 @@ const stop = (t: string) => t.trim().replace(/[.\s]*$/, ".");
 /** Not every park has a jeep safari: some are walked, and some are seen from a boat. */
 function firstStep(p: P) {
   if (p.first_step) return p.first_step;
+  if (p.access === "unclear") return "Ask the forest office if visitors are let in.";
   const how = (...t: string[]) => t.some((x) => p.types.includes(x));
   if (how("jeep", "canter", "bus", "elephant")) return p.booking_kind === "book" ? "Book the safari first." : "Arrange the safari first.";
   if (how("boat")) return "Arrange entry and the boat first.";

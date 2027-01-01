@@ -8,7 +8,7 @@ import Track from "@/components/Track";
 import { CHANCE, FOREST, MONTHS, TYPE, monthList, railOf, rupees } from "@/lib/labels";
 import { allParks, getPark, photoOf, shortOf, trackOf } from "@/lib/parks";
 import { bookingKind, isGov, isWeb } from "@/lib/booking";
-import { STATUS_LABEL, keyFor, status } from "@/lib/season";
+import { STATUS_LABEL, closureLabel, keyFor, status } from "@/lib/season";
 import { GALLERY, shotsFor } from "@/lib/gallery";
 import { src, srcSet } from "@/lib/sizes";
 import { SITE } from "@/lib/site";
@@ -19,7 +19,7 @@ export function generateStaticParams() { return allParks().map((p) => ({ slug: p
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const p = getPark((await params).slug);
   if (!p) return {};
-  const photo = photoOf(p.slug), title = `${shortOf(p)}, ${p.state}: when to go and how to book`;
+  const photo = photoOf(p.slug), title = `${shortOf(p)}, ${p.state}: ${p.access?.status === "no_visits" ? "not open to visitors" : p.access?.status === "unclear" ? "what we know about visiting" : "when to go and how to book"}`;
   return {
     title, description: p.summary, alternates: { canonical: `/parks/${p.slug}` },
     openGraph: { type: "website", siteName: "Wild India", url: `/parks/${p.slug}`, title, description: p.summary, images: photo ? [{ url: `/photos/${photo.file}.webp`, width: photo.width, height: photo.height, alt: photo.alt }] : [{ url: "/og.png", width: 1200, height: 630 }] },
@@ -31,15 +31,16 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
   if (!p) notFound();
   const short = shortOf(p), track = trackOf(p), photo = photoOf(p.slug), shots = shotsFor(p.slug, photo?.file), all = GALLERY.find((x) => x.slug === p.slug)?.photos.length ?? 0;
   const gates = p.gates.map((g, i) => ({ ...g, n: i + 1 })).filter((g) => typeof g.lat === "number" && typeof g.lng === "number") as (Gate & { n: number; lat: number; lng: number })[];
-  const seasons = MONTHS.map((_, i) => status(p.season, i + 1));
+  const season = { ...p.season, access: p.access?.status, alert: !!p.alert }, seasons = MONTHS.map((_, i) => status(season, i + 1)), closure = closureLabel(season);
   const rules = tigerReserve(p) && !p.rules.some((r) => /\bphones?\b/i.test(r)) ? [...p.rules, PHONES] : p.rules;
   const sources = [...new Set([...p.safari.sources, ...p.season.sources, ...p.birds.sources, ...p.stays.sources])].filter(isWeb);
   const book = p.safari.booking, bookUrl = isWeb(book.official_url) ? book.official_url! : null, kind = bookingKind(book);
   const g0 = p.gates[0];
   // Closed and little-known places have short guides: a section with nothing in it is left out.
   const way = p.access, closed = way?.status === "no_visits", dated = p.season.open_months.length > 0 || p.season.best_months.length > 0;
+  const strip = !way || (way.status === "permission" && dated);
   const beasts = p.mammals.length > 0 || p.reptiles_and_others.length > 0 || !way;
-  const has = { when: !closed && (dated || !way), safari: !closed && (!way || !!bookUrl || !!book.authority || p.safari.slots.length > 0 || p.safari.prices.length > 0), reach: p.gates.length > 0 || !way, animals: beasts || p.forest_types.length > 0, birds: !!p.birds.species_count || p.birds.resident.length > 0 || p.birds.migratory.length > 0 || !way };
+  const has = { when: !closed && (strip || dated || !!closure || !!p.season.weekly_closure), safari: !closed && (!way || !!bookUrl || !!book.authority || p.safari.slots.length > 0 || p.safari.prices.length > 0), reach: p.gates.length > 0 || !way, animals: beasts || p.forest_types.length > 0, birds: !!p.birds.species_count || p.birds.resident.length > 0 || p.birds.migratory.length > 0 || !way };
   const allStays = [...p.stays.premium, ...p.stays.budget, ...p.stays.homestay_or_government], stays = allStays.length;
   const about = { "@context": "https://schema.org", "@type": "TouristAttraction", name: p.name, description: p.summary, url: `${SITE}/parks/${p.slug}`, geo: { "@type": "GeoCoordinates", latitude: p.center.lat, longitude: p.center.lng }, address: { "@type": "PostalAddress", addressRegion: p.state, addressCountry: "IN" } };
 
@@ -64,14 +65,14 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
       {way && <p className="alert"><strong>{closed ? "Not open to visitors." : way.status === "permission" ? "You need a permit." : "We could not confirm that visitors are let in."}</strong> {way.note}</p>}
       {p.alert && <p className="alert"><strong>Check before you go.</strong> {p.alert}</p>}
       <dl className="quick">
-        <div><dt>Right now</dt><dd><ThisMonth season={{ open_months: p.season.open_months, best_months: p.season.best_months, no_official_closure: p.season.no_official_closure, partly_open: p.season.partly_open, access: way?.status }} /></dd></div>
+        <div><dt>Right now</dt><dd><ThisMonth season={{ open_months: p.season.open_months, best_months: p.season.best_months, no_official_closure: p.season.no_official_closure, partly_open: p.season.partly_open, access: way?.status, alert: !!p.alert }} /></dd></div>
         {p.flagship_species.length > 0 && <div><dt>Known for</dt><dd>{p.flagship_species.slice(0, 3).map((s) => s.replace(/\s*\([^)]*\)/g, "")).join(", ")}</dd></div>}
         {(!way || (g0 && railOf(g0)?.name)) && <div><dt>Nearest station</dt><dd>{station(g0 && railOf(g0))}</dd></div>}
         {(!way || g0?.nearest_airport?.name) && <div><dt>Nearest airport</dt><dd>{station(g0?.nearest_airport)}</dd></div>}
         {!g0 && way && p.districts.length > 0 && <div><dt>{p.districts.length === 1 ? "District" : "Districts"}</dt><dd>{p.districts.join(", ")}</dd></div>}
       </dl>
       {!closed && <p className="row actions">
-        {!has.safari ? null : kind === "book" ? <a className="btn" href={bookUrl!} rel="noopener" target="_blank">{isGov(bookUrl!) ? "Book on the government site" : "Open the booking site"}</a> : <a className="btn" href="#safari">{kind === "doubt" ? "See how to book" : way?.status === "unclear" ? "See who to ask" : "See how to arrange entry"}</a>}
+        {!has.safari ? null : kind === "book" && way?.status !== "unclear" ? <a className="btn" href={bookUrl!} rel="noopener" target="_blank">{isGov(bookUrl!) ? "Book on the government site" : "Open the booking site"}</a> : <a className="btn" href="#safari">{way?.status === "unclear" ? "See who to ask" : kind === "doubt" ? "See how to book" : "See how to arrange entry"}</a>}
         {way?.status !== "unclear" && <Link className="btn quiet" href={`/plan?park=${p.slug}`}>Plan a trip here</Link>}
       </p>}
 
@@ -81,14 +82,15 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
 
       {has.when && <section id="when">
         <h2>When to go</h2>
-        <ol className="year">
+        {strip && <><ol className="year">
           {MONTHS.map((m, i) => <li key={m} className={`s-${seasons[i]}`}>{m}<span className="sr">: {STATUS_LABEL[seasons[i]].toLowerCase()}</span></li>)}
         </ol>
-        <p className="key" aria-hidden="true">{keyFor(seasons).map(([s, l]) => <span key={s}><i className={`dot s-${s}`} />{l}</span>)}</p>
+        <p className="key" aria-hidden="true">{keyFor(seasons).map(([s, l]) => <span key={s}><i className={`dot s-${s}`} />{l}</span>)}</p></>}
         <dl className="rows">
-          <div><dt>{p.season.no_official_closure ? "Main season" : "Open"}</dt><dd>{monthList(p.season.open_months)}</dd></div>
+          {strip && <div><dt>{p.season.no_official_closure ? "Main season" : "Open"}</dt><dd>{monthList(p.season.open_months)}</dd></div>}
+          {!strip && p.season.best_months.length > 0 && <div><dt>Best months</dt><dd>{monthList(p.season.best_months)}, if visitors are let in</dd></div>}
           {p.season.partly_open && <div><dt>Partly open</dt><dd>{monthList(p.season.partly_open.months)}: only {p.season.partly_open.what}</dd></div>}
-          {p.season.closed_period && <div><dt>{p.season.no_official_closure ? "Off season" : "Closed"}</dt><dd>{p.season.closed_period}</dd></div>}
+          {closure && <div><dt>{closure}</dt><dd>{p.season.closed_period}</dd></div>}
           {p.season.weekly_closure && <div><dt>Weekly closure</dt><dd>{p.season.weekly_closure}</dd></div>}
         </dl>
       </section>}
@@ -170,7 +172,7 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
           <p><Link href="/?birds=1">See the migration routes on the map</Link></p>
         </>)}
         {p.birds.resident.length > 0 && (
-          <details><summary>{p.birds.resident.length} birds that live here all year</summary>
+          <details><summary>{p.birds.resident.length} {p.birds.resident.length === 1 ? "bird that lives" : "birds that live"} here all year</summary>
             <ul className="cols">{p.birds.resident.map((b) => <li key={b.name}>{b.name}{b.scientific && <em>{b.scientific}</em>}</li>)}</ul>
           </details>
         )}
@@ -192,13 +194,13 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
         <h2>About this park</h2>
         <dl className="rows">
           {(p.covers.length > 1) && <div><dt>This guide covers</dt><dd>{p.covers.map((c) => c.name).join(", ")}</dd></div>}
-          <div><dt>Kind</dt><dd>{[TYPE[p.type] ?? p.type, ...p.designations].join(", ")}</dd></div>
+          <div><dt>Kind</dt><dd>{[TYPE[p.type] ?? p.type, ...p.designations].filter((x, i, a) => a.findIndex((y) => y.toLowerCase() === x.toLowerCase()) === i).join(", ")}</dd></div>
           {p.districts.length > 0 && <div><dt>Districts</dt><dd>{p.districts.join(", ")}</dd></div>}
           {p.area_sq_km ? <div><dt>Area</dt><dd>{p.area_sq_km.toLocaleString("en-IN")} sq km</dd></div> : null}
           {p.established ? <div><dt>Protected since</dt><dd>{p.established}</dd></div> : null}
         </dl>
         {p.confidence_notes && <details><summary>What we could not confirm</summary><p>{p.confidence_notes}</p></details>}
-        {sources.length > 0 && <details><summary>{sources.length} sources</summary><p className="note">Some of these are private travel sites. {bookUrl ? "Book only through the link under Safari and booking." : "Do not book or pay through them unless the park office says so."}</p><ul className="sources">{sources.map((s) => <li key={s}><a href={s} rel="noopener nofollow" target="_blank">{host(s)}</a></li>)}</ul></details>}
+        {sources.length > 0 && <details><summary>{sources.length} sources</summary><p className="note">Some of these are private travel sites. {kind === "book" ? `Book only through the link under ${way ? "Visiting" : "Safari and booking"}.` : "Do not book or pay through them unless the park office says so."}</p><ul className="sources">{sources.map((s) => <li key={s}><a href={s} rel="noopener nofollow" target="_blank">{host(s)}</a></li>)}</ul></details>}
       </section>
     </main>
   );

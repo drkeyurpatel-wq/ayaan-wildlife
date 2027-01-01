@@ -6,8 +6,8 @@ const dir = "data/parks";
 const STATES = ["Andaman and Nicobar Islands", "Andhra Pradesh", "Arunachal Pradesh", "Assam", "Bihar", "Chandigarh", "Chhattisgarh", "Dadra and Nagar Haveli and Daman and Diu", "Delhi", "Goa", "Gujarat", "Haryana", "Himachal Pradesh", "Jammu and Kashmir", "Jharkhand", "Karnataka", "Kerala", "Ladakh", "Lakshadweep", "Madhya Pradesh", "Maharashtra", "Manipur", "Meghalaya", "Mizoram", "Nagaland", "Odisha", "Puducherry", "Punjab", "Rajasthan", "Sikkim", "Tamil Nadu", "Telangana", "Tripura", "Uttar Pradesh", "Uttarakhand", "West Bengal"];
 // Sites that Corbett and Ranthambore name as fake, and real ones that were taken over or hacked. No guide may link to them.
 const UNSAFE = JSON.parse(fs.readFileSync("data/unsafe-sites.json", "utf8"));
-// The environment ministry's table of February 2025 (eiacp.moef.gov.in). Every place on it has exactly one guide.
-const OFFICIAL = { national_park: 106, wildlife_sanctuary: 574 };
+// The environment ministry's table of February 2025 (eiacp.moef.gov.in), names tidied. Every place on it has exactly one guide.
+const OFFICIAL = JSON.parse(fs.readFileSync("data/official-places.json", "utf8"));
 const covered = { national_park: new Map(), wildlife_sanctuary: new Map() };
 let bad = 0;
 const gaps = [];
@@ -88,7 +88,11 @@ function checkFiles(name, say, width) {
     for (let i = 12; i + 8 <= b.length; i += 8 + b.readUInt32LE(i + 4) + (b.readUInt32LE(i + 4) & 1)) if (/^(EXIF|XMP )$/.test(b.toString("latin1", i, i + 4))) say(`${f} still holds camera details, which may include the location`);
   }
 }
-for (const [k, n] of Object.entries(OFFICIAL)) if (covered[k].size !== n) { console.log(`The guides cover ${covered[k].size} places of the kind ${k}; the official table has ${n}`); bad++; }
+for (const [k, names] of Object.entries(OFFICIAL)) {
+  const want = new Set(names.map((n) => n.toLowerCase()));
+  for (const n of want) if (!covered[k].has(n)) { console.log(`No guide covers "${n}", which is on the official table`); bad++; }
+  for (const [n, f] of covered[k]) if (!want.has(n)) { console.log(`${f}: "${n}" is not on the official table. Fix the name, or mark it "beyond"`); bad++; }
+}
 console.log(`\n${Object.keys(photos).length} park photos, ${shots.length} gallery photos and ${fs.readdirSync(dir).length} parks checked, ${bad} problems.`);
 if (gaps.length) console.log(`\nStill to find:\n- ${gaps.join("\n- ")}`);
 process.exit(bad ? 1 : 0);

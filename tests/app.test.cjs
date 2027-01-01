@@ -377,6 +377,30 @@ test("the list can leave out places that do not let visitors in", async (p) => {
   await p.getByLabel("Only places that let visitors in").check(); const left = COUNT - way("no_visits").length - way("unclear").length; await until(p, (n) => document.querySelectorAll(".results li").length === n, left);
   await p.reload(); await ready(p); await until(p, (n) => document.querySelectorAll(".results li").length === n, left); ok(await p.getByLabel("Only places that let visitors in").isChecked(), "the choice was lost");
 });
+test("a place we could not confirm is never sold as a good time to go", async (p) => {
+  const good = RECORDS.find((r) => r.access?.status === "unclear" && r.season.best_months.length), m = good.season.best_months[0], name = good.name.split(" ")[0];
+  await p.goto(`${U}/?month=${m}&q=${encodeURIComponent(good.name)}`); await ready(p); const row = p.locator(`.results a[href='/parks/${good.slug}']`); ok(/Visits not confirmed/.test(await row.textContent()) && !/Best time/.test(await row.textContent()), `${name}: list says it is a good time`);
+  await p.goto(`${U}/plan?park=${good.slug}`); await p.waitForSelector(".verdict"); await p.getByLabel("Month").selectOption(String(m)); ok(!/best months for/.test(await p.textContent(".verdict h2")), `${name}: planner says it is a good time`);
+  await p.goto(`${U}/animals`); const tags = await p.evaluate(() => [...document.querySelectorAll(".animal-list section")].map((s) => [...s.querySelectorAll("li small")].map((x) => (/not confirmed|not open/.test(x.textContent) ? 1 : 0)).join(""))); ok(tags.some((x) => x.includes("1")) && tags.every((x) => !/10/.test(x)), "the animal finder puts an unconfirmed place first");
+});
+test("the planner does not point at parts of a guide that are not there", async (p) => {
+  const bare = RECORDS.find((r) => r.access?.status === "unclear" && !r.stays.premium.length && !r.stays.budget.length && !r.stays.homestay_or_government.length && !r.gates.length);
+  await p.goto(`${U}/plan?park=${bare.slug}`); await p.waitForSelector(".steps"); ok(await p.locator(".steps a[href$='#stay']").count() === 0 && !/See the park guide/.test(await p.textContent(".steps")), "a link goes nowhere");
+});
+test("a dot in plain view opens its own place", async (p) => {
+  await p.goto(`${U}/`); await ready(p); await p.waitForTimeout(600);
+  const clear = await p.evaluate(() => {
+    const map = document.querySelector(".map").getBoundingClientRect(), mid = (r) => [r.x + r.width / 2, r.y + r.height / 2];
+    const names = [...document.querySelectorAll(".mark b")].map((b) => b.getBoundingClientRect()).filter((r) => r.width), big = [...document.querySelectorAll(".mark:not(.minor) .pin")].map((x) => x.getBoundingClientRect()), dots = [...document.querySelectorAll(".mark.minor .pin")].map((x) => x.getBoundingClientRect());
+    const apart = (c, r, by) => c[0] < r.left - by || c[0] > r.right + by || c[1] < r.top - by || c[1] > r.bottom + by;
+    return dots.map((d) => mid(d)).filter((c, i) => c[0] > map.left + 20 && c[0] < map.right - 80 && c[1] > map.top + 20 && c[1] < map.bottom - 20 && names.every((r) => apart(c, r, 4)) && big.every((r) => apart(c, r, 4)) && dots.every((d, j) => i === j || Math.hypot(mid(d)[0] - c[0], mid(d)[1] - c[1]) > 8)).filter((c) => names.some((r) => !apart(c, r, 14)));
+  });
+  ok(clear.length > 3, `only ${clear.length} dots to try`);
+  for (const [x, y] of clear) {
+    await p.mouse.move(x, y);
+    await until(p, ([x, y]) => { const e = document.querySelector(".mark.on .pin")?.getBoundingClientRect(); return !!e && Math.hypot(e.x + e.width / 2 - x, e.y + e.height / 2 - y) < 4; }, [x, y], 3000).catch(() => { throw new Error(`the dot at ${Math.round(x)},${Math.round(y)} picks another place`); });
+  }
+});
 test("search finds a guide by any official place it covers", async (p) => {
   const both = RECORDS.find((r) => r.slug === "satpura"), name = both.covers.find((c) => /Bori/.test(c.name)).name;
   await p.goto(`${U}/`); await ready(p); await p.fill("[name=q]", name); await p.waitForSelector(".results a[href='/parks/satpura']"); await until(p, () => document.querySelectorAll(".results li").length < 4);

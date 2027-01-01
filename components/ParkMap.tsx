@@ -70,12 +70,17 @@ export default function ParkMap({ pins, month, flyways, active, hover, focusKey,
         // Pins overlap, so a tap goes to the nearest one, not to whichever was drawn last.
         const near = (at: Leaflet.Point) => {
           // Names are drawn beside the pins and look like links. On a name, that name wins, unless the tap is on a pin itself.
-          const named = labels.current.find(({ box }) => at.x >= box[0] && at.x <= box[2] && at.y >= box[1] - 4 && at.y <= box[3] + 4)?.slug;
+          const crowd = crowded(m.getZoom(), latest.current.length), label = labels.current.find(({ box }) => at.x >= box[0] && at.x <= box[2] && at.y >= box[1] - 4 && at.y <= box[3] + 4), named = label?.slug;
           // A well-known park is drawn over the dots around it, so a tap on its symbol means that park.
-          const on = crowded(m.getZoom(), latest.current.length) ? latest.current.filter((p) => isKnown(p.slug)).map((p) => ({ p, d: at.distanceTo(m.latLngToContainerPoint([p.lat, p.lng])) })).filter((x) => x.d <= pinSize(m.getZoom()) / 2).sort((a, b) => a.d - b.d)[0] : undefined;
+          const on = crowd ? latest.current.filter((p) => isKnown(p.slug)).map((p) => ({ p, d: at.distanceTo(m.latLngToContainerPoint([p.lat, p.lng])) })).filter((x) => x.d <= pinSize(m.getZoom()) / 2).sort((a, b) => a.d - b.d)[0] : undefined;
           if (on) return on.p.slug;
-          let best: string | null = null, far = named ? (crowded(m.getZoom(), latest.current.length) ? 0 : pinSize(m.getZoom()) / 2 + 1) : REACH;
-          for (const p of latest.current) { const d = at.distanceTo(m.latLngToContainerPoint([p.lat, p.lng])); if (d < far) { far = d; best = p.slug; } }
+          let best: string | null = null, far = named ? (crowd ? DOT / 2 + 2 : pinSize(m.getZoom()) / 2 + 1) : REACH;
+          for (const p of latest.current) {
+            const c = m.latLngToContainerPoint([p.lat, p.lng]), d = at.distanceTo(c);
+            // A dot under the name is part of the name. A dot in plain view beside it is not.
+            if (crowd && label && c.x >= label.box[0] && c.x <= label.box[2] && c.y >= label.box[1] && c.y <= label.box[3]) continue;
+            if (d < far) { far = d; best = p.slug; }
+          }
           return best ?? named ?? null;
         };
         let last: string | null = null;
@@ -220,7 +225,7 @@ interface Label { slug: string; box: Box }
 /** Show a name beside a pin only where it does not cover another pin or name. Returns the names shown.
     When the map is crowded only the well-known parks are named, and a name may lie over a few dots. */
 function placeLabels(m: Leaflet.Map, marks: Record<string, Leaflet.Marker>, pins: Pin[]): Label[] {
-  const shown: Label[] = [];
+  const shown: Label[] = [], sides: Record<string, string> = {};
   const PIN = pinSize(m.getZoom()), size = m.getSize();
   const crowd = crowded(m.getZoom(), pins.length), across = (p: Pin) => (crowd && !isKnown(p.slug) ? DOT : PIN);
   m.getContainer().style.setProperty("--pin", `${PIN}px`);
@@ -242,13 +247,18 @@ function placeLabels(m: Leaflet.Map, marks: Record<string, Leaflet.Marker>, pins
     const spots: [string, Box][] = [["r", right], ["l", left], ...(isKnown(p.slug) ? [["b", below], ["t", above], ["lu", lift(left, -9)], ["ld", lift(left, 9)], ["ru", lift(right, -9)], ["rd", lift(right, 9)]] as [string, Box][] : [])];
     const over = (b: Box) => dots.reduce((n, d) => n + (hit(b, d) ? 1 : 0), 0);
     const [side, box] = (crowd && !isKnown(p.slug) ? [] : spots.filter(([, b]) => free(b)).map((s) => ({ s, n: over(s[1]) })).sort((x, y) => x.n - y.n)).map((x) => x.s)[0] ?? ["", right];
-    if (side) { taken.push({ slug: p.slug + "#", box }); shown.push({ slug: p.slug, box }); }
+    if (side) { taken.push({ slug: p.slug + "#", box }); shown.push({ slug: p.slug, box }); sides[p.slug] = side[0]; }
     const node = marks[p.slug]?.getElement();
     if (!node) continue;
     for (const s of ["r", "l", "b", "t"]) node.classList.toggle(`lab-${s}`, side[0] === s);
     node.classList.toggle("up", side[1] === "u");
     node.classList.toggle("down", side[1] === "d");
     node.classList.toggle("over", !!side && over(box) > 0);
+  }
+  // The widths above are estimates. Taps go by the name as drawn.
+  for (const l of shown) {
+    const w = marks[l.slug]?.getElement()?.querySelector<HTMLElement>("b")?.offsetWidth, s = sides[l.slug], [x0, y0, x1, y1] = l.box;
+    if (w) l.box = s === "l" ? [x1 - w, y0, x1, y1] : s === "r" ? [x0, y0, x0 + w, y1] : [(x0 + x1 - w) / 2, y0, (x0 + x1 + w) / 2, y1];
   }
   return shown;
 }

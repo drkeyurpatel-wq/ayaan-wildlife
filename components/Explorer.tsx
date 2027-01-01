@@ -163,7 +163,7 @@ export default function Explorer({ parks, his, official }: { parks: ParkIndex[];
             </aside>
           )}
         <div className="legend">
-          {month > 0 ? keyFor(pins.map((p) => p.status)).map(([s, l]) => <span key={s}><i className={`dot s-${s}`} />{l}</span>) : <span>Pick a month to see which parks are open.</span>}
+          {month > 0 ? keyFor(pins.map((p) => p.status)).map(([s, l]) => <span key={s}><i className={`dot s-${s}`} />{l}</span>) : <><span>Pick a month to see which parks are open.</span>{keyFor(pins.map((p) => p.status)).filter(([s]) => s === "unknown" || s === "never").map(([s, l]) => <span key={s}><i className={`dot s-${s}`} />{l}</span>)}</>}
           <label className="toggle"><input type="checkbox" checked={flyways} onChange={(e) => { setFlyways(e.target.checked); setKeyOpen(true); setActive(null); }} />Bird routes</label>
         </div>
         <div className="months" role="group" aria-label="Month of your visit" ref={months}>
