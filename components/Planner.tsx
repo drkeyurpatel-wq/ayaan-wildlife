@@ -40,7 +40,7 @@ export default function Planner({ parks }: { parks: P[] }) {
 
   const park = parks.find((p) => p.slug === slug);
   const list = useMemo(() => (park ? packing(park, month, focus) : []), [park, month, focus]);
-  const st = park ? status({ ...park, alert: !!park.alert }, month) : null, closure = park ? closureLabel({ ...park, alert: !!park.alert }) : null, unsure = park?.access === "unclear";
+  const st = park ? status({ ...park, alert: !!park.alert, alert_stop: park.alert_stop }, month) : null, closure = park ? closureLabel({ ...park, alert: !!park.alert }) : null, unsure = park?.access === "unclear";
   // Some parks change their hours with the season. Show only the ones that apply.
   const seasonal = !!park?.slots.some((s) => s.in_months), slots = park?.slots.filter((s) => (s.in_months ? s.in_months.includes(month) : st !== "part")) ?? [];
   const untimed = seasonal && !slots.length && st !== "part" && st !== "closed" && st !== "off";

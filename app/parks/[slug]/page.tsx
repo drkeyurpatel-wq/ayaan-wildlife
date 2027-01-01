@@ -32,7 +32,7 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
   if (!p) notFound();
   const short = shortOf(p), track = trackOf(p), photo = photoOf(p.slug), shots = shotsFor(p.slug, photo?.file), all = GALLERY.find((x) => x.slug === p.slug)?.photos.length ?? 0;
   const gates = p.gates.map((g, i) => ({ ...g, n: i + 1 })).filter((g) => typeof g.lat === "number" && typeof g.lng === "number") as (Gate & { n: number; lat: number; lng: number })[];
-  const season = { ...p.season, access: p.access?.status, alert: !!p.alert }, seasons = MONTHS.map((_, i) => status(season, i + 1)), closure = closureLabel(season);
+  const season = { ...p.season, access: p.access?.status, alert: !!p.alert, alert_stop: false }, seasons = MONTHS.map((_, i) => status(season, i + 1)), closure = closureLabel(season);
   const rules = tigerReserve(p) && !p.rules.some((r) => /\bphones?\b/i.test(r)) ? [...p.rules, PHONES] : p.rules;
   const sources = [...new Set([...p.safari.sources, ...p.season.sources, ...p.birds.sources, ...p.stays.sources])].filter(isWeb);
   const book = p.safari.booking, bookUrl = isWeb(book.official_url) ? book.official_url! : null, kind = bookingKind(book);
@@ -67,7 +67,7 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
       {way && <p className="alert"><strong>{closed ? "Not open to visitors." : way.status === "permission" ? "You need a permit." : "We could not confirm that visitors are let in."}</strong> {way.note}</p>}
       {p.alert && <p className="alert"><strong>Check before you go.</strong> {p.alert}</p>}
       <dl className="quick">
-        <div><dt>Right now</dt><dd><ThisMonth season={{ open_months: p.season.open_months, best_months: p.season.best_months, no_official_closure: p.season.no_official_closure, partly_open: p.season.partly_open, access: way?.status, alert: !!p.alert }} /></dd></div>
+        <div><dt>Right now</dt><dd><ThisMonth season={{ open_months: p.season.open_months, best_months: p.season.best_months, no_official_closure: p.season.no_official_closure, partly_open: p.season.partly_open, access: way?.status, alert: !!p.alert, alert_stop: p.alert_stop }} /></dd></div>
         {p.flagship_species.length > 0 && <div><dt>Known for</dt><dd>{p.flagship_species.slice(0, 3).map((s) => s.replace(/\s*\([^)]*\)/g, "")).join(", ")}</dd></div>}
         {(!way || (g0 && railOf(g0)?.name)) && <div><dt>Nearest station</dt><dd>{station(g0 && railOf(g0))}</dd></div>}
         {(!way || g0?.nearest_airport?.name) && <div><dt>Nearest airport</dt><dd>{station(g0?.nearest_airport)}</dd></div>}

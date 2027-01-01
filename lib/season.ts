@@ -4,12 +4,14 @@ import type { Access, PartlyOpen } from "./types";
     it means people seldom go then, but we found no official closing date.
     "never" is a place the public is not let into at all. */
 export type Status = "best" | "open" | "part" | "off" | "closed" | "unknown" | "never" | "any";
-export interface Season { open_months: number[]; best_months: number[]; no_official_closure?: boolean; partly_open?: PartlyOpen; access?: Access["status"]; alert?: boolean; closed_period?: string | null }
+export interface Season { open_months: number[]; best_months: number[]; no_official_closure?: boolean; partly_open?: PartlyOpen; access?: Access["status"]; alert?: boolean; alert_stop?: boolean; closed_period?: string | null }
 
 export function status(p: Season, month: number): Status {
   if (p.access === "no_visits") return "never";
   // Good weather is no use if nobody will let you in.
   if (p.access === "unclear") return "unknown";
+  // Told not to go for now: shown like a closed park, so it sorts last and is never suggested.
+  if (p.alert_stop) return "closed";
   if (!month) return "any";
   if (p.best_months.includes(month)) return "best";
   if (p.open_months.length === 0) return "unknown";
@@ -23,6 +25,7 @@ export const STATUS_LABEL: Record<Status, string> = {
 /** The same, with what a visitor needs to know about getting in. */
 export const say = (p: Season, month: number) => {
   const s = status(p, month);
+  if (p.alert_stop && p.access !== "no_visits") return "Do not go for now";
   if (p.access === "unclear") return "Visits not confirmed";
   return [STATUS_LABEL[s], p.access === "permission" ? "permit needed" : "", p.alert && (s === "best" || s === "open" || s === "part") ? "check first" : ""].filter(Boolean).join(", ").replace(/^p/, "P");
 };
