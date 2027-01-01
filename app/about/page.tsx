@@ -9,8 +9,8 @@ export const metadata = { title: "About the guide and Ayaan Patel", description:
 
 /** Ayaan's years with a camera, oldest first. The photos come from data/gallery.json. */
 const YEARS: { grade: string; when: string; title: string; text: string; files: string[] }[] = [
-  { grade: "Grade 5", when: "2022", title: "A tiger looks back", files: ["ayaan-tiger-stare", "tadoba"],
-    text: "In May, in the dry forest of Ranthambore, a tiger lying in the shade looked straight into his lens. In June, in Tadoba, another walked down the road towards him." },
+  { grade: "Grade 5", when: "2022", title: "Where this story starts", files: ["ayaan-tiger-stare", "tadoba"],
+    text: "In May, from an open jeep in Ranthambore, he rested a long lens on the roll bar and looked through it. A tiger lying in the shade looked straight back. In June, in Tadoba, another walked down the road towards him." },
   { grade: "Grade 7", when: "2024", title: "Two forests, one month", files: [],
     text: "In May he went to Gir for its lions and then straight on to Jawai, where leopards live among granite hills. To keep a long lens steady there, he lay flat on the ground and rested it on a rock." },
   { grade: "Grade 8", when: "2025", title: "A leopard overhead", files: ["ayaan-leopard-branch", "ayaan-kingfisher"],
@@ -53,6 +53,11 @@ export default function About() {
                 <p className="when"><b>{y.grade}</b>, {y.when}</p>
                 <h4>{y.title}</h4>
                 <p>{y.text}</p>
+                {y.grade === "Grade 5" && <figure>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src="/photos/ayaan-2022.webp" srcSet={srcSet("ayaan-2022", 1600)} sizes="(max-width: 48rem) 100vw, 43rem" width={1600} height={923} loading="lazy" alt="Ayaan as a boy, looking through a camera with a very long lens beside a forest pool" />
+                  <figcaption>Ayaan in Ranthambore, May 2022</figcaption>
+                </figure>}
                 {y.grade === "Grade 7" && <>
                   <figure>
                     {/* eslint-disable-next-line @next/next/no-img-element */}
