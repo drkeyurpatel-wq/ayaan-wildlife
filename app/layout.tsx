@@ -35,6 +35,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <header className="bar">
           <Link href="/" className="brand">Wild India</Link>
           <Nav place="top" />
+          <Link href="/about" className="about-link" prefetch={false}>About</Link>
           <LookSwitch />
         </header>
         <div id="content" tabIndex={-1}>{children}</div>

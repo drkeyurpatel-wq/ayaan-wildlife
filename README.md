@@ -23,7 +23,7 @@ real browser (it needs Playwright installed), including offline use. It deploys 
 | `data/parks/*.json` | One record per park. This is the content of the site. |
 | `data/SCHEMA.md` | The format of a park record. |
 | `scripts/check-data.mjs` | `npm run check-data` checks every record and lists what is still missing. |
-| `app/` | Pages: map (`/`), park guide (`/parks/<slug>`), animal finder, trip planner, about. |
+| `app/` | Pages: map (`/`), park guide (`/parks/<slug>`), animal finder, trip planners, journal, tick lists, about. |
 | `components/` | The map, filters and planner. |
 | `app/globals.css` | Both looks, dry season and night. Every colour is set at the top. |
 | `public/map/` | The India map, drawn from public-domain outlines. See `docs/decisions/0001`. |
@@ -31,6 +31,11 @@ real browser (it needs Playwright installed), including offline use. It deploys 
 | `data/gallery.json` | Ayaan's gallery: his best photos, grouped by place. |
 | `data/photos.json` | Optional: one photo per park, with the credit and licence. |
 | `lib/flyways.ts` | Bird migration routes drawn on the map (indicative, hand-drawn). |
+| `data/wildlife.json`, `lib/wildlife.ts` | The tick lists: one entry for each real animal, whatever the guides call it. |
+| `lib/journal.ts`, `components/journal/` | The journal. It lives in the visitor's own browser; there is no server and no account. |
+| `lib/stamp.ts` | The park stamps, worked out from each park's name. |
+| `lib/trip.ts`, `components/trip/` | Trips to several parks, with the best order found exactly. |
+| `lib/geo.ts`, `components/NearMe.tsx` | Distances, rough driving times and "Near me". |
 | `public/sw.js` | Saves pages on the device so the guide works without signal. |
 
 ## Adding or correcting a park

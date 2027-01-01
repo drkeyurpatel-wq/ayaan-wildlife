@@ -25,9 +25,9 @@ export default function GateMap({ center, gates }: { center: [number, number]; g
           .on("click", () => document.getElementById(`gate-${g.n}`)?.scrollIntoView({ block: "center", behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" })).addTo(map);
         mk.getElement()?.setAttribute("aria-label", `Gate ${g.n}: ${g.name}`);
       }
-      if (pts.length > 1) map.fitBounds(L.latLngBounds(pts).pad(0.1), { maxZoom: 11, padding: [28, 28] });
+      if (pts.length > 1) map.fitBounds(L.latLngBounds(pts).pad(0.1), { maxZoom: 11, padding: [28, 28], animate: false });
     });
-    return () => { dead = true; map?.remove(); };
+    return () => { dead = true; map?.stop().remove(); };
     // The lists come fresh on every render but never change for a park.
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
   return <div ref={el} className="gate-map" role="region" aria-label="Map of entry gates" />;

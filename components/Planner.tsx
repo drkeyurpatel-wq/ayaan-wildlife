@@ -3,6 +3,7 @@ import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { MONTHS_LONG, monthList } from "@/lib/labels";
 import { railOf } from "@/lib/labels";
+import TripSwitch from "./trip/TripSwitch";
 import { closureLabel, status } from "@/lib/season";
 import type { Access, Gate, PartlyOpen, Slot } from "@/lib/types";
 
@@ -47,6 +48,7 @@ export default function Planner({ parks }: { parks: P[] }) {
 
   return (
     <main className="page planner">
+      <TripSwitch here="one" />
       <h1>Plan a trip</h1>
       <p className="lede">Choose a park and a month. You get a go or no-go for the season, what to book and when, and a packing list you can tick off. Your plan is kept on this device.</p>
       <div className="plan-form">
@@ -101,7 +103,7 @@ export default function Planner({ parks }: { parks: P[] }) {
             </ul>
             <button className="btn quiet" onClick={() => setPacked({})}>Untick everything</button>
           </section>
-          <p><Link className="btn" href={`/parks/${park.slug}`} prefetch={false}>Open the full guide to {park.short}</Link></p>
+          <p className="row"><Link className="btn" href={`/parks/${park.slug}`} prefetch={false}>Open the full guide to {park.short}</Link><Link className="btn quiet" href={`/trip?add=${park.slug}&month=${month}`} prefetch={false}>Add to a trip with other parks</Link></p>
         </div>
       )}
     </main>

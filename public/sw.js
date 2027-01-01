@@ -5,8 +5,9 @@
 // readable, and are fetched again before that version's store is deleted (see carryOver).
 const V = "v2";
 const PAGES = `wild-pages-${V}`, STATIC = `wild-static-${V}`, PHOTOS = `wild-photos-${V}`, TILES = `wild-tiles-${V}`;
-const SHELL = ["/", "/animals", "/plan", "/gallery", "/about", "/offline"];
-const EXTRAS = ["/map/india-1.json", "/species.json", "/manifest.webmanifest", "/icon.svg"];
+const SHELL = ["/", "/animals", "/plan", "/trip", "/journal", "/checklist", "/gallery", "/about", "/privacy", "/offline"];
+const EXTRAS = ["/map/india-1.json", "/species.json", "/checklist.json", "/manifest.webmanifest", "/icon.svg"];
+const LISTS = ["/species.json", "/checklist.json"]; // these change with the guides, so they are kept like pages
 const LIMIT = { [STATIC]: 300, [TILES]: 400 };
 const DAY = 864e5, PATIENCE = 4000, STALL = 25000;
 let weakUntil = 0; // set when the network has just failed to answer, so nobody waits twice
@@ -14,7 +15,7 @@ let weakUntil = 0; // set when the network has just failed to answer, so nobody 
 self.addEventListener("install", (e) => {
   e.waitUntil((async () => {
     await Promise.all(SHELL.map((u) => savePage(u)));
-    await Promise.all(EXTRAS.map((u) => saveFile(u, u.endsWith("species.json") ? PAGES : STATIC)));
+    await Promise.all(EXTRAS.map((u) => saveFile(u, LISTS.includes(u) ? PAGES : STATIC)));
     await self.skipWaiting();
   })());
 });

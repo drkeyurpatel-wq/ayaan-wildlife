@@ -12,6 +12,7 @@ import { STATUS_LABEL, closureLabel, keyFor, status } from "@/lib/season";
 import { GALLERY, shotsFor } from "@/lib/gallery";
 import { src, srcSet } from "@/lib/sizes";
 import { SITE } from "@/lib/site";
+import { checklist } from "@/lib/wildlife";
 import type { Animal, Gate, Migrant, Park, Station, Stay } from "@/lib/types";
 
 export const dynamicParams = false;
@@ -42,6 +43,7 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
   const beasts = p.mammals.length > 0 || p.reptiles_and_others.length > 0 || !way;
   const has = { when: !closed && (strip || dated || !!closure || !!p.season.weekly_closure), safari: !closed && (!way || !!bookUrl || !!book.authority || p.safari.slots.length > 0 || p.safari.prices.length > 0), reach: p.gates.length > 0 || !way, animals: beasts || p.forest_types.length > 0, birds: !!p.birds.species_count || p.birds.resident.length > 0 || p.birds.migratory.length > 0 || !way };
   const allStays = [...p.stays.premium, ...p.stays.budget, ...p.stays.homestay_or_government], stays = allStays.length;
+  const tick = closed || !checklist().parks[p.slug] ? null : <p><Link className="go" href={`/checklist?park=${p.slug}`} prefetch={false}>Tick what you see here</Link></p>;
   const about = { "@context": "https://schema.org", "@type": "TouristAttraction", name: p.name, description: p.summary, url: `${SITE}/parks/${p.slug}`, geo: { "@type": "GeoCoordinates", latitude: p.center.lat, longitude: p.center.lng }, address: { "@type": "PostalAddress", addressRegion: p.state, addressCountry: "IN" } };
 
   return (
@@ -141,6 +143,7 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
 
       {has.animals && <section id="animals">
         <h2>{beasts ? "Animals" : "Landscape"}</h2>
+        {tick}
         {p.forest_types.length > 0 && <p className="note">{p.forest_types.map((f) => FOREST[f] ?? f).join(", ")}.{p.forest_notes ? ` ${p.forest_notes}` : ""}</p>}
         {p.mammals.length ? (
 <>
@@ -161,6 +164,7 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
 
       {has.birds && <section id="birds">
         <h2>Birds</h2>
+        {!has.animals && tick}
         <p className="note">{p.birds.species_count ? `About ${p.birds.species_count} species recorded. ` : ""}{p.birds.best_birding_months.length > 0 || !way ? `Best birding: ${monthList(p.birds.best_birding_months)}.` : ""}</p>
         {p.birds.migratory.length > 0 && (<>
           <h3>Visitors, and the months they are here</h3>

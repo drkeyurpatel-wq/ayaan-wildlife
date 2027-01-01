@@ -88,6 +88,43 @@ function checkFiles(name, say, width) {
     for (let i = 12; i + 8 <= b.length; i += 8 + b.readUInt32LE(i + 4) + (b.readUInt32LE(i + 4) & 1)) if (/^(EXIF|XMP )$/.test(b.toString("latin1", i, i + 4))) say(`${f} still holds camera details, which may include the location`);
   }
 }
+// The tick lists: every animal a record names must belong to a kind in data/wildlife.json, or be ruled out there.
+{
+  const file = "data/wildlife.json", raw = fs.readFileSync(file, "utf8"), w = JSON.parse(raw), say = (m) => { bad++; console.log(`${file}: ${m}`); };
+  const owner = new Map(), sciOwner = new Map(), has = (id) => Object.hasOwn(w.kinds, id), seen = new Set();
+  // JSON.parse quietly keeps only the last of two equal keys, so count them in the text.
+  const keys = [...raw.slice(raw.indexOf('"kinds": {'), raw.indexOf('"texts": {')).matchAll(/^    "([^"]+)": \{/gm)].map((m) => m[1]);
+  for (const id of keys.filter((id, i) => keys.indexOf(id) !== i)) say(`two kinds share the id "${id}"`);
+  for (const id of w.ids) if (!has(id)) say(`the kind "${id}" is gone, but journals on people's phones may point at it. Put it back; its name may change, its id may not`);
+  for (const id of Object.keys(w.kinds)) if (!w.ids.includes(id)) say(`add "${id}" to ids, so that it can never be lost`);
+  for (const [id, k] of Object.entries(w.kinds)) {
+    if (!/^[a-z0-9-]+$/.test(id) || !k.name || !["mammal", "bird", "reptile", "other"].includes(k.group)) say(`"${id}" needs a plain id, a name and a group`);
+    if (!["paw", "bear", "hoof", "elephant", "rhino", "bird", "reptile", "fish", "flower"].includes(k.track)) say(`"${id}" has an unknown track`);
+    if (k.photo && !shots.some((x) => x.file === k.photo) && !Object.values(photos).some((x) => x.file === k.photo)) say(`"${id}": there is no photo called ${k.photo}`);
+    for (const n of [k.name, ...(k.names ?? [])]) { if (owner.has(n) || Object.hasOwn(w.texts, n)) say(`"${n}" is listed twice`); owner.set(n, id); }
+    for (const n of [k.sci, ...(k.sci_too ?? [])].filter(Boolean)) { if (sciOwner.has(n)) say(`"${id}" and "${sciOwner.get(n)}" share the scientific name ${n}`); sciOwner.set(n, id); }
+  }
+  for (const [t, ids] of Object.entries(w.texts)) {
+    for (const id of ids) if (!has(id)) say(`"${t}" points at "${id}", which is not a kind`); else seen.add(id);
+    if (ids.length && /enclosure|fenced|captive/i.test(t)) say(`"${t}" is not a wild animal, so it should point at nothing: []`);
+  }
+  for (const id of Object.values(w.first).flat()) if (!has(id)) say(`first: "${id}" is not a kind`);
+  for (const [slug, ids] of Object.entries(w.captive_at)) if (!fs.existsSync(`${dir}/${slug}.json`) || !ids.every(has)) say(`captive_at: check "${slug}" and its animals`);
+  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".json"))) {
+    const p = JSON.parse(fs.readFileSync(`${dir}/${f}`, "utf8"));
+    for (const a of [...(p.mammals ?? []), ...(p.birds?.resident ?? []), ...(p.birds?.migratory ?? [])]) {
+      if (Object.hasOwn(w.texts, a.name)) continue;
+      const id = owner.get(a.name);
+      if (!id) { say(`${f} names "${a.name}" (${a.scientific ?? "no scientific name"}). Add it to the names of its kind, or as a new kind, or to texts`); continue; }
+      seen.add(id);
+      if (a.scientific && sciOwner.get(a.scientific) !== id) say(`${f} gives "${a.name}" the scientific name ${a.scientific}, which is not one of those for "${id}"`);
+    }
+    for (const t of p.reptiles_and_others ?? []) if (owner.has(t)) seen.add(owner.get(t)); else if (!Object.hasOwn(w.texts, t)) say(`${f} says "${t}". Add it to texts, with the kinds it means, or [] if it is too vague`);
+  }
+  const idle = w.ids.filter((id) => has(id) && !seen.has(id));
+  if (idle.length) console.log(`Kinds that no record names any more (that is allowed): ${idle.join(", ")}`);
+  console.log(`${Object.keys(w.kinds).length} kinds of animal on the tick lists.`);
+}
 for (const [k, names] of Object.entries(OFFICIAL)) {
   const want = new Set(names.map((n) => n.toLowerCase()));
   for (const n of want) if (!covered[k].has(n)) { console.log(`No guide covers "${n}", which is on the official table`); bad++; }

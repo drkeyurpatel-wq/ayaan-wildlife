@@ -1,13 +1,15 @@
 "use client";
 import Link, { useLinkStatus } from "next/link";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import ParkMap, { type Pin } from "./ParkMap";
 import { knownRank } from "@/lib/known";
 import Track from "./Track";
 import YearStrip from "./YearStrip";
 import SaveOffline from "./SaveOffline";
+import { NearButton, NearChoice, away, bandName, bandOf, useNearMe } from "./NearMe";
 import { ANIMALS, CHANCE, CHANCE_RANK, FOREST, MONTHS, MONTHS_LONG, TYPE } from "@/lib/labels";
 import { FLYWAYS } from "@/lib/flyways";
+import { distanceKm } from "@/lib/geo";
 import { STATUS_RANK, keyFor, say, status } from "@/lib/season";
 import type { ParkIndex } from "@/lib/types";
 
@@ -26,6 +28,9 @@ export default function Explorer({ parks, his, official }: { parks: ParkIndex[];
   const [hover, setHover] = useState<string | null>(null);
   const [species, setSpecies] = useState<Record<string, string> | null>(null);
   const [loaded, setLoaded] = useState(false);
+  const [unfolded, setUnfolded] = useState(false); // on phones the four menus are folded away behind one button
+  const near = useNearMe(parks);
+  const from = near.from;
   const panel = useRef<HTMLElement>(null);
   const months = useRef<HTMLDivElement>(null);
   const set = (k: keyof Filters, v: string) => { setF((old) => ({ ...old, [k]: v })); setActive(null); };
@@ -45,8 +50,9 @@ export default function Explorer({ parks, his, official }: { parks: ParkIndex[];
     setMonth(m === "any" ? 0 : Number(m) >= 1 && Number(m) <= 12 ? Math.floor(Number(m)) : new Date().getMonth() + 1);
     setFlyways(p.get("birds") === "1");
     setOnly(p.get("visit") === "1" || !!panel.current?.querySelector<HTMLInputElement>("[name=visit]")?.checked);
+    near.restore(p.get("from"));
     setLoaded(true);
-  }, [parks]);
+  }, [parks]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
     if (!loaded) return;
     const p = new URLSearchParams();
@@ -54,16 +60,20 @@ export default function Explorer({ parks, his, official }: { parks: ParkIndex[];
     if (month !== new Date().getMonth() + 1) p.set("month", month ? String(month) : "any");
     if (flyways) p.set("birds", "1");
     if (only) p.set("visit", "1");
+    if (from) p.set("from", from.key); // a city, or "me". Never the position itself.
     const url = p.size ? `/?${p}` : "/";
     if (url !== window.location.pathname + window.location.search) window.history.replaceState(null, "", url);
-  }, [loaded, f, month, flyways, only]);
+  }, [loaded, f, month, flyways, only, from]);
 
   // Tapping "Map" while already here starts again.
   useEffect(() => {
-    const reset = () => { setF(NONE); setMonth(new Date().getMonth() + 1); setFlyways(false); setOnly(false); setActive(null); };
+    const reset = () => { setF(NONE); setMonth(new Date().getMonth() + 1); setFlyways(false); setOnly(false); setActive(null); near.stop(); };
     window.addEventListener("wild-reset", reset);
     return () => window.removeEventListener("wild-reset", reset);
-  }, []);
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // A new order is a new list, so start at its top.
+  useEffect(() => { setActive(null); if (panel.current) panel.current.scrollTop = 0; }, [from]);
 
   // Put the list back where it was after returning from a park page.
   useEffect(() => {
@@ -96,15 +106,25 @@ export default function Explorer({ parks, his, official }: { parks: ParkIndex[];
   const types = useMemo(() => Object.keys(TYPE).filter((k) => parks.some((p) => p.type === k)), [parks]);
   const animals = useMemo(() => ANIMALS.filter((a) => parks.some((p) => p.animals[a.key])), [parks]);
 
+  const far = useMemo(() => new Map(from ? parks.map((p) => [p.slug, distanceKm(from.spot, p)]) : []), [parks, from]);
   const shown = useMemo(() => {
     const words = needle.split(/\s+/).filter(Boolean);
+    // Near but closed is no use, so inside each group of distances the places that are open come first.
+    const shut = (p: ParkIndex) => (STATUS_RANK[status(p, month)] < STATUS_RANK.part ? 1 : 0);
+    const byDistance = (a: ParkIndex, b: ParkIndex) => { const [x, y] = [far.get(a.slug)!, far.get(b.slug)!]; return bandOf(x) - bandOf(y) || shut(a) - shut(b) || x - y; };
     const text = (p: ParkIndex) => plain(`${p.name} ${p.short} ${p.state} ${p.flagship.join(" ")} ${species?.[p.slug] ?? ""}`);
     return parks
       .filter((p) => (!only || (p.access !== "no_visits" && p.access !== "unclear")) &&
         (!f.state || p.state === f.state) && (!f.forest || p.forest_types.includes(f.forest)) && (!f.type || p.type === f.type) &&
         (!f.animal || p.animals[f.animal]) && (!words.length || words.every((w) => text(p).includes(w))))
-      .sort((a, b) => STATUS_RANK[status(b, month)] - STATUS_RANK[status(a, month)] || (f.animal ? CHANCE_RANK[b.animals[f.animal]] - CHANCE_RANK[a.animals[f.animal]] : 0) || knownRank(a.slug) - knownRank(b.slug) || a.short.localeCompare(b.short));
-  }, [parks, needle, species, f, month, only]);
+      .sort((a, b) => (from ? byDistance(a, b) : 0) || STATUS_RANK[status(b, month)] - STATUS_RANK[status(a, month)] || (f.animal ? CHANCE_RANK[b.animals[f.animal]] - CHANCE_RANK[a.animals[f.animal]] : 0) || knownRank(a.slug) - knownRank(b.slug) || a.short.localeCompare(b.short));
+  }, [parks, needle, species, f, month, only, from, far]);
+  const groups = useMemo(() => {
+    if (!from) return [{ name: "", list: shown }];
+    const all: { name: string; list: ParkIndex[] }[] = [];
+    for (const p of shown) { const name = bandName(bandOf(far.get(p.slug)!)), last = all[all.length - 1]; if (last?.name === name) last.list.push(p); else all.push({ name, list: [p] }); }
+    return all;
+  }, [shown, from, far]);
 
   const pins: Pin[] = useMemo(() => shown.map((p) => ({ slug: p.slug, name: p.name, short: p.short, lat: p.lat, lng: p.lng, status: status(p, month), track: p.track })), [shown, month]);
   const best = shown.filter((p) => status(p, month) === "best").length;
@@ -124,21 +144,44 @@ export default function Explorer({ parks, his, official }: { parks: ParkIndex[];
     return () => window.removeEventListener("keydown", esc);
   }, [active]);
 
-  const title = !loaded || !month ? (animal ? `Where to see ${phrase(animal.label)}` : "Where to go to see wild India")
+  const menus = KEYS.filter((k) => k !== "q" && f[k]).length;
+  const title = from ? `${animal ? `Where to see ${phrase(animal.label)}` : "Parks"} near ${from.city ?? "you"}${month ? `, and how ${MONTHS_LONG[month - 1]} looks` : ""}`
+    : !loaded || !month ? (animal ? `Where to see ${phrase(animal.label)}` : "Where to go to see wild India")
     : best === 0 ? `No park here is at its best in ${MONTHS_LONG[month - 1]}`
     : `${MONTHS_LONG[month - 1]}: ${best}\u00a0${best === 1 ? "park" : "parks"} at ${best === 1 ? "its" : "their"} best${animal ? ` for ${phrase(animal.label)}` : ""}`;
+
+  const row = (p: ParkIndex) => {
+    const st = status(p, month);
+    return (
+            <li key={p.slug} data-slug={p.slug} className={active === p.slug ? "on" : ""} onPointerEnter={(e) => { if (e.pointerType === "mouse") setHover(p.slug); }} onPointerLeave={() => setHover(null)}>
+              <Link href={`/parks/${p.slug}`} prefetch={false} onClick={remember} onFocus={() => setHover(p.slug)} onBlur={() => setHover(null)}>
+                <span className={`badge s-${st}`}><Track kind={p.track} /></span>
+                <span className="r-main">
+                  <span className="r-name">{p.short}<Opening /></span>
+              {from && <span className="r-far">{cap(away(far.get(p.slug)!))} away</span>}
+                  <span className="r-sub">{p.state}. {p.flagship.slice(0, 2).join(", ")}</span>
+                  {(animal || say(p, month)) && <span className={`r-tag t-${st}`}>{[animal ? CHANCE[p.animals[animal.key]] : "", say(p, month)].filter(Boolean).join(". ")}</span>}
+                  <YearStrip park={p} month={month} />
+                </span>
+              </Link>
+            </li>
+    );
+  };
 
   return (
     <main className="explorer">
       <section className="stage" aria-label="Map and month">
+        <p className="intro"><strong>When to visit wild India</strong> Tap a month or a park.</p>
         <div className="canvas">
-          <ParkMap pins={pins} month={month} flyways={flyways} active={active} hover={hover} focusKey={[f.animal, f.state, f.forest, f.type].join("")} onPick={pick} onHover={setHover} />
+          <ParkMap from={from} pins={pins} month={month} flyways={flyways} active={active} hover={hover} focusKey={[f.animal, f.state, f.forest, f.type].join("")} onPick={pick} onHover={setHover} />
+          <NearButton near={near} onMap />
           {card && (
             <aside className="card" aria-label={`${card.short} at a glance`}>
               {card.photo && <img src={`/photos/${card.photo}-s.webp`} alt="" width={480} height={320} style={{ objectPosition: card.focus }} />}
               <div className="card-body">
                 <h2>{card.short}</h2>
                 <p>{card.state}. {card.flagship.join(", ")}</p>
+                {from && <p className="far">{cap(away(far.get(card.slug)!))} from {from.city ?? "you"}</p>}
                 <YearStrip park={card} month={month} />
                 {card.access === "no_visits" ? <p className="say t-never">Not open to visitors</p> : month > 0 && <p className={`say t-${status(card, month)}`}>{MONTHS_LONG[month - 1]}: {say(card, month).toLowerCase()}{status(card, month) === "part" ? `, only ${card.partly_open!.what}` : ""}</p>}
               </div>
@@ -178,10 +221,15 @@ export default function Explorer({ parks, his, official }: { parks: ParkIndex[];
           <Link href="/gallery" prefetch={false} className="by-pics" aria-label="Ayaan&apos;s photo gallery">{his.map((f) => <img key={f} src={`/photos/${f}-s.webp`} width={480} height={320} alt="" />)}</Link>
           <span>A guide by <Link href="/about" prefetch={false}>Ayaan Patel</Link>, who has photographed wildlife since he was eight.</span>
         </p>
-        <label className="search"><span className="sr">Search a park, state, animal or bird</span>
-          <input type="search" name="q" value={f.q} onChange={(e) => set("q", e.target.value)} placeholder="Search a park, state, animal or bird" enterKeyHint="search" autoComplete="off" />
-        </label>
-        <div className="filters">
+        <div className="find">
+          <label className="search"><span className="sr">Search a park, state, animal or bird</span>
+            <input type="search" name="q" value={f.q} onChange={(e) => set("q", e.target.value)} placeholder="Search parks or animals" enterKeyHint="search" autoComplete="off" />
+          </label>
+          <NearButton near={near} />
+          <button className={`btn quiet fold${menus ? " set" : ""}`} aria-expanded={unfolded} aria-controls="menus" onClick={() => setUnfolded(!unfolded)}>{menus ? `Filters, ${menus} set` : "Filters"}</button>
+        </div>
+        <NearChoice near={near} />
+        <div className={unfolded ? "filters open" : "filters"} id="menus">
           <Pick name="animal" label="Animal" any="Any animal" value={f.animal} onChange={(v) => set("animal", v)} options={animals.map((a) => [a.key, a.label])} />
           <Pick name="state" label="State" any="All of India" value={f.state} onChange={(v) => set("state", v)} options={states.map((s) => [s, s])} />
           <Pick name="forest" label="Landscape" any="Any landscape" value={f.forest} onChange={(v) => set("forest", v)} options={forests.map((k) => [k, FOREST[k]])} />
@@ -189,31 +237,17 @@ export default function Explorer({ parks, his, official }: { parks: ParkIndex[];
         </div>
         <label className="toggle only"><input type="checkbox" name="visit" checked={only} onChange={(e) => { setOnly(e.target.checked); setActive(null); }} />Only places that let visitors in</label>
         <p className="count" role="status">
-          <span><strong>{shown.length}</strong> {filtered ? (shown.length === 1 ? "place" : "places") : `guides to ${official[0]} national parks and ${official[1]} sanctuaries`}{month ? `, best in ${MONTHS_LONG[month - 1]} first` : ""}</span>
+          <span><strong>{shown.length}</strong> {filtered || from ? (shown.length === 1 ? "place" : "places") : `guides to ${official[0]} national parks and ${official[1]} sanctuaries`}{from ? ", nearest first" : month ? `, best in ${MONTHS_LONG[month - 1]} first` : ""}</span>
           {filtered && <button className="link" onClick={() => { setF(NONE); setOnly(false); setActive(null); }}>Clear filters</button>}
         </p>
-        {shown.length === 0 ? (
-          <p className="empty">No park matches all of those. Remove a filter, or try another name.</p>
-        ) : (
-          <ul className="results">
-            {shown.map((p) => {
-              const st = status(p, month);
-              return (
-                <li key={p.slug} data-slug={p.slug} className={active === p.slug ? "on" : ""} onPointerEnter={(e) => { if (e.pointerType === "mouse") setHover(p.slug); }} onPointerLeave={() => setHover(null)}>
-                  <Link href={`/parks/${p.slug}`} prefetch={false} onClick={remember} onFocus={() => setHover(p.slug)} onBlur={() => setHover(null)}>
-                    <span className={`badge s-${st}`}><Track kind={p.track} /></span>
-                    <span className="r-main">
-                      <span className="r-name">{p.short}<Opening /></span>
-                      <span className="r-sub">{p.state}. {p.flagship.slice(0, 2).join(", ")}</span>
-                      {(animal || say(p, month)) && <span className={`r-tag t-${st}`}>{[animal ? CHANCE[p.animals[animal.key]] : "", say(p, month)].filter(Boolean).join(". ")}</span>}
-                      <YearStrip park={p} month={month} />
-                    </span>
-                  </Link>
-                </li>
-              );
-            })}
-          </ul>
-        )}
+        {from && shown.length > 0 && <p className="why">Distances are straight lines, so the road is longer. In each group, places {month ? `open in ${MONTHS_LONG[month - 1]}` : "that let visitors in"} come first.</p>}
+        {shown.length === 0 && <p className="empty">No park matches all of those. Remove a filter, or try another name.</p>}
+        {groups.map((g) => g.list.length > 0 && (
+          <Fragment key={g.name}>
+            {g.name && <h2 className="band">{g.name}</h2>}
+            <ul className="results">{g.list.map(row)}</ul>
+          </Fragment>
+        ))}
         <SaveOffline slugs={parks.map((p) => p.slug)} />
       </section>
     </main>
@@ -239,3 +273,4 @@ const plain = (s: string) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\
 
 /** "Tiger" reads as "tiger" inside a sentence; names like "Asiatic lion" keep their capital. */
 const phrase = (label: string) => (/^(Asian|Asiatic|Himalayan|Great|Nilgiri|Hoolock|Hangul|Sangai)/.test(label) ? label : label.charAt(0).toLowerCase() + label.slice(1));
+const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);

@@ -332,7 +332,7 @@ test("every page fits a small phone, with large text too", async (p) => {
   const bad = [];
   for (const [w, zoom] of [[360, "100%"], [390, "150%"], [320, "200%"], [360, "200%"], [390, "200%"]]) {
     await p.setViewportSize({ width: w, height: 740 });
-    for (const u of ["/", "/animals", "/plan?park=gir", "/plan?park=kaziranga", "/about", "/gallery", "/parks/gir", "/parks/silent-valley", "/parks/kaziranga", "/parks/corbett", "/parks/keoladeo", "/parks/nameri", "/parks/parambikulam", "/parks/national-chambal"]) {
+    for (const u of ["/", "/animals", "/plan?park=gir", "/plan?park=kaziranga", "/about", "/gallery", "/parks/gir", "/parks/silent-valley", "/parks/kaziranga", "/parks/corbett", "/parks/keoladeo", "/parks/nameri", "/parks/parambikulam", "/parks/national-chambal", "/trip", "/journal", "/checklist", "/checklist?park=gir", "/privacy"]) {
       await p.goto(U + u); await p.addStyleTag({ content: `html{font-size:${zoom}!important}` }); await p.waitForTimeout(150);
       const o = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth); if (o > 1) bad.push(`${u} at ${w}px ${zoom}: ${o}px too wide`);
     }
@@ -341,9 +341,9 @@ test("every page fits a small phone, with large text too", async (p) => {
 });
 test("buttons and links are big enough to tap", async (p) => {
   await p.setViewportSize({ width: 390, height: 844 }); const bad = [];
-  for (const u of ["/", "/plan?park=gir", "/parks/gir", "/gallery"]) {
+  for (const u of ["/", "/plan?park=gir", "/parks/gir", "/gallery", "/trip", "/journal", "/checklist?park=gir"]) {
     await p.goto(U + u); await p.waitForTimeout(500);
-    bad.push(...await p.evaluate((u) => [...document.querySelectorAll("button,select,input:not([type=checkbox]),.btn,nav a,.go,.stays a,summary,.results a,.crumbs a")].filter((e) => { const r = e.getBoundingClientRect(); return r.width && r.height < 43 && getComputedStyle(e).visibility !== "hidden"; }).map((e) => `${u} ${e.className || e.tagName} "${e.textContent.slice(0, 20)}" ${Math.round(e.getBoundingClientRect().height)}px`), u));
+    bad.push(...await p.evaluate((u) => [...document.querySelectorAll("button,select,input:not([type=checkbox]):not(.sr),.btn,nav a,.go,.stays a,summary,.results a,.crumbs a")].filter((e) => { const r = e.getBoundingClientRect(); return r.width && r.height < 43 && getComputedStyle(e).visibility !== "hidden"; }).map((e) => `${u} ${e.className || e.tagName} "${e.textContent.slice(0, 20)}" ${Math.round(e.getBoundingClientRect().height)}px`), u));
   }
   ok(!bad.length, [...new Set(bad)].slice(0, 8).join("; "));
 });
@@ -409,6 +409,8 @@ test("no place has a cut-off name", async (p) => {
   await p.goto(`${U}/`); await ready(p); const names = await p.locator(".r-name").allTextContents(), all = RECORDS.map((r) => r.name).join(" ").toLowerCase().split(/[^a-z']+/);
   const bad = names.filter((n) => !/ islets$|\)$/.test(n)).filter((n) => { const last = n.toLowerCase().split(/[^a-z']+/).filter(Boolean).pop(); return last && !all.includes(last); }); ok(bad.length <= 4, `cut off: ${bad}`);
 });
+// Newer parts of the app keep their tests in tests/parts, one file each.
+for (const f of require("node:fs").readdirSync(require("node:path").join(__dirname, "parts")).filter((x) => x.endsWith(".cjs"))) require(`./parts/${f}`)({ test, ok, ready, until, count, worker, kept, middleman, U, RECORDS, COUNT });
 test("missing pages and bad addresses get a helpful page", async (p) => { const r = await p.goto(`${U}/parks/atlantis`); ok(r.status() === 404 && /No tracks/.test(await p.textContent("h1")), "default 404"); });
 
 (async () => {

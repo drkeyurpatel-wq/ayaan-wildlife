@@ -90,6 +90,8 @@ export default function About() {
       <p>The routes on the map show the general direction birds travel. They are drawn from published flyway descriptions and are not tracking data.</p>
       <h2>Using it without signal</h2>
       <p>Add the site to your phone&apos;s home screen and press “Save all guides” below the list of parks while you still have a connection. The guides and the India map will then open inside the park, where there is usually no signal. Close-up gate maps are kept only for parks you have already looked at.</p>
+      <h2>Your journal and your privacy</h2>
+      <p>There are no accounts, no ads and no trackers. Your journal, your photos and your trip stay on your own phone. <Link href="/privacy" prefetch={false}>Read what stays private</Link>.</p>
       <h2>The map</h2>
       <p>The India map is drawn from Natural Earth outlines, using the version that follows the Indian view of the country’s borders. It is a picture for finding parks, not a legal boundary map. The close-up maps of park gates come from OpenStreetMap contributors, who draw their own boundaries.</p>
     </main>

@@ -157,3 +157,25 @@ places a family cannot simply turn up at. Those records say so first and stay sh
   - `unclear`: nothing found says whether or how the public gets in. Say whom to ask before travelling.
 - With `no_visits` or `unclear`, leave `open_months`, `best_months`, `slots`, `prices`, `stays` and
   `booking.official_url` empty unless a source states them. An empty list is the right answer, not a gap.
+
+## Tick lists: `data/wildlife.json`
+
+The records call one animal by several names ("Leopard", "Indian Leopard"). This file says which names are the same
+kind of animal, so a life list never counts it twice. `/checklist.json` is made from it. `npm run check-data` fails
+when a record names an animal this file does not know, and says what to add.
+
+- `kinds`: one line per kind, by id. `name` is what visitors see. `sci` is the scientific name shown, `sci_too` the
+  other ones the records use, and `names` the other common names they use. `group` is `mammal`, `bird`, `reptile`
+  (frogs, toads and newts are here too) or `other` (fish, crabs, butterflies, spiders). `track` is from `lib/tracks.ts`.
+  `photo` is a file in `public/photos`, only where the animal is clear to see.
+- `ids`: every id ever used. Only add to it. **An id never changes**, because journals on people's phones point at it.
+  To rename an animal, change its `name` and leave the id alone.
+- `texts`: what each line of `reptiles_and_others` means, as a list of ids. `[]` means no kind: too vague ("Frogs"),
+  a plant or fossil, or an animal kept behind a fence. Names from `mammals` and `birds` go here too when they are not
+  exactly one wild kind, such as "Bengal Tiger (in enclosures)".
+- `captive_at`: animals that live behind a fence in one park though the record does not say so in the name.
+- `first`: the animals most people hope to see. They lead their group; the rest follow by how many parks have them.
+
+A subspecies counts as its species, except where visitors see two different animals: Indian Wolf and Himalayan Wolf,
+Red Fox and Desert Fox. A few kinds stand for a group that visitors know by one name, such as Mudskipper or
+Fan-throated Lizard, and have no scientific name. Do not do this where the list also has a species from that group.
