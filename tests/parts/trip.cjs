@@ -166,6 +166,43 @@ module.exports = ({ test, ok, until, worker, kept, U, RECORDS }) => {
     ok(table("kolkata", [["ross", 1]]).stays[0].arrive === "2027-06-03", "an island far from the airport needs two days");
     const day = table("ahmedabad", [["lake", 0], ["gir", 1]]); ok(day.stays[0].arrive === day.stays[1].arrive && day.days === 2 && T.dayByDay(day, T.startOf("ahmedabad")).some((d) => /Day visit/.test(d.text)), "a day visit takes a night");
   });
+  test("trip: a very long way is by air, or the train takes more nights", async () => {
+    const T = lib("trip"), kochi = { lat: 9.93, lng: 76.27 }, both = park({ lat: 26.58, lng: 93.17, rail: ["Jakhalabandha", 40], air: ["Jorhat", 105] }), rail = park({ ...both, air: undefined }), leg = (a, b) => ({ ...T.legBetween(a, b), on: "2027-02-06" });
+    const air = leg(kochi, both), slow = leg(kochi, rail), near = leg({ lat: 28.61, lng: 77.21 }, both);
+    ok(air.nights === 1 && /Take a flight,/.test(T.rideAdvice(air, null, both)) && !/train|station/.test(T.rideAdvice(air, null, both)), T.rideAdvice(air, null, both));
+    ok(slow.nights >= 2 && T.rideAdvice(slow, null, rail).includes(`Take a train, and plan ${slow.nights} nights on it.`), T.rideAdvice(slow, null, rail));
+    const day = leg({ lat: 22.57, lng: 88.36 }, both); ok(near.km > 1500 && day.km < 1500 && day.nights === 1 && /Take a train or a flight/.test(T.rideAdvice(day, null, both)), "Kolkata to Assam is one night by train");
+  });
+  /** Parks and towns in the high mountains. */
+  const HIGH = { hemis: park({ slug: "hemis", short: "Hemis", state: "Ladakh", lat: 34.07, lng: 77.44, high_m: 3700, air: ["Leh airport"] }), changthang: park({ slug: "changthang", short: "Changthang", state: "Ladakh", lat: 32.97, lng: 78.26, high_m: 4500, air: ["Leh airport", 220] }), kibber: park({ slug: "kibber", short: "Kibber", lat: 32.33, lng: 78.01, high_m: 4270 }), manali: park({ slug: "manali", short: "Manali", lat: 32.24, lng: 77.19 }), chail: park({ slug: "chail", short: "Chail", lat: 30.97, lng: 77.2 }) }, up = (s) => HIGH[s];
+  const mountains = (from, on, stops) => lib("trip").timetable({ from, on, back: true, stops: stops.map((slug) => ({ slug, nights: 2 })), own: true }, lib("trip").startOf(from), up);
+  test("trip: Ladakh is reached by air, with a day more for the drive to Changthang", async () => {
+    const T = lib("trip");
+    for (const on of ["2027-01-16", "2027-07-16"]) {
+      const t = mountains("delhi", on, ["hemis", "changthang"]), home = T.rideAdvice(t.legs[2], HIGH.changthang, null);
+      ok(t.legs[2].nights === 2 && /about 220 km from Leh airport\. Keep an extra day for that drive/.test(home) && !/nights on the way|Take a train/.test(home), `${on}: ${home}`);
+      ok(t.legs[1].nights === 1 && !/flight|Fly/.test(T.rideAdvice(t.legs[1], HIGH.hemis, HIGH.changthang)), "nobody flies from Hemis to Changthang");
+      ok(/Snow shuts the road from Manali to Leh all winter/.test(home) === (on < "2027-05") && !/Snow can close/.test(home), `${on}: ${home}`);
+    }
+  });
+  test("trip: in winter the way into Spiti is by Shimla, and no park across the pass is offered", async () => {
+    const T = lib("trip"), stay = (slug, arrive) => ({ place: HIGH[slug], nights: 1, arrive, leave: T.addDays(arrive, 1) }), offered = (slug, on) => T.swapsFor(stay(slug, on), Object.values(HIGH), [slug]).map((x) => x.place.slug).join();
+    const [june, jan] = ["2027-06-10", "2027-01-10"].map((on) => mountains("shimla", on, ["manali", "kibber"]).legs[1]);
+    ok(june.km < 300 && !june.snow && jan.km > 600 && /Kunzum pass from Manali to Spiti is shut in winter/.test(T.rideAdvice(jan, HIGH.manali, HIGH.kibber)), `${june.km} km in June, ${jan.km} km in January`);
+    ok(mountains("shimla", "2027-01-10", ["kibber"]).legs[0].km < 480, "from Shimla the way is the same all year");
+    ok(/manali/.test(offered("kibber", "2027-06-10")) && !/manali/.test(offered("kibber", "2027-01-04")) && !/kibber/.test(offered("manali", "2027-01-04")), `offers ${offered("kibber", "2027-01-04")} for Kibber in January`);
+  });
+  test("trip: a stay at Holi or Diwali is marked where the park says it closes", async () => {
+    const T = lib("trip"), note = (slug) => { const s = RECORDS.find((r) => r.slug === slug).season; return T.festivalsIn(`${s.weekly_closure ?? ""}. ${s.closed_period ?? ""}`); };
+    ok(RECORDS.filter((r) => note(r.slug).length).map((r) => r.slug).sort().join() === "bandhavgarh,kanha,kuno,panna,pench,satpura,van-vihar", "other parks than the ones whose notes name both days");
+    const kanha = park({ festivals: note("kanha") }); ok(/You are here at Holi, 22 to 23 March 2027\./.test(words(kanha, "2027-03-20", 3)), words(kanha, "2027-03-20", 3)); ok(/You are here at Diwali, 29 October 2027\./.test(words(kanha, "2027-10-28", 2)), words(kanha, "2027-10-28", 2));
+    ok(!/Holi|Diwali/.test(words(kanha, "2027-03-24", 3)) && !/Holi/.test(words(park({}), "2027-03-20", 3)), "said for the wrong days or the wrong park");
+  });
+  test("trip: the page tells about Leh airport, a flight and Holi", async (p) => {
+    await open(p, "/trip#from=delhi&on=2027-01-16&stops=hemis.3,changthang.2&back=1"); const way = await text(p, ".route"); ok(/about 220 km from Kushok Bakula Rimpochee Airport, Leh\. Keep an extra day/.test(way) && !/33 hours/.test(way), way);
+    await p.goto("about:blank"); await p.goto(`${U}/trip#from=jabalpur&on=2027-03-20&stops=kanha.3,bandhavgarh.1&back=1`); await p.getByRole("button", { name: "Open the shared trip" }).click(); await stop(p, "kanha").waitFor(); ok(/You are here at Holi, 22 to 23 March 2027/.test(await stop(p, "kanha").textContent()) && /Closed for Holi/.test(await text(p, ".days")), "Holi is not marked");
+    await p.goto("about:blank"); await p.goto(`${U}/trip#from=thiruvananthapuram&on=2027-02-06&stops=kaziranga.3,manas.2&back=1`); await p.getByRole("button", { name: "Open the shared trip" }).click(); await stop(p, "kaziranga").waitFor(); ok(/Take a flight/.test(await text(p, ".route")) && !/a train/.test(await text(p, ".route")), "offers a train for 3,700 km");
+  });
   test("trip: a link keeps the place of the visitor to itself", async () => {
     const T = lib("trip"), at = (s) => places.find((p) => p.slug === s), trip = { from: "23.05,72.43", on: "2027-02-06", back: true, stops: [{ slug: "gir", nights: 0 }], own: false }, link = T.toLink(trip);
     ok(link === "/trip#from=ahmedabad&on=2027-02-06&stops=gir.0", link); ok(T.fromLink(link.slice(5), at, "2027-01-01").trip.stops[0].nights === 0 && T.fromLink("?from=23.05,72.43&stops=gir.2", at, "2027-01-01").trip.from === "ahmedabad", "the link is read wrongly");

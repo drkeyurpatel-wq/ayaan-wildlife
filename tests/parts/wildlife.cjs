@@ -66,4 +66,29 @@ module.exports = ({ test, ok, U, RECORDS, COUNT }) => {
     ok(kind(c, "bengal-tiger").hindi === "Bagh" && kind(c, "indian-peafowl").hindi === "Mor", "Bagh or Mor is missing");
     for (const [id, track] of [["king-cobra", "snake"], ["bengal-monitor", "reptile"], ["blue-mormon", "butterfly"], ["fiddler-crab", "crab"]]) ok(kind(c, id).track === track, `${id} has the track ${kind(c, id).track}`);
   });
+  /** Written in Hindi or Gujarati letters, then in English letters as people type them, and what both should find. */
+  const SPOKEN = `मोर|mor|Indian Peafowl, बाघ|bagh|Bengal Tiger, शेर|sher|Asiatic Lion, सिंह|singh|Asiatic Lion, हाथी|hathi|Asian Elephant, हिम तेंदुआ|him tendua|Snow Leopard, चीता|cheeta|Cheetah, चीतल|cheetal|Chital (Spotted Deer), सांभर|sambhar|Sambar, नीलगाय|neelgai|Nilgai,
+    बारहसिंगा|barasinga|Barasingha (Swamp Deer), काला हिरण|kala hiran|Blackbuck, चिंकारा|chinkara|Chinkara (Indian Gazelle), चौसिंगा|chausingha|Four-horned Antelope (Chousingha), गैंडा|gainda|One-horned Rhinoceros, भालू|bhaloo|Sloth Bear, रीछ|reechh|Sloth Bear, भेड़िया|bheriya|Indian Wolf, सियार|siyaar|Golden Jackal, गीदड़|geedar|Golden Jackal,
+    लोमड़ी|lomri|Indian Fox, लकड़बग्घा|lakarbagga|Striped Hyena, नेवला|newla|Indian Grey Mongoose, खरगोश|khargosh|Indian Hare, साही|saahi|Indian Crested Porcupine, जंगली सूअर|jangli suar|Wild Boar, जंगली बिल्ली|jangli billi|Jungle Cat, चमगादड़|chamgadad|Indian Flying Fox, बंदर|bandar|Rhesus Macaque, चूहा|chooha|House Mouse,
+    कौआ|kaua|House Crow, गौरैया|goraiya|House Sparrow, कबूतर|kabootar|Rock Pigeon, तोता|tota|Rose-ringed Parakeet, नीलकंठ|nilkanth|Indian Roller, उल्लू|ullu|Barn Owl, चील|cheel|Black Kite, कोयल|koyal|Asian Koel, सारस|saras|Sarus Crane, हुदहुद|hudhud|Common Hoopoe,
+    टिटहरी|titahri|Red-wattled Lapwing, खरमोर|kharmor|Lesser Florican, नागराज|naagraj|King Cobra, अजगर|ajgar|Indian Rock Python, मगर|magar|Mugger Crocodile, घड़ियाल|ghariyal|Gharial, कछुआ|kachua|Indian Star Tortoise, मेंढक|mendhak|Indian Bullfrog, गिरगिट|girgit|Oriental Garden Lizard, केकड़ा|kekra|Mud Crab,
+    मधुमक्खी|madhumakhi|Honey Bee, વાઘ|vagh|Bengal Tiger, સિંહ|sinh|Asiatic Lion, દીપડો|deepdo|Leopard, મોર|mor|Indian Peafowl, ઘુડખર|ghudkhar|Indian Wild Ass`.split(",").map((x) => x.trim().split("|"));
+  test("tick lists: a name finds its animal in Hindi letters and in English ones", async (p) => {
+    await p.goto(`${U}/checklist?park=all`); await p.waitForSelector(".ticklist li"); const wrong = [];
+    for (const [hindi, english, want] of SPOKEN) for (const typed of [hindi, english]) {
+      await p.fill("[name=find]", typed);
+      const top = () => p.locator(".ticklist .tick-name b").first().textContent({ timeout: 300 }).catch(() => "nothing"); let got = ""; for (let i = 0; i < 12 && got !== want; i++) { await p.waitForTimeout(25); got = await top(); }
+      if (got !== want) wrong.push(`${typed} finds ${got}, not ${want}`);
+    }
+    ok(!wrong.length, wrong.join("; "));
+  });
+  test("tick lists: a word for a whole family finds that family", async (p) => {
+    await p.goto(`${U}/checklist?park=all`); await p.waitForSelector(".ticklist li");
+    // The word, some animals it must find, and one it must not.
+    for (const [word, yes, no] of [["hiran", "Chital (Spotted Deer)|Sambar|Blackbuck|Chinkara (Indian Gazelle)", "Nilgai"], ["ullu", "Spotted Owlet|Brown Fish Owl|Indian Eagle-Owl", "Sri Lanka Frogmouth"], ["saanp", "Indian Cobra (Spectacled Cobra)|Russell's Viper|Common Krait", "Common Skink"], ["bandar", "Bonnet Macaque|Nilgiri Langur", "Hoolock Gibbon"],
+      ["chidiya", "Indian Roller|House Sparrow", "House Mouse"], ["machhli", "Golden Mahseer|Whale Shark", "Octopus"], ["titli", "Blue Mormon|Painted Lady (butterfly)", "Dragonfly"], ["lomdi", "Red Fox", "Indian Flying Fox"], ["kachhua", "Olive Ridley Turtle", "Oriental Turtle Dove"], ["chuha", "House Rat (Black Rat)", "Indian Rat Snake"], ["साँप", "King Cobra", "Gharial"], ["मछली", "Golden Mahseer", "Dugong"], ["चिड़िया", "Indian Roller", "Gharial"]]) {
+      await p.fill("[name=find]", word); await p.waitForTimeout(word.startsWith("ch") || word === "चिड़िया" ? 900 : 300); const names = await p.locator(".ticklist .tick-name b").allTextContents();
+      for (const n of yes.split("|")) ok(names.includes(n), `"${word}" does not find ${n}`); ok(!names.includes(no), `"${word}" finds ${no}`);
+    }
+  });
 };

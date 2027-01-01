@@ -213,7 +213,7 @@ test("planner: right hours for the month, right first step, right clothes", asyn
   let t = await plan("ranthambore", 12); ok(/07:00–10:30/.test(t) && !/06:30–10:00|06:00–09:30/.test(t), "Ranthambore shows hours for other months");
   t = await plan("sultanpur", 1); ok(/Arrange entry first/.test(t) && !/sell out/.test(t), "Sultanpur is not a safari");
   t = await plan("sanjay-gandhi", 1); ok(!/woollen/.test(t), "woollen cap in Mumbai"); t = await plan("eravikulam", 1); ok(!/altitude/.test(t), "altitude tablets in Kerala");
-  t = await plan("kanha", 1); ok(/woollen/.test(t), "no warm clothes for Kanha"); t = await plan("pin-valley", 1); ok(/off season/.test(t) && !/is closed/.test(t), "Pin Valley is not officially closed");
+  t = await plan("kanha", 1); ok(/woollen/.test(t), "no warm clothes for Kanha"); t = await plan("khangchendzonga", 1); ok(/off season/.test(t) && !/is closed/.test(t), "Khangchendzonga is not officially closed");
   const names = (await p.locator("select >> nth=0").locator("option").allTextContents()).slice(1); const place = (n) => n.slice(0, n.lastIndexOf(",")); ok(names.map(place).join() === names.map(place).sort((a, b) => a.localeCompare(b)).join(), "park menu is out of order");
 });
 test("planner: what is partly open, what to do first, what to wear, and warnings", async (p) => {
@@ -444,7 +444,7 @@ test("missing pages and bad addresses get a helpful page", async (p) => { const 
   await Promise.all([0, 1, 2, 3, 4, 5].map(async () => {
     while (results.length) {
       const { name, fn } = results.shift(); const c = await b.newContext({ viewport: { width: 1360, height: 860 }, reducedMotion: "reduce" }); const p = await c.newPage(); p.setDefaultTimeout(10000);
-      const errs = [], t0 = Date.now(); p.on("pageerror", (e) => errs.push(e.message.slice(0, 160)));
+      const errs = [], t0 = Date.now(); p.on("pageerror", (e) => errs.push(`on ${p.url().replace(U, "")}: ${e.message.slice(0, 160)}`));
       try { await fn(p, c); if (errs.length) throw new Error(`page error: ${errs[0]}`); console.log("ok   ", name, `${((Date.now() - t0) / 1000).toFixed(1)}s`); } catch (e) { bad++; console.log("FAIL ", name, "-", e.message.split("\n")[0]); }
       await c.close();
     }

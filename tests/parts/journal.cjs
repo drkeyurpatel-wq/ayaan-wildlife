@@ -153,10 +153,10 @@ module.exports = ({ test, ok, until, worker, kept, U }) => {
     const empty = async () => { await p.click("text=Erase my journal"); await p.click("text=Erase everything"); await p.waitForSelector(".first"); await p.evaluate(() => document.querySelector(".told .shut")?.click()); };
     const give = (t, name = "wild-india-journal-x.json") => p.setInputFiles("[name=backup]", { name, mimeType: "application/json", buffer: Buffer.from(t) });
     await empty(); await give(text); await said(p, /^45 sightings brought back\.×$/); await holds(p, 45); ok((await stored(p)).every((s) => s.photo.startsWith("\xff\xd8") && /^note/.test(s.note)), "not the same");
-    await empty(); await give(lines.slice(0, 31).join("\n") + "\n" + lines[31].slice(0, 400)); await said(p, /^31 sightings brought back\. One of them came back without its photo\. The file is damaged, and 14 more could not be read/); await holds(p, 31);
+    await empty(); await give(lines.slice(0, 31).join("\n") + "\n" + lines[31].slice(0, 400)); await said(p, /^31 sightings brought back\. 1 photo in the backup is damaged and did not come back\. The file is damaged, and 14 more sightings could not be read/); await holds(p, 31);
     await p.evaluate(() => document.querySelector(".told .shut")?.click()); await give(text); await said(p, /^14 sightings and 1 missing photo brought back\. 31 were already here\.×$/); await holds(p, 45); ok((await stored(p)).every((s) => s.photo), "a photo is still missing");
     const hurt = [...lines]; hurt[5] = hurt[5].replace(/(base64,.{50})./, "$1*"); hurt[6] = hurt[6].replace(/(base64,.{50})./, '$1"'); hurt[7] = hurt[7].replace(/"date":"[^"]+"/, '"date":"2026-02-30"'); hurt[8] = hurt[8].slice(3);
-    await empty(); await give(hurt.join("\r\n")); await said(p, /^43 sightings brought back\. 2 of them came back without their photos\. The file is damaged, and 2 more could not be read/); await holds(p, 43); ok((await stored(p)).filter((s) => !s.photo).every((s) => s.note), "the words beside a bad photo are gone");
+    await empty(); await give(hurt.join("\r\n")); await said(p, /^43 sightings brought back\. 2 photos in the backup are damaged and did not come back\. The file is damaged, and 2 more sightings could not be read/); await holds(p, 43); ok((await stored(p)).filter((s) => !s.photo).every((s) => s.note), "the words beside a bad photo are gone");
     await empty(); await give("x" + lines.slice(1).join("\n")); await said(p, /^4[45] sightings brought back/);
     await empty(); await give(text.replace('"version":1', '"version":2')); await said(p, /newer version/); await holds(p, 0); await give(lines[0]); await said(p, /damaged and no sighting/);
   });
@@ -312,5 +312,81 @@ module.exports = ({ test, ok, until, worker, kept, U }) => {
     for (const s of ["mahatma-gandhi-marine", "nagarjunsagar-srisailam", "gir"]) { await list(p, s); await wide(s); await p.locator(".ticklist label").first().click(); } await holds(p, 3); await journal(p); await wide("the journal");
     const small = await p.evaluate(() => [...document.querySelectorAll("main button, main a.btn, main label.tick")].filter((e) => e.getBoundingClientRect().height && e.getBoundingClientRect().height < 43).map((e) => e.textContent)); ok(!small.length, `too small to tap: ${small}`);
     await p.locator(".main button").click(); await wide("the form"); ok(await p.locator(".entry-foot .btn").isVisible(), "the save button is out of reach");
+  });
+
+  /** Gives a backup to the page, with no older message left on the screen. */
+  const bring = async (p, text) => { await p.evaluate(() => document.querySelector(".told .shut")?.click()); await p.setInputFiles("[name=backup]", { name: "wild-india-journal-x.json", mimeType: "application/json", buffer: Buffer.from(text) }); };
+  const backup = async (p) => { const [d] = await Promise.all([p.waitForEvent("download"), p.click("text=Save a backup")]); return require("node:fs").readFileSync(await d.path(), "utf8"); };
+  const erase = async (p) => { await p.click("text=Erase my journal"); await p.click("text=Erase everything"); await p.waitForSelector(".first"); };
+  const openRow = async (p) => { await p.click(".diary .sighting"); await p.waitForSelector(".entry"); };
+  const saveEntry = async (p) => { await p.click(".entry-foot .btn"); await shutEntry(p); };
+  /** A real press with the mouse: down, a short wait, and up again at the same spot. */
+  const press = async (p, place) => { const b = await p.locator(place).boundingBox(); await p.mouse.move(b.x + b.width / 2, b.y + b.height / 2); await p.mouse.down(); await p.waitForTimeout(90); await p.mouse.up(); };
+  const photoFile = require("node:path").join(__dirname, "../../public/photos/ayaan-leopard-s.webp");
+
+  test("journal: a newer backup fills the empty boxes, and says when something is different", async (p) => {
+    await journal(p); await seed(p, 3); await p.reload(); await p.waitForSelector(".stamps"); const line = (o) => JSON.stringify({ kind: "leopard", name: "Leopard", group: "mammal", park: "gir", place: null, made: 1.7e12, quick: false, ...o }), file = (...l) => `{"app":"Wild India journal","version":1,"count":${l.length},"sightings":[\n${l.join(",\n")}\n]}`;
+    const old = await backup(p), s0 = { id: "s0", date: "2025-01-10" }, s1 = { id: "s1", date: "2025-02-11" }; await erase(p);
+    await bring(p, file(line(s0), line({ ...s1, note: "mine" }))); await said(p, /^2 sightings brought back\.×$/);
+    await bring(p, file(line({ ...s0, note: "Written later", count: 2 }), line({ ...s1, note: "mine" }))); await said(p, /^1 sighting got back a missing note, number or place\.×$/);
+    let all = await stored(p); ok(all.find((s) => s.id === "s0").note === "Written later" && all.find((s) => s.id === "s0").count === 2, "the note or the number did not come back");
+    await bring(p, file(line({ ...s0, note: "Written later", count: 2 }), line({ ...s1, note: "another" }))); await said(p, /^Nothing new was added\. 1 sighting is different in the backup\. We kept the one in your journal\. Keep the file/);
+    await bring(p, old); await said(p, /^1 sighting brought back\. 2 were already here\. 2 sightings are different in the backup\. We kept the ones in your journal/); all = await stored(p); ok(all.length === 3 && all.find((s) => s.id === "s1").note === "mine", "the journal's own note was replaced");
+    await bring(p, file(line({ ...s0, date: "2025-01-12", note: "Written later", count: 2 }))); await said(p, /1 sighting is different/); await bring(p, await backup(p)); await said(p, /^Everything in that backup is already here\.×$/);
+  });
+  test("journal: words written after a photo survive when the photo is damaged, and a photo that cannot open is left out", async (p) => {
+    await journal(p); await add(p, "Leopard", "gir"); await p.locator(".shot input[type=file]").setInputFiles(photoFile); await p.waitForSelector(".shot img"); await saveEntry(p); await holds(p, 1);
+    await openRow(p); await p.fill(".entry textarea", "My precious note"); await p.getByLabel("How many").fill("7"); await saveEntry(p);
+    const good = await backup(p), cut = good.replace(/(base64,.{50})./, '$1"'), blank = good.replace(/("photo":"data:image\/jpeg;base64,.{40}).{3000}/, (all, head) => head + "A".repeat(3000)); ok(cut !== good && blank !== good, "nothing was damaged");
+    for (const [name, text] of [["cut", cut], ["blank", blank]]) {
+      await erase(p); await bring(p, text); await said(p, /^1 sighting brought back\. 1 photo in the backup is damaged and did not come back\. Keep the file/);
+      let [s] = await stored(p); ok(s.note === "My precious note" && s.count === 7, `${name}: the note is lost`); ok(!s.photo && !s.thumb, `${name}: a broken photo was kept`);
+      await bring(p, good); await said(p, /^1 missing photo brought back\.×$/); [s] = await stored(p); ok(s.photo.startsWith("\xff\xd8") && s.thumb, `${name}: the good photo did not come back`);
+    }
+  });
+  test("journal: a backup on one line does not count photos that never were", async (p) => {
+    await journal(p); await seed(p, 2, true); await p.reload(); await p.waitForSelector(".stamps"); const x = JSON.parse(await backup(p)); delete x.sightings[0].photo; delete x.sightings[0].thumb; await erase(p);
+    await bring(p, JSON.stringify(x)); await said(p, /^2 sightings brought back\.×$/); ok((await stored(p)).filter((s) => s.photo).length === 1, "the photo is not right");
+  });
+  test("journal: one press on Save is enough while a list of answers is open", async (p) => {
+    await p.setViewportSize({ width: 1280, height: 1000 }); await journal(p); let n = 0;
+    for (const words of ["hiran", "Lion", "Wolf spider"]) { await p.locator(".main button").click(); await p.locator("[name=kind]").pressSequentially(words); await p.waitForSelector("[role=option]:visible"); await press(p, ".entry-foot .btn"); await shutEntry(p).catch(() => { throw new Error(`"${words}": the first press did nothing`); }); await holds(p, ++n); }
+    await p.locator(".main button").click(); await p.fill("[name=kind]", "Wolf spider"); await p.click("[name=park]"); await p.waitForSelector("[role=option]:visible"); await press(p, ".entry-foot .btn"); await shutEntry(p).catch(() => { throw new Error("the first press did nothing with the list of parks open"); }); await holds(p, ++n);
+    await p.locator(".main button").click(); await p.fill("[name=kind]", "mor"); await p.waitForSelector("[role=option]:visible"); await press(p, ".entry .close"); await shutEntry(p);
+  });
+  test("journal: Enter never puts another animal in place of a Hindi word", async (p) => {
+    await p.addInitScript(() => localStorage.setItem("wild-journal-park", "gir")); await journal(p); await p.locator(".main button").click(); await p.waitForSelector(".combo-title");
+    for (const [typed, want] of [["બાઘડો", "બાઘડો"], ["வரையாடு", "வரையாடு"], ["🐯", "🐯"], ["साँप", "साँप"], ["चिड़िया", "चिड़िया"], ["मुर्गी", "मुर्गी"], ["વાઘ", "Bengal Tiger"], ["बाघ", "Bengal Tiger"], ["मोर", "Indian Peafowl"], ["मगरमच्छ", "Mugger Crocodile"], ["लंगूर", "Northern Plains Grey Langur"], ["sambhar", "Sambar"]]) {
+      await p.fill("[name=kind]", typed); await p.waitForTimeout(60); ok(!/Often seen/.test(await p.textContent(".combo")), `"${typed}" counts as nothing`); await p.press("[name=kind]", "Enter"); await p.waitForTimeout(60);
+      const now = await p.inputValue("[name=kind]"); ok(now === want, `"${typed}" became "${now}"`); ok((await p.locator(".what").count()) === (want === typed ? 1 : 0), `"${typed}": the question what it is`);
+    }
+    await p.fill("[name=kind]", "चिड़िया"); await p.press("[name=kind]", "Enter"); await p.click(".what :text('A bird')"); await saveEntry(p); await holds(p, 1); const [s] = await stored(p); ok(s.name === "चिड़िया" && s.group === "bird" && s.kind === null, JSON.stringify(s));
+    await list(p, "gir"); const names = () => p.locator("ul.ticklist").first().locator(".tick-name b").allTextContents();
+    for (const [typed, want] of [["मोर", /^Indian Peafowl$/], ["लंगूर", /^Northern Plains Grey Langur$/], ["hiran", /Chital.*Sambar|Sambar.*Chital/], ["ullu", /Owl/], ["saanp", /Cobra/]]) { await p.fill("[name=find]", typed); await p.waitForTimeout(250); ok(want.test((await names()).join()), `"${typed}" finds ${await names()}`); }
+    await p.fill("[name=find]", "🐯"); await p.waitForSelector(".empty"); ok(!(await names()).length, "a sign that means nothing shows every animal");
+  });
+  test("journal: a park typed in full is chosen, and a name we do not know is asked about", async (p) => {
+    await p.addInitScript(() => localStorage.setItem("wild-journal-park", "gir")); await journal(p);
+    for (const [i, typed] of ["Kaziranga", "kaziranga national park", "काजीरंगा"].entries()) { await add(p, "Sambar"); await p.fill("[name=park]", typed); if (i) await p.click(".entry textarea"); if (i) ok(/^Kaziranga, Assam$/.test(await p.inputValue("[name=park]")), `"${typed}" became "${await p.inputValue("[name=park]")}"`); await p.click(".entry-foot .btn"); await shutEntry(p); await holds(p, i + 1); ok((await stored(p)).every((s) => s.park === "kaziranga"), `"${typed}" was saved in another park`); await p.evaluate(() => localStorage.setItem("wild-journal-park", "gir")); }
+    await add(p, "Sambar"); await p.fill("[name=park]", "Nani's village"); await p.press("[name=park]", "Enter"); await p.click(".entry textarea"); ok((await p.inputValue("[name=park]")) === "Nani's village", "the words are gone"); ok(/Choose the park from the list/.test(await p.textContent(".entry .wrong")), "no word about it");
+    await p.click(".entry-foot .btn"); await p.waitForTimeout(200); await holds(p, 3); ok(await p.evaluate(() => document.activeElement.name === "park"), "the focus is not on the mistake"); await p.click("[role=option]:visible >> text=Somewhere else"); await saveEntry(p); await holds(p, 4); ok((await stored(p)).some((s) => s.park === null), "not saved without a park");
+  });
+  test("journal: a half-written animal of your own is offered by the next new sighting", async (p) => {
+    await list(p, "gir"); for (const n of ["one", "two"]) { await p.fill("[name=find]", `zzq ${n}`); await p.click(`text=Add “zzq ${n}”`); await p.fill(".entry textarea", `note ${n}`); await p.keyboard.press("Escape"); await shutEntry(p); }
+    await p.reload(); await journal(p); for (const n of ["two", "one"]) { await p.locator(".main button").click(); ok(/not saved yet/.test(await p.textContent(".entry .offer")), `no word about ${n}`); ok((await p.inputValue("[name=kind]")) === `zzq ${n}` && (await p.inputValue(".entry textarea")) === `note ${n}`, `${n} is not offered`); await saveEntry(p); }
+    await p.locator(".main button").click(); ok(!(await p.inputValue("[name=kind]")) && !(await p.locator(".entry .offer").count()), "the third is not empty"); await holds(p, 2);
+  });
+  test("journal: a photo that is still being worked on waits for its own sighting", async (p) => {
+    await p.addInitScript(() => { const real = HTMLCanvasElement.prototype.toBlob; HTMLCanvasElement.prototype.toBlob = function (...a) { setTimeout(() => real.apply(this, a), 700); }; });
+    await journal(p); await p.locator(".main button").click(); await p.locator(".shot input[type=file]").setInputFiles(photoFile); await p.keyboard.press("Escape"); if (await entry(p).count()) await p.keyboard.press("Escape"); await shutEntry(p); await said(p, /was not saved/);
+    await p.click("text=Go on writing"); ok(/not saved yet/.test(await p.textContent(".entry .offer")), "no word about it"); await p.waitForSelector(".shot img"); ok(!/choose the photo again/.test(await p.textContent(".entry .offer")), "asks for a photo that is there");
+    // Thrown away while it is being worked on: then it must not turn up later.
+    await p.click("text=Start again"); await p.locator(".shot input[type=file]").setInputFiles(photoFile); await p.waitForSelector("text=Working on it"); await p.keyboard.press("Escape"); if (await entry(p).count()) await p.keyboard.press("Escape"); await shutEntry(p); await p.click("text=Go on writing"); await p.click("text=Start again"); await p.fill("[name=kind]", "Leopard"); await p.waitForTimeout(1800); ok(!(await p.locator(".shot img").count()), "the photo is back"); await saveEntry(p); await holds(p, 1); ok(!(await stored(p))[0].photo, "saved with another photo");
+    await p.locator(".main button").click(); await p.locator(".shot input[type=file]").setInputFiles({ name: "x.jpg", mimeType: "image/jpeg", buffer: Buffer.from("not a photo") }); await p.waitForSelector(".shot .wrong"); await p.keyboard.press("Escape"); if (await entry(p).count()) await p.keyboard.press("Escape"); await shutEntry(p); await p.reload(); await p.waitForSelector(".diary .sighting"); await p.waitForTimeout(300); ok(!(await p.textContent(".told")), "a photo that failed is offered as a sighting");
+  });
+  test("journal: two tabs changing one note keep both, and Undo does not replace newer words", async (p, c) => {
+    await journal(p); await seed(p, 1); await p.reload(); await openRow(p); const q = await c.newPage(); await journal(q); await openRow(q);
+    await q.fill(".entry textarea", "note from B"); await saveEntry(q); await p.fill(".entry textarea", "note from A"); await saveEntry(p); ok((await stored(p))[0].note === "note from B\n\nnote from A", `stored: ${(await stored(p))[0].note}`);
+    await p.reload(); await openRow(p); await p.fill(".entry textarea", "the newest words"); await q.reload(); await openRow(q); await q.click("text=Delete this sighting"); await holds(q, 0); await saveEntry(p); await holds(p, 1); await q.click(".told :text-is('Undo')"); await said(q, /is back/); ok((await stored(p))[0].note === "the newest words", "the old note is back");
   });
 };

@@ -2,7 +2,7 @@
 const fs = require("node:fs"), os = require("node:os"), path = require("node:path"), { spawnSync } = require("node:child_process");
 const ROOT = path.join(__dirname, "../..");
 
-module.exports = ({ test, ok, ready, U, RECORDS }) => {
+module.exports = ({ test, ok, ready, until, U, RECORDS }) => {
   const at = (slug) => RECORDS.find((r) => r.slug === slug);
   /** True when the park is shut on that day ("06-16") every year. */
   const shut = (slug, d) => at(slug).season.closed_dates.some(([a, b]) => (a <= b ? d >= a && d <= b : d >= a || d <= b));
@@ -52,12 +52,14 @@ module.exports = ({ test, ok, ready, U, RECORDS }) => {
     await p.goto(`${U}/parks/gulmarg`); const acts = await p.textContent(".actions"); ok(/Choose another park/.test(acts) && !/booking|Plan a trip here|Book on/.test(acts), acts);
   });
   test("plan: it starts in the month chosen on the map, and shows the trip you saved", async (p) => {
-    await p.goto(`${U}/`); await ready(p); await p.click(".months button[aria-label=November]"); await p.goto(`${U}/plan?park=gir`); ok((await p.inputValue(".plan-form select >> nth=1")) === "11", "forgot the month");
+    await p.goto(`${U}/`); await ready(p); await p.click(".months button[aria-label=November]"); await p.goto(`${U}/plan?park=gir`); await until(p, () => document.querySelectorAll(".plan-form select")[1].value === "11").catch(() => { throw new Error("forgot the month"); });
     await p.goto(`${U}/trip?stops=gir.2,jawai.1&from=ahmedabad`); await p.waitForSelector("#stops"); await p.goto(`${U}/plan`); await p.waitForSelector(".your-trip"); const line = await p.textContent(".your-trip"); ok(/Gir/.test(line) && /Jawai/.test(line), line); await p.click(".your-trip a"); await p.waitForSelector("#stops");
   });
   test("search: one-word park names, Hindi animals, and no letters from the middle of other words", async (p) => {
     await p.goto(`${U}/`); await ready(p); const first = async (typed) => { await p.fill("[name=q]", typed); await p.waitForTimeout(700); return p.locator(".results .r-name").allTextContents(); };
     ok((await first("nalsarovar"))[0]?.includes("Nal Sarovar"), "nalsarovar is not found"); const sher = await first("sher"); ok(sher.length && sher.length < 12 && sher[0].includes("Gir"), `sher finds ${sher.length}: ${sher.slice(0, 4)}`); ok((await first("bagh")).length > 30, "bagh finds no tigers"); ok((await first("fisher")).length > 5, "the middle of a name finds nothing");
+    for (const [typed, want] of [["काजीरंगा", "Kaziranga"], ["ગીર", "Gir"], ["शेर", "Gir"], ["घड़ियाल", "National Chambal"]]) ok((await first(typed)).some((n) => n.includes(want)), `${typed} does not find ${want}`);
+    ok((await first("વાઘ")).length > 30, "the Gujarati word finds no tigers"); ok((await first("हिरन")).length > 100, "the Hindi word finds no deer");
     await first("zzzz"); ok(!/filter/.test(await p.textContent(".empty")), "speaks of a filter that is not set"); ok(await p.locator("a[href='#save']").first().isVisible(), "no way to the offline box");
   });
   test("address: links to the first address lead to the same page on wildindia.app, and no page names the old one", async (p) => {
@@ -66,5 +68,23 @@ module.exports = ({ test, ok, ready, U, RECORDS }) => {
     ok((await ask("/parks/gir", "wildindia.app")).statusCode === 200, "the new address is sent away too");
     for (const u of ["/", "/parks/gir", "/sitemap.xml", "/robots.txt"]) { const t = await (await p.request.get(U + u)).text(); ok(!t.includes("ayaan-wildlife.vercel.app"), `${u} still names the old address`); }
     await p.goto(`${U}/parks/gir`); ok((await p.getAttribute("link[rel=canonical]", "href")) === "https://wildindia.app/parks/gir", "wrong canonical address");
+  });
+  test("visit: no trek is offered where the park gives no permits, and each such place says who to ask", async (p) => {
+    for (const [slug, who] of [["govind", /Purola/], ["kibber", /01900-202509/], ["pin-valley", /01900-202509/]]) ok(at(slug).alert_stop && at(slug).alert_check_by && who.test(at(slug).alert), `${slug} should stop, say who to ask and have a day to look again`);
+    ok(!/usual winter trek/.test(JSON.stringify(at("govind"))), "Kedarkantha is still called the usual winter trek");
+    ok(/Only when the park office is giving permits/.test(at("govind").safari.slots.find((s) => /Kedarkantha/.test(s.name)).note), "the winter trek does not say that it needs a permit");
+    await p.goto(`${U}/?q=Kibber`); await ready(p); ok(/Do not go for now/.test(await p.locator(".results li").first().textContent()), "the list still suggests Kibber");
+  });
+  test("visit: a few closed days are in the warning, with their dates, and it is read again the day after", async (p) => {
+    for (const [slug, dates, again] of [["bhitarkanika", /12 to 14 January 2027/, "2027-01-15"], ["satkosia", /16 and 17 January 2027/, "2027-01-18"], ["simlipal", /21 February 2027/, "2027-02-22"], ["corbett", /21 March .* 22 March 2027/, "2027-03-23"]]) ok(dates.test(at(slug).alert) && at(slug).alert_check_by === again, `${slug} does not give its closed days`);
+    await p.goto(`${U}/trip#from=bhubaneswar&on=2027-01-12&stops=bhitarkanika.2`); await p.locator(".n-alert", { hasText: "12 to 14 January 2027" }).waitFor();
+  });
+  test("visit: high treks that are stopped are named, and their true height is given", async () => {
+    ok(/Nelong/.test(at("gangotri").alert) && /Kedartal/.test(at("gangotri").alert) && at("gangotri").high_m >= 4750, "Gangotri does not warn about its high treks");
+    ok(/Ravanshila/.test(at("kedarnath").alert) && /when forest staff allow it/.test(at("kedarnath").last_part), "the guide still sends people up to Chandrashila");
+    ok(at("kugti").high_m > 5000, "Kugti Pass has no height");
+  });
+  test("visit: a warning about something recent must have a day to look again", async () => {
+    const r = check("bhitarkanika", (p) => delete p.alert_check_by); ok(!r.passed && /needs alert_check_by/.test(r.said), "a warning with no day to look again got through");
   });
 };

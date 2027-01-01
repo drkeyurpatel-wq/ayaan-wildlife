@@ -1,6 +1,6 @@
 /** Everything about a trip across several parks that is not drawing: the best order, the dates, the warnings, the link.
     Only plain functions here, so they can be tested without a browser. */
-import { drive, inIndia } from "./drive";
+import { drive, inIndia, type Drive } from "./drive";
 import { CITIES, distanceKm, isIsland, type Spot } from "./geo";
 import { isKnown, knownRank } from "./known";
 import { MONTHS, MONTHS_LONG, monthList } from "./labels";
@@ -18,12 +18,14 @@ export interface Place extends Season, Spot {
   /** A note about closing, for a park whose exact dates we do not have. */
   closing?: string;
   high_m?: number; last_part?: string;
+  /** Holi, Diwali: the festivals on which the park says it closes. */
+  festivals?: string[];
   /** Not a park: a town to sleep in, so that a family gets used to thin air before going higher. */
   town?: boolean;
 }
 const town = (slug: string, name: string, state: string, high_m: number, lat: number, lng: number): Place => ({ slug, name, short: name, state, high_m, lat, lng, town: true, open_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], best_months: [] });
 export const TOWNS: Place[] = [
-  town("town-leh", "Leh", "Ladakh", 3500, 34.16, 77.58), town("town-sarahan", "Sarahan", "Himachal Pradesh", 2300, 31.51, 77.79), town("town-kalpa", "Kalpa", "Himachal Pradesh", 2960, 31.54, 78.26),
+  { ...town("town-leh", "Leh", "Ladakh", 3500, 34.16, 77.58), air: ["Kushok Bakula Rimpochee Airport"] }, town("town-sarahan", "Sarahan", "Himachal Pradesh", 2300, 31.51, 77.79), town("town-kalpa", "Kalpa", "Himachal Pradesh", 2960, 31.54, 78.26),
   town("town-tabo", "Tabo", "Himachal Pradesh", 3280, 32.09, 78.38), town("town-kaza", "Kaza", "Himachal Pradesh", 3650, 32.23, 78.07),
 ];
 /** 0 nights is a day visit: you look around and drive on the same day. */
@@ -91,27 +93,51 @@ export interface Leg {
   how: "road" | "long" | "fly" | "boat"; km: number; hours: number; hills?: boolean;
   /** Nights you sleep on the way. */
   nights: number;
-  /** A long way with a station or an airport near both ends. */
-  ride?: boolean;
+  /** The better way to go when it is too far to drive and there is a station or an airport near both ends. */
+  ride?: "train" | "flight" | "train or flight" | "flight and train";
 }
 const PORT_BLAIR: Spot = { lat: 11.64, lng: 92.73 };
 /** An island park so far from the airport that the flight and the way there do not fit in one day. */
 const farFromPlane = (s: Spot) => isIsland(s) && s.lng > 90 && distanceKm(s, PORT_BLAIR) > 60;
-/** Every city in our list has a station or an airport in reach. A park says so itself. */
-const hasRide = (s: Spot & Partial<Place>) => !s.slug || !!(s.rail || s.air);
-export function legBetween(a: Spot, b: Spot): Leg {
-  const d = drive(a, b);
-  if (d && d.hours <= LONG_DRIVE) return { how: "road", nights: 0, ...d };
-  if (d) {
-    const ride = hasRide(a) && hasRide(b);
-    return { how: "long", ...d, ride, nights: ride ? 1 : Math.max(1, Math.ceil(d.hours / (d.hills ? 7 : 9)) - 1) };
-  }
-  const line = distanceKm(a, b), near = isIsland(a) && isIsland(b) && line < 700;
-  return { how: near ? "boat" : "fly", km: Math.round(line / 10) * 10, hours: FLIGHT_COST + line / PLANE_SPEED, nights: !near && (farFromPlane(a) || farFromPlane(b)) ? 2 : 1 };
-}
-/** From November to April snow shuts the roads between Ladakh and the rest of India. */
+/** A park where the drive from the airport needs a day of its own, such as Changthang, 220 km from Leh. */
+const farFromAirport = (s: Partial<Place>) => (s.air?.[1] ?? 0) > 150;
+
+// Snow shuts two roads for the whole winter: Manali to Leh, and Manali to Spiti over the Kunzum pass.
 const inLadakh = (s: Spot) => (s.lat > 33.6 && s.lng > 76) || (s.lat > 32.6 && s.lng > 77.7);
+const inSpiti = (s: Spot) => s.lat > 31.9 && s.lat < 32.6 && s.lng > 77.7;
+const inKinnaur = (s: Spot) => s.lat > 31.2 && s.lat <= 31.9 && s.lng > 77.7;
+const SHIMLA: Spot = { lat: 31.1, lng: 77.17 };
 const isWinter = (month: number) => month > 10 || month < 5;
+/** From November to May the only way into Spiti is by Shimla and Kinnaur. */
+const byShimla = (month: number, a: Spot, b: Spot) => (month > 10 || month < 6) && inSpiti(a) !== inSpiti(b) && !inKinnaur(a) && !inKinnaur(b) && distanceKm(inSpiti(a) ? b : a, SHIMLA) > 30;
+/** The drive in that month. Null when snow has shut the only road, or when there is none. */
+export function driveIn(month: number, a: Spot, b: Spot): Drive | null {
+  if (isWinter(month) && inLadakh(a) !== inLadakh(b)) return null;
+  if (!byShimla(month, a, b)) return drive(a, b);
+  const one = drive(a, SHIMLA), two = drive(SHIMLA, b);
+  return one && two && { km: one.km + two.km, hours: one.hours + two.hours, hills: true };
+}
+
+/** A train goes about this many km in a day and a night. For more than that a family flies, if it can. */
+const TRAIN_DAY = 1500;
+/** How to go when it is too far to drive. Every city in our list has a station and an airport in reach, but no train goes to Leh. A park says so itself. */
+function rideBetween(a: Spot & Partial<Place>, b: Spot & Partial<Place>, km: number): Pick<Leg, "ride" | "nights"> | null {
+  const train = [a, b].filter((s) => (s.slug ? s.rail : !inLadakh(s))).length, plane = [a, b].filter((s) => !s.slug || s.air).length;
+  const extra = [a, b].filter(farFromAirport).length, any = [a, b].every((s) => !s.slug || s.rail || s.air);
+  if (!any || (a.air && a.air[0] === b.air?.[0])) return null; // nobody flies from an airport to the same airport
+  if (plane === 2 && (train < 2 || km > TRAIN_DAY)) return { ride: "flight", nights: 1 + extra };
+  if (train === 2 && plane < 2) return { ride: "train", nights: Math.ceil(km / TRAIN_DAY) };
+  // What is left: both at both ends, or a station at one end and an airport at the other.
+  return { ride: plane === 2 ? "train or flight" : "flight and train", nights: Math.ceil(km / TRAIN_DAY) + extra };
+}
+/** `month` is when you go. Without it, the roads are taken to be open. */
+export function legBetween(a: Spot, b: Spot, month = 7): Leg {
+  const d = driveIn(month, a, b);
+  if (d && d.hours <= LONG_DRIVE) return { how: "road", nights: 0, ...d };
+  if (d) return { how: "long", ...d, ...(rideBetween(a, b, d.km) ?? { nights: Math.max(1, Math.ceil(d.hours / (d.hills ? 7 : 9)) - 1) }) };
+  const line = distanceKm(a, b), near = isIsland(a) && isIsland(b) && line < 700;
+  return { how: near ? "boat" : "fly", km: Math.round(line / 10) * 10, hours: FLIGHT_COST + line / PLANE_SPEED, nights: !near && (farFromPlane(a) || farFromPlane(b)) ? 2 : 1 + [a, b].filter(farFromAirport).length };
+}
 /** The number the best order makes as small as possible: hours. Times are rounded, so a tiny amount
     per km is added to choose the shorter of two orders that take the same time. */
 export const costOf = (a: Spot, b: Spot) => { const l = legBetween(a, b); return l.hours + l.km / 100000; };
@@ -182,8 +208,9 @@ export function sortStops<T extends Stop>(stops: T[], start: Spot | null, back: 
 
 // ---------------------------------------------------------------- Dates for every stop
 export interface Stay { place: Place; nights: number; arrive: string; leave: string }
-/** One leg on its day. `total` is all the driving of that day, when a day visit makes it too much. */
-export interface Way extends Leg { on: string; total?: number; snow?: boolean }
+/** One leg on its day. `total` is all the driving of that day, when a day visit makes it too much.
+    `snow`: it can close this road, or it has shut the short road for the whole winter. */
+export interface Way extends Leg { on: string; total?: number; snow?: "can" | "shut" }
 /** `legs[i]` is the way to stop i. One more leg at the end goes home. A leg is null when there is no start yet. */
 export interface Timetable { stays: Stay[]; legs: (Way | null)[]; end: string; days: number; km: number; hours: number; flights: number; boats: number }
 export function timetable(trip: Trip, start: Start | null, at: (slug: string) => Place): Timetable {
@@ -191,9 +218,9 @@ export function timetable(trip: Trip, start: Start | null, at: (slug: string) =>
   let day = trip.on, here: (Spot & Partial<Place>) | null = start, driven = 0; // hours already driven today
   const go = (to: (Spot & Partial<Place>) | null) => {
     if (!here || !to) { legs.push(null); return; }
-    const l = legBetween(here, to), high = Math.max(here.high_m ?? 0, to.high_m ?? 0) >= 3000;
+    const month = monthOf(day), l = legBetween(here, to, month), high = Math.max(here.high_m ?? 0, to.high_m ?? 0) >= 3000;
     driven = l.nights ? 0 : driven + l.hours;
-    legs.push({ ...l, on: day, ...(driven > LONG_DRIVE && { total: driven }), ...(l.hills && high && isWinter(monthOf(day)) && { snow: true }) });
+    legs.push({ ...l, on: day, ...(driven > LONG_DRIVE && { total: driven }), ...(byShimla(month, here, to) || (isWinter(month) && inLadakh(here) !== inLadakh(to)) ? { snow: "shut" } : l.hills && high && isWinter(month) ? { snow: "can" } : {}) });
     day = addDays(day, l.nights);
   };
   for (const s of trip.stops) {
@@ -223,16 +250,22 @@ export const legText = (l: Leg) => l.how === "fly" ? `a flight, ${aboutKm(l.km)}
     `again` is true when the trip has already said it once. */
 export function rideAdvice(l: Way, a: Place | null, b: Place | null, again = false): string {
   const p = b ?? a, near = (what: string, x?: [string, number?]) => (x ? `The nearest ${what} to ${p!.short} is ${x[0]}${x[1] ? `, about ${x[1]} km away` : ""}.` : ""), out: string[] = [];
+  // Far from the airport, the drive at the end needs a day as well.
+  const far = [a, b].find((x) => x && farFromAirport(x)), airport = far ? `${far.short} is about ${far.air![1]} km from ${far.air![0]}. Keep an extra day for that drive.` : near("airport", p?.air);
   if (l.how === "road") {
     if (l.total) out.push(`With the drive before it, that is ${aboutHours(l.total)} on the road in one day. Stay a night before you go on.`);
     else if (l.hills && l.hours > HILL_DAY) out.push("This mountain drive takes the whole day. Start early and stop before dark.");
   } else if (l.how === "long") {
-    const by = [p?.rail || !p ? "a train" : "", p?.air || !p ? "a flight" : ""].filter(Boolean).join(" or ");
-    if (l.ride) out.push(again ? `A travel day: take ${by}.` : `Too far to drive in a day. Take ${by}, and keep a day for it.`, near("station", p?.rail), near("airport", p?.air));
+    const by = `a ${l.ride?.replace(/(or|and) /, "$1 a ")}`, slow = l.ride === "train" && l.nights > 1;
+    if (slow) out.push(`Too far to drive. Take a train, and plan ${plural(l.nights, "night")} on it. Or fly to a city near ${p!.short} and go on by road.`);
+    else if (l.ride) out.push(again ? `A travel day: take ${by}.` : `Too far to drive in a day. Take ${by}, and keep a day for it.`);
     else out.push(`Too far for one day. Plan ${plural(l.nights, "night")} on the way, and ask if the road is open.`);
-  } else if (l.how === "fly") out.push(l.nights > 1 ? `The park is a long way from the airport. ${b ? "Sleep" : "On the way back, sleep"} in Sri Vijaya Puram (Port Blair), and keep two days for the journey.` : `No road goes there. Keep a day for the flight.${p?.air ? ` ${near("airport", p.air)}` : ""}`);
+    if (l.ride) out.push(l.ride !== "flight" ? near("station", p?.rail) : "", l.ride !== "train" ? airport : "");
+  } else if (l.how === "fly" && l.snow) out.push("Snow shuts the road from Manali to Leh all winter, and can shut the road from Srinagar too. Fly to or from Leh, and keep a day for it.", airport);
+  else if (l.how === "fly") out.push(l.nights > 1 ? `The park is a long way from the airport. ${b ? "Sleep" : "On the way back, sleep"} in Sri Vijaya Puram (Port Blair), and keep two days for the journey.` : `No road goes there. Keep a day for the flight.${p?.air ? ` ${near("airport", p.air)}` : ""}`);
   else out.push("You go by ferry, and by bus on the bigger islands. Keep a whole day: ferries fill up and wait for the weather.");
-  if (l.snow) out.push("Snow can close this road from November to April. Ask before you set out.");
+  if (l.snow === "shut" && l.how !== "fly") out.push("The Kunzum pass from Manali to Spiti is shut in winter, so this is the long way round by Shimla and Kinnaur.");
+  if (l.snow && l.how !== "fly") out.push("Snow can close this road from November to April. Ask before you set out.");
   return out.filter(Boolean).join(" ");
 }
 
@@ -241,7 +274,7 @@ export interface Day { date: string; title: string; text: string; stop: number |
 export function dayByDay(t: Timetable, start: Start | null): Day[] {
   const out: Day[] = [], last = t.stays.length - 1;
   const night = (s: Stay, k: number) => (!s.nights ? "Day visit." : s.nights === 1 ? "1\u00a0night here." : `Night\u00a0${k}\u00a0of\u00a0${s.nights}.`);
-  const means = (l: Way) => (l.how === "long" && !l.ride ? `${capital(legText(l))}.` : l.how === "long" ? `${capital(aboutKm(l.km))} by train or plane.` : `${capital(legText(l))}.`);
+  const means = (l: Way) => (l.how === "long" && !l.ride ? `${capital(legText(l))}.` : l.how === "long" ? `${capital(aboutKm(l.km))} by ${l.ride!.replace("flight", "plane")}.` : `${capital(legText(l))}.`);
   /** The days on the way, when it takes more than one. */
   const travel = (l: Way, from: string, to: string) => { for (let k = 0; k < l.nights; k++) out.push({ date: addDays(l.on, k), stop: null, title: k ? `On the way to ${to}` : `Travel day: ${from} to ${to}`, text: `${k ? "" : `${means(l)} `}${l.how === "boat" ? "Sleep near the harbour." : "Sleep on the way."}` }); };
   t.stays.forEach((s, i) => {
@@ -289,6 +322,17 @@ export function closedDays(note: string): number[] {
 /** The days of the stay, from the day you arrive to the day you leave, that fall on a weekly closing day. */
 export const clashes = (s: Stay) => { const days = s.place.weekly ? closedDays(s.place.weekly) : []; return Array.from({ length: s.nights + 1 }, (_, k) => addDays(s.arrive, k)).filter((d) => days.includes(weekday(d))); };
 
+/** The days of Holi and Diwali. They move every year, so add the next years here. Holi is two days: the bonfire at night, then the colours.
+    Checked on public holiday lists on 1 January 2027. */
+const FESTIVALS: Record<string, string[]> = {
+  Holi: ["2027-03-22", "2027-03-23", "2028-03-10", "2028-03-11", "2029-02-28", "2029-03-01"],
+  Diwali: ["2027-10-29", "2028-10-17", "2029-11-05"],
+};
+/** The festival on that day, if the park says it closes for it. */
+export const festivalOn = (p: Place, iso: string) => p.festivals?.find((f) => FESTIVALS[f].includes(iso));
+/** The festivals that a note plainly says the park is closed on. "Closed for a day or two around Holi" is too vague. */
+export const festivalsIn = (note: string) => { const plain = note.split(/[.;]/).filter((s) => /\bclose[sd]?\b.*\bon\b/i.test(s)).join(" "); return [/\bHoli\b/.test(plain) ? "Holi" : "", /\b(Diwali|Deepawali)\b/.test(plain) ? "Diwali" : ""].filter(Boolean); };
+
 /** How many days ahead booking opens, when a note says so plainly. Doubtful notes give null. */
 export function daysAhead(note: string): number | null {
   if (/\b(was|were|not confirm|could not|may now|blocks|earlier)\b/i.test(note)) return null;
@@ -310,7 +354,7 @@ export const PERMITS: Record<string, { must?: boolean; lead: string; text: strin
   Ladakh: { lead: "Pay the visitor fee first.", text: "Indian visitors need no Inner Line Permit here now. Register and pay the fee at lahdclehpermit.in, and carry the receipt. Visitors from other countries need a permit for areas such as Tso Moriri." },
 };
 
-export interface Warning { kind: "stop" | "closed" | "off" | "part" | "unsure" | "permit" | "alert" | "high" | "last" | "weekly" | "booking"; lead: string; text: string }
+export interface Warning { kind: "stop" | "closed" | "off" | "part" | "unsure" | "permit" | "alert" | "high" | "last" | "festival" | "weekly" | "booking"; lead: string; text: string }
 const stopped = (t: string) => t.trim().replace(/[.\s]*$/, ".");
 /** What is said in full only once in a trip: the rule of a state, and the advice about thin air. */
 export const firstOf = (stays: Stay[], i: number) => ({ state: !stays.slice(0, i).some((x) => x.place.state === stays[i].place.state), high: !stays.slice(0, i).some((x) => (x.place.high_m ?? 0) > 2900) });
@@ -340,6 +384,8 @@ export function warningsFor(s: Stay, now: string, first = { state: true, high: t
     : "If anyone has a bad headache or feels sick, do not go higher.");
   if (p.last_part) add("last", "The last part:", stopped(p.last_part));
   if (p.alert_stop || shutOn(p, s.arrive) || months[0].status === "closed") return out; // nothing to book
+  const feast = Array.from({ length: s.nights + 1 }, (_, k) => addDays(s.arrive, k)).filter((d) => festivalOn(p, d));
+  if (feast.length) add("festival", `You are here at ${festivalOn(p, feast[0])}, ${spanText(feast[0], feast[feast.length - 1])}.`, "The park closes for it. Ask on which day, and plan your safari for another day.");
   if (p.weekly && !/^none\b/i.test(p.weekly)) {
     const shut = clashes(s);
     add("weekly", shut.length ? `You are here on ${shut.length > 2 ? "weekly closing days" : shut.map((d) => `${DAYS[weekday(d)]} ${+d.slice(8)}`).join(" and ")}.` : "Weekly closing:", `${shut.length ? "Weekly closing: " : ""}${stopped(p.weekly)}`);
@@ -359,8 +405,8 @@ export const openFor = (p: Place, arrive: string, nights: number) => !p.access &
 
 /** Parks near a closed one that are open on those dates: nearest first, with a head start for the well-known ones. */
 export function swapsFor(s: Stay, places: Place[], taken: string[]): { place: Place; km: number }[] {
-  return places.filter((p) => !p.town && !taken.includes(p.slug) && !p.warn && openFor(p, s.arrive, s.nights) && !(isWinter(monthOf(s.arrive)) && inLadakh(s.place) !== inLadakh(p)))
-    .map((place) => ({ place, km: drive(s.place, place)?.km ?? (isIsland(s.place) && isIsland(place) ? Math.round(distanceKm(s.place, place) / 10) * 10 : Infinity) }))
+  return places.filter((p) => !p.town && !taken.includes(p.slug) && !p.warn && openFor(p, s.arrive, s.nights))
+    .map((place) => ({ place, km: driveIn(monthOf(s.arrive), s.place, place)?.km ?? (isIsland(s.place) && isIsland(place) ? Math.round(distanceKm(s.place, place) / 10) * 10 : Infinity) }))
     .filter((x) => x.km <= 250).sort((a, b) => a.km + (isKnown(a.place.slug) ? 0 : 80) - (b.km + (isKnown(b.place.slug) ? 0 : 80))).slice(0, 2);
 }
 
@@ -371,16 +417,14 @@ export function suggestions(trip: Trip, start: Start | null, places: Place[], at
   const month = monthOf(trip.on), stops = trip.stops.map((s) => at(s.slug)), taken = new Set(trip.stops.map((s) => s.slug));
   // Open from the first day to the last, because we do not know on which of them you will be there.
   const nights = Math.max(1, daysBetween(trip.on, timetable(trip, start, at).end));
-  // High parks are shut or snowed in for most of the winter, and then no road joins Ladakh to the rest of India.
-  const cutOff = (p: Place) => isWinter(month) && [...(start ? [start] : []), ...stops].some((s) => inLadakh(s) !== inLadakh(p));
-  const pool = places.filter((p) => !p.town && !taken.has(p.slug) && !p.warn && openFor(p, trip.on, nights) && !cutOff(p));
+  const pool = places.filter((p) => !p.town && !taken.has(p.slug) && !p.warn && openFor(p, trip.on, nights));
   /** Hours of driving, or null when it cannot be done in a day. */
-  const hours = (a: Spot, b: Spot) => { const d = drive(a, b); return d && d.hours <= LONG_DRIVE ? d.hours : null; };
+  const hours = (a: Spot, b: Spot) => { const d = driveIn(month, a, b); return d && d.hours <= LONG_DRIVE ? d.hours : null; };
   const top = (p: Place) => (isKnown(p.slug) ? 0 : 1) + (status(p, month) === "best" ? 0 : 1);
   if (!stops.length) {
     const best = pool.filter((p) => status(p, month) === "best");
     if (!start) return best.sort((a, b) => knownRank(a.slug) - knownRank(b.slug)).slice(0, many).map((place) => ({ place, text: place.state, nights: 2 }));
-    return best.map((place) => ({ place, d: drive(start, place) })).filter((x) => x.d && x.d.hours <= LONG_DRIVE).sort((a, b) => a.d!.hours + top(a.place) * 6 - b.d!.hours - top(b.place) * 6).slice(0, many).map(({ place, d }) => ({ place, text: `${capital(aboutKm(d!.km))} from ${start.name}`, nights: 2 }));
+    return best.map((place) => ({ place, d: driveIn(month, start, place) })).filter((x) => x.d && x.d.hours <= LONG_DRIVE).sort((a, b) => a.d!.hours + top(a.place) * 6 - b.d!.hours - top(b.place) * 6).slice(0, many).map(({ place, d }) => ({ place, text: `${capital(aboutKm(d!.km))} from ${start.name}`, nights: 2 }));
   }
   const line: Spot[] = [...(start ? [start] : []), ...stops, ...(start && trip.back ? [start] : [])];
   const extra = (p: Place) => {

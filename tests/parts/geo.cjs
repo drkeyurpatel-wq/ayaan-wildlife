@@ -24,10 +24,23 @@ const PLAINS = [
   ["Jamnagar", "Bhuj", 262, 5], ["velavadar", "vansda", 450], ["Ahmedabad", "gir", 350, 7], ["Ahmedabad", "Bhuj", 345, 6.75], ["Junagadh", "Surat", 522, 9], ["Delhi", "Jaipur", 280, 5.25], ["Chennai", "Bengaluru", 347, 6], ["Nagpur", "Jabalpur", 275],
   ["Bengaluru", "bandipur", 218, 5.25], ["Delhi", "Chandigarh", 245], ["Kolkata", "Siliguri", 570], ["Mumbai", "tadoba", 862], ["Delhi", "ranthambore", 380, 7.5], ["Ahmedabad", "Udaipur", 262], ["Dibrugarh", "namdapha", 156],
 ];
+/** Drives where the straight line goes over a cliff, a wide river or a forest with no road. Real distances from road guides on the web, 1 January 2027. */
+const ROUND = [
+  // The west face of the Western Ghats
+  ["Mumbai", "bhimashankar", 222, 4.5], ["Nashik", "bhimashankar", 193], ["Mumbai", "kalsubai", 165, 4.2], ["Kolhapur", "malvan-marine", 153, 4], ["mollem", "kali-dandeli", 83], ["Madikeri", "Mangaluru", 138, 3.3], ["Mangaluru", "Chikmagalur", 150, 3.5], ["Mysuru", "kudremukh", 257], ["periyar", "Thiruvananthapuram", 199, 5.1],
+  // The hills south of Kollegal
+  ["Bengaluru", "mm-hills", 208, 5], ["Mysuru", "mm-hills", 143, 4],
+  // The Chambal, and the one road into Kuno
+  ["ranthambore", "kuno", 150, 3.5], ["Jaipur", "kuno", 325], ["Kota", "kuno", 214], ["Gwalior", "kuno", 165],
+  // Rivers of the east: Mahanadi, Gandak, Ghaghara and the mouths of the Ganga
+  ["Kolkata", "sundarbans", 100, 3.5], ["Kolkata", "bhitarkanika", 375, 8.5], ["Patna", "valmiki", 310], ["dudhwa", "katarniaghat", 88, 2.2],
+  // The Teesta, the Jia Bharali and the Karbi hills
+  ["Siliguri", "gorumara", 69, 2], ["Siliguri", "jaldapara", 140], ["nameri", "pakke", 60, 2], ["Dimapur", "kaziranga", 180, 4.5], ["Diphu", "kaziranga", 195], ["Tezpur", "Itanagar", 158, 4],
+];
 
 module.exports = ({ test, ok, RECORDS }) => {
   const places = new Map(RECORDS.map((r) => { const g = r.gates?.find((x) => x.lat && x.lng) ?? r.center; return [r.slug, { slug: r.slug, lat: g.lat, lng: g.lng }]; }));
-  places.set("Junagadh", { lat: 21.52, lng: 70.46 });
+  for (const [name, lat, lng] of [["Junagadh", 21.52, 70.46], ["Chikmagalur", 13.32, 75.77], ["Madikeri", 12.42, 75.74], ["Diphu", 25.84, 93.43], ["Tezpur", 26.63, 92.79]]) places.set(name, { lat, lng });
   const at = (name) => { const p = places.get(name) ?? lib("geo").CITIES.find((c) => c.name === name); if (!p) throw new Error(`no place called ${name}`); return p; };
   const go = (a, b) => lib("drive").drive(at(a), at(b));
   const PORT_BLAIR = "Sri Vijaya Puram (Port Blair)";
@@ -40,6 +53,14 @@ module.exports = ({ test, ok, RECORDS }) => {
       // Too long is a small mistake. Too short in the hills puts a family on a mountain road in the dark.
       if (hours) ok(d.hours > hours * (hilly ? 0.85 : 0.75) && d.hours < hours * 1.5, `${a} to ${b} is about ${d.hours} hours, really ${hours}`);
     }
+  });
+
+  test("drives: a way round a cliff, a river or a forest is never shown much too short", async () => {
+    for (const [a, b, km, hours] of ROUND) {
+      const d = go(a, b); ok(d.km > km * 0.85 && d.km < km * 1.3, `${a} to ${b} is about ${d.km} km, really ${km}`);
+      if (hours) ok(d.hours >= hours * 0.75 && d.hours < hours * 1.5, `${a} to ${b} is about ${d.hours} hours, really ${hours}`);
+    }
+    ok(go("bhimashankar", "karnala").km >= 170, `Bhimashankar to Karnala is about ${go("bhimashankar", "karnala").km} km`);
   });
 
   test("drives: no road goes over the sea, a gulf or another country", async () => {
@@ -68,12 +89,14 @@ module.exports = ({ test, ok, RECORDS }) => {
   });
 
   test("drives: the table of roads makes sense", async () => {
-    const { TOWNS, ROADS } = lib("roads"), { distanceKm } = lib("geo"), spot = (n) => ({ lat: TOWNS[n][0], lng: TOWNS[n][1] });
+    const { TOWNS, ROADS, WALLS, ONE_WAY_IN } = lib("roads"), { distanceKm } = lib("geo"), spot = (n) => ({ lat: TOWNS[n][0], lng: TOWNS[n][1] });
     for (const [a, b, km, hours] of ROADS) {
       ok(TOWNS[a] && TOWNS[b], `${a} and ${b} are both in the list of towns`);
       ok(km >= distanceKm(spot(a), spot(b)) * 0.9, `${a} to ${b}: ${km} km is not shorter than a straight line`);
       ok(km / hours > 14 && km / hours < 46, `${a} to ${b}: ${Math.round(km / hours)} km an hour`);
     }
+    for (const name of WALLS.flat().filter((p) => typeof p === "string")) ok(TOWNS[name], `${name} is a gap in a wall, so it has to be in the list of towns`);
+    for (const name of ONE_WAY_IN) ok(ROADS.some((r) => r[0] === name || r[1] === name), `there is a road to ${name}`);
   });
 
   test("drives: a place outside India is not taken for India", async () => {

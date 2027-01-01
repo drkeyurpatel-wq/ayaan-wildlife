@@ -4,7 +4,7 @@ import { CITIES, whereAmI } from "@/lib/geo";
 import { MONTHS_LONG } from "@/lib/labels";
 import { SITE } from "@/lib/site";
 import {
-  LAST_DAY, MOST, TOWNS, aboutHours, aboutKm, addDays, capital, cityId, clashes, dateText, dayByDay, firstDay, forget, fromLink, googleRoute, inIndia, isDate, isPosition, monthOf, nextSaturday, plural, readyTrips,
+  LAST_DAY, MOST, TOWNS, aboutHours, aboutKm, addDays, capital, cityId, clashes, dateText, dayByDay, festivalOn, firstDay, forget, fromLink, googleRoute, inIndia, isDate, isPosition, monthOf, nextSaturday, plural, readyTrips,
   shutOn, sortStops, spanText, startOf, suggestions, tidyTrip, timetable, toLink, today, totalCost, type Place, type Start, type Timetable, type Tip, type Trip,
 } from "@/lib/trip";
 import ParkPicker from "./ParkPicker";
@@ -221,7 +221,7 @@ function Plan({ trip, start, places, at, now, slugs, add, change, clear, focus }
       <h2>Day by day</h2>
       <ol>
         {dayByDay(table, start).map((d, i, all) => {
-          const stay = d.stop !== null ? table.stays[d.stop] : null, shut = stay && (stay.place.alert_stop ? "Do not go for now." : shutOn(stay.place, d.date) ? "Closed on this day." : clashes(stay).includes(d.date) ? "A weekly closing day, so check what is open." : "");
+          const stay = d.stop !== null ? table.stays[d.stop] : null, shut = stay && (stay.place.alert_stop ? "Do not go for now." : shutOn(stay.place, d.date) ? "Closed on this day." : festivalOn(stay.place, d.date) ? `Closed for ${festivalOn(stay.place, d.date)}, so ask before you go.` : clashes(stay).includes(d.date) ? "A weekly closing day, so check what is open." : "");
           // A day visit gives two lines for one day. The date is shown once.
           return <li key={i}><time dateTime={d.date} className={all[i - 1]?.date === d.date ? "same" : undefined}>{dateText(d.date)}</time><div><b>{d.title}</b> <span>{d.text}{shut && <> <strong>{shut}</strong></>}</span></div></li>;
         })}
@@ -237,7 +237,7 @@ function Result({ trip, start, at, table, active, clear }: { trip: Trip; start: 
   const [link, setLink] = useState("");
   const stops = useMemo(() => table.stays.map((s) => ({ slug: s.place.slug, name: s.place.short, lat: s.place.lat, lng: s.place.lng })), [table]);
   const from = useMemo(() => startOf(trip.from), [trip.from]);
-  const maps = googleRoute(trip, start, at), names = stops.map((s) => s.name);
+  const noRoad = table.flights + table.boats > 0, maps = noRoad ? null : googleRoute(trip, start, at), names = stops.map((s) => s.name);
   useEffect(() => { setNote(""); setLink(""); }, [trip]);
   const share = async () => {
     const url = window.location.origin + toLink(trip), title = `Trip to ${list(table.stays.filter((s) => !s.place.town).map((s) => s.place.short))}`;
@@ -247,10 +247,10 @@ function Result({ trip, start, at, table, active, clear }: { trip: Trip; start: 
   return (
     <section className="result" aria-labelledby="totals">
       <h2 id="totals">{plural(table.days, "day")}{table.km ? `, ${aboutKm(table.km)}` : ""}</h2>
-      <p>{[table.hours ? `${capital(aboutHours(table.hours))} ${table.legs.some((l) => l?.how === "long") ? "if you drove it all" : "on the road"}` : "", table.flights ? plural(table.flights, "flight") : "", table.boats ? `${table.boats} ${table.boats === 1 ? "day" : "days"} of travel between islands` : ""].filter(Boolean).join(", and ") || "No travelling yet"}. {trip.back && start ? "Home" : "Finished"} on {dateText(table.end, true)}.</p>
+      <p>{[table.hours ? `${capital(aboutHours(table.hours))} ${table.legs.some((l) => l?.ride) ? "if you drove it all" : "on the road"}` : "", table.flights ? plural(table.flights, "flight") : "", table.boats ? `${table.boats} ${table.boats === 1 ? "day" : "days"} of travel between islands` : ""].filter(Boolean).join(", and ") || "No travelling yet"}. {trip.back && start ? "Home" : "Finished"} on {dateText(table.end, true)}.</p>
       <figure>
         <RouteMap start={from} stops={stops} legs={table.legs} back={trip.back} active={active} label={`Route map. ${[start && capital(start.name), ...names.map((n, i) => `${i + 1}, ${n}`), start && trip.back && `back to ${start.name}`].filter(Boolean).join(". ")}.`} />
-        <figcaption>The lines show the order, not the roads.{table.flights + table.boats > 0 && " Dotted lines are flights, or travel between islands."}</figcaption>
+        <figcaption>The lines show the order, not the roads.{noRoad && " Dotted lines are flights, or travel between islands."}</figcaption>
       </figure>
       <div className="row">
         {maps && <a className="btn" href={maps} target="_blank" rel="noopener">Open the route in Google Maps</a>}
@@ -258,7 +258,7 @@ function Result({ trip, start, at, table, active, clear }: { trip: Trip; start: 
         <button className="btn quiet" onClick={() => window.print()}>Print</button>
         <button className="link" onClick={clear}>Start again</button>
       </div>
-      {!maps && table.flights + table.boats > 0 && <p className="note">Google Maps cannot plan a route to the islands.</p>}
+      {noRoad && <p className="note">Google Maps cannot plan a route that has a flight or a ferry in it.</p>}
       {maps && trip.stops.length > 4 && <p className="note">On a long trip, Google Maps in a phone&apos;s browser may leave out some stops.</p>}
       <p role="status" className="note">{note}</p>
       {link && <label className="field"><span>Copy this link and send it to a friend</span><input type="text" readOnly value={link} onFocus={(e) => e.target.select()} /></label>}

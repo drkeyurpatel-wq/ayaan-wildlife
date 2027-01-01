@@ -152,10 +152,12 @@ export async function save(...list: Sighting[]) {
   void askToKeep();
 }
 /** Saves only the parts that were changed, on top of what is stored now: another tab may have added a photo meanwhile.
-    A part that is undefined is taken away. A sighting that is new, or was erased in another tab, is written whole. */
+    A part that is undefined is taken away. A sighting that is new, or was erased in another tab, is written whole.
+    When another tab has changed the note as well, both notes are kept, one under the other. */
 export async function edit(before: Partial<Sighting> & Pick<Sighting, "id" | "made" | "quick">, parts: Partial<Sighting>): Promise<Sighting> {
   const { id } = before, rest = (list: Sighting[]) => list.filter((s) => s.id !== id);
-  const join = (now?: Sighting) => Object.fromEntries(Object.entries({ ...(now ?? before), ...parts }).filter(([, v]) => v !== undefined)) as unknown as Sighting;
+  const notes = (now?: Sighting) => (now?.note && "note" in parts && now.note !== before.note && now.note !== parts.note ? { note: [now.note, parts.note].filter(Boolean).join("\n\n") } : {});
+  const join = (now?: Sighting) => Object.fromEntries(Object.entries({ ...(now ?? before), ...parts, ...notes(now) }).filter(([, v]) => v !== undefined)) as unknown as Sighting;
   let kept = join(journal.list.find((s) => s.id === id));
   await change([id], (old) => [...rest(old), kept], (s) => { const now = s.get(id); now.onsuccess = () => { kept = join(now.result); s.put(kept); }; });
   show({ ...journal, list: journal.list.map((s) => (s.id === id ? kept : s)) });

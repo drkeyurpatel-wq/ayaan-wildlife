@@ -10,7 +10,7 @@ import type { Kind } from "@/lib/wildlife-types";
 import { Face, Switch, dayMonthYear, longDay, useTold } from "./bits";
 import { TABS, tabOf, trackOfEntry, useJoined, useJournal, useKinds, usePlanned, type Kinds, type Place, type Tab } from "./data";
 import EntryDialog, { drop, useUnsaved } from "./EntryDialog";
-import { find, findable, plain } from "./find";
+import { find, findable } from "./find";
 import { AppleNote } from "./KeepSafe";
 import Stamp from "./Stamp";
 
@@ -101,7 +101,7 @@ function List({ place, parks, kinds }: { place: Place | null; parks: Place[]; ki
   const counts = TABS.map((t) => { const mine = lines.filter((l) => tabOf(l.kind.group) === t.key); return { ...t, all: mine.length, seen: mine.filter((l) => seen.has(l.kind.id)).length }; });
   const tabs = counts.filter((t) => t.all), at = tabs.some((t) => t.key === tab) ? tab : tabs[0]?.key ?? tab, seasonal = at === "birds" && lines.some((l) => l.months);
   const [rows, more] = useMemo((): [Line[], Line[]] => {
-    const q = plain(typed);
+    const q = typed.trim();
     if (!q || !kinds) return [lines.filter((l) => tabOf(l.kind.group) === at && !(seasonal && only && l.off && !seen.has(l.kind.id))), []];
     // A search looks through all three parts, so nobody has to know where a crocodile belongs. And through every kind we have:
     // a house crow lives in every park, but hardly any park's list names it.
@@ -153,7 +153,7 @@ function List({ place, parks, kinds }: { place: Place | null; parks: Place[]; ki
     return <Row key={l.kind.id} line={l} last={mine?.[mine.length - 1]} fresh={fresh} before={before} off={status !== "ready"} onTick={tick} onOpen={open} />;
   };
   return (
-    <main className={`page ticks${plain(q) ? " searching" : ""}`}>
+    <main className={`page ticks${q.trim() ? " searching" : ""}`}>
       {/* Everything above the search box, measured to know how far to scroll. */}
       <div ref={head}>
       <header className="ticks-head">
@@ -172,19 +172,19 @@ function List({ place, parks, kinds }: { place: Place | null; parks: Place[]; ki
       {total > 0 && <>
         <div className="ticks-bar">
           <label className="search"><span className="sr">Search this list</span><input type="search" name="find" placeholder="Search this list" autoComplete="off" value={q} onFocus={lift} onChange={(e) => setQ(e.target.value)} /></label>
-          {!plain(q) && <Switch label="Show" value={at} options={tabs.map((t) => ({ key: t.key, label: t.label, sub: `${t.seen} of ${t.all}` }))} onPick={(t) => { setTab(t); toTop(); note.current = { ...note.current, tab: t }; }} />}
+          {!q.trim() && <Switch label="Show" value={at} options={tabs.map((t) => ({ key: t.key, label: t.label, sub: `${t.seen} of ${t.all}` }))} onPick={(t) => { setTab(t); toTop(); note.current = { ...note.current, tab: t }; }} />}
         </div>
-        {seasonal && !plain(q) && <label className="toggle only"><input type="checkbox" name="only" checked={only} onChange={(e) => setOnly(e.target.checked)} />Only birds here in {MONTHS_LONG[month]}</label>}
-        <ul className="ticklist">{rows.slice(0, full || plain(typed) ? undefined : FIRST).map(row)}</ul>
+        {seasonal && !q.trim() && <label className="toggle only"><input type="checkbox" name="only" checked={only} onChange={(e) => setOnly(e.target.checked)} />Only birds here in {MONTHS_LONG[month]}</label>}
+        <ul className="ticklist">{rows.slice(0, full || typed.trim() ? undefined : FIRST).map(row)}</ul>
         {more.length > 0 && <section aria-labelledby="more"><h2 id="more">Not on this park&apos;s list, but you can tick it</h2><ul className="ticklist">{more.map(row)}</ul></section>}
       </>}
-      {plain(q) && !rows.length && !more.length && <p className="empty">Nothing like that on our lists.</p>}
-      {!plain(q) && extra.length > 0 && <section aria-labelledby="extra"><h2 id="extra">Also seen{slug ? " here" : ""}</h2>
+      {q.trim() && !rows.length && !more.length && <p className="empty">Nothing like that on our lists.</p>}
+      {!q.trim() && extra.length > 0 && <section aria-labelledby="extra"><h2 id="extra">Also seen{slug ? " here" : ""}</h2>
         <ul className="ticklist">{extra.map((s) => {
           const kind = kinds?.byId.get(s.kind ?? "");
           return kind ? row({ kind }) : <li key={s.id}><button type="button" data-id={s.id} className="tick on" onClick={() => open(s.id)}><span className="box"><Track kind={trackOfEntry(s, kinds)} /></span><span className="tick-name"><b>{s.name}</b><small>You added this one yourself</small></span></button></li>;
         })}</ul></section>}
-      {kinds && (status === "ready" || status === "loading") && <p className="missing"><span>{plain(q) && !rows.length && !more.length ? "Saw it all the same?" : "Saw something that is not on the list?"}</span> <button type="button" className="btn quiet" onClick={() => setEntry({ start: { name: rows.length || more.length ? "" : q.trim(), park: slug } })}>{plain(q) && !rows.length && !more.length ? `Add “${q.trim()}”` : "Add it yourself"}</button></p>}
+      {kinds && (status === "ready" || status === "loading") && <p className="missing"><span>{q.trim() && !rows.length && !more.length ? "Saw it all the same?" : "Saw something that is not on the list?"}</span> <button type="button" className="btn quiet" onClick={() => setEntry({ start: { name: rows.length || more.length ? "" : q.trim(), park: slug } })}>{q.trim() && !rows.length && !more.length ? `Add “${q.trim()}”` : "Add it yourself"}</button></p>}
       {entry && <EntryDialog key={entry.entry?.id ?? "new"} kinds={kinds} parks={parks} entry={entry.entry} start={entry.start} tell={tell} onClose={shut} onReopen={() => setEntry(entry)}
         onSaved={(s, isNew) => { shut(); if (isNew) setQ(""); tell({ text: isNew ? `${s.name} is in your journal.` : "Changes saved.", at: s.id }); }}
         onDelete={(s) => { shut(); void drop(s, tell); }} />}

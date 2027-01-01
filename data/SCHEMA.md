@@ -140,8 +140,11 @@ If a fact could not be found on the web, the value is `null` — never a guess.
   ordinary care, such as an animal, ticks, low water or a booking rule. Leave it out too when the season already
   shows the closure and it ends by itself, such as a lake under snow. If a whole state is unsafe, every park in it
   needs the alert and the stop: see `STOPPED_STATES` in `scripts/check-data.mjs`. Take it out when the danger is over.
-- `alert_check_by` is the day by which to look again at a warning that will not last, such as snow. `npm run
-  check-data` names the ones that are due.
+- `alert_check_by` is the day by which to look again at a warning that will not last, such as snow. Every alert that
+  names this year or last year needs one. `npm run check-data` names the ones that are due, and `review/recheck.md`
+  lists them all by date. For snow, look again within a week.
+- A park that shuts for a few days (a count, a festival, a race) needs an alert with the exact dates, and
+  `alert_check_by` on the day after. Do not put these days in `closed_dates`, which is for every year.
 - Journals remember a park by its slug. Every slug is listed in `data/kept-parks.json` and must stay for good.
 - `high_m` is how high visitors go or sleep, in metres, and not the highest peak. Give it only to places near 3,000 m
   and above, where thin air can make people ill.
@@ -191,6 +194,7 @@ when a record names an animal this file does not know, and says what to add.
   `snake` for snakes, `crab` for crabs, `butterfly` for butterflies, moths and other insects with wings.
   `photo` is a file in `public/photos`, only where the animal is clear to see. `hindi` is the everyday Hindi name in
   English letters (Bagh, Mor). Give it only when a field guide, dictionary or Wikipedia has it, and it is not in `name`.
+  The search also turns Hindi letters into English ones and compares them with `hindi`, so spell it the way it sounds.
 - `ids`: every id ever used. Only add to it. **An id never changes**, because journals on people's phones point at it.
   To rename an animal, change its `name` and leave the id alone.
 - `texts`: what each line of `reptiles_and_others` means, as a list of ids. `[]` means no kind: too vague ("Frogs"),

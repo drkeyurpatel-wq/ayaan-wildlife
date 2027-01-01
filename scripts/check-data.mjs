@@ -47,6 +47,9 @@ for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".json"))) {
     if (!p.alert || !/^\d{4}-\d\d-\d\d$/.test(p.alert_check_by)) say("alert_check_by is a day such as 2027-01-08, and needs an alert");
     else if (p.alert_check_by <= new Date().toISOString().slice(0, 10)) stale.push(`${p.slug} (${p.alert_check_by})`);
   }
+  // An alert that names this year or last year is news, and news gets old.
+  const thisYear = new Date().getFullYear();
+  if (!p.alert_check_by && (p.alert?.match(/\b20\d\d\b/g) ?? []).some((y) => y >= thisYear - 1)) say("the alert is about something recent, so it needs alert_check_by, the day to look again");
   if (/^Do not (plan a trip|go|trek|travel|set out)\b.*\bfor now\b/.test((p.alert ?? "").split(". ")[0]) && !p.alert_stop) say("the alert says not to go for now, so it needs alert_stop");
   if (STOPPED_STATES.includes(p.state) && !p.alert_stop) say(`official advice is to stay away from all of ${p.state} for now, so this park needs an alert and alert_stop too`);
   if (p.high_m !== undefined && !(Number.isInteger(p.high_m) && p.high_m >= 2900 && p.high_m <= 6000)) say("high_m is a whole number of metres from 2900 to 6000. Leave it out for lower places");

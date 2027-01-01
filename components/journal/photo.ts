@@ -14,6 +14,12 @@ export async function shrink(file: Blob): Promise<{ photo: Blob; thumb: Blob }> 
   } finally { URL.revokeObjectURL(url); }
 }
 
+/** True when this is a picture that can be shown. Browsers from before 2021 cannot be asked this way; there we believe it. */
+export async function opens(photo: Blob): Promise<boolean> {
+  if (!globalThis.createImageBitmap) return true;
+  try { (await createImageBitmap(photo)).close(); return true; } catch { return false; }
+}
+
 async function redraw(img: HTMLImageElement, most: number, quality: number): Promise<Blob> {
   const by = Math.min(1, most / Math.max(img.naturalWidth, img.naturalHeight)), c = document.createElement("canvas");
   c.width = Math.max(1, Math.round(img.naturalWidth * by)); c.height = Math.max(1, Math.round(img.naturalHeight * by));

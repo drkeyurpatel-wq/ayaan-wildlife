@@ -22,16 +22,20 @@ export async function backUp(list: Sighting[], tell: (t: Told) => void) {
 }
 
 /** What came back from a file, and what did not. */
-function welcome({ added, had, photos, bad, lost, stopped }: Back): Told {
+function welcome({ added, had, photos, filled, differ, bad, lost, stopped }: Back): Told {
+  const came = [added && many(added, "sighting"), photos && many(photos, "missing photo")].filter(Boolean).join(" and ");
+  const nothing = differ ? "Nothing new was added." : bad || lost ? "Everything we could read in that backup is already here." : "Everything in that backup is already here.";
   const text = [
-    added || photos ? `${[added && many(added, "sighting"), photos && many(photos, "missing photo")].filter(Boolean).join(" and ")} brought back${stopped ? ", but not the rest" : ""}.` : bad ? "Everything we could read in that backup is already here." : "Everything in that backup is already here.",
+    came ? `${came} brought back${stopped ? ", but not the rest" : ""}.` : !filled && nothing,
+    filled ? `${many(filled, "sighting")} got back a missing note, number or place.` : "",
     added && had ? `${had} ${had === 1 ? "was" : "were"} already here.` : "",
+    differ ? differ === 1 ? "1 sighting is different in the backup. We kept the one in your journal. Keep the file if you may want the other one." : `${differ} sightings are different in the backup. We kept the ones in your journal. Keep the file if you may want the others.` : "",
     stopped,
-    lost ? lost === 1 ? "One of them came back without its photo." : `${lost} of them came back without their photos.` : "",
-    bad ? `The file is damaged, and ${bad} more could not be read.` : "",
-    (bad || lost) && !stopped ? "Keep the file. If you have another copy, bring that back too." : "",
+    lost ? `${many(lost, "photo")} in the backup ${lost === 1 ? "is" : "are"} damaged and did not come back.` : "",
+    bad ? `The file is damaged, and ${many(bad, "more sighting")} could not be read.` : "",
+    (bad || lost) && !stopped ? `${differ ? "" : "Keep the file. "}If you have another copy, bring that back too.` : "",
   ].filter(Boolean).join(" ");
-  return { text, bad: !!(bad || lost || stopped) };
+  return { text, bad: !!(bad || lost || differ || stopped) };
 }
 
 /** Backup, bring back and erase, at the foot of the journal. */

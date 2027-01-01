@@ -3,6 +3,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { knownRank } from "@/lib/known";
 import { say, status } from "@/lib/season";
 import type { Place } from "@/lib/trip";
+import { inHindi, plain as letters, sound } from "@/components/journal/find";
 
 const MAX = 7;
 const plain = (t: string) => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/&/g, " and ").replace(/[^a-z0-9]+/g, " ").trim();
@@ -72,10 +73,12 @@ export default function ParkPicker({ places, taken, month, onPick }: { places: P
 /** Names that begin with what was typed come first, then names that have every word of it, then the state. Well-known parks lead each group.
     Spaces and hyphens do not matter: "nalsarovar" finds Nal Sarovar. */
 function search(places: Place[], text: string): Place[] {
-  const t = plain(text), words = t.split(" ").filter((w) => w !== "and"), tight = t.replace(/ /g, "");
+  // Hindi letters are turned into English ones first, and then compared loosely: काजीरंगा finds Kaziranga.
+  const read = (s: string) => (inHindi(text) ? sound(letters(s)) : plain(s));
+  const t = read(text), words = t.split(" ").filter((w) => w !== "and"), tight = t.replace(/ /g, "");
   if (!t) return [];
   const rank = (p: Place) => {
-    const short = plain(p.short), names = ` ${short} ${plain(p.name)} ${ALSO[p.slug] ?? ""}`, all = `${names} ${plain(p.state)}`;
+    const short = read(p.short), names = ` ${short} ${read(p.name)} ${read(ALSO[p.slug] ?? "")}`, all = `${names} ${read(p.state)}`;
     if (short.startsWith(t) || short.replace(/ /g, "").startsWith(tight)) return 0;
     if (words.every((w) => names.includes(` ${w}`))) return 1;
     if (tight.length > 2 && names.replace(/ /g, "").includes(tight)) return 2;

@@ -112,7 +112,7 @@
 .notes li { padding: .35rem 0; line-height: 1.45; }
 .notes .n-booking, .notes .n-weekly { color: var(--soft); }
 .notes b { color: var(--ink); }
-.notes :is(.n-alert, .n-unsure, .n-permit, .n-high, .n-off, .n-part) b { color: var(--besttext); }
+.notes :is(.n-alert, .n-unsure, .n-permit, .n-high, .n-off, .n-part, .n-festival) b { color: var(--besttext); }
 .route .links { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.1rem; margin: 0; }
 .route .links a { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 600; }
 .route .links .link { margin-left: auto; padding: 0; color: var(--soft); }

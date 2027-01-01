@@ -6,6 +6,7 @@ import { knownRank } from "@/lib/known";
 import Track from "./Track";
 import YearStrip from "./YearStrip";
 import SaveOffline from "./SaveOffline";
+import { inHindi, plain, sound } from "./journal/find";
 import { NearButton, NearChoice, away, bandName, bandOf, useNearMe } from "./NearMe";
 import { ANIMALS, CHANCE, CHANCE_RANK, FOREST, MONTHS, MONTHS_LONG, TYPE } from "@/lib/labels";
 import { FLYWAYS } from "@/lib/flyways";
@@ -96,7 +97,7 @@ export default function Explorer({ parks, his, official }: { parks: ParkIndex[];
   }, [month, loaded]);
 
   // Species names are a separate file, fetched the first time someone searches.
-  const needle = plain(f.q).trim();
+  const needle = plain(f.q);
   useEffect(() => {
     if (!needle || species) return;
     let dead = false;
@@ -111,12 +112,14 @@ export default function Explorer({ parks, his, official }: { parks: ParkIndex[];
 
   const far = useMemo(() => new Map(from ? parks.map((p) => [p.slug, distanceKm(from.spot, p)]) : []), [parks, from]);
   const shown = useMemo(() => {
-    const words = needle.split(/\s+/).filter(Boolean);
+    // Hindi and Gujarati letters are turned into English ones, and then compared loosely: काजीरंगा finds Kaziranga.
+    const hindi = inHindi(f.q), read = (s: string) => (hindi ? sound(plain(s)) : plain(s));
+    const words = read(f.q).split(/\s+/).filter(Boolean);
     // Near but closed is no use, so inside each group of distances the places that are open come first.
     const shut = (p: ParkIndex) => (STATUS_RANK[status(p, month)] < STATUS_RANK.part ? 1 : 0);
     const byDistance = (a: ParkIndex, b: ParkIndex) => { const [x, y] = [far.get(a.slug)!, far.get(b.slug)!]; return bandOf(x) - bandOf(y) || shut(a) - shut(b) || x - y; };
     // " gir national park gujarat ...": a word fits when a name starts with it. "sher" must not find "kingfisher".
-    const text = new Map(words.length ? parks.map((p) => [p.slug, ` ${plain(`${p.name} ${p.short} ${p.state} ${p.flagship.join(" ")} ${species?.[p.slug] ?? ""}`)}`]) : []);
+    const text = new Map(words.length ? parks.map((p) => [p.slug, ` ${read(`${p.name} ${p.short} ${p.state} ${p.flagship.join(" ")} ${species?.[p.slug] ?? ""}`)}`]) : []);
     const starts = (p: ParkIndex) => words.every((w) => text.get(p.slug)!.includes(` ${w}`));
     // People also write "nalsarovar" for Nal Sarovar, or remember only the middle of a name.
     const joined = words.join(""), inside = (p: ParkIndex) => words.every((w) => text.get(p.slug)!.includes(w)) || (joined.length > 3 && plain(`${p.name} ${p.short}`).replaceAll(" ", "").includes(joined));
@@ -248,7 +251,7 @@ export default function Explorer({ parks, his, official }: { parks: ParkIndex[];
           <span><strong>{shown.length}</strong> {filtered || from ? (shown.length === 1 ? "place" : "places") : `guides to ${official[0]} national parks and ${official[1]} sanctuaries`}{from ? ", nearest first" : month ? `, best in ${MONTHS_LONG[month - 1]} first` : ""}</span>
           {filtered && <button className="link" onClick={() => { setF(NONE); setOnly(false); setActive(null); }}>Clear filters</button>}
         </p>
-        <p className="why">No signal in the park? <a href="#save">Save all guides first</a></p>
+        <p className="why save-first">No signal in the park? <a href="#save">Save all guides first</a></p>
         {from && shown.length > 0 && <p className="why">Distances are straight lines, so the road is longer. In each group, places {month ? `open in ${MONTHS_LONG[month - 1]}` : "that let visitors in"} come first.</p>}
         {shown.length === 0 && <p className="empty">{!menus && !only ? "No park or animal matches that. Check the spelling, or try the state." : f.q ? "No park matches all of those. Remove a filter, or try another name." : "No park matches all of those. Remove a filter."}</p>}
         {groups.map((g) => g.list.length > 0 && (
@@ -276,9 +279,6 @@ function Pick({ name, label, any, value, options, onChange }: { name: keyof Filt
 
 /** Shown inside a link while its page is on the way, so a tap on weak signal does not look ignored. */
 function Opening() { return useLinkStatus().pending ? <span className="opening" role="status"> Opening…</span> : null; }
-
-/** So that "Jammu & Kashmir" finds "Jammu and Kashmir", and accents or hyphens do not matter. */
-const plain = (s: string) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/&/g, " and ").replace(/['’]/g, "").replace(/[^\p{L}\p{M}\p{N}]+/gu, " ");
 
 /** "Tiger" reads as "tiger" inside a sentence; names like "Asiatic lion" keep their capital. */
 const phrase = (label: string) => (/^(Asian|Asiatic|Himalayan|Great|Nilgiri|Hoolock|Hangul|Sangai)/.test(label) ? label : label.charAt(0).toLowerCase() + label.slice(1));

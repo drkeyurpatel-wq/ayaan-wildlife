@@ -1,6 +1,6 @@
 /** How far and how long a drive is, worked out on the phone. The roads themselves are in roads.ts. */
 import { distanceKm, isIsland, type Spot } from "./geo";
-import { HILLS, LOW_HILLS, MAINLAND, ROADS, TOWNS, WALLS } from "./roads";
+import { HILLS, LOW_HILLS, MAINLAND, ONE_WAY_IN, ROADS, TOWNS, WALLS } from "./roads";
 
 /** The one big island with a town, an airport and roads to drive: South Andaman, from Chidiya Tapu to Mount Harriet and Wandoor. */
 const onSouthAndaman = (p: Spot) => p.lat > 11.45 && p.lat < 11.8 && p.lng > 92.56 && p.lng < 92.745;
@@ -26,7 +26,10 @@ const inHills = (p: Spot) => HILLS.some((h) => inside(p, h));
 
 /** Every short line we must not cross: the walls, and for a straight line over the plains also the edges of the high hills. */
 const pieces = (lines: [number, number][][]) => lines.flatMap((line) => line.slice(1).map((end, i) => [...line[i], ...end]));
-const WALL = /* @__PURE__ */ pieces(WALLS), WALL_OR_HILLS = /* @__PURE__ */ pieces([...WALLS, ...HILLS.map((h) => [...h, h[0]])]);
+/** A square of about 15 km round a town that has only one way in. */
+const fence = (town: string): [number, number][] => { const [lat, lng] = TOWNS[town], r = 0.07; return [[lat - r, lng - r], [lat - r, lng + r], [lat + r, lng + r], [lat + r, lng - r], [lat - r, lng - r]]; };
+const LINES = /* @__PURE__ */ [...WALLS.map((line) => line.map((p) => (typeof p === "string" ? TOWNS[p] : p))), ...ONE_WAY_IN.map(fence)];
+const WALL = /* @__PURE__ */ pieces(LINES), WALL_OR_HILLS = /* @__PURE__ */ pieces([...LINES, ...HILLS.map((h) => [...h, h[0]])]);
 /** Which side of the line a to b is c on? More than 0 is one side, less than 0 is the other. */
 const side = (aLat: number, aLng: number, bLat: number, bLng: number, cLat: number, cLng: number) => (bLng - aLng) * (cLat - aLat) - (bLat - aLat) * (cLng - aLng);
 /** True when there is sea in between, or when the straight line from a to b meets one of those lines. Two lines cross when each has the other's ends on its two sides. */
@@ -107,7 +110,7 @@ function about(p: Spot): Known {
   return k;
 }
 
-/** A rough idea of a drive. On the plains it comes from the straight line. In the high hills, or with a gulf, a big river or another country
+/** A rough idea of a drive. On the plains it comes from the straight line. In the high hills, or with a gulf, a cliff, a big river or another country
     in the way, it goes by the real roads in roads.ts. Null when there is no road. Always shown with "about". */
 export function drive(a: Spot, b: Spot): Drive | null {
   // Always work from south to north, so that the way back is exactly the way there.

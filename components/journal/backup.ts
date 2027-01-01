@@ -1,8 +1,10 @@
 import { JournalError, LAST_BACKUP, NAME_MOST, NOTE_MOST, dayOf, readJournal, reload, remember, save, today, type Group, type Sighting } from "@/lib/journal";
+import { opens } from "./photo";
 
 // One file with the whole journal, photos included, for the visitor to keep.
 // The first line says what it is, and then every sighting has a line of its own. So a file of any size can be read
-// bit by bit, and damage in one line leaves the others good. Keep it that way: people will bring back very old files.
+// bit by bit, and damage in one line leaves the others good. A photo is nearly all of a line, so it stands at the end:
+// if it is damaged, the words before it are still good. Keep it that way: people will bring back very old files.
 
 const APP = "Wild India journal";
 
@@ -22,9 +24,9 @@ function asBlob(t: unknown): Blob | undefined {
 export async function makeBackup(list: Sighting[]): Promise<{ file: File; lost: number }> {
   let lost = 0;
   const parts = [new Blob([`{"app":${JSON.stringify(APP)},"version":1,"count":${list.length},"saved":"${new Date().toISOString()}","sightings":[`])];
-  for (const [i, s] of list.entries()) {
-    const photo = s.photo && (await asText(s.photo).catch(() => { lost++; return undefined; })), thumb = s.thumb && (await asText(s.thumb).catch(() => undefined));
-    parts.push(new Blob([i ? ",\n" : "\n", JSON.stringify({ ...s, photo, thumb })]));
+  for (const [i, { photo: big, thumb: small, ...words }] of list.entries()) {
+    const photo = big && (await asText(big).catch(() => { lost++; return undefined; })), thumb = small && (await asText(small).catch(() => undefined));
+    parts.push(new Blob([i ? ",\n" : "\n", JSON.stringify({ ...words, photo, thumb })]));
   }
   return { file: new File([...parts, "\n]}"], `wild-india-journal-${today()}.json`, { type: "application/json" }), lost };
 }
@@ -67,9 +69,9 @@ const PHOTO = /,"(?:photo|thumb)":/;
 /** The sightings in one line: one, or all of them when another program has put the whole file on one line. Null when it cannot be read. */
 function readLine(line: string): unknown[] | null {
   try { const x = JSON.parse(line); return Array.isArray(x?.sightings) ? x.sightings : [x]; } catch {}
-  // The photo is nearly all of a line, and stands at its end. If the damage is there, the words before it are still good.
+  // Perhaps only the photo is damaged. Then read what stands before it, and note that there was one.
   const at = line.search(PHOTO);
-  try { return at < 0 ? null : [JSON.parse(line.slice(0, at) + "}")]; } catch { return null; }
+  try { return at < 0 ? null : [JSON.parse(`${line.slice(0, at)},"photo":"damaged"}`)]; } catch { return null; }
 }
 
 /** The file line by line, without ever holding all of it. (One text with a thousand photos is more than a browser allows.) */
@@ -87,10 +89,30 @@ async function* linesOf(file: File) {
   } catch {} // one endless line: not something we made
 }
 
-export interface Back { added: number; had: number; /** Photos put back into sightings that were here without one. */ photos: number; /** Sightings that could not be read. */ bad: number; /** Sightings whose photo could not be read. */ lost: number; /** Why it ended early, in words for the visitor. */ stopped?: string }
+export interface Back {
+  added: number;
+  /** Sightings in the file that were in the journal already. */ had: number;
+  /** Photos put back into sightings that were here without one. */ photos: number;
+  /** Sightings that were here, and got back a note, a number or a place. */ filled: number;
+  /** Sightings that say something else in the file than in the journal. */ differ: number;
+  /** Sightings that could not be read. */ bad: number;
+  /** Photos that could not be read. */ lost: number;
+  /** Why it ended early, in words for the visitor. */ stopped?: string;
+}
+/** What was seen, and where. Two names for one kind on our list are the same. */
+const what = (s: Sighting) => s.kind ?? `${s.group} ${s.name}`, where = (s: Sighting) => s.park ?? s.place ?? undefined;
+/** The sighting in the journal, with its empty boxes filled from the one in the file. */
+const fill = (mine: Sighting, s: Sighting): Sighting => ({
+  ...mine, ...(!where(mine) && { park: s.park, place: s.place }), ...(!mine.count && s.count && { count: s.count }), ...(!mine.note && s.note && { note: s.note }),
+  ...(!mine.photo && s.photo && { photo: s.photo, thumb: s.thumb }),
+});
+/** True when a box is filled in on both sides, but not with the same thing. For photos the size tells enough. */
+const differs = (mine: Sighting, s: Sighting) => [what, where, (x: Sighting) => x.date, (x: Sighting) => x.count, (x: Sighting) => x.note, (x: Sighting) => x.photo?.size].some((box) => box(mine) && box(s) && box(mine) !== box(s));
+const wordsGrew = (old: Sighting, s: Sighting) => where(old) !== where(s) || old.count !== s.count || old.note !== s.note, photoCame = (old: Sighting, s: Sighting) => !old.photo && !!s.photo;
+
 const GROUP = 20;
-/** Adds what the journal does not have yet, a few sightings at a time. What is already there always stays as it is.
-    The one thing added to it is a missing photo: a damaged copy may have been brought back first, and then a good one. */
+/** Adds what the journal does not have yet, a few sightings at a time. What is already there always stays as it is, and only its empty boxes are filled:
+    somebody may bring back an old or a damaged copy first, and then a newer or a good one. */
 export async function bringBack(file: File, tell: (done: number) => void = () => {}): Promise<Back> {
   const head = (await file.slice(0, 400).text().catch(() => "")).split('"sightings"')[0], number = (key: string) => Number(head.match(new RegExp(`"${key}":\\s*(\\d+)`))?.[1] ?? 0);
   const ours = new RegExp(`"app":\\s*"${APP}"`).test(head);
@@ -98,12 +120,17 @@ export async function bringBack(file: File, tell: (done: number) => void = () =>
   if (!ours && !(file.name.startsWith("wild-india-journal") && file.size)) throw new JournalError(WRONG);
   if (ours && number("version") > 1) throw new JournalError(NEWER);
 
-  const here = new Map(readJournal().list.map((s) => [s.id, s])), have = new Map(here), back: Back = { added: 0, had: 0, photos: 0, bad: 0, lost: 0 };
+  const here = new Map(readJournal().list.map((s) => [s.id, s])), have = new Map(here), back: Back = { added: 0, had: 0, photos: 0, filled: 0, differ: 0, bad: 0, lost: 0 };
   let group: Sighting[] = [], first = true, ended = false;
   const store = async () => {
     if (group.length) await save(...group);
-    const photos = group.filter((s) => here.has(s.id)).length;
-    back.photos += photos; back.added += group.length - photos; group = [];
+    for (const s of group) {
+      const old = here.get(s.id);
+      if (!old) { back.added++; continue; }
+      if (photoCame(old, s)) back.photos++;
+      if (wordsGrew(old, s)) back.filled++;
+    }
+    group = [];
     tell(back.added);
   };
   try {
@@ -113,23 +140,27 @@ export async function bringBack(file: File, tell: (done: number) => void = () =>
       if (line === "]}") { ended = true; continue; }
       const found = readLine(line);
       if (first) { first = false; if (!found) continue; ended = true; } // the first line holds no sighting, unless it holds them all
-      for (const x of found ?? [null]) {
-        const s = tidy(x as Record<string, unknown> | null), mine = s && have.get(s.id);
+      for (const x of (found ?? [null]) as (Record<string, unknown> | null)[]) {
+        const s = tidy(x), mine = s && have.get(s.id);
         if (!s) { back.bad++; continue; }
-        if (mine) back.had++;
-        if (mine && (mine.photo || !s.photo)) continue;
-        if (!s.photo && PHOTO.test(line)) back.lost++;
-        const next = mine ? { ...mine, photo: s.photo, thumb: s.thumb } : s;
+        if (!mine?.photo) {
+          // A damaged photo can look like a good one. Leave it out, and a good copy can still bring it later.
+          if (s.photo && !(await opens(s.photo))) s.photo = s.thumb = undefined;
+          else if (s.thumb && s.thumb !== s.photo && !(await opens(s.thumb))) s.thumb = s.photo;
+          if (!s.photo && (x!.photo || x!.thumb)) back.lost++;
+        }
+        const next = mine ? fill(mine, s) : s;
+        if (mine) { back.had++; if (differs(mine, s)) back.differ++; if (!photoCame(mine, s) && !wordsGrew(mine, next)) continue; }
         have.set(s.id, next); group.push(next);
       }
       if (group.length >= GROUP) await store();
     }
     await store();
   } catch (e) { back.stopped = (e as Error).message; } // out of space, most likely. The groups before it are kept.
-  if (!back.added && !back.photos && back.stopped) throw new JournalError(back.stopped);
+  if (!back.added && !back.photos && !back.filled && back.stopped) throw new JournalError(back.stopped);
   // A file that was cut short has no broken lines to count, but its first line says how many there should be.
   if (!back.stopped) back.bad = Math.max(back.bad, number("count") - back.added - back.had);
   if (!back.added && !back.had && (back.bad || !ended)) throw new JournalError(DAMAGED);
-  if (back.added || back.photos) await reload();
+  if (back.added || back.photos || back.filled) await reload();
   return back;
 }

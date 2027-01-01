@@ -23,7 +23,7 @@ module.exports = ({ test, ok, ready, until, count, U, RECORDS, COUNT }) => {
     ok(list.slice(0, 5).every((x) => state(x.slug) === "Gujarat"), `first five: ${list.slice(0, 5).map((x) => x.slug)}`);
     ok(list.every((x) => /^About [\d,]+ km away$/.test(x.far) && x.tag), "a row has no distance or no status");
     const spot = { lat: 23.03, lng: 72.59 }, wrong = list.filter((x) => { const r = RECORDS.find((y) => y.slug === x.slug), d = straight(spot, r.center); return Math.abs(km(x.far) - d) > 7; }); ok(!wrong.length, `wrong distance: ${wrong.slice(0, 3).map((x) => x.slug + x.far)}`);
-    ok(/^Parks near you, and how January looks$/.test(await p.textContent("h1")), await p.textContent("h1")); ok((await p.locator(".why").count()) === 1 && /straight lines/.test(await p.textContent(".why")), "does not say the distance is a straight line");
+    ok(/^Parks near you, and how January looks$/.test(await p.textContent("h1")), await p.textContent("h1")); ok((await p.locator(".why:not(.save-first)").count()) === 1 && /straight lines/.test(await p.textContent(".why:not(.save-first)")), "does not say the distance is a straight line");
   });
   test("near me: in each group of distances, places you can go to are above places you cannot", async (p) => {
     await p.goto(`${U}/?month=7&from=ahmedabad`); await ready(p); await nearOn(p);
