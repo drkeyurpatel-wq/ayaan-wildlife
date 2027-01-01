@@ -415,11 +415,11 @@ test("missing pages and bad addresses get a helpful page", async (p) => { const 
 
 (async () => {
   const b = await chromium.launch(); let bad = 0;
-  await Promise.all([0, 1, 2, 3].map(async () => {
+  await Promise.all([0, 1, 2, 3, 4, 5].map(async () => {
     while (results.length) {
       const { name, fn } = results.shift(); const c = await b.newContext({ viewport: { width: 1360, height: 860 }, reducedMotion: "reduce" }); const p = await c.newPage(); p.setDefaultTimeout(10000);
-      const errs = []; p.on("pageerror", (e) => errs.push(e.message.slice(0, 160)));
-      try { await fn(p, c); if (errs.length) throw new Error(`page error: ${errs[0]}`); console.log("ok   ", name); } catch (e) { bad++; console.log("FAIL ", name, "-", e.message.split("\n")[0]); }
+      const errs = [], t0 = Date.now(); p.on("pageerror", (e) => errs.push(e.message.slice(0, 160)));
+      try { await fn(p, c); if (errs.length) throw new Error(`page error: ${errs[0]}`); console.log("ok   ", name, `${((Date.now() - t0) / 1000).toFixed(1)}s`); } catch (e) { bad++; console.log("FAIL ", name, "-", e.message.split("\n")[0]); }
       await c.close();
     }
   }));
