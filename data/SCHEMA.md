@@ -138,3 +138,22 @@ If a fact could not be found on the web, the value is `null` — never a guess.
 - Never give nest, den, roost or breeding-site locations for threatened species.
 - `flyway` is one of: `Central Asian Flyway`, `East Asian–Australasian Flyway`,
   `Asian–East African Flyway`, `Himalayan altitudinal`, or `null`.
+
+## Places that are closed, unmarked or little known
+
+The guide covers every national park and wildlife sanctuary on the national list, so some records are for
+places a family cannot simply turn up at. Those records say so first and stay short.
+
+- `covers` lists the officially declared places the guide stands for, with the name on the national list:
+  `[{ "kind": "national_park | wildlife_sanctuary", "name": "Gir Wildlife Sanctuary" }]`. One guide can cover
+  several, such as a national park and the sanctuary around it. A conservation reserve or a lake that is
+  neither has no `covers`. Together the guides cover the 106 national parks and 574 sanctuaries on the
+  environment ministry's table of February 2025, each exactly once; `npm run check-data` counts them. Add
+  `"beyond": true` to a real place that table does not count, such as a sanctuary declared later.
+- `access` is left out when visitors can go in on ordinary tickets or freely. Otherwise:
+  `{ "status": "permission | no_visits | unclear", "note": "One or two short sentences for a visitor." }`
+  - `permission`: the public can visit, but only with a permit or the forest office's leave. Say who gives it.
+  - `no_visits`: the public is not let in, or may not land. Say so, and name a nearby place that is open if there is one.
+  - `unclear`: nothing found says whether or how the public gets in. Say whom to ask before travelling.
+- With `no_visits` or `unclear`, leave `open_months`, `best_months`, `slots`, `prices`, `stays` and
+  `booking.official_url` empty unless a source states them. An empty list is the right answer, not a gap.

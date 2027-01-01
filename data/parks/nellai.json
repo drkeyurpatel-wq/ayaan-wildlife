@@ -1,0 +1,111 @@
+{
+  "slug": "nellai",
+  "name": "Nellai Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Tamil Nadu",
+  "districts": [
+    "Tenkasi",
+    "Tirunelveli"
+  ],
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Nellai Wildlife Sanctuary"
+    }
+  ],
+  "access": {
+    "status": "unclear",
+    "note": "Nothing official says whether or how the public can go in. Ask the District Forest Officer in Tirunelveli before you travel."
+  },
+  "center": {
+    "lat": 9.1,
+    "lng": 77.27
+  },
+  "area_sq_km": 356.73,
+  "established": 2014,
+  "summary": "Forested hills of the Western Ghats in the far south of Tamil Nadu, next to the Srivilliputhur tiger and squirrel reserve. A survey in 2025 confirmed that Nilgiri tahr, a rare mountain goat, live here. No visitor entry, hours or tickets are published for the sanctuary, so ask the forest office before you travel.",
+  "forest_types": [
+    "semi_evergreen"
+  ],
+  "forest_notes": "Hill forest, described officially as dry evergreen, with evergreen forest beside some streams.",
+  "flagship_species": [
+    "Nilgiri Tahr"
+  ],
+  "mammals": [
+    {
+      "name": "Nilgiri Tahr",
+      "scientific": "Nilgiritragus hylocrius",
+      "iucn": "EN"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [
+    "Monitor lizard"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": []
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": null,
+    "best_months": [],
+    "weekly_closure": null,
+    "sources": []
+  },
+  "gates": [],
+  "safari": {
+    "types": [],
+    "first_step": "Ask the forest office in Tirunelveli if visitors are allowed before you plan a trip.",
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "District Forest Officer, Tirunelveli Forest Division, Tamil Nadu Forest Department",
+      "note": "There is no booking for the sanctuary itself. Trek Tamil Nadu, run by the state, sells a guided walk nearby, from Courtallam to Shenbagadevi Falls. Ask the forest office in Tirunelveli about anywhere inside the sanctuary.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.forests.tn.gov.in/pages/view/WildlifeSanctuaries",
+      "https://www.tamilnadutourism.tn.gov.in/destinations/nellai-wildlife-sanctuary",
+      "https://www.trektamilnadu.com/trail/courtallam-shenbagadevi-falls",
+      "https://www.tnprojectnilgiritahr.com/wildlife-sanctuaries",
+      "https://en.wikipedia.org/wiki/Nellai_Wildlife_Sanctuary"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Do not enter the forest without the Forest Department's leave",
+    "Do not fly drones"
+  ],
+  "confidence_notes": "Nothing official says whether families can enter the sanctuary, and our map point is only approximate. Nearby at Courtallam, the state sells a guided walk to Shenbagadevi Falls. It is 4 km in all, for ages 6 and up. It cost ₹699 for an adult and ₹549 for a child, plus 5% tax, in January 2027. Bathing is not allowed on it. Check it is running before you travel.",
+  "research_notes": "POSITION: 9.10/77.27 is Wikipedia's rounded centre. It falls in the hills west of Kadayanallur, in today's Tenkasi district, which was carved out of Tirunelveli in 2019. The national list still says Tirunelveli. One study page says the state's forest policy note places it in Tenkasi. Both are given. YEAR: 2014 on the national list and the biodiversity board table; 2015 on the forest and tourism pages. AREA: 35,673.33 ha; the forest site's 35.19 sq km looks like a slip. WILDLIFE: Nilgiri tahr is from Project Nilgiri Tahr (read in full). Tiger, leopard, elephant and lion-tailed macaque are likely from the neighbouring reserves but no page seen ties them to Nellai, so left out. Peak heights on Wikipedia contradict each other and are not used. A new plant, Ceropegia tamilnaduensis, was described from here in 2026. FOREST TYPE: no value for dry evergreen exists, so semi_evergreen is the nearest. TREK: the trail page (read) lists Nellai Wildlife Sanctuary as a neighbouring attraction, so the trail is taken to be outside it. The Tenkasi district site says the falls are closed to the public; the guided trek is the way in, with reviews up to September 2026. The state tourism page would not open and was seen as a summary. Drone rule is on the Forest Department FAQ. CHECKED 1 January 2027. Added spotted deer, wild boar, porcupine and monitor lizard from the Forest Department page (read); the porcupine species is taken as the only one of this region. That page puts the sanctuary under Tirunelveli Forest Division and gives no entry rule. Took out \"for a sure day out\": falls in the district are often shut after rain. Map point rests on Wikipedia alone, now said to visitors. 2026 closures found are for Manimuthar and Agasthiyar falls in the Kalakad Mundanthurai reserve, not here."
+}

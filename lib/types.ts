@@ -28,6 +28,13 @@ export interface Stay { name: string; address?: string | null; phone?: string | 
     "until" (YYYY-MM-DD) is for an exception that ends; after that date the park counts as closed. */
 export interface PartlyOpen { months: number[]; what: string; until?: string }
 
+/** For places a visitor cannot simply turn up at. Left out when the public goes in on tickets or freely.
+    "unclear" means we found nothing that says whether, or how, the public gets in. */
+export interface Access { status: "permission" | "no_visits" | "unclear"; note: string }
+/** An officially declared park or sanctuary that a guide stands for, by its name on the national list.
+    "beyond" marks a real one that the environment ministry's February 2025 table does not count: newer, merged into a park, or left off. */
+export interface Covered { kind: "national_park" | "wildlife_sanctuary"; name: string; beyond?: boolean }
+
 export interface Park {
   slug: string; name: string; type: string; designations: string[]; state: string; districts: string[];
   center: { lat: number; lng: number }; area_sq_km?: number | null; established?: number | null; summary: string;
@@ -46,6 +53,7 @@ export interface Park {
   };
   stays: { premium: Stay[]; budget: Stay[]; homestay_or_government: Stay[]; sources: string[] };
   rules: string[]; confidence_notes?: string | null;
+  access?: Access; covers: Covered[];
   /** Something that could spoil the trip. Shown at the top of the guide and the plan. */
   alert?: string;
   /** What to pack for the water here, in place of the planner's usual sandals. */
@@ -65,5 +73,5 @@ export interface Photo {
 export interface ParkIndex {
   slug: string; name: string; short: string; state: string; type: string; lat: number; lng: number; track: Track;
   forest_types: string[]; flagship: string[]; animals: Record<string, Chance>;
-  open_months: number[]; best_months: number[]; no_official_closure?: boolean; partly_open?: PartlyOpen; photo: string | null; focus?: string;
+  open_months: number[]; best_months: number[]; no_official_closure?: boolean; partly_open?: PartlyOpen; photo: string | null; focus?: string; access?: Access["status"]; alert?: boolean;
 }

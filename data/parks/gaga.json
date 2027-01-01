@@ -1,0 +1,195 @@
+{
+  "slug": "gaga",
+  "name": "Gaga Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Gujarat",
+  "districts": [
+    "Devbhumi Dwarka"
+  ],
+  "center": {
+    "lat": 22.123,
+    "lng": 69.196
+  },
+  "area_sq_km": 3.33,
+  "established": 1988,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Gaga Wildlife Sanctuary"
+    }
+  ],
+  "access": {
+    "status": "unclear",
+    "note": "We know of no gate, ticket or visitor rule here. Phone the forest office in Jamnagar on 0288-2679357 before you travel."
+  },
+  "summary": "A very small patch of grassland and salty scrub near the Gulf of Kutch, in Kalyanpur taluka. In winter, cranes, flamingos and pelicans come to this coast. We know of no gate, ticket or visitor rule, so ask the forest office before you go.",
+  "forest_types": [
+    "grassland",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Open grassland with salty scrub and thorn bushes such as kerdo, gorad and piloo.",
+  "flagship_species": [
+    "Common Crane",
+    "Demoiselle Crane"
+  ],
+  "mammals": [
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU"
+    }
+  ],
+  "reptiles_and_others": [
+    "Eight kinds of reptiles are recorded."
+  ],
+  "birds": {
+    "species_count": 88,
+    "resident": [
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      },
+      {
+        "name": "Greater Flamingo",
+        "scientific": "Phoenicopterus roseus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Common Crane",
+        "scientific": "Grus grus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia / Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Demoiselle Crane",
+        "scientific": "Grus virgo",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia / Mongolia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://gujarattourism.com/saurashtra/devbhoomi-dwarka/gaga-wildlife-sanctuary.html",
+      "https://en.wikipedia.org/wiki/Gaga_Wildlife_Sanctuary",
+      "https://forests.gujarat.gov.in/gaga-sanctuary.htm"
+    ]
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": "Gujarat's sanctuaries close for the monsoon, usually from 16 June to 15 October. October to March is the best time here, says the forest department.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://deshgujarat.com/2026/10/07/all-wildlife-sanctuaries-and-national-parks-in-gujarat-to-reopen-for-tourists-on-october-9/",
+      "https://deshgujarat.com/2025/06/12/all-sanctuaries-national-parks-in-gujarat-to-remain-shut-for-tourists-during-monsoon/",
+      "https://gujarattourism.com/saurashtra/devbhoomi-dwarka/gaga-wildlife-sanctuary.html",
+      "https://forests.gujarat.gov.in/gaga-sanctuary.htm"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Gaga village side (no official gate known)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Whole sanctuary, if the forest office agrees"
+      ],
+      "nearest_railway": {
+        "name": "Bhatiya",
+        "code": "BHTA",
+        "distance_km": 20
+      },
+      "major_railway": {
+        "name": "Jamnagar",
+        "code": "JAM",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Jamnagar Airport",
+        "iata": "JGA",
+        "distance_km": 100
+      },
+      "highway": null,
+      "nearest_town": "Bhatiya"
+    }
+  ],
+  "safari": {
+    "types": [],
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Gujarat Forest Department, Jamnagar",
+      "note": "There is no online booking that we know of. Gujarat Tourism lists 0288-2679357 as the office number.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Phone the forest office in Jamnagar on 0288-2679357 and ask if families may visit.",
+    "sources": [
+      "https://gujarattourism.com/saurashtra/devbhoomi-dwarka/gaga-wildlife-sanctuary.html",
+      "https://en.wikipedia.org/wiki/Bhatiya_railway_station",
+      "https://deshgujarat.com/2025/04/04/centre-revises-monitoring-committee-for-gaga-sanctuary-eco-sensitive-zone-and-its-functions/",
+      "https://forests.gujarat.gov.in/gaga-sanctuary.htm"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Ask before you enter",
+    "Keep well back from birds",
+    "Carry your litter home"
+  ],
+  "confidence_notes": "The map pin is approximate, so ask for directions when you phone. Some websites describe this as a place to see the Great Indian Bustard. That bird has gone from here. For easy birdwatching near Jamnagar, Khijadiya Bird Sanctuary is a better choice.",
+  "research_notes": "POSITION IS AN ESTIMATE. internationalparks.org gives 22.2, 69.45 but that is about 50 km in a straight line from Dwarka, while a village directory gives Gaga village as 42 km by road from Dwarka and 32 km from Kalyanpur, and Gujarat Tourism gives Bhatia at 20 km. Indiamapia's 22.318, 69.041 is only 11 km from Dwarka. 22.22, 69.27 was worked out from those road distances (Bhatiya station is 22.0887, 69.2815 on Wikipedia; Dwarka 22.241, 68.967). It is in Kalyanpur taluka but could be wrong by 10 km. The environment ministry eco-sensitive zone notice would have the corner points; that site could not be opened. Area: Gujarat Tourism 332.87 hectares = 3.33 sq km; the Wikipedia infobox wrongly says sq km. Gujarat Tourism also names a bustard species as a winter visitor; left out on purpose. Phone number is undated. CHECK 1 Jan 2027 (second checker): Centre moved from the 22.22, 69.27 estimate to 22.123, 69.196, the map point on the Forest Department page (22.1234, 69.1964), about 13 km away. It fits a village directory that puts Gaga village about 10 km from Bhatiya, Okhamadhi and Kuranga. Still called approximate, as the same department's Rampara map point is wrong. Best months October to March and the Jamnagar phone number confirmed on that page. It gives no entry rule, so access stays unclear."
+}

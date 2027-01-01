@@ -1,0 +1,231 @@
+{
+  "slug": "karikili",
+  "name": "Karikili Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Ramsar Site (2022)",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Tamil Nadu",
+  "districts": [
+    "Chengalpattu"
+  ],
+  "center": {
+    "lat": 12.6,
+    "lng": 79.84
+  },
+  "area_sq_km": 0.61,
+  "established": 1989,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Karikili Bird Sanctuary"
+    }
+  ],
+  "alert": "The rains were poor this winter. Vedanthangal, about 10 km away, was nearly empty of birds in late December 2026. Karikili depends on the same rain, so phone before you make the trip.",
+  "summary": "Two old village tanks about 10 km from Vedanthangal, where ducks, storks and herons come to feed. It is quieter than its famous neighbour, and entry is free. The tanks fill only with rain, so a dry winter means few birds.",
+  "forest_types": [
+    "wetland"
+  ],
+  "forest_notes": "Two rain-fed irrigation tanks with trees along the bank, among rice fields and scrub.",
+  "flagship_species": [
+    "Painted Stork",
+    "Northern Pintail",
+    "Spot-billed Pelican"
+  ],
+  "mammals": [],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 144,
+    "resident": [
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Grey Heron",
+        "scientific": "Ardea cinerea"
+      },
+      {
+        "name": "Spot-billed Pelican",
+        "scientific": "Pelecanus philippensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Garganey",
+        "scientific": "Spatula querquedula",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Sandpiper",
+        "scientific": "Actitis hypoleucos",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and the Himalayas",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://wlwchennai.tn.gov.in/Karikili_Birds_Sanctuary.html",
+      "https://en.wikipedia.org/wiki/Karikili_Bird_Sanctuary",
+      "https://tnswa.tn.gov.in/pdf/brief_document/Karikili%20Bird%20Sanctuary.pdf"
+    ]
+  },
+  "season": {
+    "open_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "No yearly closing date is announced. The tanks fill with the north-east monsoon and dry up between about March and May.",
+    "best_months": [
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://wlwchennai.tn.gov.in/Karikili_Birds_Sanctuary.html",
+      "https://www.deccanchronicle.com/southern-states/tamil-nadu/parched-winged-guests-forsake-vedanthangal-sanctuary-as-lake-dries-up-2009642"
+    ],
+    "no_official_closure": true
+  },
+  "gates": [
+    {
+      "name": "Karikili village tanks",
+      "lat": 12.6,
+      "lng": 79.84,
+      "zones": [
+        "Tank bank"
+      ],
+      "nearest_railway": {
+        "name": "Chengalpattu Junction",
+        "code": "CGL",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Chennai Egmore",
+        "code": "MS",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Chennai International",
+        "iata": "MAA",
+        "distance_km": null
+      },
+      "highway": "Off NH 32, the Chennai to Madurantakam road",
+      "nearest_town": "Madurantakam"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Open hours",
+        "time": "08:00–18:00",
+        "months": "Nov–Mar, if there is water",
+        "note": "Early morning and late afternoon are best."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": 0,
+        "foreigner_inr": 0,
+        "note": "Free entry, with no different rule shown for foreign visitors.",
+        "as_of": "Wildlife Warden, Chennai site, January 2027 (page undated)"
+      }
+    ],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "first_step": "Phone the Wildlife Warden to ask if there is water and birds.",
+    "booking": {
+      "official_url": "https://wlwchennai.tn.gov.in/Karikili_Birds_Sanctuary.html",
+      "authority": "Wildlife Warden, Chennai, Tamil Nadu Forest Department",
+      "note": "Entry is free and no booking is needed. This official page shows the hours. Phone 044-29505150 to ask about water and birds.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://wlwchennai.tn.gov.in/Karikili_Birds_Sanctuary.html",
+      "https://wlwchennai.tn.gov.in/contact-us.html"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": "2027-01-01"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Radisson Blu Resort Temple Bay",
+        "address": "57 Kovalam Road, Mamallapuram, Tamil Nadu 603104",
+        "phone": "+91 44 2744 3636",
+        "website": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-resort-mamallapuram-temple-bay",
+        "note": "Beach resort on the coast. Allow over an hour by road."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Hotel Sri Abirami",
+        "address": "34/2 GST Road, Iyyanar Kovil, Madurantakam, Tamil Nadu 603306",
+        "phone": "+91 94892 29942",
+        "website": null,
+        "note": "Simple town hotel near the sanctuary. Phone is from a town directory."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://www.radissonhotels.com/en-us/hotels/radisson-blu-resort-mamallapuram-temple-bay/contact",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Mamallapuram-India/Convention-Hotel/Radisson-Blu-Temple-Bay-Mamallapuram-p5683333",
+      "https://www.tnurbantree.tn.gov.in/madhuranthagam/hotels/"
+    ]
+  },
+  "rules": [
+    "Stay on the bank and keep your voice low",
+    "Do not throw stones or play music",
+    "Carry binoculars, water and a hat",
+    "Take your rubbish home"
+  ],
+  "confidence_notes": "Some travel sites list a small entry fee, but the official page says entry is free. Carry a little cash in case. Most people visit Karikili and Vedanthangal on the same day, so ask about both when you phone.",
+  "research_notes": "POSITION: official page map pin 12.5999, 79.8406; Wikipedia 12.5975, 79.8428; agree. Hours and free entry from the official page. Its animal and bird counts look like template text and were ignored. Official page names pelicans; taken as Spot-billed Pelican, the usual one here. YEAR: list 1989, Wikipedia 1988. Area 61.21 ha in text. About 100 species per Wikipedia (dead link). District moved from Kanchipuram to Chengalpattu. WATER: no report on Karikili itself this winter; alert rests on the two late December 2026 Vedanthangal reports: https://www.deccanchronicle.com/southern-states/tamil-nadu/parched-winged-guests-forsake-vedanthangal-sanctuary-as-lake-dries-up-2009642 and https://thereader.ai/news/environment/vedanthangal-turns-no-go-zone-this-holiday-as-poor-monsoon-has-driven-away-birds-6b31a226a97eaf4eb31b4608. Stays, station and airport details reused from the Vedanthangal guide. Duck and wader months are general reference.\nCHECK 2027-01-01:\n- Official page opened live: 8 am to 6 pm, free entry, phone 044-29505150, map point 12.5999, 79.8406. last_verified set and the page is now the official link (no online booking).\n- State wetland document opened: position 12.5989, 79.8422 agrees. It lists 144 birds (one or two appear twice) including every bird named here, so a count was added.\n- Travel sites list Rs 10 and Rs 5; kept as a warning only.\n- No report on Karikili's own water this winter found; the alert still rests on Vedanthangal."
+}

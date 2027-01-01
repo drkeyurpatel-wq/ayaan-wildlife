@@ -1,0 +1,320 @@
+{
+  "slug": "jasrota",
+  "name": "Jasrota Wildlife Sanctuary",
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Jasrota Wildlife Sanctuary"
+    }
+  ],
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Jammu and Kashmir",
+  "districts": [
+    "Kathua"
+  ],
+  "center": {
+    "lat": 32.49,
+    "lng": 75.4
+  },
+  "area_sq_km": 10.04,
+  "established": 1987,
+  "summary": "A small bamboo and scrub forest on the bank of the Ujh river, known for its spotted deer and for the ruins of the old Jasrota fort and palace. A walking trail was opened in 2021. You need a permit, and it is wise to check on security in Kathua first.",
+  "access": {
+    "status": "permission",
+    "note": "You need a Wildlife Department permit. Ask the Wildlife Warden in Kathua. Forests in Kathua district have seen gun battles and searches, so check with the police before you travel."
+  },
+  "alert": "Security forces began searching forests in another part of Kathua district on 22 December 2026. No report names Jasrota, but ask the police or district office before you travel.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Thick stands of bamboo with low hill scrub, between about 336 m and 520 m above sea level.",
+  "flagship_species": [
+    "Chital (Spotted Deer)",
+    "Indian Peafowl"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN"
+    }
+  ],
+  "reptiles_and_others": [
+    "Python",
+    "Cobra",
+    "Lizards"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Black Francolin",
+        "scientific": "Francolinus francolinus"
+      },
+      {
+        "name": "Jungle Bush Quail",
+        "scientific": "Perdicula asiatica"
+      },
+      {
+        "name": "Alexandrine Parakeet",
+        "scientific": "Psittacula eupatria"
+      },
+      {
+        "name": "White-rumped Vulture",
+        "scientific": "Gyps bengalensis"
+      },
+      {
+        "name": "Egyptian Vulture",
+        "scientific": "Neophron percnopterus"
+      },
+      {
+        "name": "Himalayan Vulture",
+        "scientific": "Gyps himalayensis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Mallard",
+        "scientific": "Anas platyrhynchos",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": null,
+        "flyway": null
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": null,
+        "flyway": null
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": null,
+        "flyway": null
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": null,
+        "flyway": null
+      },
+      {
+        "name": "Eurasian Wigeon",
+        "scientific": "Mareca penelope",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": null,
+        "flyway": null
+      },
+      {
+        "name": "Common Pochard",
+        "scientific": "Aythya ferina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": null,
+        "flyway": null
+      },
+      {
+        "name": "Steppe Eagle",
+        "scientific": "Aquila nipalensis",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      3,
+      4,
+      5
+    ],
+    "sources": [
+      "https://kathua.nic.in/about-district/forestandwildlife/",
+      "https://www.5dariyanews.com/news/348010-Wildlife-Department-opens-trek-route-in-Jasrota-Wildlife-Sanctuary",
+      "https://site.outlookindia.com/traveller/ot-getaway-guides/jammu-unknown-gems/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No closing dates have been published. June to August are left out because of the heat and the monsoon rain.",
+    "best_months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://site.outlookindia.com/traveller/ot-getaway-guides/jammu-unknown-gems/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Main gate, near Jasrota village",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Trail to Kali Veer temple, Rani Talab and Jasrota palace"
+      ],
+      "nearest_railway": null,
+      "major_railway": {
+        "name": "Jammu Tawi",
+        "code": "JAT",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Jammu Airport",
+        "iata": "IXJ",
+        "distance_km": null
+      },
+      "highway": "NH 44, the Jammu to Pathankot highway",
+      "nearest_town": "Kathua"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Ask the Wildlife Warden in Kathua for a permit and whether the trail is open.",
+    "slots": [],
+    "prices": [],
+    "extra_costs": "We could not confirm an entry fee. State rules allow a permit fee, so carry cash.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Department of Wildlife Protection, UT of Jammu & Kashmir",
+      "note": "We know of no working online booking. State rules ask for a Wildlife Department permit. Guided walks with online sign-up were planned when the trail opened in 2021, so ask the Wildlife Warden in Kathua what runs now.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://rgp.jk.gov.in/pdf/SRO/SO-2024/S.%20O.%20%20320%20%20%20%202024%20%20%20%20PDF.pdf",
+      "https://www.dailyexcelsior.com/jk-govt-makes-wildlife-protection-rules-2024/",
+      "https://site.outlookindia.com/traveller/ot-getaway-guides/jammu-unknown-gems/",
+      "https://www.5dariyanews.com/news/348010-Wildlife-Department-opens-trek-route-in-Jasrota-Wildlife-Sanctuary",
+      "https://newsonair.gov.in/protected-areas-in-jammu-and-kashmir-revised-through-immigration-and-foreigners-second-amendment-order-2026/",
+      "https://www.greaterkashmir.com/national/centre-revises-list-of-protected-areas-for-foreign-nationals-in-j-k-ladakh-and-uttarakhand-12935824",
+      "https://www.greaterkashmir.com/jammu/search-operation-launched-following-suspicious-movement-in-j-ks-kathua-12938981",
+      "https://www.newsonair.gov.in/3-terrorists-3-security-personnel-killed-in-fierce-encounter-in-jks-kathua/"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Get your permit before you go in",
+    "Walk only in daylight and stay on the trail",
+    "Follow all police and army instructions",
+    "Do not feed wild animals",
+    "Take all rubbish home"
+  ],
+  "confidence_notes": "The trail is about 6 km and was said to take around three hours. We could not confirm that it is open now, or the entry fee and hours. The district has places where foreign visitors need a Protected Area Permit. There is nowhere to stay that we could confirm, so plan a day trip from Jammu or Kathua.",
+  "research_notes": "Centre is the middle of the bounds in the eco-sensitive zone gazette (32 27 to 32 31 N, 75 22 to 75 26 E; moef.gov.in/uploads/2019/10/jasrota.pdf). SRO 151 of 19 March 1987. Kathua district page gives animals, birds and the Wildlife Warden, Kathua, as the officer in charge. It says ducks come to Ujh barrage in the rainy season, which is odd for these species, so the usual winter months for North India are shown. Trail opened 19 November 2021 (5 Dariya News). Security: encounters in Kathua forests in March 2025 (newsonair.gov.in) and January 2026 (devdiscourse), and a search on 23 December 2026 at Barotha and Kamad Nalla (Greater Kashmir). None is at Jasrota itself and no order closing it was found. A blog gives fees of 50 and 500 rupees and the hours conflict, so both left out. Months from a 2017 Outlook guide: mammals September to March, birds March to May. Thorn scrub and dry deciduous are a judgement from the plant list and height. NH1A in older guides is now NH 44. Months for migrant birds are the usual ones for the region, as in the finished records, not from a source about this place.\nSecond check, 1 January 2027:\n- Alert corrected after opening the PTI report of 23 December 2026: the search was at Barotho and Kamad Nalla, no contact was made, and Jasrota is not named. Remove or refresh the alert once it is a few weeks old.\n- Trail of 6 km and about three hours confirmed by a second report. Nothing found on whether it runs in 2026.\n- Access stays permission: state rules of 2024 ask for a permit, and groups did walk the trail from November 2021.\n- Travel sites give three different sets of hours, none official, so none is shown."
+}

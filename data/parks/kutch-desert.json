@@ -1,0 +1,197 @@
+{
+  "slug": "kutch-desert",
+  "name": "Kutch Desert Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Gujarat",
+  "districts": [
+    "Kachchh"
+  ],
+  "center": {
+    "lat": 23.91,
+    "lng": 70.44
+  },
+  "area_sq_km": 7506.22,
+  "established": 1986,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Kutch Desert Wildlife Sanctuary"
+    }
+  ],
+  "access": {
+    "status": "permission",
+    "note": "You need permission from the Border Security Force to go past India Bridge, near Khavda, towards the border. Dholavira and the public road across the Rann to it are ordinary visits. Ask the forest office in Bhuj on 02832-250227 before going anywhere else."
+  },
+  "alert": "This sanctuary runs up to the Pakistan border. Do not leave public roads or go past any check post without permission.",
+  "summary": "The largest wildlife sanctuary in Gujarat, covering a huge part of the Great Rann of Kutch. It is a shallow salty lake after the rains and a white salt desert by winter. Its northern edge is the border with Pakistan, so you cannot wander freely here.",
+  "forest_types": [
+    "salt_marsh",
+    "desert",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Salt flats with almost no plants, and dry scrub on raised islands called bets.",
+  "flagship_species": [
+    "Greater Flamingo",
+    "Chinkara"
+  ],
+  "mammals": [
+    {
+      "name": "Chinkara",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT"
+    },
+    {
+      "name": "Caracal",
+      "scientific": "Caracal caracal",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Wild Ass",
+      "scientific": "Equus hemionus khur",
+      "iucn": "NT"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Spiny-tailed Lizard"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Greater Flamingo",
+        "scientific": "Phoenicopterus roseus"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://gujarattourism.com/kutch-zone/kutch/kutch-desert-sanctuary.html",
+      "https://en.wikipedia.org/wiki/Kutch_Desert_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "Usually 16 June – 15 October (monsoon). In 2026 Gujarat's sanctuaries reopened early, on 9 October. The Rann itself holds water until about October or November.",
+    "best_months": [
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://deshgujarat.com/2026/10/07/all-wildlife-sanctuaries-and-national-parks-in-gujarat-to-reopen-for-tourists-on-october-9/",
+      "https://deshgujarat.com/2025/06/12/all-sanctuaries-national-parks-in-gujarat-to-remain-shut-for-tourists-during-monsoon/",
+      "https://gujarattourism.com/kutch-zone/kutch/kutch-desert-sanctuary.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Dholavira and Khadir side",
+      "lat": 23.889,
+      "lng": 70.214,
+      "zones": [
+        "The Harappan site at Dholavira and the public road across the Rann"
+      ],
+      "nearest_railway": {
+        "name": "Bhuj",
+        "code": "BHUJ",
+        "distance_km": null
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Bhuj Airport",
+        "iata": "BHJ",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Rapar"
+    }
+  ],
+  "safari": {
+    "types": [],
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Gujarat Forest Department (Bhuj), with the Border Security Force near the border",
+      "note": "There is no safari to book. The forest office in Bhuj is on 02832-250227. The White Rann at Dhordo is a separate visit with its own permit from the Kutch district office.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Plan around Dholavira or the White Rann, and ask the forest office in Bhuj before leaving any public road.",
+    "sources": [
+      "https://gujarattourism.com/kutch-zone/kutch/kutch-desert-sanctuary.html",
+      "https://en.wikipedia.org/wiki/Kutch_Desert_Wildlife_Sanctuary",
+      "https://forests.gujarat.gov.in/kutch-desert-sanctuary.htm",
+      "https://deshgujarat.com/2018/11/16/online-permit-system-for-visit-to-white-rann-of-kutch-launched-by-collector-with-dedicated-website/",
+      "https://deshgujarat.com/2026/11/04/kutch-declares-white-rann-road-to-heaven-plastic-free-no-spitting-zones/",
+      "https://deshgujarat.com/2026/04/11/gujarat-forest-dept-bans-drones-at-road-to-heaven-to-protect-wildlife/",
+      "https://deshgujarat.com/2012/03/13/war-mamorial-other-tourist-facilities-for-border-tourism-in-kutch/"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Stay on public roads and obey every border check post",
+    "Carry photo ID",
+    "Never drive onto the salt, as vehicles get stuck",
+    "Drones are banned on the road across the Rann",
+    "Carry plenty of water and take your litter home"
+  ],
+  "confidence_notes": "This is a border area and rules can change without notice, so ask again just before you go. Do not try to reach flamingo nesting areas. Families can enjoy the same landscape safely from Dholavira, Kalo Dungar hill or the White Rann at Dhordo. Check the White Rann permit and its price with the Kutch district office.",
+  "research_notes": "Position 23.91, 70.44 from Wikipedia; it fits Khadir Bet (23.861, 70.329) and Dholavira (23.889, 70.214, Wikipedia), Kachchh district. Border Security Force permission comes from Wikipedia, not an official page. Phone 02832-250227 was seen only in an excerpt of the Forest Department page, which timed out when opened. Distances to Bhuj conflict (Gujarat Tourism about 85 km, Forest Department 110 km for the airport) so none is given. Best months are our reading of when the Rann is dry and cool, not an official statement. White Rann permit in 2018: Rs 100 adult, Rs 50 child, Rs 50 car, on rannpermit.com; newer pages name rannpermit.gujarat.gov.in. Too old to print, and not clear that the White Rann viewpoint at Dhordo lies inside the sanctuary. November 2026 district orders keep private vehicles off parts of the White Rann. Drone ban April 2026 (Rapar range). Gujarat Tourism also names a bustard species; left out. Nesting area location left out on purpose. CHECK 1 Jan 2027 (second checker): Forest Department page now opened: map point 23.9045, 70.4426 agrees with the centre, phone confirmed, and wild ass, wolf, jackal and wild boar added from its list. It states no permit rule. Border permission now rests on DeshGujarat, 13 March 2012: ordinary people may not pass India Bridge without BSF permission, and mass permits were issued for Rann Utsav tours. Old, and no official 2025 or 2026 rule was found; a 2021 report says police took over the check there. The claim that the forest office's leave is always needed was removed, as no source states it."
+}

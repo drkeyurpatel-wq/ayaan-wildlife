@@ -1,0 +1,135 @@
+{
+  "slug": "bir-dosanjh",
+  "name": "Bir Dosanjh Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Punjab",
+  "districts": [
+    "Patiala"
+  ],
+  "center": {
+    "lat": 30.43,
+    "lng": 76.15
+  },
+  "area_sq_km": 5.18,
+  "established": 1952,
+  "alert": null,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Bir Dosanjh Wildlife Sanctuary"
+    }
+  ],
+  "access": {
+    "status": "unclear",
+    "note": "We could not confirm whether visitors can go in. Call the wildlife office in Patiala on 0175-2970801 before you travel."
+  },
+  "summary": "Bir Dosanjh is a small protected forest about 4 km from Nabha in Patiala district. Nilgai, jackals, jungle cats and peafowl live among the trees. We could not confirm that visitors are let in.",
+  "forest_types": [
+    "dry_deciduous"
+  ],
+  "forest_notes": "Northern dry mixed deciduous forest with shisham, kikar, khair, dhak, ber and jamun. A main road cuts it into four patches, with farms and villages on every side.",
+  "flagship_species": [
+    "Nilgai"
+  ],
+  "mammals": [
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Black Francolin",
+        "scientific": "Francolinus francolinus"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": [
+      "https://wildlife.punjab.gov.in/protected-area-detail/10005",
+      "https://moef.gov.in/uploads/2017/06/Bir%20Dosanjh%20Wildlife%20Sanctuary%2C%20Punjab.pdf"
+    ]
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": null,
+    "best_months": [],
+    "weekly_closure": null,
+    "sources": []
+  },
+  "gates": [],
+  "safari": {
+    "types": [],
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Divisional Forest Officer (Wildlife), Patiala, Punjab Department of Forests and Wildlife Preservation",
+      "note": "No booking site, hours or entry fee is published. Entering a sanctuary normally needs the wildlife office’s permission. Ask the wildlife office in Patiala on 0175-2970801 whether a visit is possible.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://wildlife.punjab.gov.in/protected-area-detail/10005",
+      "https://moef.gov.in/uploads/2017/06/Bir%20Dosanjh%20Wildlife%20Sanctuary%2C%20Punjab.pdf",
+      "https://wildlife.punjab.gov.in/tourism_page/2/protected-area-detail/index.html",
+      "https://patiala.nic.in/directory/dfo-wild-life/"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null,
+    "first_step": "Call the wildlife office in Patiala. Do not set out until they say you can visit."
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Do not enter without the forest office’s permission",
+    "Keep your distance from animals and never feed them",
+    "Take all litter home"
+  ],
+  "confidence_notes": "No visitor gate, hours or ticket is published for this forest. If you are in Patiala with children, the mini zoo at Bir Motibagh is an easier trip, but call first to check it is open.",
+  "research_notes": "Position: middle of four boundary points in the gazette notification; no second source for the point. Area 517.59 ha. The Punjab wildlife department site would not open, so its page was read only as a search excerpt. About 28 to 30 km from Patiala on the Nabha, Chaudhary Majra, Jorepul road. Forest type assumed from the other Patiala birs (sub-group 5B). Short species list only. Access unclear. Check 2027-01-01: Final gazette S.O. 2480(E) of 21 July 2016 opened in full: boundary points give a middle of 30.430, 76.148, so the pin is right. Forest type is now confirmed there, not assumed. Wild boar and porcupine added. A major road splits the forest into four patches. Wording on permission softened: the Punjab rules page could not be opened to confirm it, though the Wildlife Protection Act itself requires a permit to enter a sanctuary."
+}

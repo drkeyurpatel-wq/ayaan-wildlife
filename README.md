@@ -42,8 +42,12 @@ came from in `sources`. If something cannot be found, leave it `null` and say so
 
 ## State of the data
 
+The guides stand for all 106 national parks and 574 wildlife sanctuaries on the environment ministry's table of
+February 2025, each exactly once (`covers` in each record). One guide can stand for several, and a place the public
+cannot visit, or where we found no rule either way, says so (`access`).
+
 The records began with web search results. The 224 older parks that had an official page were then compared
-with it on 31 December 2026, and the 111 newest were checked by a second reader. `safari.last_verified` is set
+with it on 31 December 2026, and the 321 added since were each checked by a second reader. `safari.last_verified` is set
 only where a current official page confirmed the timings, prices and booking link together. For the rest,
 prices, timings and phone numbers still need a check against the official source.
 No guide may link to a site in `data/unsafe-sites.json`: `npm run check-data` refuses it.

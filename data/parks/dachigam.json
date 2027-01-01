@@ -5,7 +5,7 @@
   "designations": [
     "Important Bird Area"
   ],
-  "state": "Jammu & Kashmir",
+  "state": "Jammu and Kashmir",
   "districts": [
     "Srinagar"
   ],
@@ -444,5 +444,11 @@
   ],
   "confidence_notes": "It is not clear how permits are issued now, because the old booking website no longer works. Get the current steps, fee and hours from the Wildlife Department in Srinagar before you travel. The national tourism site gives 9 am to 5 pm every day, but the park's own pages said it shuts on Tuesdays, so avoid Tuesdays. The district website says it is open all year, but it was closed in October 2026.",
   "research_notes": "Coordinates are approximate (not surveyed). Area: Wikipedia 141 sq km, BirdLife IBA 171.25 sq km. Entry fees are from the official portal (₹25/₹50; camera ₹100/₹200); travel blogs quote higher figures (Indians ₹50–100, foreigners ₹100–500) and one names jkforest.gov.in with a 120-day window – not confirmed, so advance_booking_window is null. Opening hours conflict (start 07:00–10:00, end 16:00–17:00) so slot time is null; one site says closed Fridays, but the official portal says Tuesdays. Hangul numbers: ~237 in a 2019 count per press. Wikipedia also lists snow leopard for the park – not included as it is unconfirmed elsewhere. Bird count 201 is the eBird hotspot total; a 2018 study recorded 134 and tourism pages say 150+. Only golden eagle, lammergeier, monal, koklass, orange bullfinch, Kashmir flycatcher and Tytler's leaf warbler were confirmed for the site in the pages seen; the other residents/migrants are regular Kashmir-valley species not confirmed at site level. Station and airport distances (22 km / 25 km) come from a single travel site; Jammu Tawi distance not found. Gate coordinates approximate. No budget stay, JKTDC or forest rest house accommodation could be verified (a JKTDC Dachigam page exists but its content was not seen). OFFICIAL PAGES READ 31 DEC 2026: the Wildlife Department domain (jkwildlife dot com) no longer serves the department. Its Dachigam booking address redirected to a pornographic site and the booking subdomain did not resolve, so every link to it was removed. The eunnat.jk.gov.in portal was also dropped because its Dachigam entry leads there. Restore a link only when a jk.gov.in page names a new one. Fees 25/50 and camera 100/200 come from the old portal, read earlier in December 2026. Second check, 2026-12-31: the fee and Tuesday closure had been dated December 2026, but the site they came from has been lost, so their date is not known. Two rules (15 people per group, no refund or date change) came from the old booking website that has been taken over, so they were removed.",
-  "alert": "Do not use the park's old online booking website. It has been taken over and opens an unsafe site. A July 2026 government list also had Dachigam closed until 31 December 2026, so ask the Wildlife Department in Srinagar if it has reopened before you travel."
+  "alert": "Do not use the park's old online booking website. It has been taken over and opens an unsafe site. A government list had Dachigam closed until 31 December 2026. We know of no newer order either way, so ask the Wildlife Department in Srinagar if it is open before you travel.",
+  "covers": [
+    {
+      "kind": "national_park",
+      "name": "Dachigam National Park"
+    }
+  ]
 }

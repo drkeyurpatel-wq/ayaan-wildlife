@@ -1,0 +1,125 @@
+{
+  "slug": "thinungei",
+  "name": "Thinungei Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [],
+  "state": "Manipur",
+  "districts": [
+    "Bishnupur"
+  ],
+  "center": {
+    "lat": 24.55,
+    "lng": 93.77
+  },
+  "area_sq_km": 1.03,
+  "established": 2019,
+  "summary": "Thinungei is a small patch of marsh, floating plants and open water on the western side of Loktak Lake. It was planned as Manipur's first bird sanctuary, and ducks come here in winter. We could not confirm that it is open to visitors.",
+  "access": {
+    "status": "unclear",
+    "note": "No visitor entry rules or facilities are published. Ask the Forest Department in Bishnupur. Keibul Lamjao National Park, also in Bishnupur district, is set up for visitors."
+  },
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Thinungei Bird Sanctuary"
+    }
+  ],
+  "forest_types": [
+    "wetland"
+  ],
+  "forest_notes": "Swamp, then a belt of floating plants called phumdi, then open water.",
+  "flagship_species": [
+    "Lesser Whistling Duck",
+    "Ruddy Shelduck"
+  ],
+  "mammals": [],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Yellow-breasted Bunting",
+        "scientific": "Emberiza aureola",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Asia",
+        "flyway": "East Asian–Australasian Flyway"
+      }
+    ],
+    "best_birding_months": [],
+    "sources": [
+      "https://india.mongabay.com/2018/12/hope-takes-wing-as-manipur-prepares-to-establish-its-first-bird-sanctuary/",
+      "https://nenow.in/environment/manipur-loktak-records-sharp-decline-in-migratory-waterbirds-census-finds.html"
+    ]
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": null,
+    "best_months": [],
+    "weekly_closure": null,
+    "sources": []
+  },
+  "gates": [],
+  "safari": {
+    "types": [],
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Manipur Forest Department, Bishnupur",
+      "note": "There is no booking site for visits. Indians from outside Manipur need an Inner Line Permit from https://manipurilponline.mn.gov.in/. Foreigners need a Protected Area Permit. The Forest Department also wants prior permission for treks and camps in the state's reserved forests.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://india.mongabay.com/2018/12/hope-takes-wing-as-manipur-prepares-to-establish-its-first-bird-sanctuary/",
+      "https://scroll.in/article/905707/taking-wing-a-small-bird-sanctuary-hopes-to-revive-the-avian-population-of-manipurs-loktak-lake",
+      "https://nenow.in/north-east-news/call-develop-bird-sanctuary-manipurs-bishnupur-district.html",
+      "https://en.wikipedia.org/wiki/Thinungei",
+      "https://manipurilponline.mn.gov.in/",
+      "https://www.tribuneindia.com/news/india/centre-reimposes-protected-area-permit-in-manipur",
+      "https://www.outlooktraveller.com/News/manipur-cracks-down-on-illegal-entry-into-reserved-forestsheres-what-that-means",
+      "https://aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur",
+      "https://www.indiatodayne.in/manipur/video/curfew-in-manipur-valley-districts-disrupts-daily-life-after-deadly-bomb-attack-that-killed-two-children-1372598-2026-04-08"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [],
+  "confidence_notes": "Most of what is known dates from 2018. Some villagers opposed the sanctuary, and a count in 2026 showed a sharp fall in migrant waterbirds on the lake. The pin marks Thinungei village. An attack near Moirang in April 2026 killed two people and led to a curfew, and Manipur has had more deadly unrest since, so check local safety advice first.",
+  "research_notes": "Position is Wikipedia's point for Thinungei village (24 33 N, 93 46 E); other sites give 24.535, 93.801 and 24.606, 93.794, all in Bishnupur district by the lake. No Wikipedia page for the sanctuary. Year 2019 and 1.03 sq km from the national list; announced 2018. nenow: only 13.93 ha under the sanctuary and 70.3 ha encroached; a Joint Action Committee asked for the notification to be cancelled. No 2025 or 2026 report on visitor access found. Bunting seen at Thinungei in 2018; Loktak sightings again January 2025. Bunting months, origins and flyways are general knowledge. Statewide permit facts match the finished Manipur guides. IUCN statuses and scientific names are general reference knowledge. Second check 1 January 2027: No 2025 or 2026 visitor news found. Eastern Mirror names it (Thingungei) among the state's existing sanctuaries when Kharungpat was declared the eighth. April 2026 attack in the Moirang area, close to this site, added."
+}

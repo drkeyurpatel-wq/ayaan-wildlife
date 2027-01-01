@@ -1,0 +1,243 @@
+{
+  "slug": "mangalavanam",
+  "name": "Mangalavanam Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [],
+  "state": "Kerala",
+  "districts": [
+    "Ernakulam"
+  ],
+  "center": {
+    "lat": 9.99,
+    "lng": 76.27
+  },
+  "area_sq_km": 0.03,
+  "established": 2004,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Mangalavanam Bird Sanctuary"
+    }
+  ],
+  "summary": "A tiny patch of mangroves and tidal water in the middle of Kochi, right behind the High Court. You can walk in, see it from a watchtower and look for herons, kingfishers and winter visitors. It makes an easy hour or two for families staying in the city.",
+  "forest_types": [
+    "mangrove"
+  ],
+  "forest_notes": "Mangroves around a shallow tidal lake joined to the backwaters by a canal.",
+  "flagship_species": [
+    "Indian Flying Fox",
+    "Brahminy Kite"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Flying Fox",
+      "scientific": "Pteropus medius",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Palm Squirrel",
+      "scientific": "Funambulus palmarum",
+      "iucn": "LC"
+    },
+    {
+      "name": "Eurasian Otter",
+      "scientific": "Lutra lutra",
+      "iucn": "NT"
+    }
+  ],
+  "reptiles_and_others": [
+    "17 kinds of butterflies",
+    "51 kinds of spiders"
+  ],
+  "birds": {
+    "species_count": 72,
+    "resident": [
+      {
+        "name": "Brahminy Kite",
+        "scientific": "Haliastur indus"
+      },
+      {
+        "name": "White-breasted Waterhen",
+        "scientific": "Amaurornis phoenicurus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Common Redshank",
+        "scientific": "Tringa totanus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Greenshank",
+        "scientific": "Tringa nebularia",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Marsh Sandpiper",
+        "scientific": "Tringa stagnatilis",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Garganey",
+        "scientific": "Spatula querquedula",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/kerala/kochi/mangalavanam-bird-sanctuary",
+      "https://en.wikipedia.org/wiki/Mangalavanam_Bird_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is published.",
+    "best_months": [
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/kerala/kochi/mangalavanam-bird-sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Main gate, behind the High Court",
+      "lat": 9.989,
+      "lng": 76.273,
+      "zones": [
+        "Walking path and watchtower"
+      ],
+      "nearest_railway": {
+        "name": "Ernakulam Junction",
+        "code": "ERS",
+        "distance_km": null
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Cochin International",
+        "iata": "COK",
+        "distance_km": null
+      },
+      "highway": "Dr Salim Ali Road, Kochi",
+      "nearest_town": "Kochi (in the city)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Just walk in during opening hours. No booking is needed.",
+    "slots": [
+      {
+        "name": "Daytime visit",
+        "time": "10:00–17:00",
+        "months": "All year, best from mid-January to early March",
+        "note": "The watchtower gives a view over the whole sanctuary."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "Reports differ. Some say entry is free, others say about ₹10. Carry a phone for online payment and some small change.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Kerala Forest and Wildlife Department",
+      "note": "There is no online booking. Pay or sign in at the gate.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.incredibleindia.gov.in/en/kerala/kochi/mangalavanam-bird-sanctuary",
+      "https://www.keralatourism.org/ecotourism/destinations/mangalavanam-bird-sanctuary"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Keep your voice low",
+    "Do not disturb the bats and birds",
+    "Stay on the path",
+    "Take all plastic back with you"
+  ],
+  "confidence_notes": "Most guides say the gate is open from 10 am to 5 pm, but some say 9 am to 6 pm, so arrive between 10 and 5. We could not confirm the entry fee or whether there is a weekly holiday. The place is very small, and bird numbers change a lot with the season.",
+  "research_notes": "IUCN categories, scientific names and migrant months follow the finished records and were not each confirmed for this place. POSITION: Wikipedia 9.98886/76.27282, and Incredible India 9.98894/76.2725; central Kochi, Ernakulam district. HOURS, best season, station and airport from Incredible India (read). FEE: conflicting, from visitor pages: free with a register, or about Rs 10, one saying online payment only. A listing shows phone 0484 239 7070, too weak to publish. Herons, egrets, kingfishers, terns and darters are named on Incredible India without exact species, so they are not in the list. AREA 2.74 ha. Two mammals named in a study, painted bat and dusky palm squirrel, left out for space. Roosting and nesting details kept out on purpose. Ernakulam Town or the old terminus may be closer than Ernakulam Junction. No 2025-26 closure found. Other listings give closing at 18:00.\nCHECK 2027-01-01:\n- Kerala Tourism page opened: confirms the place, the mammals and mid-January to early March. It gives no hours, fee or entry rule, so not marked verified.\n- Hours differ between guides (10 to 5, or 9 to 6); warning added.\n- Pintail and garganey are named by Incredible India. Redshank, greenshank and marsh sandpiper come from Wikipedia.\n- No 2025 or 2026 closure found."
+}

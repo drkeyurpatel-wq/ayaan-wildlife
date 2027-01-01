@@ -1,0 +1,122 @@
+{
+  "slug": "rajauli",
+  "name": "Rajauli Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Bihar",
+  "districts": [
+    "Nawada"
+  ],
+  "center": {
+    "lat": 24.62,
+    "lng": 85.56
+  },
+  "area_sq_km": 27.27,
+  "established": 2019,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Rajauli Wildlife Sanctuary"
+    }
+  ],
+  "access": {
+    "status": "unclear",
+    "note": "Nothing confirms that visitors are let in. Ask the forest office in Nawada. For a family outing, Kakolat Waterfall in the same district is open to visitors."
+  },
+  "summary": "A small block of hill forest in south Nawada, right on the Jharkhand border. It joins Koderma Wildlife Sanctuary, and the two were one forest before the states split. Deer and sloth bears are listed for it. It has no known visitor entrance, tickets or trails.",
+  "forest_types": [
+    "dry_deciduous"
+  ],
+  "forest_notes": "Dry forest on the hills where the Bihar plains meet the Koderma plateau.",
+  "flagship_species": [
+    "Sloth Bear"
+  ],
+  "mammals": [
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": []
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": null,
+    "best_months": [],
+    "weekly_closure": null,
+    "sources": []
+  },
+  "gates": [
+    {
+      "name": "Rajauli town",
+      "lat": null,
+      "lng": null,
+      "zones": [],
+      "nearest_railway": {
+        "name": "Koderma Junction",
+        "code": "KQR",
+        "distance_km": null
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Gaya",
+        "iata": "GAY",
+        "distance_km": null
+      },
+      "highway": "NH 20 (old NH 31), the Patna to Ranchi road",
+      "nearest_town": "Rajauli"
+    }
+  ],
+  "safari": {
+    "types": [],
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Bihar Department of Environment, Forest and Climate Change, Nawada Forest Division",
+      "note": "There is nothing to book. Ask the Divisional Forest Officer in Nawada if you have a special reason to visit.",
+      "online": false,
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rajauli_Wildlife_Sanctuary",
+      "https://advocategandhi.com/rajouli-wildlife-sanctuary-gets-an-ecological-shield-understanding-the-2026-eco-sensitive-zone-notification/",
+      "https://tourism.bihar.gov.in/en/destinations/nawada/kakolat-waterfall",
+      "https://www.prabhatkhabar.com/state/bihar/nawada/rajauli-sanctuary-illegal-mining-forest-destruction"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Do not enter the forest without permission",
+    "Do not stop on the steep hill road",
+    "Drive slowly, as animals cross"
+  ],
+  "confidence_notes": "The map pin comes from one online source. News reports tell of illegal mining inside the forest, so do not go in on your own. Kakolat Waterfall is listed as open from 9 am to 6 pm with a ₹10 ticket. Strong water in the rains can close its pool. The highway between Rajauli and Koderma is steep with many trucks, so drive it in daylight.",
+  "research_notes": "POSITION: Wikipedia 24.6167,85.5567, on the hills south-east of Rajauli town near the state border. YEAR: list and infobox 2019; Wikipedia's text says 2010. NAME: officially Rajauli or Rajouli (Nawada) Wildlife Sanctuary. ESZ final notification 7 January 2026 reported by one legal blog, not checked against the gazette; the Bihar site lists the draft. HIGHWAY widening inside the sanctuary appears in a forest clearance file. ANIMALS from Wikipedia only. Kakolat details from https://tourism.bihar.gov.in/en/destinations/nawada/kakolat-waterfall . Road number: sources say NH-31, now NH 20. Forest type inferred from the adjoining Koderma forest. Pool closures in rain: general caution. CHECKED 1 JANUARY 2027:\n- Access stays unclear: no visitor entry found.\n- News of illegal mining with explosives and machines inside the sanctuary added (Prabhat Khabar, undated in what was seen).\n- Animals rest on Wikipedia only, so the summary says listed.\n- Kakolat hours and ticket match Bihar Tourism.\n- Said that the position rests on one source."
+}

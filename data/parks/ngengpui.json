@@ -1,0 +1,273 @@
+{
+  "slug": "ngengpui",
+  "name": "Ngengpui Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Key Biodiversity Area"
+  ],
+  "state": "Mizoram",
+  "districts": [
+    "Lawngtlai"
+  ],
+  "center": {
+    "lat": 22.48,
+    "lng": 92.82
+  },
+  "area_sq_km": 110,
+  "established": 1997,
+  "summary": "Ngengpui is a low, warm rainforest in the far south of Mizoram, with giant gurjan trees. It has a small number of wild elephants, along with gibbons and many hornbills. It lies near the borders with Bangladesh and Myanmar. Entry rules are not published, so ask the forest office first.",
+  "access": {
+    "status": "unclear",
+    "note": "No entry rule is published. Ask the Chhimtuipui Wildlife Division in Lawngtlai whether you can visit, and if the border area is calm."
+  },
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Ngengpui Wildlife Sanctuary"
+    }
+  ],
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen"
+  ],
+  "forest_notes": "Low rainforest along the Ngengpui river, with very tall gurjan trees and bamboo.",
+  "flagship_species": [
+    "Asian Elephant",
+    "Oriental Pied Hornbill"
+  ],
+  "mammals": [
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN"
+    },
+    {
+      "name": "Western Hoolock Gibbon",
+      "scientific": "Hoolock hoolock",
+      "iucn": "EN"
+    },
+    {
+      "name": "Phayre's Leaf Monkey",
+      "scientific": "Trachypithecus phayrei",
+      "iucn": "EN"
+    },
+    {
+      "name": "Bengal Slow Loris",
+      "scientific": "Nycticebus bengalensis",
+      "iucn": "EN"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Clouded Leopard",
+      "scientific": "Neofelis nebulosa",
+      "iucn": "VU"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Asian Small-clawed Otter",
+      "scientific": "Aonyx cinereus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Hairy-footed Flying Squirrel",
+      "scientific": "Belomys pearsonii",
+      "iucn": "DD"
+    }
+  ],
+  "reptiles_and_others": [
+    "Bent-toed geckos",
+    "Tree frogs"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "White-cheeked Partridge",
+        "scientific": "Arborophila atrogularis"
+      },
+      {
+        "name": "Grey Peacock-Pheasant",
+        "scientific": "Polyplectron bicalcaratum"
+      },
+      {
+        "name": "Malayan Night Heron",
+        "scientific": "Gorsachius melanolophus"
+      },
+      {
+        "name": "Oriental Dwarf Kingfisher",
+        "scientific": "Ceyx erithaca"
+      },
+      {
+        "name": "Great Eared-nightjar",
+        "scientific": "Lyncornis macrotis"
+      },
+      {
+        "name": "Red-headed Trogon",
+        "scientific": "Harpactes erythrocephalus"
+      },
+      {
+        "name": "Black-backed Forktail",
+        "scientific": "Enicurus immaculatus"
+      },
+      {
+        "name": "Vernal Hanging Parrot",
+        "scientific": "Loriculus vernalis"
+      },
+      {
+        "name": "Great Slaty Woodpecker",
+        "scientific": "Mulleripicus pulverulentus"
+      },
+      {
+        "name": "Black Baza",
+        "scientific": "Aviceda leuphotes"
+      },
+      {
+        "name": "White-crested Laughingthrush",
+        "scientific": "Garrulax leucolophus"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": [
+      "https://www.keybiodiversityareas.org/site/factsheet/18322",
+      "https://mizoramtourism.com/top-destination/108"
+    ]
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": "No official dates are published. The monsoon brings heavy rain, and landslides can cut the main road.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ngengpui_Wildlife_Sanctuary",
+      "https://theprint.in/india/mizoram-govt-urges-tourists-to-defer-travel-as-heavy-rain-causes-inundation-landslides/2985037/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Lawngtlai (wildlife office and last big town)",
+      "lat": null,
+      "lng": null,
+      "zones": [],
+      "nearest_railway": {
+        "name": "Sairang (Aizawl)",
+        "code": "SANG",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Silchar",
+        "code": "SCL",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Lengpui (Aizawl)",
+        "iata": "AJL",
+        "distance_km": null
+      },
+      "highway": "NH 2 from Aizawl to Lawngtlai (older maps say NH 54), then hill roads",
+      "nearest_town": "Lawngtlai. Aizawl is about 313 km away"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [],
+    "prices": [
+      {
+        "item": "Mizoram Inner Line Permit, applied online, up to 15 days",
+        "indian_inr": 350,
+        "foreigner_inr": null,
+        "note": "For Indian visitors from outside the state. Check the amount on ilp.mizoram.gov.in.",
+        "as_of": "September 2026 travel magazine"
+      },
+      {
+        "item": "Sanctuary entry",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "No official fee is published. Ask the forest office.",
+        "as_of": null
+      }
+    ],
+    "extra_costs": "A hired car, a local guide and all your food are extra. Foreign visitors also pay for a Protected Area Permit. A news report in October 2026 gave the fee as ₹4,000.",
+    "advance_booking_window": null,
+    "first_step": "Ask the wildlife office in Lawngtlai whether visits are allowed, then get your Inner Line Permit.",
+    "booking": {
+      "official_url": null,
+      "authority": "Chhimtuipui Wildlife Division, Lawngtlai (Mizoram Forest Department)",
+      "note": "There is no online booking. Ask the wildlife office in Lawngtlai about a visit and a guide. Indians from outside Mizoram need an Inner Line Permit, so apply on ilp.mizoram.gov.in before you travel. Foreigners need a Protected Area Permit, applied for on indianfrro.gov.in after reaching India.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://mizoramtourism.com/top-destination/108",
+      "https://en.wikipedia.org/wiki/Ngengpui_Wildlife_Sanctuary",
+      "https://www.keybiodiversityareas.org/site/factsheet/18322",
+      "https://forest.mizoram.gov.in/page/chhimtuipui-wildlife-division-lawngtlai",
+      "https://lawngtlai.nic.in/places-of-interest/",
+      "https://eastmojo.com/mizoram/2026/09/08/mizoram-lawngtlai-bars-refugees-from-renting-homes/",
+      "https://mizoramtourism.com/about/4",
+      "https://curlytales.com/india/travel/world-tourism-day-places-in-india-that-require-inner-line-permit-how-to-apply/",
+      "https://eastmojo.com/news/2026/10/06/eastmojo-exclusive-confusion-over-pap-is-ruining-foreigners-trips-to-mizoram/"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Tourist Lodge, Lawngtlai",
+        "address": "Electric Veng, Lawngtlai",
+        "phone": "+91 98627 32626",
+        "website": "https://mizoramtourism.com/booking",
+        "note": "State tourism lodge, about 66 km from the sanctuary."
+      }
+    ],
+    "sources": [
+      "https://lawngtlai.nic.in/where-to-stay/",
+      "https://tourism.mizoram.gov.in/post/mandatory-booking-of-tourist-lodges",
+      "https://mizoramtourism.com/top-destination/108"
+    ]
+  },
+  "rules": [
+    "Carry your permits and photo ID",
+    "Walk only with forest staff or a local guide",
+    "Do not go near the international border",
+    "Keep quiet and never play calls to gibbons or birds",
+    "Take all your rubbish back with you",
+    "Give elephants plenty of room and follow the guide"
+  ],
+  "confidence_notes": "No official hours or fees are published, and the best months come from general guides. In July 2026 a landslide cut the highway in Lunglei and stranded about 200 travellers. Border rules in Lawngtlai district change with events across the border, so ask just before you leave.",
+  "research_notes": "Position is the KBA centre 22.4833, 92.8203; Wikipedia gives 22.431, 92.775, about 7 km away; both are in Lawngtlai district. Established 1997 on the list, 1991 on Wikipedia. State tourism page: 313 km from Aizawl, nearest tourist lodge 66 km, 200 m. Permission: Wikipedia tells visitors to go through forest offices, and the same division issues permits for Phawngpui; no Ngengpui permit page was read. Lawngtlai had a 3 km night movement limit at the Bangladesh border in August 2024, not known to be in force. September 2026 orders there concern refugees and foreigners after 8 pm, so foreigners should ask. Statewide permit, fee and railway facts are reused from the finished Mizoram guides. IUCN statuses and scientific names are general reference knowledge. CHECKED 1 JANUARY 2027:\n- Access changed from permission to unclear: only Wikipedia's general advice supports a permit, and no official rule was found.\n- Open months removed; October to April kept as best months, as Wikipedia gives them for this place.\n- Lodge phone matches the Lawngtlai district website.\n- Positions 22.48, 92.82 (BirdLife) and 22.43, 92.77 (Wikidata) agree within 0.06 degree.\n- The eco-sensitive zone notification and the state forest page could not be opened, so the position was compared with other sources only."
+}

@@ -1,0 +1,220 @@
+{
+  "slug": "yedsi-ramling-ghat",
+  "name": "Yedsi Ramling Ghat Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Maharashtra",
+  "districts": [
+    "Dharashiv",
+    "Solapur"
+  ],
+  "center": {
+    "lat": 18.3,
+    "lng": 75.94
+  },
+  "area_sq_km": 22.38,
+  "established": 1997,
+  "summary": "Low forested hills of the Balaghat range, around the Ramling Shiva temple near Yedshi. Families come for the temple, its many monkeys and a nearby waterfall. Leopards, wolves and blackbuck also live here. There is no safari.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Dry hill forest with teak, salai, khair, palas and sandalwood, mixed with scrub and grass.",
+  "flagship_species": [
+    "Indian Leopard",
+    "Indian Peafowl"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    },
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Wolf",
+      "scientific": "Canis lupus pallipes",
+      "iucn": "VU"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN"
+    }
+  ],
+  "reptiles_and_others": [
+    "Monitor lizard"
+  ],
+  "birds": {
+    "species_count": 100,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": [
+      "https://thefederal.com/category/states/west/maharashtra/tiger-travels-450km-yedshi-ramling-ghat-sanctuary-205497",
+      "https://moef.gov.in/uploads/2017/06/SO%203227(E)%5B23.11.2015%5D%20Draft%20notification%20declaring%20Eco-sensitive%20Zone%20around%20the%20Yedsi%20Ramling%20Wildlife%20Sanctuary%20%20in%20the%20state%20of%20Maharashtra.pdf"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": null,
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yedsi_Ramling_Ghat_Wildlife_Sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Ramling temple road, near Yedshi",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Ramling temple"
+      ],
+      "nearest_railway": {
+        "name": "Yedshi",
+        "code": null,
+        "distance_km": 5
+      },
+      "major_railway": null,
+      "nearest_airport": null,
+      "highway": "Latur–Barshi road",
+      "nearest_town": "Yedshi (Dharashiv city is about 20 km away)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Visiting hours",
+        "time": "Sunrise to sunset",
+        "months": "All year",
+        "note": "Not from an official page."
+      }
+    ],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Maharashtra Forest Department, Range Forest Officer (Wildlife), Yedshi",
+      "note": "No booking is needed for the temple as far as we know. To go anywhere beyond the temple, ask the wildlife range office in Yedshi first.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yedsi_Ramling_Ghat_Wildlife_Sanctuary",
+      "https://thefederal.com/category/states/west/maharashtra/tiger-travels-450km-yedshi-ramling-ghat-sanctuary-205497",
+      "https://moef.gov.in/uploads/2017/06/SO%203227(E)%5B23.11.2015%5D%20Draft%20notification%20declaring%20Eco-sensitive%20Zone%20around%20the%20Yedsi%20Ramling%20Wildlife%20Sanctuary%20%20in%20the%20state%20of%20Maharashtra.pdf",
+      "https://marathwadatourism.com/en/?p=3645",
+      "https://www.deccanherald.com/india/biodiversity-boost-tiger-travels-over-400-kms-in-maharashtra-4131077"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Yedshi forest rest house",
+        "address": "Yedshi, Dharashiv district, Maharashtra",
+        "phone": null,
+        "website": null,
+        "note": "Ask the wildlife range office in Yedshi about rooms."
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yedsi_Ramling_Ghat_Wildlife_Sanctuary"
+    ]
+  },
+  "rules": [
+    "Keep to the temple road and paths. Do not walk into the forest.",
+    "Keep children close and go back before dark.",
+    "Do not feed the monkeys."
+  ],
+  "confidence_notes": "We could not confirm an entry fee, and the visiting hours are not from an official page. A young male tiger was first seen here in December 2024. He roams over five districts and may be far away. He has killed cattle, but we know of no attack on people. Go by daylight and keep to the temple paths.",
+  "research_notes": "Position: Wikipedia 18.305, 75.94, which sits inside the ring of villages in the 2015 draft eco-sensitive zone notification (18.26 to 18.35 N, 75.90 to 75.98 E). Gazette area 2,237.5 ha, 23 May 1997. Villages in the notification include Barshi taluka (Solapur district), so Solapur is listed second; the national list gives Osmanabad (now Dharashiv) only. Hours, all-year access, station distance and rest house are from Wikipedia, which cites state pages no longer online. Left open because the temple is a known pilgrim place reached through the sanctuary; no official visitor rule was found. Bird count of 100 is a round figure from news and an impact report. Tiger: from Tipeshwar, capture effort January to April 2025 failed, no attacks on people reported (The Federal, September 2025); later reports to August 2026 place him in other hills and possibly returning. Sloth bear, sambar, nilgai and chinkara are named by The Federal or Wikipedia but not the notification; sloth bear left out as doubtful. Barking deer is from Wikipedia and The Federal. Langur is inferred: the notification says only large numbers of monkeys, so the species needs checking. Yedshi station code not found. Rules are general safety advice, not a published list. Best months: source says October to June, narrowed here to the cooler months. Checked 1 Jan 2027: Tiger news updated from Deccan Herald, 1 Sept 2026: he moves over five districts, killed cattle on 13 Aug 2026 and was thought to be heading towards Naldurg and Yedshi; short alert added to match. Langur removed, as sources say only monkeys. Tiger sighting chance removed, as no source gives one. Best months set to the sourced October to June.",
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Yedsi Ramling Ghat Wildlife Sanctuary"
+    }
+  ],
+  "alert": "A wild tiger roams this part of Maharashtra. In late August 2026 forest officials thought he was moving towards Yedshi. Stay on the temple paths and ask the wildlife office in Yedshi about any warning."
+}

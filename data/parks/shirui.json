@@ -1,0 +1,257 @@
+{
+  "slug": "shirui",
+  "name": "Shirui National Park",
+  "type": "national_park",
+  "designations": [
+    "Next to Shiroi Community Forest Important Bird Area",
+    "Also spelled Shiroi and Sirohi"
+  ],
+  "state": "Manipur",
+  "districts": [
+    "Ukhrul"
+  ],
+  "center": {
+    "lat": 25.13,
+    "lng": 94.42
+  },
+  "area_sq_km": 41,
+  "established": 1982,
+  "summary": "Shirui is the hill home of the Shirui lily, a pale pink flower that grows wild nowhere else on earth. In normal times families walk up Shirui Kashong peak, about 2,835 m high, to see it bloom in late May and early June. There is no jeep safari. The hill is also known for rare pheasants. Ukhrul district has seen serious violence in 2026, so this is a park to read about now and visit when peace returns.",
+  "alert": "Do not plan a trip here for now. Travellers were shot dead on the road from Imphal to Ukhrul in 2026, most recently on 13 November, and seven people were killed in an ambush in neighbouring Kamjong district on 28 December.",
+  "access": {
+    "status": "unclear",
+    "note": "In normal times anyone could walk up the hill. We could not confirm that visitors are let in now. Ask the Ukhrul district administration and wait for a clear yes."
+  },
+  "covers": [
+    {
+      "kind": "national_park",
+      "name": "Shiroi National Park"
+    }
+  ],
+  "forest_types": [
+    "montane_temperate",
+    "semi_evergreen",
+    "grassland"
+  ],
+  "forest_notes": "Thick forest on the lower slopes, cooler hill forest above, and open grassy slopes near the top where the lilies grow.",
+  "flagship_species": [
+    "Shirui Lily",
+    "Mrs Hume's Pheasant"
+  ],
+  "mammals": [
+    {
+      "name": "Stump-tailed Macaque",
+      "scientific": "Macaca arctoides",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Western Hoolock Gibbon",
+      "scientific": "Hoolock hoolock",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Bengal Slow Loris",
+      "scientific": "Nycticebus bengalensis",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Dhole",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU",
+      "sighting_chance": "rare"
+    }
+  ],
+  "reptiles_and_others": [
+    "Butterflies",
+    "Hill frogs"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Mrs Hume's Pheasant",
+        "scientific": "Syrmaticus humiae"
+      },
+      {
+        "name": "Blyth's Tragopan",
+        "scientific": "Tragopan blythii"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Amur Falcon",
+        "scientific": "Falco amurensis",
+        "kind": "passage_migrant",
+        "months_present": [
+          10,
+          11
+        ],
+        "comes_from": "Eastern Siberia and northern China, on the way to southern Africa",
+        "flyway": "Asian–East African Flyway"
+      }
+    ],
+    "best_birding_months": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shirui_National_Park",
+      "https://datazone.birdlife.org/site/factsheet/shiroi-community-forest-iba-india",
+      "https://www.thesangaiexpress.com//Encyc/2026/5/19/ukhrul-may-19-a-total-of-73-distinct-bird-species-were-identified-and-803-individual-birds-were-recorded-durin.html",
+      "https://ukhrultimes.com/rare-sighting-of-manipurs-state-bird-boosts-conservation-hopes-in-shirui/",
+      "https://thehansindia.com/news/national/manipurs-shirui-village-bans-hunting-of-animals-for-three-years-protects-migratory-amur-falcons-835593"
+    ]
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": "In normal times the lilies bloom from late May to mid-June. July to September brings heavy rain and slippery trails. The security situation can stop travel in any month.",
+    "best_months": [],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://ukhrul.nic.in/tourist-place/shirui-hill/",
+      "https://en.wikipedia.org/wiki/Shirui_Lily_Festival",
+      "https://en.wikivoyage.org/wiki/Sirohi_National_Park"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Shirui village (start of the walk to the peak)",
+      "lat": 25.13,
+      "lng": 94.42,
+      "zones": [
+        "Shirui Kashong peak"
+      ],
+      "nearest_railway": {
+        "name": "Jiribam",
+        "code": "JRBM",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Dimapur",
+        "code": "DMV",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Imphal (Bir Tikendrajit International)",
+        "iata": "IMF",
+        "distance_km": null
+      },
+      "highway": "NH 202 from Imphal to Ukhrul, then local road",
+      "nearest_town": "Ukhrul (18 km). Imphal is 97 km away"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Walk to Shirui Kashong peak",
+        "time": null,
+        "months": "Late May to mid-June for lilies",
+        "note": "Only when the area is safe. The climb is steep, so start early, carry rain jackets and be down well before dark."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry to the hill, per person",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "No official fee is published. Unofficial websites disagree: most say it is free, and one says ₹50 for Indians and ₹500 for foreigners.",
+        "as_of": null
+      },
+      {
+        "item": "Manipur temporary Inner Line Permit, 30 days",
+        "indian_inr": 100,
+        "foreigner_inr": null,
+        "note": "For Indian visitors from outside the state. An older notice on the same site says 15 days, so check the dates on your permit.",
+        "as_of": "Official permit site, undated"
+      }
+    ],
+    "extra_costs": "Car hire, a local guide and food are extra.",
+    "advance_booking_window": null,
+    "first_step": "Do not book yet. Ask the Ukhrul district administration if the road and the hill are safe, and wait for a clear yes.",
+    "booking": {
+      "official_url": null,
+      "authority": "Manipur Forest Department, Ukhrul district",
+      "note": "There is no online booking for the hill. Indians from outside Manipur need an Inner Line Permit from https://manipurilponline.mn.gov.in/. Foreign nationals need a Protected Area Permit, brought back in December 2024, and may only go to the places named on it.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://ukhrul.nic.in/tourist-place/shirui-hill/",
+      "https://manipurilponline.mn.gov.in/",
+      "https://manipurilponline.mn.gov.in/forms/temporary-permit-info.aspx",
+      "https://india-guide.in/destinations/ukhrul/timings/",
+      "https://travelsetu.com/guide/shirui-kashong-peak-tourism",
+      "https://www.tribuneindia.com/news/india/centre-reimposes-protected-area-permit-in-manipur",
+      "https://www.thehansindia.com/news/national/four-killed-as-suspected-militants-fire-at-cars-in-manipurs-ukhrul-1141775",
+      "https://ukhrultimes.com/manipur-at-least-seven-nagas-killed-in-ambush-along-kamjong-road-near-indo-myanmar-border/",
+      "https://assamtribune.com/north-east/manipurs-kamjong-ambush-naga-groups-on-edge-tnl-warns-of-extreme-measures-1624475",
+      "https://eastmojo.com/manipur/2026/11/11/manipur-crisis-forces-ukhrul-kamjong-residents-onto-treacherous-village-roads/",
+      "https://newsonair.gov.in/manipur-2-civilians-killed-in-ambush-by-suspected-armed-militants-on-nh-202/",
+      "https://aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur",
+      "https://www.outlooktraveller.com/News/manipur-cracks-down-on-illegal-entry-into-reserved-forestsheres-what-that-means",
+      "https://eastmojo.com/manipur/2026/07/23/endangered-dhole-recorded-for-first-time-in-manipurs-shirui-forests/",
+      "https://nenow.in/north-east-news/manipur-asiatic-black-bear-captured-on-camera-in-ukhrul-after-years.html",
+      "https://www.ifp.co.in/6346/uncertainty-shrouds-shirui-national-park-even-after-almost-40-years",
+      "https://thesangaiexpress.com/Encyc/2022/9/20/IMPHAL-Sep-20-The-Shirui-Village-Authority-SVA-has-written-to-the-State-Government-to-recall-a.html"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [
+      {
+        "name": "25 Degree North Hotel",
+        "address": "Ukhrul town",
+        "phone": null,
+        "website": null,
+        "note": "On the state tourism list. Check that it is open."
+      },
+      {
+        "name": "Hotel Zingran",
+        "address": "Phungreitang, Ukhrul",
+        "phone": null,
+        "website": null,
+        "note": "Town hotel named on the district site."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Shalom Lodge",
+        "address": "Ukhrul",
+        "phone": "+91 96120 04406",
+        "website": null,
+        "note": "Small bed and breakfast with 6 rooms on the state tourism list."
+      }
+    ],
+    "sources": [
+      "https://ukhrul.nic.in/accommodation/",
+      "https://manipurtourism.gov.in/find-accommodation/"
+    ]
+  },
+  "rules": [
+    "Never pick, dig up or step on the lilies",
+    "Stay on the footpath",
+    "Take all your rubbish back down",
+    "Carry permits and photo ID",
+    "Follow every instruction from the police and village leaders"
+  ],
+  "confidence_notes": "The trouble has continued through 2026, with ambushes, road blockades and curfews. Check official travel advice and ask the Ukhrul district administration before making any plan. The park was proposed in 1982, but reports up to 2022 said land rights were not settled and Shirui village objected. Entry fee and visiting hours are not confirmed. The map pin marks Shirui village. Hotels may be closed.",
+  "research_notes": "Security timeline 2026: clashes at Litan from early February with curfew and a five-day internet ban; NH 202 ambush 18 April; blockades April and July; NH 202 shutdown call October; firing 4 November; four killed 13 November near New Heaven; seven killed 28 December on the Kamjong-Chatric road (Kamjong was carved out of Ukhrul). No government order closing the park to visitors was found. No statement found on the 2026 lily festival having been held; the state tourism page only listed May 2026. The 2025 festival ran 20-24 May. Lily bloom: last week of May to second week of June (Wikipedia), May and June (district site), mid-May (others). Wikipedia's coordinate for the park (24 13 51 N) is near Moreh and wrong, so Shirui village is used for centre and gate. Peak height 2,835 m (district, Wikipedia), 2,986 m in one report. Area 41.30 sq km; some papers say the park was only proposed and local land claims exist. Tiger on Wikipedia left out. Mammals are from the BirdLife page for the adjoining Shiroi community forest (leopard, wild dog, hoolock gibbon, stump-tailed macaque, slow loris); barking deer is general knowledge. A May 2026 census counted 73 bird species at Shirui and Phangrei; the list was not seen, so grey sibia, barbets, eagles, pipit and flycatcher are general knowledge. Ukhrul hotel numbers on a private blog were not used. Imphal to Ukhrul rail and air distances not stated. The Jiribam-Imphal line may have opened further since. Scientific names, IUCN statuses, some common birds, migrant months and origins, station and airport codes and highway numbers come from general reference knowledge unless a source is named here. Checked 31 Dec 2026: Centre is about 1 km from Wikipedia's point for Shirui village (25.129, 94.419). Attacks of 13 November (Imphal-Ukhrul road) and 28 December (Kamjong-Chatric road) confirmed in several papers; others on the Ukhrul road were 18 April, 29 May and 6 July. Alert kept. Permit Rs 100 for 30 days confirmed on the state permit site. Shalom Lodge number confirmed on the state tourism list. The mammal list of the adjoining forest could not be seen again, so all stay \"rare\". 2026 lily festival still not confirmed. Checked 1 January 2027: the 28 December Kamjong attack is confirmed by several national papers; prohibitory orders in Kamjong. Official list spells it Shiroi. Access set to unclear because of the security situation and the July 2025 rule on prior permission for treks in reserved forests, which may or may not cover the park. Second check 1 January 2027: No order opening or closing the hill and no confirmation of a 2026 festival found. Legal status: Imphal Free Press and Sangai Express (2021-22) call the park proposed, with settlement of rights pending and Shirui Village Authority asking for the notice to be recalled; it stays because the national list counts it. Wikipedia page still shows the wrong point near Moreh. Removed barking deer, grey sibia, two barbets, two eagles, pipit, flycatcher and best birding months: no source for this hill. Added Asiatic black bear (camera trap, NE Now); dhole confirmed by camera trap (EastMojo, July 2026)."
+}

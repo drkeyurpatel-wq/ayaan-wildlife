@@ -1,0 +1,297 @@
+{
+  "slug": "kanawar",
+  "name": "Kanwar Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area (BirdLife)",
+    "Key Biodiversity Area"
+  ],
+  "state": "Himachal Pradesh",
+  "districts": [
+    "Kullu"
+  ],
+  "center": {
+    "lat": 31.98,
+    "lng": 77.36
+  },
+  "area_sq_km": 107.29,
+  "established": 1954,
+  "summary": "Mountain sanctuary above Kasol in the Parvati valley, also spelled Kanawar, and known for its Himalayan tahr. There is no jeep safari. The usual visit is the forest walk beside the stream from Kasol to Grahan village, 4 to 6 hours uphill, best for older children who walk well.",
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Kanwar Wildlife Sanctuary"
+    }
+  ],
+  "forest_types": [
+    "montane_temperate",
+    "alpine"
+  ],
+  "forest_notes": "Deodar, pine, fir and oak forest, then birch, alpine meadow and snow, from about 1,800 m to over 4,800 m.",
+  "flagship_species": [
+    "Himalayan Tahr",
+    "Western Tragopan",
+    "Cheer Pheasant"
+  ],
+  "mammals": [
+    {
+      "name": "Himalayan Tahr",
+      "scientific": "Hemitragus jemlahicus",
+      "iucn": "NT"
+    },
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT"
+    },
+    {
+      "name": "Himalayan Serow",
+      "scientific": "Capricornis sumatraensis thar",
+      "iucn": "VU"
+    },
+    {
+      "name": "Bharal (Blue Sheep)",
+      "scientific": "Pseudois nayaur",
+      "iucn": "LC"
+    },
+    {
+      "name": "Asiatic (Siberian) Ibex",
+      "scientific": "Capra sibirica",
+      "iucn": "NT"
+    },
+    {
+      "name": "Himalayan Musk Deer",
+      "scientific": "Moschus leucogaster",
+      "iucn": "EN"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Himalayan Brown Bear",
+      "scientific": "Ursus arctos isabellinus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Snow Leopard",
+      "scientific": "Panthera uncia",
+      "iucn": "VU"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    },
+    {
+      "name": "Himalayan Wolf",
+      "scientific": "Canis lupus chanco",
+      "iucn": "VU"
+    },
+    {
+      "name": "Red Fox",
+      "scientific": "Vulpes vulpes",
+      "iucn": "LC"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Yellow-throated Marten",
+      "scientific": "Martes flavigula",
+      "iucn": "LC"
+    },
+    {
+      "name": "Masked Palm Civet",
+      "scientific": "Paguma larvata",
+      "iucn": "LC"
+    },
+    {
+      "name": "Red Giant Flying Squirrel",
+      "scientific": "Petaurista petaurista",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 80,
+    "resident": [
+      {
+        "name": "Western Tragopan",
+        "scientific": "Tragopan melanocephalus"
+      },
+      {
+        "name": "Cheer Pheasant",
+        "scientific": "Catreus wallichii"
+      },
+      {
+        "name": "Yellow-billed Blue Magpie",
+        "scientific": "Urocissa flavirostris"
+      },
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus"
+      },
+      {
+        "name": "Long-tailed Minivet",
+        "scientific": "Pericrocotus ethologus"
+      },
+      {
+        "name": "Common Hoopoe",
+        "scientific": "Upupa epops"
+      },
+      {
+        "name": "Black Kite",
+        "scientific": "Milvus migrans"
+      },
+      {
+        "name": "Rose-ringed Parakeet",
+        "scientific": "Psittacula krameri"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": [
+      "https://www.keybiodiversityareas.org/site/factsheet/18155",
+      "https://en.wikipedia.org/wiki/Kanwar_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "closed_period": "No official closing dates found. July and August can bring cloudbursts and landslides, and snow covers the trail in winter.",
+    "best_months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://travelcoffee.in/blog/grahan-village-trek-from-kasol"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Kasol (wildlife range office and Grahan trail)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Grahan Nala forest walk",
+        "Grahan village"
+      ],
+      "nearest_railway": {
+        "name": "Joginder Nagar (narrow gauge)",
+        "code": "JDNX",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Chandigarh Junction",
+        "code": "CDG",
+        "distance_km": 270
+      },
+      "nearest_airport": {
+        "name": "Kullu–Manali Airport, Bhuntar",
+        "iata": "KUU",
+        "distance_km": 30
+      },
+      "highway": "NH 3 to Bhuntar, then about 30 km on the Manikaran road to Kasol",
+      "nearest_town": "Kasol"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Ask at the wildlife range office in Kasol about entry and the trail, and find a local guide.",
+    "slots": [
+      {
+        "name": "Walk from Kasol to Grahan village",
+        "time": null,
+        "months": "March to June and September to November",
+        "note": "It takes 4 to 6 hours uphill, so start early. Plan a night in Grahan and take a guide if you have children with you."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person per day (first 3 days)",
+        "indian_inr": 300,
+        "foreigner_inr": 600,
+        "note": "Statewide rate for Himachal's parks and sanctuaries. School students pay half and under-fives go free. Phone photos are included.",
+        "as_of": "June 2026"
+      },
+      {
+        "item": "Entry, per person per day (after 3 days)",
+        "indian_inr": 500,
+        "foreigner_inr": 1000,
+        "note": "Same statewide rates.",
+        "as_of": "June 2026"
+      }
+    ],
+    "extra_costs": "The 2026 state rates also list ₹1,000 a day for a light vehicle and ₹2,000 for a heavy one. A professional still camera costs extra, so ask if yours counts. Guides, porters and local taxis are separate.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Divisional Forest Officer (Wildlife), Kullu, Himachal Pradesh Forest Department",
+      "note": "There is no online booking. Ask at the wildlife range office in Kasol about entry, fees, the trail and a guide before you walk in.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://eiacp.moef.gov.in/file/PA_Information_WLS1764326529117658.pdf",
+      "https://hpforest.gov.in/storage/files/1/pdf/Management%20Plan/Kanawar%20M%20Plan%20merged_compressed.pdf",
+      "https://www.keybiodiversityareas.org/site/factsheet/18155",
+      "https://en.wikipedia.org/wiki/Kanwar_Sanctuary",
+      "https://travelcoffee.in/blog/grahan-village-trek-from-kasol",
+      "https://www.etvbharat.com/en/state/visiting-himachals-wildlife-sanctuaries-and-national-parks-gets-costlier-under-new-rules-enn26061103669",
+      "https://www.southasiatraveljournal.com/himachal-pradesh-doubles-entry-fees-for-wildlife-sanctuaries/",
+      "https://spitiwildlifedivision.in/wp-content/uploads/2026/07/Permission-Proforma-1.pdf"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Village homestays, Grahan",
+        "address": "Grahan village, above Kasol, Kullu district",
+        "phone": null,
+        "website": null,
+        "note": "Simple rooms and home-cooked meals, about ₹300 to ₹600 a room in 2026. Cash only."
+      }
+    ],
+    "sources": [
+      "https://travelcoffee.in/blog/grahan-village-trek-from-kasol"
+    ]
+  },
+  "rules": [
+    "Start early and do not walk after dark",
+    "Stay off the trail in heavy rain",
+    "Respect village customs and ask before taking photos",
+    "Keep noise down",
+    "Carry all rubbish back to Kasol"
+  ],
+  "confidence_notes": "We could not confirm if a permit or fee is checked on the Grahan trail, so ask in Kasol and carry cash. There is no cash machine or phone signal in Grahan. Tell someone your plan before you leave.",
+  "research_notes": "Centre is the KBA point (31.9825, 77.3583), south of Kasol, Kullu district. The Wikipedia point 30.970, 77.196 is far to the south and wrong. National list spells it Kanwar; the state plan and KBA use Kanawar. Management plan 2020-21 to 2029-30 (read only as quoted passages): about 4,500 tourists a year, run by Kullu Wildlife Division, road from Bhuntar 30 km, Chandigarh 270 km, bridle path Kasol to Grahan, Joginder Nagar railhead, largest remaining tahr population by its own account, height to 5,056 m (KBA 4,833 m). Access treated as open on that visitor count and the published trail. Grahan details from a July 2026 guide that says permit rules are unclear; one-way distance about 8 to 10 km; rooms ₹300 to ₹600. A list of 80 bird species is in the KBA text. Wolf and ibex from the plan list. Palm civet shown as Masked Palm Civet, the hill species. A forest rest house in Kasol is on a state booking list that was not opened, so it is left out. No winter 2026 trekking order for Kullu was found. CHECK 1 January 2027: kept open: the state tourism text quoted on Wikipedia sends visitors to the wildlife range office in Kasol and recommends the walk up the Grahan stream, as well as the plan's visitor count. One travel site says a permit from the forest office is needed and another says none; the record already tells visitors to ask in Kasol first. No closure, missing walker or winter order for this trail found. No change to what visitors see."
+}

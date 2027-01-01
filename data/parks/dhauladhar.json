@@ -1,0 +1,300 @@
+{
+  "slug": "dhauladhar",
+  "name": "Dhauladhar Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Important Bird Area (BirdLife)",
+    "Key Biodiversity Area"
+  ],
+  "state": "Himachal Pradesh",
+  "districts": [
+    "Kangra"
+  ],
+  "center": {
+    "lat": 32.27,
+    "lng": 76.88
+  },
+  "area_sq_km": 982.96,
+  "established": 1994,
+  "summary": "Large, high mountain sanctuary in Kangra's Bhangal valleys, beyond Bir and Billing. There is no jeep safari, and people come to trek, so it suits fit walkers and older children. Triund and McLeod Ganj lie well to the west, outside it.",
+  "alert": "Kangra district has banned all trekking at 2,500 m and above since 20 December 2026, until further orders. That covers the high ground of this sanctuary.",
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Dhauladhar Wildlife Sanctuary"
+    }
+  ],
+  "forest_types": [
+    "montane_temperate",
+    "alpine"
+  ],
+  "forest_notes": "Oak and conifer forest in the lower valleys, then alpine pasture, rock and snow.",
+  "flagship_species": [
+    "Himalayan Monal",
+    "Himalayan Tahr",
+    "Asiatic Black Bear"
+  ],
+  "mammals": [
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Himalayan Brown Bear",
+      "scientific": "Ursus arctos isabellinus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Himalayan Tahr",
+      "scientific": "Hemitragus jemlahicus",
+      "iucn": "NT"
+    },
+    {
+      "name": "Asiatic (Siberian) Ibex",
+      "scientific": "Capra sibirica",
+      "iucn": "NT"
+    },
+    {
+      "name": "Himalayan Serow",
+      "scientific": "Capricornis sumatraensis thar",
+      "iucn": "VU"
+    },
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT"
+    },
+    {
+      "name": "Bharal (Blue Sheep)",
+      "scientific": "Pseudois nayaur",
+      "iucn": "LC"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    },
+    {
+      "name": "Snow Leopard",
+      "scientific": "Panthera uncia",
+      "iucn": "VU"
+    },
+    {
+      "name": "Red Fox",
+      "scientific": "Vulpes vulpes",
+      "iucn": "LC"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Yellow-throated Marten",
+      "scientific": "Martes flavigula",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Himalayan Monal",
+        "scientific": "Lophophorus impejanus"
+      },
+      {
+        "name": "Koklass Pheasant",
+        "scientific": "Pucrasia macrolopha"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Cheer Pheasant",
+        "scientific": "Catreus wallichii"
+      },
+      {
+        "name": "Hill Partridge",
+        "scientific": "Arborophila torqueola"
+      },
+      {
+        "name": "Chukar Partridge",
+        "scientific": "Alectoris chukar"
+      },
+      {
+        "name": "Snow Partridge",
+        "scientific": "Lerwa lerwa"
+      },
+      {
+        "name": "Himalayan Snowcock",
+        "scientific": "Tetraogallus himalayensis"
+      },
+      {
+        "name": "Bearded Vulture",
+        "scientific": "Gypaetus barbatus"
+      },
+      {
+        "name": "Golden Eagle",
+        "scientific": "Aquila chrysaetos"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": [
+      "https://www.keybiodiversityareas.org/site/factsheet/18149"
+    ]
+  },
+  "season": {
+    "open_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "closed_period": "Trekking at 2,500 m and above is banned from 20 December 2026 until further orders. Similar orders have come in earlier winters. July and August can bring heavy rain and landslides.",
+    "best_months": [
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.uniindia.com/north-india/himachal-kangra-trekking-ban/273362",
+      "https://www.incredibleindia.gov.in/en/himachal-pradesh/kangra/dhauladhar-wildlife-sanctuary"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Bir and Billing (trail by Rajgundha)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Rajgundha and Palachak trail",
+        "Bara Bhangal treks"
+      ],
+      "nearest_railway": {
+        "name": "Joginder Nagar (narrow gauge)",
+        "code": "JDNX",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Pathankot Cantt",
+        "code": "PTKC",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Kangra Airport, Gaggal",
+        "iata": "DHM",
+        "distance_km": null
+      },
+      "highway": "Road to Bir, then 14 km up to Billing. From there it is about 18 km on foot to the sanctuary",
+      "nearest_town": "Bir"
+    },
+    {
+      "name": "Multhan (Chhota Bhangal side)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Chhota Bhangal villages and trails"
+      ],
+      "nearest_railway": {
+        "name": "Joginder Nagar (narrow gauge)",
+        "code": "JDNX",
+        "distance_km": 40
+      },
+      "major_railway": {
+        "name": "Pathankot Cantt",
+        "code": "PTKC",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Kangra Airport, Gaggal",
+        "iata": "DHM",
+        "distance_km": null
+      },
+      "highway": "Mountain road from Joginder Nagar, about 40 km",
+      "nearest_town": "Barot"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Check if the winter trekking ban is still in force, then speak to a registered guide in Bir.",
+    "slots": [
+      {
+        "name": "Trek from Billing towards Rajgundha and Palachak",
+        "time": null,
+        "months": "April to June and September to November",
+        "note": "Start early and carry warm layers. Reaching the sanctuary and back takes more than one day."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person per day (first 3 days)",
+        "indian_inr": 300,
+        "foreigner_inr": 600,
+        "note": "Statewide rate for Himachal's parks and sanctuaries. School students pay half and under-fives go free. Phone photos are included.",
+        "as_of": "June 2026"
+      },
+      {
+        "item": "Entry, per person per day (after 3 days)",
+        "indian_inr": 500,
+        "foreigner_inr": 1000,
+        "note": "Same statewide rates.",
+        "as_of": "June 2026"
+      }
+    ],
+    "extra_costs": "The 2026 state rates also list ₹1,000 a day for a light vehicle and ₹2,000 for a heavy one. A professional still camera costs extra, so ask if yours counts. Guides, porters and local taxis are separate.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Divisional Forest Officer (Wildlife), Hamirpur, Himachal Pradesh Forest Department",
+      "note": "There is no online booking. Ask the wildlife range office in Bir about entry, fees and the trail, and take a registered local guide. For a winter trek anywhere in Kangra, check the district order first.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://eiacp.moef.gov.in/file/PA_Information_WLS1764326529117658.pdf",
+      "http://hpforest.gov.in/storage/files/1/pdf/Management%20Plan/Management%20Plan%20for%20Dhauladhar%20Wildlife%20Sanctuary.pdf",
+      "https://www.incredibleindia.gov.in/en/himachal-pradesh/kangra/dhauladhar-wildlife-sanctuary",
+      "https://www.uniindia.com/north-india/himachal-kangra-trekking-ban/273362",
+      "https://www.keybiodiversityareas.org/site/factsheet/18149",
+      "https://www.etvbharat.com/en/state/visiting-himachals-wildlife-sanctuaries-and-national-parks-gets-costlier-under-new-rules-enn26061103669",
+      "https://www.southasiatraveljournal.com/himachal-pradesh-doubles-entry-fees-for-wildlife-sanctuaries/",
+      "https://spitiwildlifedivision.in/wp-content/uploads/2026/07/Permission-Proforma-1.pdf"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Do not trek above 2,500 m while the winter ban is in force",
+    "Go in a group with a local guide",
+    "Tell someone your route and return time",
+    "Turn back if snow or heavy rain starts",
+    "Carry all rubbish back"
+  ],
+  "confidence_notes": "We could not confirm where the entry fee is collected, so carry cash. Winter trekking orders in Kangra change with the weather. Check the latest one with the district office before you book travel. The map point is approximate.",
+  "research_notes": "Centre: PeakVisor map point (32.2694, 76.8785), which fits the WII longitude range 76°41' to 77°01'E and the MoEFCC boundary text. The KBA point 32.25, 76.3167 is McLeod Ganj and is wrong. Winter order: UNI, 10 December 2026, complete ban at and above 2,500 m from 20 December 2026 until further orders; Kareri, Triund and Adi Himani Chamunda only with SP Kangra approval. Similar orders at 3,000 m in November 2024 and January 2026. Management plan 2022-32 (read only as quoted passages): range office at Bir, Hamirpur Wildlife Division, 14 km motorable Bir to Billing, then 18 km on foot by Rajgundha to an entry near Palachak, popular with trekkers, about 40 km from Multhan to the Joginder Nagar railhead. Trek guides for Rajgundha mention no permit, and no official page says so either way. Season months from the national tourism page (March to June, September to November); March left out of open months because of snow and the open-ended order. Brown Bear, Tahr, Ibex, Serow, Blue Sheep and Snow Leopard are forest department reports quoted by BirdLife. Langur left out because the species there is not clear. No named stays with a source; Bir has hotels and homestays. CHECK 1 January 2027: UNI page of 10 December 2026 opened and the alert matches it (2,500 m and above, from 20 December 2026, until further orders, Disaster Management Act). No later order lifting it found. Two position sources agree. No official permit rule for the sanctuary found. Only change visitors see: the map point is now called approximate."
+}

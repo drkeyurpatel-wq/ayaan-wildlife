@@ -1,0 +1,193 @@
+{
+  "slug": "vallanadu",
+  "name": "Vallanadu Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Tamil Nadu",
+  "districts": [
+    "Thoothukudi"
+  ],
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Vallanadu Wildlife Sanctuary"
+    }
+  ],
+  "access": {
+    "status": "unclear",
+    "note": "Sources disagree on whether the public can go in. Ask the District Forest Officer, Thoothukudi Forest Division, before you travel."
+  },
+  "center": {
+    "lat": 8.7,
+    "lng": 77.89
+  },
+  "area_sq_km": 16.41,
+  "established": 1987,
+  "summary": "A lone hill covered in thorn scrub between Tirunelveli and Thoothukudi, kept for its blackbuck. This is the southernmost place in India with a natural herd, now a few hundred strong. Official pages speak of visitors, but one visitor in 2022 wrote that tourists were not allowed in. Ask the forest office before you plan a trip.",
+  "forest_types": [
+    "thorn_scrub",
+    "dry_deciduous",
+    "grassland"
+  ],
+  "forest_notes": "Southern thorn forest of umbrella acacia and low bushes, with patches of dry grass.",
+  "flagship_species": [
+    "Blackbuck"
+  ],
+  "mammals": [
+    {
+      "name": "Blackbuck",
+      "scientific": "Antilope cervicapra",
+      "iucn": "LC"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU"
+    },
+    {
+      "name": "Black-naped Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN"
+    }
+  ],
+  "reptiles_and_others": [
+    "Rat snake",
+    "Vipers"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "Pied Cuckoo",
+        "scientific": "Clamator jacobinus"
+      },
+      {
+        "name": "Black-winged Kite",
+        "scientific": "Elanus caeruleus"
+      },
+      {
+        "name": "Changeable Hawk-Eagle",
+        "scientific": "Nisaetus cirrhatus"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vallanadu_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": "No opening season or closure is published. The state tourism page gives October to February as the best time. It is very hot from March to June.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.tamilnadutourism.tn.gov.in/destinations/vallanadu-wildlife-sanctuary",
+      "https://agritech.tnau.ac.in/forestry/forestry_ecotourism_vallanadu.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Vallanadu village",
+      "lat": 8.7,
+      "lng": 77.89,
+      "zones": [
+        "Blackbuck scrub"
+      ],
+      "nearest_railway": {
+        "name": "Tirunelveli Junction",
+        "code": "TEN",
+        "distance_km": 16
+      },
+      "nearest_airport": {
+        "name": "Thoothukudi",
+        "iata": "TCR",
+        "distance_km": 25
+      },
+      "highway": "NH 138, Tirunelveli to Thoothukudi",
+      "nearest_town": "Tirunelveli (about 16 km)"
+    }
+  ],
+  "safari": {
+    "types": [],
+    "first_step": "Ask the District Forest Officer in Thoothukudi if visitors are allowed before you plan a trip.",
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "District Forest Officer, Thoothukudi Forest Division, Tamil Nadu Forest Department",
+      "note": "There is no online booking, and no official hours or fee are published. Ask the District Forest Officer in Thoothukudi if you can go in. No phone number is given here because the published ones are old.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.forests.tn.gov.in/pages/view/WildlifeSanctuaries",
+      "https://www.tamilnadutourism.tn.gov.in/destinations/vallanadu-wildlife-sanctuary",
+      "https://roamingowls.com/2022/04/28/vallanadu-blackbuck-sanctuary/",
+      "https://agritech.tnau.ac.in/forestry/forestry_ecotourism_vallanadu.html",
+      "https://news.webindia123.com/news/Articles/India/20260916/4499287.html"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Go in only with the Forest Department's leave",
+    "Do not chase or call to the blackbuck",
+    "Carry water and a hat, as there is little shade",
+    "Take all plastic back with you"
+  ],
+  "confidence_notes": "The Forest Department says the sanctuary draws visitors, and the state tourism page recommends it. But neither says how to get in, and a visitor in 2022 wrote that tourists were not allowed. Travel sites give hours and fees that do not match each other, so we show none. Ask the District Forest Officer in Thoothukudi first. You may see only a few blackbuck from a distance.",
+  "research_notes": "ACCESS (first draft, since changed): permission rested on one blog of December 2025 (read), which says general entry is restricted and guided visits need the DFO's leave. Another guide gives 06:00 to 18:00 with ₹10 and ₹5 (seen as a summary). A news agency report of 16 September 2026 (read) speaks of visitors and eco-tourism. This is the weakest point in the record. POSITION: 8.7025/77.8867 on Wikipedia, in Srivaikundam taluk, Thoothukudi district. COUNT: about 300 in 2023-24 in press summaries, 250 in February 2022, 'a few hundred' in September 2026; Wikipedia's 20 to 40 is old. CHITAL AND SAMBAR: 56 and 35 in the February 2022 count, seen as a summary of The Hindu. Bonnet Macaque is the only macaque of these plains; sources just say macaque. Striped hyena is on the blog alone, so left out. AIRPORT: 20 to 25 km. PHONE: an old university page gives 04622-500778 for the forest office in Tirunelveli, before or outside the present Thoothukudi division, so not shown. An eco-tourism plan with an information centre was reported in 2022; whether it opened is not known. HOTELS are reused from the Koonthankulam record. YEAR: notified September 1987. CHECKED 1 January 2027. ACCESS changed from permission to unclear: the only source for permission was the indiwildlife blog, which has clear errors on other sanctuaries; roamingowls.com (28 April 2022, read) says tourists are not allowed and the writer went in with a survey team; Tamil Wikipedia calls the hill a prohibited area (summary); the Forest Department page and the tourism page (both read) speak of visitors but give no rule. Removed open months, hours, the 10 and 5 rupee fee, hotels, and the indiwildlife and tripxl links. Best months now from the tourism page. POSITION: the tourism page map point 8.720/77.881 agrees. A 2022 Daily Thanthi report said eco-tourism was planned for that autumn; no report that it opened."
+}

@@ -1,0 +1,255 @@
+{
+  "slug": "kathlaur-kushlian",
+  "name": "Kathlaur Kushlian Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Punjab",
+  "districts": [
+    "Pathankot"
+  ],
+  "center": {
+    "lat": 32.26,
+    "lng": 75.45
+  },
+  "area_sq_km": 7.58,
+  "established": 2007,
+  "alert": null,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Kathlaur Kushlian Wildlife Sanctuary"
+    }
+  ],
+  "summary": "Kathlaur is a riverside forest on the flood plain of the Ravi, about 25 km from Pathankot. Visitors can walk or cycle a 5 km nature trail, ride in a golf cart and climb two watch towers to look for deer. Private cars are not allowed on the trail, and the core of the forest is off limits.",
+  "forest_types": [
+    "dry_deciduous",
+    "grassland"
+  ],
+  "forest_notes": "Thick forest with open patches of grass and some water, on the bank of the river Ravi.",
+  "flagship_species": [
+    "Chital (Spotted Deer)",
+    "Hog Deer"
+  ],
+  "mammals": [
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Hog Deer",
+      "scientific": "Axis porcinus",
+      "iucn": "EN"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian Rock Python"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Black Francolin",
+        "scientific": "Francolinus francolinus"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "Spotted Owlet",
+        "scientific": "Athene brama"
+      },
+      {
+        "name": "White-rumped Vulture",
+        "scientific": "Gyps bengalensis"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": [
+      "https://pathankot.nic.in/tourist-place/kathlour-wildlife-sanctuary/",
+      "https://www.incredibleindia.gov.in/en/punjab/pathankot/kathlour-kushlian-wildlife-sanctuary",
+      "https://wildlife.punjab.gov.in/protected-area-detail/10012",
+      "https://moef.gov.in/uploads/2017/06/Kathlaur-Kushalia%20Wildlife%20Sanctuary.pdf",
+      "https://en.wikipedia.org/wiki/Kathlaur_Kushlian_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is published. The Ravi can flood in the rains, as parts of Pathankot district did in August 2025, so call before a visit from July to September.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://pathankot.nic.in/tourist-place/kathlour-wildlife-sanctuary/",
+      "https://www.incredibleindia.gov.in/en/punjab/pathankot/kathlour-kushlian-wildlife-sanctuary",
+      "https://www.lokmattimes.com/national/flood-like-situation-in-pathankots-sujanpur-after-ravi-river-swells-ndrf-deployed"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Kathlaur visitor area",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Nature trail",
+        "Watch towers"
+      ],
+      "nearest_railway": {
+        "name": "Pathankot Junction",
+        "code": "PTK",
+        "distance_km": 23
+      },
+      "major_railway": {
+        "name": "Pathankot Cantt",
+        "code": "PTKC",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Pathankot",
+        "iata": "IXP",
+        "distance_km": 27
+      },
+      "highway": "Amritsar–Jammu highway bypass",
+      "nearest_town": "Pathankot, about 25 km away"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking",
+      "bicycle"
+    ],
+    "slots": [
+      {
+        "name": "Summer morning",
+        "time": "08:00–12:00",
+        "months": "April to September",
+        "note": "Nature trail on foot, by bicycle or in the 11-seat golf cart.",
+        "in_months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "name": "Summer evening",
+        "time": "16:00–19:00",
+        "months": "April to September",
+        "note": "The sanctuary shuts for the hot part of the day.",
+        "in_months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "name": "Winter day visit",
+        "time": "09:00–17:00",
+        "months": "October to March",
+        "note": "Open every day, according to the district website.",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "prices": [],
+    "extra_costs": "No price is published for entry, bicycles or the golf cart. Carry cash and water.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Divisional Forest Officer (Wildlife), Pathankot, Punjab Department of Forests and Wildlife Preservation",
+      "note": "There is no online booking. Call the wildlife office in Pathankot on 0186-2250092. Ask about prices, the golf cart and any closure. Carry photo ID, as this is a border district.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://pathankot.nic.in/tourist-place/kathlour-wildlife-sanctuary/",
+      "https://www.incredibleindia.gov.in/en/punjab/pathankot/kathlour-kushlian-wildlife-sanctuary",
+      "https://wildlife.punjab.gov.in/protected-area-detail/10012",
+      "https://moef.gov.in/uploads/2017/06/Kathlaur-Kushalia%20Wildlife%20Sanctuary.pdf",
+      "https://en.wikipedia.org/wiki/Kathlaur_Kushlian_Wildlife_Sanctuary",
+      "https://wildlife.punjab.gov.in/organisation_chart_detail",
+      "https://forest.punjab.gov.in/en/organogram/general-contact/",
+      "https://www.tribuneindia.com/news/punjab/wildlife-dept-assesses-kathlour-sanctuary-fire-losses-633837"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null,
+    "first_step": "Call the wildlife office in Pathankot to confirm that the sanctuary is open that day."
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Leave your car at the entrance",
+    "Stay on the trail and out of the core forest",
+    "Carry photo ID",
+    "Do not feed the animals",
+    "Take all litter home"
+  ],
+  "confidence_notes": "The district website gives these hours, but it has not said whether anything changed after the August 2025 floods. The national tourism site gives different hours. The sanctuary is close to the border with Pakistan, so access can change at short notice. Check the news and call before you leave.",
+  "research_notes": "District: the national list says Gurdaspur, but the sanctuary has been in Pathankot district since that district was formed. Position: gazette boundary of the Kathlaur block (32°14'46\" to 32°16'33\"N, 75°25'52\" to 75°27'55.5\"E); the Kushlian part is not separately placed; the Incredible India map marker (75.65) is wrong. Opened to tourists September 2021 (Hindustan Times, cited on Wikipedia). District page opened but undated. Incredible India gives 06:00 to 12:00 and 14:00 to 18:00, best October to March; its bear and tragopan claims look wrong and were left out. June 2024 fire (Tribune). No closure or reopening report for 2025 or 2026, and nothing that says it came through the August 2025 floods or the May 2025 border tension unharmed. Mobile 9803941000 is the post number on the official chart. Forest type is approximate: sources say closed forest, grassland and water. Species from an excerpt of the department page (\"white humped vulture\" read as White-rumped). Stays: the district page names none, so none are listed.\nCHECKED 2027-01-01:\n- Removed the officer's mobile; the office landline is confirmed on the state wildlife site.\n- Confidence note now says the hours are not confirmed since the August 2025 floods.\n- English and Hindi searches found no closure, reopening or flood damage report. Wikipedia point 32.276,75.440 agrees with the pin.\n- A 2025 tribunal case (OA 263) is a land and mining dispute at a nearby village; nothing there about visitors."
+}

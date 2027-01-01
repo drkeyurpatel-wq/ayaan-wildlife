@@ -1,0 +1,284 @@
+{
+  "slug": "talakaveri",
+  "name": "Talakaveri Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "UNESCO World Heritage Site (Western Ghats)",
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Karnataka",
+  "districts": [
+    "Kodagu"
+  ],
+  "center": {
+    "lat": 12.37,
+    "lng": 75.49
+  },
+  "area_sq_km": 105.59,
+  "established": 1987,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Talakaveri Wildlife Sanctuary"
+    }
+  ],
+  "access": {
+    "status": "permission",
+    "note": "You can enter the forest only on the Nishani Motte trek, with a permit and a forest guide. The Talakaveri temple beside it is open to all pilgrims."
+  },
+  "summary": "Rainforest and grassy hills around Talakaveri, the place where the river Cauvery is said to begin. There is no jeep safari. Fit walkers can book the day trek to Nishani Motte, and families can visit the temple and enjoy the hill views.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen",
+    "grassland"
+  ],
+  "forest_notes": "Evergreen and semi-evergreen forest with open grassland on the ridges.",
+  "flagship_species": [
+    "Asian Elephant",
+    "Lion-tailed Macaque",
+    "Malabar Trogon"
+  ],
+  "mammals": [
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Lion-tailed Macaque",
+      "scientific": "Macaca silenus",
+      "iucn": "EN"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC"
+    },
+    {
+      "name": "Stripe-necked Mongoose",
+      "scientific": "Urva vitticollis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Asian Small-clawed Otter",
+      "scientific": "Aonyx cinereus",
+      "iucn": "VU"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Nilgiri Wood Pigeon",
+        "scientific": "Columba elphinstonii"
+      },
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Malabar Parakeet",
+        "scientific": "Psittacula columboides"
+      },
+      {
+        "name": "Nilgiri Flycatcher",
+        "scientific": "Eumyias albicaudatus"
+      },
+      {
+        "name": "Black-and-orange Flycatcher",
+        "scientific": "Ficedula nigrorufa"
+      },
+      {
+        "name": "White-bellied Blue Flycatcher",
+        "scientific": "Cyornis pallidipes"
+      },
+      {
+        "name": "Wynaad Laughingthrush",
+        "scientific": "Pterorhinus delesserti"
+      },
+      {
+        "name": "Rufous Babbler",
+        "scientific": "Argya subrufa"
+      },
+      {
+        "name": "Grey-headed Bulbul",
+        "scientific": "Brachypodius priocephalus"
+      },
+      {
+        "name": "Crimson-backed Sunbird",
+        "scientific": "Leptocoma minima"
+      },
+      {
+        "name": "White-bellied Treepie",
+        "scientific": "Dendrocitta leucogastra"
+      },
+      {
+        "name": "Broad-tailed Grassbird",
+        "scientific": "Schoenicola platyurus"
+      },
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "Asian Fairy-bluebird",
+        "scientific": "Irena puella"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/18235-talakaveri-wildlife-sanctuary",
+      "https://en.wikipedia.org/wiki/Talakaveri_Wildlife_Sanctuary",
+      "https://karnatakatourism.org/en/attractions/nishani-motte/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "No yearly dates are published. Permits may stop during heavy monsoon rain or when fire risk is high, often from about March to May.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://karnatakatourism.org/en/attractions/nishani-motte/",
+      "https://www.wanderophile.com/post/karnataka-trekking-permits"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Forest office, Bhagamandala (report here first)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Nishani Motte trek"
+      ],
+      "nearest_railway": null,
+      "major_railway": {
+        "name": "Mysuru Junction",
+        "code": "MYS",
+        "distance_km": 130
+      },
+      "nearest_airport": {
+        "name": "Mangaluru International",
+        "iata": "IXE",
+        "distance_km": 150
+      },
+      "highway": "Madikeri–Bhagamandala–Talakaveri road",
+      "nearest_town": "Bhagamandala"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Book the Nishani Motte permit on the state trek site, then report at the forest office in Bhagamandala on the day.",
+    "slots": [
+      {
+        "name": "Nishani Motte day trek",
+        "time": "Report 07:00–10:00, back by 18:00",
+        "months": "Best Oct–Mar",
+        "note": "A trek guide gives the reporting time. The state tourism site says start by 09:00, so come early. It is 14 to 15 km there and back and takes 6 to 8 hours. The last kilometre is steep."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Nishani Motte trek permit",
+        "indian_inr": 350,
+        "foreigner_inr": null,
+        "note": "Unofficial, from a trek guide. It also says trekkers must be 12 or older.",
+        "as_of": "November 2026"
+      }
+    ],
+    "extra_costs": "The guide is paid separately, at the end of the trek.",
+    "advance_booking_window": "1 to 30 days ahead on the state trek site",
+    "booking": {
+      "official_url": "https://aranyavihaara.karnataka.gov.in/",
+      "authority": "Karnataka Forest Department, Kodagu",
+      "note": "Book on Aranya Vihaara, the state forest department site for treks. Report first at the forest office in Bhagamandala, as the trek starts about 6 km from there. Bring the original ID you book with. At most 300 trekkers go each day. There is no refund if you cancel within 7 days.",
+      "confirmed_official": true,
+      "online": true
+    },
+    "sources": [
+      "https://aranyavihaara.karnataka.gov.in/",
+      "https://karnatakatourism.org/en/attractions/nishani-motte/",
+      "https://aravindgundumane.com/2026/02/nishani-motte-trek-kodagu/",
+      "https://www.wanderophile.com/post/karnataka-trekking-permits"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Forest Rest House, Bhagamandala",
+        "address": "Bhagamandala, Kodagu",
+        "phone": null,
+        "website": null,
+        "note": "Run by the forest department. Ask the office there if rooms are free."
+      }
+    ],
+    "sources": [
+      "https://karnatakatourism.org/en/attractions/nishani-motte/"
+    ]
+  },
+  "rules": [
+    "Trek only with a permit and a forest guide",
+    "Be back by 18:00",
+    "Carry all your food and water, as there are no shops or toilets on the trail",
+    "Carry leech socks from June to October"
+  ],
+  "confidence_notes": "The price and the age limit of 12 come from a trek guide, so check both when you book. The trek is long and steep at the end, and does not suit small children. Phone signal is poor on the trail. Permits can stop at short notice.",
+  "research_notes": "IUCN categories, scientific names and migrant months follow the finished records and were not each confirmed for this place. POSITION: BirdLife polygon midpoint 12.365/75.489; Wikipedia 12.333/75.5; both in Kodagu near the Kerala border. TREK facts are from the Karnataka Tourism Nishani Motte page (read), which names the Kodagu portal as official. Portal home page opened but shows nothing without going further; the Nishani Motte route page itself was not opened and the price was not found. A statewide site, aranyavihaara.karnataka.gov.in, also sells trek permits. The page also mentions an anti-poaching camp for overnight stays with permission. Only BirdLife and Wikipedia support the species lists. Clawless otter in Wikipedia is taken as Asian Small-clawed Otter. Checkpost position not sourced.\nCHECKED 1 Jan 2027: booking link changed from the Kodagu portal to the statewide Aranya Vihaara site, whose home page (read, 31 Dec 2026 copy) names the Talakaveri-Nishani Motte trek. The tourism page still names the old portal.\nCHECKED 1 Jan 2027: added: report at the Bhagamandala forest office, real start about 6 km away, guide paid at the end (a trekker's February 2026 account, read).\nCHECKED 1 Jan 2027: added price Rs 350, minimum age 12 and entry 07:00-10:00 from a trek blog that checked the state site on 29 Nov 2026; all marked unofficial.\nCHECKED 1 Jan 2027: gate renamed to the Bhagamandala office, still without a position.\nCHECKED 1 Jan 2027: added fire season to the closure line."
+}

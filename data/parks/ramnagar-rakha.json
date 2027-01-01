@@ -1,0 +1,215 @@
+{
+  "slug": "ramnagar-rakha",
+  "name": "Ramnagar Rakha Wildlife Sanctuary",
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Ramnagar Rakha Wildlife Sanctuary"
+    }
+  ],
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Jammu and Kashmir",
+  "districts": [
+    "Jammu"
+  ],
+  "center": {
+    "lat": 32.78,
+    "lng": 74.86
+  },
+  "area_sq_km": 31.5,
+  "established": 1990,
+  "summary": "A pocket of scrub and dry forest on the north edge of Jammu city, also called Ramnagar or Manda Wildlife Sanctuary. Local people have long come here for morning walks. Peafowl, junglefowl, nilgai and monkeys live here. There is no safari, and the rules ask visitors to have a permit.",
+  "access": {
+    "status": "permission",
+    "note": "Local people have long used the forest path for morning walks, but the rules ask for a Wildlife Department permit. Ask the Regional Wildlife Warden in Jammu before you go."
+  },
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub",
+    "subtropical_pine"
+  ],
+  "forest_notes": "Mostly scrub and dry deciduous forest, with some chir pine.",
+  "flagship_species": [
+    "Indian Peafowl",
+    "Red Junglefowl",
+    "Nilgai"
+  ],
+  "mammals": [
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [
+    "Python",
+    "Cobra",
+    "Russell's Viper"
+  ],
+  "birds": {
+    "species_count": 37,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Golden Oriole",
+        "scientific": "Oriolus kundoo",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": null,
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      3,
+      4,
+      5
+    ],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/18195-ramnagar-wildlife-sanctuary",
+      "https://moef.gov.in/uploads/2021/06/Ramnagar-Notification.pdf",
+      "https://site.outlookindia.com/traveller/ot-getaway-guides/jammu-unknown-gems/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No closing dates have been published. June to August are left out because of the heat and the monsoon rain.",
+    "best_months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://site.outlookindia.com/traveller/ot-getaway-guides/jammu-unknown-gems/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Forest path on the edge of Jammu city",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Walking path through the lower forest"
+      ],
+      "nearest_railway": {
+        "name": "Jammu Tawi",
+        "code": "JAT",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Jammu Tawi",
+        "code": "JAT",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Jammu Airport",
+        "iata": "IXJ",
+        "distance_km": null
+      },
+      "highway": "The highway on the west side of the sanctuary",
+      "nearest_town": "Jammu"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Ask the Regional Wildlife Warden in Jammu which path is open to walkers and whether you need a permit for a short walk.",
+    "slots": [],
+    "prices": [],
+    "extra_costs": "We could not confirm an entry fee. Morning walkers were not charged in the past.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Department of Wildlife Protection, UT of Jammu & Kashmir",
+      "note": "There is no online booking. State rules ask for a Wildlife Department permit to enter a sanctuary. The Regional Wildlife Warden in Jammu gives it.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://rgp.jk.gov.in/pdf/SRO/SO-2024/S.%20O.%20%20320%20%20%20%202024%20%20%20%20PDF.pdf",
+      "https://www.dailyexcelsior.com/jk-govt-makes-wildlife-protection-rules-2024/",
+      "https://datazone.birdlife.org/site/factsheet/18195-ramnagar-wildlife-sanctuary",
+      "https://site.outlookindia.com/traveller/ot-getaway-guides/jammu-unknown-gems/",
+      "https://newsonair.gov.in/protected-areas-in-jammu-and-kashmir-revised-through-immigration-and-foreigners-second-amendment-order-2026/",
+      "https://www.greaterkashmir.com/national/centre-revises-list-of-protected-areas-for-foreign-nationals-in-j-k-ladakh-and-uttarakhand-12935824"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Keep to the path and go in daylight",
+    "Do not feed the monkeys",
+    "Keep small children close, as leopards live here",
+    "Take all rubbish home"
+  ],
+  "confidence_notes": "The account of free daily walks is from about 2004, so ask what is allowed now. Opening hours and fees are not published. The bird count is from an early survey and is low. Do not mix this up with Ramnagar town in Udhampur district. Jammu district has many places where foreign visitors need a Protected Area Permit.",
+  "research_notes": "No Wikipedia page. Centre is the middle of the BirdLife map frame (32.776, 74.860); a gazette boundary point at 32 48 12 N, 74 51 33 E agrees. It is in Jammu district. Area: 31.5 sq km is the legal figure and the national list figure; the gazette of 1 June 2021 (S.O. 2128(E)) says 12.75 sq km on the ground. The department plan for 2020 to 2030 has a section on morning walkers, and Daily Excelsior describes morning and evening walkers on the Manda forest path while noting that entry to a sanctuary is restricted. Access set to permission because of the state rules, though in practice it looks close to open. BirdLife recorded slender-billed and white-rumped vultures in 2004; they may no longer be present. Incredible India places a Ramnagar Wildlife Sanctuary near Patnitop with conifers and monal: a mix-up, not used. Outlook (2017) mentions a two-room hut under repair, left out. Grey langur in Outlook only, species not clear, left out. Months from the same Outlook guide. No 2025 or 2026 closure found. Months for migrant birds are the usual ones for the region, as in the finished records, not from a source about this place. Check 2027-01-01: White-rumped and slender-billed vultures removed from the bird list, as the only record is from 2004. Permit from the Regional Wildlife Warden and morning walkers (management plan 2020 to 2030) seen again in independent results. Manda added as another name. Leopard attacks reported from \"Ramnagar\" in 2024 were in Ramnagar tehsil, Udhampur district, not here."
+}

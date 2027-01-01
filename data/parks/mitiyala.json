@@ -1,0 +1,179 @@
+{
+  "slug": "mitiyala",
+  "name": "Mitiyala Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Part of the wider Gir lion landscape"
+  ],
+  "state": "Gujarat",
+  "districts": [
+    "Amreli"
+  ],
+  "center": {
+    "lat": 21.17,
+    "lng": 71.26
+  },
+  "area_sq_km": 18.22,
+  "established": 2004,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Mitiyala Wildlife Sanctuary"
+    }
+  ],
+  "access": {
+    "status": "unclear",
+    "note": "We know of no gate or ticket for visitors. Phone the forest office in Dhari on 02797-225044 before you travel, or book the official Ambardi or Gir safari."
+  },
+  "alert": null,
+  "summary": "A small grassland and hill forest east of Gir, used by wild lions that move between the two. There is no regular safari, so most families will do better at the official Ambardi or Gir safaris. Come only if the forest office has agreed to your visit.",
+  "forest_types": [
+    "grassland",
+    "dry_deciduous",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Grassland with dry hill forest, linked to Gir by a wildlife corridor.",
+  "flagship_species": [
+    "Asiatic Lion"
+  ],
+  "mammals": [
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC"
+    },
+    {
+      "name": "Asiatic Lion",
+      "scientific": "Panthera leo persica",
+      "iucn": "EN"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://gujarattourism.com/saurashtra/junagadh/mitiyala-wildlife-sanctuary.html"
+    ]
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": "Gujarat's sanctuaries close for the monsoon, usually from 16 June to 15 October.",
+    "best_months": [],
+    "weekly_closure": null,
+    "sources": [
+      "https://deshgujarat.com/2026/10/07/all-wildlife-sanctuaries-and-national-parks-in-gujarat-to-reopen-for-tourists-on-october-9/",
+      "https://deshgujarat.com/2025/06/12/all-sanctuaries-national-parks-in-gujarat-to-remain-shut-for-tourists-during-monsoon/",
+      "https://gujarattourism.com/saurashtra/junagadh/mitiyala-wildlife-sanctuary.html"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Mitiyala village side",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Whole sanctuary, if the forest office agrees"
+      ],
+      "nearest_railway": {
+        "name": "Savarkundla",
+        "code": "SVKD",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Rajkot Junction",
+        "code": "RJT",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Rajkot International Airport",
+        "iata": "HSR",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Savarkundla"
+    }
+  ],
+  "safari": {
+    "types": [],
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Gujarat Forest Department, Gir (East) Division, Dhari",
+      "note": "The official Gir lion website does not sell a Mitiyala safari. Phone the Gir (East) office in Dhari on 02797-225044 to ask about visits. The same website sells the Ambardi and Gir safaris.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Phone the Dhari forest office on 02797-225044 before you plan a visit.",
+    "sources": [
+      "https://gujarattourism.com/saurashtra/junagadh/mitiyala-wildlife-sanctuary.html",
+      "https://gujarattourism.com/tripplanner/details/254",
+      "https://girlion.gujarat.gov.in/TermsConditions.aspx",
+      "https://girlion.gujarat.gov.in/ContactUs.aspx",
+      "https://girlion.gujarat.gov.in/AboutAmbardi.aspx",
+      "https://forests.gujarat.gov.in/writereaddata/images/pdf/RCPS.pdf",
+      "https://forests.gujarat.gov.in/pania-sanctuary.htm",
+      "https://deshgujarat.com/2023/11/13/illegal-spotting-of-lions-two-nabbed-in-rural-savarkundla/"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "The Fern Wisteria Resort Dhari",
+        "address": "Dhari 365660, Amreli district",
+        "phone": "+91 279 729 9555",
+        "website": null,
+        "note": "In Dhari, near the Ambardi safari park rather than Mitiyala."
+      }
+    ],
+    "budget": [
+      {
+        "name": "Asiatic Pride Resort",
+        "address": "Chalala–Dhari Road, State Highway 33, Dhari",
+        "phone": null,
+        "website": null,
+        "note": "In Dhari, not beside the sanctuary."
+      }
+    ],
+    "homestay_or_government": [],
+    "sources": [
+      "https://fernhotels.com/api/uploads/factsheets/the-fern-wisteria-resort-dhari.pdf",
+      "https://ph.trip.com/hotels/amreli-hotel-detail-10879860/asiatic-pride-resort"
+    ]
+  },
+  "rules": [
+    "Never enter without permission",
+    "Never pay anyone who offers a private lion show",
+    "Stay in your vehicle if you meet a lion on the road",
+    "No littering"
+  ],
+  "confidence_notes": "The map pin is approximate. The state tourism site describes driving around the sanctuary, but gives no gate, hours or fee. Do not drive here on the chance of seeing a lion. Phone the Dhari forest office first. People have been arrested for driving into nearby grassland to spot lions without permission. The nearest official choice is the fenced Ambardi Safari Park near Dhari.",
+  "research_notes": "Weakest Gujarat file. Gujarat Tourism lists the place as an attraction but gives no gate, hours or fee. 32 lions counted around Mitiyala in the May 2025 census against 16 in 2020 (Business Standard, Gujarat Samachar). Arrests for illegal lion spotting near Savarkundla: deshgujarat.com/2023/11/13. Dhari number 02797-225044 is in RCPS.pdf; the Pania page prints it as 0279-225044. Both are old. Coordinates are approximate and their source is not known. No bird list specific to Mitiyala was found, so the bird lists are empty. Bhavnagar district is also named by some sources. SVKD code is from a Wikipedia reference. safari.types is empty on purpose, since no activity is offered. CHECK 31 Dec 2026: Wild boar added; Gujarat Tourism names it. The Wikipedia page has no coordinates, so that note was wrong; the point could not be confirmed elsewhere. Confidence notes now say the state tourism page describes driving around, with an empty hours box. Area, year and Amreli agree with the Forest Department list. No access news from 2026 found in English or Gujarati. CHECK 1 Jan 2027: access set to unclear and open months emptied, since no source shows that the public is let in. Gate pin removed; it only repeated the centre. internationalparks.org gives 21.17, 71.25, which fits a point about 20 km south of Savarkundla (21.337, 71.31); still not checked against a boundary. The national list prints Junagadh, but the Forest Department says Amreli. Ambardi was open at Diwali 2026 (ThePrint). Still no 2025 or 2026 news of a safari here, in English or Gujarati. CHECK 1 Jan 2027 (second checker): Sighting chances removed (no source gives them). Alert removed, as it only repeated the entry note and named a permission that no source describes. Mobile number for Asiatic Pride Resort removed (it came from a booking site). Gujarat Tourism page opened: confirms the animals, area and year, and leaves visiting hours blank."
+}

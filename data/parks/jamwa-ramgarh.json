@@ -1,0 +1,141 @@
+{
+  "slug": "jamwa-ramgarh",
+  "name": "Jamwa Ramgarh Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Rajasthan",
+  "districts": [
+    "Jaipur"
+  ],
+  "center": {
+    "lat": 27.04,
+    "lng": 76.05
+  },
+  "area_sq_km": 300,
+  "established": 1982,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Jamwa Ramgarh Wildlife Sanctuary"
+    }
+  ],
+  "access": {
+    "status": "unclear",
+    "note": "We know of no official gate, safari or ticket here. Ask the forest office in Jaipur before you travel, or visit Jhalana for an official leopard safari."
+  },
+  "summary": "Dry, rocky Aravalli hills about 30 km north east of Jaipur, once the hunting ground of the Jaipur royal family. Leopards, nilgai and hyenas live here. We know of no official safari or ticket counter, so ask the forest office before you go into the forest.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Dry hill forest and scrub around the old Ramgarh Lake, which is often dry.",
+  "flagship_species": [
+    "Indian Leopard",
+    "Nilgai"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": [
+      "https://www.indianpanorama.in/rajasthan/ajmer/jamwa-ramgarh-wildlife-sanctuary-experience"
+    ]
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": null,
+    "best_months": [],
+    "weekly_closure": null,
+    "sources": [
+      "https://www.indianpanorama.in/rajasthan/ajmer/jamwa-ramgarh-wildlife-sanctuary-experience"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Jamwa Ramgarh town side (no official gate known)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Whole sanctuary, if the forest office agrees"
+      ],
+      "nearest_railway": {
+        "name": "Jaipur Junction",
+        "code": "JP",
+        "distance_km": null
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Jaipur International Airport",
+        "iata": "JAI",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Jamwa Ramgarh"
+    }
+  ],
+  "safari": {
+    "types": [],
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Rajasthan Forest Department, Jaipur",
+      "note": "We know of no official safari or online ticket for this sanctuary. Jaipur's official leopard safaris are at Jhalana and Nahargarh.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "first_step": "Ask the forest office in Jaipur whether visitors are allowed before you travel.",
+    "sources": [
+      "https://www.indianpanorama.in/rajasthan/ajmer/jamwa-ramgarh-wildlife-sanctuary-experience",
+      "https://indiaenvironmentportal.org.in/news-clippings/sariska-got-a-better-deal-buffer-zone-continuous",
+      "https://projecttiger.ntca.gov.in/assets/uploads/briefnote/sariska.pdf",
+      "https://rajras.in/jamwa-ramgarh-wildlife-sanctuary/"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Do not walk into the hills alone",
+    "Ask before you enter the forest",
+    "No littering"
+  ],
+  "confidence_notes": "The map pin is approximate. Some travel websites describe jeep safaris, boating and entry fees here. None of these comes from an official source, so do not pay in advance. Do not expect boating, as the lake is often dry. For a family trip from Jaipur, the official leopard safari at Jhalana is the easier choice.",
+  "research_notes": "Position: internationalparks.org gives 27.0269, 76.0481. Jamwa Ramgarh town is about 27.0207, 76.0110 and Ramgarh Lake 27.0477, 76.0556 (Wikipedia), all in Jaipur district. 27.04, 76.05 is between them; approximate, as the sanctuary spreads over 300 sq km. No Wikipedia article. Animals come from a travel company page, not an official list. Its Digota block was put into the Sariska Tiger Reserve buffer in 2012. A tiger from Sariska was reported in 2017. An unofficial fee (Rs 100 and Rs 500) was seen on a hotel blog and left out. No forest office phone found. No official closed season found for this place. CHECK 1 Jan 2027 (second checker): Distance from Jaipur corrected from 35 to about 30 km (rajras.in says 28 km north east). The same page agrees on 300 sq km, 1982, leopard, chital, jackal and nilgai, and its map listing (27.0283, 76.0586) supports the centre. Its mention of lions is wrong and was ignored. Ramgarh Vishdhari in Bundi is a different place. Access stays unclear."
+}

@@ -8,7 +8,7 @@ import YearStrip from "./YearStrip";
 import SaveOffline from "./SaveOffline";
 import { ANIMALS, CHANCE, CHANCE_RANK, FOREST, MONTHS, MONTHS_LONG, TYPE } from "@/lib/labels";
 import { FLYWAYS } from "@/lib/flyways";
-import { STATUS_LABEL, STATUS_RANK, keyFor, status } from "@/lib/season";
+import { STATUS_RANK, keyFor, say, status } from "@/lib/season";
 import type { ParkIndex } from "@/lib/types";
 
 interface Filters { q: string; animal: string; state: string; forest: string; type: string }
@@ -16,10 +16,11 @@ const NONE: Filters = { q: "", animal: "", state: "", forest: "", type: "" };
 const KEYS = Object.keys(NONE) as (keyof Filters)[];
 const SCROLL = "wild-india-scroll";
 
-export default function Explorer({ parks, his }: { parks: ParkIndex[]; his: string[] }) {
+export default function Explorer({ parks, his, official }: { parks: ParkIndex[]; his: string[]; official: [number, number] }) {
   const [f, setF] = useState<Filters>(NONE);
   const [month, setMonth] = useState(0);
   const [flyways, setFlyways] = useState(false);
+  const [only, setOnly] = useState(false); // leave out places that do not let visitors in, or may not
   const [keyOpen, setKeyOpen] = useState(true);
   const [active, setActive] = useState<string | null>(null);
   const [hover, setHover] = useState<string | null>(null);
@@ -43,6 +44,7 @@ export default function Explorer({ parks, his }: { parks: ParkIndex[]; his: stri
     const m = p.get("month");
     setMonth(m === "any" ? 0 : Number(m) >= 1 && Number(m) <= 12 ? Math.floor(Number(m)) : new Date().getMonth() + 1);
     setFlyways(p.get("birds") === "1");
+    setOnly(p.get("visit") === "1" || !!panel.current?.querySelector<HTMLInputElement>("[name=visit]")?.checked);
     setLoaded(true);
   }, [parks]);
   useEffect(() => {
@@ -51,13 +53,14 @@ export default function Explorer({ parks, his }: { parks: ParkIndex[]; his: stri
     for (const k of KEYS) if (f[k]) p.set(k, f[k]);
     if (month !== new Date().getMonth() + 1) p.set("month", month ? String(month) : "any");
     if (flyways) p.set("birds", "1");
+    if (only) p.set("visit", "1");
     const url = p.size ? `/?${p}` : "/";
     if (url !== window.location.pathname + window.location.search) window.history.replaceState(null, "", url);
-  }, [loaded, f, month, flyways]);
+  }, [loaded, f, month, flyways, only]);
 
   // Tapping "Map" while already here starts again.
   useEffect(() => {
-    const reset = () => { setF(NONE); setMonth(new Date().getMonth() + 1); setFlyways(false); setActive(null); };
+    const reset = () => { setF(NONE); setMonth(new Date().getMonth() + 1); setFlyways(false); setOnly(false); setActive(null); };
     window.addEventListener("wild-reset", reset);
     return () => window.removeEventListener("wild-reset", reset);
   }, []);
@@ -97,15 +100,15 @@ export default function Explorer({ parks, his }: { parks: ParkIndex[]; his: stri
     const words = needle.split(/\s+/).filter(Boolean);
     const text = (p: ParkIndex) => plain(`${p.name} ${p.short} ${p.state} ${p.flagship.join(" ")} ${species?.[p.slug] ?? ""}`);
     return parks
-      .filter((p) =>
+      .filter((p) => (!only || (p.access !== "no_visits" && p.access !== "unclear")) &&
         (!f.state || p.state === f.state) && (!f.forest || p.forest_types.includes(f.forest)) && (!f.type || p.type === f.type) &&
         (!f.animal || p.animals[f.animal]) && (!words.length || words.every((w) => text(p).includes(w))))
       .sort((a, b) => STATUS_RANK[status(b, month)] - STATUS_RANK[status(a, month)] || (f.animal ? CHANCE_RANK[b.animals[f.animal]] - CHANCE_RANK[a.animals[f.animal]] : 0) || knownRank(a.slug) - knownRank(b.slug) || a.short.localeCompare(b.short));
-  }, [parks, needle, species, f, month]);
+  }, [parks, needle, species, f, month, only]);
 
   const pins: Pin[] = useMemo(() => shown.map((p) => ({ slug: p.slug, name: p.name, short: p.short, lat: p.lat, lng: p.lng, status: status(p, month), track: p.track })), [shown, month]);
   const best = shown.filter((p) => status(p, month) === "best").length;
-  const filtered = KEYS.some((k) => f[k]);
+  const filtered = only || KEYS.some((k) => f[k]);
   const animal = ANIMALS.find((a) => a.key === f.animal);
   const card = active ? parks.find((p) => p.slug === active) : null;
   const pick = useCallback((slug: string | null) => {
@@ -137,7 +140,7 @@ export default function Explorer({ parks, his }: { parks: ParkIndex[]; his: stri
                 <h2>{card.short}</h2>
                 <p>{card.state}. {card.flagship.join(", ")}</p>
                 <YearStrip park={card} month={month} />
-                {month > 0 && <p className={`say t-${status(card, month)}`}>{MONTHS_LONG[month - 1]}: {STATUS_LABEL[status(card, month)].toLowerCase()}{status(card, month) === "part" ? `, only ${card.partly_open!.what}` : ""}</p>}
+                {card.access === "no_visits" ? <p className="say t-never">Not open to visitors</p> : month > 0 && <p className={`say t-${status(card, month)}`}>{MONTHS_LONG[month - 1]}: {say(card, month).toLowerCase()}{status(card, month) === "part" ? `, only ${card.partly_open!.what}` : ""}</p>}
               </div>
               <div className="card-foot">
                 <Link className="btn" href={`/parks/${card.slug}`} prefetch={false} onClick={remember}>Open the guide<Opening /></Link>
@@ -160,7 +163,7 @@ export default function Explorer({ parks, his }: { parks: ParkIndex[]; his: stri
             </aside>
           )}
         <div className="legend">
-          {month > 0 ? keyFor(pins.map((p) => p.status)).map(([s, l]) => <span key={s}><i className={`dot s-${s}`} />{l}</span>) : <span>Pick a month to see which parks are open.</span>}
+          {month > 0 ? keyFor(pins.map((p) => p.status)).map(([s, l]) => <span key={s}><i className={`dot s-${s}`} />{l}</span>) : <><span>Pick a month to see which parks are open.</span>{keyFor(pins.map((p) => p.status)).filter(([s]) => s === "unknown" || s === "never").map(([s, l]) => <span key={s}><i className={`dot s-${s}`} />{l}</span>)}</>}
           <label className="toggle"><input type="checkbox" checked={flyways} onChange={(e) => { setFlyways(e.target.checked); setKeyOpen(true); setActive(null); }} />Bird routes</label>
         </div>
         <div className="months" role="group" aria-label="Month of your visit" ref={months}>
@@ -184,9 +187,10 @@ export default function Explorer({ parks, his }: { parks: ParkIndex[]; his: stri
           <Pick name="forest" label="Landscape" any="Any landscape" value={f.forest} onChange={(v) => set("forest", v)} options={forests.map((k) => [k, FOREST[k]])} />
           <Pick name="type" label="Kind of park" any="Any kind of park" value={f.type} onChange={(v) => set("type", v)} options={types.map((k) => [k, TYPE[k]])} />
         </div>
+        <label className="toggle only"><input type="checkbox" name="visit" checked={only} onChange={(e) => { setOnly(e.target.checked); setActive(null); }} />Only places that let visitors in</label>
         <p className="count" role="status">
-          <span><strong>{shown.length}</strong> {shown.length === 1 ? "park" : "parks"}{month ? `, best in ${MONTHS_LONG[month - 1]} first` : ""}</span>
-          {filtered && <button className="link" onClick={() => { setF(NONE); setActive(null); }}>Clear filters</button>}
+          <span><strong>{shown.length}</strong> {filtered ? (shown.length === 1 ? "place" : "places") : `guides to ${official[0]} national parks and ${official[1]} sanctuaries`}{month ? `, best in ${MONTHS_LONG[month - 1]} first` : ""}</span>
+          {filtered && <button className="link" onClick={() => { setF(NONE); setOnly(false); setActive(null); }}>Clear filters</button>}
         </p>
         {shown.length === 0 ? (
           <p className="empty">No park matches all of those. Remove a filter, or try another name.</p>
@@ -201,7 +205,7 @@ export default function Explorer({ parks, his }: { parks: ParkIndex[]; his: stri
                     <span className="r-main">
                       <span className="r-name">{p.short}<Opening /></span>
                       <span className="r-sub">{p.state}. {p.flagship.slice(0, 2).join(", ")}</span>
-                      {(animal || st !== "any") && <span className={`r-tag t-${st}`}>{[animal ? CHANCE[p.animals[animal.key]] : "", STATUS_LABEL[st]].filter(Boolean).join(". ")}</span>}
+                      {(animal || say(p, month)) && <span className={`r-tag t-${st}`}>{[animal ? CHANCE[p.animals[animal.key]] : "", say(p, month)].filter(Boolean).join(". ")}</span>}
                       <YearStrip park={p} month={month} />
                     </span>
                   </Link>

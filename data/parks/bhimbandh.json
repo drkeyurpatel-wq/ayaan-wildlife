@@ -1,0 +1,253 @@
+{
+  "slug": "bhimbandh",
+  "name": "Bhimbandh Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Bihar",
+  "districts": [
+    "Munger"
+  ],
+  "center": {
+    "lat": 25.07,
+    "lng": 86.4
+  },
+  "area_sq_km": 681.9,
+  "established": 1976,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Bhimbandh Wildlife Sanctuary"
+    }
+  ],
+  "summary": "A big stretch of sal forest in the Kharagpur Hills of south Munger. Most families come for the natural hot springs, where the water comes out at 52 to 65 °C. Leopards, sloth bears and sambar live deeper in the hills but are seldom seen by day visitors. There is no jeep safari here.",
+  "forest_types": [
+    "dry_deciduous",
+    "grassland"
+  ],
+  "forest_notes": "Sal, bamboo and mixed dry forest on low hills, with hot springs in the valleys.",
+  "flagship_species": [
+    "Indian Leopard",
+    "Sloth Bear"
+  ],
+  "mammals": [
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Four-horned Antelope",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC"
+    },
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [
+    "Indian rock python",
+    "Cobra",
+    "Krait",
+    "Crocodiles in Kharagpur Lake"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "Oriental Pied Hornbill",
+        "scientific": "Anthracoceros albirostris"
+      },
+      {
+        "name": "Indian Paradise Flycatcher",
+        "scientific": "Terpsiphone paradisi"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bhimbandh_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "closed_period": "No yearly closing dates are published. The springs were closed for repairs and opened again on 14 December 2026. Bihar Tourism suggests September to April. Summer is very hot, and hill roads can be difficult in the rains.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://tourism.bihar.gov.in/en/destinations/munger/bheembandh-sanctuary",
+      "https://tourism.bihar.gov.in/en/circuits/eco-circuit",
+      "https://www.prabhatkhabar.com/state/bihar/munger/mungerfamous-bhimbandh-eco-tourism-area-in-munger-will-reopen-for-tourists-from-december-14-news"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Bhimbandh hot springs",
+      "lat": 25.07,
+      "lng": 86.4,
+      "zones": [
+        "Hot springs",
+        "Bathing pools",
+        "Picnic area"
+      ],
+      "nearest_railway": {
+        "name": "Jamui",
+        "code": "JMU",
+        "distance_km": 20
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Patna",
+        "iata": "PAT",
+        "distance_km": 200
+      },
+      "highway": "From NH 80 at Bariarpur through Haveli Kharagpur, or north from Jamui",
+      "nearest_town": "Haveli Kharagpur"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Day visit",
+        "time": "09:00–18:00",
+        "months": "Sep–Apr",
+        "note": "Leave the forest road before dark."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry",
+        "indian_inr": 0,
+        "foreigner_inr": null,
+        "note": "Bihar Tourism lists entry as free. One travel guide gives a fee, so carry some cash. Parking may cost extra.",
+        "as_of": "Bihar Tourism website, seen January 2027"
+      },
+      {
+        "item": "State bus from Munger",
+        "indian_inr": 113,
+        "foreigner_inr": null,
+        "note": "Reported by a news site. The bus is said to leave Bhimbandh for Munger at 4 pm. Ask at the Munger bus stand.",
+        "as_of": "Late December 2026 news report"
+      }
+    ],
+    "extra_costs": "A return taxi from Jamui, Munger or Haveli Kharagpur, if you do not take the bus. Agree the waiting time and price first.",
+    "advance_booking_window": null,
+    "first_step": "Ask at the Munger bus stand about the state bus to Bhimbandh, or hire a taxi from Jamui or Munger for the whole day.",
+    "booking": {
+      "official_url": null,
+      "authority": "Bihar Department of Environment, Forest and Climate Change, Munger",
+      "note": "No booking is needed for a day visit to the springs. To walk or drive deeper into the forest, ask the Munger forest office first.",
+      "online": false,
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://tourism.bihar.gov.in/en/destinations/munger/bheembandh-sanctuary",
+      "https://tourism.bihar.gov.in/en/circuits/eco-circuit",
+      "https://news4nation.com/bihar/munger/munger-to-bhimbandh-bus-service-starts-at-just-rs-113-204869",
+      "https://www.prabhatkhabar.com/state/bihar/munger/bhimbandh-three-swimming-pools-reopened-tourists"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Test the water before anyone steps in; it can burn",
+    "Hold small children by the hand near the springs",
+    "Do not swim in Kharagpur Lake, as it has crocodiles",
+    "Do not walk into the forest without a forest guide",
+    "No plastic, cooking fires or loud music",
+    "Leave before sunset"
+  ],
+  "confidence_notes": "Spring water can scald, so use the bathing pools and never let children go in alone. Three repaired pools, for women, men and children, opened on 20 December 2026. A large tourism project is under debate, so building work could close parts of the site. The map pin marks the springs, not the middle of the forest. The state declared Bihar free of armed Maoists in February 2026, but ask locally before going deeper into the hills.",
+  "research_notes": "POSITION: the hot springs, 25.0667,86.40 in a cave and spring database, which fits 20 km from Jamui. Wikipedia and the Wildlife Institute of India give 25.23,86.28 for the sanctuary, which sits at the far north-west edge and does not fit the official distances, so it was not used. AREA 681.99 on Bihar Tourism. VISITORS 35,093 to 85,868 in two years (Indian Masterminds, August 2026). PROJECT: October 2026 reports of a contested plan with a helipad and 104 cottages; current state not known. Plans of December 2025 on patnapress.com. TIGERS and GAUR appear in Wikipedia's old count but nothing recent supports them, so they are left out. Baer's Pochard and greater adjutant claims look copied from elsewhere and are left out. PAST MAOIST ACTIVITY is general knowledge; no 2026 report seen. STAY: forest rest house and eco huts are mentioned but no booking route seen. FREE ENTRY may not include parking. CHECKED 1 JANUARY 2027:\n- News found: the site was shut for repairs and opened again on 14 December 2026; three pools opened on 20 December 2026 (Prabhat Khabar, quoting the range officer).\n- Added the new state bus at 113 rupees (News4Nation, late December 2026).\n- Maoist line updated to the February 2026 declaration.\n- One guide gives entry of 100 and 50 rupees; unofficial, so only mentioned.\n- The sanctuary may also reach into Jamui and Lakhisarai, according to a second-hand report of the 2017 eco-sensitive zone order; districts left as on the national list."
+}

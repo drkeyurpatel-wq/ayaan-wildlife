@@ -1,0 +1,244 @@
+{
+  "slug": "attiveri",
+  "name": "Attiveri Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [],
+  "state": "Karnataka",
+  "districts": [
+    "Uttara Kannada"
+  ],
+  "center": {
+    "lat": 15.08,
+    "lng": 75.04
+  },
+  "area_sq_km": 2.23,
+  "established": 1994,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Attiveri Bird Sanctuary"
+    }
+  ],
+  "summary": "Attiveri is a small bird sanctuary around an irrigation lake near Mundgod, on the edge of the Uttara Kannada forests. It is at its best from November to March, when visiting water birds join the herons, cormorants and ibises that live here. You come to walk and watch with binoculars, not for a vehicle safari.",
+  "forest_types": [
+    "wetland",
+    "moist_deciduous"
+  ],
+  "forest_notes": "A farm reservoir with trees standing around it, and deciduous and riverside forest on its banks.",
+  "flagship_species": [
+    "Black-headed Ibis",
+    "Eurasian Spoonbill",
+    "Indian Grey Hornbill"
+  ],
+  "mammals": [
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 75,
+    "resident": [
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Red-naped Ibis",
+        "scientific": "Pseudibis papillosa"
+      },
+      {
+        "name": "Indian Cormorant",
+        "scientific": "Phalacrocorax fuscicollis"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Cattle Egret",
+        "scientific": "Ardea coromanda"
+      },
+      {
+        "name": "Pied Kingfisher",
+        "scientific": "Ceryle rudis"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Eurasian Spoonbill",
+        "scientific": "Platalea leucorodia",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Barn Swallow",
+        "scientific": "Hirundo rustica",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      "https://karnatakatourism.org/en/experiences/attiveri-bird-sanctuary/",
+      "https://en.wikipedia.org/wiki/Attiveri_Bird_Sanctuary",
+      "https://www.deccanherald.com/spectrum/this-reservoir-is-a-haven-for-birds-931691.html"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No yearly closure is published.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://karnatakatourism.org/en/experiences/attiveri-bird-sanctuary/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Attiveri reservoir, about 15 km from Mundgod",
+      "lat": 15.08,
+      "lng": 75.04,
+      "zones": [
+        "Lake bank"
+      ],
+      "nearest_railway": {
+        "name": "Hubballi Junction",
+        "code": "UBL",
+        "distance_km": null
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Hubballi Airport",
+        "iata": "HBX",
+        "distance_km": null
+      },
+      "highway": "State roads from Hubballi and Mundgod",
+      "nearest_town": "Mundgod (about 15 km)"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [
+      {
+        "name": "Birdwatching at the lake",
+        "time": "06:00–18:00",
+        "months": "All year, best November to March",
+        "note": "Open every day. Go soon after sunrise for the most birds."
+      }
+    ],
+    "prices": [
+      {
+        "item": "Entry, per person",
+        "indian_inr": 50,
+        "foreigner_inr": 300,
+        "note": "Carry cash.",
+        "as_of": "Travel guide, undated, seen January 2027. Not an official list"
+      }
+    ],
+    "extra_costs": "One guide mentions boat rides in the bird season. Ask at the entrance, as no price is published.",
+    "advance_booking_window": null,
+    "first_step": "Plan a winter morning visit from Hubballi, and aim to reach the lake soon after sunrise.",
+    "booking": {
+      "official_url": null,
+      "authority": "Karnataka Forest Department, Mundgod",
+      "note": "There is no official online booking. Pay at the entrance. Boats may not be running, so do not plan the day around one.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://karnatakatourism.org/en/experiences/attiveri-bird-sanctuary/",
+      "https://www.indianpanorama.in/karnataka/aihole/attiveri-bird-sanctuary-experience"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null,
+    "compared_on": "2027-01-01"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Hotel Naveen",
+        "address": "Unkal Lake, Hubballi, Karnataka 580025",
+        "phone": "+91 836 223 9100",
+        "website": null,
+        "note": "Full-service hotel in Hubballi. You would drive to the sanctuary in the morning."
+      }
+    ],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": [
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Hubli-India/Convention-Hotel/Hotel-Naveen-p54608300"
+    ]
+  },
+  "rules": [
+    "Stay on the paths and the bank.",
+    "Keep quiet and keep well back from resting birds.",
+    "No plastic, loud music or drones.",
+    "Watch children near the water."
+  ],
+  "confidence_notes": "The hours come from Karnataka Tourism. The entry fee comes from a travel guide and may have changed. Bird numbers depend on the winter and the water level. Distances from Hubballi differ between guides, so follow your map app and allow extra time. Guides also differ on what is for sale at the lake, so carry water and snacks.",
+  "research_notes": "Position: Wikipedia 15.0789, 75.0414, in Mundgod taluk. Central gazette S.O. 1815(E), 6 June 2017 (moef.gov.in/uploads/2017/06/Attiveri Bird Sanctuary, Karnataka.pdf, page 1 in Hindi read): notified 3 October 2000 (FEE 140 FWL 93), 2.226 sq km, on the border of Mundgod (Uttara Kannada) and Kalghatgi (Dharwad) taluks; reservoir built 1992. National list gives 1994, kept. Karnataka Tourism says 22 sq km (decimal slip). Fee from Indian Panorama, repeated in older copies of the state tourism page, undated. Hubballi distance given as 30 to 50 km, so left null. Hotel Naveen phone from several meeting directories. Migrant origins are general knowledge. No 2025 or 2026 closure or renovation news found. CHECK 2027-01-01: Karnataka Tourism page opened: 6 am to 6 pm all days, November to March, 75 species, mammals and birds all agree; it gives no fee. Removed 'little food or shade nearby': no source, and one guide mentions a cafeteria, watchtowers and a children's park. compared_on set for hours and season only. Hotel Naveen is also listed with +91 836 661 1100 (Naveen Lakeside); number kept. No 2025 or 2026 news found."
+}

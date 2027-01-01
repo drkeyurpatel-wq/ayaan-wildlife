@@ -1,0 +1,854 @@
+{
+  "slug": "pench-maharashtra",
+  "name": "Pench Tiger Reserve, Maharashtra",
+  "type": "tiger_reserve",
+  "designations": [
+    "Tiger Reserve",
+    "National Park",
+    "Wildlife Sanctuary (Mansingdeo)",
+    "Dark Sky Park",
+    "Important Bird Area"
+  ],
+  "state": "Maharashtra",
+  "districts": [
+    "Nagpur"
+  ],
+  "center": {
+    "lat": 21.6,
+    "lng": 79.25
+  },
+  "area_sq_km": 741.22,
+  "established": 1975,
+  "summary": "This is the Maharashtra side of Pench, in Nagpur district. It has its own gates, booking site and rules, separate from the Madhya Pradesh side. It also takes in Mansingdeo Wildlife Sanctuary, on the Chorbahuli side. Teak forest and the Pench reservoir are home to tigers, leopards, gaur and more than 300 kinds of bird. Sillari, Khursapar and Chorbahuli are easy to reach from Nagpur on NH 44. At Kolitmara you can also take a quiet solar boat ride.",
+  "covers": [
+    {
+      "kind": "national_park",
+      "name": "Pench National Park (Jawaharlal Nehru), Maharashtra"
+    },
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Mansingdeo Wildlife Sanctuary"
+    },
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Mansingdeo Extended Wildlife Sanctuary"
+    }
+  ],
+  "forest_types": [
+    "dry_deciduous",
+    "grassland",
+    "wetland"
+  ],
+  "forest_notes": "Dry teak and mixed forest on low hills, with grassy openings. The Pench river and its large reservoir run through the reserve.",
+  "flagship_species": [
+    "Bengal Tiger",
+    "Indian Leopard",
+    "Dhole"
+  ],
+  "mammals": [
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    },
+    {
+      "name": "Dhole (Indian Wild Dog)",
+      "scientific": "Cuon alpinus",
+      "iucn": "EN"
+    },
+    {
+      "name": "Sloth Bear",
+      "scientific": "Melursus ursinus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Gaur (Indian Bison)",
+      "scientific": "Bos gaurus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC",
+      "sighting_chance": "medium"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC",
+      "sighting_chance": "high"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC",
+      "sighting_chance": "low"
+    },
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU"
+    },
+    {
+      "name": "Northern Plains Gray Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Small Indian Civet",
+      "scientific": "Viverricula indica",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [
+    "Mugger Crocodile"
+  ],
+  "birds": {
+    "species_count": 310,
+    "resident": [
+      {
+        "name": "Malabar Pied Hornbill",
+        "scientific": "Anthracoceros coronatus"
+      },
+      {
+        "name": "Grey-headed Fish Eagle",
+        "scientific": "Haliaeetus ichthyaetus"
+      },
+      {
+        "name": "Black Eagle",
+        "scientific": "Ictinaetus malaiensis"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Indian Vulture",
+        "scientific": "Gyps indicus"
+      },
+      {
+        "name": "White-rumped Vulture",
+        "scientific": "Gyps bengalensis"
+      },
+      {
+        "name": "Egyptian Vulture",
+        "scientific": "Neophron percnopterus"
+      },
+      {
+        "name": "Great Thick-knee",
+        "scientific": "Esacus recurvirostris"
+      },
+      {
+        "name": "Common Emerald Dove",
+        "scientific": "Chalcophaps indica"
+      },
+      {
+        "name": "Orange-headed Thrush",
+        "scientific": "Geokichla citrina"
+      },
+      {
+        "name": "Indian Nuthatch",
+        "scientific": "Sitta castanea"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau, Mongolia and Central Asia (crosses the Himalaya)",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau, Ladakh and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Pintail",
+        "scientific": "Anas acuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Europe, Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Red-crested Pochard",
+        "scientific": "Netta rufina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Garganey",
+        "scientific": "Spatula querquedula",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Russia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Indian Pitta",
+        "scientific": "Pitta brachyura",
+        "kind": "summer_visitor",
+        "months_present": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "Southern India and Sri Lanka (breeding visitor in the monsoon)",
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://www.thehitavada.com/Encyc/2023/1/17/226-species-found-at-PTR-in-maiden-bird-survey-in-State.html",
+      "https://www.freepressjournal.in/mumbai/nagpur-226-species-of-birds-found-during-survey-in-pench-tiger-reserve",
+      "https://www.latestly.com/agency-news/india-news-226-species-of-birds-found-during-survey-in-mahas-pench-tiger-reserve-4726787.html",
+      "https://penchbooking.com/blog/birds-of-pench-national-park/",
+      "https://datazone.birdlife.org/site/factsheet/pench-tiger-reserve-iba-india/text",
+      "https://www.incredibleindia.gov.in/en/maharashtra/nagpur/pench-tiger-reserve",
+      "https://bigcatsindia.com/birds-of-pench/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closed_period": "The core gates close for the monsoon, usually from 1 July to 30 September. In 2026 they closed early, on 15 June, and people who had booked were promised refunds. Check the dates before you plan a June trip.",
+    "best_months": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "weekly_closure": "Each gate has its own weekly day off. Safari operators give Monday for Chorbahuli, Tuesday for Khursapar and Wednesday for Sillari. Check the day for your gate when you book.",
+    "sources": [
+      "https://www.thehitavada.com/Encyc/2026/5/22/ptr-btr-upkws-to-be-closed-for-safari-from-june-15-to-sept-30.html",
+      "https://thelivenagpur.com/2026/05/21/pench-bor-and-umred-wildlife-core-areas-to-remain-closed-from-june-15/",
+      "https://thelivenagpur.com/2026/05/24/wildlife-sanctuaries-to-stay-open-for-tourists-during-monsoon/",
+      "https://wildexcursions.in/pench/maharashtra/",
+      "https://wildexcursions.in/pench-safari-timings-rules/",
+      "https://www.thehitavada.com/Encyc/2026/5/26/buffer-zones-to-remain-open-for-tourists-during-monsoon.html",
+      "https://bigcatsindia.com/pench-safari-timings/"
+    ],
+    "partly_open": {
+      "months": [
+        7,
+        8,
+        9
+      ],
+      "what": "the buffer drives, such as those from Surewani and Sillari"
+    }
+  },
+  "gates": [
+    {
+      "name": "Sillari",
+      "lat": 21.5868,
+      "lng": 79.283,
+      "zones": [
+        "Core",
+        "East Pench",
+        "Paoni buffer drive in the monsoon"
+      ],
+      "nearest_railway": {
+        "name": "Ramtek",
+        "code": "RTK",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Nagpur Junction",
+        "code": "NGP",
+        "distance_km": 70
+      },
+      "nearest_airport": {
+        "name": "Dr. Babasaheb Ambedkar International Airport, Nagpur",
+        "iata": "NAG",
+        "distance_km": null
+      },
+      "highway": "NH 44 from Nagpur, then a local road",
+      "nearest_town": "Ramtek"
+    },
+    {
+      "name": "Khursapar",
+      "lat": 21.6686,
+      "lng": 79.3699,
+      "zones": [
+        "Core",
+        "North-east side, near the Madhya Pradesh border"
+      ],
+      "nearest_railway": {
+        "name": "Ramtek",
+        "code": "RTK",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Nagpur Junction",
+        "code": "NGP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Dr. Babasaheb Ambedkar International Airport, Nagpur",
+        "iata": "NAG",
+        "distance_km": 85
+      },
+      "highway": "NH 44 from Nagpur, then a local road",
+      "nearest_town": "Deolapar"
+    },
+    {
+      "name": "Chorbahuli",
+      "lat": 21.4749,
+      "lng": 79.3212,
+      "zones": [
+        "Core",
+        "South-east side, Mansingdeo sanctuary"
+      ],
+      "nearest_railway": {
+        "name": "Ramtek",
+        "code": "RTK",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Nagpur Junction",
+        "code": "NGP",
+        "distance_km": 50
+      },
+      "nearest_airport": {
+        "name": "Dr. Babasaheb Ambedkar International Airport, Nagpur",
+        "iata": "NAG",
+        "distance_km": 70
+      },
+      "highway": "NH 44 from Nagpur",
+      "nearest_town": "Ramtek"
+    },
+    {
+      "name": "Kolitmara",
+      "lat": 21.5659,
+      "lng": 79.1731,
+      "zones": [
+        "Core",
+        "West Pench",
+        "Solar boat rides on the reservoir"
+      ],
+      "nearest_railway": {
+        "name": "Nagpur Junction",
+        "code": "NGP",
+        "distance_km": null
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Dr. Babasaheb Ambedkar International Airport, Nagpur",
+        "iata": "NAG",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Parseoni"
+    },
+    {
+      "name": "Khubala (also called Saleghat)",
+      "lat": 21.4915,
+      "lng": 79.0172,
+      "zones": [
+        "Core",
+        "Western side"
+      ],
+      "nearest_railway": {
+        "name": "Nagpur Junction",
+        "code": "NGP",
+        "distance_km": null
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Dr. Babasaheb Ambedkar International Airport, Nagpur",
+        "iata": "NAG",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Saoner"
+    },
+    {
+      "name": "Surewani",
+      "lat": 21.5427,
+      "lng": 79.0053,
+      "zones": [
+        "Buffer",
+        "Nagalwadi range, open in the monsoon too"
+      ],
+      "nearest_railway": {
+        "name": "Nagpur Junction",
+        "code": "NGP",
+        "distance_km": null
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Dr. Babasaheb Ambedkar International Airport, Nagpur",
+        "iata": "NAG",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Saoner"
+    },
+    {
+      "name": "Maudi",
+      "lat": 21.5257,
+      "lng": 79.3262,
+      "zones": [
+        "Buffer",
+        "Paoni range"
+      ],
+      "nearest_railway": {
+        "name": "Ramtek",
+        "code": "RTK",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Nagpur Junction",
+        "code": "NGP",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Dr. Babasaheb Ambedkar International Airport, Nagpur",
+        "iata": "NAG",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": null
+    },
+    {
+      "name": "Banera",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Buffer",
+        "Nagalwadi range, beside the backwaters of the dam"
+      ],
+      "nearest_railway": {
+        "name": "Nagpur Junction",
+        "code": "NGP",
+        "distance_km": 65
+      },
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Dr. Babasaheb Ambedkar International Airport, Nagpur",
+        "iata": "NAG",
+        "distance_km": null
+      },
+      "highway": "NH 547 (Nagpur–Saoner–Chhindwara road)",
+      "nearest_town": "Saoner"
+    }
+  ],
+  "safari": {
+    "types": [
+      "jeep",
+      "boat"
+    ],
+    "slots": [
+      {
+        "name": "Morning jeep safari",
+        "time": "06:00–10:00",
+        "months": "October",
+        "note": null,
+        "in_months": [
+          10
+        ]
+      },
+      {
+        "name": "Morning jeep safari",
+        "time": "06:30–10:30",
+        "months": "November to January",
+        "note": null,
+        "in_months": [
+          11,
+          12,
+          1
+        ]
+      },
+      {
+        "name": "Morning jeep safari",
+        "time": "06:00–10:00",
+        "months": "February and March",
+        "note": null,
+        "in_months": [
+          2,
+          3
+        ]
+      },
+      {
+        "name": "Morning jeep safari",
+        "time": "05:30–09:30",
+        "months": "April to June",
+        "note": "In 2026 the core closed on 15 June.",
+        "in_months": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "name": "Afternoon jeep safari",
+        "time": "14:30–18:30",
+        "months": "October",
+        "note": null,
+        "in_months": [
+          10
+        ]
+      },
+      {
+        "name": "Afternoon jeep safari",
+        "time": "14:00–18:00",
+        "months": "November to January",
+        "note": null,
+        "in_months": [
+          11,
+          12,
+          1
+        ]
+      },
+      {
+        "name": "Afternoon jeep safari",
+        "time": "14:30–18:30",
+        "months": "February and March",
+        "note": null,
+        "in_months": [
+          2,
+          3
+        ]
+      },
+      {
+        "name": "Afternoon jeep safari",
+        "time": "15:00–19:00",
+        "months": "April to June",
+        "note": null,
+        "in_months": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "name": "Solar boat, short trip from Kolitmara",
+        "time": "06:00–08:00, 08:30–10:30, 11:00–13:00, 13:30–15:30, 16:00–18:00",
+        "months": "From October 2026",
+        "note": "About 1.5 hours and 8 to 10 km, to Nandpur and back. Times can change, and we could confirm trips only up to November 2026, so ask first.",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "name": "Solar boat, long trip from Kolitmara",
+        "time": "06:00–09:00, 10:00–13:00, 14:00–17:00",
+        "months": "From October 2026",
+        "note": "About 3 hours to Kuwara Bhivsen and back. A November 2026 report speaks only of the short trip, so ask if this one is running.",
+        "in_months": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "prices": [
+      {
+        "item": "Jeep safari, whole jeep for up to 6 people, weekday",
+        "indian_inr": 7200,
+        "foreigner_inr": 8000,
+        "note": "About this much in all, with permit, jeep and guide. This is a private operator's total, not the official rate. Another travel site says ₹9,500.",
+        "as_of": "Safari operator's page, October 2026"
+      },
+      {
+        "item": "Jeep safari, whole jeep for up to 6 people, weekend",
+        "indian_inr": 7700,
+        "foreigner_inr": 8500,
+        "note": "About this much in all. This is a private operator's total, not the official rate.",
+        "as_of": "Safari operator's page, October 2026"
+      },
+      {
+        "item": "Jeep safari, whole jeep for 6 people, older forest department rate",
+        "indian_inr": 5525,
+        "foreigner_inr": null,
+        "note": "Raised from ₹5,025 in 2024. It may have gone up since, so check the booking site.",
+        "as_of": "News report, December 2024"
+      },
+      {
+        "item": "Solar boat, short trip, Monday to Friday",
+        "indian_inr": 400,
+        "foreigner_inr": null,
+        "note": "A seat on a 24-seat boat.",
+        "as_of": "News report, September 2026"
+      },
+      {
+        "item": "Solar boat, short trip, Saturday and Sunday",
+        "indian_inr": 500,
+        "foreigner_inr": null,
+        "note": "A seat on a 24-seat boat.",
+        "as_of": "News report, September 2026"
+      },
+      {
+        "item": "Solar boat, long trip, Monday to Friday",
+        "indian_inr": 800,
+        "foreigner_inr": null,
+        "note": "Check that the long trip is running.",
+        "as_of": "News report, September 2026"
+      },
+      {
+        "item": "Solar boat, long trip, Saturday and Sunday",
+        "indian_inr": 1100,
+        "foreigner_inr": null,
+        "note": "Check that the long trip is running.",
+        "as_of": "News report, September 2026"
+      }
+    ],
+    "extra_costs": "Ask at the gate if there is a camera fee. Forest department rooms cost extra and add tax.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": "https://safaribooking.mahaforest.gov.in/",
+      "authority": "Pench Tiger Reserve, Maharashtra Forest Department",
+      "note": "Choose Pench Tiger Reserve on this state forest site. You need to log in to see seats and the current price. The Madhya Pradesh gates are booked on a different site, so check the gate name before you pay. Boat tickets are sold at the Kolitmara counter.",
+      "confirmed_official": true
+    },
+    "sources": [
+      "https://safaribooking.mahaforest.gov.in/",
+      "https://wildexcursions.in/pench/maharashtra/",
+      "https://www.lokmat.com/nagpur/pench-kahandla-safari-increased-by-500-to-700-but-the-tourist-crowd-a-a957-c1000/",
+      "https://www.nagpurtoday.in/solar-boat-safari-at-pench-reservoir-from-october-1-experience-the-forest-through-a-pollution-free-safari/",
+      "https://www.thehitavada.com/Encyc/2026/11/16/pench-solar-boating-generates-rs-870-lakh.html",
+      "https://www.thehitavada.com/Encyc/2026/11/13/kolitmara-gate-reopens-adds-new-dimension-to-pench-tourism.html",
+      "https://thelivenagpur.com/2026/09/30/two-solar-boats-to-offer-new-way-to-explore-pench-wilderness/",
+      "https://openthemagazine.com/india/no-phones-no-selfies-no-night-safaris-india-just-rewrote-the-rules-for-tiger-reserve-tourism",
+      "https://www.waytoindia.com/permits/pench-maharashtra-safari-booking",
+      "https://nagpurified.com/pench-safari-from-nagpur-sillari-booking-guide/",
+      "https://bigcatsindia.com/pench-safari-timings/",
+      "https://www.nakshiq.com/en/safari/pench-maharashtra",
+      "https://penchjungle.com/banera-gate.aspx",
+      "https://www.tigersafaritrails.in/Blog/exploring-the-realms-of-pench-a-guide-to-its-safari-zones",
+      "https://wildtrails.in/?p=4125",
+      "https://www.thehitavada.com/Encyc/2025/1/22/Mobile-phone-ban-in-jungle-safari.html",
+      "https://thelivenagpur.com/2025/07/30/tiger-terror-grips-16-villages-in-nagpur-forest-department-issues-capture-order/"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null,
+    "compared_on": "2027-01-01"
+  },
+  "stays": {
+    "premium": [
+      {
+        "name": "Tuli Veer Bagh Resort & Spa",
+        "address": "Bandra village, near Khursapar gate, Ramtek, Nagpur district",
+        "phone": null,
+        "website": null,
+        "note": "Cottages and luxury tents, with a pool and spa. One booking site showed it closed from 25 May to 31 December 2026, and its guest score there was 5.8 out of 10. Check that it has reopened."
+      },
+      {
+        "name": "Sterling Orient Woods Pench",
+        "address": "Manegaon Tek, Garra Road, near Khursapar gate, Ramtek, Nagpur district 441401",
+        "phone": null,
+        "website": null,
+        "note": "Resort of the Sterling chain, with a pool and spa."
+      },
+      {
+        "name": "Olive Resort, Sillari Pench",
+        "address": "Sillari, Paoni, Ramtek, Nagpur district 441401",
+        "phone": null,
+        "website": null,
+        "note": "Full-service resort on the Sillari side. Guest reviews of the food and service are mixed."
+      }
+    ],
+    "budget": [
+      {
+        "name": "The Restfo Pench Tiger Resort",
+        "address": "Salai Pipariya Road, Salai, Ramtek, Nagpur district 441401",
+        "phone": "+91 98604 55577",
+        "website": "https://sites.google.com/view/restfo-pench-tiger-resort/contact",
+        "note": "Small resort on the road to Sillari gate. The phone number is from the resort's own page."
+      },
+      {
+        "name": "Chhatwal Tiger Resort",
+        "address": "Sillari, Ramtek, Nagpur district 441401",
+        "phone": null,
+        "website": null,
+        "note": "Close to Sillari gate. Guests say the last 500 metres are a rough track and the online map pin is wrong, so ask for directions."
+      },
+      {
+        "name": "Srushti Jungle Homes",
+        "address": "Sillari, next to Sillari gate, Nagpur district",
+        "phone": null,
+        "website": null,
+        "note": "Guests say it is a short walk from the safari gate. Some travel sites wrongly place it in Madhya Pradesh."
+      }
+    ],
+    "homestay_or_government": [
+      {
+        "name": "Forest Department rooms, Sillari",
+        "address": "Sillari gate complex, Ramtek, Nagpur district",
+        "phone": null,
+        "website": "https://safaribooking.mahaforest.gov.in/",
+        "note": "Also listed as Amaltas Tourism Complex. Rooms from ₹1,600 to ₹2,400 and eco tents at ₹1,600 on the reserve's own page. There is a canteen and a nature trail."
+      },
+      {
+        "name": "Forest Department rooms, Kolitmara",
+        "address": "Kolitmara gate complex, Parseoni, Nagpur district",
+        "phone": null,
+        "website": "https://safaribooking.mahaforest.gov.in/",
+        "note": "Rooms at ₹2,400 and dormitory beds at ₹400 on the reserve's own page. Handy for the boat rides."
+      },
+      {
+        "name": "MTDC Sillari (Maharashtra Tourism)",
+        "address": "Beside Sillari gate, Ramtek, Nagpur district",
+        "phone": "022-41580902",
+        "website": "https://www.mtdc.co/",
+        "note": "State tourism resort next to the gate. The number is the main Maharashtra Tourism booking line, so ask if Sillari is taking guests."
+      }
+    ],
+    "sources": [
+      "https://www.lokmat.com/nagpur/pench-kahandla-safari-increased-by-500-to-700-but-the-tourist-crowd-a-a957-c1000/",
+      "https://wildexcursions.in/pench/maharashtra/",
+      "https://www.orbitz.com/Ramtek-Hotels-Tuli-Veer-Bagh-Resort-Spa.h126663544.Hotel-Information",
+      "https://www.hotels.com/ho4054233408",
+      "https://www.ixigo.com/hotels/sterling-orient-woods-pench-in-nagpur-1350248-d",
+      "https://bwhotelier.com/article/sterling-strengthens-wildlife-presence-with-second-resort-at-pench-537189",
+      "https://www.booking.com/hotel/in/olive-resort-sillari-pench.html",
+      "https://sites.google.com/view/restfo-pench-tiger-resort/contact",
+      "https://uk.trip.com/hotels/pipriyapeth-r-hotel-detail-85209273/chhatwal-tiger-resort",
+      "https://www.thrillophilia.com/tours/luxury-stay-at-srushti-jungle-homes-pench",
+      "https://mtdc.co/en/cancellation-policy",
+      "https://in.hotels.com/ho3490167008",
+      "https://www.tripadvisor.com/Hotel_Review-g13327601-d25089488-Reviews-Amaltas_Tourism_Complex_Sillari-Sillari_Nagpur_District_Maharashtra.html"
+    ]
+  },
+  "rules": [
+    "Check that your booking is for a Maharashtra gate. Sillari and Khursapar tickets do not work at Madhya Pradesh gates",
+    "Carry the original photo ID used for booking and your permit. They are checked at the gate",
+    "Mobile phones are banned on safari. Bring a camera if you want photos",
+    "Private cars are not allowed on safari. You go in a registered jeep with a driver and a forest guide",
+    "Stay inside the jeep and keep your voice low",
+    "There are no night safaris in tiger reserves. They ended in November 2025",
+    "Do not walk near the forest at dawn, at dusk or after dark. Tigers live outside the gates too, and they killed people in villages near Parseoni in July 2025"
+  ],
+  "confidence_notes": "Safari times and gate names come from the reserve's own page. Current ticket prices show only after you log in on the booking site, so the jeep prices here are a guide. Weekly days off come from safari operators. Kolitmara gate reopened on 8 November 2026 after some months shut, so check your gate is running. Most stays here have no phone number we could confirm. The map points for Chorbahuli and Maudi mark the villages.",
+  "research_notes": "POSITION: centre 21.60, 79.25 is a point inside the national park, in Nagpur district. Checked two ways: it lies between the Sillari and Kolitmara map pins on the reserve's ecotourism page, and inside the boundary points A to M for Pench National Park and Mansingdeo WLS in the central eco-sensitive zone notification (about 21.45 to 21.72 N, 79.04 to 79.38 E). Wikipedia's 21.693, 79.248 stands for the whole two-state landscape and was not used. GATES: six pins from map links on the ecotourism page; Chorbahuli's is a village point. Maudi is the village point in the notification (21 31 32.5 N, 79 19 34.2 E), not a surveyed gate. Banera has no position; it might be Bandra village but this was not assumed. The notification's village points for Khursapar and Sillari agree with the pins within about 2 km. The Hitavada (13 Nov 2026) says eight gates, five core and three buffer, without naming which. Distances: Chorbahuli 50 km from Nagpur station and 70 km from the airport are from the reserve; Sillari 70 to 75 km from Nagpur and Khursapar 85 to 90 km from the airport are from an operator, lower end used. Nearest towns follow the tehsil and road descriptions. OFFICIAL SITE: the two pages used were read through the page reader on 1 Jan 2027. A later direct request to the same host was refused by this session's network rules, so nothing more was fetched from it. The home page carries many injected casino and betting articles and links, so it looks hacked; the ecotourism page looked clean. Send visitors to the booking portal, not the home page. TARIFF: no official tariff seen; the portal needs a login. Operator totals 7,200/7,700 and 8,000/8,500; another site gives 9,500 and another splits entry, guide and gypsy differently. Lokmat (9 Dec 2024) gives 5,025 raised to 5,525. Foreign rate unconfirmed. Booking window of about 90 days seen on one travel site only, so null. WEEKLY CLOSURE: three gates from operators; one source swaps Sillari and Khursapar; Kolitmara and the rest not found. MONSOON: the official page says buffer drives at Nagalwadi (Surewani) and Paoni (Sillari) run at the same timings and rates; no monsoon slots listed because its table stops at 30 June. BOATS: times and fares from Nagpur Today, 30 Sep 2026, taken as per person; months after October are assumed to follow the safari season. Hitavada 16 Nov 2026 mentions only the 10 km route. KOLITMARA: Hitavada 13 Nov calls 8 Nov 2026 a reopening, 16 Nov calls it a new gate. ESTABLISHED: national park 1975, tiger reserve 1999 (travel guide). AREA: 741.22 = core 257.26 + buffer 483.96. MANSINGDEO: about 183 sq km, three blocks, notified 2 Nov 2010 (WTI, Wikimapia). Nothing official found on the Extended sanctuary; one exam site lists 1.16 sq km. Not checked that visitors can enter the extended part. ANIMALS: list from Wikipedia's Pench Tiger Reserve page, which covers both states. High sighting chance only for chital, sambar and wild pig, which it describes as found all over. BIRDS: 310 from the reserve's site and the 2023 survey report (226 seen in January 2023). Residents from survey reports; Crested Serpent Eagle and migrants from travel blogs, with months and origins matched to the other central India records. CONFLICT: 2026 reports of villagers killed by tigers near the Madhya Pradesh side; no effect on Maharashtra safaris found. STAYS: none of the hotel pages was opened; details are from listings. Tuli Tiger Corridor, WelcomHeritage Jungle Home, Vraksh and Palash Villa were left out as Madhya Pradesh or unclear. MTDC's page returned not found on 1 Jan 2027, and its phone appears only on a directory. Olive Resort's phone appears only on a business directory. No true homestay on the Maharashtra side was confirmed. SECOND CHECK, 1 Jan 2027: reserve host not opened again because this session's network rules refuse it, so gate pins, timings and forest room rates were not re-read there; two operators print the same seasonal timings. Changed: core and buffer labels added (Hitavada 13 Nov 2026: five core, three buffer, Kolitmara named core; tigersafaritrails, Apr 2025, lists the same split). Banera is a buffer gate in Nagalwadi range, 65 km from Nagpur on NH 547 (penchjungle); Maudi or Moudi is a buffer gate in the Paoni UC range, so neither is unknown now. Banera pin still missing. Khursapar's town, Deolapar, is from hotel addresses. Monsoon: all buffer gates were ordered to stay open in 2026 (Hitavada 26 May). Reserve home page removed from both source lists (looked hacked). Wolf removed: Wikipedia puts wolves on the fringes and outside the limits. Nilgai lowered to medium and muntjac set to low on the same page's wording. BirdLife's factsheet is for the Madhya Pradesh side; its text page says the Maharashtra side is a separate Important Bird Area. Bar-headed goose, ruddy shelduck, osprey and pitta are on Incredible India's page for the Maharashtra side; red-crested pochard still rests on a blog. Price quotes seen elsewhere: 9,500 (nakshiq), 7,000 Indian and 10,000 foreign (another agency). Boat fares per person fit the Hitavada total (Rs 8.70 lakh from 1,650 tourists). Weekly closure: a garbled table on one Nagpur tourism site seems to give Monday for Khubala and Surewani, and an old Trawell page gives Thursday for Chorbahuli; neither used. Amaltas Tourism Complex is the Sillari forest complex; a mobile number for it is on listing sites only, so left out, and Booking.com no longer sells it. MTDC Sillari page returned 404 again. La Selva homestay is in Madhya Pradesh. Saagwana Jungle Villa at Khubala exists on map listings but with no reviews or contact found. CONFLICT: deaths near Ramtek in 2024 and Parseoni in July 2025; no safari stoppage found. Mansingdeo gates per WildTrails: Chorbahuli, Khursapar (Deolapar), Saleghat."
+}

@@ -1,0 +1,157 @@
+{
+  "slug": "udaypur",
+  "name": "Udaypur Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Ramsar Site (2025)"
+  ],
+  "state": "Bihar",
+  "districts": [
+    "Pashchim Champaran"
+  ],
+  "center": {
+    "lat": 26.82,
+    "lng": 84.43
+  },
+  "area_sq_km": 8.87,
+  "established": 1978,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Udaypur Wildlife Sanctuary"
+    }
+  ],
+  "summary": "A quiet forest wrapped around a horseshoe-shaped lake called Saraiyaman, close to Bettiah. The lake was left behind when the Gandak river changed course. The state has opened an eco-tourism area here with boating, nature walks, a butterfly park and a children's play area. In winter, migrating waterbirds join the resident ones.",
+  "forest_types": [
+    "wetland",
+    "moist_deciduous"
+  ],
+  "forest_notes": "An oxbow lake ringed by swamp forest, riverside trees, and khair and sissoo woodland.",
+  "flagship_species": [],
+  "mammals": [],
+  "reptiles_and_others": [
+    "Butterflies"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [],
+    "migratory": [
+      {
+        "name": "Common Pochard",
+        "scientific": "Aythya ferina"
+      }
+    ],
+    "best_birding_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://betastate.bihar.gov.in/udaipur",
+      "https://www.wildbihar.org/udaypur-wildlife-sanctuary",
+      "https://rsis.ramsar.org/ris/2577"
+    ]
+  },
+  "season": {
+    "open_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "closed_period": "No official closing dates are given. Winter is the best time for birds. Ask before a visit in the rainy months.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "weekly_closure": "Monday, says a November 2026 news report",
+    "no_official_closure": true,
+    "sources": [
+      "https://www.wildbihar.org/udaypur-wildlife-sanctuary",
+      "https://betastate.bihar.gov.in/udaipur",
+      "https://www.prabhatkhabar.com/state/bihar/bettiah/udaipur-nature-park-open-chhath-puja"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Udaipur Saraiyaman eco-tourism area",
+      "lat": 26.82,
+      "lng": 84.43,
+      "zones": [
+        "Lake and boating",
+        "Butterfly park",
+        "Nature walk",
+        "Interpretation centre"
+      ],
+      "nearest_railway": {
+        "name": "Bettiah",
+        "code": "BTH",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Narkatiaganj Junction",
+        "code": "NKE",
+        "distance_km": 47
+      },
+      "nearest_airport": {
+        "name": "Patna",
+        "iata": "PAT",
+        "distance_km": 190
+      },
+      "highway": "Local road west from Bettiah",
+      "nearest_town": "Bettiah"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking",
+      "boat"
+    ],
+    "slots": [
+      {
+        "name": "Lake visit and boating",
+        "time": null,
+        "months": "Oct–Mar",
+        "note": "Ask for the boat hours before you leave Bettiah."
+      }
+    ],
+    "prices": [],
+    "extra_costs": "Auto or taxi from Bettiah. Tickets are sold at the entrance, but the prices are not published, so carry cash.",
+    "advance_booking_window": null,
+    "first_step": "Ask the Bettiah forest office, or your hotel in Bettiah, whether the boats are running that day.",
+    "booking": {
+      "official_url": null,
+      "authority": "Bihar Department of Environment, Forest and Climate Change, Bettiah Forest Division",
+      "note": "No online booking is confirmed. Ask about boat tickets when you arrive, or at the Bettiah forest office.",
+      "online": false,
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://betastate.bihar.gov.in/udaipur",
+      "https://www.wildbihar.org/udaypur-wildlife-sanctuary",
+      "https://www.prabhatkhabar.com/state/bihar/bettiah/udaipur-nature-park-open-chhath-puja",
+      "https://www.prabhatkhabar.com/state/bihar/bettiah/saraiyaman-lake-udaipur-park-new-year-tourists"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Wear a life jacket in the boat",
+    "Keep children away from deep water",
+    "Do not feed the birds",
+    "No plastic or loud music"
+  ],
+  "confidence_notes": "Opening hours and ticket prices are not published. Boats had been stopped and started again in November 2026, so ask if they are running. We cannot confirm child-size life jackets. New Year is very crowded, with about 50,000 visitors expected. It pairs well with Valmiki Tiger Reserve, which is in the same district.",
+  "research_notes": "POSITION: Wikipedia 26.8158,84.4325, about 7 km west of Bettiah. Another source says 14.5 km by road and one guide says 6 km. ECO-TOURISM AREA: Bihar government page calls it newly opened; the page text is known from an excerpt, with no date. RAMSAR site 2577, Udaipur Jheel, 319 ha, listed 13 May 2025 and announced in September 2025; the Ramsar page could not be opened. AREA: list 8.87, Wikipedia 8.74. No species list with names found, so none is given. Station codes: Bettiah BTH, Narkatiaganj NKE. Rest house on Wikipedia, no booking route. CHECKED 1 JANUARY 2027:\n- Open access confirmed: newspapers in November and December 2026 report ticket machines, staff and boats at the nature park.\n- Monday closing added from the November 2026 report.\n- Common pochard added from the Ramsar listing of the lake.\n- Position agrees with the Ramsar point 26.80, 84.44.\n- Prices and hours still not found."
+}

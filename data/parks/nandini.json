@@ -1,0 +1,281 @@
+{
+  "slug": "nandini",
+  "name": "Nandini Wildlife Sanctuary",
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Nandini Wildlife Sanctuary"
+    }
+  ],
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Jammu and Kashmir",
+  "districts": [
+    "Jammu"
+  ],
+  "center": {
+    "lat": 32.86,
+    "lng": 74.96
+  },
+  "area_sq_km": 33.34,
+  "established": 1990,
+  "summary": "Low pine and scrub hills about 28 km from Jammu, cut in two by the Jammu to Srinagar highway and its tunnels. It is best known for wild pheasants, peafowl and junglefowl. There is no safari, but the Wildlife Department has led group walks here in winter.",
+  "access": {
+    "status": "permission",
+    "note": "You need a permit from the Regional Wildlife Warden in Jammu. The easiest way in is a walk led by the Wildlife Department. Ask when the next one is."
+  },
+  "forest_types": [
+    "subtropical_pine",
+    "dry_deciduous",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Chir pine on the upper ridge. Khair, shisham, semal, bael and other broad-leaved trees grow on the lower hills.",
+  "flagship_species": [
+    "Red Junglefowl",
+    "Indian Peafowl",
+    "Himalayan Goral"
+  ],
+  "mammals": [
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Nilgai",
+      "scientific": "Boselaphus tragocamelus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Masked Palm Civet",
+      "scientific": "Paguma larvata",
+      "iucn": "LC"
+    },
+    {
+      "name": "Small Indian Civet",
+      "scientific": "Viverricula indica",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Grey Mongoose",
+      "scientific": "Urva edwardsii",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 65,
+    "resident": [
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Kalij Pheasant",
+        "scientific": "Lophura leucomelanos"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Common Hawk-Cuckoo",
+        "scientific": "Hierococcyx varius"
+      },
+      {
+        "name": "Jungle Babbler",
+        "scientific": "Argya striata"
+      },
+      {
+        "name": "Spotted Owlet",
+        "scientific": "Athene brama"
+      },
+      {
+        "name": "Egyptian Vulture",
+        "scientific": "Neophron percnopterus"
+      },
+      {
+        "name": "Himalayan Vulture",
+        "scientific": "Gyps himalayensis"
+      },
+      {
+        "name": "Indian Pond Heron",
+        "scientific": "Ardeola grayii"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Indian Paradise Flycatcher",
+        "scientific": "Terpsiphone paradisi",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": null,
+        "flyway": null
+      },
+      {
+        "name": "Common Rosefinch",
+        "scientific": "Carpodacus erythrinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": null,
+        "flyway": null
+      }
+    ],
+    "best_birding_months": [
+      3,
+      4,
+      5
+    ],
+    "sources": [
+      "https://moef.gov.in/uploads/2021/07/nandini.pdf",
+      "https://site.outlookindia.com/traveller/ot-getaway-guides/jammu-unknown-gems/"
+    ]
+  },
+  "season": {
+    "open_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closed_period": "No closing dates have been published. June to August are left out because of the heat and the monsoon rain.",
+    "best_months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://site.outlookindia.com/traveller/ot-getaway-guides/jammu-unknown-gems/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Old Nandini tunnel (meeting point for past group walks)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Bail Khad to Nandini trail"
+      ],
+      "nearest_railway": null,
+      "major_railway": {
+        "name": "Jammu Tawi",
+        "code": "JAT",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Jammu Airport",
+        "iata": "IXJ",
+        "distance_km": null
+      },
+      "highway": "NH 44, the Jammu to Srinagar highway",
+      "nearest_town": "Jammu, about 28 km away"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "first_step": "Ask the Regional Wildlife Warden in Jammu for a permit and for the date of the next group walk.",
+    "slots": [],
+    "prices": [],
+    "extra_costs": "We could not confirm an entry fee. State rules allow a permit fee, so carry cash.",
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Department of Wildlife Protection, UT of Jammu & Kashmir",
+      "note": "We know of no online booking. State rules ask for a Wildlife Department permit. Past group walks were run by the Wildlife Warden, Jammu. They began at 10 am and took about four hours.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://rgp.jk.gov.in/pdf/SRO/SO-2024/S.%20O.%20%20320%20%20%20%202024%20%20%20%20PDF.pdf",
+      "https://www.dailyexcelsior.com/jk-govt-makes-wildlife-protection-rules-2024/",
+      "https://www.5dariyanews.com/news/399887-Wildlife-Protection-Department-organises-Trekking-expedition-in-Nandni-Wildlife-Sanctuary",
+      "https://www.5dariyanews.com/news/352111-Wildlife-department-organises-trekking-expedition-to-Nandini-Wildlife-Sanctuary",
+      "https://site.outlookindia.com/traveller/ot-getaway-guides/jammu-unknown-gems/",
+      "https://newsonair.gov.in/protected-areas-in-jammu-and-kashmir-revised-through-immigration-and-foreigners-second-amendment-order-2026/",
+      "https://www.greaterkashmir.com/national/centre-revises-list-of-protected-areas-for-foreign-nationals-in-j-k-ladakh-and-uttarakhand-12935824"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Get your permit before you go in",
+    "Never walk on the highway or in the tunnels",
+    "Walk only in daylight and stay with your group",
+    "Do not feed wild animals",
+    "Take all rubbish home"
+  ],
+  "confidence_notes": "The last group walk we know of was in January 2023, so ask whether they still run. Entry fees and hours are not published. Jammu district has many places where foreign visitors need a Protected Area Permit. Plan a day trip from Jammu, as we know of no place to stay inside.",
+  "research_notes": "No Wikipedia page. Centre is the middle of the corner points in the draft eco-sensitive zone gazette (about 32 47 36 to 32 55 04 N, 74 55 11 to 74 59 47 E; S.O. 2918(E), 23 July 2021). It lies in Jammu district; the northern edge touches Katra tehsil (Reasi district) villages, and one site says Udhampur. SRO 137 of 10 April 1990. Bird count is \"more than 65\" from a 2006 survey. Gazette calls the civet Himalayan palm civet, written here as Masked Palm Civet. Nilgai from the department walk report of 7 January 2023 (60 walkers, 10 am to 2 pm, Bail Khad to Nandini); an earlier walk was in December 2021. Chir (cheer) pheasant and chakor are named on travel sites only, left out. Entry fee of 50 or 30 rupees on an unreliable site, left out. Months from a 2017 Outlook guide. No order closing the sanctuary was found. Shrine and highway traffic to Katra passes close by. Months for migrant birds are the usual ones for the region, as in the finished records, not from a source about this place. Check 2027-01-01: Group walks of December 2021 and January 2023 and the permit rule seen again in independent results; no 2025 or 2026 walk, closure or leopard incident found. Access kept as permission."
+}

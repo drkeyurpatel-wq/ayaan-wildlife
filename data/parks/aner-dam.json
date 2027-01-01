@@ -1,0 +1,133 @@
+{
+  "slug": "aner-dam",
+  "name": "Aner Dam Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Maharashtra",
+  "districts": [
+    "Dhule",
+    "Jalgaon"
+  ],
+  "center": {
+    "lat": 21.36,
+    "lng": 75.04
+  },
+  "area_sq_km": 82.94,
+  "established": 1986,
+  "summary": "Low Satpura hills around the lake behind Aner Dam, close to the Madhya Pradesh border. Hyenas, jackals, foxes and chinkara live in its dry scrub. It is a quiet place with no organised visits that we know of, so ask the forest office in Shirpur before you travel.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Mostly worn-down scrub with patches of teak, salai, anjan and dhawda trees.",
+  "flagship_species": [
+    "Striped Hyena",
+    "Chinkara (Indian Gazelle)"
+  ],
+  "mammals": [
+    {
+      "name": "Striped Hyena",
+      "scientific": "Hyaena hyaena",
+      "iucn": "NT"
+    },
+    {
+      "name": "Golden Jackal",
+      "scientific": "Canis aureus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Fox",
+      "scientific": "Vulpes bengalensis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Chinkara (Indian Gazelle)",
+      "scientific": "Gazella bennettii",
+      "iucn": "LC"
+    },
+    {
+      "name": "Northern Red Muntjac (Barking Deer)",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Crested Porcupine",
+      "scientific": "Hystrix indica",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aner_Dam_Wildlife_Sanctuary"
+    ]
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": "The sanctuary is hard to reach during the monsoon rains.",
+    "best_months": [],
+    "weekly_closure": null,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aner_Dam_Wildlife_Sanctuary"
+    ]
+  },
+  "gates": [],
+  "safari": {
+    "types": [],
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Maharashtra Forest Department, Range Forest Officer (Wildlife), Shirpur",
+      "note": "We know of no ticket website for this sanctuary. Ask the wildlife range office in Shirpur whether you may go in and by which road.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aner_Dam_Wildlife_Sanctuary",
+      "https://moef.gov.in/uploads/2019/05/Anerdam.pdf"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [],
+  "confidence_notes": "We could not confirm opening hours, an entry fee or a visitor gate. Travel sites give hours that do not match each other. Speak to the forest office in Shirpur first, and avoid the rainy months.",
+  "research_notes": "Position: a point inside the boundary points listed in the eco-sensitive zone notification of 22 Feb 2018 (moef.gov.in Anerdam.pdf; sanctuary spans about 21.31 to 21.40 N, 74.97 to 75.15 E). Wikipedia has 21.35, 75.0225, which agrees. The national list gives Dhule only; the notification says Dhule and Jalgaon, so both are listed. Area: list 82.94, notification 82.95. Wikipedia (citing the old mahaforest page, now gone) says open sunrise to sunset, not accessible in the rains, nearest railhead Jalgaon 71 km, rest houses at Shirpur, Rohini and Chopda. Its animal list adds leopard, blackbuck, wolf; the notification does not list these, so they are left out. Its list of cranes and Brahmani duck is vague and left out. No evidence of organised visits. Travel sites say entry is free: not official. Access set to unclear. Scientific name in the notification for barking deer is Muntiacus muntjak; house style used. CHECKED 2027-01-01: Booking note softened from a flat statement to what we know. Position, districts and animals agree with the notification; no official entry rule found, so access stays unclear.",
+  "access": {
+    "status": "unclear",
+    "note": "It is not clear how visitors get in. Ask the wildlife range forest office in Shirpur before you travel."
+  },
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Aner Dam Wildlife Sanctuary"
+    }
+  ]
+}

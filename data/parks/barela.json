@@ -1,0 +1,175 @@
+{
+  "slug": "barela",
+  "name": "Barela Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [],
+  "state": "Bihar",
+  "districts": [
+    "Vaishali"
+  ],
+  "center": {
+    "lat": 25.77,
+    "lng": 85.58
+  },
+  "area_sq_km": 1.979,
+  "established": 1997,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Barela Bird Sanctuary"
+    }
+  ],
+  "access": {
+    "status": "unclear",
+    "note": "Nothing confirms opening hours, boats or a visitor entrance. Ask the forest office in Hajipur before you travel."
+  },
+  "summary": "A shallow lake and marsh in Vaishali district, also called Baraila Lake. Its full name honours the bird expert Salim Ali and the freedom fighter Jubba Sahni. The state counts 106 kinds of local bird and 59 kinds that arrive for winter. Visitor facilities have been planned, but nothing shows that they are ready.",
+  "forest_types": [
+    "wetland"
+  ],
+  "forest_notes": "A seasonal lake with marsh and farmland around it. Only about 198 hectares of the larger wetland is protected.",
+  "flagship_species": [
+    "Bar-headed Goose",
+    "Lesser Whistling Duck"
+  ],
+  "mammals": [],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica"
+      },
+      {
+        "name": "Red-naped Ibis",
+        "scientific": "Pseudibis papillosa"
+      },
+      {
+        "name": "Asian Koel",
+        "scientific": "Eudynamys scolopaceus"
+      },
+      {
+        "name": "Asian Green Bee-eater",
+        "scientific": "Merops orientalis"
+      },
+      {
+        "name": "Brahminy Starling",
+        "scientific": "Sturnia pagodarum"
+      },
+      {
+        "name": "Red Collared Dove",
+        "scientific": "Streptopelia tranquebarica"
+      },
+      {
+        "name": "Rufous Treepie",
+        "scientific": "Dendrocitta vagabunda"
+      },
+      {
+        "name": "Oriental Magpie-Robin",
+        "scientific": "Copsychus saularis"
+      }
+    ],
+    "migratory": [
+      {
+        "name": "Bar-headed Goose",
+        "scientific": "Anser indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibet, Mongolia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      }
+    ],
+    "best_birding_months": [
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "sources": [
+      "https://betastate.bihar.gov.in/barila",
+      "https://en.wikipedia.org/wiki/Barela_Bird_Sanctuary",
+      "https://www.prabhatkhabar.com/state/bihar/hajipur/barela-lake-will-be-developed-as-tourist-hub"
+    ]
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": null,
+    "best_months": [],
+    "weekly_closure": null,
+    "sources": []
+  },
+  "gates": [
+    {
+      "name": "Baraila Lake, by Patepur and Jandaha",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Lake edge"
+      ],
+      "nearest_railway": null,
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Patna",
+        "iata": "PAT",
+        "distance_km": null
+      },
+      "highway": null,
+      "nearest_town": "Hajipur"
+    }
+  ],
+  "safari": {
+    "types": [],
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Bihar Department of Environment, Forest and Climate Change, Vaishali",
+      "note": "There is no confirmed ticket, boat service or visitor centre. Ask the district forest office in Hajipur before you travel.",
+      "online": false,
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://betastate.bihar.gov.in/barila",
+      "https://www.prabhatkhabar.com/state/bihar/hajipur/barela-lake-will-be-developed-as-tourist-hub"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Do not buy or handle wild birds",
+    "Keep away from resting flocks",
+    "Do not wade into the marsh"
+  ],
+  "confidence_notes": "The map pin comes from one online source. The water shrinks a lot in dry years, so the lake may look like fields. Ask how much water there is before you set out. For a lake with known visitor details, see Kanwar Lake in Begusarai district.",
+  "research_notes": "POSITION: Wikipedia 25.7661,85.5806, in Vaishali district near Jandaha and Patepur. AREA 197.91 ha notified of 1,625 ha (Bihar government page, known from an excerpt). PLAN: Prabhat Khabar reports a ₹53.40 crore plan with watch tower, parking, play area and boating; no proof of completion. Count 165 is 106 plus 59. Red-naped Ibis is 'black ibis' in the source. Hajipur distance figures disagree, so left out. Shrinking water is from older reporting on the lake (Down To Earth). CHECKED 1 JANUARY 2027:\n- Access stays unclear: no hours, entrance or boat service found, and no proof that the planned watch tower and boating are built.\n- Species total removed, as 165 was our own sum of two counts; both counts stay in the summary.\n- Birding months now October to February, as a newspaper gives for this lake.\n- Said that the position rests on one source."
+}

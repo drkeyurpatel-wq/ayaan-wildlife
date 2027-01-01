@@ -1,0 +1,201 @@
+{
+  "slug": "limber",
+  "name": "Limber Wildlife Sanctuary",
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Limber Wildlife Sanctuary"
+    }
+  ],
+  "type": "wildlife_sanctuary",
+  "designations": [
+    "Key Biodiversity Area"
+  ],
+  "state": "Jammu and Kashmir",
+  "districts": [
+    "Baramulla"
+  ],
+  "center": {
+    "lat": 34.19,
+    "lng": 74.16
+  },
+  "area_sq_km": 12,
+  "established": 1987,
+  "summary": "A steep forest valley north of the Jhelum river near Boniyar, known for markhor, a wild goat with corkscrew horns, and for the shy western tragopan. A waterfall inside draws local visitors. People have been turned back before the sanctuary unless they had permission, because the border is close.",
+  "access": {
+    "status": "permission",
+    "note": "You need a permit from the wildlife office in Sopore, and police checks too. Visitors without one were stopped at Babagail village in 2024. This is a sensitive border area, so do not plan a family trip around it."
+  },
+  "forest_types": [
+    "montane_temperate",
+    "alpine"
+  ],
+  "forest_notes": "Deodar, blue pine and silver fir, with walnut, horse chestnut and birch, and alpine meadow on top. The land rises from about 2,300 m to 4,000 m.",
+  "flagship_species": [
+    "Pir Panjal Markhor",
+    "Western Tragopan",
+    "Asiatic Black Bear"
+  ],
+  "mammals": [
+    {
+      "name": "Pir Panjal Markhor",
+      "scientific": "Capra falconeri",
+      "iucn": "NT"
+    },
+    {
+      "name": "Asiatic Black Bear",
+      "scientific": "Ursus thibetanus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Himalayan Brown Bear",
+      "scientific": "Ursus arctos isabellinus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Kashmir Musk Deer",
+      "scientific": "Moschus cupreus",
+      "iucn": "EN"
+    },
+    {
+      "name": "Himalayan Goral",
+      "scientific": "Naemorhedus goral",
+      "iucn": "NT"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    },
+    {
+      "name": "Yellow-throated Marten",
+      "scientific": "Martes flavigula",
+      "iucn": "LC"
+    },
+    {
+      "name": "Red Fox",
+      "scientific": "Vulpes vulpes",
+      "iucn": "LC"
+    },
+    {
+      "name": "Royle's Pika",
+      "scientific": "Ochotona roylei",
+      "iucn": "LC"
+    },
+    {
+      "name": "Rhesus Macaque",
+      "scientific": "Macaca mulatta",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": 74,
+    "resident": [
+      {
+        "name": "Western Tragopan",
+        "scientific": "Tragopan melanocephalus"
+      },
+      {
+        "name": "Cheer Pheasant",
+        "scientific": "Catreus wallichii"
+      },
+      {
+        "name": "Koklass Pheasant",
+        "scientific": "Pucrasia macrolopha"
+      },
+      {
+        "name": "Himalayan Monal",
+        "scientific": "Lophophorus impejanus"
+      },
+      {
+        "name": "Himalayan Snowcock",
+        "scientific": "Tetraogallus himalayensis"
+      },
+      {
+        "name": "Chukar Partridge",
+        "scientific": "Alectoris chukar"
+      },
+      {
+        "name": "Golden Eagle",
+        "scientific": "Aquila chrysaetos"
+      },
+      {
+        "name": "Bearded Vulture",
+        "scientific": "Gypaetus barbatus"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": [
+      "https://www.keybiodiversityareas.org/site/factsheet/18191"
+    ]
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": "No opening season has been published. In July 2026 the tourism director said all trekking routes in Kashmir would stay closed until further orders.",
+    "best_months": [],
+    "weekly_closure": null,
+    "sources": [
+      "https://thewire.in/government/jammu-and-kashmir-30-tourist-destinations-shut-without-explanation"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Babagail village (visitors without a permit were stopped here in 2024)",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Path towards Limber waterfall"
+      ],
+      "nearest_railway": null,
+      "major_railway": null,
+      "nearest_airport": {
+        "name": "Srinagar International Airport (Sheikh ul-Alam)",
+        "iata": "SXR",
+        "distance_km": null
+      },
+      "highway": "Baramulla to Uri road, then a side road from Boniyar",
+      "nearest_town": "Boniyar"
+    }
+  ],
+  "safari": {
+    "types": [],
+    "first_step": "Ask the wildlife office in Sopore for a permit on a working day, at least two days before you hope to go.",
+    "slots": [],
+    "prices": [],
+    "extra_costs": "No entry fee has been published for this sanctuary.",
+    "advance_booking_window": "At least two days ahead, on working days (2024 advice)",
+    "booking": {
+      "official_url": null,
+      "authority": "Department of Wildlife Protection, UT of Jammu & Kashmir",
+      "note": "There is no online booking. In 2024 the North Kashmir wildlife warden said permits are given at the office in Sopore. Apply on a working day, at least two days ahead. Police also check who you are.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://www.greaterkashmir.com/todays-paper/visitors-demand-hassle-free-movement-to-uris-limber-waterfall",
+      "https://rgp.jk.gov.in/pdf/SRO/SO-2024/S.%20O.%20%20320%20%20%20%202024%20%20%20%20PDF.pdf",
+      "https://www.dailyexcelsior.com/jk-govt-makes-wildlife-protection-rules-2024/",
+      "https://newsonair.gov.in/protected-areas-in-jammu-and-kashmir-revised-through-immigration-and-foreigners-second-amendment-order-2026/",
+      "https://www.greaterkashmir.com/national/centre-revises-list-of-protected-areas-for-foreign-nationals-in-j-k-ladakh-and-uttarakhand-12935824"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Do not go without written permission",
+    "Follow all police and army instructions",
+    "Carry photo ID at all times",
+    "Do not photograph army posts, bridges or border areas",
+    "Take all rubbish home"
+  ],
+  "confidence_notes": "The permit advice is from June 2024. We could not confirm that permits are being given now, so ask before you plan anything. Foreign visitors need a Protected Area Permit for listed places in Baramulla district. Kazinag National Park and Lachipora sanctuary are next door and have the same border limits. The map pin is approximate. The bird count is from surveys in 1988 and 1989.",
+  "research_notes": "Centre from Wikipedia (34 11 14 N, 74 09 36 E); fits north of the Jhelum near Boniyar in Baramulla district. The coordinates printed on the KBA page (34.15, 74.3667) are wrong, they fall near Baramulla town. Area: national list 12 sq km; KBA 39.28; Wikipedia 26 and 43.75. Greater Kashmir 3 June 2024: visitors let in only as far as Babagail, waterfall about 20 km from Boniyar, warden gave a WhatsApp number (probably his own mobile, left out). July 2026 closed list (The Wire) includes \"Bosnia Vijtop\" in Baramulla, which may be Vijji top above this valley; not certain, so not stated. Langur is on the KBA list but the species is not clear, left out. Gate position not known. Baramulla railway station is the nearest railhead but its code was not confirmed, left out. Check 2027-01-01: \"Bosnia Vijtop\" on the July 2026 Baramulla list is most likely Vij Top in Rafiabad (Greater Kashmir headline), not this valley, and Limber itself is not on that list. That list had an end date of 31 December 2026. Trekking statement confirmed on The Wire page. The 2022 eco-sensitive zone gazette for Kazinag and Limber would not load, so the pin still rests on Wikipedia; it fits the finished Kazinag and Lachipora pins just to the west. Visitor text now says the pin is approximate."
+}

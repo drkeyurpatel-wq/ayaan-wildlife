@@ -1,0 +1,176 @@
+{
+  "slug": "tokalo",
+  "name": "Tokalo Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Mizoram",
+  "districts": [
+    "Siaha"
+  ],
+  "center": {
+    "lat": 22.03,
+    "lng": 92.9
+  },
+  "area_sq_km": 250,
+  "established": 2007,
+  "summary": "Tokalo is a large forest at the southern tip of Mizoram, near the Myanmar border. It is looked after by the Mara Autonomous District Council and is known for its butterflies. It is a very long drive from Aizawl. Entry rules are not published, so ask the council's forest office first.",
+  "access": {
+    "status": "unclear",
+    "note": "No entry rule is published. Ask the Environment and Forest Department of the Mara Autonomous District Council, Siaha, on 03835-226250 in office hours. Ask if the border area is calm."
+  },
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Tokalo Wildlife Sanctuary"
+    }
+  ],
+  "forest_types": [
+    "moist_deciduous",
+    "semi_evergreen"
+  ],
+  "forest_notes": "Moist deciduous and semi-evergreen forest.",
+  "flagship_species": [
+    "Clouded Leopard",
+    "Western Hoolock Gibbon"
+  ],
+  "mammals": [
+    {
+      "name": "Clouded Leopard",
+      "scientific": "Neofelis nebulosa",
+      "iucn": "VU"
+    },
+    {
+      "name": "Western Hoolock Gibbon",
+      "scientific": "Hoolock hoolock",
+      "iucn": "EN"
+    }
+  ],
+  "reptiles_and_others": [
+    "Butterflies"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": []
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": "No official dates are published. May to September is hot and very wet.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weekly_closure": null,
+    "sources": [
+      "https://mizoramtourism.com/top-destination/97",
+      "https://theprint.in/india/mizoram-govt-urges-tourists-to-defer-travel-as-heavy-rain-causes-inundation-landslides/2985037/"
+    ]
+  },
+  "gates": [
+    {
+      "name": "Phura village, near the sanctuary",
+      "lat": null,
+      "lng": null,
+      "zones": [],
+      "nearest_railway": {
+        "name": "Sairang (Aizawl)",
+        "code": "SANG",
+        "distance_km": null
+      },
+      "major_railway": {
+        "name": "Silchar",
+        "code": "SCL",
+        "distance_km": null
+      },
+      "nearest_airport": {
+        "name": "Lengpui (Aizawl)",
+        "iata": "AJL",
+        "distance_km": null
+      },
+      "highway": "NH 2 south from Aizawl, then hill roads through Siaha",
+      "nearest_town": "Phura and Siaha. Aizawl is about 331 km away"
+    }
+  ],
+  "safari": {
+    "types": [
+      "walking"
+    ],
+    "slots": [],
+    "prices": [
+      {
+        "item": "Mizoram Inner Line Permit, applied online, up to 15 days",
+        "indian_inr": 350,
+        "foreigner_inr": null,
+        "note": "For Indian visitors from outside the state. Check the amount on ilp.mizoram.gov.in.",
+        "as_of": "September 2026 travel magazine"
+      },
+      {
+        "item": "Sanctuary entry",
+        "indian_inr": null,
+        "foreigner_inr": null,
+        "note": "No official fee is published. Ask the forest office.",
+        "as_of": null
+      }
+    ],
+    "extra_costs": "A hired car, a local guide and all your food are extra. Foreign visitors also pay for a Protected Area Permit. A news report in October 2026 gave the fee as ₹4,000.",
+    "advance_booking_window": null,
+    "first_step": "Ask the council's forest office in Siaha whether visits are allowed, then get your Inner Line Permit.",
+    "booking": {
+      "official_url": null,
+      "authority": "Department of Environment and Forests, Mara Autonomous District Council, Siaha",
+      "note": "There is no online booking. Ask the council's forest office in Siaha about a visit and a guide. Indians from outside Mizoram need an Inner Line Permit, so apply on ilp.mizoram.gov.in before you travel. Foreigners need a Protected Area Permit, applied for on indianfrro.gov.in after reaching India.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://mizoramtourism.com/top-destination/97",
+      "https://en.wikipedia.org/wiki/Tokalo_Wildlife_Sanctuary",
+      "https://www.internationalparks.org/india/Tokalo",
+      "https://www.chinlandguardian.com/18622/",
+      "https://mizoramtourism.com/about/4",
+      "https://curlytales.com/india/travel/world-tourism-day-places-in-india-that-require-inner-line-permit-how-to-apply/",
+      "https://eastmojo.com/news/2026/10/06/eastmojo-exclusive-confusion-over-pap-is-ruining-foreigners-trips-to-mizoram/"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [
+      {
+        "name": "Forest Rest House, Tokalo",
+        "address": "Tokalo, Siaha district",
+        "phone": "03835-226250",
+        "website": null,
+        "note": "Run by the council's forest department. The district website lists ₹150 a day, but the page is over two years old. Order food ahead."
+      },
+      {
+        "name": "Forest Rest House, Phura",
+        "address": "Phura, Siaha district",
+        "phone": "03835-226250",
+        "website": null,
+        "note": "Same office. Listed from ₹150 a day on the same old page. Order food ahead."
+      }
+    ],
+    "sources": [
+      "https://siaha.nic.in/accommodation/"
+    ]
+  },
+  "rules": [
+    "Carry your permits and photo ID",
+    "Walk only with forest staff or a local guide",
+    "Do not go near the international border",
+    "Keep quiet and never play calls to gibbons or birds",
+    "Take all your rubbish back with you"
+  ],
+  "confidence_notes": "No official hours or fees are published. Few animals are listed here because no full survey is published. The fighting in Myanmar has led to sudden changes at the border, so ask about safety just before you leave. The map pin is approximate.",
+  "research_notes": "WEAK POSITION: 22.0333, 92.9000 from a parks directory (internationalparks.org), rounded; it falls in the far south of Siaha district, near the border, and the official page says the sanctuary is within easy reach of Phura. Not checked against a boundary map. No Wikipedia page was saved, though one exists with little in it. State tourism page: 250 sq km, 2007, 331 km from Aizawl, 423 m, nearest tourist lodge 6.1 km (not named), Sumos and buses, October to April. Wikipedia altitude 700 to 940 m. Clouded leopard and gibbon from Wikipedia and the directory. Some sites put Palak Lake inside; it is a separate place near Phura, so left out. Siaha is \"Saiha\" on the national list. Siaha border trade road closed and reopened February 2026. Statewide permit, fee and railway facts are reused from the finished Mizoram guides. IUCN statuses and scientific names are general reference knowledge. CHECKED 1 JANUARY 2027:\n- Access changed from permission to unclear: the state tourism page only names the council's forest department as the contact and gives no permit rule.\n- Open months removed; October to April kept as best months.\n- Added the two council forest rest houses and the office landline from the Siaha district website; mobile numbers there were left out.\n- Position still rests on one directory and is called approximate.\n- The eco-sensitive zone notification and the state forest page could not be opened, so the position was compared with other sources only."
+}

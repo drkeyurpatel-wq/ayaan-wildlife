@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { ANIMALS, CHANCE_RANK } from "./labels";
 import { trackFor } from "./tracks";
-import type { Chance, Park, ParkIndex, PartlyOpen, Photo } from "./types";
+import type { Chance, Covered, Park, ParkIndex, PartlyOpen, Photo } from "./types";
 
 const DIR = path.join(process.cwd(), "data", "parks");
 const arr = <T,>(v: unknown): T[] => (Array.isArray(v) ? (v as T[]).filter((x) => x !== null && x !== undefined) : []);
@@ -22,7 +22,7 @@ function tidy(raw: any): Park {
     gates: named(raw.gates),
     safari: { ...sf, types: arr(sf.types), slots: arr(sf.slots), prices: arr(sf.prices), booking: sf.booking ?? {}, sources: arr(sf.sources) },
     stays: { premium: arr(st.premium), budget: arr(st.budget), homestay_or_government: arr(st.homestay_or_government), sources: arr(st.sources) },
-    rules: arr(raw.rules),
+    rules: arr(raw.rules), covers: named(raw.covers),
   };
 }
 
@@ -40,6 +40,9 @@ export function allParks(): Park[] {
   return cache;
 }
 export const getPark = (slug: string) => allParks().find((p) => p.slug === slug);
+
+/** The track symbol for a place. With no animal to go by, a stretch of sea or coast gets the fish. */
+export const trackOf = (p: Park) => (p.flagship_species.length || !p.forest_types.includes("coastal_marine") ? trackFor(p.flagship_species) : "fish");
 
 const CAPTIVE = /\bin enclosures\b|\bprotected enclosure\b/i;
 export function animalsIn(p: Park): Record<string, Chance> {
@@ -63,7 +66,9 @@ export function animalsIn(p: Park): Record<string, Chance> {
 /** Places people know by another name, or whose name shortens badly. */
 const SHORT: Record<string, string> = {
   "brt-hills": "BR Hills", chilika: "Chilika Lake", corbett: "Corbett", "desert-national-park": "Desert National Park", jawai: "Jawai",
-  "mahatma-gandhi-marine": "Wandoor Marine Park", "gulf-of-kutch-marine": "Gulf of Kutch Marine Park", mollem: "Mollem", "umred-karhandla": "Umred Karhandla", tadoba: "Tadoba", "nagarjunsagar-srisailam": "Srisailam",
+  "mahatma-gandhi-marine": "Wandoor Marine Park", "gulf-of-kutch-marine": "Gulf of Kutch Marine Park", mollem: "Mollem", "umred-karhandla": "Umred Karhandla", tadoba: "Tadoba", "nagarjunsagar-srisailam": "Srisailam", "pench-maharashtra": "Pench (Maharashtra)",
+  "ambedkar-sagar": "Ambedkar (Sagar)", "ambedkar-bird": "Ambedkar Bird (Kunda)", dhanushkodi: "Dhanushkodi", "dholpur-sanctuaries": "Kesarbagh and Ramsagar", "nicobar-sanctuaries": "Little Nicobar and Menchal",
+  "islets-north-andaman": "North Andaman islets", "islets-aerial-bay": "Aerial Bay islets", "islets-stewart-sound": "Stewart Sound islets", "islets-middle-andaman": "Middle Andaman islets", "islets-baratang": "Baratang islets", "islets-south-andaman": "South Andaman islets",
 };
 export const shortOf = (p: { slug: string; name: string }) => SHORT[p.slug] ?? shortName(p.name);
 
@@ -72,7 +77,7 @@ function shortName(name: string): string {
   const base = name.replace(/\s*\([^)]*\)/g, "").trim();
   const place = base.match(/^(?:Wild Ass Sanctuary|Blackbuck National Park|Marine National Park|National Park),\s*(.+)$/);
   if (place) return place[1];
-  const cut = base.replace(/\s*(?:,|&|and)?\s*(?:Marine National Park|National Park|Tiger Reserve|Wildlife (?:and Bird )?Sanctuary|Bird Sanctuary|Sloth Bear Sanctuary|(?:Leopard )?Conservation Reserve|Biosphere Reserve|Sanctuary).*$/i, "").trim();
+  const cut = base.replace(/(?:\s*[,&]|\s+and(?=\s))?\s+(?:Marine National Park|National Park|Tiger Reserve|Wildlife (?:and Bird )?Sanctuary|Bird Sanctuary|Sloth Bear Sanctuary|(?:Leopard )?Conservation Reserve|Community Reserve|Biosphere Reserve|Wildlife Sanctuaries|Bird Sanctuaries|Sanctuary).*$/i, "").trim();
   return cut || base;
 }
 
@@ -86,12 +91,15 @@ export function photoOf(slug: string): Photo | null {
 export function parkIndex(): ParkIndex[] {
   return allParks().map((p) => ({
     slug: p.slug, name: p.name, short: shortOf(p), state: p.state, type: p.type, lat: p.center.lat, lng: p.center.lng,
-    track: trackFor(p.flagship_species), forest_types: p.forest_types, flagship: p.flagship_species.slice(0, 3).map((s) => s.replace(/\s*\((?!in )[^)]*\)/g, "")),
-    animals: animalsIn(p), open_months: p.season.open_months, best_months: p.season.best_months, ...(p.season.no_official_closure && { no_official_closure: true }), ...(p.season.partly_open && { partly_open: p.season.partly_open }), photo: photoOf(p.slug)?.file ?? null, ...(photoOf(p.slug)?.focus && { focus: photoOf(p.slug)!.focus }),
+    track: trackOf(p), forest_types: p.forest_types, flagship: p.flagship_species.slice(0, 3).map((s) => s.replace(/\s*\((?!in )[^)]*\)/g, "")),
+    animals: animalsIn(p), open_months: p.season.open_months, best_months: p.season.best_months, ...(p.season.no_official_closure && { no_official_closure: true }), ...(p.season.partly_open && { partly_open: p.season.partly_open }), photo: photoOf(p.slug)?.file ?? null, ...(p.access && { access: p.access.status }), ...(p.alert && { alert: true }), ...(photoOf(p.slug)?.focus && { focus: photoOf(p.slug)!.focus }),
   }));
 }
 
+/** How many places on the ministry's table the guides stand for. One guide can stand for several. */
+export function covered(kind: Covered["kind"]): number { return allParks().reduce((n, p) => n + p.covers.filter((c) => c.kind === kind && !c.beyond).length, 0); }
+
 /** Every species name per park, for the search box. Fetched only when someone searches. */
 export function speciesIndex(): Record<string, string> {
-  return Object.fromEntries(allParks().map((p) => [p.slug, [...p.flagship_species, ...p.districts, ...p.mammals.map((m) => m.name), ...p.reptiles_and_others, ...p.birds.resident.map((b) => b.name), ...p.birds.migratory.map((b) => b.name)].join("|").toLowerCase()]));
+  return Object.fromEntries(allParks().map((p) => [p.slug, [...p.flagship_species, ...p.districts, ...p.covers.map((c) => c.name), ...p.mammals.map((m) => m.name), ...p.reptiles_and_others, ...p.birds.resident.map((b) => b.name), ...p.birds.migratory.map((b) => b.name)].join("|").toLowerCase()]));
 }

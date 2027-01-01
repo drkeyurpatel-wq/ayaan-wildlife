@@ -1,0 +1,155 @@
+{
+  "slug": "gautam-buddha",
+  "name": "Gautam Budha Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Bihar",
+  "districts": [
+    "Gaya",
+    "Hazaribagh",
+    "Chatra"
+  ],
+  "center": {
+    "lat": 24.43,
+    "lng": 85.21
+  },
+  "area_sq_km": 259.47,
+  "established": 1976,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Gautam Budha Wildlife Sanctuary, Jharkhand"
+    },
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Gautam Budha Wildlife Sanctuary, Bihar"
+    }
+  ],
+  "access": {
+    "status": "unclear",
+    "note": "Driving through on the highway is fine. Travel guides say you need permission from the Gaya forest office to go into the forest, but no official rule is published. Ask there, or at the Hazaribagh wildlife office, first."
+  },
+  "summary": "Dry sal hills on both sides of the Bihar and Jharkhand border, once a private hunting reserve. The old Grand Trunk Road between Gaya and Hazaribagh cuts straight through. It is known for the four-horned antelope, a shy little deer-like animal. There is no safari. Entry rules are not published, so ask the forest office before leaving the highway.",
+  "forest_types": [
+    "dry_deciduous",
+    "thorn_scrub"
+  ],
+  "forest_notes": "Dry and moist sal forest, thorny ravines and streamside trees on low hills.",
+  "flagship_species": [
+    "Four-horned Antelope (Chousingha)"
+  ],
+  "mammals": [
+    {
+      "name": "Four-horned Antelope (Chousingha)",
+      "scientific": "Tetracerus quadricornis",
+      "iucn": "VU"
+    },
+    {
+      "name": "Barking Deer",
+      "scientific": "Muntiacus vaginalis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    }
+  ],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": []
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": null,
+    "best_months": [],
+    "weekly_closure": null,
+    "sources": []
+  },
+  "gates": [
+    {
+      "name": "Chouparan, Jharkhand side",
+      "lat": 24.387,
+      "lng": 85.253,
+      "zones": [
+        "Hazaribagh Wildlife Division"
+      ],
+      "nearest_railway": {
+        "name": "Koderma",
+        "code": "KQR",
+        "distance_km": 50
+      },
+      "major_railway": {
+        "name": "Gaya Junction",
+        "code": "GAYA",
+        "distance_km": 80
+      },
+      "nearest_airport": {
+        "name": "Gaya",
+        "iata": "GAY",
+        "distance_km": null
+      },
+      "highway": "NH 19 (old NH 2, the Grand Trunk Road)",
+      "nearest_town": "Chouparan"
+    },
+    {
+      "name": "Danua check post",
+      "lat": null,
+      "lng": null,
+      "zones": [
+        "Near the Bihar border"
+      ],
+      "nearest_railway": null,
+      "major_railway": null,
+      "nearest_airport": null,
+      "highway": "NH 19 (old NH 2, the Grand Trunk Road)",
+      "nearest_town": "Chouparan"
+    }
+  ],
+  "safari": {
+    "types": [],
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "first_step": "Ask the forest office for the side you want to visit, and wait for a clear yes before you plan the trip.",
+    "booking": {
+      "official_url": null,
+      "authority": "Gaya Forest Division in Bihar, and Hazaribagh Wildlife Division in Jharkhand",
+      "note": "There is no online booking. For the Jharkhand side call the Hazaribagh Wildlife Division on 89877 90209 or write to dfo-wlhaz@gov.in. For the Bihar side ask the Divisional Forest Officer in Gaya.",
+      "online": false,
+      "confirmed_official": false
+    },
+    "sources": [
+      "https://forest.jharkhand.gov.in/wings_wildlife_protectedarea_gautambudha.aspx",
+      "https://forest.jharkhand.gov.in/know-your-division_hazaribaghwildlife.aspx",
+      "https://www.indianetzone.com/gautama_buddha_wildlife_sanctuary",
+      "https://theprint.in/india/jharkhand-declared-maoist-free-in-2026-after-scrubbing-red-rebels-off-saranda-stronghold/3138180/"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Do not stop on the highway inside the forest",
+    "Do not enter the forest without permission",
+    "Drive slowly, as animals cross the road",
+    "No littering"
+  ],
+  "confidence_notes": "The map pin is our estimate, on the forest stretch of the highway near Chouparan. Travel guides say permission is needed, but the forest offices publish no rules, costs or dates. Trucks fill the highway, so it is not a place for a roadside picnic. Both states declared themselves free of armed Maoists in 2026, but ask the police or forest office first.",
+  "research_notes": "NAMES: the national list holds two places with the same name, one in Bihar (138.33 sq km, Gaya) and one in Jharkhand (121.14 sq km); both are in covers, and the area here is their sum. DISTRICTS: list says Koderma for the Jharkhand part; the Jharkhand forest page says 100.05 sq km in Hazaribagh and 21.09 in Chatra. POSITION is an ESTIMATE: a point on the highway forest north-west of Chouparan town (24.387,85.253 on Wikipedia). Wikipedia's sanctuary point 24.54,85.56 lies in Koderma Wildlife Sanctuary and does not fit the forest page, which puts Chouparan 50 km from Koderma. PERMISSION rests on two travel guides, not a government page. ROAD: source says NH-2; now numbered NH 19. ANIMALS: forest page gives chausingha, barking deer and spotted deer; leopard and sloth bear from Wikipedia. Tiger, wolf and chinkara on Wikipedia left out as unsupported. Tamasin waterfall in Chatra is listed on the forest page; access through forest, state not checked. Gaya station code GAYA is general knowledge. MAOIST: ThePrint report on the 2026 declaration. CHECKED 1 JANUARY 2027:\n- Access changed from permission to unclear: it rests on travel guides only.\n- The official page was a contact page, not a booking page, so it is now only a source; office phone and email kept.\n- Sloth bear removed: only Wikipedia names it.\n- Visitors are now told that the position is an estimate.\n- Maoist line updated for both states."
+}

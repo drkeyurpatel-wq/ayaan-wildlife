@@ -1,0 +1,166 @@
+{
+  "slug": "button-islands",
+  "name": "Button Islands National Parks (North, Middle and South Button)",
+  "covers": [
+    {
+      "kind": "national_park",
+      "name": "North Button Island National Park",
+      "beyond": true
+    },
+    {
+      "kind": "national_park",
+      "name": "Middle Button Island National Park",
+      "beyond": true
+    },
+    {
+      "kind": "national_park",
+      "name": "South Button Island National Park",
+      "beyond": true
+    }
+  ],
+  "type": "national_park",
+  "designations": [
+    "Three national parks: North Button, Middle Button and South Button"
+  ],
+  "state": "Andaman and Nicobar Islands",
+  "districts": [
+    "South Andaman",
+    "North and Middle Andaman"
+  ],
+  "center": {
+    "lat": 12.27,
+    "lng": 93.045
+  },
+  "area_sq_km": null,
+  "established": 1979,
+  "summary": "Three tiny uninhabited islands in Ritchie's Archipelago, north of Havelock (Swaraj Dweep). Each is a national park of its own. People come for the reefs around them, on private dive and snorkel boats, not for the islands themselves.",
+  "access": {
+    "status": "permission",
+    "note": "You need the Forest Department's permission. The tourism department lists all three as dive sites, so the simplest way is a trip with a registered dive centre on Havelock. Ask what is allowed now, above all about going ashore."
+  },
+  "forest_types": [
+    "moist_deciduous",
+    "coastal_marine"
+  ],
+  "forest_notes": "Moist deciduous forest with cane and climbing bamboo, ringed by sandy beaches and shallow reefs.",
+  "flagship_species": [
+    "Coral reefs",
+    "Sea turtles"
+  ],
+  "mammals": [
+    {
+      "name": "Dugong",
+      "scientific": "Dugong dugon",
+      "iucn": "VU"
+    },
+    {
+      "name": "Chital (Spotted Deer)",
+      "scientific": "Axis axis",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [
+    "Coral reefs",
+    "Manta rays",
+    "Barracuda",
+    "Sea turtles",
+    "Dolphins",
+    "Water Monitor"
+  ],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "White-bellied Sea Eagle",
+        "scientific": "Icthyophaga leucogaster"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/South_Button_Island_National_Park"
+    ]
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": "No visitor season is published. The sea is calmest from November to April. The monsoon brings rough seas and heavy rain from about May.",
+    "best_months": [],
+    "weekly_closure": null,
+    "no_official_closure": true,
+    "sources": [
+      "https://southeastasiapilot.com/THE-ANDAMAN-ISLANDS.pdf"
+    ]
+  },
+  "gates": [],
+  "safari": {
+    "types": [],
+    "first_step": "Ask a registered dive centre on Havelock, or the Forest Department in Port Blair, if boats may go there now.",
+    "slots": [],
+    "prices": [
+      {
+        "item": "Entry to an island sanctuary or marine park, per adult per day",
+        "indian_inr": 75,
+        "foreigner_inr": 1000,
+        "note": "Paid to the Forest Department. Boat hire is extra.",
+        "as_of": "Forest Department fee list, undated, seen December 2026"
+      },
+      {
+        "item": "Entry for a child, per day",
+        "indian_inr": 0,
+        "foreigner_inr": 500,
+        "note": "Free for Indian children aged 5 to 12.",
+        "as_of": "Forest Department fee list, undated, seen December 2026"
+      },
+      {
+        "item": "Forest Department charge for a boat, per day",
+        "indian_inr": 2500,
+        "foreigner_inr": 5000,
+        "note": "Charged for each vessel, Indian or foreign. Ask the boat owner if it is in the fare.",
+        "as_of": "Forest Department fee list, undated, seen December 2026"
+      }
+    ],
+    "extra_costs": null,
+    "advance_booking_window": "Apply early. The Forest Department says a permit can take up to 15 days from your application.",
+    "booking": {
+      "official_url": "https://forest.and.nic.in/WebPages/EntryPermit.html",
+      "authority": "Department of Environment and Forests, Andaman and Nicobar Administration",
+      "note": "The link is the Forest Department's page on permits and fees. You cannot book online. Apply in person or in writing, and carry photo ID.",
+      "confirmed_official": true,
+      "online": false
+    },
+    "sources": [
+      "https://forest.and.nic.in/WebPages/EntryPermit.html",
+      "https://andamannicobar.gov.in/admin-pannel/pressupload/1-6-Wild%20life%20protectionAmmendment%20Rules%202017.pdf",
+      "https://tourism.andamannicobar.gov.in/userpages/admin/whatsnewfile/2026030570Restricted%20Area%20Permit.pdf",
+      "https://southeastasiapilot.com/THE-ANDAMAN-ISLANDS.pdf",
+      "https://ecostat.andamannicobar.gov.in/basicstatPDF2012_13/20.%20Tourism.pdf",
+      "https://en.wikipedia.org/wiki/North_Button_Island_National_Park",
+      "https://en.wikipedia.org/wiki/Middle_Button_Island_National_Park",
+      "https://en.wikipedia.org/wiki/South_Button_Island_National_Park",
+      "https://traveltriangle.com/blog/south-button-island/",
+      "https://tourism.andamannicobar.gov.in/userpages/admin/docuploads/1762837345_Scuba%20Diving.pdf",
+      "https://tourism.andamannicobar.gov.in/userpages/admin/docuploads/1760358111_Amendment%20of%20Scuba%20Diving%20Guidelines.pdf"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Go only with an operator who has the forest permit",
+    "Do not touch, stand on or collect coral and shells",
+    "Do not go ashore unless your permit says so",
+    "Take all plastic and litter back with you",
+    "Swim or snorkel only where your dive centre says the Forest Department allows it, and stay out near creeks and mangroves, because saltwater crocodiles live in these islands"
+  ],
+  "wet_kit": [
+    "Swimwear and reef-safe sunscreen",
+    "Sandals that can get wet"
+  ],
+  "confidence_notes": "Boat trips from Havelock are run by private operators, and no official timetable or price is published. Travel pages say the ride takes about two hours. One official list of open dive areas leaves these islands out, while another names them. Check that your operator holds the forest permit, and do not expect to go ashore.",
+  "research_notes": "Position: middle of the three islands, from the Wikipedia pages (North 12.3172, 93.0681; Middle 12.2756, 93.0261; South 12.2239, 93.0203). District: the 2012-13 government list puts them under Middle Andaman, Wikipedia under South Andaman, so both are given. Areas on Wikipedia (114, 64 and 5 sq km) are far too big for these islets, and the national list entry held no area, so area is null. Middle Button's page says camping is possible with permission; not repeated, as it is old and uncited. Restriction wording comes from a yacht guide with text from about 2025. Dugong, dolphin and manta are from Wikipedia and travel pages. Boat time: a travel blog. CHECKED 2027-01-01: Permission status now rests on the tourism department's scuba leaflet (late 2025), which names North, Middle and South Button as dive sites. The August 2025 guidelines' list of open areas does not name them, so both facts are told to visitors. Removed the yacht guide's 'heavily restricted' wording. Dugong dropped from the headline animals: it rests on Wikipedia alone and is not something to expect."
+}

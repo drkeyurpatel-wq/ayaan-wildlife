@@ -1,0 +1,113 @@
+{
+  "slug": "pitti",
+  "name": "Pitti Bird Sanctuary",
+  "type": "bird_sanctuary",
+  "designations": [
+    "Important Bird Area (BirdLife)"
+  ],
+  "state": "Lakshadweep",
+  "districts": [
+    "Lakshadweep"
+  ],
+  "center": {
+    "lat": 10.775,
+    "lng": 72.534
+  },
+  "area_sq_km": 0.01,
+  "established": 2002,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Pitti Bird Sanctuary"
+    }
+  ],
+  "access": {
+    "status": "unclear",
+    "note": "No official page offers visits or says who may go. Landing is dangerous, so please do not plan a trip here. Kavaratti and Agatti are better for a holiday, and visitors need a permit for Lakshadweep. Ask the Lakshadweep forest department before any boat trip near Pitti."
+  },
+  "summary": "A bare speck of sand and coral in the open sea, about 24 km north-west of Kavaratti. Nobody lives on it. It is protected because seabirds of the open ocean depend on it, so it is a place to read about, not to visit.",
+  "forest_types": [
+    "coastal_marine"
+  ],
+  "forest_notes": "Bare sand and coral rock, only a few metres above the sea.",
+  "flagship_species": [
+    "Sooty Tern",
+    "Brown Noddy"
+  ],
+  "mammals": [],
+  "reptiles_and_others": [],
+  "birds": {
+    "species_count": null,
+    "resident": [
+      {
+        "name": "Sooty Tern",
+        "scientific": "Onychoprion fuscatus"
+      },
+      {
+        "name": "Brown Noddy",
+        "scientific": "Anous stolidus"
+      },
+      {
+        "name": "Greater Crested Tern",
+        "scientific": "Thalasseus bergii"
+      },
+      {
+        "name": "Lesser Crested Tern",
+        "scientific": "Thalasseus bengalensis"
+      },
+      {
+        "name": "White-cheeked Tern",
+        "scientific": "Sterna repressa"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/18262-pitti-island",
+      "https://sora.unm.edu/sites/default/files/46_2_103-107.pdf"
+    ]
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": null,
+    "best_months": [],
+    "weekly_closure": null,
+    "sources": []
+  },
+  "gates": [],
+  "safari": {
+    "types": [],
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Department of Environment and Forest, Lakshadweep",
+      "note": "No official trips are offered. Do not pay for a boat that promises to land here.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://datazone.birdlife.org/site/factsheet/18262-pitti-island",
+      "https://sora.unm.edu/sites/default/files/46_2_103-107.pdf",
+      "https://thewire.in/environment/an-illegal-eggs-trade-is-threatening-the-seabirds-of-lakshadweep",
+      "https://www.nativeplanet.com/travel-guide/how-to-get-lakshadweep-travel-permit-indians-are-allowed-to-visit-5-islands-and-foreigners-only-3-010839.html",
+      "https://en.wikipedia.org/wiki/Pitti"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [
+    "Do not land on the island",
+    "Never buy or collect seabird eggs, as it is against the law"
+  ],
+  "confidence_notes": "Some travel sites describe boat trips to Pitti and say a special permit is needed, but they do not agree with each other. People who have landed had to swim through breaking waves. Another island called Pitti lies near Kalpeni, so check which one a boat operator means.",
+  "research_notes": "IUCN categories, scientific names and migrant months follow the finished records and were not each confirmed for this place. NAME: the national list has only \"Pitti\"; travel sites and quiz pages say Pitti Bird Sanctuary, and one source says it was renamed Dr Salim Ali Bird Sanctuary in 2019. POSITION is approximate: sources agree it is about 24 km north-west of Kavaratti, which gives about 10.78/72.53; no page seen prints exact coordinates. The BirdLife text (11.00/72.08) and its map box (about 10.92/72.62) do not agree with that or with each other. Another Pitti lies near Kalpeni. ACCESS: no official landing ban was found; the survey paper says landing was only by swimming ashore across breakers, another calls it extremely risky; The Wire says it is protected and describes illegal egg taking. YEAR: BirdLife says 2000, list says 2002. Department name is general knowledge, not confirmed.\nCHECK 2027-01-01:\n- Access changed from no_visits to unclear: no source says the public is kept out. Travel sites say a permit is needed, none official.\n- Position set to 10.775, 72.534 from Wikipedia (10 46 31 N, 72 32 03 E). It agrees with 24 km north-west of Kavaratti. No longer an estimate.\n- No 2025 or 2026 notice on Pitti found."
+}

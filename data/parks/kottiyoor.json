@@ -1,0 +1,231 @@
+{
+  "slug": "kottiyoor",
+  "name": "Kottiyoor Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "designations": [],
+  "state": "Kerala",
+  "districts": [
+    "Kannur"
+  ],
+  "center": {
+    "lat": 11.88,
+    "lng": 75.905
+  },
+  "area_sq_km": 30.38,
+  "established": 2011,
+  "covers": [
+    {
+      "kind": "wildlife_sanctuary",
+      "name": "Kottiyoor Wildlife Sanctuary"
+    }
+  ],
+  "access": {
+    "status": "unclear",
+    "note": "No organised visits are known here. Ask the Wildlife Warden, Aralam, at Iritty on +91 490 2493160 before you travel. Aralam Wildlife Sanctuary next door is open to visitors."
+  },
+  "summary": "A steep rainforest in the hills of Kannur, joined to Aralam, Wayanad and Brahmagiri. Elephants, gaur and tigers use it to move between these forests. It has no known set-up for tourists, so most families should visit Aralam instead.",
+  "forest_types": [
+    "tropical_wet_evergreen",
+    "semi_evergreen",
+    "grassland"
+  ],
+  "forest_notes": "Lowland and mid-height evergreen forest with patches of grassland, from about 200 to 1,400 metres.",
+  "flagship_species": [
+    "Travancore Flying Squirrel",
+    "Lion-tailed Macaque",
+    "Malabar Grey Hornbill"
+  ],
+  "mammals": [
+    {
+      "name": "Asian Elephant",
+      "scientific": "Elephas maximus",
+      "iucn": "EN"
+    },
+    {
+      "name": "Bengal Tiger",
+      "scientific": "Panthera tigris tigris",
+      "iucn": "EN"
+    },
+    {
+      "name": "Indian Leopard",
+      "scientific": "Panthera pardus fusca",
+      "iucn": "VU"
+    },
+    {
+      "name": "Gaur",
+      "scientific": "Bos gaurus",
+      "iucn": "VU"
+    },
+    {
+      "name": "Sambar",
+      "scientific": "Rusa unicolor",
+      "iucn": "VU"
+    },
+    {
+      "name": "Indian Muntjac (Barking Deer)",
+      "scientific": "Muntiacus muntjak",
+      "iucn": "LC"
+    },
+    {
+      "name": "Lion-tailed Macaque",
+      "scientific": "Macaca silenus",
+      "iucn": "EN"
+    },
+    {
+      "name": "Nilgiri Langur",
+      "scientific": "Semnopithecus johnii",
+      "iucn": "VU"
+    },
+    {
+      "name": "Gray Slender Loris",
+      "scientific": "Loris lydekkerianus",
+      "iucn": "NT"
+    },
+    {
+      "name": "Travancore Flying Squirrel",
+      "scientific": "Petinomys fuscocapillus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Bonnet Macaque",
+      "scientific": "Macaca radiata",
+      "iucn": "VU"
+    },
+    {
+      "name": "Indian Chevrotain (Mouse Deer)",
+      "scientific": "Moschiola indica",
+      "iucn": "LC"
+    },
+    {
+      "name": "Jungle Cat",
+      "scientific": "Felis chaus",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Giant Squirrel",
+      "scientific": "Ratufa indica",
+      "iucn": "LC"
+    },
+    {
+      "name": "Indian Pangolin",
+      "scientific": "Manis crassicaudata",
+      "iucn": "EN"
+    },
+    {
+      "name": "Wild Boar",
+      "scientific": "Sus scrofa",
+      "iucn": "LC"
+    }
+  ],
+  "reptiles_and_others": [
+    "Kottiyoor Day Gecko",
+    "King Cobra",
+    "Malabar Pit Viper"
+  ],
+  "birds": {
+    "species_count": 179,
+    "resident": [
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Malabar Parakeet",
+        "scientific": "Psittacula columboides"
+      },
+      {
+        "name": "Nilgiri Wood Pigeon",
+        "scientific": "Columba elphinstonii"
+      },
+      {
+        "name": "Grey-headed Bulbul",
+        "scientific": "Brachypodius priocephalus"
+      },
+      {
+        "name": "Wynaad Laughingthrush",
+        "scientific": "Pterorhinus delesserti"
+      },
+      {
+        "name": "Rufous Babbler",
+        "scientific": "Argya subrufa"
+      },
+      {
+        "name": "White-bellied Blue Flycatcher",
+        "scientific": "Cyornis pallidipes"
+      },
+      {
+        "name": "White-bellied Treepie",
+        "scientific": "Dendrocitta leucogastra"
+      },
+      {
+        "name": "Nilgiri Pipit",
+        "scientific": "Anthus nilghiriensis"
+      },
+      {
+        "name": "Broad-tailed Grassbird",
+        "scientific": "Schoenicola platyurus"
+      },
+      {
+        "name": "Great Hornbill",
+        "scientific": "Buceros bicornis"
+      },
+      {
+        "name": "Malabar Pied Hornbill",
+        "scientific": "Anthracoceros coronatus"
+      },
+      {
+        "name": "Malabar Trogon",
+        "scientific": "Harpactes fasciatus"
+      },
+      {
+        "name": "Sri Lanka Frogmouth",
+        "scientific": "Batrachostomus moniliger"
+      }
+    ],
+    "migratory": [],
+    "best_birding_months": [],
+    "sources": [
+      "https://aranyakam.org/kottiyoor-wildlife-sactuary/",
+      "https://en.wikipedia.org/wiki/Kottiyoor_Wildlife_Sanctuary",
+      "https://moef.gov.in/uploads/2019/02/kottiyoor.pdf"
+    ]
+  },
+  "season": {
+    "open_months": [],
+    "closed_period": null,
+    "best_months": [],
+    "weekly_closure": null,
+    "sources": []
+  },
+  "gates": [],
+  "safari": {
+    "types": [],
+    "slots": [],
+    "prices": [],
+    "extra_costs": null,
+    "advance_booking_window": null,
+    "booking": {
+      "official_url": null,
+      "authority": "Aralam Wildlife Division, Kerala Forest and Wildlife Department",
+      "note": "No tickets or treks for Kottiyoor are known to be on sale. The office at Iritty can also be reached on +91 490 2413160.",
+      "confirmed_official": false,
+      "online": false
+    },
+    "sources": [
+      "https://aranyakam.org/kottiyoor-wildlife-sactuary/",
+      "https://www.keralatourism.org/ecotourism/contact-us",
+      "https://moef.gov.in/uploads/2019/02/kottiyoor.pdf"
+    ],
+    "collected_on": "2027-01-01",
+    "last_verified": null
+  },
+  "stays": {
+    "premium": [],
+    "budget": [],
+    "homestay_or_government": [],
+    "sources": []
+  },
+  "rules": [],
+  "confidence_notes": "The famous Kottiyoor temple is a separate place and is open to pilgrims at festival time. Visiting the temple does not give you entry to the forest.",
+  "research_notes": "IUCN categories, scientific names and migrant months follow the finished records and were not each confirmed for this place. POSITION: Wikipedia 11 53 02.6 N, 75 51 26.5 E; the Aranyakam map link gives 11.8845/75.8883; both Kannur district. ACCESS: Aranyakam Nature Foundation (October 2021, read): \"At present, there are no facilities for organized tourism in the sanctuary.\" Nothing newer found. PHONES are those of the Wildlife Warden, Aralam, on the Kerala Tourism contact page; that Aralam runs Kottiyoor is likely but not directly confirmed. Nearest town Kelakam, station Thalassery, airport Kannur. Counts: 41 mammals, 179 birds, 36 reptiles, 216 butterflies from a rapid survey. Gecko is Cnemaspis kottiyoorensis; the English name is a plain translation. The temple festival remark is general knowledge.\nCHECKED 1 Jan 2027: centre moved from 75.86 to 75.905 E. The central draft eco-sensitive zone notice (read) puts the sanctuary between 75 52 14 and 75 56 24 E and 11 50 50 and 11 55 08 N, so the old point lay outside its west edge.\nCHECKED 1 Jan 2027: area 30.38 sq km and the counts of 41 mammals and 179 birds are confirmed by that notice; species added from it.\nCHECKED 1 Jan 2027: the notice makes the Wildlife Warden, Aralam, secretary of the Kottiyoor monitoring committee, which supports that office as the one to ask.\nCHECKED 1 Jan 2027: access stays unclear: an October 2021 page says there is no organised tourism, and nothing newer was found. \"No tickets are sold\" softened."
+}
