@@ -3,6 +3,7 @@
   "name": "Mukurthi National Park",
   "type": "national_park",
   "alert": "You cannot visit this park on your own. The public way in is a guided Forest Department trek, and these stop for about two months from 15 February.",
+  "last_part": "You see the park only on a guided trek, about 11 km or 20 km there and back.",
   "designations": [
     "UNESCO World Heritage Site (Western Ghats)",
     "Nilgiri Biosphere Reserve"
@@ -216,6 +217,12 @@
       11
     ],
     "weekly_closure": null,
+    "closed_dates": [
+      [
+        "02-15",
+        "04-14"
+      ]
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Mukurthi_National_Park",
       "https://www.tamilnadutourism.tn.gov.in/destinations/mukurthi-national-park",

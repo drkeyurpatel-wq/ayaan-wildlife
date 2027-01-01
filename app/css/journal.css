@@ -1,0 +1,203 @@
+/* The journal, the tick lists and the windows they open. The stamps are the one showy thing here; the rest stays quiet. */
+
+.journal h1 { max-width: 20ch; }
+.journal .main { margin: 1.3rem 0 0; } .main + .note { margin-top: 1.1rem; }
+.journal > section, .journal .halves > section { padding-top: 2.6rem; }
+.journal h2, .ticks h2, .sheet h2 { margin-bottom: .6rem; }
+.heads { display: flex; flex-wrap: wrap; align-items: center; min-height: 3rem; justify-content: space-between; gap: 0 1rem; margin-bottom: .3rem; }
+.journal .heads > :is(h2, h3, .at), .sheet .heads > h3 { margin: 0; }
+.heads .link { padding: 0; }
+.journal .jumps { margin-top: .6rem; }
+.halves { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 3.5rem; align-items: start; }
+
+/* Prints beside a name. The map's line colour is too faint for them at night. */
+.journal, .ticks { --print: var(--line); }
+:root[data-theme="night"] :is(.journal, .ticks) { --print: var(--soft); }
+
+/* ---------- Stamps ---------- */
+.stamp { display: block; width: 100%; max-width: 100%; height: auto; color: var(--stamp); overflow: visible; transform: rotate(var(--tilt)); }
+.stamp text { fill: currentColor; text-anchor: middle; font-family: var(--font), "Noto Sans", sans-serif; font-weight: 750; font-stretch: 78%; }
+.stamp svg { fill: currentColor; overflow: visible; }
+.stamp.blank { color: var(--field); opacity: .55; }
+.stamps { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.6rem), 1fr)); gap: 1.1rem 1.3rem; padding: 1.6rem 1.4rem; border: 1px solid var(--rule); border-top: 3px solid var(--ink); background: var(--card); }
+/* A few stamps stand close together. In a full row they would leave a wide empty box. */
+@media (min-width: 600px) { .stamps:not(:has(> :nth-child(5))) { display: flex; width: fit-content; max-width: 100%; margin-inline: 0; border-inline: 1px solid var(--rule); } .stamps:not(:has(> :nth-child(5))) li { width: 10.5rem; } }
+.stamps li { max-width: 12.5rem; width: 100%; justify-self: center; }
+/* Nobody lines up the stamps in a passport. */
+.stamps li:nth-child(3n + 2) { translate: 0 .45rem; } .stamps li:nth-child(4n + 3) { translate: 0 -.25rem; }
+.stamps .next a { display: block; text-decoration: none; text-align: center; line-height: 1.25; } .next span { display: block; text-wrap: balance; margin-top: .35rem; font-size: .95rem; color: var(--soft); } .next a:hover span { color: var(--besttext); text-decoration: underline; }
+.stamps .next .stamp { opacity: .8; }
+.stamps button { display: block; width: 100%; padding: 0; border: 0; border-radius: 50%; background: none; }
+@media (hover: hover) { .stamps :is(button, a):hover .stamp { transform: rotate(0deg); } }
+
+/* ---------- Sightings ---------- */
+.sightings { border-bottom: 1px solid var(--rule); }
+.sightings li { content-visibility: auto; contain-intrinsic-size: auto 4.3rem; }
+.sighting { display: grid; grid-template-columns: 4.2rem minmax(0, 1fr); gap: .9rem; align-items: center; width: 100%; min-height: 4.3rem; padding: .45rem 0; border: 0; border-top: 1px solid var(--rule); background: none; text-align: left; line-height: 1.3; }
+button.sighting:hover { background: var(--closed); }
+button.sighting:focus-visible { outline-offset: -3px; }
+.sighting b { display: block; font-size: 1.15rem; font-weight: 700; font-stretch: 88%; overflow-wrap: anywhere; }
+.sighting small { display: block; }
+button.sighting:hover small { color: var(--ink); }
+.said { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; margin-top: .15rem; overflow-wrap: anywhere; }
+.face { width: 4.2rem; height: 3.3rem; border-radius: .25rem; object-fit: cover; }
+span.face { display: grid; place-items: center; font-size: 1.9rem; color: var(--print); }
+.diary article { padding-bottom: 1.5rem; }
+.diary h3 { padding-top: .8rem; border-top: 3px solid var(--ink); }
+.diary .at { color: var(--besttext); font-weight: 650; }
+.diary details { margin: 0; }
+.journal section > .btn { margin-top: 1rem; }
+
+/* Animals, Birds, Others: words on a rule, with a thick line under the chosen one, like the menu. */
+.switch { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin-bottom: .2rem; border-bottom: 1px solid var(--field); }
+.switch button { min-width: 2.75rem; min-height: 2.9rem; padding: .3rem 0 .45rem; border: 0; background: none; font-weight: 600; line-height: 1.2; text-align: left; box-shadow: inset 0 0 0 var(--best); }
+.switch button:hover { box-shadow: inset 0 -3px 0 var(--field); }
+.switch button[aria-pressed="true"] { box-shadow: inset 0 -4px 0 var(--best); font-weight: 750; }
+.switch small { display: block; font-weight: 400; white-space: nowrap; }
+
+/* A photo of your own is worth a better look. */
+.sighting.pictured { grid-template-columns: 9.5rem minmax(0, 1fr); } .pictured .face { width: 9.5rem; height: 7.2rem; }
+.switch + .sightings li:first-child .sighting { border-top: 0; }
+
+/* ---------- First visit ---------- */
+.first { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 27rem); gap: 2rem 4rem; align-items: start; }
+.first .note { margin-top: 1.1rem; }
+.sample > div { padding: 1.5rem 1.4rem .6rem; border: 1px solid var(--rule); border-top: 3px solid var(--ink); background: var(--card); }
+.sample figcaption { padding: 0; }
+.sample .stamp { width: 12.5rem; margin: 0 auto 1.3rem; }
+.sample .sightings { border-bottom: 0; }
+
+/* ---------- Keep it safe, and the home screen note ---------- */
+.keep { max-width: 46rem; }
+.keep > h2 { padding-top: 1rem; border-top: 3px solid var(--ink); }
+.ends { display: flex; flex-wrap: wrap; gap: 0 1.4rem; margin: .5rem 0 0; }
+.ends .link { padding: 0; }
+.hint { max-width: 46rem; margin: 1.8rem 0 0; padding: .9rem 0 .5rem; border-block: 1px solid var(--field); }
+.hint > p { margin-bottom: .3rem; }
+.hint details { margin: 0; }
+.hint .steps { margin: .4rem 0; } .hint .btn { margin-bottom: .6rem; }
+.hint .link { padding: 0; }
+
+/* ---------- Tick lists ---------- */
+.ticks-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; max-width: 52rem; margin-bottom: 1rem; }
+.ticks-head > div { flex: 1 1 11rem; min-width: 0; }
+.ticks-head h1 { overflow-wrap: anywhere; }
+.ticks-head .stamp { flex: 0 1 11rem; min-width: min(7.6rem, 34vw); }
+.ticks-head p { margin: 0; } .ticks-head .tallies { margin-top: .45rem; font-size: 1.2rem; }
+.tick-day { display: flex; flex-wrap: wrap; align-items: center; gap: 0 .9rem; max-width: 52rem; min-height: 2.75rem; }
+.tick-day p { margin: 0; } .tick-day .link { padding: 0; } .tick-day .wrong { flex-basis: 100%; }
+.tick-day input { min-height: 2.75rem; padding: 0 .7rem; border: 1px solid var(--field); border-radius: .4rem; background: var(--card); }
+.ticks-bar { position: sticky; top: 3.5rem; z-index: 600; max-width: 52rem; padding-top: .5rem; background: var(--paper); }
+.ticks-bar .search { margin: 0 0 .3rem; }
+/* One line, also in very large letters: this bar stays on the screen and must not fill it. */
+.ticks-bar .switch { flex-wrap: nowrap; gap: min(1.5rem, 6vw); overflow-x: auto; } .ticks-bar .switch button { flex: none; }
+.ticks .toggle.only { margin-top: .3rem; }
+.ticklist, .places { max-width: 52rem; }
+.ticklist li { display: flex; flex-wrap: wrap; align-items: center; border-bottom: 1px solid var(--rule); content-visibility: auto; contain-intrinsic-size: auto 4.2rem; }
+.tick { flex: 1 1 11rem; min-width: 0; display: grid; grid-template-columns: 2.5rem minmax(0, 1fr) auto; gap: 0 .9rem; align-items: center; min-height: 4.1rem; padding: .5rem 0; border: 0; background: none; text-align: left; line-height: 1.3; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+@media (hover: hover) { .ticklist li:hover { background: var(--closed); } .ticklist li:hover :is(em, small, .chance) { color: var(--ink); } }
+.tick .box { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border: 2px solid var(--field); border-radius: .35rem; background: var(--card); font-size: 1.5rem; }
+.tick .box .track { opacity: 0; }
+.tick.on .box { border-color: var(--open); background: var(--open); color: var(--openink); }
+.tick.fresh .box { border-color: var(--best); background: var(--best); color: var(--bestink); }
+.tick.on .box .track { opacity: 1; }
+.tick input:focus-visible ~ .box { outline: 3px solid var(--focus); outline-offset: 2px; }
+.tick input:disabled ~ .box { opacity: .5; }
+.tick b { font-size: 1.15rem; font-weight: 600; font-stretch: 88%; } .tick.on b { font-weight: 750; }
+.tick-name { overflow-wrap: anywhere; } .tick-name :is(em, small) { display: block; } .tick-name .also { display: block; } .tick-name .also :is(em, small) { display: inline-block; margin-right: .7rem; }
+.tick .new { color: var(--besttext); font-weight: 600; }
+.tick .chance { font-size: .95rem; color: var(--soft); padding-right: .3rem; }
+.ticklist .link { display: flex; align-items: center; gap: .6rem; flex: none; margin-left: auto; padding: 0 0 0 .8rem; min-height: 3rem; font-size: .95rem; }
+.ticklist .face { width: 3.4rem; height: 2.7rem; }
+.ticks .missing { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; max-width: 52rem; margin-top: 1.6rem; }
+.ticks #extra, .ticks .halves div > section + section { margin-top: 2.2rem; } .ticks #more { margin-top: 1.6rem; font-size: 1.25rem; }
+/* While someone searches on a phone, the page stays long enough to keep the search box at the top. */
+@media (pointer: coarse) { .ticks.searching { min-height: 170vh; } }
+.places a { display: grid; grid-template-columns: 2rem minmax(0, 1fr); gap: .8rem; align-items: center; min-height: 3.6rem; padding: .4rem 0; border-bottom: 1px solid var(--rule); text-decoration: none; line-height: 1.3; }
+.places a:hover { background: var(--closed); color: var(--ink); } .places a:hover small { color: var(--ink); }
+.places b { font-size: 1.15rem; font-stretch: 88%; } .places small { display: block; } .places .track { font-size: 1.6rem; color: var(--print); }
+.places.long li { content-visibility: auto; contain-intrinsic-size: auto 3.7rem; }
+
+/* ---------- Windows ---------- */
+html:has(.sheet[open]) { overflow: hidden; }
+.sheet { width: min(36rem, calc(100vw - 2rem)); max-width: none; max-height: min(52rem, calc(100dvh - 2rem)); margin: auto; padding: 0 var(--side) var(--above); border: 0; border-top: 4px solid var(--best); border-radius: .5rem; background: var(--paper); color: var(--ink); overflow-y: auto; overscroll-behavior: contain; }
+.sheet::backdrop { background: rgb(20 14 8 / .6); }
+/* The name of the window and its Close button stay in view while the rest scrolls under them. */
+.sheet { --side: 1.6rem; --above: 1.5rem; }
+.sheet-top { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: .6rem; margin: 0 calc(-1 * var(--side)) 1.1rem; padding: .5rem .6rem .5rem var(--side); border-bottom: 1px solid var(--rule); background: var(--paper); }
+.sheet-top h2 { margin: 0; min-width: 0; font-size: 1.5rem; overflow-wrap: anywhere; }
+.sheet .close { position: static; flex: none; background: var(--paper); }
+.sheet .close:hover { background: var(--closed); }
+.visit-head { display: flex; flex-wrap: wrap; align-items: center; gap: 1.2rem; } .visit-head .stamp { flex: 0 0 min(9rem, 40vw); min-width: 0; } .visit-head > div { flex: 1 1 10rem; } .visit-head p { margin: 0; } .visit-head .go { margin-right: 1rem; }
+.visit section { padding-top: 1.1rem; }
+
+.entry { padding: 0; }
+.entry[open] { display: flex; flex-direction: column; }
+.entry .sheet-top { flex: none; margin: 0; }
+.entry form { display: flex; flex-direction: column; flex: 1; min-height: 0; }
+.entry-body { flex: 1; overflow-y: auto; padding: 1.1rem var(--side) 1rem; overscroll-behavior: contain; }
+.entry-foot { flex: none; padding: .8rem var(--side); border-top: 1px solid var(--rule); background: var(--paper); }
+.entry-foot .btn { width: 100%; }
+.entry-body > * + * { margin-top: 1rem; }
+.entry :is(input:not([type="radio"], [type="file"]), textarea) { display: block; width: 100%; min-height: 2.9rem; padding: .5rem .8rem; border: 1px solid var(--field); border-radius: .4rem; background: var(--card); color: inherit; font: inherit; }
+.entry textarea { resize: vertical; }
+.entry [aria-invalid="true"] { border: 2px solid var(--best); }
+.entry label.field { display: block; }
+.pair { display: flex; flex-wrap: wrap; gap: 1rem; } .pair .field { flex: 1 1 6rem; min-width: 0; } .pair .field:first-child { flex: 1.5 1 9rem; }
+.entry .what { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.2rem; padding: 0; border: 0; }
+.entry .what label { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.75rem; } .entry .what input { width: 1.25rem; height: 1.25rem; margin: 0; accent-color: var(--best); }
+.wrong { margin: .4rem 0 0; color: var(--besttext); font-weight: 600; }
+.combo ul { margin-top: -1px; border: 1px solid var(--field); border-radius: 0 0 .4rem .4rem; background: var(--card); }
+.combo-title { margin: .6rem 0 .3rem; color: var(--soft); font-size: .95rem; } .combo-title + ul { border-radius: .4rem; }
+.combo li { display: flex; align-items: center; gap: .8rem; min-height: 2.9rem; padding: .35rem .8rem; line-height: 1.25; cursor: pointer; } .combo li + li { border-top: 1px solid var(--rule); }
+.combo li:hover, .combo li[aria-selected="true"] { background: var(--closed); } .combo li[aria-selected="true"] { box-shadow: inset 4px 0 0 var(--best); }
+.combo li .track { font-size: 1.3rem; color: var(--print); } .combo li small { display: block; }
+.shot > img { max-height: 15rem; margin-bottom: .7rem; border-radius: .3rem; } .shot .row { align-items: center; margin: 0; } .shot .note { margin: .4rem 0 0; font-size: .95rem; }
+.shot .btn:has(:focus-visible) { outline: 3px solid var(--focus); outline-offset: 2px; }
+.offer { margin: .5rem 0 0; } .entry-body > .offer { margin: -.7rem 0 -.5rem; } .away { margin-bottom: 0; } .away .link, .offer .link { padding: 0; }
+
+.share { width: min(60rem, calc(100vw - 2rem)); }
+.share[open] { display: grid; grid-template-columns: minmax(0, 24rem) minmax(0, 1fr); gap: 0 2rem; align-items: start; }
+.share > .sheet-top { grid-column: 1 / -1; }
+.share canvas { display: block; justify-self: center; width: auto; height: auto; max-width: 100%; max-height: calc(100dvh - 10rem); border: 1px solid var(--rule); background: var(--card); }
+.share .switch { margin-bottom: .9rem; } .check-photo { margin: .5rem 0 0; }
+.share .toggle { display: flex; } .share .note { margin: .8rem 0 1rem; }
+.share fieldset { margin: 0 0 .6rem; padding: 0; border: 0; min-width: 0; } .share legend { margin-bottom: .4rem; font-weight: 600; }
+.pick-photo { display: flex; flex-wrap: wrap; gap: .5rem; max-height: 12rem; overflow-y: auto; padding: 3px; }
+.pick-photo button { min-height: 3.3rem; padding: 0; border: 0; border-radius: .3rem; background: var(--closed); overflow: hidden; } .pick-photo button:first-child { padding: 0 .8rem; }
+.pick-photo button[aria-pressed="true"] { outline: 3px solid var(--best); outline-offset: 0; }
+
+/* ---------- Short messages ---------- */
+.told { position: fixed; inset: auto 0 1.2rem; z-index: 1300; display: grid; justify-items: center; padding: 0 1rem; pointer-events: none; }
+.told > div { display: flex; align-items: center; gap: .2rem; max-width: 38rem; padding: .35rem .35rem .35rem 1.1rem; border-radius: .4rem; background: var(--ink); color: var(--paper); line-height: 1.35; pointer-events: auto; }
+.told > .bad { border-left: 6px solid var(--best); }
+.told span { flex: 1; padding: .4rem 0; } .told > div:has(button:nth-of-type(3)) { flex-wrap: wrap; } .told > div:has(button:nth-of-type(3)) span { flex: 1 1 15rem; } .told button { flex: none; min-height: 2.75rem; min-width: 2.75rem; padding: 0 .7rem; border: 0; background: none; color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: .18em; }
+.told .shut { padding: 0; font-size: 1.4rem; font-weight: 400; text-decoration: none; } .told :focus-visible { outline-color: var(--paper); outline-offset: -3px; }
+.sheet .told { position: sticky; bottom: 0; inset-inline: 0; padding: 0; }
+
+@media (max-width: 860px), (max-height: 500px) {
+  .told { bottom: calc(4.6rem + env(safe-area-inset-bottom)); }
+}
+@media (max-width: 860px) {
+  .halves, .first { grid-template-columns: minmax(0, 1fr); }
+  .ticks .halves > * + * { margin-top: 2.2rem; }
+  .stamps { grid-template-columns: repeat(auto-fill, minmax(min(100%, 8.6rem), 1fr)); gap: 1rem; padding: 1.3rem .9rem; margin-inline: -1rem; border-inline: 0; }
+  .share[open] { display: block; } .share canvas { max-width: min(100%, 17rem); max-height: 23rem; margin: 0 auto 1rem; }
+  /* On a phone the windows come up from the bottom edge, where the thumb is. */
+  .sheet { width: 100vw; max-height: calc(100dvh - 1.2rem); --side: 1rem; --above: 1.3rem; margin: auto 0 0; padding-bottom: calc(1.3rem + env(safe-area-inset-bottom)); border-radius: .7rem .7rem 0 0; }
+  .entry { padding: 0; } .entry-foot { padding: .7rem var(--side) calc(.7rem + env(safe-area-inset-bottom)); }
+}
+@media (max-width: 480px) {
+  .tick { grid-template-columns: 2.5rem minmax(0, 1fr); gap: 0 .8rem; } .tick .chance { grid-column: 2; justify-self: start; }
+  .ticks-head .stamp { flex-basis: 8rem; }
+  .main .btn { flex: 1 1 auto; }
+}
+@media (max-height: 500px) { .ticks-bar { position: static; } }
+@media (prefers-reduced-motion: no-preference) {
+  .stamp { transition: transform .2s; }
+  .tick.on .box .track { animation: press .18s ease-out; }
+  .ticks-head .stamp.inked { animation: stamp .28s cubic-bezier(.3, 0, .4, 1.4); }
+  @keyframes press { from { transform: scale(1.7); opacity: 0; } }
+  @keyframes stamp { from { transform: rotate(calc(var(--tilt) * 2)) scale(1.35); opacity: 0; } }
+}
+@media print { .told, .main, .ticks-bar, .keep { display: none; } }

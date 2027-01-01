@@ -2,7 +2,8 @@
   "slug": "guindy",
   "name": "Guindy National Park",
   "type": "national_park",
-  "alert": "The Children's Park shut in late November 2026 because of bird flu. One newspaper said it would reopen on 31 December 2026, so phone 044-29505150 or 044-22200335 before you go. The national park itself is not open to walk-in visitors.",
+  "alert": "The national park itself is not open to walk-in visitors. Only the Children's Park is. It opened again on 31 December 2026 after bird flu had shut it twice that year, so phone 044-29505150 or 044-22200335 before you go.",
+  "alert_check_by": "2027-01-15",
   "designations": [],
   "state": "Tamil Nadu",
   "districts": [
@@ -203,6 +204,7 @@
       2
     ],
     "weekly_closure": "Tuesday",
+    "closed_dates": [],
     "sources": [
       "https://wlwchennai.tn.gov.in/guindy_children_park.html",
       "https://www.dinakaran.com/news/guindy-childrens-park-open-to-the-public",

@@ -90,6 +90,178 @@
       {
         "name": "Little Cormorant",
         "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "House Crow",
+        "scientific": "Corvus splendens"
+      },
+      {
+        "name": "House Sparrow",
+        "scientific": "Passer domesticus"
+      },
+      {
+        "name": "Red-vented Bulbul",
+        "scientific": "Pycnonotus cafer"
+      },
+      {
+        "name": "Rock Pigeon",
+        "scientific": "Columba livia"
+      },
+      {
+        "name": "Cattle Egret",
+        "scientific": "Ardea coromanda"
+      },
+      {
+        "name": "Greater Coucal",
+        "scientific": "Centropus sinensis"
+      },
+      {
+        "name": "Oriental Magpie-Robin",
+        "scientific": "Copsychus saularis"
+      },
+      {
+        "name": "Indian Cormorant",
+        "scientific": "Phalacrocorax fuscicollis"
+      },
+      {
+        "name": "Common Moorhen",
+        "scientific": "Gallinula chloropus"
+      },
+      {
+        "name": "Black-winged Stilt",
+        "scientific": "Himantopus himantopus"
+      },
+      {
+        "name": "Common Kingfisher",
+        "scientific": "Alcedo atthis"
+      },
+      {
+        "name": "Red-wattled Lapwing",
+        "scientific": "Vanellus indicus"
+      },
+      {
+        "name": "Little Egret",
+        "scientific": "Egretta garzetta"
+      },
+      {
+        "name": "Grey Heron",
+        "scientific": "Ardea cinerea"
+      },
+      {
+        "name": "River Tern",
+        "scientific": "Sterna aurantia"
+      },
+      {
+        "name": "Pied Kingfisher",
+        "scientific": "Ceryle rudis"
+      },
+      {
+        "name": "Striated Grassbird",
+        "scientific": "Cincloramphus palustris"
+      },
+      {
+        "name": "Yellow-bellied Prinia",
+        "scientific": "Prinia flaviventris"
+      },
+      {
+        "name": "Striated Babbler",
+        "scientific": "Argya earlei"
+      },
+      {
+        "name": "Indian Pied Myna",
+        "scientific": "Gracupica contra"
+      },
+      {
+        "name": "Bank Myna",
+        "scientific": "Acridotheres ginginianus"
+      },
+      {
+        "name": "Ashy Prinia",
+        "scientific": "Prinia socialis"
+      },
+      {
+        "name": "White-tailed Stonechat",
+        "scientific": "Saxicola leucurus"
+      },
+      {
+        "name": "Great Cormorant",
+        "scientific": "Phalacrocorax carbo"
+      },
+      {
+        "name": "Common Babbler",
+        "scientific": "Argya caudata"
+      },
+      {
+        "name": "Asian Koel",
+        "scientific": "Eudynamys scolopaceus"
+      },
+      {
+        "name": "Plain Prinia",
+        "scientific": "Prinia inornata"
+      },
+      {
+        "name": "Purple Sunbird",
+        "scientific": "Cinnyris asiaticus"
+      },
+      {
+        "name": "Red Avadavat",
+        "scientific": "Amandava amandava"
+      },
+      {
+        "name": "Common Myna",
+        "scientific": "Acridotheres tristis"
+      },
+      {
+        "name": "Indian Pond Heron",
+        "scientific": "Ardeola grayii"
+      },
+      {
+        "name": "Glossy Ibis",
+        "scientific": "Plegadis falcinellus"
+      },
+      {
+        "name": "Brown-headed Barbet",
+        "scientific": "Psilopogon zeylanicus"
+      },
+      {
+        "name": "Large Grey Babbler",
+        "scientific": "Argya malcolmi"
+      },
+      {
+        "name": "Asian Green Bee-eater",
+        "scientific": "Merops orientalis"
+      },
+      {
+        "name": "Common Tailorbird",
+        "scientific": "Orthotomus sutorius"
+      },
+      {
+        "name": "Black Drongo",
+        "scientific": "Dicrurus macrocercus"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Great Egret",
+        "scientific": "Ardea alba"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Black-winged Kite",
+        "scientific": "Elanus caeruleus"
+      },
+      {
+        "name": "Black Kite",
+        "scientific": "Milvus migrans"
+      },
+      {
+        "name": "Laughing Dove",
+        "scientific": "Spilopelia senegalensis"
       }
     ],
     "migratory": [
@@ -175,6 +347,134 @@
         ],
         "comes_from": "Siberia and Central Asia",
         "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Shelduck (Brahminy Duck)",
+        "scientific": "Tadorna ferruginea",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibet and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Brown-headed Gull",
+        "scientific": "Chroicocephalus brunnicephalus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau / Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black-headed Gull",
+        "scientific": "Chroicocephalus ridibundus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Western Marsh Harrier",
+        "scientific": "Circus aeruginosus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and western Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Wigeon",
+        "scientific": "Mareca penelope",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Tufted Duck",
+        "scientific": "Aythya fuligula",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Chiffchaff",
+        "scientific": "Phylloscopus collybita",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Europe and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ferruginous Duck",
+        "scientific": "Aythya nyroca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Redshank",
+        "scientific": "Tringa totanus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
       }
     ],
     "best_birding_months": [
@@ -187,7 +487,13 @@
       "https://en.wikipedia.org/wiki/Okhla_Sanctuary",
       "https://ecotourism.up.gov.in/zoo/Okhla?category=4&destinationId=112",
       "https://www.keybiodiversityareas.org/en/site/factsheet/18124/site",
-      "https://upforest.gov.in/web/Forestnew/upfd_birdSanctuary.aspx"
+      "https://upforest.gov.in/web/Forestnew/upfd_birdSanctuary.aspx",
+      "https://ebird.org/hotspot/L10809529",
+      "https://benkolstad.net/?p=1035",
+      "http://birdtours.co.uk/tripreports/india/India-58-north/Okhla-oct-2012.htm",
+      "https://ataavi.org/event/bird-walk-at-okhla-bird-sanctuary-noida-6",
+      "https://toroid.org/okhla",
+      "https://timesofindia.indiatimes.com/city/noida/golf-carts-nature-trails-footfall-at-okhla-doubled-to-69k-in-two-years/articleshow/107956772.cms"
     ]
   },
   "season": {

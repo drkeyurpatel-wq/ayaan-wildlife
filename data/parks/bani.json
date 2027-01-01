@@ -67,7 +67,8 @@
     "resident": [
       {
         "name": "Western Tragopan",
-        "scientific": "Tragopan melanocephalus"
+        "scientific": "Tragopan melanocephalus",
+        "sighting_chance": "rare"
       },
       {
         "name": "Cheer Pheasant",
@@ -163,7 +164,8 @@
   ],
   "confidence_notes": "The map pin is approximate. In 2019 the government said it meant to create this sanctuary. We have not seen the final order, though the national list includes it. Foreign visitors should ask the police about a Protected Area Permit, because parts of Kathua district are on the December 2026 list. The UK advises against all travel to Jammu and Kashmir except Jammu city. Snow and security orders change, so ask again just before you set out.",
   "research_notes": "LEGAL STATUS: Daily Excelsior, 18 December 2019 (read in full): notification under Section 18(1) declaring the intention to constitute Bani Wildlife Sanctuary, 99.76 sq km, after the state board's standing committee cleared it on 18 October 2019; formal notification was to follow settlement of rights. No final notification was found. The national list has Bani, 2019, 99.76 sq km. Journal of Threatened Taxa, May 2024 (read in full) calls it newly declared and gives 99.67 sq km, a likely slip. ACCESS: the 2024 state rules (S.O. 320, seen only as a quoted excerpt, also used in the jasrota record) require a permit to enter a sanctuary. Set to unclear, not permission, as nothing shows permits are given for Bani. SNOW ORDER: PTI via Kashmir Vision, 8 December 2026 (read): 60-day bar on the public beyond Khurdwah towards Sarthal, by the Bani SDM. Exact start date not given, so about 6 February 2027. ANI on 13 December still showed tourists in snow at Sarthal. SECURITY: India TV, 23 December 2026 (read): search in Barotho and Kamad Nalla forests; names Bani among upper forest belts where cordons have been held. January 2026 gun battles at Billawar in the same district, one on 23 January killing a militant (Greater Kashmir, excerpt only). September 2024 firing at Nuknali Nalla in Bani (excerpt). No 2026 incident inside Bani itself was found. Sarthal and Dhaggar reopening in June 2025 is from several news excerpts. POSITION: the bird paper gives 32.758 to 32.889 N and 74.680 to 75.871 E; the western figure must be a slip for 75.680, since 74.68 E would be far outside the district. Midpoint 32.82, 75.78. Wikipedia pins Bani town at 32.70, 75.80 and Sarthal at 32.827, 75.726, and the 2019 boundary description (Chattergala ridge to the north, Himachal border to the north-east) fits. Whether Sarthal meadow itself is inside is not known. Species are from the bird paper; hog deer in the 2019 news report left out as unlikely at this height. IUCN codes follow other records. Birds were seen mostly in spring and summer.\nSecond check, 1 January 2027:\n- MISSED BEFORE: the Immigration and Foreigners (Second Amendment) Order 2026 (Daily Excelsior, 23 December 2026, read) lists 71 places in Kathua district where foreigners need a permit. The village list was not seen, so whether Bani is on it is unknown.\n- UK advice read on gov.uk itself (advice dated 7 October 2026, page live on 1 January 2027): against all travel to Jammu and Kashmir except flights to and from Jammu city and travel within it. Now told to visitors.\n- Snow order confirmed by All India Radio on 8 December 2026 and PTI. PTI says it was issued on Monday (7 December); Hindusthan Samachar says Tuesday. 60 days end about 5 February 2027. Take the alert out or refresh it then.\n- The June 2025 reopening of Sarthal (Tribune) was dropped from the visitor text: it is overtaken by the December 2026 order.\n- Bird paper opened: 135 species, 99.67 sq km, 1,960 to 4,000 m, the five pheasants and all seven mammals are as shown. A brown bear study (Journal of Animal Diversity, excerpt) says the twin protected areas have Gamgul Siyabehi sanctuary to the east and Bani to the south, which fits the pin.\n- No news of a final notification, a ticket, or visitor permits for Bani was found.",
-  "alert": "Officials have barred the public from going towards Sarthal valley beyond Khurdwah because of snow. The 60-day order was made around 7 December 2026, so it should run until early February 2027. Security forces were also searching forests elsewhere in Kathua district in late December. Check with the police before you travel.",
+  "alert": "Do not go for now. Officials have barred the public from going towards Sarthal valley beyond Khurdwah because of snow. The order was made around 7 December 2026 for 60 days, so it may last until early February 2027. Security forces were also searching forests elsewhere in Kathua district in late December. Check with the police before you travel.",
+  "alert_check_by": "2027-02-05",
   "access": {
     "status": "unclear",
     "note": "We could not confirm how visitors get in, or if they are let in at all. Local rules ask for a Wildlife Department permit to enter a sanctuary. Ask the Wildlife Warden in Kathua, and check security and snow orders with the Bani authorities first."
@@ -173,5 +175,6 @@
       "kind": "wildlife_sanctuary",
       "name": "Bani Wildlife Sanctuary"
     }
-  ]
+  ],
+  "alert_stop": true
 }

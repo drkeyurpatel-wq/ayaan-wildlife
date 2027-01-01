@@ -175,6 +175,174 @@
       {
         "name": "Indian Vulture",
         "scientific": "Gyps indicus"
+      },
+      {
+        "name": "Rock Pigeon",
+        "scientific": "Columba livia"
+      },
+      {
+        "name": "Cattle Egret",
+        "scientific": "Ardea coromanda"
+      },
+      {
+        "name": "Indian Pond Heron",
+        "scientific": "Ardeola grayii"
+      },
+      {
+        "name": "Red-wattled Lapwing",
+        "scientific": "Vanellus indicus"
+      },
+      {
+        "name": "Black Kite",
+        "scientific": "Milvus migrans"
+      },
+      {
+        "name": "Jungle Babbler",
+        "scientific": "Argya striata"
+      },
+      {
+        "name": "Common Moorhen",
+        "scientific": "Gallinula chloropus"
+      },
+      {
+        "name": "Stork-billed Kingfisher",
+        "scientific": "Pelargopsis capensis"
+      },
+      {
+        "name": "Asian Koel",
+        "scientific": "Eudynamys scolopaceus"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Common Hoopoe",
+        "scientific": "Upupa epops"
+      },
+      {
+        "name": "Common Tailorbird",
+        "scientific": "Orthotomus sutorius"
+      },
+      {
+        "name": "Common Myna",
+        "scientific": "Acridotheres tristis"
+      },
+      {
+        "name": "Indian Robin",
+        "scientific": "Copsychus fulicatus"
+      },
+      {
+        "name": "Rose-ringed Parakeet",
+        "scientific": "Psittacula krameri"
+      },
+      {
+        "name": "Common Hawk-Cuckoo",
+        "scientific": "Hierococcyx varius"
+      },
+      {
+        "name": "Brown Rock Chat",
+        "scientific": "Oenanthe fusca"
+      },
+      {
+        "name": "Common Kingfisher",
+        "scientific": "Alcedo atthis"
+      },
+      {
+        "name": "Pied Kingfisher",
+        "scientific": "Ceryle rudis"
+      },
+      {
+        "name": "Red-vented Bulbul",
+        "scientific": "Pycnonotus cafer"
+      },
+      {
+        "name": "Common Iora",
+        "scientific": "Aegithina tiphia"
+      },
+      {
+        "name": "Common Woodshrike",
+        "scientific": "Tephrodornis pondicerianus"
+      },
+      {
+        "name": "Greater Coucal",
+        "scientific": "Centropus sinensis"
+      },
+      {
+        "name": "Asian Green Bee-eater",
+        "scientific": "Merops orientalis"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Black-rumped Flameback",
+        "scientific": "Dinopium benghalense"
+      },
+      {
+        "name": "Black Drongo",
+        "scientific": "Dicrurus macrocercus"
+      },
+      {
+        "name": "Rufous Treepie",
+        "scientific": "Dendrocitta vagabunda"
+      },
+      {
+        "name": "House Crow",
+        "scientific": "Corvus splendens"
+      },
+      {
+        "name": "Indian White-eye",
+        "scientific": "Zosterops palpebrosus"
+      },
+      {
+        "name": "Puff-throated Babbler",
+        "scientific": "Pellorneum ruficeps"
+      },
+      {
+        "name": "Red Spurfowl",
+        "scientific": "Galloperdix spadicea"
+      },
+      {
+        "name": "Blue-bearded Bee-eater",
+        "scientific": "Nyctyornis athertoni"
+      },
+      {
+        "name": "Oriental Magpie-Robin",
+        "scientific": "Copsychus saularis"
+      },
+      {
+        "name": "Plum-headed Parakeet",
+        "scientific": "Psittacula cyanocephala"
+      },
+      {
+        "name": "Little Egret",
+        "scientific": "Egretta garzetta"
+      },
+      {
+        "name": "Spotted Owlet",
+        "scientific": "Athene brama"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "Alexandrine Parakeet",
+        "scientific": "Psittacula eupatria"
+      },
+      {
+        "name": "Coppersmith Barbet",
+        "scientific": "Psilopogon haemacephalus"
+      },
+      {
+        "name": "Jungle Owlet",
+        "scientific": "Glaucidium radiatum"
+      },
+      {
+        "name": "Large-billed Crow",
+        "scientific": "Corvus macrorhynchos"
       }
     ],
     "migratory": [
@@ -361,6 +529,38 @@
         ],
         "comes_from": "Peninsular India (numbers rise in the breeding season; some birds resident)",
         "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ashy Drongo",
+        "scientific": "Dicrurus leucophaeus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Sandpiper",
+        "scientific": "Actitis hypoleucos",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
       }
     ],
     "best_birding_months": [
@@ -373,7 +573,14 @@
     "sources": [
       "https://datazone.birdlife.org/site/factsheet/bandhavgarh-national-park-iba-india",
       "https://business-standard.com/amp/india-news/wildlife-body-concludes-two-day-bird-survey-at-bandhavgarh-tiger-reserve-124010800750_1.html",
-      "https://bandhavgarhtigerreserve.org/bio/avifauna"
+      "https://bandhavgarhtigerreserve.org/bio/avifauna",
+      "https://avibase.bsc-eoc.org/checklist.jsp?list=howardmoore&region=INhimp08",
+      "https://tigerdenbandhavgarh.com/bandhavgarh-birds-checklist",
+      "https://wildflowerresort.in/listofbirds.html",
+      "https://exoticbirding.com/india/bandhavgarh/mobile.html",
+      "https://bandhavgarh-national-park.com/birding-in-bandhavgarh.html",
+      "https://indiabirdwatching.com/birding-areas/bandhavgarh-national-park",
+      "https://wildlifeofeverywhere.com/explore/place/bandhavgarh-national-park-ind"
     ]
   },
   "season": {
@@ -395,7 +602,13 @@
       4,
       5
     ],
-    "weekly_closure": "Wednesday afternoon in the core zones. Buffer zones stay open. The whole reserve closes on Diwali and Holi",
+    "weekly_closure": "Wednesday afternoon in the core zones. Buffer zones stay open. The whole reserve closes on Diwali and Holi. Holi is on 22 March in 2027",
+    "closed_dates": [
+      [
+        "07-01",
+        "09-30"
+      ]
+    ],
     "sources": [
       "https://www.bandhavgarhtigerreserve.org/tourist/best-time-to-visit",
       "https://www.deccanchronicle.com/nation/madhya-pradesh-to-hike-entry-fees-for-tiger-reserves-and-national-parks-from-october-1-1889258",

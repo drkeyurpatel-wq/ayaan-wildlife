@@ -3,6 +3,8 @@
   "name": "Mookambika Wildlife Sanctuary",
   "type": "wildlife_sanctuary",
   "alert": "Kodachadri treks were stopped from 14 January to 31 May in 2026 because of fire risk, and this could happen again in early 2027. Monkey fever, which ticks carry, was also spreading in neighbouring Shivamogga district in December 2026, so use tick repellent and ask the forest office before any walk.",
+  "alert_check_by": "2027-01-14",
+  "last_part": "Kodachadri hill is reached by hired jeep on a rough track, or on foot.",
   "designations": [],
   "state": "Karnataka",
   "districts": [
@@ -294,6 +296,12 @@
       ],
       "what": "the Kollur temple road and, when the forest office allows it, the Kodachadri jeep track"
     },
+    "closed_dates": [
+      [
+        "01-14",
+        "05-31"
+      ]
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Mookambika_Wildlife_Sanctuary",
       "https://www.deccanherald.com/india/karnataka/trekking-temporarily-banned-in-kudremukh-wildlife-division-to-prevent-forest-fires-3862929",

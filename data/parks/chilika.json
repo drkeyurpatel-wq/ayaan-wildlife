@@ -100,6 +100,146 @@
       {
         "name": "Pied Kingfisher",
         "scientific": "Ceryle rudis"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "House Crow",
+        "scientific": "Corvus splendens"
+      },
+      {
+        "name": "Large-billed Crow",
+        "scientific": "Corvus macrorhynchos"
+      },
+      {
+        "name": "House Sparrow",
+        "scientific": "Passer domesticus"
+      },
+      {
+        "name": "Common Myna",
+        "scientific": "Acridotheres tristis"
+      },
+      {
+        "name": "Red-vented Bulbul",
+        "scientific": "Pycnonotus cafer"
+      },
+      {
+        "name": "Spotted Dove",
+        "scientific": "Spilopelia chinensis"
+      },
+      {
+        "name": "Rock Pigeon",
+        "scientific": "Columba livia"
+      },
+      {
+        "name": "Cattle Egret",
+        "scientific": "Ardea coromanda"
+      },
+      {
+        "name": "Indian Pond Heron",
+        "scientific": "Ardeola grayii"
+      },
+      {
+        "name": "Red-wattled Lapwing",
+        "scientific": "Vanellus indicus"
+      },
+      {
+        "name": "Black Drongo",
+        "scientific": "Dicrurus macrocercus"
+      },
+      {
+        "name": "Asian Koel",
+        "scientific": "Eudynamys scolopaceus"
+      },
+      {
+        "name": "Greater Coucal",
+        "scientific": "Centropus sinensis"
+      },
+      {
+        "name": "Black Kite",
+        "scientific": "Milvus migrans"
+      },
+      {
+        "name": "Oriental Magpie-Robin",
+        "scientific": "Copsychus saularis"
+      },
+      {
+        "name": "Asian Green Bee-eater",
+        "scientific": "Merops orientalis"
+      },
+      {
+        "name": "Purple Sunbird",
+        "scientific": "Cinnyris asiaticus"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Common Kingfisher",
+        "scientific": "Alcedo atthis"
+      },
+      {
+        "name": "Black-winged Stilt",
+        "scientific": "Himantopus himantopus"
+      },
+      {
+        "name": "Common Moorhen",
+        "scientific": "Gallinula chloropus"
+      },
+      {
+        "name": "Little Grebe",
+        "scientific": "Tachybaptus ruficollis"
+      },
+      {
+        "name": "Little Tern",
+        "scientific": "Sternula albifrons"
+      },
+      {
+        "name": "Little Ringed Plover",
+        "scientific": "Thinornis dubius"
+      },
+      {
+        "name": "Greater Painted-snipe",
+        "scientific": "Rostratula benghalensis"
+      },
+      {
+        "name": "Asian Palm Swift",
+        "scientific": "Cypsiurus balasiensis"
+      },
+      {
+        "name": "Grey Heron",
+        "scientific": "Ardea cinerea"
+      },
+      {
+        "name": "Purple-rumped Sunbird",
+        "scientific": "Leptocoma zeylonica"
+      },
+      {
+        "name": "Red-whiskered Bulbul",
+        "scientific": "Pycnonotus jocosus"
+      },
+      {
+        "name": "Great Egret",
+        "scientific": "Ardea alba"
+      },
+      {
+        "name": "Intermediate Egret",
+        "scientific": "Ardea intermedia"
+      },
+      {
+        "name": "Little Egret",
+        "scientific": "Egretta garzetta"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Indian Cormorant",
+        "scientific": "Phalacrocorax fuscicollis"
       }
     ],
     "migratory": [
@@ -219,6 +359,266 @@
         ],
         "comes_from": "Central Asia and Siberia",
         "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Little Stint",
+        "scientific": "Calidris minuta",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Arctic Russia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Western Marsh Harrier",
+        "scientific": "Circus aeruginosus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and western Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Brown-headed Gull",
+        "scientific": "Chroicocephalus brunnicephalus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Tibetan Plateau / Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Whiskered Tern",
+        "scientific": "Chlidonias hybrida",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and northern India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Snipe",
+        "scientific": "Gallinago gallinago",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Shelduck",
+        "scientific": "Tadorna tadorna",
+        "kind": "winter_visitor",
+        "months_present": [
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Curlew",
+        "scientific": "Numenius arquata",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia / Central Asia",
+        "flyway": "Central Asian Flyway / East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Whimbrel",
+        "scientific": "Numenius phaeopus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Pacific Golden Plover",
+        "scientific": "Pluvialis fulva",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberian tundra",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Tibetan Sand Plover (Lesser Sand Plover)",
+        "scientific": "Anarhynchus atrifrons",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Garganey",
+        "scientific": "Spatula querquedula",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruddy Turnstone",
+        "scientific": "Arenaria interpres",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Arctic Siberia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Red-crested Pochard",
+        "scientific": "Netta rufina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ruff",
+        "scientific": "Calidris pugnax",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Redshank",
+        "scientific": "Tringa totanus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
       }
     ],
     "best_birding_months": [
@@ -230,7 +630,11 @@
     "sources": [
       "https://www.orissapost.com/over-11-32-lakh-birds-of-196-species-counted-at-chilika-lake/",
       "https://en.wikipedia.org/wiki/Chilika_Lake",
-      "https://datazone.birdlife.org/site/factsheet/nalabana-bird-sanctuary-(chilika-lake)-iba-india"
+      "https://datazone.birdlife.org/site/factsheet/nalabana-bird-sanctuary-(chilika-lake)-iba-india",
+      "https://trendsprouts.com/hotspots/mangalajodi-wetlands",
+      "https://avibase.bsc-eoc.org/checklist.jsp?list=howardmoore&region=INhior02",
+      "https://en.sberopedia.org/wiki/Mangalajodi",
+      "https://bloggerkolkata.blogspot.com/2018/08/mangalajodi-heaven-of-water-birds.html"
     ]
   },
   "season": {
@@ -256,6 +660,7 @@
       2
     ],
     "weekly_closure": "Official Nalabana boat runs Friday, Saturday and Sunday only",
+    "closed_dates": [],
     "sources": [
       "https://wildlife.odisha.gov.in/odishabihangaustav",
       "https://odishatourism.gov.in/en/places/satapada-chilika",
@@ -517,8 +922,10 @@
     "Keep your distance from resting flocks and do not make them fly",
     "Take all plastic back with you"
   ],
+  "alert": "Birds are being counted all over Odisha on 17 January 2027. In some past years tourist boats on Chilika were stopped while staff counted. We have seen no notice for this year, so ask the boat office before you come from 16 to 18 January.",
+  "alert_check_by": "2027-01-18",
   "confidence_notes": "Dolphin and Mangalajodi boat fares come from travel guides, not a government list, and vary by boat and season, so agree the price before you board. Fares for foreign visitors are not published. In January 2026 boats were stopped until 11 am each day because of thick fog, so expect similar limits on foggy mornings and keep spare time. Hotel phone numbers can change, so call before you travel.",
-  "research_notes": "NALABANA: ordinary visitors watch from a boat outside the marked sanctuary boundary and do not walk on the island. The Forest Department's boat (₹2,000 a seat, Friday to Sunday) is the clearest legal way to see it. FOG AND SAFETY: in January 2026 boats and ferries were stopped until 11 am each day because of thick fog after a passenger's death near Satapada, and life jackets were made compulsory in Puri district. Expect similar limits on foggy mornings and keep spare time. FARES: dolphin and Mangalajodi boat rates come from travel guides, not a government list, and vary by boat and season. Foreigner fares are not published. DOLPHINS: sightings are common from Satapada but never guaranteed. SIZE: the lake grows from about 900 sq km in summer to about 1,165 sq km in the monsoon. BIRDS: about 225 species is the general total; 196 were seen in the January 2026 count. Hotel phone numbers can change, so call before travelling. Map points are approximate; use the place name when navigating. OFFICIAL PAGES 31 Dec 2026: Forest Department festival page and EcoTour Odisha both give 2,000 a seat for the Nalabana boat, so the 1,500 doubt was dropped. Odisha Tourism lake page: 06:00-18:00 and no entry fee. SECOND CHECK 31 Dec 2026: Nalabana boat price, days, times and dates match the Forest Department page. Other boat fares are not official.",
+  "research_notes": "NALABANA: ordinary visitors watch from a boat outside the marked sanctuary boundary and do not walk on the island. The Forest Department's boat (₹2,000 a seat, Friday to Sunday) is the clearest legal way to see it. FOG AND SAFETY: in January 2026 boats and ferries were stopped until 11 am each day because of thick fog after a passenger's death near Satapada, and life jackets were made compulsory in Puri district. Expect similar limits on foggy mornings and keep spare time. FARES: dolphin and Mangalajodi boat rates come from travel guides, not a government list, and vary by boat and season. Foreigner fares are not published. DOLPHINS: sightings are common from Satapada but never guaranteed. SIZE: the lake grows from about 900 sq km in summer to about 1,165 sq km in the monsoon. BIRDS: about 225 species is the general total; 196 were seen in the January 2026 count. Hotel phone numbers can change, so call before travelling. Map points are approximate; use the place name when navigating. OFFICIAL PAGES 31 Dec 2026: Forest Department festival page and EcoTour Odisha both give 2,000 a seat for the Nalabana boat, so the 1,500 doubt was dropped. Odisha Tourism lake page: 06:00-18:00 and no entry fee. SECOND CHECK 31 Dec 2026: Nalabana boat price, days, times and dates match the Forest Department page. Other boat fares are not official.\nSAFETY CHECK 2027-01-01: Odisha Connect, December 2026: statewide waterbird count on 17 January 2027. Past boat stops for the count: Outlook (January 2024) and OTV. No 2027 boat notice found.",
   "covers": [
     {
       "kind": "wildlife_sanctuary",

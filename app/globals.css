@@ -74,16 +74,18 @@ button { cursor: pointer; }
 /* Frame */
 .bar { position: sticky; top: 0; z-index: 1200; display: flex; align-items: center; gap: clamp(.4rem, 2vw, 1.6rem); height: 3.5rem; padding: 0 max(1rem, env(safe-area-inset-right)) 0 max(1rem, env(safe-area-inset-left)); background: var(--bar); color: var(--barink); }
 .bar a, .bar button { color: inherit; }
-.brand { font-weight: 800; font-size: min(1.5rem, 9vw); font-stretch: 78%; text-decoration: none; white-space: nowrap; display: flex; align-items: center; min-height: 2.75rem; }
+.brand { flex: 0 1 auto; min-width: 0; display: flex; align-items: center; min-height: 2.75rem; }
+/* With very large text on a small phone the logo gives way, so the bar never runs off the screen. */
+.logo { display: block; width: min(11.7rem, 43.6vw, 15.2rem); max-width: 100%; height: auto; --paws: #f0a63c; }
 nav.top { display: flex; gap: .3rem; }
 nav.top a { display: flex; align-items: center; height: 3.5rem; padding: 0 .8rem; text-decoration: none; font-weight: 550; box-shadow: inset 0 0 0 var(--best); }
 nav.top a:hover, nav.top a[aria-current] { box-shadow: inset 0 -4px 0 var(--best); }
 /* When there is no room for the word, it wraps out of sight and the picture stays. */
-.look { flex: 0 1 auto; min-width: 0; margin-left: auto; display: flex; flex-wrap: wrap; justify-content: flex-end; column-gap: .45rem; height: 2.75rem; overflow: hidden; line-height: 2.75rem; padding: 0 .6rem; border: 0; background: none; font-weight: 550; }
+.look { flex: 0 99 auto; min-width: 2.75rem; margin-left: auto; display: flex; flex-wrap: wrap; justify-content: flex-end; column-gap: .45rem; height: 2.75rem; overflow: hidden; line-height: 2.75rem; padding: 0 .6rem; border: 0; background: none; font-weight: 550; }
 .look svg, nav.tabs svg { width: 1.45rem; height: 1.45rem; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
-.look svg { width: 1.2rem; height: 2.75rem; }
+.look svg { flex: none; width: 1.2rem; height: 2.75rem; }
 .bar :focus-visible, nav.tabs :focus-visible { outline-color: var(--barink); outline-offset: -4px; }
-nav.tabs { display: none; }
+nav.tabs, .about-link { display: none; }
 
 /* Home */
 .explorer { display: grid; grid-template-columns: minmax(0, 1fr) 25.5rem; height: calc(100dvh - 3.5rem); }
@@ -198,7 +200,7 @@ nav.tabs { display: none; }
 .strip i:is(.s-closed, .s-unknown, .s-off, .s-never) { box-shadow: inset 0 0 0 1px var(--rule); }
 .strip i.s-part { box-shadow: inset 0 0 0 2px var(--open); }
 .strip i.now { outline: 2px solid var(--ink); outline-offset: 1px; }
-.offline { margin-top: 1.6rem; padding-top: 1.2rem; border-top: 3px solid var(--ink); }
+.offline { scroll-margin-top: 4.5rem; margin-top: 1.6rem; padding-top: 1.2rem; border-top: 3px solid var(--ink); }
 .offline h2 { font-size: 1.4rem; margin-bottom: .3rem; }
 .offline p[role] { margin-top: .6rem; min-height: 1.5em; }
 
@@ -214,8 +216,14 @@ nav.tabs { display: none; }
 .maker figure:first-child { margin-top: 0; }
 .maker figure img, .maker video { display: block; width: 100%; height: auto; border-radius: .4rem; }
 .maker figure figcaption { margin: .5rem 0 0; padding: 0; font-size: .95rem; color: var(--soft); }
-.maker .his { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
-.maker .his img { height: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.years { list-style: none; margin: 1rem 0 2rem; padding: 0; }
+.years li { position: relative; padding: 0 0 2rem 2.9rem; }
+.years li:not(:last-child)::before { content: ""; position: absolute; left: .78rem; top: 2.3rem; bottom: .3rem; border-left: 3px dotted var(--best); }
+.years .track { position: absolute; left: 0; top: .1rem; width: 1.7rem; height: 1.7rem; color: var(--besttext); }
+.years .when { margin: 0; color: var(--besttext); }
+.years h4 { margin: .1rem 0 .3rem; font-size: 1.3rem; line-height: 1.25; }
+.years h4 + p { margin: 0 0 1rem; }
+.years .shots figure { margin: 0; }
 .maker h3 { margin: 1.6rem 0 .4rem; font-size: 1.25rem; }
 .maker .been { margin: 1.2rem 0 0; }
 .lede { font-size: 1.2rem; line-height: 1.5; max-width: 62ch; margin: .8rem 0 1.4rem; }
@@ -223,7 +231,7 @@ nav.tabs { display: none; }
 /* Photos. Every picture keeps its own shape, and lib/gallery.ts works out its share of the row. */
 .shots { --gap: .6rem; display: flex; flex-wrap: wrap; gap: 1.1rem var(--gap); max-width: none; }
 .shots figure { flex: none; width: calc((100% - var(--dg) * var(--gap)) * var(--d) - .1px); }
-.shots a, .lead a, .his a { display: block; border-radius: .3rem; overflow: hidden; background: var(--closed); }
+.shots a, .lead a { display: block; border-radius: .3rem; overflow: hidden; background: var(--closed); }
 .shots a:hover img, .lead a:hover img { filter: brightness(1.08); }
 .shots img { width: 100%; aspect-ratio: var(--r); }
 .shots figure:only-child { max-width: min(40rem, var(--w)); }
@@ -399,6 +407,8 @@ details[open] > summary::before { content: "–"; }
   body { padding-bottom: calc(3.9rem + env(safe-area-inset-bottom)); }
   .faces { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   nav.top { display: none; }
+  .about-link { display: flex; align-items: center; height: 2.75rem; margin-left: auto; padding: 0 .3rem; font-weight: 550; text-decoration: none; }
+  .about-link + .look { margin-left: 0; }
   nav.tabs { position: fixed; inset: auto 0 0; z-index: 1200; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); padding-bottom: env(safe-area-inset-bottom); background: var(--bar); color: var(--barink); }
   nav.tabs a { display: grid; justify-items: center; align-content: center; gap: .1rem; height: 3.9rem; font-size: min(.9rem, 5vw); font-weight: 550; line-height: 1.2; text-decoration: none; color: inherit; }
   nav.tabs a[aria-current] { box-shadow: inset 0 4px 0 var(--best); font-weight: 700; }
@@ -447,3 +457,4 @@ details[open] > summary::before { content: "–"; }
 @media (prefers-reduced-motion: reduce) { .fly-on { animation: none; } }
 @media (prefers-reduced-motion: no-preference) { .mark .pin { transition: transform .15s; } }
 @media print { .bar, nav.tabs, .jump, .actions, .gate-map { display: none; } }
+.plan .alert + .row { margin-top: 1.2rem; }

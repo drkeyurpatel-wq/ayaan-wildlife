@@ -5,7 +5,7 @@ import type { Track } from "./tracks";
 export type Chance = "high" | "medium" | "low" | "rare" | "known" | "recorded";
 
 export interface Animal { name: string; scientific?: string | null; iucn?: string | null; sighting_chance?: Chance | null }
-export interface Bird { name: string; scientific?: string | null }
+export interface Bird { name: string; scientific?: string | null; /** Only for a headline bird that is hard to see. */ sighting_chance?: Chance | null }
 export interface Migrant extends Bird {
   kind?: string | null; months_present?: number[] | null; comes_from?: string | null; flyway?: string | null;
 }
@@ -41,7 +41,10 @@ export interface Park {
   forest_types: string[]; forest_notes?: string | null;
   flagship_species: string[]; mammals: Animal[]; reptiles_and_others: string[];
   birds: { species_count?: number | null; resident: Bird[]; migratory: Migrant[]; best_birding_months: number[]; sources: string[] };
-  season: { open_months: number[]; closed_period?: string | null; best_months: number[]; no_official_closure?: boolean; partly_open?: PartlyOpen; weekly_closure?: string | null; sources: string[] };
+  season: { open_months: number[]; closed_period?: string | null; best_months: number[]; no_official_closure?: boolean; partly_open?: PartlyOpen; weekly_closure?: string | null;
+    /** Exact days shut every year, both ends included, as month and day: [["06-16", "10-15"]]. For parks whose closure starts or ends inside a month. */
+    closed_dates?: [string, string][];
+    sources: string[] };
   gates: Gate[];
   safari: {
     types: string[]; slots: Slot[]; prices: Price[]; extra_costs?: string | null; advance_booking_window?: string | null;
@@ -56,6 +59,14 @@ export interface Park {
   access?: Access; covers: Covered[];
   /** Something that could spoil the trip. Shown at the top of the guide and the plan. */
   alert?: string;
+  /** The alert tells people not to go for now: a ban, an emergency, violence. The park then shows as "Do not go for now" and is never suggested. */
+  alert_stop?: boolean;
+  /** The day by which someone should see whether the warning still holds. Only check-data reads it. */
+  alert_check_by?: string;
+  /** How high visitors go or sleep, in metres. Only for places above about 3,000, where the thin air can make people ill. */
+  high_m?: number;
+  /** How you do the last stretch where no road goes, in one or two sentences: "The road ends at Pulna. You walk about 10 km to Ghangaria." */
+  last_part?: string;
   /** What to pack for the water here, in place of the planner's usual sandals. */
   wet_kit?: string[];
 }
@@ -73,5 +84,5 @@ export interface Photo {
 export interface ParkIndex {
   slug: string; name: string; short: string; state: string; type: string; lat: number; lng: number; track: Track;
   forest_types: string[]; flagship: string[]; animals: Record<string, Chance>;
-  open_months: number[]; best_months: number[]; no_official_closure?: boolean; partly_open?: PartlyOpen; photo: string | null; focus?: string; access?: Access["status"]; alert?: boolean;
+  open_months: number[]; best_months: number[]; no_official_closure?: boolean; partly_open?: PartlyOpen; photo: string | null; focus?: string; access?: Access["status"]; alert?: boolean; alert_stop?: boolean; closed_dates?: [string, string][];
 }

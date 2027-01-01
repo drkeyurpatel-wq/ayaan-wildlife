@@ -182,6 +182,162 @@
       {
         "name": "Indian Peafowl",
         "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Cattle Egret",
+        "scientific": "Ardea coromanda"
+      },
+      {
+        "name": "Black Drongo",
+        "scientific": "Dicrurus macrocercus"
+      },
+      {
+        "name": "Asian Koel",
+        "scientific": "Eudynamys scolopaceus"
+      },
+      {
+        "name": "Common Moorhen",
+        "scientific": "Gallinula chloropus"
+      },
+      {
+        "name": "Orange-headed Thrush",
+        "scientific": "Geokichla citrina"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "Vernal Hanging Parrot",
+        "scientific": "Loriculus vernalis"
+      },
+      {
+        "name": "White-rumped Vulture",
+        "scientific": "Gyps bengalensis"
+      },
+      {
+        "name": "Red-headed Vulture",
+        "scientific": "Sarcogyps calvus"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Malabar Pied Hornbill",
+        "scientific": "Anthracoceros coronatus"
+      },
+      {
+        "name": "Black-rumped Flameback",
+        "scientific": "Dinopium benghalense"
+      },
+      {
+        "name": "Common Hill Myna",
+        "scientific": "Gracula religiosa"
+      },
+      {
+        "name": "Malabar Barbet",
+        "scientific": "Psilopogon malabaricus"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "White-bellied Drongo",
+        "scientific": "Dicrurus caerulescens"
+      },
+      {
+        "name": "Jungle Myna",
+        "scientific": "Acridotheres fuscus"
+      },
+      {
+        "name": "Malabar Starling",
+        "scientific": "Sturnia blythii"
+      },
+      {
+        "name": "Stork-billed Kingfisher",
+        "scientific": "Pelargopsis capensis"
+      },
+      {
+        "name": "Greater Coucal",
+        "scientific": "Centropus sinensis"
+      },
+      {
+        "name": "Red Spurfowl",
+        "scientific": "Galloperdix spadicea"
+      },
+      {
+        "name": "Coppersmith Barbet",
+        "scientific": "Psilopogon haemacephalus"
+      },
+      {
+        "name": "Pied Kingfisher",
+        "scientific": "Ceryle rudis"
+      },
+      {
+        "name": "Streak-throated Woodpecker",
+        "scientific": "Picus xanthopygaeus"
+      },
+      {
+        "name": "Greater Flameback",
+        "scientific": "Chrysocolaptes guttacristatus"
+      },
+      {
+        "name": "Bronzed Drongo",
+        "scientific": "Dicrurus aeneus"
+      },
+      {
+        "name": "White-rumped Shama",
+        "scientific": "Copsychus malabaricus"
+      },
+      {
+        "name": "Common Myna",
+        "scientific": "Acridotheres tristis"
+      },
+      {
+        "name": "Tickell's Blue Flycatcher",
+        "scientific": "Cyornis tickelliae"
+      },
+      {
+        "name": "Velvet-fronted Nuthatch",
+        "scientific": "Sitta frontalis"
+      },
+      {
+        "name": "Asian Green Bee-eater",
+        "scientific": "Merops orientalis"
+      },
+      {
+        "name": "Chestnut-headed Bee-eater",
+        "scientific": "Merops leschenaulti"
+      },
+      {
+        "name": "Indian Pond Heron",
+        "scientific": "Ardeola grayii"
+      },
+      {
+        "name": "Indian Blackbird",
+        "scientific": "Turdus simillimus"
+      },
+      {
+        "name": "Blue-faced Malkoha",
+        "scientific": "Phaenicophaeus viridirostris"
+      },
+      {
+        "name": "Common Iora",
+        "scientific": "Aegithina tiphia"
+      },
+      {
+        "name": "Common Hawk-Cuckoo",
+        "scientific": "Hierococcyx varius"
+      },
+      {
+        "name": "Indian Golden Oriole",
+        "scientific": "Oriolus kundoo"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
       }
     ],
     "migratory": [
@@ -355,6 +511,36 @@
         ],
         "comes_from": "Himalaya / Central Asia",
         "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Brown-breasted Flycatcher",
+        "scientific": "Muscicapa muttui",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "North-east India and southern China",
+        "flyway": null
+      },
+      {
+        "name": "Forest Wagtail",
+        "scientific": "Dendronanthus indicus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "East Asia",
+        "flyway": null
       }
     ],
     "best_birding_months": [
@@ -367,7 +553,12 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Nagarhole_National_Park",
       "https://www.keybiodiversityareas.org/site/factsheet/18225",
-      "https://datazone.birdlife.org/site/factsheet/nagarhole-national-park-iba-india"
+      "https://datazone.birdlife.org/site/factsheet/nagarhole-national-park-iba-india",
+      "https://ebird.org/hotspot/L5166005/illustrated-checklist",
+      "http://exoticbirding.com/india/kabini-river-lodge/checklist.html",
+      "https://bubobirding.com/tour/kabini-nagarhole-national-park-karnataka",
+      "https://ebird.org/hotspot/L17090698/illustrated-checklist",
+      "https://theserai.in/m/kabini-resort/blogs/fauna-to-be-spotted-in-kabini.html"
     ]
   },
   "season": {
@@ -385,7 +576,7 @@
       11,
       12
     ],
-    "closed_period": "No yearly closure is published. Safaris were stopped from about November 2025 after tiger attacks and restarted in phases from 21 February 2026. All three safari points were running at the end of December 2026.",
+    "closed_period": "No yearly closure is published. Safaris were stopped from about November 2025 after tiger attacks and restarted in phases from 21 February 2026.",
     "best_months": [
       10,
       11,
@@ -397,6 +588,7 @@
       5
     ],
     "weekly_closure": null,
+    "closed_dates": [],
     "sources": [
       "https://newsable.asianetnews.com/karnataka-news/karnataka-full-scale-jungle-safaris-resume-bandipur-nagarahole-tiger-reserves-articleshow-9lvszgl",
       "https://udayavani.com/karnataka/safari-to-resume-in-nagarahole-and-bandipur-from-february-21-with-conditions-770634?lang=en",
@@ -627,5 +819,7 @@
       "kind": "national_park",
       "name": "Nagarhole National Park (Rajiv Gandhi)"
     }
-  ]
+  ],
+  "alert": "Check which safari gate is running before you book. Adivasi families have been sitting in protest at the Nanachi gate, on the Kutta side, since 19 December 2026, and safaris from that gate were stopped. Ask about the Kabini side or the other gates.",
+  "alert_check_by": "2027-01-08"
 }

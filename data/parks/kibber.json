@@ -17,6 +17,7 @@
   "area_sq_km": 2220.12,
   "established": 1999,
   "summary": "A vast, treeless cold desert above the Spiti valley, reached from Kibber village at about 4,270 m. In winter it is one of the best places in India to look for snow leopards, on foot with local spotters. In summer families come for blue sheep, big skies and village walks. There is no safari vehicle and no gate. The height and the cold are the real challenge.",
+  "high_m": 4270,
   "forest_types": [
     "desert",
     "alpine"
@@ -261,7 +262,7 @@
     "types": [
       "walking"
     ],
-    "first_step": "Book a Kibber homestay with a local spotter, and get the forest permission in Kaza.",
+    "first_step": "When the road is open again, book a Kibber homestay with a local spotter, and get the forest permission in Kaza.",
     "slots": [
       {
         "name": "Winter snow leopard trips",
@@ -402,8 +403,11 @@
     "Rest for two days in Kaza before going higher",
     "Carry out all litter"
   ],
+  "alert": "Do not travel to Spiti for now. An avalanche hit the only road to Kibber in the last days of December 2026, and the district asked people to avoid journeys that are not needed. On 1 January 2027 the main road through Kaza was open only to 4x4 vehicles with snow chains, and more snow was expected. Wait until the district control room, on 01900-202509, says the road up to Kibber is open and the avalanche warning has ended.",
+  "alert_stop": true,
+  "alert_check_by": "2027-01-06",
   "confidence_notes": "Do not trust any promise of a snow leopard sighting. Tour companies quote high success rates, but there is no official figure. Fees rose in June 2026 and some guides still show old ones, so carry enough cash. In winter, snow can trap you in the village for days, so keep spare days and ask a doctor about the height before bringing children or older relatives.",
-  "research_notes": "Established 1999 by Wikipedia (1,400 sq km, then 2,220.12 in 2013); some sources say 1992. About 25 to 30 snow leopards reported in 2018. Tour operators claim 70 to 85% success on winter trips; the 'low' chance here is for an ordinary visitor and is rare outside winter. Wikipedia also lists Himalayan tahr and Tibetan gazelle, both doubtful here, left out. The Norling number differs in one guide (94185 56107). Deshek Homestay also has a number in a travel guide. A Kibber and Chicham village tourism deal was reported in November 2026 (indiawildlifenews.com); terms not seen in full. A SADA or 4x4 levy at Sumdo was reported in February 2026, unclear. Winter car rallies were banned in 2021. Shimla airport is 436 km away by Wikipedia; Bhuntar used because it matches the other Spiti record, distance left null. Wildlife office phone page is about three years old. Birds: 64 species in Kibber village on eBird, 90 or more in the sanctuary by Wikipedia. CHECK 31 Dec 2026: Centre moved from 32.21, 78.08 (Kaza town) to 32.35, 78.02 by Kibber village; the KBA point is further north-west at 32.545, 77.605. Wolf changed from LC to VU (IUCN 2023 assessment of the Himalayan wolf). Kaza office phone confirmed on the Spiti Wildlife Division site. OFFICIAL PAGES READ 31 DEC 2026: the forest department notification of 6 June 2026 (FFE-B-A(3)-5/2019), posted by the Spiti Wildlife Division as \"amended rates in all protected Areas\", confirms every state rate used here. Second check, 2026-12-31: the ₹625/₹1,250 camera fee sits under \"Professional Camera Operation Fees\" (Rule 28(4)(a)) in the Spiti division permission form, and June 2026 press says it is for professional cameras only, so the earlier wording (any camera but a phone) was corrected.",
+  "research_notes": "Established 1999 by Wikipedia (1,400 sq km, then 2,220.12 in 2013); some sources say 1992. About 25 to 30 snow leopards reported in 2018. Tour operators claim 70 to 85% success on winter trips; the 'low' chance here is for an ordinary visitor and is rare outside winter. Wikipedia also lists Himalayan tahr and Tibetan gazelle, both doubtful here, left out. The Norling number differs in one guide (94185 56107). Deshek Homestay also has a number in a travel guide. A Kibber and Chicham village tourism deal was reported in November 2026 (indiawildlifenews.com); terms not seen in full. A SADA or 4x4 levy at Sumdo was reported in February 2026, unclear. Winter car rallies were banned in 2021. Shimla airport is 436 km away by Wikipedia; Bhuntar used because it matches the other Spiti record, distance left null. Wildlife office phone page is about three years old. Birds: 64 species in Kibber village on eBird, 90 or more in the sanctuary by Wikipedia. CHECK 31 Dec 2026: Centre moved from 32.21, 78.08 (Kaza town) to 32.35, 78.02 by Kibber village; the KBA point is further north-west at 32.545, 77.605. Wolf changed from LC to VU (IUCN 2023 assessment of the Himalayan wolf). Kaza office phone confirmed on the Spiti Wildlife Division site. OFFICIAL PAGES READ 31 DEC 2026: the forest department notification of 6 June 2026 (FFE-B-A(3)-5/2019), posted by the Spiti Wildlife Division as \"amended rates in all protected Areas\", confirms every state rate used here. Second check, 2026-12-31: the ₹625/₹1,250 camera fee sits under \"Professional Camera Operation Fees\" (Rule 28(4)(a)) in the Spiti division permission form, and June 2026 press says it is for professional cameras only, so the earlier wording (any camera but a phone) was corrected.\nSAFETY CHECK 2027-01-01: Lahaul and Spiti district daily report of 1 Jan 2027, 08:30: Sumdo to Losar open for 4x4 with chains only, 64 of 150 roads in Spiti blocked, snow likely on 2 and 3 Jan. District advisory of 29 Dec 2026 gives no end date; the 5 January date came from news reports. Avalanche near Key Monastery gate, about 20 vehicles rescued: Vartha Bharati 30 Dec, BW Travel 31 Dec. No report that the Kibber road itself is clear.",
   "covers": [
     {
       "kind": "wildlife_sanctuary",

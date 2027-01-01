@@ -81,6 +81,12 @@
       "sighting_chance": "low"
     },
     {
+      "name": "Northern Plains Grey Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": null
+    },
+    {
       "name": "Bengal Tiger",
       "scientific": "Panthera tigris tigris",
       "iucn": "EN",
@@ -247,6 +253,12 @@
       3
     ],
     "weekly_closure": null,
+    "closed_dates": [
+      [
+        "07-01",
+        "09-30"
+      ]
+    ],
     "sources": [
       "https://explorekota.com/kota-timings-and-ticket-prices",
       "https://wildlifenavigator.com/mukundra-hills-tiger-reserve/",

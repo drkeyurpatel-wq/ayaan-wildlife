@@ -41,7 +41,8 @@
     {
       "name": "Snow Leopard",
       "scientific": "Panthera uncia",
-      "iucn": "VU"
+      "iucn": "VU",
+      "sighting_chance": "rare"
     },
     {
       "name": "Asiatic (Siberian) Ibex",
@@ -100,7 +101,8 @@
     "resident": [
       {
         "name": "Western Tragopan",
-        "scientific": "Tragopan melanocephalus"
+        "scientific": "Tragopan melanocephalus",
+        "sighting_chance": "rare"
       },
       {
         "name": "Cheer Pheasant",
@@ -128,6 +130,7 @@
     ],
     "weekly_closure": null,
     "no_official_closure": true,
+    "closed_dates": [],
     "sources": [
       "https://discoverwithdheeraj.com/pin-bhabha-pass-trek-2026-kafnu-to-mudh/"
     ]
@@ -224,5 +227,7 @@
     "Carry all rubbish back"
   ],
   "confidence_notes": "The permission rule comes from travel guides, not an official page, so confirm it with the Sarahan office. We could not confirm where the fee is paid, so carry cash. Weather can close the pass at short notice, and there is almost no mobile signal on the trek.",
-  "research_notes": "Centre is the KBA point (31.7122, 78.0597), Kinnaur, between the Bhaba valley and Rupi. National list: 1982, 503 sq km; an older guide says 977. Access set to permission: a 2026 trek guide says registration at Kafnu is required and a permit is needed for the Spiti side; an older Outlook guide says visitors register at Katgaon and permission comes from the wildlife warden. Its phone number was not used as it could not be checked. A news report says the Kinnaur administration wants Forest Department permission for treks run by operators in forest areas; undated. Season from the 2026 trek guide: late June to mid-September. Pass 4,890 m, about 50 km in all. Wangtu to Kafnu is a motorable road. About 15 villages and hydropower works are inside. Kafnu has basic guesthouses but no names with a source. No 2026 ban on this trek was found. CHECK 1 January 2027: both guides opened. The 2017 Outlook guide says permission for treks inside comes from the wildlife authorities, registration is at Katgaon, and the contact is DFO Sarahan (a 2010 Wildlife Institute plan also places it under Sarahan); its phone is old and was left out. The 2026 guide says registration at Kafnu is mandatory and the Spiti side permit comes from Kaza. Authority changed from Wildlife Wing to Sarahan. Dead Outlook address replaced by the working one. The 2026 guide gives about 200 km by road from Shimla to Kafnu, so that distance stays. 'No signal' became 'almost no signal'. No winter 2026-27 Kinnaur trek order found."
+  "research_notes": "Centre is the KBA point (31.7122, 78.0597), Kinnaur, between the Bhaba valley and Rupi. National list: 1982, 503 sq km; an older guide says 977. Access set to permission: a 2026 trek guide says registration at Kafnu is required and a permit is needed for the Spiti side; an older Outlook guide says visitors register at Katgaon and permission comes from the wildlife warden. Its phone number was not used as it could not be checked. A news report says the Kinnaur administration wants Forest Department permission for treks run by operators in forest areas; undated. Season from the 2026 trek guide: late June to mid-September. Pass 4,890 m, about 50 km in all. Wangtu to Kafnu is a motorable road. About 15 villages and hydropower works are inside. Kafnu has basic guesthouses but no names with a source. No 2026 ban on this trek was found. CHECK 1 January 2027: both guides opened. The 2017 Outlook guide says permission for treks inside comes from the wildlife authorities, registration is at Katgaon, and the contact is DFO Sarahan (a 2010 Wildlife Institute plan also places it under Sarahan); its phone is old and was left out. The 2026 guide says registration at Kafnu is mandatory and the Spiti side permit comes from Kaza. Authority changed from Wildlife Wing to Sarahan. Dead Outlook address replaced by the working one. The 2026 guide gives about 200 km by road from Shimla to Kafnu, so that distance stays. 'No signal' became 'almost no signal'. No winter 2026-27 Kinnaur trek order found.",
+  "high_m": 4890,
+  "last_part": "No road crosses the sanctuary. The trek from Kafnu village over the pass is about 50 km on foot, with nights in tents."
 }

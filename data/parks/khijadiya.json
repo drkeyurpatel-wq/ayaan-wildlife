@@ -120,6 +120,130 @@
       {
         "name": "Little Tern",
         "scientific": "Sternula albifrons"
+      },
+      {
+        "name": "Indian Pond Heron",
+        "scientific": "Ardeola grayii"
+      },
+      {
+        "name": "Black Kite",
+        "scientific": "Milvus migrans"
+      },
+      {
+        "name": "Oriental Magpie-Robin",
+        "scientific": "Copsychus saularis"
+      },
+      {
+        "name": "Jungle Babbler",
+        "scientific": "Argya striata"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Asian Green Bee-eater",
+        "scientific": "Merops orientalis"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Common Moorhen",
+        "scientific": "Gallinula chloropus"
+      },
+      {
+        "name": "Black-winged Stilt",
+        "scientific": "Himantopus himantopus"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Little Egret",
+        "scientific": "Egretta garzetta"
+      },
+      {
+        "name": "Great Egret",
+        "scientific": "Ardea alba"
+      },
+      {
+        "name": "Little Grebe",
+        "scientific": "Tachybaptus ruficollis"
+      },
+      {
+        "name": "Eurasian Coot",
+        "scientific": "Fulica atra"
+      },
+      {
+        "name": "Grey-headed Swamphen",
+        "scientific": "Porphyrio poliocephalus"
+      },
+      {
+        "name": "Red-wattled Lapwing",
+        "scientific": "Vanellus indicus"
+      },
+      {
+        "name": "Brahminy Kite",
+        "scientific": "Haliastur indus"
+      },
+      {
+        "name": "Black-winged Kite",
+        "scientific": "Elanus caeruleus"
+      },
+      {
+        "name": "Shikra",
+        "scientific": "Tachyspiza badia"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Asian Koel",
+        "scientific": "Eudynamys scolopaceus"
+      },
+      {
+        "name": "Ashy Prinia",
+        "scientific": "Prinia socialis"
+      },
+      {
+        "name": "Purple Heron",
+        "scientific": "Ardea purpurea"
+      },
+      {
+        "name": "Rock Pigeon",
+        "scientific": "Columba livia"
+      },
+      {
+        "name": "Common Hoopoe",
+        "scientific": "Upupa epops"
+      },
+      {
+        "name": "Streaked Weaver",
+        "scientific": "Ploceus manyar"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Greater Coucal",
+        "scientific": "Centropus sinensis"
+      },
+      {
+        "name": "Laughing Dove",
+        "scientific": "Spilopelia senegalensis"
+      },
+      {
+        "name": "House Crow",
+        "scientific": "Corvus splendens"
+      },
+      {
+        "name": "House Sparrow",
+        "scientific": "Passer domesticus"
       }
     ],
     "migratory": [
@@ -314,6 +438,184 @@
         ],
         "comes_from": "Central Asia, on the way to Africa",
         "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Redshank",
+        "scientific": "Tringa totanus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Pied Avocet",
+        "scientific": "Recurvirostra avosetta",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia and north-west India",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Marsh Sandpiper",
+        "scientific": "Tringa stagnatilis",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Barn Swallow",
+        "scientific": "Hirundo rustica",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas and northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black-headed Bunting",
+        "scientific": "Emberiza melanocephala",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Western Asia and eastern Europe",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Dunlin",
+        "scientific": "Calidris alpina",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Russia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Great Crested Grebe",
+        "scientific": "Podiceps cristatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Greenshank",
+        "scientific": "Tringa nebularia",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Crab-plover",
+        "scientific": "Dromas ardeola",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Persian Gulf and Arabian coasts",
+        "flyway": "Asian–East African Flyway"
       }
     ],
     "best_birding_months": [
@@ -327,7 +629,12 @@
       "https://www.keybiodiversityareas.org/site/factsheet/18135",
       "https://rsis.ramsar.org/ris/2464",
       "https://www.incredibleindia.gov.in/en/gujarat/jamnagar/khijadiya-bird-sanctuary",
-      "https://forests.gujarat.gov.in/khijadia-sanctuary.htm"
+      "https://forests.gujarat.gov.in/khijadia-sanctuary.htm",
+      "https://trendsprouts.com/hotspots/khijadiya-bird-sanctuary",
+      "https://ebird.org/hotspot/L2136331",
+      "https://duhocchina.com/en/Khijadiya_Bird_Sanctuary",
+      "https://tripadvisor.co.uk/Attraction_Review-g297610-d2008383-Reviews-Khijadiya_Bird_Sanctuary-Jamnagar_Jamnagar_District_Gujarat.html",
+      "https://doi.org/10.54905/disssi.v25i76.e41s1713"
     ]
   },
   "season": {
@@ -350,6 +657,12 @@
       2
     ],
     "weekly_closure": null,
+    "closed_dates": [
+      [
+        "06-16",
+        "10-15"
+      ]
+    ],
     "sources": [
       "https://deshgujarat.com/2026/10/07/all-wildlife-sanctuaries-and-national-parks-in-gujarat-to-reopen-for-tourists-on-october-9/",
       "https://deshgujarat.com/2025/06/12/all-sanctuaries-national-parks-in-gujarat-to-remain-shut-for-tourists-during-monsoon/",

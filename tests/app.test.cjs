@@ -88,7 +88,7 @@ test("the map opens offline after a first visit to a page without one", async (p
   await p.goto(`${U}/parks/ranthambore`); await worker(p); await p.waitForTimeout(6000); await c.setOffline(true); await p.goto(`${U}/`); await ready(p);
 });
 test("saving goes on when you leave the page, and says so when you return", async (p) => {
-  await p.goto(`${U}/`); await ready(p); await worker(p); await p.click("text=Save all guides"); await p.waitForFunction(() => /Saving/.test(document.querySelector(".offline [role=status]").textContent));
+  await p.goto(`${U}/`); await ready(p); await worker(p); await p.click(".offline button:has-text(\"Save all guides\")"); await p.waitForFunction(() => /Saving/.test(document.querySelector(".offline [role=status]").textContent));
   await p.goto(`${U}/parks/gir`); await until(p, async (total) => { let n = 0; for (const k of await caches.keys()) for (const r of await (await caches.open(k)).keys()) if (r.url.includes("/parks/")) n++; return n >= total; }, COUNT, 40000);
   await p.goto(`${U}/`); await ready(p); await p.waitForFunction((n) => new RegExp(`All ${n} are saved`).test(document.querySelector(".offline").textContent), COUNT);
 });
@@ -96,12 +96,12 @@ test("a full phone is told to free space, not to find better signal", async (p, 
   await p.goto(`${U}/`); await ready(p); await worker(p); await p.waitForTimeout(5500);
   const used = await p.evaluate(async () => (await navigator.storage.estimate()).usage), cdp = await c.newCDPSession(p);
   await cdp.send("Storage.overrideQuotaForOrigin", { origin: new URL(U).origin, quotaSize: used + 1.5e6 });
-  await p.click("text=Save all guides"); await p.waitForFunction(() => /out of space/.test(document.querySelector(".offline [role=status]").textContent), null, { timeout: 40000 });
+  await p.click(".offline button:has-text(\"Save all guides\")"); await p.waitForFunction(() => /out of space/.test(document.querySelector(".offline [role=status]").textContent), null, { timeout: 40000 });
   await cdp.send("Storage.overrideQuotaForOrigin", { origin: new URL(U).origin });
 });
 test("save all: one page that never answers does not block the button", async (p) => middleman(async (S, mode) => {
   await p.goto(`${S}/`); await ready(p); await worker(p); await p.waitForTimeout(1500); mode.only = "/parks/keoladeo"; mode.now = "hang";
-  await p.click("text=Save all guides"); await p.waitForFunction(() => /did not download/.test(document.querySelector(".offline [role=status]").textContent), null, { timeout: 60000 });
+  await p.click(".offline button:has-text(\"Save all guides\")"); await p.waitForFunction(() => /did not download/.test(document.querySelector(".offline [role=status]").textContent), null, { timeout: 60000 });
   ok(/1 did not/.test(await p.locator(".offline [role=status]").textContent()), "wrong count"); ok(await p.locator(".offline .btn").isEnabled(), "button stuck");
 }));
 test("guides saved by an earlier version are carried over", async (p) => {
@@ -213,7 +213,7 @@ test("planner: right hours for the month, right first step, right clothes", asyn
   let t = await plan("ranthambore", 12); ok(/07:00–10:30/.test(t) && !/06:30–10:00|06:00–09:30/.test(t), "Ranthambore shows hours for other months");
   t = await plan("sultanpur", 1); ok(/Arrange entry first/.test(t) && !/sell out/.test(t), "Sultanpur is not a safari");
   t = await plan("sanjay-gandhi", 1); ok(!/woollen/.test(t), "woollen cap in Mumbai"); t = await plan("eravikulam", 1); ok(!/altitude/.test(t), "altitude tablets in Kerala");
-  t = await plan("kanha", 1); ok(/woollen/.test(t), "no warm clothes for Kanha"); t = await plan("pin-valley", 1); ok(/off season/.test(t) && !/is closed/.test(t), "Pin Valley is not officially closed");
+  t = await plan("kanha", 1); ok(/woollen/.test(t), "no warm clothes for Kanha"); t = await plan("khangchendzonga", 1); ok(/off season/.test(t) && !/is closed/.test(t), "Khangchendzonga is not officially closed");
   const names = (await p.locator("select >> nth=0").locator("option").allTextContents()).slice(1); const place = (n) => n.slice(0, n.lastIndexOf(",")); ok(names.map(place).join() === names.map(place).sort((a, b) => a.localeCompare(b)).join(), "park menu is out of order");
 });
 test("planner: what is partly open, what to do first, what to wear, and warnings", async (p) => {
@@ -332,7 +332,7 @@ test("every page fits a small phone, with large text too", async (p) => {
   const bad = [];
   for (const [w, zoom] of [[360, "100%"], [390, "150%"], [320, "200%"], [360, "200%"], [390, "200%"]]) {
     await p.setViewportSize({ width: w, height: 740 });
-    for (const u of ["/", "/animals", "/plan?park=gir", "/plan?park=kaziranga", "/about", "/gallery", "/parks/gir", "/parks/silent-valley", "/parks/kaziranga", "/parks/corbett", "/parks/keoladeo", "/parks/nameri", "/parks/parambikulam", "/parks/national-chambal"]) {
+    for (const u of ["/", "/animals", "/plan?park=gir", "/plan?park=kaziranga", "/about", "/gallery", "/parks/gir", "/parks/silent-valley", "/parks/kaziranga", "/parks/corbett", "/parks/keoladeo", "/parks/nameri", "/parks/parambikulam", "/parks/national-chambal", "/trip", "/journal", "/checklist", "/checklist?park=gir", "/privacy"]) {
       await p.goto(U + u); await p.addStyleTag({ content: `html{font-size:${zoom}!important}` }); await p.waitForTimeout(150);
       const o = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth); if (o > 1) bad.push(`${u} at ${w}px ${zoom}: ${o}px too wide`);
     }
@@ -341,15 +341,15 @@ test("every page fits a small phone, with large text too", async (p) => {
 });
 test("buttons and links are big enough to tap", async (p) => {
   await p.setViewportSize({ width: 390, height: 844 }); const bad = [];
-  for (const u of ["/", "/plan?park=gir", "/parks/gir", "/gallery"]) {
+  for (const u of ["/", "/plan?park=gir", "/parks/gir", "/gallery", "/trip", "/journal", "/checklist?park=gir"]) {
     await p.goto(U + u); await p.waitForTimeout(500);
-    bad.push(...await p.evaluate((u) => [...document.querySelectorAll("button,select,input:not([type=checkbox]),.btn,nav a,.go,.stays a,summary,.results a,.crumbs a")].filter((e) => { const r = e.getBoundingClientRect(); return r.width && r.height < 43 && getComputedStyle(e).visibility !== "hidden"; }).map((e) => `${u} ${e.className || e.tagName} "${e.textContent.slice(0, 20)}" ${Math.round(e.getBoundingClientRect().height)}px`), u));
+    bad.push(...await p.evaluate((u) => [...document.querySelectorAll("button,select,input:not([type=checkbox]):not(.sr),.btn,nav a,.go,.stays a,summary,.results a,.crumbs a")].filter((e) => { const r = e.getBoundingClientRect(); return r.width && r.height < 43 && getComputedStyle(e).visibility !== "hidden"; }).map((e) => `${u} ${e.className || e.tagName} "${e.textContent.slice(0, 20)}" ${Math.round(e.getBoundingClientRect().height)}px`), u));
   }
   ok(!bad.length, [...new Set(bad)].slice(0, 8).join("; "));
 });
 test("offline: saved guides open styled, by tapping and by address", async (p, c) => {
   await p.goto(`${U}/`); await ready(p); await p.evaluate(() => navigator.serviceWorker.ready); await p.waitForTimeout(500);
-  await p.click("text=Save all guides"); await p.waitForFunction(() => /are saved|did not/.test(document.querySelector(".offline [role=status]").textContent), null, { timeout: 60000 });
+  await p.click(".offline button:has-text(\"Save all guides\")"); await p.waitForFunction(() => /are saved|did not/.test(document.querySelector(".offline [role=status]").textContent), null, { timeout: 60000 });
   ok(/^All/.test(await p.locator(".offline [role=status]").textContent()), await p.locator(".offline [role=status]").textContent());
   const cdp = await c.newCDPSession(p); await cdp.send("Network.clearBrowserCache"); await c.setOffline(true);
   await p.reload(); await ready(p);
@@ -409,15 +409,43 @@ test("no place has a cut-off name", async (p) => {
   await p.goto(`${U}/`); await ready(p); const names = await p.locator(".r-name").allTextContents(), all = RECORDS.map((r) => r.name).join(" ").toLowerCase().split(/[^a-z']+/);
   const bad = names.filter((n) => !/ islets$|\)$/.test(n)).filter((n) => { const last = n.toLowerCase().split(/[^a-z']+/).filter(Boolean).pop(); return last && !all.includes(last); }); ok(bad.length <= 4, `cut off: ${bad}`);
 });
+test("pages may not send anything to another site, and nothing they need is blocked", async (p) => {
+  const blocked = []; p.on("console", (m) => { if (/Content Security Policy/.test(m.text())) blocked.push(m.text().slice(0, 160)); });
+  const r = await p.goto(`${U}/parks/gir`); ok(/connect-src 'self' https:\/\/tile/.test(r.headers()["content-security-policy"] || ""), "no policy is sent");
+  for (const u of ["/", "/about", "/gallery", "/journal", "/checklist?park=gir", "/trip", "/plan?park=gir"]) { await p.goto(U + u); await p.waitForTimeout(700); }
+  ok(!blocked.length, blocked[0]);
+  ok(await p.evaluate(() => fetch("https://example.com/").then(() => false, () => true)), "a page could send things out");
+});
+test("offline: the store of files never drops one that a saved page needs", async (p) => {
+  await p.goto(`${U}/`); await worker(p); await p.goto(`${U}/journal`); await p.waitForTimeout(1500);
+  const lost = await p.evaluate(async () => {
+    const c = await caches.open("wild-static-v2"), pages = await caches.open("wild-pages-v2");
+    for (let i = 0; i < 320; i++) await c.put(`/_next/static/old/${i}.js`, new Response("old"));
+    await fetch("/_next/static/new.js").catch(() => {}); // a miss, so nothing is trimmed yet
+    const real = [...(await (await pages.match("/journal", { ignoreVary: true })).text()).matchAll(/\/_next\/static\/[^"'\\\s<>)]+\.js/g)].map((m) => m[0]);
+    await c.delete(real[0]); await fetch(real[0]); await new Promise((r) => setTimeout(r, 1500));
+    const kept = (await c.keys()).map((k) => new URL(k.url).pathname);
+    return { size: kept.length, lost: real.filter((f) => !kept.includes(f)) };
+  });
+  ok(!lost.lost.length, `dropped ${lost.lost[0]}`); ok(lost.size <= 340, `nothing was trimmed: ${lost.size}`);
+});
+test("park guide: thin air, the last stretch and the tick list are easy to find", async (p) => {
+  await p.goto(`${U}/parks/gir`); ok(await p.locator(".actions a[href='/checklist?park=gir']").count(), "no tick list button");
+  const high = RECORDS.find((r) => r.high_m), walk = RECORDS.find((r) => r.last_part);
+  if (high) { await p.goto(`${U}/parks/${high.slug}`); ok(/air is thin/.test(await p.textContent("main")), `${high.slug} says nothing about thin air`); }
+  if (walk) { await p.goto(`${U}/parks/${walk.slug}`); ok((await p.textContent("#reach")).includes(walk.last_part), `${walk.slug} does not say how to go the last part`); }
+});
+// Newer parts of the app keep their tests in tests/parts, one file each.
+for (const f of require("node:fs").readdirSync(require("node:path").join(__dirname, "parts")).filter((x) => x.endsWith(".cjs"))) require(`./parts/${f}`)({ test, ok, ready, until, count, worker, kept, middleman, U, RECORDS, COUNT });
 test("missing pages and bad addresses get a helpful page", async (p) => { const r = await p.goto(`${U}/parks/atlantis`); ok(r.status() === 404 && /No tracks/.test(await p.textContent("h1")), "default 404"); });
 
 (async () => {
   const b = await chromium.launch(); let bad = 0;
-  await Promise.all([0, 1, 2, 3].map(async () => {
+  await Promise.all([0, 1, 2, 3, 4, 5].map(async () => {
     while (results.length) {
       const { name, fn } = results.shift(); const c = await b.newContext({ viewport: { width: 1360, height: 860 }, reducedMotion: "reduce" }); const p = await c.newPage(); p.setDefaultTimeout(10000);
-      const errs = []; p.on("pageerror", (e) => errs.push(e.message.slice(0, 160)));
-      try { await fn(p, c); if (errs.length) throw new Error(`page error: ${errs[0]}`); console.log("ok   ", name); } catch (e) { bad++; console.log("FAIL ", name, "-", e.message.split("\n")[0]); }
+      const errs = [], t0 = Date.now(); p.on("pageerror", (e) => errs.push(`on ${p.url().replace(U, "")}: ${e.message.slice(0, 160)}`));
+      try { await fn(p, c); if (errs.length) throw new Error(`page error: ${errs[0]}`); console.log("ok   ", name, `${((Date.now() - t0) / 1000).toFixed(1)}s`); } catch (e) { bad++; console.log("FAIL ", name, "-", e.message.split("\n")[0]); }
       await c.close();
     }
   }));

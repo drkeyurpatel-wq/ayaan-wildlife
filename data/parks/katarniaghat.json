@@ -118,6 +118,12 @@
       "sighting_chance": "low"
     },
     {
+      "name": "Tarai Grey Langur",
+      "scientific": "Semnopithecus hector",
+      "iucn": "NT",
+      "sighting_chance": null
+    },
+    {
       "name": "Fishing Cat",
       "scientific": "Prionailurus viverrinus",
       "iucn": "VU",
@@ -287,6 +293,12 @@
       5
     ],
     "weekly_closure": "One day a week. It was moved to Thursday in 2025. Ask if that still holds before you book.",
+    "closed_dates": [
+      [
+        "07-01",
+        "10-31"
+      ]
+    ],
     "sources": [
       "https://www.amarujala.com/uttar-pradesh/bahraich/tourism-in-katarniaghat-will-remain-closed-for-four-months-starting-july-1-bahraich-news-c-98-1-bhr1029-152038-2026-06-27",
       "https://www.amarujala.com/uttar-pradesh/bahraich/tourism-season-begins-in-katarniaghat-bookings-full-till-5th-bahraich-news-c-98-1-bhr1029-159587-2026-11-02",

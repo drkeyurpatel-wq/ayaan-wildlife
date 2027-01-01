@@ -86,6 +86,11 @@
       "name": "Rhesus Macaque",
       "scientific": "Macaca mulatta",
       "iucn": "LC"
+    },
+    {
+      "name": "Kashmir Grey Langur",
+      "scientific": "Semnopithecus ajax",
+      "iucn": "EN"
     }
   ],
   "reptiles_and_others": [],
@@ -94,7 +99,8 @@
     "resident": [
       {
         "name": "Western Tragopan",
-        "scientific": "Tragopan melanocephalus"
+        "scientific": "Tragopan melanocephalus",
+        "sighting_chance": "rare"
       },
       {
         "name": "Cheer Pheasant",
@@ -197,5 +203,8 @@
     "Take all rubbish home"
   ],
   "confidence_notes": "The permit advice is from June 2024. We could not confirm that permits are being given now, so ask before you plan anything. Foreign visitors need a Protected Area Permit for listed places in Baramulla district. Kazinag National Park and Lachipora sanctuary are next door and have the same border limits. The map pin is approximate. The bird count is from surveys in 1988 and 1989.",
-  "research_notes": "Centre from Wikipedia (34 11 14 N, 74 09 36 E); fits north of the Jhelum near Boniyar in Baramulla district. The coordinates printed on the KBA page (34.15, 74.3667) are wrong, they fall near Baramulla town. Area: national list 12 sq km; KBA 39.28; Wikipedia 26 and 43.75. Greater Kashmir 3 June 2024: visitors let in only as far as Babagail, waterfall about 20 km from Boniyar, warden gave a WhatsApp number (probably his own mobile, left out). July 2026 closed list (The Wire) includes \"Bosnia Vijtop\" in Baramulla, which may be Vijji top above this valley; not certain, so not stated. Langur is on the KBA list but the species is not clear, left out. Gate position not known. Baramulla railway station is the nearest railhead but its code was not confirmed, left out. Check 2027-01-01: \"Bosnia Vijtop\" on the July 2026 Baramulla list is most likely Vij Top in Rafiabad (Greater Kashmir headline), not this valley, and Limber itself is not on that list. That list had an end date of 31 December 2026. Trekking statement confirmed on The Wire page. The 2022 eco-sensitive zone gazette for Kazinag and Limber would not load, so the pin still rests on Wikipedia; it fits the finished Kazinag and Lachipora pins just to the west. Visitor text now says the pin is approximate."
+  "research_notes": "Centre from Wikipedia (34 11 14 N, 74 09 36 E); fits north of the Jhelum near Boniyar in Baramulla district. The coordinates printed on the KBA page (34.15, 74.3667) are wrong, they fall near Baramulla town. Area: national list 12 sq km; KBA 39.28; Wikipedia 26 and 43.75. Greater Kashmir 3 June 2024: visitors let in only as far as Babagail, waterfall about 20 km from Boniyar, warden gave a WhatsApp number (probably his own mobile, left out). July 2026 closed list (The Wire) includes \"Bosnia Vijtop\" in Baramulla, which may be Vijji top above this valley; not certain, so not stated. Langur is on the KBA list but the species is not clear, left out. Gate position not known. Baramulla railway station is the nearest railhead but its code was not confirmed, left out. Check 2027-01-01: \"Bosnia Vijtop\" on the July 2026 Baramulla list is most likely Vij Top in Rafiabad (Greater Kashmir headline), not this valley, and Limber itself is not on that list. That list had an end date of 31 December 2026. Trekking statement confirmed on The Wire page. The 2022 eco-sensitive zone gazette for Kazinag and Limber would not load, so the pin still rests on Wikipedia; it fits the finished Kazinag and Lachipora pins just to the west. Visitor text now says the pin is approximate.\nSAFETY CHECK 2027-01-01: AVALANCHE WARNING on 1 Jan 2027: danger level 4, red, above 2,200 m in Baramulla district. Level 4 is not the top of the scale, so the word 'highest' was taken out.",
+  "alert": "Do not plan a trip here for now. This valley is close to the Line of Control, and in July 2026 the tourism department said all trekking routes in Kashmir were closed until further orders. At New Year 2027 the district also had a red avalanche warning.",
+  "alert_stop": true,
+  "alert_check_by": "2027-01-08"
 }

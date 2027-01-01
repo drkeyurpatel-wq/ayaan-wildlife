@@ -1,17 +1,21 @@
 "use client";
+import AlertNote from "./AlertNote";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { MONTHS_LONG, monthList } from "@/lib/labels";
 import { railOf } from "@/lib/labels";
+import TripSwitch from "./trip/TripSwitch";
 import { closureLabel, status } from "@/lib/season";
 import type { Access, Gate, PartlyOpen, Slot } from "@/lib/types";
 
 interface P {
   slug: string; name: string; short: string; state: string; lat: number; lng: number; forest_types: string[]; open_months: number[]; best_months: number[]; no_official_closure?: boolean; partly_open?: PartlyOpen;
   closed_period: string | null; weekly_closure: string | null; birding_months: number[]; types: string[]; slots: Slot[];
-  window: string | null; booking_kind: "none" | "doubt" | "info" | "book"; booking_url: string | null; booking_note: string | null; gate: Gate | null; flagship: string[]; first_step?: string; stays: number; access?: Access["status"]; access_note?: string; alert?: string; wet_kit?: string[];
+  window: string | null; booking_kind: "none" | "doubt" | "info" | "book"; booking_url: string | null; booking_note: string | null; gate: Gate | null; flagship: string[]; first_step?: string; stays: number; access?: Access["status"]; alert_stop?: boolean; access_note?: string; alert?: string; wet_kit?: string[];
 }
 const KEY = "wild-india-plan";
+/** The month last chosen on the map or here. Kept until the app is closed. */
+const MONTH = "wild-month";
 
 export default function Planner({ parks }: { parks: P[] }) {
   const [slug, setSlug] = useState("");
@@ -19,6 +23,7 @@ export default function Planner({ parks }: { parks: P[] }) {
   const [focus, setFocus] = useState<"sightseeing" | "photography" | "birding">("sightseeing");
   const [packed, setPacked] = useState<Record<string, boolean>>({});
   const [loaded, setLoaded] = useState(false);
+  const [trip, setTrip] = useState<string[]>([]); // the parks of a saved trip, by name
 
   useEffect(() => {
     setMonth(new Date().getMonth() + 1);
@@ -27,9 +32,17 @@ export default function Planner({ parks }: { parks: P[] }) {
       if (parks.some((p) => p.slug === s.slug)) setSlug(s.slug); if (s.month >= 1 && s.month <= 12) setMonth(s.month); if (["sightseeing", "photography", "birding"].includes(s.focus)) setFocus(s.focus); if (s.packed && typeof s.packed === "object") setPacked(s.packed);
     } catch {}
     const q = new URLSearchParams(window.location.search).get("park");
-    if (q && parks.some((p) => p.slug === q)) setSlug(q);
+    if (q && parks.some((p) => p.slug === q)) {
+      setSlug(q);
+      try { const m = Number(sessionStorage.getItem(MONTH)); if (m >= 1 && m <= 12) setMonth(m); } catch {}
+    }
+    try {
+      const stops = JSON.parse(localStorage.getItem("wild-india-trip") || "{}").trip?.stops;
+      if (Array.isArray(stops)) setTrip(stops.map((s: { slug?: string }) => parks.find((p) => p.slug === s?.slug)?.short).filter((n) => n !== undefined));
+    } catch {}
     // The choice is kept on the device from here on; leaving it in the address would undo later changes.
-    if (q) window.history.replaceState(null, "", "/plan");
+    // Next keeps its own notes in history.state, and needs them back for the Back button to work.
+    if (q) window.history.replaceState(window.history.state, "", "/plan");
     setLoaded(true);
   }, [parks]);
   useEffect(() => {
@@ -39,7 +52,9 @@ export default function Planner({ parks }: { parks: P[] }) {
 
   const park = parks.find((p) => p.slug === slug);
   const list = useMemo(() => (park ? packing(park, month, focus) : []), [park, month, focus]);
-  const st = park ? status({ ...park, alert: !!park.alert }, month) : null, closure = park ? closureLabel({ ...park, alert: !!park.alert }) : null, unsure = park?.access === "unclear";
+  const st = park ? status({ ...park, alert: !!park.alert, alert_stop: park.alert_stop }, month) : null, closure = park ? closureLabel({ ...park, alert: !!park.alert }) : null, unsure = park?.access === "unclear";
+  // Told not to go: nothing to book, so show the warning and not the steps.
+  const halt = !!park?.alert_stop, usual = park ? status({ ...park, alert: false, alert_stop: false }, month) : null;
   // Some parks change their hours with the season. Show only the ones that apply.
   const seasonal = !!park?.slots.some((s) => s.in_months), slots = park?.slots.filter((s) => (s.in_months ? s.in_months.includes(month) : st !== "part")) ?? [];
   const untimed = seasonal && !slots.length && st !== "part" && st !== "closed" && st !== "off";
@@ -47,8 +62,10 @@ export default function Planner({ parks }: { parks: P[] }) {
 
   return (
     <main className="page planner">
+      <TripSwitch here="one" />
       <h1>Plan a trip</h1>
-      <p className="lede">Choose a park and a month. You get a go or no-go for the season, what to book and when, and a packing list you can tick off. Your plan is kept on this device.</p>
+      <p className="lede">Choose a park and a month. We tell you if it is a good month to go, what to book and when, and give you a packing list to tick off. Your plan is kept on this device.</p>
+      {trip.length > 1 && <p className="your-trip"><b>Your trip:</b> {trip.slice(0, -1).join(", ")} and {trip[trip.length - 1]}. <Link href="/trip">Open your trip</Link></p>}
       <div className="plan-form">
         <label className="field"><span>Park</span>
           <select value={slug} onChange={(e) => setSlug(e.target.value)}>
@@ -57,7 +74,7 @@ export default function Planner({ parks }: { parks: P[] }) {
           </select>
         </label>
         <label className="field"><span>Month</span>
-          <select value={month} onChange={(e) => setMonth(+e.target.value)}>{MONTHS_LONG.map((m, i) => <option key={m} value={i + 1}>{m}</option>)}</select>
+          <select value={month} onChange={(e) => { setMonth(+e.target.value); try { sessionStorage.setItem(MONTH, e.target.value); } catch {} }}>{MONTHS_LONG.map((m, i) => <option key={m} value={i + 1}>{m}</option>)}</select>
         </label>
         <label className="field"><span>I am going for</span>
           <select value={focus} onChange={(e) => setFocus(e.target.value as typeof focus)}>
@@ -69,15 +86,16 @@ export default function Planner({ parks }: { parks: P[] }) {
       {!park ? <p className="empty">Choose a park to start your plan.</p> : (
         <div className="plan">
           <section className={`verdict s-${st}`}>
-            <h2>{st === "best" ? `${MONTHS_LONG[month - 1]} is one of the best months for ${park.short}.` : st === "open" ? `${park.short} is open in ${MONTHS_LONG[month - 1]}, though it is not the peak season.` : st === "part" ? `In ${MONTHS_LONG[month - 1]} only ${park.partly_open!.what} at ${park.short} can be visited.` : st === "closed" ? `${park.short} is closed in ${MONTHS_LONG[month - 1]}.` : st === "off" ? `${MONTHS_LONG[month - 1]} is off season at ${park.short}. We found no official closing date, so ask before you go.` : park.access === "unclear" ? `We could not confirm that ${park.short} lets visitors in.` : `We do not have season dates for ${park.short} yet.`}</h2>
+            <h2>{halt ? `Do not go to ${park.short} for now.` : st === "best" ? `${MONTHS_LONG[month - 1]} is one of the best months for ${park.short}.` : st === "open" ? `${park.short} is open in ${MONTHS_LONG[month - 1]}, though it is not the peak season.` : st === "part" ? `In ${MONTHS_LONG[month - 1]} only ${park.partly_open!.what} at ${park.short} can be visited.` : st === "closed" ? `${park.short} is closed in ${MONTHS_LONG[month - 1]}.` : st === "off" ? `${MONTHS_LONG[month - 1]} is off season at ${park.short}. We found no official closing date, so ask before you go.` : park.access === "unclear" ? `We could not confirm that ${park.short} lets visitors in.` : `We do not have season dates for ${park.short} yet.`}</h2>
+            {halt && <p>{usual === "best" || usual === "open" ? usual === "best" ? `In most years ${MONTHS_LONG[month - 1]} is one of the best months here. ` : `In most years it is open in ${MONTHS_LONG[month - 1]}. ` : ""}Do not book anything yet. Read the warning below, and look here again before you plan.</p>}
             {park.access_note && <p><b>{park.access === "permission" ? "You need a permit." : "Ask before you travel."}</b> {park.access_note}</p>}
             {(park.open_months.length > 0 || park.best_months.length > 0 || !park.access || closure || park.weekly_closure) && <p>{park.best_months.length > 0 || !park.access ? `Best months${unsure ? ", if visitors are let in" : ""}: ${monthList(park.best_months)}. ` : ""}{!unsure && (park.open_months.length > 0 || !park.access) ? `${park.no_official_closure ? "Main season" : "Open"}: ${monthList(park.open_months)}.` : ""}{closure ? ` ${closure === "Good to know" ? "" : `${closure}: `}${stop(park.closed_period!)}` : ""}{park.weekly_closure ? ` Weekly closure: ${stop(park.weekly_closure)}` : ""}</p>}
             {focus === "birding" && park.birding_months.length > 0 && <p>{park.birding_months.includes(month) ? `${MONTHS_LONG[month - 1]} is a good month for birds here.` : `For birds, come in ${monthList(park.birding_months)}.`}</p>}
           </section>
 
-          {park.alert && <p className="alert"><strong>Check before you go.</strong> {park.alert}</p>}
+          {park.alert && <AlertNote alert={park.alert} stop={park.alert_stop} />}
 
-          <section>
+          {!halt && <section>
             <h2>What to do, in order</h2>
             <ol className="steps">
               <li><strong>{firstStep(park)}</strong> {park.window ? `${stop(park.window)} ` : ""}{park.booking_kind === "book" ? <><a href={park.booking_url!} target="_blank" rel="noopener">Open the booking site</a>. </> : park.booking_kind === "info" ? <><a href={park.booking_url!} target="_blank" rel="noopener">Visit the official site</a>. </> : park.booking_kind === "doubt" ? <><Link href={`/parks/${park.slug}#safari`} prefetch={false}>Read how to book safely</Link>. </> : ""}{park.booking_note || (park.booking_kind === "none" ? "We found no online booking; see the park guide for how to arrange entry." : "")}</li>
@@ -90,9 +108,9 @@ export default function Planner({ parks }: { parks: P[] }) {
               <ul className="lines">{slots.map((s, i) => <li key={i}><strong>{s.time || "Time not known"}</strong><span>{[s.name, s.months].filter(Boolean).join(", ")}</span></li>)}</ul>
             </>)}
             {untimed && <p className="note">No timings found for {MONTHS_LONG[month - 1]}. Ask the park before you travel.</p>}
-          </section>
+          </section>}
 
-          <section>
+          {!halt && <section>
             <h2>Packing list <span className="tally">{done} of {list.length} packed</span></h2>
             <ul className="pack">
               {list.map((item) => (
@@ -100,8 +118,8 @@ export default function Planner({ parks }: { parks: P[] }) {
               ))}
             </ul>
             <button className="btn quiet" onClick={() => setPacked({})}>Untick everything</button>
-          </section>
-          <p><Link className="btn" href={`/parks/${park.slug}`} prefetch={false}>Open the full guide to {park.short}</Link></p>
+          </section>}
+          <p className="row"><Link className="btn" href={`/parks/${park.slug}`} prefetch={false}>Open the full guide to {park.short}</Link>{halt ? <Link className="btn quiet" href="/" prefetch={false}>Choose another park</Link> : <Link className="btn quiet" href={`/trip?add=${park.slug}&month=${month}`} prefetch={false}>Add to a trip with other parks</Link>}</p>
         </div>
       )}
     </main>

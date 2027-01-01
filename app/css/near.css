@@ -1,0 +1,50 @@
+/* Near me, and the top of the panel on the home page. */
+.find { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .5rem; margin: 1rem 0 .5rem; }
+.find .search { margin: 0; }
+.find .search input { text-overflow: ellipsis; }
+.find .btn { padding-inline: .9rem; }
+.fold { display: none; }
+.near-btn { gap: .5rem; }
+:is(.near-btn, .near-map) svg { flex: none; width: 1.35rem; height: 1.35rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+:is(.near-btn, .near-map) circle { fill: currentColor; stroke: none; }
+:is(.near-btn, .near-map)[aria-pressed="true"], :is(.near-btn, .near-map)[aria-pressed="true"]:hover { border-color: var(--focus); background: var(--focus); color: var(--card); }
+.find .fold.set { border-color: var(--best); }
+
+/* On the map it matches the zoom buttons above it. */
+.near-map { position: absolute; top: 112px; right: 10px; z-index: 900; display: grid; place-items: center; width: 46px; height: 46px; padding: 0; border: 1px solid var(--rule); border-radius: 50%; background: var(--card); color: var(--ink); }
+.near-map:hover { background: var(--closed); }
+.busy { opacity: .6; cursor: progress; }
+
+.near-say { margin: 0; font-size: .95rem; line-height: 1.4; }
+.near-say:not(:empty) { margin: .8rem 0 .6rem; }
+.near-row { display: flex; flex-wrap: wrap; align-items: end; gap: .5rem; margin-bottom: .9rem; }
+.near-row .field { flex: 1 1 11rem; min-width: 0; }
+.near-row .field select { text-overflow: ellipsis; }
+
+/* The groups of distances. A thick rule starts each one. */
+.why { margin: 0 0 .9rem; font-size: .95rem; line-height: 1.4; color: var(--soft); }
+.count:has(+ .why) { margin-bottom: 0; }
+.band { padding: .55rem 0 .5rem; border-top: 3px solid var(--ink); font-size: 1.3rem; }
+.band ~ .band { margin-top: 1.1rem; }
+.r-far, .card .far { font-weight: 650; }
+
+/* Where you are: a diamond with a flag. Parks are always round. */
+.you i { position: absolute; width: 18px; height: 18px; transform: translate(-50%, -50%) rotate(45deg); border: 2px solid var(--card); background: var(--focus); box-shadow: 0 0 0 1.5px var(--focus); }
+.you b { position: absolute; top: 17px; left: 0; transform: translateX(-50%); padding: 0 .45rem; border-radius: .2rem; background: var(--focus); color: var(--card); font: 650 13px/21px var(--font), sans-serif; font-stretch: 88%; white-space: nowrap; }
+
+/* On a phone the map comes first, so one line above it says what this is. */
+.intro { display: none; }
+@media (max-width: 600px) and (orientation: portrait) {
+  .intro { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .6rem; margin: 0; padding: .5rem 1rem .55rem; line-height: 1.3; }
+  .intro strong { font-size: 1.25rem; font-weight: 750; font-stretch: 78%; }
+  /* Beside the zoom buttons: below them it would hide the parks of the north-east. */
+  .near-map { top: 10px; right: 66px; }
+  .canvas { height: min(52svh, 30rem); }
+}
+@media (max-width: 600px) {
+  /* Side by side, or one above the other when the text is large. */
+  .find { grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); }
+  .find .search { grid-column: 1 / -1; }
+  .fold { display: inline-flex; }
+  .filters:not(.open) { display: none; }
+}

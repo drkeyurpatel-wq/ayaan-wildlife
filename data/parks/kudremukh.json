@@ -21,6 +21,8 @@
   "established": 1987,
   "summary": "Rolling green hills, grassland and rainforest in the Western Ghats, topped by the 1,894-metre Kudremukh peak. There is no jeep safari. Visitors come to trek on a few permitted trails, or simply drive the forest road and stop at Hanuman Gundi Falls. The peak trek is about 20 km and takes a full day, so it suits fit older children and adults.",
   "alert": "Treks here were stopped from 14 January to 31 May in 2026 because of forest fire risk, and the same could happen in early 2027. Check the forest department's booking site before you make plans.",
+  "alert_check_by": "2027-01-14",
+  "last_part": "A jeep takes you 6 km on a rough track from Balagal to Mullodi. The peak trek is about 20 km there and back.",
   "forest_types": [
     "shola_grassland",
     "tropical_wet_evergreen",
@@ -291,6 +293,12 @@
       ],
       "what": "the forest road and Hanuman Gundi Falls"
     },
+    "closed_dates": [
+      [
+        "01-14",
+        "05-31"
+      ]
+    ],
     "sources": [
       "https://www.deccanherald.com/india/karnataka/trekking-temporarily-banned-in-kudremukh-wildlife-division-to-prevent-forest-fires-3862929",
       "https://daijiworld.com/news/newsDisplay?newsID=1303584",

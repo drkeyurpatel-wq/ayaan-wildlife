@@ -48,6 +48,12 @@
       "sighting_chance": "low"
     },
     {
+      "name": "Tarai Grey Langur",
+      "scientific": "Semnopithecus hector",
+      "iucn": "NT",
+      "sighting_chance": null
+    },
+    {
       "name": "Red Panda",
       "scientific": "Ailurus fulgens",
       "iucn": "EN",
@@ -267,6 +273,12 @@
       4
     ],
     "weekly_closure": null,
+    "closed_dates": [
+      [
+        "06-16",
+        "09-15"
+      ]
+    ],
     "sources": [
       "https://offbeatpeak.com/destination/lava-kalimpong-guide/",
       "https://offbeatpeak.com/destination/dooars-in-monsoon-what-stays-open/",
@@ -447,5 +459,6 @@
       "kind": "national_park",
       "name": "Neora Valley National Park"
     }
-  ]
+  ],
+  "last_part": "Ordinary cars stop at the gate. A hired 4x4 takes you about 14 km further on a dirt road."
 }

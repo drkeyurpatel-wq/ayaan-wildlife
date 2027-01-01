@@ -24,7 +24,8 @@
     "status": "unclear",
     "note": "State rules ask for a Wildlife Department permit. We could not confirm that visitors are let in now."
   },
-  "alert": "Daksum was on Anantnag district’s list of places closed to tourists, which ran to 31 December 2026. We know of no order reopening it. Check with the district administration before you travel.",
+  "alert": "Do not go until the district administration says Daksum is open. It was on Anantnag district's list of places closed to tourists, which ran to 31 December 2026, and we know of no order that opens it again.",
+  "alert_check_by": "2027-01-08",
   "forest_types": [
     "montane_temperate",
     "alpine"
@@ -38,7 +39,8 @@
     {
       "name": "Kashmir Musk Deer",
       "scientific": "Moschus cupreus",
-      "iucn": "EN"
+      "iucn": "EN",
+      "sighting_chance": "rare"
     },
     {
       "name": "Asiatic Black Bear",
@@ -54,6 +56,11 @@
       "name": "Indian Leopard",
       "scientific": "Panthera pardus fusca",
       "iucn": "VU"
+    },
+    {
+      "name": "Kashmir Grey Langur",
+      "scientific": "Semnopithecus ajax",
+      "iucn": "EN"
     }
   ],
   "reptiles_and_others": [],
@@ -161,5 +168,6 @@
     "Take all rubbish home"
   ],
   "confidence_notes": "The closure list of July 2026 had an end date of 31 December 2026, so a new order may follow. Nearby Sinthan Top and Margan Top were on the same list. Through traffic may be allowed on the highway even when tourist stops are not. Figures for the size of the sanctuary range from 20 to 48 sq km.",
-  "research_notes": "Updated 2027-01-01 from an older draft. Area: national list and Wikipedia 20 sq km; Wikipedia text and a 2023 study in Basic and Applied Zoology 48.27 sq km. The list figure is used. Year: national list 1945 (game reserve of the Maharaja's time); Wikipedia says it became a wildlife sanctuary in 1981, and that is used. Centre from Wikipedia (33 39 30 N, 75 28 20 E); the eco-sensitive zone gazette bounds (33 36 30 to 33 42 30 N) agree. Anantnag district. Gazette names Kashmir musk deer, brown bear, snow leopard and common leopard; snow leopard left out as it needs better proof. Black bear from Wikipedia. Hangul in older accounts, presence now doubtful, left out. Langur and three birds in the older draft had no source and were removed. 102 birds from the 2023 study. Kashmir Flycatcher kept from the older draft, which drew on that study. Daksum is item 2 on the Anantnag list dated 7 July 2026; the 31/12/2026 date is the end date of the web notice, which has just passed, so look for a new list. The January 2026 ban covered Margan Top, Chauhar Nag and Sinthan (The Wire, 3 January 2026); whether it still stands is not known. JKTDC bungalow at Daksum exists in an Outlook guide, removed from stays while the place is closed. Whether Kokernag garden is open was not confirmed. Check 2027-01-01: Opened the district notice: Daksum is item 2, start 7 July 2026, end 31 December 2026. The Wire confirms the closure was to last until that date. As the order has just lapsed and no renewal or reopening was found, access moved from no_visits to unclear, with the alert kept. Daksum had reopened in June 2025 and was shut again later. Kokernag garden reopened in June 2025; tip removed from the access note to keep it short. Two unofficial blog links removed from sources. Brown bear is in the gazette; an extract of the 2021 to 2031 management plan names only black bear and leopard as resident, so brown bear is less sure."
+  "research_notes": "Updated 2027-01-01 from an older draft. Area: national list and Wikipedia 20 sq km; Wikipedia text and a 2023 study in Basic and Applied Zoology 48.27 sq km. The list figure is used. Year: national list 1945 (game reserve of the Maharaja's time); Wikipedia says it became a wildlife sanctuary in 1981, and that is used. Centre from Wikipedia (33 39 30 N, 75 28 20 E); the eco-sensitive zone gazette bounds (33 36 30 to 33 42 30 N) agree. Anantnag district. Gazette names Kashmir musk deer, brown bear, snow leopard and common leopard; snow leopard left out as it needs better proof. Black bear from Wikipedia. Hangul in older accounts, presence now doubtful, left out. Langur and three birds in the older draft had no source and were removed. 102 birds from the 2023 study. Kashmir Flycatcher kept from the older draft, which drew on that study. Daksum is item 2 on the Anantnag list dated 7 July 2026; the 31/12/2026 date is the end date of the web notice, which has just passed, so look for a new list. The January 2026 ban covered Margan Top, Chauhar Nag and Sinthan (The Wire, 3 January 2026); whether it still stands is not known. JKTDC bungalow at Daksum exists in an Outlook guide, removed from stays while the place is closed. Whether Kokernag garden is open was not confirmed. Check 2027-01-01: Opened the district notice: Daksum is item 2, start 7 July 2026, end 31 December 2026. The Wire confirms the closure was to last until that date. As the order has just lapsed and no renewal or reopening was found, access moved from no_visits to unclear, with the alert kept. Daksum had reopened in June 2025 and was shut again later. Kokernag garden reopened in June 2025; tip removed from the access note to keep it short. Two unofficial blog links removed from sources. Brown bear is in the gazette; an extract of the 2021 to 2031 management plan names only black bear and leopard as resident, so brown bear is less sure.",
+  "alert_stop": true
 }

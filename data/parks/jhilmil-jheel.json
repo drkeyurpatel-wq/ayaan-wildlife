@@ -72,6 +72,12 @@
       "sighting_chance": "low"
     },
     {
+      "name": "Tarai Grey Langur",
+      "scientific": "Semnopithecus hector",
+      "iucn": "NT",
+      "sighting_chance": null
+    },
+    {
       "name": "Hog Deer",
       "scientific": "Axis porcinus",
       "iucn": "EN",
@@ -215,6 +221,12 @@
       3
     ],
     "weekly_closure": null,
+    "closed_dates": [
+      [
+        "07-01",
+        "10-14"
+      ]
+    ],
     "sources": [
       "https://www.thehawk.in/news/local/jhilmil-jheel-conservation-reserve-opened-for-tourists-jungle-safari-begins",
       "https://rajajijeepsafari.com/blog/jhilmil-jheel-safari-gates-open-2026/"

@@ -122,6 +122,12 @@
       "scientific": "Platanista gangetica",
       "iucn": "EN",
       "sighting_chance": "medium"
+    },
+    {
+      "name": "Tarai Grey Langur",
+      "scientific": "Semnopithecus hector",
+      "iucn": "NT",
+      "sighting_chance": null
     }
   ],
   "reptiles_and_others": [
@@ -136,7 +142,8 @@
     "resident": [
       {
         "name": "Bengal Florican",
-        "scientific": "Houbaropsis bengalensis"
+        "scientific": "Houbaropsis bengalensis",
+        "sighting_chance": "rare"
       },
       {
         "name": "Swamp Francolin",
@@ -177,6 +184,178 @@
       {
         "name": "White-rumped Vulture",
         "scientific": "Gyps bengalensis"
+      },
+      {
+        "name": "House Crow",
+        "scientific": "Corvus splendens"
+      },
+      {
+        "name": "Large-billed Crow",
+        "scientific": "Corvus macrorhynchos"
+      },
+      {
+        "name": "House Sparrow",
+        "scientific": "Passer domesticus"
+      },
+      {
+        "name": "Common Myna",
+        "scientific": "Acridotheres tristis"
+      },
+      {
+        "name": "Red-vented Bulbul",
+        "scientific": "Pycnonotus cafer"
+      },
+      {
+        "name": "Black Drongo",
+        "scientific": "Dicrurus macrocercus"
+      },
+      {
+        "name": "Jungle Babbler",
+        "scientific": "Argya striata"
+      },
+      {
+        "name": "Purple Sunbird",
+        "scientific": "Cinnyris asiaticus"
+      },
+      {
+        "name": "Common Moorhen",
+        "scientific": "Gallinula chloropus"
+      },
+      {
+        "name": "White-breasted Waterhen",
+        "scientific": "Amaurornis phoenicurus"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Black Francolin",
+        "scientific": "Francolinus francolinus"
+      },
+      {
+        "name": "Stork-billed Kingfisher",
+        "scientific": "Pelargopsis capensis"
+      },
+      {
+        "name": "Pied Kingfisher",
+        "scientific": "Ceryle rudis"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Common Kingfisher",
+        "scientific": "Alcedo atthis"
+      },
+      {
+        "name": "Lineated Barbet",
+        "scientific": "Psilopogon lineatus"
+      },
+      {
+        "name": "Blue-throated Barbet",
+        "scientific": "Psilopogon asiaticus"
+      },
+      {
+        "name": "Coppersmith Barbet",
+        "scientific": "Psilopogon haemacephalus"
+      },
+      {
+        "name": "Bronze-winged Jacana",
+        "scientific": "Metopidius indicus"
+      },
+      {
+        "name": "Grey-headed Swamphen",
+        "scientific": "Porphyrio poliocephalus"
+      },
+      {
+        "name": "Cotton Pygmy Goose (Cotton Teal)",
+        "scientific": "Nettapus coromandelianus"
+      },
+      {
+        "name": "Yellow-bellied Prinia",
+        "scientific": "Prinia flaviventris"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Oriental Magpie-Robin",
+        "scientific": "Copsychus saularis"
+      },
+      {
+        "name": "Asian Koel",
+        "scientific": "Eudynamys scolopaceus"
+      },
+      {
+        "name": "White-rumped Shama",
+        "scientific": "Copsychus malabaricus"
+      },
+      {
+        "name": "Jungle Owlet",
+        "scientific": "Glaucidium radiatum"
+      },
+      {
+        "name": "Spotted Owlet",
+        "scientific": "Athene brama"
+      },
+      {
+        "name": "Brown-headed Barbet",
+        "scientific": "Psilopogon zeylanicus"
+      },
+      {
+        "name": "Black-hooded Oriole",
+        "scientific": "Oriolus xanthornus"
+      },
+      {
+        "name": "Greater Yellownape",
+        "scientific": "Chrysophlegma flavinucha"
+      },
+      {
+        "name": "Lesser Yellownape",
+        "scientific": "Picus chlorolophus"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Greater Coucal",
+        "scientific": "Centropus sinensis"
+      },
+      {
+        "name": "Woolly-necked Stork",
+        "scientific": "Ciconia episcopus"
+      },
+      {
+        "name": "Asian Barred Owlet",
+        "scientific": "Glaucidium cuculoides"
+      },
+      {
+        "name": "Emerald Dove",
+        "scientific": "Chalcophaps indica"
+      },
+      {
+        "name": "Red-wattled Lapwing",
+        "scientific": "Vanellus indicus"
+      },
+      {
+        "name": "River Lapwing",
+        "scientific": "Vanellus duvaucelii"
+      },
+      {
+        "name": "Lesser Fish Eagle",
+        "scientific": "Icthyophaga humilis"
       }
     ],
     "migratory": [
@@ -321,6 +500,37 @@
         ],
         "comes_from": "Central Asia / temperate Eurasia",
         "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Sandpiper",
+        "scientific": "Actitis hypoleucos",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
       }
     ],
     "best_birding_months": [
@@ -333,7 +543,10 @@
     "sources": [
       "https://datazone.birdlife.org/site/factsheet/dudhwa-national-park-iba-india",
       "https://threatenedtaxa.org/index.php/JoTT/article/view/7699",
-      "https://www.outlooktraveller.com/explore/nature/5-birds-cant-miss-dudhwa-national-park"
+      "https://www.outlooktraveller.com/explore/nature/5-birds-cant-miss-dudhwa-national-park",
+      "https://asoulwindow.com/birdwatching-in-dudhwa-national-park",
+      "http://avibase.bsc-eoc.org/checklist.jsp?list=howardmoore&region=INggup01",
+      "https://dudhwanationalpark.net/wildlife-of-dudhwa/birds"
     ]
   },
   "season": {
@@ -356,6 +569,12 @@
       4
     ],
     "weekly_closure": null,
+    "closed_dates": [
+      [
+        "06-16",
+        "10-31"
+      ]
+    ],
     "sources": [
       "http://www.upforest.gov.in/StaticPages/kishanpurwildlife_Faq.aspx",
       "https://www.outlooktraveller.com/News/dudhwa-national-park-all-set-to-reopen-on-november-15",

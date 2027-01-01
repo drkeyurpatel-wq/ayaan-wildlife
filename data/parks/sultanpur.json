@@ -103,6 +103,174 @@
       {
         "name": "Common Hoopoe",
         "scientific": "Upupa epops"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "House Crow",
+        "scientific": "Corvus splendens"
+      },
+      {
+        "name": "Large-billed Crow",
+        "scientific": "Corvus macrorhynchos"
+      },
+      {
+        "name": "House Sparrow",
+        "scientific": "Passer domesticus"
+      },
+      {
+        "name": "Rose-ringed Parakeet",
+        "scientific": "Psittacula krameri"
+      },
+      {
+        "name": "Spotted Dove",
+        "scientific": "Spilopelia chinensis"
+      },
+      {
+        "name": "Black Drongo",
+        "scientific": "Dicrurus macrocercus"
+      },
+      {
+        "name": "Asian Koel",
+        "scientific": "Eudynamys scolopaceus"
+      },
+      {
+        "name": "Greater Coucal",
+        "scientific": "Centropus sinensis"
+      },
+      {
+        "name": "Jungle Babbler",
+        "scientific": "Argya striata"
+      },
+      {
+        "name": "Indian Cormorant",
+        "scientific": "Phalacrocorax fuscicollis"
+      },
+      {
+        "name": "Common Moorhen",
+        "scientific": "Gallinula chloropus"
+      },
+      {
+        "name": "Black-winged Stilt",
+        "scientific": "Himantopus himantopus"
+      },
+      {
+        "name": "Red-wattled Lapwing",
+        "scientific": "Vanellus indicus"
+      },
+      {
+        "name": "Eurasian Coot",
+        "scientific": "Fulica atra"
+      },
+      {
+        "name": "Common Kingfisher",
+        "scientific": "Alcedo atthis"
+      },
+      {
+        "name": "Sarus Crane",
+        "scientific": "Antigone antigone"
+      },
+      {
+        "name": "Common Myna",
+        "scientific": "Acridotheres tristis"
+      },
+      {
+        "name": "White-breasted Waterhen",
+        "scientific": "Amaurornis phoenicurus"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Great Cormorant",
+        "scientific": "Phalacrocorax carbo"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Plain Prinia",
+        "scientific": "Prinia inornata"
+      },
+      {
+        "name": "Ashy Prinia",
+        "scientific": "Prinia socialis"
+      },
+      {
+        "name": "Oriental Magpie-Robin",
+        "scientific": "Copsychus saularis"
+      },
+      {
+        "name": "Grey Heron",
+        "scientific": "Ardea cinerea"
+      },
+      {
+        "name": "Purple Heron",
+        "scientific": "Ardea purpurea"
+      },
+      {
+        "name": "Great Egret",
+        "scientific": "Ardea alba"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Indian Pied Myna",
+        "scientific": "Gracupica contra"
+      },
+      {
+        "name": "Purple Sunbird",
+        "scientific": "Cinnyris asiaticus"
+      },
+      {
+        "name": "Little Egret",
+        "scientific": "Egretta garzetta"
+      },
+      {
+        "name": "Cattle Egret",
+        "scientific": "Ardea coromanda"
+      },
+      {
+        "name": "Laughing Dove",
+        "scientific": "Spilopelia senegalensis"
+      },
+      {
+        "name": "Rock Pigeon",
+        "scientific": "Columba livia"
+      },
+      {
+        "name": "Red Collared Dove",
+        "scientific": "Streptopelia tranquebarica"
+      },
+      {
+        "name": "Shikra",
+        "scientific": "Tachyspiza badia"
+      },
+      {
+        "name": "Asian Green Bee-eater",
+        "scientific": "Merops orientalis"
+      },
+      {
+        "name": "Common Tailorbird",
+        "scientific": "Orthotomus sutorius"
+      },
+      {
+        "name": "Bank Myna",
+        "scientific": "Acridotheres ginginianus"
+      },
+      {
+        "name": "Indian Robin",
+        "scientific": "Copsychus fulicatus"
+      },
+      {
+        "name": "Indian Pond Heron",
+        "scientific": "Ardeola grayii"
       }
     ],
     "migratory": [
@@ -236,6 +404,107 @@
         ],
         "comes_from": "Central Asia",
         "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black-tailed Godwit",
+        "scientific": "Limosa limosa",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Red-breasted Flycatcher",
+        "scientific": "Ficedula parva",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Eastern Europe and western Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "White-tailed Lapwing",
+        "scientific": "Vanellus leucurus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Demoiselle Crane",
+        "scientific": "Grus virgo",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia / Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Wigeon",
+        "scientific": "Mareca penelope",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Wood Sandpiper",
+        "scientific": "Tringa glareola",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Asia",
+        "flyway": "Central Asian Flyway"
       }
     ],
     "best_birding_months": [
@@ -248,7 +517,13 @@
       "https://www.keybiodiversityareas.org/en/site/factsheet/18175",
       "https://en.wikipedia.org/wiki/Sultanpur_National_Park",
       "https://wildlife.haryanaforest.gov.in/places-centres/sultanpur-national-park/",
-      "https://dailypioneer.com/2024/state-editions/about-12-000-migratory-birds-sighted-at-sultanpur-national-park-this-winter-season.html"
+      "https://dailypioneer.com/2024/state-editions/about-12-000-migratory-birds-sighted-at-sultanpur-national-park-this-winter-season.html",
+      "https://toroid.org/sultanpur",
+      "https://madaboutbirdingandtravel.com/2020/08/18/birding-in-sultanpur-national-park",
+      "https://indiatravelblog.com/resources/6479-sultanpur-national-park-haryana-tourism-information-paradise-birds-watchers",
+      "https://avibase.bsc-eoc.org/checklist.jsp?list=howardmoore&region=INnwhr10",
+      "https://naturesafariindia.com/wp-content/uploads/2021/07/Sultanpur-bird-checklist.pdf",
+      "https://haryanaforest.gov.in/places-centres/sultanpur-national-park-district-gurgaon"
     ]
   },
   "season": {
@@ -270,6 +545,12 @@
       2
     ],
     "weekly_closure": "Tuesday",
+    "closed_dates": [
+      [
+        "06-01",
+        "09-30"
+      ]
+    ],
     "sources": [
       "https://curlytales.com/india/trending/sultanpur-national-park-to-reopen-on-oct-after-month-closure-entry-free-for-days/amp/",
       "https://touristinindia.com/sultanpur-national-park-visit-guide/",

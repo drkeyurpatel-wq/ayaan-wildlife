@@ -76,6 +76,12 @@
       "sighting_chance": "low"
     },
     {
+      "name": "Northern Plains Grey Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": null
+    },
+    {
       "name": "Leopard",
       "scientific": "Panthera pardus",
       "iucn": "VU",
@@ -456,5 +462,7 @@
       "kind": "wildlife_sanctuary",
       "name": "Satkosia Gorge Wildlife Sanctuary"
     }
-  ]
+  ],
+  "alert": "The gorge and its boat rides shut to visitors on 6 to 10 January and on 16 and 17 January 2027, when staff count the crocodiles and birds. Choose other days, and check the dates again if you come in any January.",
+  "alert_check_by": "2027-01-18"
 }

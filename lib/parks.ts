@@ -58,7 +58,7 @@ export function animalsIn(p: Park): Record<string, Chance> {
   };
   p.mammals.forEach((m) => note(m.name, m.sighting_chance ?? "recorded"));
   p.reptiles_and_others.forEach((n) => note(n, "recorded"));
-  [...p.birds.resident, ...p.birds.migratory].forEach((b) => note(b.name, "recorded"));
+  [...p.birds.resident, ...p.birds.migratory].forEach((b) => note(b.name, b.sighting_chance ?? "recorded"));
   for (const a of ANIMALS) if (out[a.key] === "recorded" && p.flagship_species.some((f) => !CAPTIVE.test(f) && a.match.test(f) && !a.not?.test(f))) out[a.key] = "known";
   return out;
 }
@@ -92,7 +92,7 @@ export function parkIndex(): ParkIndex[] {
   return allParks().map((p) => ({
     slug: p.slug, name: p.name, short: shortOf(p), state: p.state, type: p.type, lat: p.center.lat, lng: p.center.lng,
     track: trackOf(p), forest_types: p.forest_types, flagship: p.flagship_species.slice(0, 3).map((s) => s.replace(/\s*\((?!in )[^)]*\)/g, "")),
-    animals: animalsIn(p), open_months: p.season.open_months, best_months: p.season.best_months, ...(p.season.no_official_closure && { no_official_closure: true }), ...(p.season.partly_open && { partly_open: p.season.partly_open }), photo: photoOf(p.slug)?.file ?? null, ...(p.access && { access: p.access.status }), ...(p.alert && { alert: true }), ...(photoOf(p.slug)?.focus && { focus: photoOf(p.slug)!.focus }),
+    animals: animalsIn(p), open_months: p.season.open_months, best_months: p.season.best_months, ...(p.season.no_official_closure && { no_official_closure: true }), ...(p.season.partly_open && { partly_open: p.season.partly_open }), photo: photoOf(p.slug)?.file ?? null, ...(p.access && { access: p.access.status }), ...(p.alert && { alert: true }), ...(p.alert_stop && { alert_stop: true }), ...(p.season.closed_dates?.length && { closed_dates: p.season.closed_dates }), ...(photoOf(p.slug)?.focus && { focus: photoOf(p.slug)!.focus }),
   }));
 }
 

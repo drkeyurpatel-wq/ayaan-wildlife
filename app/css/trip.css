@@ -1,0 +1,196 @@
+/* Trip across several parks. The one big idea: the thick line that joins the parks on the map
+   also runs down the list, with the same numbers. */
+.trip-switch { display: flex; gap: 1.6rem; margin-bottom: 1.4rem; border-bottom: 1px solid var(--rule); }
+.trip-switch a { display: flex; align-items: center; min-height: 2.9rem; margin-bottom: -1px; font-weight: 600; text-decoration: none; color: var(--soft); }
+.trip-switch a:hover { color: var(--ink); box-shadow: inset 0 -3px 0 var(--field); }
+.trip-switch a[aria-current] { color: var(--ink); box-shadow: inset 0 -4px 0 var(--best); }
+
+/* The message after a change: a bar at the foot of the screen, above the menu on a phone. */
+.trip .said { position: fixed; inset: auto 0 1.2rem; z-index: 1300; display: grid; justify-items: center; padding: 0 1rem; pointer-events: none; }
+.trip .said > div { display: flex; align-items: center; gap: .2rem; max-width: 38rem; padding: .35rem .35rem .35rem 1.1rem; border-radius: .4rem; background: var(--ink); color: var(--paper); line-height: 1.35; pointer-events: auto; }
+.said span { padding: .4rem 0; }
+.said button { flex: none; min-height: 2.75rem; min-width: 2.75rem; padding: 0 .7rem; border: 0; background: none; color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: .18em; }
+.said .shut { padding: 0; font-size: 1.4rem; font-weight: 400; text-decoration: none; }
+.said :focus-visible { outline-color: var(--paper); outline-offset: -3px; }
+.trip .aside { display: flex; flex-wrap: wrap; align-items: center; gap: 0 .6rem; margin: 0 0 1rem; font-weight: 600; }
+.trip :is(.sheet-title, .site) { display: none; } /* only on paper */
+.trip [tabindex="-1"]:focus { outline: none; } /* moved there by a button, for screen readers and the Tab key */
+.trip .link { padding: 0 .3rem; }
+.trip .trouble { margin: .6rem 0 0; }
+.trip .base-map { position: absolute; }
+
+/* The start and the date */
+.trip-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.2rem; }
+.basics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .2rem 1rem; align-content: start; align-items: start; }
+.basics > :is(.toggle, .trouble) { grid-column: 1 / -1; }
+.basics .toggle { margin: 0; justify-self: start; }
+.basics .link { padding-left: 0; }
+.trip .field input { width: 100%; min-width: 0; min-height: 2.9rem; padding: 0 .8rem; border: 1px solid var(--field); border-radius: .4rem; background: var(--card); color: var(--ink); }
+.trip .field input::placeholder { color: var(--soft); opacity: 1; }
+
+/* Ready-made trips */
+.ready { margin-bottom: 2.4rem; }
+.ready h2 { margin-bottom: 1rem; }
+.ready ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.6rem 2rem; }
+.ready li { display: flex; flex-direction: column; gap: .8rem; padding-top: .9rem; border-top: 3px solid var(--ink); }
+.ready li > div:last-child { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; }
+.ready p { flex: 1; overflow-wrap: anywhere; margin: .35rem 0 .9rem; }
+
+/* The map */
+.route-map { position: relative; overflow: hidden; height: clamp(20rem, calc(100dvh - 24rem), 38rem); border-radius: .5rem; background: var(--sea); }
+.route-map.small { height: 11rem; border-radius: .3rem; }
+.route-map svg { position: absolute; inset: 0; display: block; }
+/* The map is stretched to fit, but its lines keep their width. */
+#base-map path { vector-effect: non-scaling-stroke; }
+.leg-case, .leg { fill: none; stroke-linecap: round; }
+.leg-case { stroke: var(--card); stroke-width: 9; stroke-opacity: .6; }
+.leg { stroke: var(--best); stroke-width: 4.5; }
+.leg.flight { stroke-width: 5; stroke-dasharray: .1 11; }
+.small .leg-case { stroke-width: 6; }
+.small .leg { stroke-width: 3; }
+:root[data-theme="night"] .leg-case { stroke: var(--sea); stroke-opacity: .7; }
+.stop-pin circle { fill: var(--best); stroke: var(--card); stroke-width: 2.5; }
+.stop-pin text { fill: var(--bestink); font: 800 16px var(--font), sans-serif; }
+.small .stop-pin circle { stroke-width: 1.5; }
+.stop-pin.on circle { stroke: var(--ink); stroke-width: 4; }
+.home-pin circle { fill: var(--ink); stroke: var(--card); stroke-width: 2.5; }
+.home-pin .eye { fill: var(--card); stroke: none; }
+.small .home-pin circle { stroke-width: 1.5; }
+:root[data-theme="night"] :is(.stop-pin, .home-pin) circle { stroke: var(--sea); }
+.route-map .name, .route-map .town text { font: 700 15px var(--font), sans-serif; font-stretch: 86%; fill: var(--ink); stroke: var(--halo); stroke-width: 4; stroke-linejoin: round; paint-order: stroke; }
+.route-map .name.home { font-weight: 600; }
+.route-map .town text { font: 500 12.5px var(--font), sans-serif; stroke-width: 3; fill: var(--soft); }
+.town circle { fill: var(--soft); }
+
+/* The totals beside the list */
+.result h2 { font-size: 2rem; }
+.result > p { margin: .3rem 0 .9rem; }
+.result figcaption { padding: 0; }
+.result .row { align-items: center; margin-top: 1rem; }
+.result .note { margin: .8rem 0 0; }
+.result .note:empty { margin: 0; }
+
+/* The line of stops */
+.stops .order { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; margin: .6rem 0 0; }
+.route { margin-top: 1.2rem; }
+/* The min() sizes only matter when the text is very large on a small phone. */
+.route > li { --knob: min(2.2rem, 11vw); position: relative; padding-left: min(3.2rem, 15vw); }
+.route > li::before { content: ""; position: absolute; left: calc(var(--knob) / 2 - 2.5px); top: 0; bottom: 0; border-left: 5px solid var(--best); }
+.route > li:first-child::before { top: calc(var(--knob) / 2); }
+.route > li:last-child::before { bottom: auto; height: calc(var(--knob) / 2); }
+.route > li:first-child:last-child::before { display: none; }
+.route > li:is(.by-fly, .by-boat)::before { border-left-style: dotted; }
+.knob { position: absolute; left: 0; top: 0; z-index: 1; display: grid; place-items: center; width: var(--knob); height: var(--knob); border-radius: 50%; background: var(--best); color: var(--bestink); font-weight: 800; font-size: 1.15rem; line-height: 1; }
+.end .knob { left: .35rem; top: .35rem; width: 1.5rem; height: 1.5rem; background: var(--ink); }
+.end .knob::after { content: ""; width: .55rem; height: .55rem; border-radius: 50%; background: var(--paper); }
+/* The journal has a .what of its own, which stays loaded after a visit there. */
+.trip .route .what { display: block; padding-top: .2rem; }
+.route h3 { overflow-wrap: anywhere; }
+.stop h3 { font-size: 1.55rem; }
+.stop h3 small { font-size: 1rem; font-weight: 500; font-stretch: 100%; display: inline-block; }
+.route .when { display: flex; flex-wrap: wrap; align-items: center; gap: 0 .9rem; margin: .25rem 0 0; }
+.season { display: inline-flex; align-items: center; gap: .4rem; font-weight: 600; }
+.stop .tools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .4rem 1rem; max-width: 24rem; margin: .5rem 0; }
+.nights, .shift { display: flex; flex-wrap: wrap; align-items: center; }
+.nights { border: 1px solid var(--field); border-radius: .4rem; background: var(--card); }
+.nights output { min-width: 4.6rem; text-align: center; font-weight: 600; }
+.tool { display: grid; place-items: center; width: min(2.75rem, 50px); height: 2.75rem; padding: 0; border: 0; border-radius: .35rem; background: none; }
+.tool:hover { background: var(--closed); }
+.tool[aria-disabled] { opacity: .35; cursor: default; background: none; }
+.tool svg, .grip svg { width: 1.3rem; height: 1.3rem; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.grip { display: grid; place-items: center; width: min(2.75rem, 50px); height: 2.75rem; color: var(--soft); cursor: grab; touch-action: none; user-select: none; }
+.stop.dragging { background: var(--closed); border-radius: .4rem; }
+.stop.dragging .grip { cursor: grabbing; }
+.stop .alert.shut { padding-inline: min(1.1rem, 5vw); margin: .6rem 0; }
+.stop .alert p { margin: 0 0 .5rem; }
+.stop :is(.alert, .offer) .row { margin-top: .4rem; }
+.stop :is(.alert, .offer) .btn { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; width: 100%; text-align: left; }
+.offer { margin: .5rem 0; }
+.offer p { margin: 0; }
+.stop .btn { max-width: 100%; overflow-wrap: anywhere; flex-wrap: wrap; justify-content: flex-start; gap: 0 .45rem; text-align: left; }
+.notes { margin: .5rem 0 0; }
+.notes li { padding: .35rem 0; line-height: 1.45; }
+.notes .n-booking, .notes .n-weekly { color: var(--soft); }
+.notes b { color: var(--ink); }
+.notes :is(.n-alert, .n-unsure, .n-permit, .n-high, .n-off, .n-part, .n-festival) b { color: var(--besttext); }
+.route .links { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.1rem; margin: 0; }
+.route .links a { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 600; }
+.route .links .link { margin-left: auto; padding: 0; color: var(--soft); }
+.route .way { padding-block: .9rem 1.3rem; }
+.way p { margin: 0; color: var(--soft); }
+.way .ride { margin-top: .2rem; color: var(--ink); }
+.route .stop + .way { padding-top: .5rem; }
+
+/* Adding parks */
+.adding { margin-top: 1.6rem; padding-top: 1.2rem; border-top: 3px solid var(--ink); }
+.blank .adding { margin: 0; padding: 0; border: 0; }
+.trip .own { padding-top: 1rem; margin-bottom: 1rem; border-top: 3px solid var(--ink); }
+.adding h3 { margin: 1.2rem 0 .3rem; }
+.park-pick { position: relative; }
+.park-pick [role="listbox"] { position: absolute; z-index: 20; inset: 100% 0 auto; margin-top: .3rem; max-height: 22rem; overflow-y: auto; border: 1px solid var(--field); border-radius: .4rem; background: var(--card); }
+.park-pick [role="option"] { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 1rem; padding: .6rem .8rem; line-height: 1.3; cursor: pointer; }
+.park-pick [role="option"] + [role="option"] { border-top: 1px solid var(--rule); }
+.park-pick [role="option"][aria-selected="true"] { background: var(--closed); }
+.park-pick [role="option"][aria-selected="true"] small { color: var(--ink); }
+.park-pick [aria-disabled] { cursor: default; color: var(--soft); }
+.park-pick .none { margin: .5rem 0 0; }
+.tips li { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .45rem 0; border-top: 1px solid var(--rule); }
+.tips li div { min-width: 0; line-height: 1.3; }
+.tips span { display: block; color: var(--soft); }
+.tips .btn { flex: none; min-height: 2.75rem; }
+
+/* Day by day */
+.days ol { margin: .8rem 0 1rem; }
+.days li { display: grid; grid-template-columns: 6.2rem minmax(0, 1fr); gap: .1rem 1rem; padding: .6rem 0; border-top: 1px solid var(--rule); }
+.days time { font-weight: 600; font-variant-numeric: tabular-nums; }
+.days .same { visibility: hidden; }
+.days strong { color: var(--besttext); }
+.days span { display: block; color: var(--soft); }
+
+/* A shared trip */
+.guest { max-width: 46rem; margin: .6rem 0 2rem; padding: 1.3rem 0; border-block: 3px solid var(--best); }
+.guest .rows { margin: .8rem 0 1rem; }
+
+@media (min-width: 981px) {
+  /* The list on the left, the map staying in view on the right. */
+  .trip-grid { grid-template-columns: minmax(0, 27rem) minmax(0, 1fr); column-gap: 3.5rem; grid-template-rows: auto auto 1fr; }
+  .trip-grid > :is(.basics, .stops, .days) { grid-column: 1; }
+  .trip-grid > .result { grid-column: 2; grid-row: 1 / span 3; align-self: start; }
+  .trip-grid.blank > .stops { grid-column: 2; grid-row: 1; }
+}
+@media (min-width: 981px) and (min-height: 620px) { .trip-grid > .result { position: sticky; top: 4.9rem; } }
+@media (max-width: 980px) {
+  .ready ul { grid-template-columns: minmax(0, 1fr); gap: 1.2rem; }
+  .ready li { flex-direction: row; gap: 1rem; }
+  .ready li > div:last-child { flex: 1 1 8rem; }
+  .ready .route-map { flex: none; width: min(34%, 13rem); height: auto; min-height: 8.5rem; }
+  .route-map:not(.small) { height: 23rem; }
+}
+@media (max-width: 480px) {
+  .basics { grid-template-columns: minmax(0, 1fr); }
+  .result .row .btn { flex: 1 1 40%; }
+  .result .row a.btn { flex-basis: 100%; }
+  .days li { grid-template-columns: minmax(0, 1fr); }
+  .route > li { padding-left: min(2.9rem, 15vw); }
+  .days .same { display: none; }
+}
+@media (max-width: 860px), (max-height: 500px) { .trip .said { bottom: calc(4.6rem + env(safe-area-inset-bottom)); } }
+/* On a small phone the arrows do the work of the handle, so that every row stays on one line. */
+@media (max-width: 380px) { .grip { display: none; } .route .links { gap: 0 .7rem; } .stop .tools { gap: .4rem .5rem; } }
+
+@media print {
+  /* Paper is white, whatever the look on the screen. */
+  .trip { --ink: #000; --soft: #333; --paper: #fff; --card: #fff; --rule: #999; --best: #b03607; --bestink: #fff; --besttext: #b03607; --sea: #e4ecea; --land: #f4efe2; --india: #ecd6a6; --line: #b98d35; --river: #6fa3ad; --halo: #f4e6c6; color: #000; max-width: none; padding: 0; }
+  .trip :is(h1, .lede, .said, .aside, .basics, .adding, .tools, .links, .offer, .alert .row, .result .row, .order, .result .note), .trip-switch { display: none; }
+  .trip .sheet-title { display: block; margin: 0 0 1rem; font: 800 1.9rem/1.15 var(--font), sans-serif; }
+  .trip .site { display: block; margin: 1.4rem 0 0; color: #333; }
+  body:has(.trip) { background: #fff; }
+  .trip-grid { display: block; }
+  .trip-grid > section + section { margin-top: 1.6rem; }
+  .trip .result { position: static; }
+  .trip .route-map { height: 9cm; }
+  /* The drawing was measured for the screen. Let it shrink to fit the paper. */
+  .trip .route-map svg { width: 100%; height: 100%; }
+  .route > li, .days li { break-inside: avoid; }
+  .route, .route-map, .knob { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}

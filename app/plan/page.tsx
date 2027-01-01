@@ -11,7 +11,7 @@ export default function Plan() {
     weekly_closure: p.season.weekly_closure ?? null, birding_months: p.birds.best_birding_months,
     types: p.safari.types, slots: p.safari.slots, window: p.safari.advance_booking_window ?? null,
     booking_kind: bookingKind(p.safari.booking), booking_url: p.safari.booking.official_url ?? null, booking_note: p.safari.booking.note ?? null,
-    gate: p.gates[0] ?? null, flagship: p.flagship_species, first_step: p.safari.first_step, stays: p.stays.premium.length + p.stays.budget.length + p.stays.homestay_or_government.length, access: p.access?.status, access_note: p.access?.note, alert: p.alert, wet_kit: p.wet_kit,
+    gate: p.gates[0] ?? null, flagship: p.flagship_species, first_step: p.safari.first_step, stays: p.stays.premium.length + p.stays.budget.length + p.stays.homestay_or_government.length, access: p.access?.status, access_note: p.access?.note, alert: p.alert, alert_stop: p.alert_stop, wet_kit: p.wet_kit,
   })).sort((a, b) => a.short.localeCompare(b.short));
   return <Planner parks={parks} />;
 }

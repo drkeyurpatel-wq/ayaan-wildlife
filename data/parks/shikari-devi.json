@@ -17,7 +17,11 @@
   "area_sq_km": 29.94,
   "established": 1962,
   "summary": "Oak, fir and meadow country around the highest peak in Mandi district, topped by the roofless Shikari Devi temple. There is no safari. Families drive a steep forest road from Janjehli or Karsog, climb several hundred steps to the temple and enjoy the wide views. Bears, goral and pheasants live in the forest.",
-  "alert": "The temple and the hill are closed. The local administration shut the temple from 20 November 2026 and in December banned all tourists from the area because of snow, until further orders.",
+  "alert": "Do not go for now. The temple and the hill are closed. The local administration shut the temple from 20 November 2026 and in December banned all tourists from the area because of snow, until further orders.",
+  "alert_check_by": "2027-01-10",
+  "alert_stop": true,
+  "high_m": 3359,
+  "last_part": "From the end of the road you climb 600 to 700 steps to the temple.",
   "forest_types": [
     "montane_temperate",
     "alpine"
@@ -124,6 +128,7 @@
       10
     ],
     "weekly_closure": null,
+    "closed_dates": [],
     "sources": [
       "https://www.tribuneindia.com/news/himachal/as-winter-sets-in-himachals-shikari-mata-temple-to-close-from-nov-20",
       "https://www.tribuneindia.com/news/himachal/himachal-mandi-tightens-tourist-safety-measures-amid-icy-conditions/",

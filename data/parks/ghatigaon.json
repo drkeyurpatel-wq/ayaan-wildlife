@@ -27,6 +27,7 @@
     "note": "We know of no gate, ticket or visitor rule for this sanctuary. Ask the Gwalior Forest Division before you leave the public road."
   },
   "alert": "Cheetahs from Kuno were in these forests in December 2026. Drive slowly on the highway and never follow or approach one.",
+  "alert_check_by": "2027-02-01",
   "summary": "Ghatigaon is a large area of dry forest, scrub and grass just outside Gwalior. It was set up in 1981 for the Great Indian Bustard, called son chiraiya in Hindi, but the bird has not been found here in recent years. Cheetahs from Kuno have wandered into these forests, yet we know of no safari or visitor gate, so ask the forest office before you plan a visit.",
   "forest_types": [
     "dry_deciduous",
@@ -43,7 +44,8 @@
     {
       "name": "Cheetah",
       "scientific": "Acinonyx jubatus",
-      "iucn": "VU"
+      "iucn": "VU",
+      "sighting_chance": "rare"
     },
     {
       "name": "Indian Leopard",

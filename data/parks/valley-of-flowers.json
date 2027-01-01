@@ -89,6 +89,12 @@
       "scientific": "Ochotona roylei",
       "iucn": "LC",
       "sighting_chance": "high"
+    },
+    {
+      "name": "Himalayan Grey Langur",
+      "scientific": "Semnopithecus schistaceus",
+      "iucn": "LC",
+      "sighting_chance": null
     }
   ],
   "reptiles_and_others": [],
@@ -272,6 +278,12 @@
       9
     ],
     "weekly_closure": null,
+    "closed_dates": [
+      [
+        "11-01",
+        "05-31"
+      ]
+    ],
     "sources": [
       "https://www.outlooktraveller.com/News/valley-of-flowers-national-park-opens-for-2026-season-in-uttarakhand",
       "https://newsonair.gov.in/uttarakhands-valley-of-flowers-opens-to-tourists/",
@@ -455,5 +467,7 @@
       "kind": "national_park",
       "name": "Valley of Flowers National Park"
     }
-  ]
+  ],
+  "high_m": 3658,
+  "last_part": "The road ends at Pulna. You walk about 10 km to Ghangaria, or take a pony or helicopter, and then walk into the valley for the day."
 }

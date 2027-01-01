@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import "leaflet/dist/leaflet.css";
 import type * as Leaflet from "leaflet";
 import { FLYWAYS } from "@/lib/flyways";
+import { distanceKm, type Spot } from "@/lib/geo";
 import { isKnown, knownRank } from "@/lib/known";
 import { STATUS_RANK, type Status } from "@/lib/season";
 import { TRACK_SVG, type Track } from "@/lib/tracks";
@@ -24,11 +25,15 @@ const crowded = (zoom: number, pins: number) => zoom < 6 && pins > 60;
 const depth = (p?: Pin) => (p ? STATUS_RANK[p.status] * 200 + (isKnown(p.slug) ? 2000 : 0) : 0);
 const WORLD: Bounds = [[-32, 20], [74, 152]]; // how far the map can be dragged
 const REACH = 24; // how close to a pin, in pixels, a tap has to land
+const DOZEN = 12; // how many of the nearest parks "Near me" brings into view
 
-export default function ParkMap({ pins, month, flyways, active, hover, focusKey, onPick, onHover }: {
+export default function ParkMap({ pins, month, flyways, active, hover, focusKey, from, onPick, onHover }: {
   pins: Pin[]; month: number; flyways: boolean; active: string | null; hover: string | null;
   /** When this changes the map moves to fit the pins that are left. Empty means all of India. */
-  focusKey: string; onPick: (slug: string | null) => void; onHover: (slug: string | null) => void;
+  focusKey: string;
+  /** Where distances are measured from: the visitor (no city) or a city. Null when Near me is off. */
+  from: { spot: Spot; city: string | null } | null;
+  onPick: (slug: string | null) => void; onHover: (slug: string | null) => void;
 }) {
   const el = useRef<HTMLDivElement>(null);
   const map = useRef<Leaflet.Map | null>(null);
@@ -115,6 +120,17 @@ export default function ParkMap({ pins, month, flyways, active, hover, focusKey,
     return () => { dead = true; watch?.disconnect(); quit(map.current); map.current = null; };
   }, []);
 
+  // Where you are, or the city you chose. Before the pins, so that names keep clear of it.
+  useEffect(() => {
+    const lf = L.current, m = map.current;
+    if (!ready || !lf || !m || !from) return;
+    const mk = lf.marker([from.spot.lat, from.spot.lng], {
+      icon: lf.divIcon({ className: "you", html: `<i aria-hidden="true"></i><b aria-hidden="true">${esc(from.city ?? "You are here")}</b>`, iconSize: [0, 0] }),
+      interactive: false, keyboard: false, zIndexOffset: 4000,
+    }).addTo(m);
+    return () => { mk.remove(); };
+  }, [ready, from]);
+
   // Pins
   useEffect(() => {
     const lf = L.current, m = map.current;
@@ -175,17 +191,28 @@ export default function ParkMap({ pins, month, flyways, active, hover, focusKey,
 
   // Camera
   const first = useRef(true);
+  const flew = useRef(false);
+  const before = useRef<{ key: string; moved: boolean; at: Leaflet.LatLng; zoom: number } | null>(null); // the view to go back to when Near me stops
   useEffect(() => {
     const lf = L.current, m = map.current;
     if (!ready || !lf || !m) return;
-    if (first.current && !flyways && !focusKey) { first.current = false; return; }
+    if (first.current && !flyways && !focusKey && !from) { first.current = false; return; }
     first.current = false;
-    const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const target = flyways ? lf.latLngBounds(ASIA) : focusKey && latest.current.length ? lf.latLngBounds(latest.current.map((p) => [p.lat, p.lng] as [number, number])).pad(0.35) : lf.latLngBounds(INDIA);
-    moved.current = flyways || !!focusKey;
+    const animate = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const key = `${focusKey} ${flyways}`, old = before.current;
+    if (from) before.current ??= { key, moved: moved.current, at: m.getCenter(), zoom: m.getZoom() };
+    else before.current = null;
+    // Routes cross all of Asia. With Near me on as well, whichever was turned on last decides the view.
+    const routes = flyways && (!from || !flew.current);
+    flew.current = flyways;
     home.current = null;
-    m.fitBounds(target, { paddingTopLeft: [flyways && window.matchMedia("(min-width: 1321px) and (min-height: 501px)").matches ? 350 : 14, 14], paddingBottomRight: [14, 14], maxZoom: 6.5, animate: !calm, duration: 0.6 });
-  }, [ready, flyways, focusKey]);
+    if (!from && old?.moved && old.key === key) { moved.current = true; m.setView(old.at, old.zoom, { animate }); return; }
+    const close = from && !routes ? [...latest.current].sort((a, b) => distanceKm(from.spot, a) - distanceKm(from.spot, b)).slice(0, DOZEN) : [];
+    const box = (list: Spot[], pad: number) => lf.latLngBounds(list.map((p) => [p.lat, p.lng] as [number, number])).pad(pad);
+    const target = routes ? lf.latLngBounds(ASIA) : from && close.length ? box([from.spot, ...close], 0.12) : focusKey && latest.current.length ? box(latest.current, 0.35) : lf.latLngBounds(INDIA);
+    moved.current = flyways || !!focusKey || !!from;
+    m.fitBounds(target, { paddingTopLeft: [routes && window.matchMedia("(min-width: 1321px) and (min-height: 501px)").matches ? 350 : 14, 14], paddingBottomRight: [14, 14], maxZoom: close.length ? 8 : 6.5, animate, duration: 0.6 });
+  }, [ready, flyways, focusKey, from]);
 
   return (
     <>
@@ -234,9 +261,12 @@ function placeLabels(m: Leaflet.Map, marks: Record<string, Leaflet.Marker>, pins
   const at = pins.map((p) => ({ p, c: m.latLngToContainerPoint([p.lat, p.lng]) }));
   const boxes: { slug: string; dot: boolean; box: Box }[] = at.map(({ p, c }) => ({ slug: p.slug, dot: crowd && !isKnown(p.slug), box: [c.x - across(p) / 2, c.y - across(p) / 2, c.x + across(p) / 2, c.y + across(p) / 2] }));
   const taken: { slug: string; box: Box }[] = boxes.filter((b) => !b.dot), dots = boxes.filter((b) => b.dot).map((b) => b.box);
-  // The list of bird routes lies over the map on wide screens. Keep names out from under it.
-  const list = m.getContainer().closest(".stage")?.querySelector(".flykey")?.getBoundingClientRect(), me = m.getContainer().getBoundingClientRect();
-  if (list) taken.push({ slug: "", box: [list.left - me.left, list.top - me.top, list.right - me.left, list.bottom - me.top] });
+  // Some things lie over the map: the buttons, the mark for where you are and, on wide screens, the list of bird routes. Keep names out from under them.
+  const me = m.getContainer().getBoundingClientRect();
+  m.getContainer().closest(".stage")?.querySelectorAll(".flykey, .near-map, .leaflet-control-zoom, .you > *").forEach((e) => {
+    const r = e.getBoundingClientRect();
+    taken.push({ slug: "", box: [r.left - me.left, r.top - me.top, r.right - me.left, r.bottom - me.top] });
+  });
   for (const { p, c } of [...at].sort((a, b) => knownRank(a.p.slug) - knownRank(b.p.slug) || STATUS_RANK[b.p.status] - STATUS_RANK[a.p.status] || a.p.short.length - b.p.short.length)) {
     const w = p.short.length * 7 + 6, g = across(p) / 2 + 3;
     const right: Box = [c.x + g, c.y - 9, c.x + g + w, c.y + 9], left: Box = [c.x - g - w, c.y - 9, c.x - g, c.y + 9];

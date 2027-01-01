@@ -110,6 +110,11 @@
       "name": "Wild Boar",
       "scientific": "Sus scrofa",
       "iucn": "LC"
+    },
+    {
+      "name": "Phayre's Leaf Monkey",
+      "scientific": "Trachypithecus phayrei",
+      "iucn": "EN"
     }
   ],
   "reptiles_and_others": [
@@ -120,7 +125,8 @@
     "resident": [
       {
         "name": "Mrs Hume's Pheasant",
-        "scientific": "Syrmaticus humiae"
+        "scientific": "Syrmaticus humiae",
+        "sighting_chance": "rare"
       },
       {
         "name": "Grey Peacock-Pheasant",

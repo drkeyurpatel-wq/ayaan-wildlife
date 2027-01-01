@@ -22,6 +22,7 @@
   "area_sq_km": 430.35,
   "established": 1978,
   "alert": "Wild elephants move through Balrampur district, and a couple were killed by one in the Rajpur area in June 2026. Ask the forest office about elephants before you set out, and turn back if any are near.",
+  "alert_check_by": "2027-03-01",
   "summary": "Semarsot is a large sal and bamboo forest in the far north of Chhattisgarh, on the road from Ambikapur to Ramanujganj. Leopards, gaur, sloth bears and deer live here, and Pawai waterfall lies inside. The district says it is open to visitors from November to June. We know of no jeep safari, so call the forest office first and bring your own car.",
   "forest_types": [
     "moist_deciduous",
@@ -135,6 +136,7 @@
   },
   "season": {
     "open_months": [
+      10,
       11,
       12,
       1,
@@ -153,6 +155,12 @@
       5
     ],
     "weekly_closure": null,
+    "closed_dates": [
+      [
+        "06-16",
+        "10-01"
+      ]
+    ],
     "sources": [
       "https://www.amarujala.com/chhattisgarh/all-tiger-reserves-and-sanctuaries-in-chhattisgarh-closed-from-today-forest-safaris-banned-till-october-1-2026-06-16",
       "https://balrampur.gov.in/en/places-of-interest/",

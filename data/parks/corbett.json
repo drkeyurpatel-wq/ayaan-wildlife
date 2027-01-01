@@ -102,10 +102,22 @@
       "sighting_chance": "high"
     },
     {
+      "name": "Tarai Grey Langur",
+      "scientific": "Semnopithecus hector",
+      "iucn": "NT",
+      "sighting_chance": "high"
+    },
+    {
       "name": "Golden Jackal",
       "scientific": "Canis aureus",
       "iucn": "LC",
       "sighting_chance": "medium"
+    },
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU",
+      "sighting_chance": null
     }
   ],
   "reptiles_and_others": [
@@ -157,6 +169,194 @@
       {
         "name": "Brown Fish Owl",
         "scientific": "Ketupa zeylonensis"
+      },
+      {
+        "name": "Rock Pigeon",
+        "scientific": "Columba livia"
+      },
+      {
+        "name": "Cattle Egret",
+        "scientific": "Ardea coromanda"
+      },
+      {
+        "name": "Black Kite",
+        "scientific": "Milvus migrans"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Purple Sunbird",
+        "scientific": "Cinnyris asiaticus"
+      },
+      {
+        "name": "Large-billed Crow",
+        "scientific": "Corvus macrorhynchos"
+      },
+      {
+        "name": "Red-vented Bulbul",
+        "scientific": "Pycnonotus cafer"
+      },
+      {
+        "name": "Himalayan Bulbul",
+        "scientific": "Pycnonotus leucogenys"
+      },
+      {
+        "name": "Oriental Magpie-Robin",
+        "scientific": "Copsychus saularis"
+      },
+      {
+        "name": "Jungle Babbler",
+        "scientific": "Argya striata"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Lineated Barbet",
+        "scientific": "Psilopogon lineatus"
+      },
+      {
+        "name": "Blue-throated Barbet",
+        "scientific": "Psilopogon asiaticus"
+      },
+      {
+        "name": "Pallas's Fish Eagle",
+        "scientific": "Icthyophaga leucoryphus"
+      },
+      {
+        "name": "Common Kingfisher",
+        "scientific": "Alcedo atthis"
+      },
+      {
+        "name": "Rose-ringed Parakeet",
+        "scientific": "Psittacula krameri"
+      },
+      {
+        "name": "Plum-headed Parakeet",
+        "scientific": "Psittacula cyanocephala"
+      },
+      {
+        "name": "Grey-headed Woodpecker",
+        "scientific": "Picus canus"
+      },
+      {
+        "name": "Fulvous-breasted Woodpecker",
+        "scientific": "Dendrocopos macei"
+      },
+      {
+        "name": "Bar-winged Flycatcher-shrike",
+        "scientific": "Hemipus picatus"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Slaty-headed Parakeet",
+        "scientific": "Himalayapsitta himalayana"
+      },
+      {
+        "name": "Brown-headed Barbet",
+        "scientific": "Psilopogon zeylanicus"
+      },
+      {
+        "name": "Coppersmith Barbet",
+        "scientific": "Psilopogon haemacephalus"
+      },
+      {
+        "name": "Greater Yellownape",
+        "scientific": "Chrysophlegma flavinucha"
+      },
+      {
+        "name": "Himalayan Flameback",
+        "scientific": "Dinopium shorii"
+      },
+      {
+        "name": "Stork-billed Kingfisher",
+        "scientific": "Pelargopsis capensis"
+      },
+      {
+        "name": "Pied Kingfisher",
+        "scientific": "Ceryle rudis"
+      },
+      {
+        "name": "Brown Dipper",
+        "scientific": "Cinclus pallasii"
+      },
+      {
+        "name": "Tawny Fish Owl",
+        "scientific": "Ketupa flavipes"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Asian Green Bee-eater",
+        "scientific": "Merops orientalis"
+      },
+      {
+        "name": "Indian White-eye",
+        "scientific": "Zosterops palpebrosus"
+      },
+      {
+        "name": "Red-breasted Parakeet",
+        "scientific": "Psittacula alexandri"
+      },
+      {
+        "name": "Greater Coucal",
+        "scientific": "Centropus sinensis"
+      },
+      {
+        "name": "Black Francolin",
+        "scientific": "Francolinus francolinus"
+      },
+      {
+        "name": "Red-wattled Lapwing",
+        "scientific": "Vanellus indicus"
+      },
+      {
+        "name": "Black-rumped Flameback",
+        "scientific": "Dinopium benghalense"
+      },
+      {
+        "name": "Chestnut-headed Bee-eater",
+        "scientific": "Merops leschenaulti"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Common Myna",
+        "scientific": "Acridotheres tristis"
+      },
+      {
+        "name": "Asian Koel",
+        "scientific": "Eudynamys scolopaceus"
+      },
+      {
+        "name": "Spotted Owlet",
+        "scientific": "Athene brama"
+      },
+      {
+        "name": "Spotted Dove",
+        "scientific": "Spilopelia chinensis"
+      },
+      {
+        "name": "Emerald Dove",
+        "scientific": "Chalcophaps indica"
+      },
+      {
+        "name": "Black-hooded Oriole",
+        "scientific": "Oriolus xanthornus"
+      },
+      {
+        "name": "Great Thick-knee",
+        "scientific": "Esacus recurvirostris"
       }
     ],
     "migratory": [
@@ -275,6 +475,20 @@
         ],
         "comes_from": "Southern India / Sri Lanka (comes north to breed)",
         "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Himalayan Griffon",
+        "scientific": "Gyps himalayensis",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya and Tibetan Plateau",
+        "flyway": "Central Asian Flyway"
       }
     ],
     "best_birding_months": [
@@ -286,7 +500,15 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Jim_Corbett_National_Park",
-      "https://datazone.birdlife.org/country/factsheet/india"
+      "https://datazone.birdlife.org/country/factsheet/india",
+      "https://corbett-national-park.com/birding-corbett-national-park.html",
+      "https://avibase.bsc-eoc.org/checklist.jsp?region=INwhuk01",
+      "https://wildlifeofeverywhere.com/explore/place/corbett-tiger-reserve-ind",
+      "http://jimcorbettpark.com/birds_jim_corbett_park.asp",
+      "https://jimsjungleretreat.com/blog/birds-of-jims-jungle-retreat",
+      "https://corbettnationalpark.org/birdwatchers-guide-to-jim-corbett",
+      "https://jimcorbett.org/birds-of-jim-corbett",
+      "https://kaladhungi.in/blogs/corbett-winter-bird-checklist"
     ]
   },
   "season": {
@@ -315,6 +537,7 @@
       5
     ],
     "weekly_closure": null,
+    "closed_dates": [],
     "sources": [
       "https://corbettgov.org/",
       "https://corbettgov.org/pricing.html",
@@ -659,8 +882,10 @@
     "Carry a printed permit and the original photo ID",
     "No meat or alcohol in the forest rest houses"
   ],
+  "alert": "Corbett stops visits for Holi, from the evening of 21 March to the evening of 22 March 2027. Safaris and forest rest house rooms cannot be booked for those times on the official site. Choose other days, and check again closer to Holi.",
+  "alert_check_by": "2027-03-23",
   "confidence_notes": "Confirm three things before you pay. First, the total price, as the price page has no date. Second, your safari time, as official pages differ by up to an hour. Third, the zone's dates, as official pages disagree on Garjiya and on when Bijrani opens. Ring 1800 309 6260 to check the booking address too. The canter page allows 4 people in a booking and another page says 6. Buy travel tickets only once your permit is confirmed.",
-  "research_notes": "Bird count: Wikipedia says 580 in one place and 'more than 586' in another. The official tariff page is undated and its fees look low next to what agents quote (one unofficial mirror lists a ₹3,380 Indian / ₹6,680 foreigner permit for Jhirna/Dhela) — the official figures may be per-person components only, or out of date; check with the park. Safari timings differ slightly between sources (a tourism portal gives 06:00–09:30 and 14:30–18:00). Durgadevi opening date conflicts on official pages (15 Oct vs 15 Nov). Amdanda gate distance from Ramnagar varies from 1–2 km to 6 km, so left null. Pantnagar airport: 77–82 km (Wikipedia) or 80–90 km (park site). Gate coordinates, a 'major' railway station, highway numbers for the Dhela and Durgadevi roads, and any official phone number for the Ramnagar office were not found. Mammal list, sighting chances, reptiles and all named birds (residents and migrants, with months and origins) are general knowledge of the park, not taken from a park list. Stays: KMVN Ramnagar rest house and homestays could not be verified; ratings not checked. OFFICIAL PAGES READ 31 DEC 2026: corbettonline.uk.gov.in zone and tariff pages return 404 and its home page would not load. ntca.gov.in names corbettgov.org for Corbett, and that site calls itself the official website, so the link and all prices were moved there. NTCA's list is not perfect (its Rajaji entry looks private), so keep an eye on this. Old tariff replaced: entry 100/450, vehicle 250/500, online 50/100, canter 1000/2000, night stay 200/900. The booking page source also holds a line saying bookings are paused by the department, which looked like an unused pop-up. Second check, 2026-12-31: last_verified left empty: slot times rest on older pages, and two addresses have been called official. For corbettgov.org: the NTCA list, and a footer naming the Tiger Conservation Foundation for CTR, Ramnagar. For corbettonline.uk.gov.in (did not load): a 2023 press article and a travel guide. Changing the allotted jeep: process page says within 8 hours of booking, booking page says until 3 days before. Booking page also holds an \"All bookings have been paused\" text in a pop-up template; not proven live.",
+  "research_notes": "Bird count: Wikipedia says 580 in one place and 'more than 586' in another. The official tariff page is undated and its fees look low next to what agents quote (one unofficial mirror lists a ₹3,380 Indian / ₹6,680 foreigner permit for Jhirna/Dhela) — the official figures may be per-person components only, or out of date; check with the park. Safari timings differ slightly between sources (a tourism portal gives 06:00–09:30 and 14:30–18:00). Durgadevi opening date conflicts on official pages (15 Oct vs 15 Nov). Amdanda gate distance from Ramnagar varies from 1–2 km to 6 km, so left null. Pantnagar airport: 77–82 km (Wikipedia) or 80–90 km (park site). Gate coordinates, a 'major' railway station, highway numbers for the Dhela and Durgadevi roads, and any official phone number for the Ramnagar office were not found. Mammal list, sighting chances, reptiles and all named birds (residents and migrants, with months and origins) are general knowledge of the park, not taken from a park list. Stays: KMVN Ramnagar rest house and homestays could not be verified; ratings not checked. OFFICIAL PAGES READ 31 DEC 2026: corbettonline.uk.gov.in zone and tariff pages return 404 and its home page would not load. ntca.gov.in names corbettgov.org for Corbett, and that site calls itself the official website, so the link and all prices were moved there. NTCA's list is not perfect (its Rajaji entry looks private), so keep an eye on this. Old tariff replaced: entry 100/450, vehicle 250/500, online 50/100, canter 1000/2000, night stay 200/900. The booking page source also holds a line saying bookings are paused by the department, which looked like an unused pop-up. Second check, 2026-12-31: last_verified left empty: slot times rest on older pages, and two addresses have been called official. For corbettgov.org: the NTCA list, and a footer naming the Tiger Conservation Foundation for CTR, Ramnagar. For corbettonline.uk.gov.in (did not load): a 2023 press article and a travel guide. Changing the allotted jeep: process page says within 8 hours of booking, booking page says until 3 days before. Booking page also holds an \"All bookings have been paused\" text in a pop-up template; not proven live.\nSAFETY CHECK 2027-01-01: Holi notice on corbettgov.org, read 1 Jan 2027: online booking for day visits and night stays shut for 21 March evening and 22 March morning and evening. The notice gives no year, but it is marked new and Holi 2027 is on 22 March. In 2025 and 2026 the park was shut on these days.",
   "covers": [
     {
       "kind": "national_park",
