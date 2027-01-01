@@ -76,7 +76,10 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
         {(!way || g0?.nearest_airport?.name) && <div><dt>Nearest airport</dt><dd>{station(g0?.nearest_airport)}</dd></div>}
         {!g0 && way && p.districts.length > 0 && <div><dt>{p.districts.length === 1 ? "District" : "Districts"}</dt><dd>{p.districts.join(", ")}</dd></div>}
       </dl>
-      {!closed && <p className="row actions">
+      {!closed && p.alert_stop ? <p className="row actions">
+        <Link className="btn" href="/">Choose another park</Link>
+        {listed && <Link className="btn quiet" href={`/checklist?park=${p.slug}`}>Tick list</Link>}
+      </p> : !closed && <p className="row actions">
         {!has.safari ? null : kind === "book" && way?.status !== "unclear" ? <a className="btn" href={bookUrl!} rel="noopener" target="_blank">{isGov(bookUrl!) ? "Book on the government site" : "Open the booking site"}</a> : <a className="btn" href="#safari">{way?.status === "unclear" ? "See who to ask" : kind === "doubt" ? "See how to book" : "See how to arrange entry"}</a>}
         {way?.status !== "unclear" && <Link className="btn quiet" href={`/plan?park=${p.slug}`}>Plan a trip here</Link>}
         {listed && <Link className="btn quiet" href={`/checklist?park=${p.slug}`}>Tick list</Link>}

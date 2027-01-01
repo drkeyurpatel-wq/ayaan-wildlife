@@ -43,7 +43,7 @@ export default function About() {
         <h2 id="ayaan">Ayaan Patel</h2>
         <p className="role">Creator of Wild India and wildlife photographer, Ahmedabad</p>
         <p className="lede">From a safari vehicle in Gir, Ayaan watched a male Asiatic lion at a waterhole, close enough to hear it breathe.</p>
-        <p>He was eight when he began photographing wildlife, and he taught himself. He is in Grade 10 now and has worked in seven parks, from the foothills of Corbett to the Kabini river in the south. This is how a boy with a camera came to imagine a map of wild India.</p>
+        <p>He was eight when he began photographing wildlife, and he taught himself. He is in Grade 10 now and has visited seven parks, from the foothills of Corbett to the Kabini river in the south. This is how a boy with a camera came to imagine a map of wild India.</p>
         <h3>From Grade 5 to Grade 10</h3>
         <Shots list={YEAR_SHOTS}>
           <ol className="years">
@@ -60,8 +60,8 @@ export default function About() {
                     <figcaption>Ayaan at work in Jawai, May 2024</figcaption>
                   </figure>
                   <figure>
-                    <video src="/videos/ayaan-lion-walking.mp4" poster="/photos/ayaan-lion-walking.webp" width={1280} height={720} controls muted playsInline preload="none" aria-label="A male Asiatic lion walks towards the camera. No sound." />
-                    <figcaption>A male lion walks towards the camera, Gir, May 2024. Six seconds, no sound. Video: Ayaan Patel</figcaption>
+                    <video src="/videos/ayaan-lion-walking.mp4" poster="/photos/ayaan-lion-walking-m.webp" data-small="/photos/ayaan-lion-walking-s.webp" width={1280} height={720} controls muted playsInline preload="none" aria-label="A male Asiatic lion walks towards the camera. No sound." />
+                    <figcaption>A male lion walks towards the camera, Gir, May 2024. Six seconds, no sound. It needs a signal to play. Video: Ayaan Patel</figcaption>
                   </figure>
                 </>}
                 {y.files.length > 0 && <Rows list={y.files.map(shot)} />}
@@ -107,7 +107,7 @@ export default function About() {
       <h2>Bird migration routes</h2>
       <p>The routes on the map show the general direction birds travel. They are drawn from published flyway descriptions and are not tracking data.</p>
       <h2>Using it without signal</h2>
-      <p>Add the site to your phone&apos;s home screen and press “Save all guides” below the list of parks while you still have a connection. The guides and the India map will then open inside the park, where there is usually no signal. Close-up gate maps are kept only for parks you have already looked at.</p>
+      <p>Add the site to your phone&apos;s home screen and press <Link href="/#save">Save all guides</Link> below the list of parks while you still have a connection. The guides and the India map will then open inside the park, where there is usually no signal. Close-up gate maps are kept only for parks you have already looked at.</p>
       <h2>Your journal and your privacy</h2>
       <p>There are no accounts, no ads and no trackers. Your journal, your photos and your trip stay on your own phone. <Link href="/privacy" prefetch={false}>Read what stays private</Link>.</p>
       <h2>The map</h2>

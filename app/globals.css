@@ -81,7 +81,7 @@ nav.top a:hover, nav.top a[aria-current] { box-shadow: inset 0 -4px 0 var(--best
 /* When there is no room for the word, it wraps out of sight and the picture stays. */
 .look { flex: 0 1 auto; min-width: 0; margin-left: auto; display: flex; flex-wrap: wrap; justify-content: flex-end; column-gap: .45rem; height: 2.75rem; overflow: hidden; line-height: 2.75rem; padding: 0 .6rem; border: 0; background: none; font-weight: 550; }
 .look svg, nav.tabs svg { width: 1.45rem; height: 1.45rem; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
-.look svg { width: 1.2rem; height: 2.75rem; }
+.look svg { flex: none; width: 1.2rem; height: 2.75rem; }
 .bar :focus-visible, nav.tabs :focus-visible { outline-color: var(--barink); outline-offset: -4px; }
 nav.tabs, .about-link { display: none; }
 
@@ -198,7 +198,7 @@ nav.tabs, .about-link { display: none; }
 .strip i:is(.s-closed, .s-unknown, .s-off, .s-never) { box-shadow: inset 0 0 0 1px var(--rule); }
 .strip i.s-part { box-shadow: inset 0 0 0 2px var(--open); }
 .strip i.now { outline: 2px solid var(--ink); outline-offset: 1px; }
-.offline { margin-top: 1.6rem; padding-top: 1.2rem; border-top: 3px solid var(--ink); }
+.offline { scroll-margin-top: 4.5rem; margin-top: 1.6rem; padding-top: 1.2rem; border-top: 3px solid var(--ink); }
 .offline h2 { font-size: 1.4rem; margin-bottom: .3rem; }
 .offline p[role] { margin-top: .6rem; min-height: 1.5em; }
 

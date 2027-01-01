@@ -72,6 +72,9 @@ export default function Explorer({ parks, his, official }: { parks: ParkIndex[];
     return () => window.removeEventListener("wild-reset", reset);
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
+  // The planner starts with the month chosen here.
+  useEffect(() => { if (loaded) try { if (month) sessionStorage.setItem("wild-month", String(month)); else sessionStorage.removeItem("wild-month"); } catch {} }, [month, loaded]);
+
   // A new order is a new list, so start at its top.
   useEffect(() => { setActive(null); if (panel.current) panel.current.scrollTop = 0; }, [from]);
 
@@ -112,11 +115,16 @@ export default function Explorer({ parks, his, official }: { parks: ParkIndex[];
     // Near but closed is no use, so inside each group of distances the places that are open come first.
     const shut = (p: ParkIndex) => (STATUS_RANK[status(p, month)] < STATUS_RANK.part ? 1 : 0);
     const byDistance = (a: ParkIndex, b: ParkIndex) => { const [x, y] = [far.get(a.slug)!, far.get(b.slug)!]; return bandOf(x) - bandOf(y) || shut(a) - shut(b) || x - y; };
-    const text = (p: ParkIndex) => plain(`${p.name} ${p.short} ${p.state} ${p.flagship.join(" ")} ${species?.[p.slug] ?? ""}`);
+    // " gir national park gujarat ...": a word fits when a name starts with it. "sher" must not find "kingfisher".
+    const text = new Map(words.length ? parks.map((p) => [p.slug, ` ${plain(`${p.name} ${p.short} ${p.state} ${p.flagship.join(" ")} ${species?.[p.slug] ?? ""}`)}`]) : []);
+    const starts = (p: ParkIndex) => words.every((w) => text.get(p.slug)!.includes(` ${w}`));
+    // People also write "nalsarovar" for Nal Sarovar, or remember only the middle of a name.
+    const joined = words.join(""), inside = (p: ParkIndex) => words.every((w) => text.get(p.slug)!.includes(w)) || (joined.length > 3 && plain(`${p.name} ${p.short}`).replaceAll(" ", "").includes(joined));
+    const fits = parks.some(starts) ? (p: ParkIndex) => starts(p) || (joined.length > 3 && plain(p.short).replaceAll(" ", "").startsWith(joined)) : inside;
     return parks
       .filter((p) => (!only || (p.access !== "no_visits" && p.access !== "unclear")) &&
         (!f.state || p.state === f.state) && (!f.forest || p.forest_types.includes(f.forest)) && (!f.type || p.type === f.type) &&
-        (!f.animal || p.animals[f.animal]) && (!words.length || words.every((w) => text(p).includes(w))))
+        (!f.animal || p.animals[f.animal]) && (!words.length || fits(p)))
       .sort((a, b) => (from ? byDistance(a, b) : 0) || STATUS_RANK[status(b, month)] - STATUS_RANK[status(a, month)] || (f.animal ? CHANCE_RANK[b.animals[f.animal]] - CHANCE_RANK[a.animals[f.animal]] : 0) || knownRank(a.slug) - knownRank(b.slug) || a.short.localeCompare(b.short));
   }, [parks, needle, species, f, month, only, from, far]);
   const groups = useMemo(() => {
@@ -183,7 +191,7 @@ export default function Explorer({ parks, his, official }: { parks: ParkIndex[];
                 <p>{card.state}. {card.flagship.join(", ")}</p>
                 {from && <p className="far">{cap(away(far.get(card.slug)!))} from {from.city ?? "you"}</p>}
                 <YearStrip park={card} month={month} />
-                {card.access === "no_visits" ? <p className="say t-never">Not open to visitors</p> : month > 0 && <p className={`say t-${status(card, month)}`}>{MONTHS_LONG[month - 1]}: {say(card, month).toLowerCase()}{status(card, month) === "part" ? `, only ${card.partly_open!.what}` : ""}</p>}
+                {card.access === "no_visits" ? <p className="say t-never">Not open to visitors</p> : month > 0 && <p className={`say t-${status(card, month)}`}>{MONTHS_LONG[month - 1]}: {say(card, month).toLowerCase()}{status(card, month) === "part" ? `, only ${card.partly_open!.what.replace(/,$/, "")}` : ""}</p>}
               </div>
               <div className="card-foot">
                 <Link className="btn" href={`/parks/${card.slug}`} prefetch={false} onClick={remember}>Open the guide<Opening /></Link>
@@ -240,8 +248,9 @@ export default function Explorer({ parks, his, official }: { parks: ParkIndex[];
           <span><strong>{shown.length}</strong> {filtered || from ? (shown.length === 1 ? "place" : "places") : `guides to ${official[0]} national parks and ${official[1]} sanctuaries`}{from ? ", nearest first" : month ? `, best in ${MONTHS_LONG[month - 1]} first` : ""}</span>
           {filtered && <button className="link" onClick={() => { setF(NONE); setOnly(false); setActive(null); }}>Clear filters</button>}
         </p>
+        <p className="why">No signal in the park? <a href="#save">Save all guides first</a></p>
         {from && shown.length > 0 && <p className="why">Distances are straight lines, so the road is longer. In each group, places {month ? `open in ${MONTHS_LONG[month - 1]}` : "that let visitors in"} come first.</p>}
-        {shown.length === 0 && <p className="empty">No park matches all of those. Remove a filter, or try another name.</p>}
+        {shown.length === 0 && <p className="empty">{!menus && !only ? "No park or animal matches that. Check the spelling, or try the state." : f.q ? "No park matches all of those. Remove a filter, or try another name." : "No park matches all of those. Remove a filter."}</p>}
         {groups.map((g) => g.list.length > 0 && (
           <Fragment key={g.name}>
             {g.name && <h2 className="band">{g.name}</h2>}
@@ -269,7 +278,7 @@ function Pick({ name, label, any, value, options, onChange }: { name: keyof Filt
 function Opening() { return useLinkStatus().pending ? <span className="opening" role="status"> Opening…</span> : null; }
 
 /** So that "Jammu & Kashmir" finds "Jammu and Kashmir", and accents or hyphens do not matter. */
-const plain = (s: string) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/&/g, " and ").replace(/[-–']/g, " ");
+const plain = (s: string) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/&/g, " and ").replace(/['’]/g, "").replace(/[^\p{L}\p{M}\p{N}]+/gu, " ");
 
 /** "Tiger" reads as "tiger" inside a sentence; names like "Asiatic lion" keep their capital. */
 const phrase = (label: string) => (/^(Asian|Asiatic|Himalayan|Great|Nilgiri|Hoolock|Hangul|Sangai)/.test(label) ? label : label.charAt(0).toLowerCase() + label.slice(1));

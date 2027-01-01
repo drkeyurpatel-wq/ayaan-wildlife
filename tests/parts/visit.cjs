@@ -46,4 +46,18 @@ module.exports = ({ test, ok, ready, U, RECORDS }) => {
     for (const slug of ["hemis", "changthang", "karakoram", "kibber", "pin-valley", "chandra-tal", "valley-of-flowers", "gangotri", "singalila", "khangchendzonga"]) ok(at(slug).high_m > 3000, `${slug} has no height`);
     for (const slug of ["valley-of-flowers", "gangotri", "hemis", "sundarbans", "silent-valley"]) ok(at(slug).last_part, `${slug} does not say how you do the last part`);
   });
+  test("visit: a place we say not to go to has no booking steps, and the planner does not call it closed all year", async (p) => {
+    await p.goto(`${U}/plan?park=gulmarg`); await p.selectOption(".plan-form select >> nth=1", "6"); const main = await p.textContent("main");
+    ok(/Do not go to Gulmarg for now/.test(main) && /In most years June is/.test(main) && /Do not book anything yet/.test(main), main.slice(0, 500)); ok(!/What to do, in order|Packing list|is closed in June/.test(main), "still says how to book");
+    await p.goto(`${U}/parks/gulmarg`); const acts = await p.textContent(".actions"); ok(/Choose another park/.test(acts) && !/booking|Plan a trip here|Book on/.test(acts), acts);
+  });
+  test("plan: it starts in the month chosen on the map, and shows the trip you saved", async (p) => {
+    await p.goto(`${U}/`); await ready(p); await p.click(".months button[aria-label=November]"); await p.goto(`${U}/plan?park=gir`); ok((await p.inputValue(".plan-form select >> nth=1")) === "11", "forgot the month");
+    await p.goto(`${U}/trip?stops=gir.2,jawai.1&from=ahmedabad`); await p.waitForSelector("#stops"); await p.goto(`${U}/plan`); await p.waitForSelector(".your-trip"); const line = await p.textContent(".your-trip"); ok(/Gir/.test(line) && /Jawai/.test(line), line); await p.click(".your-trip a"); await p.waitForSelector("#stops");
+  });
+  test("search: one-word park names, Hindi animals, and no letters from the middle of other words", async (p) => {
+    await p.goto(`${U}/`); await ready(p); const first = async (typed) => { await p.fill("[name=q]", typed); await p.waitForTimeout(700); return p.locator(".results .r-name").allTextContents(); };
+    ok((await first("nalsarovar"))[0]?.includes("Nal Sarovar"), "nalsarovar is not found"); const sher = await first("sher"); ok(sher.length && sher.length < 12 && sher[0].includes("Gir"), `sher finds ${sher.length}: ${sher.slice(0, 4)}`); ok((await first("bagh")).length > 30, "bagh finds no tigers"); ok((await first("fisher")).length > 5, "the middle of a name finds nothing");
+    await first("zzzz"); ok(!/filter/.test(await p.textContent(".empty")), "speaks of a filter that is not set"); ok(await p.locator("a[href='#save']").first().isVisible(), "no way to the offline box");
+  });
 };

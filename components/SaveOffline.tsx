@@ -52,9 +52,9 @@ export default function SaveOffline({ slugs }: { slugs: string[] }) {
   };
 
   return (
-    <div className="offline">
+    <div className="offline" id="save">
       <h2>No signal in the park?</h2>
-      <p>Save every guide to this phone before you leave.{here !== null && here > 0 && (here >= total ? ` All ${total} are saved${saved ? `, last on ${saved}` : ""}.` : ` ${here} of ${total} are saved now.`)}</p>
+      <p>Save every guide to this device before you leave. It takes about 10 MB.{here !== null && here > 0 && (here >= total ? ` All ${total} are saved${saved ? `, last on ${saved}` : ""}.` : ` ${here} of ${total} are saved now.`)}</p>
       <p className="row"><button className="btn quiet" onClick={save} disabled={busy}>{here !== null && here >= total ? "Update saved guides" : "Save all guides"}</button><InstallButton /></p>
       <p role="status">{say}</p>
     </div>
