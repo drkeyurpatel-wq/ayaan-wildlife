@@ -48,7 +48,7 @@
       "name": "Sloth Bear",
       "scientific": "Melursus ursinus",
       "iucn": "VU",
-      "sighting_chance": "high"
+      "sighting_chance": "medium"
     },
     {
       "name": "Dhole (Indian Wild Dog)",
@@ -117,6 +117,12 @@
       "sighting_chance": "low"
     },
     {
+      "name": "Barasingha (Swamp Deer)",
+      "scientific": "Rucervus duvaucelii",
+      "iucn": "VU",
+      "sighting_chance": "low"
+    },
+    {
       "name": "Rusty-spotted Cat",
       "scientific": "Prionailurus rubiginosus",
       "iucn": "NT",
@@ -178,6 +184,190 @@
       {
         "name": "Indian Roller",
         "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "House Sparrow",
+        "scientific": "Passer domesticus"
+      },
+      {
+        "name": "Red-vented Bulbul",
+        "scientific": "Pycnonotus cafer"
+      },
+      {
+        "name": "Rock Pigeon",
+        "scientific": "Columba livia"
+      },
+      {
+        "name": "Cattle Egret",
+        "scientific": "Ardea coromanda"
+      },
+      {
+        "name": "Indian Pond Heron",
+        "scientific": "Ardeola grayii"
+      },
+      {
+        "name": "Black Kite",
+        "scientific": "Milvus migrans"
+      },
+      {
+        "name": "Oriental Magpie-Robin",
+        "scientific": "Copsychus saularis"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Purple Sunbird",
+        "scientific": "Cinnyris asiaticus"
+      },
+      {
+        "name": "Common Moorhen",
+        "scientific": "Gallinula chloropus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Red Spurfowl",
+        "scientific": "Galloperdix spadicea"
+      },
+      {
+        "name": "Indian Nightjar",
+        "scientific": "Caprimulgus asiaticus"
+      },
+      {
+        "name": "Small Pratincole",
+        "scientific": "Glareola lactea"
+      },
+      {
+        "name": "Grey Heron",
+        "scientific": "Ardea cinerea"
+      },
+      {
+        "name": "Rose-ringed Parakeet",
+        "scientific": "Psittacula krameri"
+      },
+      {
+        "name": "Plum-headed Parakeet",
+        "scientific": "Psittacula cyanocephala"
+      },
+      {
+        "name": "Spotted Owlet",
+        "scientific": "Athene brama"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Asian Green Bee-eater",
+        "scientific": "Merops orientalis"
+      },
+      {
+        "name": "Painted Stork",
+        "scientific": "Mycteria leucocephala"
+      },
+      {
+        "name": "Common Hoopoe",
+        "scientific": "Upupa epops"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Black Drongo",
+        "scientific": "Dicrurus macrocercus"
+      },
+      {
+        "name": "Rufous Treepie",
+        "scientific": "Dendrocitta vagabunda"
+      },
+      {
+        "name": "Large-billed Crow",
+        "scientific": "Corvus macrorhynchos"
+      },
+      {
+        "name": "House Crow",
+        "scientific": "Corvus splendens"
+      },
+      {
+        "name": "Jungle Babbler",
+        "scientific": "Argya striata"
+      },
+      {
+        "name": "Common Tailorbird",
+        "scientific": "Orthotomus sutorius"
+      },
+      {
+        "name": "Common Myna",
+        "scientific": "Acridotheres tristis"
+      },
+      {
+        "name": "Brahminy Starling",
+        "scientific": "Sturnia pagodarum"
+      },
+      {
+        "name": "Indian Robin",
+        "scientific": "Copsychus fulicatus"
+      },
+      {
+        "name": "Red-wattled Lapwing",
+        "scientific": "Vanellus indicus"
+      },
+      {
+        "name": "Shikra",
+        "scientific": "Tachyspiza badia"
+      },
+      {
+        "name": "Asian Koel",
+        "scientific": "Eudynamys scolopaceus"
+      },
+      {
+        "name": "Greater Coucal",
+        "scientific": "Centropus sinensis"
+      },
+      {
+        "name": "Painted Spurfowl",
+        "scientific": "Galloperdix lunulata"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "Alexandrine Parakeet",
+        "scientific": "Psittacula eupatria"
+      },
+      {
+        "name": "Common Hawk-Cuckoo",
+        "scientific": "Hierococcyx varius"
+      },
+      {
+        "name": "Jungle Owlet",
+        "scientific": "Glaucidium radiatum"
+      },
+      {
+        "name": "Orange-headed Thrush",
+        "scientific": "Geokichla citrina"
+      },
+      {
+        "name": "Common Kingfisher",
+        "scientific": "Alcedo atthis"
+      },
+      {
+        "name": "Pied Kingfisher",
+        "scientific": "Ceryle rudis"
+      },
+      {
+        "name": "Large Grey Babbler",
+        "scientific": "Argya malcolmi"
+      },
+      {
+        "name": "Spotted Dove",
+        "scientific": "Spilopelia chinensis"
       }
     ],
     "migratory": [
@@ -364,7 +554,14 @@
       "https://www.satpuratigerreserve.org/download/Satpura-Bird-Survey-5th-Edition.pdf",
       "https://satpuratigerreserve.org/download/Satpura-Bird-Survey-4th-Edition.pdf",
       "https://www.natureinfocus.in/animals/snapshots-from-satpura-tiger-reserve",
-      "https://tinakhatri.blogspot.com/2022/02/bird-species-and-population-continues.html"
+      "https://tinakhatri.blogspot.com/2022/02/bird-species-and-population-continues.html",
+      "https://d11gbzngntg4t4.cloudfront.net/reports/IND41_report_200311_Unknown_India_Tadoba_Satpura.pdf",
+      "https://satpuranationalpark.com/birds-of-satpura",
+      "https://indiabirdwatching.com/wp-content/uploads/2022/01/Satpura-National-Park.pdf",
+      "https://d11gbzngntg4t4.cloudfront.net/reports/IND45_report_190219_Indias_Satpura_National_Park_A_Naturetrek_Wildlife_Festival.pdf",
+      "https://d11gbzngntg4t4.cloudfront.net/reports/IND45_report_191220_India_Not_Just_Tigers_Satpura_Best_of_Central_India.pdf",
+      "https://satpuratigerreserve.org/avifauna-and-butterflies",
+      "https://d11gbzngntg4t4.cloudfront.net/reports/IND41_report_150324_Unknown_India_Tadoba_Satpura.pdf"
     ]
   },
   "season": {
@@ -389,6 +586,12 @@
       4
     ],
     "weekly_closure": "Wednesday afternoon in the core zones. Buffer zones stay open. The whole reserve closes on Diwali and Holi",
+    "closed_dates": [
+      [
+        "07-01",
+        "09-30"
+      ]
+    ],
     "sources": [
       "https://www.satpuratigerreserve.org/best-time-to-visit",
       "https://www.deccanchronicle.com/nation/madhya-pradesh-to-hike-entry-fees-for-tiger-reserves-and-national-parks-from-october-1-1889258",
@@ -727,5 +930,6 @@
       "kind": "wildlife_sanctuary",
       "name": "Pachmarhi Wildlife Sanctuary"
     }
-  ]
+  ],
+  "last_part": "At Madhai you cross the Denwa river by boat before the safari starts."
 }

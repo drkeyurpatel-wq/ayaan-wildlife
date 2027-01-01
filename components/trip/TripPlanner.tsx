@@ -2,9 +2,10 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { CITIES, whereAmI } from "@/lib/geo";
 import { MONTHS_LONG } from "@/lib/labels";
+import { SITE } from "@/lib/site";
 import {
-  MOST, aboutHours, aboutKm, addDays, capital, cityId, clashes, dateText, dayByDay, fromLink, googleRoute, inIndia, isDate, monthOf, nextSaturday, plural, readyTrips, sortStops, startOf,
-  suggestions, tidyTrip, timetable, toLink, today, totalCost, type Place, type Start, type Timetable, type Trip,
+  LAST_DAY, MOST, TOWNS, aboutHours, aboutKm, addDays, capital, cityId, clashes, dateText, dayByDay, firstDay, forget, fromLink, googleRoute, inIndia, isDate, isPosition, monthOf, nextSaturday, plural, readyTrips,
+  shutOn, sortStops, spanText, startOf, suggestions, tidyTrip, timetable, toLink, today, totalCost, type Place, type Start, type Timetable, type Tip, type Trip,
 } from "@/lib/trip";
 import ParkPicker from "./ParkPicker";
 import RouteMap, { BaseMap } from "./RouteMap";
@@ -12,22 +13,25 @@ import StopList from "./StopList";
 import TripSwitch from "./TripSwitch";
 import "@/app/css/trip.css";
 
-const KEY = "wild-india-trip";
-/** What was there before a change that could hurt, so it can be brought back. */
+const KEY = "wild-india-trip", SCROLL = "wild-india-trip-scroll";
+/** What was there before a change, so it can be brought back. `whole` is a trip that was set aside or cleared: it is kept until someone deals with it. */
 interface Undo { trip: Trip; text: string; button: string; whole?: boolean }
+/** Next keeps its own notes in history.state. Handing them back is what makes the Back button work after the address was tidied. */
+const setAddress = (url: string) => window.history.replaceState(window.history.state, "", url);
 
 export default function TripPlanner({ places }: { places: Place[] }) {
-  const index = useMemo(() => new Map(places.map((p) => [p.slug, p])), [places]);
+  const index = useMemo(() => new Map([...places, ...TOWNS].map((p) => [p.slug, p])), [places]);
   const find = useCallback((slug: string) => index.get(slug), [index]), at = find as (slug: string) => Place;
   const [now, setNow] = useState("");
-  const [trip, setTrip] = useState<Trip | null>(null); // null until we have looked at the phone's memory
+  const [trip, setTrip] = useState<Trip | null>(null); // null until we have looked at this device's memory
   const [guest, setGuest] = useState<Trip | null>(null); // a trip from a link, waiting for an answer
   const [undo, setUndo] = useState<Undo | null>(null);
   const [said, setSaid] = useState("");
+  const focus = useRef(""); // what gets the focus once the next change is on screen
 
-  // First look: the trip kept on this phone, then whatever the address asks for.
+  // First look: the trip kept on this device, then whatever the address asks for.
   useEffect(() => {
-    const day = today(), empty: Trip = { from: "", on: nextSaturday(day), back: true, stops: [], own: false };
+    const day = today(), empty: Trip = { from: "", on: firstDay(day), back: true, stops: [], own: false };
     let mine: Trip | null = null, before: Undo | null = null, form: Partial<Trip> = {};
     try {
       const kept = JSON.parse(localStorage.getItem(KEY) || "{}");
@@ -37,72 +41,112 @@ export default function TripPlanner({ places }: { places: Place[] }) {
       const old = tidyTrip(kept.undo?.trip, find, day);
       if (old && kept.undo.whole) before = { ...kept.undo, trip: old };
     } catch {}
-    const q = new URLSearchParams(window.location.search), shared = q.get("stops") ? fromLink(window.location.search, find, day) : null, extra = q.get("add");
-    let next = mine ?? { ...empty, ...form }, leave = true;
-    if (shared && mine && toLink(shared) !== toLink(mine)) { setGuest(shared); leave = false; } // ask first, and keep the address so a reload asks again
+    // Shared trips come after a #. Older links had a ? and still work.
+    const hash = window.location.hash.includes("stops="), part = hash ? window.location.hash : window.location.search, q = new URLSearchParams(window.location.search);
+    const asks = new URLSearchParams(part.slice(1)).has("stops"), link = asks ? fromLink(part, find, day) : null, shared = link?.trip, extra = q.get("add");
+    let next = mine ?? { ...empty, ...form }, address = "/trip";
+    if (link?.lost) setSaid(link.lost);
+    if (shared && mine && toLink(shared) !== toLink(mine)) { setGuest(shared); address = toLink(shared); } // ask first, and keep the link so a reload asks again
     else if (shared && !mine) next = shared;
-    else if (q.get("stops") && !shared) setSaid("That link holds no parks we know, so it could not be opened.");
+    else if (asks && !shared) setSaid("That link holds no parks we know, so it could not be opened.");
     else if (extra && find(extra)) {
       const name = find(extra)!.short, month = +(q.get("month") ?? 0);
       if (next.stops.some((s) => s.slug === extra)) setSaid(`${name} is already in your trip.`);
-      else if (next.stops.length >= MOST) setSaid(`Your trip already has ${MOST} parks, the most it can hold. Remove one to add ${name}.`);
+      else if (next.stops.length >= MOST) setSaid(`Your trip already has ${MOST} stops, the most it can hold. Remove one to add ${name}.`);
       else {
         // The one-park plan was for a month. Start the new trip in that month too.
-        if (!next.stops.length && month >= 1 && month <= 12 && month !== monthOf(next.on)) { const year = +day.slice(0, 4) + (month < monthOf(day) ? 1 : 0); next = { ...next, on: nextSaturday(addDays(`${year}-${String(month).padStart(2, "0")}-01`, -1)) }; }
+        if (!next.stops.length && month >= 1 && month <= 12 && month !== monthOf(next.on)) { const year = +day.slice(0, 4) + (month < monthOf(day) ? 1 : 0), on = nextSaturday(addDays(`${year}-${String(month).padStart(2, "0")}-01`, -1)); next = { ...next, on: on < empty.on ? empty.on : on }; }
         next = { ...next, stops: [...next.stops, { slug: extra, nights: 2 }] };
         if (!next.own) next.stops = sortStops(next.stops, startOf(next.from), next.back, at);
         setSaid(`${name} was added to your trip.`);
       }
     }
-    if (leave && window.location.search) window.history.replaceState(null, "", "/trip");
+    if (window.location.search || hash) setAddress(address);
     setNow(day); setTrip(next); setUndo(before);
+    // A link pasted while this page is open changes only the part after the #, and then no page is loaded. So load it again.
+    const again = () => { if (window.location.hash.includes("stops=")) window.location.reload(); };
+    window.addEventListener("hashchange", again);
+    return () => window.removeEventListener("hashchange", again);
   }, [find, at]);
   useEffect(() => { if (trip) try { localStorage.setItem(KEY, JSON.stringify({ trip, undo })); } catch {} }, [trip, undo]);
+  useEffect(() => { if (focus.current) { document.querySelector<HTMLElement>(focus.current)?.focus({ preventScroll: true }); focus.current = ""; } }, [trip, guest]);
 
-  /** Every change goes through here. Unless the person chose their own order, the best one is worked out again. */
+  // Coming back from a guide: go to the stop you left from, not to the top.
+  const ready = !!trip;
+  useEffect(() => {
+    if (!ready) return;
+    try { const y = sessionStorage.getItem(SCROLL); sessionStorage.removeItem(SCROLL); if (y && !window.location.hash) requestAnimationFrame(() => window.scrollTo(0, +y)); } catch {}
+  }, [ready]);
+  const leaving = (e: React.MouseEvent) => { if ((e.target as HTMLElement).closest(".route a")) try { sessionStorage.setItem(SCROLL, String(window.scrollY)); } catch {} };
+
+  /** Every change goes through here. Unless the order was chosen by hand, the best one is worked out again.
+      `say` is the message at the foot of the screen. When the number of days changed, it says so. */
   const change = useCallback((part: Partial<Trip>, say = "", before: Undo | null = null) => {
-    setTrip((old) => {
-      const next = { ...old!, ...part };
-      return next.own ? next : { ...next, stops: sortStops(next.stops, startOf(next.from), next.back, at) };
-    });
-    setSaid(say);
-    // "Put it back" is for the last change only. A whole trip that was set aside stays until it is dealt with.
+    let next = { ...trip!, ...part };
+    if (!next.own) next = { ...next, stops: sortStops(next.stops, startOf(next.from), next.back, at) };
+    const days = (t: Trip) => timetable(t, startOf(t.from), at).days;
+    setTrip(next);
+    setSaid(say && before && !before.whole && next.stops.length ? `${say} Your trip is ${days(next) === days(trip!) ? "still" : "now"} ${plural(days(next), "day")}.` : say);
+    // The small undo is for the last change only. A whole trip that was set aside stays until it is dealt with.
     setUndo((u) => before ?? (u?.whole ? u : null));
-  }, [at]);
+  }, [at, trip]);
+  const quiet = useCallback(() => { setSaid(""); setUndo((u) => (u?.whole ? u : null)); }, []);
 
   if (!trip) return <main className="page trip"><Top /><p className="note">Opening your trip.</p></main>;
   const start = startOf(trip.from), slugs = trip.stops.map((s) => s.slug);
-  const open = (t: Trip, say: string) => { change(t, say, trip.stops.length ? { trip, text: "Your earlier trip was set aside.", button: "Bring it back", whole: true } : null); setGuest(null); window.history.replaceState(null, "", "/trip"); };
-  const add = (slug: string) => { const place = at(slug); change({ stops: [...trip.stops, { slug, nights: 2 }] }, `${place.short} was added.`); };
+  const bringBack = () => { focus.current = "#stops"; setTrip(undo!.trip); setUndo(null); setSaid("Your trip is back as it was."); };
+  const open = (t: Trip, say: string) => { focus.current = "#stops"; change(t, say, trip.stops.length ? { trip: forget(trip), text: "Your earlier trip was set aside.", button: "Bring it back", whole: true } : null); setGuest(null); setAddress("/trip"); window.scrollTo(0, 0); };
+  const add = (slug: string, tip?: Tip) => {
+    if (tip) focus.current = ".adding"; // the button that was pressed is gone
+    const nights = tip?.nights ?? 2, stops = [...trip.stops];
+    stops.splice(tip?.to ?? stops.length, 0, { slug, nights });
+    change({ stops }, `${at(slug).short} was added${nights ? "" : " as a day visit"}.`, trip.stops.length ? { trip, text: "", button: "Undo" } : null);
+  };
+  // "Start again" also forgets where the visitor was, in the copy too.
+  const clear = () => { focus.current = "#ready"; change({ ...forget(trip), stops: [], own: false }, "", { trip: forget(trip), text: "Your trip is cleared.", button: "Bring it back", whole: true }); window.scrollTo(0, 0); };
 
   return (
-    <main className="page trip">
+    <main className="page trip" onClickCapture={leaving}>
       <BaseMap />
-      <Top />
-      {guest && <Guest guest={guest} mine={trip} at={at} onOpen={() => open({ ...guest }, "The shared trip is open.")} onKeep={() => { setGuest(null); window.history.replaceState(null, "", "/trip"); setSaid("Your own trip is unchanged."); }} />}
-      <p className={`said${said || undo ? "" : " sr"}`}>
-        <span role="status">{said}</span>{" "}
-        {undo && <span>{undo.text} <button className="link" onClick={() => { setTrip(undo.trip); setUndo(null); setSaid("Your trip is back as it was."); }}>{undo.button}</button>{undo.whole && <button className="link" onClick={() => setUndo(null)}>Forget it</button>}</span>}
-      </p>
+      <Top title={trip.stops.length > 0 && !guest ? `Our trip${start && !isPosition(trip.from) ? ` from ${start.name}` : ""}, ${spanText(trip.on, timetable(trip, start, at).end)}` : undefined} />
+      {guest && said && <p className="aside">{said}</p>}
+      {guest && <Guest guest={guest} mine={trip} at={at} onOpen={() => open({ ...guest }, "The shared trip is open.")} onKeep={() => { focus.current = "#stops"; setGuest(null); setAddress("/trip"); setSaid("Your own trip is unchanged."); }} />}
+      {undo?.whole && !guest && <p className="aside">{undo.text} <button className="link" onClick={bringBack}>{undo.button}</button><button className="link" onClick={() => setUndo(null)}>Forget it</button></p>}
       {!guest && !trip.stops.length && <ReadyMade now={now} find={find} onOpen={(t) => open(t, "The trip is open. Change anything you like.")} />}
       {!guest && !trip.stops.length && <h2 className="own">Or build your own</h2>}
       {!guest && <div className={`trip-grid${trip.stops.length ? "" : " blank"}`}>
         <Basics trip={trip} now={now} start={start} change={change} />
         {trip.stops.length > 0
-          ? <Plan {...{ trip, start, places, at, now, slugs, add, change }} />
+          ? <Plan {...{ trip, start, places, at, now, slugs, add, change, clear, focus }} />
           : <section className="stops"><Adding {...{ trip, start, places, at, slugs, add }} /></section>}
       </div>}
+      <p className="site">Made with {SITE.replace("https://", "")}/trip</p>
+      <Said text={guest ? "" : said} undo={undo && !undo.whole ? { label: undo.button, run: bringBack } : null} onClose={quiet} />
     </main>
   );
 }
 
-const Top = () => <>
+/** The message after a change, at the foot of the screen so that it is seen wherever you are on a long page.
+    It goes away by itself, but not while the pointer or the focus is on it. */
+function Said({ text, undo, onClose }: { text: string; undo: { label: string; run: () => void } | null; onClose: () => void }) {
+  const [held, setHeld] = useState(false);
+  useEffect(() => { if (!text || held) return; const t = setTimeout(onClose, undo ? 20000 : 8000); return () => clearTimeout(t); }, [text, held, !undo, onClose]); // eslint-disable-line react-hooks/exhaustive-deps
+  return (
+    <div className="said" role="status" onPointerEnter={() => setHeld(true)} onPointerLeave={() => setHeld(false)} onFocus={() => setHeld(true)} onBlur={() => setHeld(false)}>
+      {text && <div><span>{text}</span>{undo && <button onClick={() => { setHeld(false); undo.run(); }}>{undo.label}</button>}<button className="shut" aria-label="Close this message" onClick={() => { setHeld(false); onClose(); }}>×</button></div>}
+    </div>
+  );
+}
+
+/** `title` is the heading of the printed sheet. */
+const Top = ({ title }: { title?: string }) => <>
   <TripSwitch here="several" />
   <h1>Plan a trip to several parks</h1>
-  <p className="lede">Choose where you start and the parks you want. You get the best order, a map, and the dates, with a warning if a park is closed. Your trip is kept on this device.</p>
+  {title && <p className="sheet-title">{title}</p>}
+  <p className="lede">Choose where you start and the parks you want. You get the best order, the dates, and a warning if a park is closed.</p>
 </>;
 
-interface Shared { trip: Trip; start: Start | null; places: Place[]; at: (slug: string) => Place; slugs: string[]; add: (slug: string) => void }
+interface Shared { trip: Trip; start: Start | null; places: Place[]; at: (slug: string) => Place; slugs: string[]; add: (slug: string, tip?: Tip) => void }
 type Change = (part: Partial<Trip>, say?: string, before?: Undo | null) => void;
 
 /** Where from, when, and whether to come back. */
@@ -126,63 +170,69 @@ function Basics({ trip, now, start, change }: { trip: Trip; now: string; start: 
         <label className="field"><span>Where from</span>
           <select value={trip.from} onChange={(e) => { setTrouble(""); change({ from: e.target.value }); }}>
             <option value="">Choose a city</option>
-            {trip.from.includes(",") && start && <option value={trip.from}>{capital(start.name)}</option>}
+            {isPosition(trip.from) && start && <option value={trip.from}>{capital(start.name)}</option>}
             {CITIES.map((c) => <option key={c.name} value={cityId(c.name)}>{c.name === c.state ? c.name : `${c.name}, ${c.state}`}</option>)}
           </select>
         </label>
         <button className="link" onClick={here} disabled={asking}>{asking ? "Finding you" : "Use my location"}</button>
       </div>
       <label className="field"><span>Leaving on</span>
-        <input ref={date} type="date" defaultValue={trip.on} min={now} max={addDays(now, 730)} onChange={(e) => { if (isDate(e.target.value) && e.target.value >= now) change({ on: e.target.value }); }} onBlur={(e) => { setTrouble(e.target.value && e.target.value < now ? `That day has passed, so the trip still leaves on ${dateText(trip.on, true)}. Choose today or a later day.` : ""); e.target.value = trip.on; }} />
+        <input ref={date} type="date" defaultValue={trip.on} min={now} max={addDays(now, LAST_DAY)} onChange={(e) => { if (isDate(e.target.value) && e.target.value >= now && e.target.value <= addDays(now, LAST_DAY)) change({ on: e.target.value }); }} onBlur={(e) => { setTrouble(e.target.value && e.target.value < now ? `That day has passed, so the trip still leaves on ${dateText(trip.on, true)}. Choose today or a later day.` : ""); e.target.value = trip.on; }} />
       </label>
       <label className="toggle"><input type="checkbox" checked={trip.back} onChange={(e) => change({ back: e.target.checked })} />Come back to where I started</label>
       {trouble && <p className="trouble" role="alert">{trouble}</p>}
       {!start && trip.stops.length > 0 && <p className="trouble">Choose where you start to see the whole way there and back.</p>}
-      {trip.on < now && <p className="trouble">This trip was for {dateText(trip.on, true)}, which has passed. <button className="link" onClick={() => change({ on: nextSaturday(now) })}>Move it to {dateText(nextSaturday(now), true)}</button></p>}
+      {trip.on < now && <p className="trouble">This trip was for {dateText(trip.on, true)}, which has passed. <button className="link" onClick={() => change({ on: firstDay(now) })}>Move it to {dateText(firstDay(now), true)}</button></p>}
     </section>
   );
 }
 
-function Plan({ trip, start, places, at, now, slugs, add, change }: Shared & { now: string; change: Change }) {
+function Plan({ trip, start, places, at, now, slugs, add, change, clear, focus }: Shared & { now: string; change: Change; clear: () => void; focus: React.RefObject<string> }) {
   const [active, setActive] = useState<string | null>(null);
   const table = useMemo(() => timetable(trip, start, at), [trip, start?.name, at]); // eslint-disable-line react-hooks/exhaustive-deps
   const best = sortStops(trip.stops, start, trip.back, at), spots = trip.stops.map((s) => at(s.slug));
   const slower = Math.round((totalCost(start, spots, trip.back) - totalCost(start, best.map((s) => at(s.slug)), trip.back)) * 2) / 2;
-  const mine = trip.own && best.map((s) => s.slug).join() !== slugs.join();
-  const heading = useRef<HTMLHeadingElement>(null);
+  const towns = spots.filter((p) => p.town).length, parks = spots.length - towns;
+  // With a town to rest in, the order is there for your health. Then "best" by driving hours would be bad advice.
+  const mine = trip.own && !towns && best.map((s) => s.slug).join() !== slugs.join();
 
-  const nights = (slug: string, n: number) => change({ stops: trip.stops.map((s) => (s.slug === slug ? { ...s, nights: n } : s)) }, "");
+  const nights = (slug: string, n: number) => change({ stops: trip.stops.map((s) => (s.slug === slug ? { ...s, nights: n } : s)) });
   const move = (slug: string, to: number) => {
     const stops = trip.stops.filter((s) => s.slug !== slug);
     stops.splice(to, 0, trip.stops.find((s) => s.slug === slug)!);
     change({ stops, own: true }, `${at(slug).short} is now stop ${to + 1} of ${stops.length}.`);
   };
-  const remove = (slug: string) => { change({ stops: trip.stops.filter((s) => s.slug !== slug) }, `${at(slug).short} was removed.`, { trip, text: "", button: "Put it back" }); heading.current?.focus(); };
-  const swap = (slug: string, to: string) => { change({ stops: trip.stops.map((s) => (s.slug === slug ? { ...s, slug: to } : s)) }, `${at(slug).short} was swapped for ${at(to).short}.`, { trip, text: "", button: "Swap it back" }); heading.current?.focus(); };
+  const remove = (slug: string) => {
+    const stops = trip.stops.filter((s) => s.slug !== slug), before: Undo = { trip, text: "", button: "Put it back" };
+    focus.current = stops.length ? "#stops" : "#ready";
+    change({ stops, own: trip.own && stops.length > 1 }, `${at(slug).short} was removed.`, before);
+  };
+  const swap = (slug: string, to: string) => { focus.current = "#stops"; change({ stops: trip.stops.map((s) => (s.slug === slug ? { ...s, slug: to } : s)) }, `${at(slug).short} was swapped for ${at(to).short}.`, { trip, text: "", button: "Swap it back" }); };
 
   return <>
-    <Result {...{ trip, start, at, table, active, change }} />
+    <Result {...{ trip, start, at, table, active, clear }} />
     <section className="stops">
-      <h2 ref={heading} tabIndex={-1}>{plural(trip.stops.length, "park")}, in {mine ? "your own order" : trip.stops.length > 1 ? "the best order" : "one trip"}</h2>
-      {mine && <p className="order">{slower >= 0.5 ? `Your order means ${aboutHours(slower)} more travelling than the best one.` : "Your order takes about as long as the best one."} <button className="btn quiet" onClick={() => change({ own: false }, "The parks are back in the best order.")}>Best order</button></p>}
+      <h2 id="stops" tabIndex={-1}>{plural(parks, "park")}{towns ? ` and ${plural(towns, "town")} to rest in` : mine ? ", in your own order" : parks > 1 ? ", in the best order" : ", in one trip"}</h2>
+      {mine && <p className="order">{slower >= 0.5 ? `Your order means ${aboutHours(slower)} more travelling than the best one.` : "Your order takes about as long as the best one."} <button className="btn quiet" onClick={() => { focus.current = "#stops"; change({ own: false }, "The parks are back in the best order."); }}>Best order</button></p>}
       <StopList {...{ trip, table, start, places, now }} onNights={nights} onMove={move} onRemove={remove} onSwap={swap} onPoint={setActive} />
       <Adding {...{ trip, start, places, at, slugs, add }} />
     </section>
     <section className="days">
       <h2>Day by day</h2>
       <ol>
-        {dayByDay(table, start).map((d, i) => {
-          const shut = d.stop !== null && clashes(table.stays[d.stop]).includes(d.date);
-          return <li key={i}><time dateTime={d.date}>{dateText(d.date)}</time><div><b>{d.title}</b> <span>{d.text}{shut && " A weekly closing day here, so check what is open."}</span></div></li>;
+        {dayByDay(table, start).map((d, i, all) => {
+          const stay = d.stop !== null ? table.stays[d.stop] : null, shut = stay && (stay.place.alert_stop ? "Do not go for now." : shutOn(stay.place, d.date) ? "Closed on this day." : clashes(stay).includes(d.date) ? "A weekly closing day, so check what is open." : "");
+          // A day visit gives two lines for one day. The date is shown once.
+          return <li key={i}><time dateTime={d.date} className={all[i - 1]?.date === d.date ? "same" : undefined}>{dateText(d.date)}</time><div><b>{d.title}</b> <span>{d.text}{shut && <> <strong>{shut}</strong></>}</span></div></li>;
         })}
       </ol>
-      <p className="note">Distances and times are rough, worked out from the map. Roads, weather and breaks change them, so check before you set out.</p>
+      <p className="note">Distances and times are rough. Check the road and the weather before you set out.</p>
     </section>
   </>;
 }
 
 /** The map, the totals, and what to do with the trip. */
-function Result({ trip, start, at, table, active, change }: { trip: Trip; start: Start | null; at: (slug: string) => Place; table: Timetable; active: string | null; change: Change }) {
+function Result({ trip, start, at, table, active, clear }: { trip: Trip; start: Start | null; at: (slug: string) => Place; table: Timetable; active: string | null; clear: () => void }) {
   const [note, setNote] = useState("");
   const [link, setLink] = useState("");
   const stops = useMemo(() => table.stays.map((s) => ({ slug: s.place.slug, name: s.place.short, lat: s.place.lat, lng: s.place.lng })), [table]);
@@ -190,9 +240,9 @@ function Result({ trip, start, at, table, active, change }: { trip: Trip; start:
   const maps = googleRoute(trip, start, at), names = stops.map((s) => s.name);
   useEffect(() => { setNote(""); setLink(""); }, [trip]);
   const share = async () => {
-    const url = window.location.origin + toLink(trip), title = `Trip to ${list(names)}`;
+    const url = window.location.origin + toLink(trip), title = `Trip to ${list(table.stays.filter((s) => !s.place.town).map((s) => s.place.short))}`;
     try { if (navigator.share) { await navigator.share({ title, url }); return; } } catch (e) { if ((e as Error).name === "AbortError") return; }
-    try { await navigator.clipboard.writeText(url); setNote("The link is copied. Paste it into a message to a friend."); } catch { setLink(url); }
+    try { await navigator.clipboard.writeText(url); setNote(`The link is copied. Paste it into a message to a friend.${isPosition(trip.from) ? " It names your nearest city, not where you are." : ""}`); } catch { setLink(url); }
   };
   return (
     <section className="result" aria-labelledby="totals">
@@ -206,11 +256,10 @@ function Result({ trip, start, at, table, active, change }: { trip: Trip; start:
         {maps && <a className="btn" href={maps} target="_blank" rel="noopener">Open the route in Google Maps</a>}
         <button className={maps ? "btn quiet" : "btn"} onClick={share}>Share this trip</button>
         <button className="btn quiet" onClick={() => window.print()}>Print</button>
-        <button className="link" onClick={() => { change({ stops: [], own: false }, "Your trip is cleared.", { trip, text: "", button: "Bring it back", whole: true }); window.scrollTo(0, 0); }}>Start again</button>
+        <button className="link" onClick={clear}>Start again</button>
       </div>
       {!maps && table.flights + table.boats > 0 && <p className="note">Google Maps cannot plan a route to the islands.</p>}
       {maps && trip.stops.length > 4 && <p className="note">On a long trip, Google Maps in a phone&apos;s browser may leave out some stops.</p>}
-      {trip.stops.length === 1 && <p className="note">Add one more park to make a round of it.</p>}
       <p role="status" className="note">{note}</p>
       {link && <label className="field"><span>Copy this link and send it to a friend</span><input type="text" readOnly value={link} onFocus={(e) => e.target.select()} /></label>}
     </section>
@@ -218,16 +267,16 @@ function Result({ trip, start, at, table, active, change }: { trip: Trip; start:
 }
 
 function Adding({ trip, start, places, at, slugs, add }: Shared) {
-  const month = monthOf(trip.on);
-  const tips = useMemo(() => suggestions(trip, start, places, at), [trip, start?.name, places, at]); // eslint-disable-line react-hooks/exhaustive-deps
-  if (trip.stops.length >= MOST) return <p className="full">That makes {MOST} parks, the most a trip can hold. Remove one to add another.</p>;
+  const month = monthOf(trip.on), all = useMemo(() => [...places, ...TOWNS], [places]);
+  const tips: Tip[] = useMemo(() => suggestions(trip, start, places, at), [trip, start?.name, places, at]); // eslint-disable-line react-hooks/exhaustive-deps
+  if (trip.stops.length >= MOST) return <p className="adding full" tabIndex={-1}>That makes {MOST} stops, the most a trip can hold. Remove one to add another.</p>;
   return (
-    <div className="adding">
-      <ParkPicker places={places} taken={slugs} month={month} onPick={add} />
+    <div className="adding" tabIndex={-1}>
+      <ParkPicker places={all} taken={slugs} month={month} onPick={(slug) => add(slug)} />
       {tips.length > 0 && <>
-        <h3>{!trip.stops.length ? `At their best in ${MONTHS_LONG[month - 1]}` : trip.stops.length > 1 ? "Open on your dates, and on the way" : `Open on your dates, and close to ${at(slugs[0]).short}`}</h3>
+        <h3>{!trip.stops.length ? `At their best in ${MONTHS_LONG[month - 1]}` : "Nearby, and open on your dates"}</h3>
         <ul className="tips">{tips.map((t) => (
-          <li key={t.place.slug}><div><b>{t.place.short}</b> <span>{t.text}</span></div><button className="btn quiet" onClick={() => add(t.place.slug)} aria-label={`Add ${t.place.short}`}>Add</button></li>
+          <li key={t.place.slug}><div><b>{t.place.short}</b> <span>{t.text}</span></div><button className="btn quiet" onClick={() => add(t.place.slug, t)} aria-label={`Add ${t.place.short}`}>Add</button></li>
         ))}</ul>
       </>}
     </div>
@@ -243,13 +292,13 @@ function ReadyMade({ now, find, onOpen }: { now: string; find: (slug: string) =>
   if (!all.length) return null;
   return (
     <section className="ready">
-      <h2>Start from a ready-made trip</h2>
+      <h2 id="ready" tabIndex={-1}>Start from a ready-made trip</h2>
       <ul>{all.map((r) => (
         <li key={r.title}>
           <RouteMap small start={r.start} stops={r.stops} legs={r.table.legs} back label="" />
           <div>
             <h3>{r.title}</h3>
-            <p>{list(r.stops.map((s) => s.name))}. {plural(r.table.days, "day")} from {r.start.name}, {aboutKm(r.table.km)}. Leaves {dateText(r.trip.on, true)}.</p>
+            <p>{list(r.table.stays.filter((s) => !s.place.town).map((s) => s.place.short))}. {plural(r.table.days, "day")} from {r.start.name}, {aboutKm(r.table.km)}. Leaves {dateText(r.trip.on, true)}.</p>
             <button className="btn quiet" onClick={() => onOpen(r.trip)} aria-label={`Open this trip: ${r.title}`}>Open this trip</button>
           </div>
         </li>
@@ -260,7 +309,7 @@ function ReadyMade({ now, find, onOpen }: { now: string; find: (slug: string) =>
 
 /** A shared link has been opened, and there is already a trip here. Ask before touching it. */
 function Guest({ guest, mine, at, onOpen, onKeep }: { guest: Trip; mine: Trip; at: (slug: string) => Place; onOpen: () => void; onKeep: () => void }) {
-  const about = (t: Trip) => `${list(t.stops.map((s) => at(s.slug).short))}, leaving ${startOf(t.from) ? `${startOf(t.from)!.name} ` : ""}on ${dateText(t.on, true)}`;
+  const about = (t: Trip) => `${list(t.stops.map((s) => at(s.slug).short))}, leaving ${startOf(t.from) && !isPosition(t.from) ? `${startOf(t.from)!.name} ` : ""}on ${dateText(t.on, true)}`;
   return (
     <section className="guest" aria-labelledby="guest">
       <h2 id="guest">Open the trip in this link?</h2>

@@ -1,3 +1,4 @@
+import AlertNote from "@/components/AlertNote";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -66,7 +67,7 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
       </header>
 
       {way && <p className="alert"><strong>{closed ? "Not open to visitors." : way.status === "permission" ? "You need a permit." : "We could not confirm that visitors are let in."}</strong> {way.note}</p>}
-      {p.alert && <p className="alert"><strong>Check before you go.</strong> {p.alert}</p>}
+      {p.alert && <AlertNote alert={p.alert} stop={p.alert_stop} />}
       {p.high_m && <p className="alert"><strong>The air is thin here.</strong> Visitors go up to about {p.high_m.toLocaleString("en-IN")} metres. Spend two nights lower down first and go up slowly. Ask a doctor before you bring small children, older people or anyone with a heart or lung illness. If someone gets a bad headache, feels sick or cannot catch their breath, go down at once.</p>}
       <dl className="quick">
         <div><dt>Right now</dt><dd><ThisMonth season={{ open_months: p.season.open_months, best_months: p.season.best_months, no_official_closure: p.season.no_official_closure, partly_open: p.season.partly_open, access: way?.status, alert: !!p.alert, alert_stop: p.alert_stop, closed_dates: p.season.closed_dates }} /></dd></div>
@@ -94,7 +95,7 @@ export default async function ParkPage({ params }: { params: Promise<{ slug: str
         <dl className="rows">
           {strip && <div><dt>{p.season.no_official_closure ? "Main season" : "Open"}</dt><dd>{monthList(p.season.open_months)}</dd></div>}
           {!strip && p.season.best_months.length > 0 && <div><dt>Best months</dt><dd>{monthList(p.season.best_months)}, if visitors are let in</dd></div>}
-          {p.season.partly_open && <div><dt>Partly open</dt><dd>{monthList(p.season.partly_open.months)}: only {p.season.partly_open.what}</dd></div>}
+          {p.season.partly_open && <div><dt>Partly open</dt><dd>{monthList(p.season.partly_open.months)}: only {p.season.partly_open.what.replace(/,$/, "")}</dd></div>}
           {closure && <div><dt>{closure}</dt><dd>{p.season.closed_period}</dd></div>}
           {p.season.weekly_closure && <div><dt>Weekly closure</dt><dd>{p.season.weekly_closure}</dd></div>}
         </dl>

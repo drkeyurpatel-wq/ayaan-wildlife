@@ -5,7 +5,7 @@ import type { Track } from "./tracks";
 export type Chance = "high" | "medium" | "low" | "rare" | "known" | "recorded";
 
 export interface Animal { name: string; scientific?: string | null; iucn?: string | null; sighting_chance?: Chance | null }
-export interface Bird { name: string; scientific?: string | null }
+export interface Bird { name: string; scientific?: string | null; /** Only for a headline bird that is hard to see. */ sighting_chance?: Chance | null }
 export interface Migrant extends Bird {
   kind?: string | null; months_present?: number[] | null; comes_from?: string | null; flyway?: string | null;
 }
@@ -61,6 +61,8 @@ export interface Park {
   alert?: string;
   /** The alert tells people not to go for now: a ban, an emergency, violence. The park then shows as "Do not go for now" and is never suggested. */
   alert_stop?: boolean;
+  /** The day by which someone should see whether the warning still holds. Only check-data reads it. */
+  alert_check_by?: string;
   /** How high visitors go or sleep, in metres. Only for places above about 3,000, where the thin air can make people ill. */
   high_m?: number;
   /** How you do the last stretch where no road goes, in one or two sentences: "The road ends at Pulna. You walk about 10 km to Ghangaria." */

@@ -111,7 +111,7 @@
   ],
   "reptiles_and_others": [
     "Large-scaled Pit Viper",
-    "Horsfield's Spiny Lizard",
+    "Anamalai Spiny Lizard",
     "Resplendent Shrub Frog (Raorchestes resplendens, found only on Anamudi)",
     "Red-disc Bushbrown butterfly"
   ],
@@ -161,6 +161,126 @@
       {
         "name": "Indian Scimitar Babbler",
         "scientific": "Pomatorhinus horsfieldii"
+      },
+      {
+        "name": "Broad-tailed Grassbird",
+        "scientific": "Schoenicola platyurus"
+      },
+      {
+        "name": "Indian Yellow Tit",
+        "scientific": "Machlolophus aplonotus"
+      },
+      {
+        "name": "Malabar Grey Hornbill",
+        "scientific": "Ocyceros griseus"
+      },
+      {
+        "name": "Grey-headed Canary-flycatcher",
+        "scientific": "Culicicapa ceylonensis"
+      },
+      {
+        "name": "Long-tailed Shrike",
+        "scientific": "Lanius schach"
+      },
+      {
+        "name": "Dusky Crag Martin",
+        "scientific": "Ptyonoprogne concolor"
+      },
+      {
+        "name": "Bonelli's Eagle",
+        "scientific": "Aquila fasciata"
+      },
+      {
+        "name": "Crested Goshawk",
+        "scientific": "Lophospiza trivirgata"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "White-cheeked Barbet",
+        "scientific": "Psilopogon viridis"
+      },
+      {
+        "name": "Malabar Barbet",
+        "scientific": "Psilopogon malabaricus"
+      },
+      {
+        "name": "Black-rumped Flameback",
+        "scientific": "Dinopium benghalense"
+      },
+      {
+        "name": "Greater Racket-tailed Drongo",
+        "scientific": "Dicrurus paradiseus"
+      },
+      {
+        "name": "Heart-spotted Woodpecker",
+        "scientific": "Hemicircus canente"
+      },
+      {
+        "name": "Large-billed Crow",
+        "scientific": "Corvus macrorhynchos"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Mountain Imperial Pigeon",
+        "scientific": "Ducula badia"
+      },
+      {
+        "name": "Oriental Magpie-Robin",
+        "scientific": "Copsychus saularis"
+      },
+      {
+        "name": "Rufous Babbler",
+        "scientific": "Argya subrufa"
+      },
+      {
+        "name": "Spotted Dove",
+        "scientific": "Spilopelia chinensis"
+      },
+      {
+        "name": "Common Myna",
+        "scientific": "Acridotheres tristis"
+      },
+      {
+        "name": "Greater Coucal",
+        "scientific": "Centropus sinensis"
+      },
+      {
+        "name": "Jungle Myna",
+        "scientific": "Acridotheres fuscus"
+      },
+      {
+        "name": "Streak-throated Woodpecker",
+        "scientific": "Picus xanthopygaeus"
+      },
+      {
+        "name": "Common Hawk-Cuckoo",
+        "scientific": "Hierococcyx varius"
+      },
+      {
+        "name": "Bronzed Drongo",
+        "scientific": "Dicrurus aeneus"
+      },
+      {
+        "name": "Jungle Owlet",
+        "scientific": "Glaucidium radiatum"
+      },
+      {
+        "name": "Common Iora",
+        "scientific": "Aegithina tiphia"
+      },
+      {
+        "name": "Cinereous Tit",
+        "scientific": "Parus cinereus"
+      },
+      {
+        "name": "Brown Fish Owl",
+        "scientific": "Ketupa zeylonensis"
       }
     ],
     "migratory": [
@@ -319,6 +439,50 @@
         ],
         "comes_from": "Central Asia and the Himalayas",
         "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Pallid Harrier",
+        "scientific": "Circus macrourus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Steppes of Kazakhstan and southern Russia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Ashy Drongo",
+        "scientific": "Dicrurus leucophaeus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Verditer Flycatcher",
+        "scientific": "Eumyias thalassinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas",
+        "flyway": "Himalayan altitudinal"
       }
     ],
     "best_birding_months": [
@@ -332,7 +496,13 @@
       "https://datazone.birdlife.org/site/factsheet/eravikulam-national-park-iba-india",
       "https://www.keybiodiversityareas.org/site/factsheet/18242/assessment",
       "https://www.onmanorama.com/lifestyle/news/2020/03/02/new-bird-species-butterflies-munnar-fauna-list-wildlife-survey.html",
-      "https://en.wikipedia.org/wiki/Eravikulam_National_Park"
+      "https://en.wikipedia.org/wiki/Eravikulam_National_Park",
+      "https://ebird.org/printableList?regionCode=L2505459",
+      "https://avibase.bsc-eoc.org/checklist.jsp?list=howardmoore&region=INswkl09",
+      "https://birdforum.net/opus/Munnar",
+      "https://thehindu.com/news/national/kerala/survey-adds-24-new-species-to-munnars-faunal-stock/article69113133.ece",
+      "https://indianbirds.in/pdfs/IB_10_1_Praveen_Nameer_MunnarHills.pdf",
+      "http://keralatourism.org/munnar/avian-life-eravikulam-national-park.php"
     ]
   },
   "season": {
@@ -359,6 +529,12 @@
       5
     ],
     "weekly_closure": null,
+    "closed_dates": [
+      [
+        "02-01",
+        "03-31"
+      ]
+    ],
     "sources": [
       "https://eravikulamnationalpark.in/axTicketRequest.php",
       "https://www.eravikulamnationalpark.in/landing/axRegister.php",

@@ -111,6 +111,11 @@
       "name": "Bengal Slow Loris",
       "scientific": "Nycticebus bengalensis",
       "iucn": "EN"
+    },
+    {
+      "name": "Capped Langur",
+      "scientific": "Trachypithecus pileatus",
+      "iucn": "VU"
     }
   ],
   "reptiles_and_others": [],
@@ -119,7 +124,8 @@
     "resident": [
       {
         "name": "White-winged Duck",
-        "scientific": "Asarcornis scutulata"
+        "scientific": "Asarcornis scutulata",
+        "sighting_chance": "rare"
       },
       {
         "name": "Great Hornbill",

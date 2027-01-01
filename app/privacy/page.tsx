@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = { title: "Privacy policy", description: "Wild India has no accounts, no ads and no trackers. Your journal, trip and choices stay on your phone.", alternates: { canonical: "/privacy" } };
+export const metadata: Metadata = { title: "Privacy policy", description: "Wild India has no accounts, no ads and no trackers. Your journal, trip and choices stay on your device.", alternates: { canonical: "/privacy" } };
 
 export default function Privacy() {
   return (
@@ -9,11 +9,11 @@ export default function Privacy() {
       <h1>Privacy policy</h1>
       <p className="lede">Wild India has no accounts, no ads and no trackers. What you write down stays on your own device, and we never see it. This page is the privacy policy of the Wild India website and app.</p>
       <h2>What is kept on your device</h2>
-      <p>Your journal with its photos, your trip and packing list, and small choices such as the night colours. Your browser also keeps copies of the guides, so they open without signal. None of this is sent to us or to anyone else.</p>
+      <p>Your journal with its photos, your trip and packing list, and small choices such as the night colours. A sighting you have not finished is kept until you close the tab. Your browser also keeps copies of the guides, so they open without signal. None of this is sent to us or to anyone else.</p>
       <p>When you add a photo to the journal, we make a smaller copy and leave out the place stored inside the file. The photo in your gallery does not change.</p>
-      <p>A backup or a picture leaves your phone only when you save it or share it yourself. A backup holds your whole journal, notes included, so share it only with people you trust.</p>
+      <p>A backup or a picture leaves your device only when you save it or share it yourself. A backup holds your whole journal, notes included, so share it only with people you trust.</p>
       <h2>Your location</h2>
-      <p>It is used only if you tap “Near me” or “Use my location”, and your phone asks you first. The distances are worked out on your phone, and your location is not sent to us or to anyone else.</p>
+      <p>It is used only if you tap “Near me” or “Use my location”, and your browser asks you first. The distances are worked out on your device, and your location is not sent to us or to anyone else.</p>
       <p>“Near me” remembers roughly where you are, to about a kilometre, until you stop it or close the app. If a trip starts from your location, that rough place is kept with the trip on your device until you choose a city or start again. A trip that you share gives only the nearest big city. If you open the trip in Google Maps, Google sees where it starts.</p>
       <h2>Who else is involved</h2>
       <ul className="rules">

@@ -87,6 +87,12 @@
       "sighting_chance": "low"
     },
     {
+      "name": "Northern Plains Grey Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": null
+    },
+    {
       "name": "Dhole (Asiatic Wild Dog)",
       "scientific": "Cuon alpinus",
       "iucn": "EN",
@@ -283,6 +289,12 @@
       5
     ],
     "weekly_closure": null,
+    "closed_dates": [
+      [
+        "07-01",
+        "09-30"
+      ]
+    ],
     "sources": [
       "https://kawaltiger.com/tour-booking/",
       "https://telanganatoday.com/jungle-safari-suspended-in-kawal-tiger-reserve-till-september-30",

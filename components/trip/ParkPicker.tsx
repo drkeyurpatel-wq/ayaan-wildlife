@@ -5,7 +5,12 @@ import { say, status } from "@/lib/season";
 import type { Place } from "@/lib/trip";
 
 const MAX = 7;
-const plain = (t: string) => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+const plain = (t: string) => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/&/g, " and ").replace(/[^a-z0-9]+/g, " ").trim();
+/** Other names and everyday spellings. */
+const ALSO: Record<string, string> = {
+  ranthambore: "ranthambhore ranthambhor", sundarbans: "sunderbans sunderban sundarban", gir: "sasan gir forest gir national park", tadoba: "tadoba andhari taroba", bandhavgarh: "bandavgarh bandhavgad", "anamalai-tiger-reserve": "top slip topslip", anamalai: "top slip topslip",
+  "great-himalayan": "ghnp", keoladeo: "bharatpur", corbett: "jim corbett", "little-rann-of-kutch": "wild ass lrk", velavadar: "blackbuck", "valley-of-flowers": "vof", hemis: "rumbak", changthang: "tso moriri korzok hanle", sariska: "sariskha", "nagarhole": "kabini rajiv gandhi",
+};
 
 /** Type a name, choose from the list. Works with a finger, a mouse or the arrow keys and Enter. */
 export default function ParkPicker({ places, taken, month, onPick }: { places: Place[]; taken: string[]; month: number; onPick: (slug: string) => void }) {
@@ -54,7 +59,7 @@ export default function ParkPicker({ places, taken, month, onPick }: { places: P
             // The field keeps the focus, as a screen reader expects of a list like this. So the press must not take it away.
             <li key={p.slug} id={`option-${p.slug}`} role="option" aria-selected={i === at} aria-disabled={has || undefined} onPointerDown={(e) => e.preventDefault()} onClick={() => add(p)} onPointerMove={() => setAt(i)}>
               <span><b>{p.short}</b> {p.state}</span>
-              <small className={`t-${status(p, month)}`}>{has ? "Already in your trip" : say(p, month)}</small>
+              <small className={`t-${p.town ? "any" : status(p, month)}`}>{has ? "Already in your trip" : p.town ? "A town to rest in" : say(p, month)}</small>
             </li>
           );
         })}
@@ -64,16 +69,17 @@ export default function ParkPicker({ places, taken, month, onPick }: { places: P
   );
 }
 
-/** Names that begin with what was typed come first, then any word that does, then the state. Well-known parks lead each group. */
+/** Names that begin with what was typed come first, then names that have every word of it, then the state. Well-known parks lead each group.
+    Spaces and hyphens do not matter: "nalsarovar" finds Nal Sarovar. */
 function search(places: Place[], text: string): Place[] {
-  const t = plain(text.trim());
+  const t = plain(text), words = t.split(" ").filter((w) => w !== "and"), tight = t.replace(/ /g, "");
   if (!t) return [];
   const rank = (p: Place) => {
-    const short = plain(p.short), name = plain(p.name);
-    if (short.startsWith(t)) return 0;
-    if (` ${short} ${name}`.includes(` ${t}`)) return 1;
-    if (t.length > 2 && name.includes(t)) return 2;
-    return plain(p.state).startsWith(t) ? 3 : 9;
+    const short = plain(p.short), names = ` ${short} ${plain(p.name)} ${ALSO[p.slug] ?? ""}`, all = `${names} ${plain(p.state)}`;
+    if (short.startsWith(t) || short.replace(/ /g, "").startsWith(tight)) return 0;
+    if (words.every((w) => names.includes(` ${w}`))) return 1;
+    if (tight.length > 2 && names.replace(/ /g, "").includes(tight)) return 2;
+    return words.every((w) => all.includes(` ${w}`)) ? 3 : 9;
   };
   return places.map((p) => ({ p, n: rank(p) })).filter((x) => x.n < 9).sort((a, b) => a.n - b.n || knownRank(a.p.slug) - knownRank(b.p.slug) || a.p.short.localeCompare(b.p.short)).slice(0, MAX).map((x) => x.p);
 }

@@ -135,6 +135,7 @@
   },
   "season": {
     "open_months": [
+      10,
       11,
       12,
       1,
@@ -153,6 +154,12 @@
       5
     ],
     "weekly_closure": null,
+    "closed_dates": [
+      [
+        "06-16",
+        "10-01"
+      ]
+    ],
     "sources": [
       "https://www.amarujala.com/chhattisgarh/all-tiger-reserves-and-sanctuaries-in-chhattisgarh-closed-from-today-forest-safaris-banned-till-october-1-2026-06-16",
       "https://balrampur.gov.in/en/places-of-interest/",

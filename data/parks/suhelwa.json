@@ -79,9 +79,9 @@
       "sighting_chance": "low"
     },
     {
-      "name": "Northern Plains Gray Langur",
-      "scientific": "Semnopithecus entellus",
-      "iucn": "LC",
+      "name": "Tarai Grey Langur",
+      "scientific": "Semnopithecus hector",
+      "iucn": "NT",
       "sighting_chance": "medium"
     },
     {
@@ -226,6 +226,16 @@
       3
     ],
     "weekly_closure": null,
+    "closed_dates": [
+      [
+        "06-16",
+        "11-14"
+      ],
+      [
+        "12-25",
+        "01-05"
+      ]
+    ],
     "sources": [
       "https://shravasti.nic.in/hi/%E0%A4%AE%E0%A5%81%E0%A4%96%E0%A5%8D%E0%A4%AF-%E0%A4%86%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%A3/",
       "https://balrampur.nic.in/places-of-interest/"

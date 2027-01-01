@@ -86,6 +86,12 @@
       "sighting_chance": "low"
     },
     {
+      "name": "Northern Plains Grey Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": null
+    },
+    {
       "name": "Bengal Tiger",
       "scientific": "Panthera tigris tigris",
       "iucn": "EN",
@@ -154,6 +160,12 @@
       3
     ],
     "weekly_closure": "Wednesday, under a 2023 state rule. Check that it still applies before you book.",
+    "closed_dates": [
+      [
+        "07-01",
+        "09-30"
+      ]
+    ],
     "sources": [
       "https://www.etvbharat.com/hi/!state/bundis-ramgarh-tiger-reserve-will-remain-open-even-during-monsoon-tourists-will-be-able-to-do-sighting-in-the-buffer-zone-rajasthan-news-rjs25062900689",
       "https://www.aajtak.in/rajasthan/story/alwar-all-tiger-reserves-closed-for-3-months-from-1-july-2026-lcln-strc-2591949-2026-07-01",

@@ -1,0 +1,49 @@
+// When to go, and when not to: closed days, stop signs, heights and the last part of the way.
+const fs = require("node:fs"), os = require("node:os"), path = require("node:path"), { spawnSync } = require("node:child_process");
+const ROOT = path.join(__dirname, "../..");
+
+module.exports = ({ test, ok, ready, U, RECORDS }) => {
+  const at = (slug) => RECORDS.find((r) => r.slug === slug);
+  /** True when the park is shut on that day ("06-16") every year. */
+  const shut = (slug, d) => at(slug).season.closed_dates.some(([a, b]) => (a <= b ? d >= a && d <= b : d >= a || d <= b));
+  /** Runs the data check on a copy of the data, after spoiling one record. */
+  const check = (slug, spoil) => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), "parks-"));
+    try {
+      fs.cpSync(path.join(ROOT, "data"), path.join(dir, "data"), { recursive: true }); fs.symlinkSync(path.join(ROOT, "public"), path.join(dir, "public"));
+      const file = path.join(dir, "data/parks", `${slug}.json`), p = JSON.parse(fs.readFileSync(file, "utf8"));
+      spoil(p); fs.writeFileSync(file, JSON.stringify(p));
+      const run = spawnSync(process.execPath, [path.join(ROOT, "scripts/check-data.mjs")], { cwd: dir, encoding: "utf8" });
+      return { passed: run.status === 0, said: run.stdout };
+    } finally { fs.rmSync(dir, { recursive: true }); }
+  };
+
+  test("visit: the exact closed days are right, first and last day included", async () => {
+    for (const [slug, open, closed] of [["girnar", ["06-15", "10-16"], ["06-16", "10-15"]], ["kanha", ["06-30", "10-01"], ["07-01", "09-30"]], ["suhelwa", ["12-24", "01-06", "06-15", "11-15"], ["12-25", "01-01", "01-05", "06-16", "11-14"]], ["pawalgarh", ["06-30", "10-15"], ["07-01", "10-14"]], ["bor", ["06-14", "10-01"], ["06-15", "09-30"]]]) {
+      for (const d of open) ok(!shut(slug, d), `${slug} should be open on ${d}`);
+      for (const d of closed) ok(shut(slug, d), `${slug} should be shut on ${d}`);
+    }
+    ok(at("corbett").season.closed_dates.length === 0, "part of Corbett is open all year, so it has no closed days for the whole park");
+  });
+  test("visit: the data check fails when closed days or a stop sign go missing", async () => {
+    ok(check("girnar", () => {}).passed, "the real data should pass");
+    for (const [slug, spoil, word] of [["girnar", (p) => delete p.season.closed_dates, /names days/], ["girnar", (p) => { p.season.closed_dates = [["06-31", "10-15"]]; }, /list of pairs/], ["girnar", (p) => { p.season.closed_dates = [["06-16", "10-31"]]; }, /shuts every day/], ["keibul-lamjao", (p) => delete p.alert_stop, /all of Manipur/], ["parasnath", (p) => delete p.alert, /needs an alert/], ["hemis", (p) => { p.high_m = 300; }, /high_m/]]) {
+      const r = check(slug, spoil); ok(!r.passed && word.test(r.said), `a spoiled ${slug} got through: ${word}`);
+    }
+  });
+  test("visit: every park in Manipur says do not go for now, in the list and on its page", async (p) => {
+    const all = RECORDS.filter((r) => r.state === "Manipur"); ok(all.length >= 9 && all.every((r) => r.alert && r.alert_stop), "a Manipur park has no stop sign");
+    await p.goto(`${U}/?q=${encodeURIComponent("Keibul Lamjao")}`); await ready(p);
+    const row = p.locator(".results li", { has: p.locator("a[href='/parks/keibul-lamjao']") }); ok(/Do not go for now/.test(await row.first().textContent()), "the list still suggests Keibul Lamjao");
+    await p.goto(`${U}/parks/keibul-lamjao`); ok(/Do not plan a trip here for now/.test(await p.locator(".alert").first().textContent()), "no warning on the guide");
+  });
+  test("visit: ordinary care is not a stop sign, and winter snow does not hide a summer lake", async (p) => {
+    for (const slug of ["guindy", "gudavi", "sahyadri", "nagarhole", "chandra-tal", "churdhar"]) ok(at(slug).alert && !at(slug).alert_stop, `${slug} should warn, not stop`);
+    for (const slug of ["parasnath", "kishtwar", "thajiwas", "dhauladhar", "galathea-np"]) ok(at(slug).alert_stop, `${slug} should stop`);
+    await p.goto(`${U}/?q=${encodeURIComponent("Parasnath")}`); await ready(p); ok(/Do not go for now/.test(await p.locator(".results li").first().textContent()), "Parasnath is still suggested");
+  });
+  test("visit: high places give their height, and places without a road say how you get in", async () => {
+    for (const slug of ["hemis", "changthang", "karakoram", "kibber", "pin-valley", "chandra-tal", "valley-of-flowers", "gangotri", "singalila", "khangchendzonga"]) ok(at(slug).high_m > 3000, `${slug} has no height`);
+    for (const slug of ["valley-of-flowers", "gangotri", "hemis", "sundarbans", "silent-valley"]) ok(at(slug).last_part, `${slug} does not say how you do the last part`);
+  });
+};

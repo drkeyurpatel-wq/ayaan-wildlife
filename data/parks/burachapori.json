@@ -88,7 +88,8 @@
     "resident": [
       {
         "name": "Bengal Florican",
-        "scientific": "Houbaropsis bengalensis"
+        "scientific": "Houbaropsis bengalensis",
+        "sighting_chance": "rare"
       },
       {
         "name": "Black-necked Stork",
@@ -237,6 +238,12 @@
       3
     ],
     "weekly_closure": null,
+    "closed_dates": [
+      [
+        "05-01",
+        "10-31"
+      ]
+    ],
     "sources": [
       "https://nagaon.assam.gov.in/tourist-place-detail/221"
     ]

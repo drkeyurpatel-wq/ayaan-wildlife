@@ -92,6 +92,12 @@
       "sighting_chance": "low"
     },
     {
+      "name": "Tarai Grey Langur",
+      "scientific": "Semnopithecus hector",
+      "iucn": "NT",
+      "sighting_chance": null
+    },
+    {
       "name": "Asian Elephant",
       "scientific": "Elephas maximus",
       "iucn": "EN",
@@ -243,6 +249,7 @@
       4
     ],
     "weekly_closure": "Tuesday (no jungle safari)",
+    "closed_dates": [],
     "sources": [
       "https://valmikitigerreserve.com/",
       "https://valmikitigerreserve.com/online-booking/",

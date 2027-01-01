@@ -2,7 +2,7 @@
   "slug": "vedanthangal",
   "name": "Vedanthangal Bird Sanctuary",
   "type": "bird_sanctuary",
-  "alert": "The lake is very low this winter and most birds have stayed away. In late December 2026 fewer than 100 birds were reported, against about 14,000 in a normal December. Phone before you make the trip.",
+  "alert": "Phone before you make the trip. In late December 2026 the lake was very low and fewer than 100 birds were reported, against about 14,000 in a normal December.",
   "designations": [
     "Ramsar wetland (No. 2477)",
     "Important Bird Area (BirdLife)"
@@ -134,6 +134,134 @@
       {
         "name": "Indian Pond Heron",
         "scientific": "Ardeola grayii"
+      },
+      {
+        "name": "House Sparrow",
+        "scientific": "Passer domesticus"
+      },
+      {
+        "name": "Brahminy Kite",
+        "scientific": "Haliastur indus"
+      },
+      {
+        "name": "Purple Heron",
+        "scientific": "Ardea purpurea"
+      },
+      {
+        "name": "Great Egret",
+        "scientific": "Ardea alba"
+      },
+      {
+        "name": "Purple-rumped Sunbird",
+        "scientific": "Leptocoma zeylonica"
+      },
+      {
+        "name": "Yellow-billed Babbler",
+        "scientific": "Argya affinis"
+      },
+      {
+        "name": "Great Cormorant",
+        "scientific": "Phalacrocorax carbo"
+      },
+      {
+        "name": "Asian Palm Swift",
+        "scientific": "Cypsiurus balasiensis"
+      },
+      {
+        "name": "White-browed Bulbul",
+        "scientific": "Pycnonotus luteolus"
+      },
+      {
+        "name": "Coppersmith Barbet",
+        "scientific": "Psilopogon haemacephalus"
+      },
+      {
+        "name": "Yellow-wattled Lapwing",
+        "scientific": "Vanellus malabaricus"
+      },
+      {
+        "name": "Blue-faced Malkoha",
+        "scientific": "Phaenicophaeus viridirostris"
+      },
+      {
+        "name": "Common Moorhen",
+        "scientific": "Gallinula chloropus"
+      },
+      {
+        "name": "Ashy Woodswallow",
+        "scientific": "Artamus fuscus"
+      },
+      {
+        "name": "Pied Cuckoo",
+        "scientific": "Clamator jacobinus"
+      },
+      {
+        "name": "Grey Francolin",
+        "scientific": "Ortygornis pondicerianus"
+      },
+      {
+        "name": "Black-winged Stilt",
+        "scientific": "Himantopus himantopus"
+      },
+      {
+        "name": "Intermediate Egret",
+        "scientific": "Ardea intermedia"
+      },
+      {
+        "name": "Spotted Dove",
+        "scientific": "Spilopelia chinensis"
+      },
+      {
+        "name": "Common Myna",
+        "scientific": "Acridotheres tristis"
+      },
+      {
+        "name": "Spotted Owlet",
+        "scientific": "Athene brama"
+      },
+      {
+        "name": "Greater Coucal",
+        "scientific": "Centropus sinensis"
+      },
+      {
+        "name": "Asian Koel",
+        "scientific": "Eudynamys scolopaceus"
+      },
+      {
+        "name": "Indian Cormorant",
+        "scientific": "Phalacrocorax fuscicollis"
+      },
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      },
+      {
+        "name": "Cattle Egret",
+        "scientific": "Ardea coromanda"
+      },
+      {
+        "name": "House Crow",
+        "scientific": "Corvus splendens"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Cotton Pygmy Goose (Cotton Teal)",
+        "scientific": "Nettapus coromandelianus"
+      },
+      {
+        "name": "Little Grebe",
+        "scientific": "Tachybaptus ruficollis"
+      },
+      {
+        "name": "Bronze-winged Jacana",
+        "scientific": "Metopidius indicus"
+      },
+      {
+        "name": "Pied Kingfisher",
+        "scientific": "Ceryle rudis"
       }
     ],
     "migratory": [
@@ -193,6 +321,96 @@
         ],
         "comes_from": "Central Asia and northern India",
         "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Blue-tailed Bee-eater",
+        "scientific": "Merops philippinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern and eastern India",
+        "flyway": null
+      },
+      {
+        "name": "Wood Sandpiper",
+        "scientific": "Tringa glareola",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Sandpiper",
+        "scientific": "Actitis hypoleucos",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greater Spotted Eagle",
+        "scientific": "Clanga clanga",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Russia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Barn Swallow",
+        "scientific": "Hirundo rustica",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas and northern Asia",
+        "flyway": "Central Asian Flyway"
       }
     ],
     "best_birding_months": [
@@ -202,7 +420,13 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Vedanthangal_Bird_Sanctuary",
-      "https://wlwchennai.tn.gov.in/Vedanthangal_Birds_Sanctuary.html"
+      "https://wlwchennai.tn.gov.in/Vedanthangal_Birds_Sanctuary.html",
+      "https://birdforum.net/opus/Vedanthangal",
+      "https://rufusonline.blogspot.com/2025/12/what-makes-vedanthangal-haven-for.html",
+      "https://hiddenroutes.in/tn/vedanthangal-bird-sanctuary",
+      "https://commons.wikimedia.org/wiki/File:Vedanthangal_Bird_Sanctuary_03.JPG",
+      "https://forgetnotindia.blogspot.com/2014/09/bird-sanctuary-vedanthangal-india.html",
+      "https://web.archive.org/web/20180318164345/http:/datazone.birdlife.org/site/factsheet/vedanthangal-and-karikili-bird-sanctuary-iba-india"
     ]
   },
   "season": {

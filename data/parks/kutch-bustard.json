@@ -87,7 +87,8 @@
     "resident": [
       {
         "name": "Great Indian Bustard",
-        "scientific": "Ardeotis nigriceps"
+        "scientific": "Ardeotis nigriceps",
+        "sighting_chance": "rare"
       },
       {
         "name": "Black Francolin",
@@ -229,6 +230,12 @@
       2
     ],
     "weekly_closure": null,
+    "closed_dates": [
+      [
+        "04-01",
+        "10-31"
+      ]
+    ],
     "sources": [
       "https://forests.gujarat.gov.in/indian-bustard-eng.htm",
       "https://gujarattourism.com/kutch-zone/kutch/naliya---the-great-indian-bustard-sanctuary.html"

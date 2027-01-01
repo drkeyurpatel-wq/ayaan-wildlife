@@ -41,6 +41,12 @@
       "sighting_chance": "low"
     },
     {
+      "name": "Himalayan Grey Langur",
+      "scientific": "Semnopithecus schistaceus",
+      "iucn": "LC",
+      "sighting_chance": null
+    },
+    {
       "name": "Jungle Cat",
       "scientific": "Felis chaus",
       "iucn": "LC",
@@ -109,7 +115,8 @@
       },
       {
         "name": "Western Tragopan",
-        "scientific": "Tragopan melanocephalus"
+        "scientific": "Tragopan melanocephalus",
+        "sighting_chance": "rare"
       },
       {
         "name": "Himalayan Griffon",
@@ -338,5 +345,6 @@
       "kind": "wildlife_sanctuary",
       "name": "Manali Wildlife Sanctuary"
     }
-  ]
+  ],
+  "high_m": 3000
 }

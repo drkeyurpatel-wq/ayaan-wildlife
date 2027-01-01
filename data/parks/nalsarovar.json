@@ -116,6 +116,166 @@
       {
         "name": "Little Grebe",
         "scientific": "Tachybaptus ruficollis"
+      },
+      {
+        "name": "House Crow",
+        "scientific": "Corvus splendens"
+      },
+      {
+        "name": "Large-billed Crow",
+        "scientific": "Corvus macrorhynchos"
+      },
+      {
+        "name": "House Sparrow",
+        "scientific": "Passer domesticus"
+      },
+      {
+        "name": "Common Myna",
+        "scientific": "Acridotheres tristis"
+      },
+      {
+        "name": "Rose-ringed Parakeet",
+        "scientific": "Psittacula krameri"
+      },
+      {
+        "name": "Rock Pigeon",
+        "scientific": "Columba livia"
+      },
+      {
+        "name": "Asian Koel",
+        "scientific": "Eudynamys scolopaceus"
+      },
+      {
+        "name": "Greater Coucal",
+        "scientific": "Centropus sinensis"
+      },
+      {
+        "name": "Jungle Babbler",
+        "scientific": "Argya striata"
+      },
+      {
+        "name": "Asian Green Bee-eater",
+        "scientific": "Merops orientalis"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Common Moorhen",
+        "scientific": "Gallinula chloropus"
+      },
+      {
+        "name": "Black-winged Stilt",
+        "scientific": "Himantopus himantopus"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Red-wattled Lapwing",
+        "scientific": "Vanellus indicus"
+      },
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica"
+      },
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      },
+      {
+        "name": "Crested Lark",
+        "scientific": "Galerida cristata"
+      },
+      {
+        "name": "Purple Sunbird",
+        "scientific": "Cinnyris asiaticus"
+      },
+      {
+        "name": "Red-vented Bulbul",
+        "scientific": "Pycnonotus cafer"
+      },
+      {
+        "name": "White-browed Wagtail",
+        "scientific": "Motacilla maderaspatensis"
+      },
+      {
+        "name": "Baya Weaver",
+        "scientific": "Ploceus philippinus"
+      },
+      {
+        "name": "Glossy Ibis",
+        "scientific": "Plegadis falcinellus"
+      },
+      {
+        "name": "Streak-throated Swallow",
+        "scientific": "Petrochelidon fluvicola"
+      },
+      {
+        "name": "Indian Bushlark",
+        "scientific": "Mirafra erythroptera"
+      },
+      {
+        "name": "Purple Heron",
+        "scientific": "Ardea purpurea"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Brahminy Kite",
+        "scientific": "Haliastur indus"
+      },
+      {
+        "name": "Indian Cormorant",
+        "scientific": "Phalacrocorax fuscicollis"
+      },
+      {
+        "name": "Black Kite",
+        "scientific": "Milvus migrans"
+      },
+      {
+        "name": "Ashy-crowned Sparrow-Lark",
+        "scientific": "Eremopterix griseus"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Wire-tailed Swallow",
+        "scientific": "Hirundo smithii"
+      },
+      {
+        "name": "Black Drongo",
+        "scientific": "Dicrurus macrocercus"
+      },
+      {
+        "name": "Cattle Egret",
+        "scientific": "Ardea coromanda"
+      },
+      {
+        "name": "Indian Pond Heron",
+        "scientific": "Ardeola grayii"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Intermediate Egret",
+        "scientific": "Ardea intermedia"
+      },
+      {
+        "name": "Little Ringed Plover",
+        "scientific": "Thinornis dubius"
+      },
+      {
+        "name": "Little Egret",
+        "scientific": "Egretta garzetta"
       }
     ],
     "migratory": [
@@ -232,6 +392,151 @@
         ],
         "comes_from": "Northern Eurasia and Siberia",
         "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Black-tailed Godwit",
+        "scientific": "Limosa limosa",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Great Crested Grebe",
+        "scientific": "Podiceps cristatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Red-crested Pochard",
+        "scientific": "Netta rufina",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greater Spotted Eagle",
+        "scientific": "Clanga clanga",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Russia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Teal",
+        "scientific": "Anas crecca",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Western Yellow Wagtail",
+        "scientific": "Motacilla flava",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Citrine Wagtail",
+        "scientific": "Motacilla citreola",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia and the Himalaya",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Demoiselle Crane",
+        "scientific": "Grus virgo",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Central Asia / Mongolia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Montagu's Harrier",
+        "scientific": "Circus pygargus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Eastern Europe and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Greylag Goose",
+        "scientific": "Anser anser",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia and Siberia",
+        "flyway": "Central Asian Flyway"
       }
     ],
     "best_birding_months": [
@@ -246,7 +551,10 @@
       "https://rsis.ramsar.org/ris/2078?language=en",
       "https://forests.gujarat.gov.in/nal-sarovar-sanctuary.htm",
       "https://en.wikipedia.org/wiki/Nal_Sarovar_Bird_Sanctuary",
-      "https://www.incredibleindia.gov.in/en/gujarat/ahmedabad/an-avian-affair-at-nal-sarovar"
+      "https://www.incredibleindia.gov.in/en/gujarat/ahmedabad/an-avian-affair-at-nal-sarovar",
+      "https://trendsprouts.com/hotspots/nalsarovar-bird-sanctuary",
+      "https://indiabirdwatching.com/wp-content/uploads/2022/01/Nal-Sarovar-Bird-Sanctuary.pdf",
+      "https://avibase.bsc-eoc.org/checklist.jsp?region=INnwgj08"
     ]
   },
   "season": {
@@ -269,6 +577,12 @@
       2
     ],
     "weekly_closure": null,
+    "closed_dates": [
+      [
+        "06-16",
+        "10-15"
+      ]
+    ],
     "sources": [
       "https://deshgujarat.com/2026/10/07/all-wildlife-sanctuaries-and-national-parks-in-gujarat-to-reopen-for-tourists-on-october-9/",
       "https://deshgujarat.com/2025/06/12/all-sanctuaries-national-parks-in-gujarat-to-remain-shut-for-tourists-during-monsoon/",

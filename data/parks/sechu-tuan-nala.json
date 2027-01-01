@@ -17,7 +17,8 @@
   "area_sq_km": 390.29,
   "established": 1962,
   "summary": "Very remote snow leopard country of glaciers, high pasture and forest in the Pangi valley of Chamba. Snow cuts the valley off for much of the year. It is not clear how visitors are let in, so this is not a trip to plan without local help.",
-  "alert": "All roads in the Pangi valley were closed by heavy snow on 28 December 2026. Do not set out until the district says they are open.",
+  "alert": "Do not set out for now. Heavy snow closed all roads in the Pangi valley on 28 December 2026, and a snow slide blocked the road near Sechu. Wait until the district says the roads are open.",
+  "alert_check_by": "2027-01-08",
   "access": {
     "status": "unclear",
     "note": "We could not confirm whether or how visitors are let in. Ask the forest office in Killar or the Wildlife Division office in Chamba before you travel."
@@ -41,7 +42,8 @@
     {
       "name": "Snow Leopard",
       "scientific": "Panthera uncia",
-      "iucn": "VU"
+      "iucn": "VU",
+      "sighting_chance": "rare"
     },
     {
       "name": "Asiatic (Siberian) Ibex",
@@ -165,5 +167,6 @@
   },
   "rules": [],
   "confidence_notes": "We could not confirm entry rules, fees or places to stay near Sechu. Roads into Pangi depend on snow, and Sach Pass is shut for about seven months a year. Ask in Killar before you commit to the trip. The map point is approximate.",
-  "research_notes": "Centre from the MoEFCC order: northern limit 33°10'N 76°42'E, southern limit 32°49'N 76°35'E, villages Hillu and Twan near 33°00'N 76°36'E; approximate. The KBA point 32.5030, 76.8288 falls near Kugti and is wrong. 390.29 sq km from the national list and the order; a basin study also quotes 216.27 for the catchment. That study puts the forest under Sach range, Pangi division at Killar. 11 villages are inside. Snow leopard: found in the state survey (83 in Himachal). Roads: All India Radio, 28 December 2026, all road links in Pangi closed by snow. Older text says 15 km on foot from Killar to Sechu, but roads have been built since; present state not confirmed. A tour site suggests June to September, kept out of best months because access is unclear. CHECK 1 January 2027: final order S.O. 3193(E), 28 September 2017, read: sanctuary boundary runs 32°50' to 33°11'N and 76°35' to 76°47'E, so the map point moved from 33.00, 76.65 to the middle, 33.01, 76.69. Hillu and Twan lie in the buffer on the west side, not at the centre. Jammu and Kashmir touches the sanctuary. One tour site says no permission is needed; no source given, so access stays unclear. No report after 28 December 2026 that Pangi roads have opened. Confidence note now says the map point is approximate."
+  "research_notes": "Centre from the MoEFCC order: northern limit 33°10'N 76°42'E, southern limit 32°49'N 76°35'E, villages Hillu and Twan near 33°00'N 76°36'E; approximate. The KBA point 32.5030, 76.8288 falls near Kugti and is wrong. 390.29 sq km from the national list and the order; a basin study also quotes 216.27 for the catchment. That study puts the forest under Sach range, Pangi division at Killar. 11 villages are inside. Snow leopard: found in the state survey (83 in Himachal). Roads: All India Radio, 28 December 2026, all road links in Pangi closed by snow. Older text says 15 km on foot from Killar to Sechu, but roads have been built since; present state not confirmed. A tour site suggests June to September, kept out of best months because access is unclear. CHECK 1 January 2027: final order S.O. 3193(E), 28 September 2017, read: sanctuary boundary runs 32°50' to 33°11'N and 76°35' to 76°47'E, so the map point moved from 33.00, 76.65 to the middle, 33.01, 76.69. Hillu and Twan lie in the buffer on the west side, not at the centre. Jammu and Kashmir touches the sanctuary. One tour site says no permission is needed; no source given, so access stays unclear. No report after 28 December 2026 that Pangi roads have opened. Confidence note now says the map point is approximate.",
+  "alert_stop": true
 }

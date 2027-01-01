@@ -76,6 +76,11 @@
       "name": "Indian Wolf",
       "scientific": "Canis lupus pallipes",
       "iucn": "VU"
+    },
+    {
+      "name": "Northern Plains Grey Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC"
     }
   ],
   "reptiles_and_others": [
@@ -105,6 +110,12 @@
       3
     ],
     "weekly_closure": null,
+    "closed_dates": [
+      [
+        "06-16",
+        "11-14"
+      ]
+    ],
     "sources": [
       "https://upecoboard.up.gov.in/en/article/kaimoor-wildlife-sanctuary",
       "https://upecotourism.in/KaimoorWildlife.aspx"

@@ -154,6 +154,170 @@
       {
         "name": "Goliath Heron",
         "scientific": "Ardea goliath"
+      },
+      {
+        "name": "Large-billed Crow",
+        "scientific": "Corvus macrorhynchos"
+      },
+      {
+        "name": "House Sparrow",
+        "scientific": "Passer domesticus"
+      },
+      {
+        "name": "Red-vented Bulbul",
+        "scientific": "Pycnonotus cafer"
+      },
+      {
+        "name": "Rock Pigeon",
+        "scientific": "Columba livia"
+      },
+      {
+        "name": "Black Drongo",
+        "scientific": "Dicrurus macrocercus"
+      },
+      {
+        "name": "Asian Koel",
+        "scientific": "Eudynamys scolopaceus"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Common Kingfisher",
+        "scientific": "Alcedo atthis"
+      },
+      {
+        "name": "Crested Serpent Eagle",
+        "scientific": "Spilornis cheela"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Great Egret",
+        "scientific": "Ardea alba"
+      },
+      {
+        "name": "Little Egret",
+        "scientific": "Egretta garzetta"
+      },
+      {
+        "name": "Black-crowned Night Heron",
+        "scientific": "Nycticorax nycticorax"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Spotted Dove",
+        "scientific": "Spilopelia chinensis"
+      },
+      {
+        "name": "Asian Green Bee-eater",
+        "scientific": "Merops orientalis"
+      },
+      {
+        "name": "Coppersmith Barbet",
+        "scientific": "Psilopogon haemacephalus"
+      },
+      {
+        "name": "Fulvous-breasted Woodpecker",
+        "scientific": "Dendrocopos macei"
+      },
+      {
+        "name": "Intermediate Egret",
+        "scientific": "Ardea intermedia"
+      },
+      {
+        "name": "Oriental Magpie-Robin",
+        "scientific": "Copsychus saularis"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Rose-ringed Parakeet",
+        "scientific": "Psittacula krameri"
+      },
+      {
+        "name": "Greater Coucal",
+        "scientific": "Centropus sinensis"
+      },
+      {
+        "name": "Common Iora",
+        "scientific": "Aegithina tiphia"
+      },
+      {
+        "name": "Small Minivet",
+        "scientific": "Pericrocotus cinnamomeus"
+      },
+      {
+        "name": "Greater Flameback",
+        "scientific": "Chrysocolaptes guttacristatus"
+      },
+      {
+        "name": "Little Heron",
+        "scientific": "Butorides atricapilla"
+      },
+      {
+        "name": "Black-hooded Oriole",
+        "scientific": "Oriolus xanthornus"
+      },
+      {
+        "name": "Grey Heron",
+        "scientific": "Ardea cinerea"
+      },
+      {
+        "name": "Cattle Egret",
+        "scientific": "Ardea coromanda"
+      },
+      {
+        "name": "Indian Pond Heron",
+        "scientific": "Ardeola grayii"
+      },
+      {
+        "name": "Black Kite",
+        "scientific": "Milvus migrans"
+      },
+      {
+        "name": "Oriental Darter",
+        "scientific": "Anhinga melanogaster"
+      },
+      {
+        "name": "Purple Sunbird",
+        "scientific": "Cinnyris asiaticus"
+      },
+      {
+        "name": "Common Myna",
+        "scientific": "Acridotheres tristis"
+      },
+      {
+        "name": "Chestnut-tailed Starling",
+        "scientific": "Sturnia malabarica"
+      },
+      {
+        "name": "Black-rumped Flameback",
+        "scientific": "Dinopium benghalense"
+      },
+      {
+        "name": "Streak-throated Woodpecker",
+        "scientific": "Picus xanthopygaeus"
+      },
+      {
+        "name": "Purple Heron",
+        "scientific": "Ardea purpurea"
       }
     ],
     "migratory": [
@@ -316,6 +480,114 @@
         ],
         "comes_from": "Tibetan Plateau / Central Asia",
         "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Sandpiper",
+        "scientific": "Actitis hypoleucos",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Peregrine Falcon",
+        "scientific": "Falco peregrinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Brown Shrike",
+        "scientific": "Lanius cristatus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and north-east Asia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Common Greenshank",
+        "scientific": "Tringa nebularia",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Taiga Flycatcher",
+        "scientific": "Ficedula albicilla",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberia and north-east Asia",
+        "flyway": null
+      },
+      {
+        "name": "Greenish Warbler",
+        "scientific": "Phylloscopus trochiloides",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Barn Swallow",
+        "scientific": "Hirundo rustica",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalayas and northern Asia",
+        "flyway": "Central Asian Flyway"
       }
     ],
     "best_birding_months": [
@@ -329,7 +601,13 @@
       "https://datazone.birdlife.org/site/factsheet/sundarbans-biosphere-reserve-(national-park)-iba-india",
       "https://worldheritageoutlook.iucn.org/explore-sites/sundarbans",
       "https://www.inkl.com/news/sunderbans-home-to-428-species-of-birds-records-zsi",
-      "https://www.millenniumpost.in/bengal/over-30k-birds-recorded-at-4th-sundarban-bird-festival-645825"
+      "https://www.millenniumpost.in/bengal/over-30k-birds-recorded-at-4th-sundarban-bird-festival-645825",
+      "https://wildindiatravels.com/sundarban-wildlife-trip",
+      "http://birdingasia.org/wp-content/uploads/2012/09/Khan-Sundarbans.pdf",
+      "https://zigzagtours.in/2023/03/16/flora-and-fauna-indian-sundarbans",
+      "https://birdforum.net/threads/masked-finfoot-in-sundarban-bangladesh-february-2025.473126/latest",
+      "https://thesundarbantour.com/birds-of-the-sundarbans",
+      "http://wildbengal.com/admin_wildlife/upload/2389Report%20on%201st%20Sundarban%20Bird%20Festival-2023.pdf"
     ]
   },
   "season": {
@@ -648,5 +926,6 @@
       "kind": "wildlife_sanctuary",
       "name": "West Sunderban Wildlife Sanctuary"
     }
-  ]
+  ],
+  "last_part": "Cars stop at Godkhali. You go on by boat, 15 to 20 km, for 1.5 to 2 hours."
 }

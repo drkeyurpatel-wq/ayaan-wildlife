@@ -16,6 +16,8 @@
   "area_sq_km": 2390,
   "established": 1989,
   "summary": "A huge high-altitude park around the source of the Bhagirathi, from deodar and pine forest up to glaciers and 7,000 m peaks. Most visitors walk the trail from Gangotri to the glacier snout at Gaumukh. The cold-desert Nelong valley, reached by registered vehicle, is good ground for blue sheep and home to snow leopards.",
+  "high_m": 4000,
+  "last_part": "The road ends at Gangotri. You walk 14 km to Bhojbasa and 4 km more to Gaumukh.",
   "forest_types": [
     "montane_temperate",
     "alpine",
@@ -203,6 +205,12 @@
       10
     ],
     "weekly_closure": null,
+    "closed_dates": [
+      [
+        "11-30",
+        "03-31"
+      ]
+    ],
     "sources": [
       "https://newsonair.gov.in/gangotri-national-parks-three-main-entry-gates-closed-for-winter-season-in-uttarakhand/",
       "https://pioneeredge.in/first-winter-tourism-in-nelang-valley-spot-snow-leopards-till-march-31/",

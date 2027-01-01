@@ -7,21 +7,43 @@ export const plain = (s: string) => s.toLowerCase().normalize("NFD").replace(/[\
 
 /** Everyday names that the list itself does not use. */
 const ALSO: Record<string, string> = {
-  nilgai: "blue bull", "indian-peafowl": "peacock peahen", "rhesus-macaque": "monkey", "bonnet-macaque": "monkey", "asian-elephant": "indian elephant", "bengal-tiger": "royal", "mugger-crocodile": "alligator magar",
-  "asiatic-lion": "indian lion", "sloth-bear": "bhalu", chital: "cheetal axis deer", leopard: "panther", "black-kite": "cheel", "rose-ringed-parakeet": "parrot tota", "rock-pigeon": "kabutar",
+  nilgai: "blue bull", "indian-peafowl": "peacock peahen", "asian-elephant": "indian elephant", "bengal-tiger": "royal", "mugger-crocodile": "alligator magar",
+  "asiatic-lion": "indian lion", chital: "cheetal axis deer", leopard: "panther", "rose-ringed-parakeet": "parrot",
+  "jungle-babbler": "seven sisters", "greater-coucal": "crow pheasant", "large-billed-crow": "jungle crow",
 };
+/** The same for a whole family of animals. */
+const FAMILY: [RegExp, string][] = [[/grey langur/i, "hanuman langur"], [/langur|macaque/i, "monkey"], [/flying fox/i, "bat"]];
 
-export interface Findable { key: string; text: string; words: string[] }
-export const findable = (key: string, ...names: (string | undefined)[]): Findable => { const text = plain(names.filter(Boolean).join(" ")); return { key, text, words: text.split(" ") }; };
-export const kindFindable = (k: Kind) => findable(k.id, k.name, ALSO[k.id], k.also, k.sci);
+/** `name` is the name alone, without what stands in brackets. `text` is every everyday name in one line, and `words` the same in pieces. */
+export interface Findable { key: string; name: string; text: string; words: string[]; sci: string[] }
+const bare = (name: string) => plain(name.replace(/\s*\([^)]*\)/g, ""));
+export const findable = (key: string, ...names: (string | undefined)[]): Findable => { const text = plain(names.filter(Boolean).join(" ")); return { key, name: bare(names[0] ?? ""), text, words: text.split(" "), sci: [] }; };
+export const kindFindable = (k: Kind): Findable => ({ ...findable(k.id, k.name, ALSO[k.id], ...FAMILY.map(([family, word]) => (family.test(k.name) ? word : "")), k.also, k.hindi), sci: k.sci ? plain(k.sci).split(" ") : [] });
 
-/** How well it fits: 0 is not at all. The start of the name is best, then the start of a word, then anywhere. */
+/** How well it fits: 0 is not at all. A fiddler crab is a crab and a crab plover is not, so a name that ends with the word comes first.
+    Then the start of the name, whole words, the start of a word, the start of a scientific word, and last the middle of an everyday word. */
 function fit(q: string, f: Findable): number {
-  if (f.text.startsWith(q)) return 4;
+  if (f.name === q || f.name.endsWith(` ${q}`)) return 7;
   const all = q.split(" ");
-  if (all.every((w) => f.words.some((x) => x.startsWith(w)))) return 3;
+  if (f.text.startsWith(q)) return 6;
+  if (all.every((w) => f.words.includes(w))) return 5;
+  const starts = (w: string) => f.words.some((x) => x.startsWith(w));
+  if (all.every(starts)) return 4;
+  // Three letters find too much there: "bat" is the start of Batagur, a turtle.
+  if (all.every((w) => starts(w) || f.sci.some((x) => x === w || (w.length > 3 && x.startsWith(w))))) return 3;
   if (q.length > 2 && f.text.includes(q)) return 2;
   return q.length > 3 && f.text.replace(/ /g, "").includes(q.replace(/ /g, "")) ? 1 : 0;
+}
+
+/** Which kind a whole name stands for, by its name or its other names. A name that two kinds share stands for neither.
+    Hindi names are left out: many are used for several animals. */
+export function nameBook(kinds: Kind[]): Map<string, Kind> {
+  const book = new Map<string, Kind | null>();
+  for (const k of kinds) {
+    const second = k.name.match(/\(([A-Z][^)]*)\)$/)?.[1]; // "Dhole (Wild Dog)", but not "Common Albatross (butterfly)"
+    for (const n of new Set([plain(k.name), bare(k.name), plain(second ?? ""), ...(k.also?.split(", ").map(bare) ?? [])])) if (n) book.set(n, book.has(n) ? null : k);
+  }
+  return new Map([...book].filter((x): x is [string, Kind] => !!x[1]));
 }
 
 /** True when two words differ by no more than `most` letters. */
@@ -39,5 +61,5 @@ export function find(typed: string, list: Findable[]): string[] {
   const hits = list.map((f) => ({ f, n: fit(q, f) })).filter((x) => x.n);
   if (hits.length) return hits.sort((a, b) => b.n - a.n).map((x) => x.f.key);
   const words = q.split(" ").filter((w) => w.length > 3);
-  return words.length ? list.filter((f) => words.every((w) => f.words.some((x) => near(w, x, w.length > 6 ? 2 : 1)))).map((f) => f.key) : [];
+  return words.length ? list.filter((f) => words.every((w) => [...f.words, ...f.sci].some((x) => near(w, x, w.length > 6 ? 2 : 1)))).map((f) => f.key) : [];
 }

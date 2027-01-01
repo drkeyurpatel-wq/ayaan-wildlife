@@ -109,7 +109,8 @@
     "resident": [
       {
         "name": "Western Tragopan",
-        "scientific": "Tragopan melanocephalus"
+        "scientific": "Tragopan melanocephalus",
+        "sighting_chance": "rare"
       },
       {
         "name": "Himalayan Monal",
@@ -142,6 +143,158 @@
       {
         "name": "Himalayan Snowcock",
         "scientific": "Tetraogallus himalayensis"
+      },
+      {
+        "name": "Bar-tailed Treecreeper",
+        "scientific": "Certhia himalayana"
+      },
+      {
+        "name": "Pink-browed Rosefinch",
+        "scientific": "Carpodacus rodochroa"
+      },
+      {
+        "name": "Grey-winged Blackbird",
+        "scientific": "Turdus boulboul"
+      },
+      {
+        "name": "Streaked Laughingthrush",
+        "scientific": "Trochalopteron lineatum"
+      },
+      {
+        "name": "Himalayan Woodpecker",
+        "scientific": "Dendrocopos himalayensis"
+      },
+      {
+        "name": "Great Barbet",
+        "scientific": "Psilopogon virens"
+      },
+      {
+        "name": "Plumbeous Water Redstart",
+        "scientific": "Phoenicurus fuliginosus"
+      },
+      {
+        "name": "White-capped Redstart",
+        "scientific": "Phoenicurus leucocephalus"
+      },
+      {
+        "name": "Brown Dipper",
+        "scientific": "Cinclus pallasii"
+      },
+      {
+        "name": "Crested Kingfisher",
+        "scientific": "Megaceryle lugubris"
+      },
+      {
+        "name": "Yellow-billed Blue Magpie",
+        "scientific": "Urocissa flavirostris"
+      },
+      {
+        "name": "Large-billed Crow",
+        "scientific": "Corvus macrorhynchos"
+      },
+      {
+        "name": "Green-backed Tit",
+        "scientific": "Parus monticolus"
+      },
+      {
+        "name": "Black-throated Tit",
+        "scientific": "Aegithalos concinnus"
+      },
+      {
+        "name": "Black Bulbul",
+        "scientific": "Hypsipetes leucocephalus"
+      },
+      {
+        "name": "Whiskered Yuhina",
+        "scientific": "Yuhina flavicollis"
+      },
+      {
+        "name": "Russet Sparrow",
+        "scientific": "Passer cinnamomeus"
+      },
+      {
+        "name": "Red-billed Blue Magpie",
+        "scientific": "Urocissa erythroryncha"
+      },
+      {
+        "name": "Speckled Wood Pigeon",
+        "scientific": "Columba hodgsonii"
+      },
+      {
+        "name": "Grey Treepie",
+        "scientific": "Dendrocitta formosae"
+      },
+      {
+        "name": "Rock Bunting",
+        "scientific": "Emberiza cia"
+      },
+      {
+        "name": "Snow Partridge",
+        "scientific": "Lerwa lerwa"
+      },
+      {
+        "name": "Red-billed Chough",
+        "scientific": "Pyrrhocorax pyrrhocorax"
+      },
+      {
+        "name": "Coal Tit",
+        "scientific": "Periparus ater"
+      },
+      {
+        "name": "Blue-fronted Redstart",
+        "scientific": "Phoenicurus frontalis"
+      },
+      {
+        "name": "Grey-hooded Warbler",
+        "scientific": "Phylloscopus xanthoschistos"
+      },
+      {
+        "name": "Scaly-bellied Woodpecker",
+        "scientific": "Picus squamatus"
+      },
+      {
+        "name": "Himalayan Bulbul",
+        "scientific": "Pycnonotus leucogenys"
+      },
+      {
+        "name": "Blue Whistling Thrush",
+        "scientific": "Myophonus caeruleus"
+      },
+      {
+        "name": "House Sparrow",
+        "scientific": "Passer domesticus"
+      },
+      {
+        "name": "Spotted Forktail",
+        "scientific": "Enicurus maculatus"
+      },
+      {
+        "name": "White-collared Blackbird",
+        "scientific": "Turdus albocinctus"
+      },
+      {
+        "name": "Common Myna",
+        "scientific": "Acridotheres tristis"
+      },
+      {
+        "name": "Brown-fronted Woodpecker",
+        "scientific": "Dendrocoptes auriceps"
+      },
+      {
+        "name": "Snow Pigeon",
+        "scientific": "Columba leuconota"
+      },
+      {
+        "name": "Slaty-headed Parakeet",
+        "scientific": "Himalayapsitta himalayana"
+      },
+      {
+        "name": "Black-headed Jay",
+        "scientific": "Garrulus lanceolatus"
+      },
+      {
+        "name": "Variegated Laughingthrush",
+        "scientific": "Trochalopteron variegatum"
       }
     ],
     "migratory": [
@@ -260,6 +413,51 @@
         ],
         "comes_from": "Siberia / Central Asia",
         "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Rosefinch",
+        "scientific": "Carpodacus erythrinus",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "The Indian plains and the south",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Lesser Cuckoo",
+        "scientific": "Cuculus poliocephalus",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "The Indian plains and the south",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Grey Wagtail",
+        "scientific": "Motacilla cinerea",
+        "kind": "summer_visitor",
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "comes_from": "The Indian plains and the south",
+        "flyway": "Himalayan altitudinal"
       }
     ],
     "best_birding_months": [
@@ -274,7 +472,13 @@
       "https://greathimalayannationalpark.org/biodiveristy/birds/pheasants-of-great-himalayan-national-park/",
       "https://www.keybiodiversityareas.org/en/site/factsheet/18152",
       "https://datazone.birdlife.org/site/factsheet/great-himalayan-national-park-iba-india",
-      "https://whc.unesco.org/archive/2013/whc13-37com-8B2inf-en.pdf"
+      "https://whc.unesco.org/archive/2013/whc13-37com-8B2inf-en.pdf",
+      "http://wildtales.in/the-great-himalayan-national-park",
+      "https://himalayanecotourism.com/birdwatching-tirthan-valley-ghnp",
+      "https://asianadventures.net/tours/great-himalayan-national-park",
+      "https://avibase.bsc-eoc.org/checklist.jsp?region=INwhhp01",
+      "https://friendsofghnpca.org/birds-of-ghnp",
+      "https://wildlifeofeverywhere.com/explore/place/great-himalayan-national-park-ind"
     ]
   },
   "season": {
@@ -298,6 +502,7 @@
       11
     ],
     "weekly_closure": null,
+    "closed_dates": [],
     "sources": [
       "https://greathimalayannationalpark.org/plan-your-trip/current-weather-conditions-ghnp/",
       "https://greathimalayannationalpark.org/activities/season-based-activities-ghnp/",
@@ -578,5 +783,7 @@
       "name": "Tirthan Wildlife Sanctuary",
       "beyond": true
     }
-  ]
+  ],
+  "high_m": 4000,
+  "last_part": "The park is open only to walkers. From the road near Gushaini it is about 10 km on foot to Rolla."
 }

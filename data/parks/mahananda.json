@@ -78,6 +78,12 @@
       "sighting_chance": "low"
     },
     {
+      "name": "Tarai Grey Langur",
+      "scientific": "Semnopithecus hector",
+      "iucn": "NT",
+      "sighting_chance": null
+    },
+    {
       "name": "Himalayan Serow",
       "scientific": "Capricornis sumatraensis thar",
       "iucn": "VU",
@@ -250,6 +256,12 @@
       4
     ],
     "weekly_closure": null,
+    "closed_dates": [
+      [
+        "06-16",
+        "09-15"
+      ]
+    ],
     "sources": [
       "https://northbengaltourism.com/mahananda-wildlife-sanctuary/",
       "https://offbeatpeak.com/destination/latpanchar-birding-guide/",

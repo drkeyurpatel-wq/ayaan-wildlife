@@ -87,6 +87,12 @@
       "sighting_chance": "low"
     },
     {
+      "name": "Northern Plains Grey Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": null
+    },
+    {
       "name": "Leopard Cat",
       "scientific": "Prionailurus bengalensis",
       "iucn": "LC",
@@ -160,6 +166,126 @@
       {
         "name": "Black-crowned Night Heron",
         "scientific": "Nycticorax nycticorax"
+      },
+      {
+        "name": "Rock Pigeon",
+        "scientific": "Columba livia"
+      },
+      {
+        "name": "Black Kite",
+        "scientific": "Milvus migrans"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Common Kingfisher",
+        "scientific": "Alcedo atthis"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Pied Kingfisher",
+        "scientific": "Ceryle rudis"
+      },
+      {
+        "name": "Little Tern",
+        "scientific": "Sternula albifrons"
+      },
+      {
+        "name": "Little Egret",
+        "scientific": "Egretta garzetta"
+      },
+      {
+        "name": "Greater Coucal",
+        "scientific": "Centropus sinensis"
+      },
+      {
+        "name": "Brahminy Kite",
+        "scientific": "Haliastur indus"
+      },
+      {
+        "name": "Great Egret",
+        "scientific": "Ardea alba"
+      },
+      {
+        "name": "Red-whiskered Bulbul",
+        "scientific": "Pycnonotus jocosus"
+      },
+      {
+        "name": "Indian Pond Heron",
+        "scientific": "Ardeola grayii"
+      },
+      {
+        "name": "Common Myna",
+        "scientific": "Acridotheres tristis"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Red Junglefowl",
+        "scientific": "Gallus gallus"
+      },
+      {
+        "name": "Rose-ringed Parakeet",
+        "scientific": "Psittacula krameri"
+      },
+      {
+        "name": "Spotted Dove",
+        "scientific": "Spilopelia chinensis"
+      },
+      {
+        "name": "Coppersmith Barbet",
+        "scientific": "Psilopogon haemacephalus"
+      },
+      {
+        "name": "Fulvous-breasted Woodpecker",
+        "scientific": "Dendrocopos macei"
+      },
+      {
+        "name": "Black-rumped Flameback",
+        "scientific": "Dinopium benghalense"
+      },
+      {
+        "name": "Black-hooded Oriole",
+        "scientific": "Oriolus xanthornus"
+      },
+      {
+        "name": "Rufous Treepie",
+        "scientific": "Dendrocitta vagabunda"
+      },
+      {
+        "name": "Oriental Magpie-Robin",
+        "scientific": "Copsychus saularis"
+      },
+      {
+        "name": "Purple Sunbird",
+        "scientific": "Cinnyris asiaticus"
+      },
+      {
+        "name": "Indian Pied Myna",
+        "scientific": "Gracupica contra"
+      },
+      {
+        "name": "Chestnut-tailed Starling",
+        "scientific": "Sturnia malabarica"
+      },
+      {
+        "name": "Large-billed Crow",
+        "scientific": "Corvus macrorhynchos"
+      },
+      {
+        "name": "Common Iora",
+        "scientific": "Aegithina tiphia"
+      },
+      {
+        "name": "Lesser Whistling Duck",
+        "scientific": "Dendrocygna javanica"
       }
     ],
     "migratory": [
@@ -346,6 +472,23 @@
         ],
         "comes_from": "Tibetan Plateau / Central Asia",
         "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Sandpiper",
+        "scientific": "Actitis hypoleucos",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
       }
     ],
     "best_birding_months": [
@@ -357,7 +500,9 @@
     "sources": [
       "https://www.outlookindia.com/traveller/ot-getaway-guides/bhitarkanika-national-park/",
       "https://roundglasssustain.com/habitats/bhitarkanika-national-park",
-      "https://apps.odishatourism.gov.in/tour/odisha-bird-watching"
+      "https://apps.odishatourism.gov.in/tour/odisha-bird-watching",
+      "https://indiabirdwatching.com/wp-content/uploads/2022/01/Bhitarkanika-Wildlife-Sanctuary.pdf",
+      "https://wildlifeofeverywhere.com/explore/place/bhitarkanika-national-park-ind"
     ]
   },
   "season": {
@@ -380,6 +525,12 @@
       2
     ],
     "weekly_closure": null,
+    "closed_dates": [
+      [
+        "05-01",
+        "07-31"
+      ]
+    ],
     "sources": [
       "https://odishatourism.gov.in/en/places/bhitarkanika-national-park",
       "https://jungleavengers.com/best-time-to-visit-bhitarkanika/"
@@ -623,5 +774,6 @@
       "kind": "wildlife_sanctuary",
       "name": "Bhitarkanika Wildlife Sanctuary"
     }
-  ]
+  ],
+  "last_part": "You can drive to the Khola gate. From there you see the park by boat. The boat from Chandbali to Khola takes about 2.5 hours."
 }

@@ -43,4 +43,27 @@ module.exports = ({ test, ok, U, RECORDS, COUNT }) => {
       if (/^(Sambar|Nilgai|Sloth Bear|Golden Jackal)$/.test(m.name)) ok(has(c, r.slug, m.name.toLowerCase().replace(" ", "-")), `${m.name} is missing at ${r.slug}`);
     }
   });
+  const kind = (c, id) => c.kinds.find((k) => k.id === id), chance = (c, slug, id) => c.parks[slug]?.c?.[c.kinds.findIndex((k) => k.id === id)];
+  test("tick lists: each park has the right kind of langur", async (p) => {
+    const c = await list(p);
+    for (const [slug, id] of [["gir", "northern-plains-grey-langur"], ["corbett", "tarai-grey-langur"], ["dudhwa", "tarai-grey-langur"], ["bandipur", "black-footed-grey-langur"], ["bandipur", "tufted-grey-langur"], ["wayanad", "nilgiri-langur"], ["hirpora", "kashmir-grey-langur"], ["murlen", "phayres-leaf-monkey"]]) ok(has(c, slug, id), `${id} is missing at ${slug}`);
+    ok(!c.parks.keoladeo.k.some((i) => /langur/i.test(c.kinds[i].name)), "langurs died out in Keoladeo");
+  });
+  test("tick lists: everyday animals and the well known parks' common birds are there", async (p) => {
+    const c = await list(p), birds = (slug) => c.parks[slug].k.filter((i) => c.kinds[i].group === "bird").length;
+    for (const id of ["rock-pigeon", "common-house-gecko", "common-mormon", "honey-bee", "dragonfly", "house-bat", "monocled-cobra", "common-snipe"]) ok(kind(c, id), `${id} is missing`);
+    for (const id of ["indian-peafowl", "white-throated-kingfisher", "asian-openbill", "northern-pintail", "eurasian-coot", "spotted-owlet", "sarus-crane"]) ok(has(c, "keoladeo", id), `${id} is missing at keoladeo`);
+    for (const slug of ["keoladeo", "chilika", "point-calimere", "nalsarovar", "thol", "gir", "kanha", "ranthambore", "kaziranga", "periyar", "silent-valley", "hemis"]) ok(birds(slug) >= 40 && birds(slug) <= 80, `${slug} has ${birds(slug)} birds`);
+  });
+  test("tick lists: animals that are nearly never seen do not say Known for it", async (p) => {
+    const c = await list(p);
+    for (const [slug, id] of [["nannaj-bustard", "great-indian-bustard"], ["kutch-bustard", "great-indian-bustard"], ["sri-lankamalleswara", "jerdons-courser"], ["ghatigaon", "cheetah"], ["lippa-asrang", "snow-leopard"], ["kane", "clouded-leopard"], ["barnadi", "hispid-hare"], ["great-himalayan", "western-tragopan"], ["point-calimere", "spoon-billed-sandpiper"]]) ok(chance(c, slug, id) === "rare", `${id} at ${slug} is ${chance(c, slug, id)}`);
+    ok(chance(c, "satpura", "sloth-bear") === "medium" && chance(c, "satpura", "barasingha") === "low" && has(c, "manas", "barasingha"), "check Satpura and Manas");
+  });
+  test("tick lists: Hindi names and the right track", async (p) => {
+    const c = await list(p), hindi = c.kinds.filter((k) => k.hindi);
+    ok(hindi.length > 110 && !twice(hindi.map((k) => k.hindi)).length, `${hindi.length} Hindi names`);
+    ok(kind(c, "bengal-tiger").hindi === "Bagh" && kind(c, "indian-peafowl").hindi === "Mor", "Bagh or Mor is missing");
+    for (const [id, track] of [["king-cobra", "snake"], ["bengal-monitor", "reptile"], ["blue-mormon", "butterfly"], ["fiddler-crab", "crab"]]) ok(kind(c, id).track === track, `${id} has the track ${kind(c, id).track}`);
+  });
 };

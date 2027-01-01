@@ -134,6 +134,12 @@
       "sighting_chance": "medium"
     },
     {
+      "name": "Northern Plains Grey Langur",
+      "scientific": "Semnopithecus entellus",
+      "iucn": "LC",
+      "sighting_chance": null
+    },
+    {
       "name": "Indian Crested Porcupine",
       "scientific": "Hystrix indica",
       "iucn": "LC",
@@ -201,6 +207,12 @@
       4
     ],
     "weekly_closure": "Wednesday afternoon, going by a state portal notice for Madhya Pradesh tiger reserves. Check your date on the portal",
+    "closed_dates": [
+      [
+        "07-01",
+        "09-30"
+      ]
+    ],
     "sources": [
       "https://www.etvbharat.com/hi/state/sidhi-sanjay-tiger-reserve-gate-open-vehicles-flagged-off-for-jungle-safari-mps26100106393",
       "https://www.mptourism.com/sanjay-dubri-national-park.html",

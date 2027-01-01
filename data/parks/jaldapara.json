@@ -110,7 +110,8 @@
     "resident": [
       {
         "name": "Bengal Florican",
-        "scientific": "Houbaropsis bengalensis"
+        "scientific": "Houbaropsis bengalensis",
+        "sighting_chance": "rare"
       },
       {
         "name": "Indian Peafowl",
@@ -310,6 +311,12 @@
       4
     ],
     "weekly_closure": "Thursday (no jeep or elephant safaris): widely reported, but no official 2026 notice was found",
+    "closed_dates": [
+      [
+        "06-16",
+        "09-15"
+      ]
+    ],
     "sources": [
       "https://offbeatpeak.com/destination/dooars-safari-booking-guide/",
       "https://offbeatpeak.com/destination/dooars-in-monsoon-what-stays-open/",

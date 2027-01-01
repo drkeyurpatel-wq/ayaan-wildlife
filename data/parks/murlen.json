@@ -51,6 +51,12 @@
       "sighting_chance": "low"
     },
     {
+      "name": "Phayre's Leaf Monkey",
+      "scientific": "Trachypithecus phayrei",
+      "iucn": "EN",
+      "sighting_chance": null
+    },
+    {
       "name": "Wild Boar",
       "scientific": "Sus scrofa",
       "iucn": "LC",
@@ -96,7 +102,8 @@
     "resident": [
       {
         "name": "Mrs Hume's Pheasant",
-        "scientific": "Syrmaticus humiae"
+        "scientific": "Syrmaticus humiae",
+        "sighting_chance": "rare"
       },
       {
         "name": "Grey Sibia",

@@ -129,6 +129,142 @@
       {
         "name": "Spot-billed Pelican",
         "scientific": "Pelecanus philippensis"
+      },
+      {
+        "name": "Large-billed Crow",
+        "scientific": "Corvus macrorhynchos"
+      },
+      {
+        "name": "Little Egret",
+        "scientific": "Egretta garzetta"
+      },
+      {
+        "name": "Indian Pond Heron",
+        "scientific": "Ardeola grayii"
+      },
+      {
+        "name": "Red-wattled Lapwing",
+        "scientific": "Vanellus indicus"
+      },
+      {
+        "name": "Jungle Babbler",
+        "scientific": "Argya striata"
+      },
+      {
+        "name": "Black-winged Stilt",
+        "scientific": "Himantopus himantopus"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "White-bellied Sea Eagle",
+        "scientific": "Icthyophaga leucogaster"
+      },
+      {
+        "name": "Lesser Flamingo",
+        "scientific": "Phoeniconaias minor"
+      },
+      {
+        "name": "Little Ringed Plover",
+        "scientific": "Thinornis dubius"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Kentish Plover",
+        "scientific": "Anarhynchus alexandrinus"
+      },
+      {
+        "name": "Eurasian Spoonbill",
+        "scientific": "Platalea leucorodia"
+      },
+      {
+        "name": "Grey Heron",
+        "scientific": "Ardea cinerea"
+      },
+      {
+        "name": "Great Egret",
+        "scientific": "Ardea alba"
+      },
+      {
+        "name": "Little Tern",
+        "scientific": "Sternula albifrons"
+      },
+      {
+        "name": "Western Reef Heron",
+        "scientific": "Egretta gularis"
+      },
+      {
+        "name": "Yellow-billed Babbler",
+        "scientific": "Argya affinis"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Black-necked Stork",
+        "scientific": "Ephippiorhynchus asiaticus"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Asian Koel",
+        "scientific": "Eudynamys scolopaceus"
+      },
+      {
+        "name": "House Crow",
+        "scientific": "Corvus splendens"
+      },
+      {
+        "name": "Intermediate Egret",
+        "scientific": "Ardea intermedia"
+      },
+      {
+        "name": "Asian Openbill",
+        "scientific": "Anastomus oscitans"
+      },
+      {
+        "name": "Cattle Egret",
+        "scientific": "Ardea coromanda"
+      },
+      {
+        "name": "Spotted Dove",
+        "scientific": "Spilopelia chinensis"
+      },
+      {
+        "name": "Red-vented Bulbul",
+        "scientific": "Pycnonotus cafer"
+      },
+      {
+        "name": "Common Myna",
+        "scientific": "Acridotheres tristis"
+      },
+      {
+        "name": "Indian Robin",
+        "scientific": "Copsychus fulicatus"
+      },
+      {
+        "name": "Spotted Owlet",
+        "scientific": "Athene brama"
+      },
+      {
+        "name": "Oriental Magpie-Robin",
+        "scientific": "Copsychus saularis"
+      },
+      {
+        "name": "Asian Green Bee-eater",
+        "scientific": "Merops orientalis"
+      },
+      {
+        "name": "Jungle Myna",
+        "scientific": "Acridotheres fuscus"
       }
     ],
     "migratory": [
@@ -223,7 +359,8 @@
           2
         ],
         "comes_from": "North-east Russia",
-        "flyway": "East Asian–Australasian Flyway"
+        "flyway": "East Asian–Australasian Flyway",
+        "sighting_chance": "rare"
       },
       {
         "name": "Northern Pintail",
@@ -239,6 +376,238 @@
         ],
         "comes_from": "Northern and Central Asia",
         "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gull-billed Tern",
+        "scientific": "Gelochelidon nilotica",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Caspian Tern",
+        "scientific": "Hydroprogne caspia",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Eurasian Wigeon",
+        "scientific": "Mareca penelope",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Garganey",
+        "scientific": "Spatula querquedula",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Marsh Sandpiper",
+        "scientific": "Tringa stagnatilis",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Common Tern",
+        "scientific": "Sterna hirundo",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Broad-billed Sandpiper",
+        "scientific": "Calidris falcinellus",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Northern Russia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Pacific Golden Plover",
+        "scientific": "Pluvialis fulva",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Siberian tundra",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Blue-tailed Bee-eater",
+        "scientific": "Merops philippinus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern and eastern India",
+        "flyway": null
+      },
+      {
+        "name": "Grey Plover",
+        "scientific": "Pluvialis squatarola",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Arctic Siberia",
+        "flyway": "East Asian–Australasian Flyway"
+      },
+      {
+        "name": "Dunlin",
+        "scientific": "Calidris alpina",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Russia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Northern Shoveler",
+        "scientific": "Spatula clypeata",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Tibetan Sand Plover (Lesser Sand Plover)",
+        "scientific": "Anarhynchus atrifrons",
+        "kind": "winter_visitor",
+        "months_present": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "comes_from": "Himalayas and Central Asia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Temminck's Stint",
+        "scientific": "Calidris temminckii",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Arctic Eurasia",
+        "flyway": "Central Asian Flyway"
       }
     ],
     "best_birding_months": [
@@ -250,7 +619,13 @@
     "sources": [
       "https://tnswa.tn.gov.in/pdf/ris_document/Point%20Calimere%20Wildlife%20and%20Bird%20Sanctuary.pdf",
       "https://en.wikipedia.org/wiki/Point_Calimere_Wildlife_and_Bird_Sanctuary",
-      "https://www.socialnews.xyz/2026/12/04/migratory-birds-flock-to-tamil-nadus-kodiakkarai-sanctuary-as-winter-sets-in/"
+      "https://www.socialnews.xyz/2026/12/04/migratory-birds-flock-to-tamil-nadus-kodiakkarai-sanctuary-as-winter-sets-in/",
+      "http://tnswa.org/pdf/brief_document/Point%20Calimere%20Wildlife%20and%20Bird%20Sanctuary.pdf",
+      "https://feralindia.org/sites/default/files/2025-08/WLB_Ali2004_Ptcalimere_Report.pdf",
+      "https://petsanimals-petbird.blogspot.com/2010/01/point-calimere-animal-sanctuary-tamil.html",
+      "https://indianwetlands.in/wp-content/uploads/briefdocuments/Point_Calimere_Wildlife_Sanctuary_1210RIS.pdf",
+      "https://iasgyan.in/daily-current-affairs/birds-throng-vaduvur-udhayamarthandam-and-point-calimere",
+      "http://listbirdsinfo.blogspot.com/2018/02/point-calimere-wildlife-and-bird.html"
     ]
   },
   "season": {

@@ -120,7 +120,8 @@
     "resident": [
       {
         "name": "White-winged Duck",
-        "scientific": "Asarcornis scutulata"
+        "scientific": "Asarcornis scutulata",
+        "sighting_chance": "rare"
       },
       {
         "name": "Great Hornbill",
@@ -280,6 +281,12 @@
       3
     ],
     "weekly_closure": "Trekking in the core area is closed every Tuesday",
+    "closed_dates": [
+      [
+        "06-01",
+        "10-31"
+      ]
+    ],
     "sources": [
       "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-nameri-national-park-to-reopen-on-nov-1",
       "https://x.com/namerinptr?lang=en",
@@ -477,5 +484,6 @@
       "kind": "national_park",
       "name": "Nameri National Park"
     }
-  ]
+  ],
+  "last_part": "Cars stop at Potasali. A small boat takes you over the river, and then you walk for about 3 hours with an armed guard."
 }

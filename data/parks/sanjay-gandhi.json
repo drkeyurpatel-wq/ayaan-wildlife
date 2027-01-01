@@ -108,7 +108,9 @@
     "Russell's Viper",
     "Bamboo Pit Viper",
     "Bengal Monitor",
-    "About 150 kinds of butterflies"
+    "About 150 kinds of butterflies",
+    "Blue Mormon",
+    "Common Jezebel"
   ],
   "birds": {
     "species_count": 251,
@@ -148,6 +150,174 @@
       {
         "name": "Small Minivet",
         "scientific": "Pericrocotus cinnamomeus"
+      },
+      {
+        "name": "Rock Pigeon",
+        "scientific": "Columba livia"
+      },
+      {
+        "name": "Common Moorhen",
+        "scientific": "Gallinula chloropus"
+      },
+      {
+        "name": "Puff-throated Babbler",
+        "scientific": "Pellorneum ruficeps"
+      },
+      {
+        "name": "Mottled Wood Owl",
+        "scientific": "Strix ocellata"
+      },
+      {
+        "name": "Grey Junglefowl",
+        "scientific": "Gallus sonneratii"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Orange-headed Thrush",
+        "scientific": "Geokichla citrina"
+      },
+      {
+        "name": "Spotted Owlet",
+        "scientific": "Athene brama"
+      },
+      {
+        "name": "Golden-fronted Leafbird",
+        "scientific": "Chloropsis aurifrons"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Common Hoopoe",
+        "scientific": "Upupa epops"
+      },
+      {
+        "name": "Coppersmith Barbet",
+        "scientific": "Psilopogon haemacephalus"
+      },
+      {
+        "name": "Malabar Whistling Thrush",
+        "scientific": "Myophonus horsfieldii"
+      },
+      {
+        "name": "Black Drongo",
+        "scientific": "Dicrurus macrocercus"
+      },
+      {
+        "name": "Rufous Treepie",
+        "scientific": "Dendrocitta vagabunda"
+      },
+      {
+        "name": "Crimson-backed Sunbird",
+        "scientific": "Leptocoma minima"
+      },
+      {
+        "name": "Purple-rumped Sunbird",
+        "scientific": "Leptocoma zeylonica"
+      },
+      {
+        "name": "Red-vented Bulbul",
+        "scientific": "Pycnonotus cafer"
+      },
+      {
+        "name": "Jungle Babbler",
+        "scientific": "Argya striata"
+      },
+      {
+        "name": "Common Tailorbird",
+        "scientific": "Orthotomus sutorius"
+      },
+      {
+        "name": "Common Myna",
+        "scientific": "Acridotheres tristis"
+      },
+      {
+        "name": "Common Hawk-Cuckoo",
+        "scientific": "Hierococcyx varius"
+      },
+      {
+        "name": "Brahminy Starling",
+        "scientific": "Sturnia pagodarum"
+      },
+      {
+        "name": "Red Spurfowl",
+        "scientific": "Galloperdix spadicea"
+      },
+      {
+        "name": "Purple Sunbird",
+        "scientific": "Cinnyris asiaticus"
+      },
+      {
+        "name": "Malabar Pied Hornbill",
+        "scientific": "Anthracoceros coronatus"
+      },
+      {
+        "name": "Indian Scimitar Babbler",
+        "scientific": "Pomatorhinus horsfieldii"
+      },
+      {
+        "name": "Bronzed Drongo",
+        "scientific": "Dicrurus aeneus"
+      },
+      {
+        "name": "Yellow-footed Green Pigeon",
+        "scientific": "Treron phoenicopterus"
+      },
+      {
+        "name": "Black-hooded Oriole",
+        "scientific": "Oriolus xanthornus"
+      },
+      {
+        "name": "Stork-billed Kingfisher",
+        "scientific": "Pelargopsis capensis"
+      },
+      {
+        "name": "Common Kingfisher",
+        "scientific": "Alcedo atthis"
+      },
+      {
+        "name": "Brown-headed Barbet",
+        "scientific": "Psilopogon zeylanicus"
+      },
+      {
+        "name": "Common Iora",
+        "scientific": "Aegithina tiphia"
+      },
+      {
+        "name": "Black-naped Monarch",
+        "scientific": "Hypothymis azurea"
+      },
+      {
+        "name": "Common Woodshrike",
+        "scientific": "Tephrodornis pondicerianus"
+      },
+      {
+        "name": "Indian Golden Oriole",
+        "scientific": "Oriolus kundoo"
+      },
+      {
+        "name": "White-bellied Drongo",
+        "scientific": "Dicrurus caerulescens"
+      },
+      {
+        "name": "Changeable Hawk-Eagle",
+        "scientific": "Nisaetus cirrhatus"
+      },
+      {
+        "name": "Ashy Prinia",
+        "scientific": "Prinia socialis"
+      },
+      {
+        "name": "Plain Prinia",
+        "scientific": "Prinia inornata"
+      },
+      {
+        "name": "Indian Pied Myna",
+        "scientific": "Gracupica contra"
       }
     ],
     "migratory": [
@@ -251,6 +421,36 @@
         ],
         "comes_from": "Southern India and Sri Lanka (arrives around the monsoon)",
         "flyway": null
+      },
+      {
+        "name": "Western Crowned Warbler",
+        "scientific": "Phylloscopus occipitalis",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Western Himalaya",
+        "flyway": "Himalayan altitudinal"
+      },
+      {
+        "name": "Indian Paradise Flycatcher",
+        "scientific": "Terpsiphone paradisi",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern and central India",
+        "flyway": null
       }
     ],
     "best_birding_months": [
@@ -263,7 +463,11 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Sanjay_Gandhi_National_Park",
       "https://datazone.birdlife.org/site/factsheet/sanjay-gandhi-national-park-iba-india/text",
-      "https://www.asianage.com/life/more-features/281218/winter-paradise-for-birders.html"
+      "https://www.asianage.com/life/more-features/281218/winter-paradise-for-birders.html",
+      "https://avibase.bsc-eoc.org/checklist.jsp?region=INswmh04",
+      "https://sanjaygandhinationalpark.in/birdwatching-butterflies-sanjay-gandhi-national-park",
+      "https://wildlifeindianews.com/sanjay-gandhi-national-park",
+      "https://en.wikivoyage.org/wiki/Sanjay_Gandhi_National_Park"
     ]
   },
   "season": {

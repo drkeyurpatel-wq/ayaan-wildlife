@@ -58,7 +58,7 @@ export function animalsIn(p: Park): Record<string, Chance> {
   };
   p.mammals.forEach((m) => note(m.name, m.sighting_chance ?? "recorded"));
   p.reptiles_and_others.forEach((n) => note(n, "recorded"));
-  [...p.birds.resident, ...p.birds.migratory].forEach((b) => note(b.name, "recorded"));
+  [...p.birds.resident, ...p.birds.migratory].forEach((b) => note(b.name, b.sighting_chance ?? "recorded"));
   for (const a of ANIMALS) if (out[a.key] === "recorded" && p.flagship_species.some((f) => !CAPTIVE.test(f) && a.match.test(f) && !a.not?.test(f))) out[a.key] = "known";
   return out;
 }

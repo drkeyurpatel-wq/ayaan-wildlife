@@ -1,7 +1,7 @@
 import rules from "@/data/wildlife.json";
 import { CHANCE_RANK } from "./labels";
 import { allParks, shortOf } from "./parks";
-import type { Chance, Park } from "./types";
+import type { Bird, Chance, Park } from "./types";
 import type { Checklist, Kind } from "./wildlife-types";
 
 // The tick lists. Server only: it reads every park record.
@@ -44,8 +44,9 @@ function kindsIn(p: Park): Map<string, Found> {
     }
   };
   p.mammals.forEach((m) => note(m.name, m.sighting_chance));
-  p.birds.resident.forEach((b) => note(b.name));
-  p.birds.migratory.forEach((b) => note(b.name, null, b.months_present ?? []));
+  // A headline bird that is very hard to see has a chance of its own, so that we do not promise it.
+  const birds: (Bird & { months_present?: number[] | null })[] = [...p.birds.resident, ...p.birds.migratory];
+  birds.forEach((b) => note(b.name, b.sighting_chance, b.months_present ?? []));
   p.reptiles_and_others.forEach((t) => note(t));
   for (const id of p.flagship_species.flatMap(flagshipKinds)) { const f = out.get(id); if (f) { f.flagship = true; f.chance ??= "known"; } }
   return out;
@@ -78,7 +79,7 @@ export function checklist(): Checklist {
     parks[p.slug] = { n: shortOf(p), s: p.state, k: rows.map((r) => r.i), ...(c.length && { c: Object.fromEntries(c) }), ...(m.length && { m: Object.fromEntries(m) }) };
   }
   cache = {
-    kinds: ids.map((id) => { const { name, sci, group, track, photo, names = [] } = KINDS[id], also = names.filter((n) => !name.includes(n)).join(" "); return { id, name, ...(sci && { sci }), group, track, ...(photo && { photo }), ...(also && { also }) }; }),
+    kinds: ids.map((id) => { const { name, sci, group, track, photo, hindi, names = [] } = KINDS[id], also = names.filter((n) => !name.includes(n)).join(", "); return { id, name, ...(sci && { sci }), group, track, ...(photo && { photo }), ...(also && { also }), ...(hindi && { hindi }) }; }),
     parks,
   };
   return cache;

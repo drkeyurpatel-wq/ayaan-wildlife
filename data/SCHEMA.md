@@ -123,10 +123,31 @@ If a fact could not be found on the web, the value is `null` — never a guess.
   closing date was found. Those months read "Off season", not "Closed".
 - `season.partly_open` is `{ months, what, until? }`, for months when the park is shut apart from one part of
   it. `what` completes the sentence "Only … can be visited". `until` (YYYY-MM-DD) is for an exception that ends.
+- `season.closed_dates` lists the exact days the main visit is shut every year, as `[["06-16", "10-15"]]`: month and
+  day, first and last day shut, both included. A pair may run over New Year (`["12-25", "01-05"]`). `open_months`
+  cannot say that a park shuts on 15 June, so every park whose season note names days needs this. Use only dates that
+  a source states. If the dates move each year, use the latest official ones. Where sources disagree, use the longer
+  closure. Where a part stays open, `partly_open` names it. An empty list, `[]`, means the note was read and its days
+  are not a yearly closure of the whole visit (one trail, one past event, or only rough dates).
 - `safari.first_step` replaces the planner's first step where "Book the safari first" would be wrong, for
   example when the site sells the entry permit but not the jeep.
 - `alert` is for something that could spoil the trip, such as safaris that have stopped. It is shown at the
   top of the guide and the plan. Use it rarely, and take it out once it no longer holds.
+  Put the most important sentence first, because short cards show only the start. Write dates in full ("on
+  28 December 2026", not "last week" or "this winter"), so that it stays true as the days pass.
+- `alert_stop` is `true` when the alert means "do not go for now": a ban, a closure in force, violence or a disaster.
+  The park then reads "Do not go for now", sorts last and is never suggested, in every month. Leave it out for
+  ordinary care, such as an animal, ticks, low water or a booking rule. Leave it out too when the season already
+  shows the closure and it ends by itself, such as a lake under snow. If a whole state is unsafe, every park in it
+  needs the alert and the stop: see `STOPPED_STATES` in `scripts/check-data.mjs`. Take it out when the danger is over.
+- `alert_check_by` is the day by which to look again at a warning that will not last, such as snow. `npm run
+  check-data` names the ones that are due.
+- Journals remember a park by its slug. Every slug is listed in `data/kept-parks.json` and must stay for good.
+- `high_m` is how high visitors go or sleep, in metres, and not the highest peak. Give it only to places near 3,000 m
+  and above, where thin air can make people ill.
+- `last_part` tells how you do the last stretch where your own car cannot go: on foot, by boat or by forest jeep. One
+  to three short sentences with the distance: "The road ends at Pulna. You walk about 10 km to Ghangaria." Leave it
+  out for an ordinary jeep safari from a gate.
 - `wet_kit` lists what to pack for the water, in place of "Sandals that can get wet".
 - `slots[].in_months` lists month numbers for parks whose times change with the season. Give it to every
   slot when two share a name. `months` stays the wording visitors read.
@@ -166,8 +187,10 @@ when a record names an animal this file does not know, and says what to add.
 
 - `kinds`: one line per kind, by id. `name` is what visitors see. `sci` is the scientific name shown, `sci_too` the
   other ones the records use, and `names` the other common names they use. `group` is `mammal`, `bird`, `reptile`
-  (frogs, toads and newts are here too) or `other` (fish, crabs, butterflies, spiders). `track` is from `lib/tracks.ts`.
-  `photo` is a file in `public/photos`, only where the animal is clear to see.
+  (frogs, toads and newts are here too) or `other` (fish, crabs, butterflies, spiders). `track` is from `lib/tracks.ts`:
+  `snake` for snakes, `crab` for crabs, `butterfly` for butterflies, moths and other insects with wings.
+  `photo` is a file in `public/photos`, only where the animal is clear to see. `hindi` is the everyday Hindi name in
+  English letters (Bagh, Mor). Give it only when a field guide, dictionary or Wikipedia has it, and it is not in `name`.
 - `ids`: every id ever used. Only add to it. **An id never changes**, because journals on people's phones point at it.
   To rename an animal, change its `name` and leave the id alone.
 - `texts`: what each line of `reptiles_and_others` means, as a list of ids. `[]` means no kind: too vague ("Frogs"),
@@ -176,6 +199,11 @@ when a record names an animal this file does not know, and says what to add.
 - `captive_at`: animals that live behind a fence in one park though the record does not say so in the name.
 - `first`: the animals most people hope to see. They lead their group; the rest follow by how many parks have them.
 
+The chance of seeing an animal comes from `sighting_chance` in the park's record. Without one, a headline species says
+"Known for it". That is a promise, so give shy or nearly lost ones `"rare"`: a Snow Leopard, a tragopan, a Great Indian
+Bustard. A bird in `birds` may have a `sighting_chance` too (`high`, `medium`, `low` or `rare`). Only headline birds need it.
+
 A subspecies counts as its species, except where visitors see two different animals: Indian Wolf and Himalayan Wolf,
 Red Fox and Desert Fox. A few kinds stand for a group that visitors know by one name, such as Mudskipper or
-Fan-throated Lizard, and have no scientific name. Do not do this where the list also has a species from that group.
+Fan-throated Lizard, and have no scientific name. Dragonfly, Honey Bee and House Bat are such groups: a family cannot tell the species apart. Do
+not do this where the list also has a species from that group.

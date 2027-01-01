@@ -153,6 +153,198 @@
       {
         "name": "Indian Vulture",
         "scientific": "Gyps indicus"
+      },
+      {
+        "name": "Rock Pigeon",
+        "scientific": "Columba livia"
+      },
+      {
+        "name": "Cattle Egret",
+        "scientific": "Ardea coromanda"
+      },
+      {
+        "name": "Black Kite",
+        "scientific": "Milvus migrans"
+      },
+      {
+        "name": "Purple Sunbird",
+        "scientific": "Cinnyris asiaticus"
+      },
+      {
+        "name": "Common Moorhen",
+        "scientific": "Gallinula chloropus"
+      },
+      {
+        "name": "Painted Sandgrouse",
+        "scientific": "Pterocles indicus"
+      },
+      {
+        "name": "River Tern",
+        "scientific": "Sterna aurantia"
+      },
+      {
+        "name": "Asian Koel",
+        "scientific": "Eudynamys scolopaceus"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Indian Scops Owl",
+        "scientific": "Otus bakkamoena"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Grey Heron",
+        "scientific": "Ardea cinerea"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Jungle Bush Quail",
+        "scientific": "Perdicula asiatica"
+      },
+      {
+        "name": "Common Myna",
+        "scientific": "Acridotheres tristis"
+      },
+      {
+        "name": "Brown Rock Chat",
+        "scientific": "Oenanthe fusca"
+      },
+      {
+        "name": "Pied Kingfisher",
+        "scientific": "Ceryle rudis"
+      },
+      {
+        "name": "Rose-ringed Parakeet",
+        "scientific": "Psittacula krameri"
+      },
+      {
+        "name": "Sirkeer Malkoha",
+        "scientific": "Taccocua leschenaultii"
+      },
+      {
+        "name": "Asian Green Bee-eater",
+        "scientific": "Merops orientalis"
+      },
+      {
+        "name": "Common Hoopoe",
+        "scientific": "Upupa epops"
+      },
+      {
+        "name": "Common Kingfisher",
+        "scientific": "Alcedo atthis"
+      },
+      {
+        "name": "Black Drongo",
+        "scientific": "Dicrurus macrocercus"
+      },
+      {
+        "name": "Crested Bunting",
+        "scientific": "Emberiza lathami"
+      },
+      {
+        "name": "Common Iora",
+        "scientific": "Aegithina tiphia"
+      },
+      {
+        "name": "Great Thick-knee",
+        "scientific": "Esacus recurvirostris"
+      },
+      {
+        "name": "Greater Coucal",
+        "scientific": "Centropus sinensis"
+      },
+      {
+        "name": "Spotted Owlet",
+        "scientific": "Athene brama"
+      },
+      {
+        "name": "Black-headed Ibis",
+        "scientific": "Threskiornis melanocephalus"
+      },
+      {
+        "name": "Coppersmith Barbet",
+        "scientific": "Psilopogon haemacephalus"
+      },
+      {
+        "name": "Indian Spot-billed Duck",
+        "scientific": "Anas poecilorhyncha"
+      },
+      {
+        "name": "Knob-billed Duck (Comb Duck)",
+        "scientific": "Sarkidiornis melanotos"
+      },
+      {
+        "name": "Common Babbler",
+        "scientific": "Argya caudata"
+      },
+      {
+        "name": "Common Woodshrike",
+        "scientific": "Tephrodornis pondicerianus"
+      },
+      {
+        "name": "Jungle Babbler",
+        "scientific": "Argya striata"
+      },
+      {
+        "name": "Common Tailorbird",
+        "scientific": "Orthotomus sutorius"
+      },
+      {
+        "name": "Spotted Dove",
+        "scientific": "Spilopelia chinensis"
+      },
+      {
+        "name": "Laughing Dove",
+        "scientific": "Spilopelia senegalensis"
+      },
+      {
+        "name": "Red-wattled Lapwing",
+        "scientific": "Vanellus indicus"
+      },
+      {
+        "name": "Indian Pond Heron",
+        "scientific": "Ardeola grayii"
+      },
+      {
+        "name": "Yellow-footed Green Pigeon",
+        "scientific": "Treron phoenicopterus"
+      },
+      {
+        "name": "Alexandrine Parakeet",
+        "scientific": "Psittacula eupatria"
+      },
+      {
+        "name": "Brown-headed Barbet",
+        "scientific": "Psilopogon zeylanicus"
+      },
+      {
+        "name": "White-bellied Drongo",
+        "scientific": "Dicrurus caerulescens"
+      },
+      {
+        "name": "Brahminy Starling",
+        "scientific": "Sturnia pagodarum"
+      },
+      {
+        "name": "Large Grey Babbler",
+        "scientific": "Argya malcolmi"
+      },
+      {
+        "name": "Oriental Magpie-Robin",
+        "scientific": "Copsychus saularis"
+      },
+      {
+        "name": "Ashy Prinia",
+        "scientific": "Prinia socialis"
       }
     ],
     "migratory": [
@@ -269,6 +461,35 @@
         ],
         "comes_from": "Southern India / Sri Lanka (comes north to breed in the monsoon)",
         "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Osprey",
+        "scientific": "Pandion haliaetus",
+        "kind": "winter_visitor",
+        "months_present": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Northern Eurasia",
+        "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Gadwall",
+        "scientific": "Mareca strepera",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Siberia and Central Asia",
+        "flyway": "Central Asian Flyway"
       }
     ],
     "best_birding_months": [
@@ -279,7 +500,12 @@
     ],
     "sources": [
       "https://ebird.org/hotspot/L946220",
-      "https://datazone.birdlife.org/site/factsheet/ranthambore-national-park-and-tiger-reserve-iba-india/text"
+      "https://datazone.birdlife.org/site/factsheet/ranthambore-national-park-and-tiger-reserve-iba-india/text",
+      "https://birdforum.net/opus/Ranthambore",
+      "http://exoticbirding.com/india/ranthambore/checklist.html",
+      "https://indianbirdwatching.com/ranthambore_tiger_park.html",
+      "https://d11gbzngntg4t4.cloudfront.net/reports/IND52_report_260202_India_-_Ranthambore,_Bharatpur_&_Chambal.pdf",
+      "https://avibase.bsc-eoc.org/checklist.jsp?__cf_chl_rt_tk=2FbRwUmWIG6.kKfnmPEmRCOKheaEi0JFWr4yq3qQuO0-1788766197-REMOVED-I2JlFumVInTKsQY7mWJkZ0XOe9YIde4LTzhGsanpo.k&lang=EN&list=sibleymonroe&region=innwrj04"
     ]
   },
   "season": {
@@ -304,6 +530,12 @@
       4
     ],
     "weekly_closure": "Zones 1 to 5 close every Wednesday, and zones 6 to 10 every Tuesday.",
+    "closed_dates": [
+      [
+        "07-01",
+        "09-30"
+      ]
+    ],
     "sources": [
       "https://forestrajasthan.com/safari-timings/",
       "https://custom-pages.zipr.in/RTR/guidelines.html",

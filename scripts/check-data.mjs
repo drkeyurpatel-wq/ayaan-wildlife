@@ -8,8 +8,11 @@ const STATES = ["Andaman and Nicobar Islands", "Andhra Pradesh", "Arunachal Prad
 const UNSAFE = JSON.parse(fs.readFileSync("data/unsafe-sites.json", "utf8"));
 // The environment ministry's table of February 2025 (eiacp.moef.gov.in), names tidied. Every place on it has exactly one guide.
 const OFFICIAL = JSON.parse(fs.readFileSync("data/official-places.json", "utf8"));
+// States that official travel advice says to stay out of. Take a state out of this list when the advice changes, then look at the alert of each of its parks.
+const STOPPED_STATES = ["Manipur"];
 const covered = { national_park: new Map(), wildlife_sanctuary: new Map() };
 let bad = 0;
+const stale = [];
 const gaps = [];
 for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".json"))) {
   const say = (m) => { console.log(`${f}: ${m}`); bad++; };
@@ -35,6 +38,19 @@ for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".json"))) {
   if (part && (!part.months?.every((m) => Number.isInteger(m) && m >= 1 && m <= 12) || !part.what)) say("partly_open needs months and what");
   if (part?.months?.some((m) => p.season.open_months.includes(m))) say("a month is both open and partly open");
   if (part?.until && !(new Date(part.until) >= new Date(new Date().toISOString().slice(0, 10)))) say(`the partly_open exception ended on ${part.until}; check what replaced it`);
+  const way = p.access, letsIn = !["no_visits", "unclear"].includes(way?.status);
+  checkClosedDates(p, letsIn, say);
+  // "Do not go for now" is for a ban, a closure, violence or a disaster, so there must be an alert that says which.
+  if (p.alert_stop !== undefined && p.alert_stop !== true) say("alert_stop is either true or left out");
+  if (p.alert_stop && !p.alert) say("alert_stop needs an alert that says why");
+  if (p.alert_check_by !== undefined) {
+    if (!p.alert || !/^\d{4}-\d\d-\d\d$/.test(p.alert_check_by)) say("alert_check_by is a day such as 2027-01-08, and needs an alert");
+    else if (p.alert_check_by <= new Date().toISOString().slice(0, 10)) stale.push(`${p.slug} (${p.alert_check_by})`);
+  }
+  if (/^Do not (plan a trip|go|trek|travel|set out)\b.*\bfor now\b/.test((p.alert ?? "").split(". ")[0]) && !p.alert_stop) say("the alert says not to go for now, so it needs alert_stop");
+  if (STOPPED_STATES.includes(p.state) && !p.alert_stop) say(`official advice is to stay away from all of ${p.state} for now, so this park needs an alert and alert_stop too`);
+  if (p.high_m !== undefined && !(Number.isInteger(p.high_m) && p.high_m >= 2900 && p.high_m <= 6000)) say("high_m is a whole number of metres from 2900 to 6000. Leave it out for lower places");
+  if (p.last_part !== undefined && !(typeof p.last_part === "string" && /^[A-Z].*\.$/.test(p.last_part) && p.last_part.length <= 200)) say("last_part is one to three short sentences, 200 letters at most");
   const names = (p.safari?.slots ?? []).filter((s) => !s.in_months).map((s) => s.name);
   if (new Set(names).size < names.length) say("two slots share a name; add in_months so the planner can tell them apart");
   if (![undefined, true, false].includes(p.safari?.booking?.online)) say("booking.online must be true or false");
@@ -46,7 +62,6 @@ for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".json"))) {
   if (/this session|firecrawl|search[- ]engine|web[- ]search|search results?|\bextracts?\b|before publishing/i.test(JSON.stringify({ ...p, research_notes: "" }))) say("text mentions how the research was done");
   for (const [, host] of JSON.stringify(p).matchAll(/https?:\/\/([^\/"\s:?#]+)/gi)) if (UNSAFE.some((x) => host.toLowerCase() === x || host.toLowerCase().endsWith("." + x))) say(`links to ${host}, which is on the unsafe list`);
   if (!p.safari?.last_verified && !p.safari?.collected_on) say("no collected_on date");
-  const way = p.access;
   if (way && (!["permission", "no_visits", "unclear"].includes(way.status) || !way.note)) say("access needs a status (permission, no_visits or unclear) and a note");
   if (way?.status === "no_visits" && (p.season?.open_months?.length || p.safari?.slots?.length || u)) say("access is no_visits, but it lists open months, timings or a booking link");
   for (const x of p.covers ?? []) {
@@ -80,6 +95,24 @@ for (const x of shots) {
   if (shots.filter((y) => y.file === x.file).length > 1) say("is listed twice");
   checkFiles(x.file, say, x.width);
 }
+/** season.closed_dates: the exact days a park is shut every year. A park whose note names days must have it, or the
+    site would call the whole of June open when the gates shut on the 15th. An empty list means that someone has read
+    the note and its days are not a yearly closure of the whole visit. */
+function checkClosedDates(p, letsIn, say) {
+  const s = p.season ?? {}, list = s.closed_dates, open = s.open_months ?? [];
+  const MONTH = "(?:jan|feb|mar|apr|may|june?|july?|aug|sept?|oct|nov|dec)[a-z]*";
+  const DAY = new RegExp(`\\b\\d{1,2}(?:st|nd|rd|th)?(?: of)? ${MONTH}\\b|\\b${MONTH} \\d{1,2}\\b(?!\\d)|\\b(?:mid|early|late|end of|middle of)[- ]${MONTH}\\b`, "i");
+  const notes = [s.closed_period, ...(p.safari?.slots ?? []).map((x) => x.months)].filter(Boolean).join(" ~ ");
+  if (!list) { if (letsIn && open.length && DAY.test(notes)) say(`the season note names days ("${notes.match(DAY)[0]}"), so season.closed_dates is needed, or [] if they are not a yearly closure`); return; }
+  const LAST = [31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31], real = (d) => { const [, m, n] = /^(\d\d)-(\d\d)$/.exec(d) ?? []; return +m >= 1 && +m <= 12 && +n >= 1 && +n <= LAST[m - 1]; };
+  if (!Array.isArray(list) || !list.every((x) => x?.length === 2 && x.every(real))) return say('closed_dates is a list of pairs such as ["06-16", "10-15"], first and last day shut');
+  // Counted day by day. A closure may run over New Year, from 12-25 to 01-05.
+  const shut = (m, n) => { const d = `${String(m).padStart(2, "0")}-${String(n).padStart(2, "0")}`; return list.some(([a, b]) => (a <= b ? d >= a && d <= b : d >= a || d <= b)); };
+  const days = (m) => Array.from({ length: LAST[m - 1] }, (_, i) => shut(m, i + 1));
+  for (const m of open) if (days(m).every(Boolean)) say(`month ${m} is in open_months, but closed_dates shuts every day of it`);
+  for (const m of s.best_months ?? []) if (days(m).filter(Boolean).length > 15) say(`month ${m} is in best_months, but closed_dates shuts most of it`);
+  if (list.length && open.length) for (let m = 1; m <= 12; m++) if (!open.includes(m) && !days(m).some(Boolean) && !s.no_official_closure) say(`month ${m} is not in open_months, but closed_dates has no day of it`);
+}
 function checkFiles(name, say, width) {
   for (const f of [`${name}.webp`, `${name}-s.webp`, ...(width > 960 ? [`${name}-m.webp`] : [])]) {
     if (!fs.existsSync(`public/photos/${f}`)) { say(`public/photos/${f} is missing`); continue; }
@@ -99,11 +132,14 @@ function checkFiles(name, say, width) {
   for (const id of Object.keys(w.kinds)) if (!w.ids.includes(id)) say(`add "${id}" to ids, so that it can never be lost`);
   for (const [id, k] of Object.entries(w.kinds)) {
     if (!/^[a-z0-9-]+$/.test(id) || !k.name || !["mammal", "bird", "reptile", "other"].includes(k.group)) say(`"${id}" needs a plain id, a name and a group`);
-    if (!["paw", "bear", "hoof", "elephant", "rhino", "bird", "reptile", "fish", "flower"].includes(k.track)) say(`"${id}" has an unknown track`);
+    if (!["paw", "bear", "hoof", "elephant", "rhino", "bird", "reptile", "snake", "fish", "crab", "butterfly", "flower"].includes(k.track)) say(`"${id}" has an unknown track`);
+    if (k.hindi !== undefined && (!/^[A-Z][a-z]+( [A-Z][a-z]+)*$/.test(k.hindi) || k.name.toLowerCase().includes(k.hindi.toLowerCase()))) say(`"${id}": write its Hindi name in plain English letters, and only when it differs from the name`);
     if (k.photo && !shots.some((x) => x.file === k.photo) && !Object.values(photos).some((x) => x.file === k.photo)) say(`"${id}": there is no photo called ${k.photo}`);
     for (const n of [k.name, ...(k.names ?? [])]) { if (owner.has(n) || Object.hasOwn(w.texts, n)) say(`"${n}" is listed twice`); owner.set(n, id); }
     for (const n of [k.sci, ...(k.sci_too ?? [])].filter(Boolean)) { if (sciOwner.has(n)) say(`"${id}" and "${sciOwner.get(n)}" share the scientific name ${n}`); sciOwner.set(n, id); }
   }
+  const spoken = Object.values(w.kinds).map((k) => k.hindi).filter(Boolean);
+  for (const h of spoken.filter((x, i) => spoken.indexOf(x) !== i)) say(`two kinds have the Hindi name ${h}`);
   for (const [t, ids] of Object.entries(w.texts)) {
     for (const id of ids) if (!has(id)) say(`"${t}" points at "${id}", which is not a kind`); else seen.add(id);
     if (ids.length && /enclosure|fenced|captive/i.test(t)) say(`"${t}" is not a wild animal, so it should point at nothing: []`);
@@ -113,6 +149,7 @@ function checkFiles(name, say, width) {
   for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".json"))) {
     const p = JSON.parse(fs.readFileSync(`${dir}/${f}`, "utf8"));
     for (const a of [...(p.mammals ?? []), ...(p.birds?.resident ?? []), ...(p.birds?.migratory ?? [])]) {
+      if (a.sighting_chance && !["high", "medium", "low", "rare"].includes(a.sighting_chance)) say(`${f} gives "${a.name}" the chance "${a.sighting_chance}"`);
       if (Object.hasOwn(w.texts, a.name)) continue;
       const id = owner.get(a.name);
       if (!id) { say(`${f} names "${a.name}" (${a.scientific ?? "no scientific name"}). Add it to the names of its kind, or as a new kind, or to texts`); continue; }
@@ -122,14 +159,20 @@ function checkFiles(name, say, width) {
     for (const t of p.reptiles_and_others ?? []) if (owner.has(t)) seen.add(owner.get(t)); else if (!Object.hasOwn(w.texts, t)) say(`${f} says "${t}". Add it to texts, with the kinds it means, or [] if it is too vague`);
   }
   const idle = w.ids.filter((id) => has(id) && !seen.has(id));
-  if (idle.length) console.log(`Kinds that no record names any more (that is allowed): ${idle.join(", ")}`);
+  if (idle.length) console.log(`${idle.length} kinds are in no park's list, only under "All of India" (that is allowed). To see them: SHOW_IDLE=1 npm run check-data`);
+  if (process.env.SHOW_IDLE) console.log(idle.join(", "));
   console.log(`${Object.keys(w.kinds).length} kinds of animal on the tick lists.`);
 }
+// Journals remember a park by its slug, so a slug that has been published must never vanish or change.
+const kept = JSON.parse(fs.readFileSync("data/kept-parks.json", "utf8"));
+for (const slug of kept) if (!fs.existsSync(`${dir}/${slug}.json`)) { console.log(`The park "${slug}" has gone. Journals still point to it, so bring it back`); bad++; }
+for (const f of fs.readdirSync(dir)) if (!kept.includes(f.replace(/\.json$/, ""))) { console.log(`Add "${f.replace(/\.json$/, "")}" to data/kept-parks.json`); bad++; }
 for (const [k, names] of Object.entries(OFFICIAL)) {
   const want = new Set(names.map((n) => n.toLowerCase()));
   for (const n of want) if (!covered[k].has(n)) { console.log(`No guide covers "${n}", which is on the official table`); bad++; }
   for (const [n, f] of covered[k]) if (!want.has(n)) { console.log(`${f}: "${n}" is not on the official table. Fix the name, or mark it "beyond"`); bad++; }
 }
 console.log(`\n${Object.keys(photos).length} park photos, ${shots.length} gallery photos and ${fs.readdirSync(dir).length} parks checked, ${bad} problems.`);
+if (stale.length) console.log(`\nWarnings to check again now: ${stale.join(", ")}`);
 if (gaps.length) console.log(`\nStill to find:\n- ${gaps.join("\n- ")}`);
 process.exit(bad ? 1 : 0);

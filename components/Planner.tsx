@@ -1,4 +1,5 @@
 "use client";
+import AlertNote from "./AlertNote";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { MONTHS_LONG, monthList } from "@/lib/labels";
@@ -30,7 +31,8 @@ export default function Planner({ parks }: { parks: P[] }) {
     const q = new URLSearchParams(window.location.search).get("park");
     if (q && parks.some((p) => p.slug === q)) setSlug(q);
     // The choice is kept on the device from here on; leaving it in the address would undo later changes.
-    if (q) window.history.replaceState(null, "", "/plan");
+    // Next keeps its own notes in history.state, and needs them back for the Back button to work.
+    if (q) window.history.replaceState(window.history.state, "", "/plan");
     setLoaded(true);
   }, [parks]);
   useEffect(() => {
@@ -50,7 +52,7 @@ export default function Planner({ parks }: { parks: P[] }) {
     <main className="page planner">
       <TripSwitch here="one" />
       <h1>Plan a trip</h1>
-      <p className="lede">Choose a park and a month. You get a go or no-go for the season, what to book and when, and a packing list you can tick off. Your plan is kept on this device.</p>
+      <p className="lede">Choose a park and a month. We tell you if it is a good month to go, what to book and when, and give you a packing list to tick off. Your plan is kept on this device.</p>
       <div className="plan-form">
         <label className="field"><span>Park</span>
           <select value={slug} onChange={(e) => setSlug(e.target.value)}>
@@ -77,7 +79,7 @@ export default function Planner({ parks }: { parks: P[] }) {
             {focus === "birding" && park.birding_months.length > 0 && <p>{park.birding_months.includes(month) ? `${MONTHS_LONG[month - 1]} is a good month for birds here.` : `For birds, come in ${monthList(park.birding_months)}.`}</p>}
           </section>
 
-          {park.alert && <p className="alert"><strong>Check before you go.</strong> {park.alert}</p>}
+          {park.alert && <AlertNote alert={park.alert} stop={park.alert_stop} />}
 
           <section>
             <h2>What to do, in order</h2>

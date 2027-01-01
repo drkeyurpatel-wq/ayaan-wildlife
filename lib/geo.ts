@@ -11,20 +11,6 @@ export function distanceKm(a: Spot, b: Spot): number {
 
 /** The Andaman, Nicobar and Lakshadweep islands. No road goes there. */
 export const isIsland = (p: Spot) => (p.lng > 91.5 && p.lat < 15) || (p.lng < 74.2 && p.lat < 12.6);
-/** Roads in the Himalaya and the north-east hills wind more and are slower. */
-const isHilly = (p: Spot) => (p.lat > 30.5 && p.lng > 75.5) || (p.lat > 29.6 && p.lng > 78.2) || (p.lat > 32.6 && p.lng > 73.5) || (p.lng > 91.5 && (p.lat < 25.9 || p.lat > 27.4)) || (p.lat > 26.95 && p.lng > 88 && p.lng < 93);
-
-/** A rough idea of a drive, from the straight line. Null when there is no road. Always shown with "about". */
-export function drive(a: Spot, b: Spot): { km: number; hours: number } | null {
-  const [x, y] = [isIsland(a), isIsland(b)], line = distanceKm(a, b);
-  if (x !== y || (x && line > 60)) return null;
-  // Only the part near a hilly end is slow: up to 130 km in a straight line at each such end. The rest is plains.
-  const hills = Math.min(line, 130 * (+isHilly(a) + +isHilly(b))), flat = line - hills, km = hills * 1.6 + flat * 1.3;
-  // Short drives are on small roads through towns. Long ones are mostly highway.
-  const hours = (hills * 1.6) / 30 + (flat * 1.3) / (flat * 1.3 < 200 ? 40 : 50);
-  return { km: km < 100 ? Math.round(km / 5) * 5 : Math.round(km / 10) * 10, hours: Math.max(0.5, Math.round(hours * 2) / 2) };
-}
-
 export type Whereabouts = { ok: true; spot: Spot } | { ok: false; why: "denied" | "unavailable" | "unsupported" };
 /** Ask the phone where it is. Only ever called after the visitor taps a button. */
 export function whereAmI(): Promise<Whereabouts> {

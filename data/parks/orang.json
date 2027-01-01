@@ -104,7 +104,8 @@
     "resident": [
       {
         "name": "Bengal Florican",
-        "scientific": "Houbaropsis bengalensis"
+        "scientific": "Houbaropsis bengalensis",
+        "sighting_chance": "rare"
       },
       {
         "name": "Greater Adjutant",
@@ -266,6 +267,7 @@
       4
     ],
     "weekly_closure": "Closed every Tuesday",
+    "closed_dates": [],
     "sources": [
       "https://assamtribune.com/assam/orang-tiger-reserve-reopens-for-2026-27-season-phones-barred-for-visitors-inside-park-1619352",
       "https://dy365live.com/assam/assam-orang-national-park-opens-for-202627-tourism-season-12621789",

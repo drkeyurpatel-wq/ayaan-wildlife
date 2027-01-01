@@ -41,10 +41,16 @@ module.exports = ({ test, ok, until, worker, kept, U, RECORDS }) => {
     ok(T.addDays("2027-02-28", 1) === "2027-03-01" && T.addDays("2028-02-28", 1) === "2028-02-29" && T.nextSaturday("2027-01-02") === "2027-01-09", "dates are wrong");
   });
   test("trip: there are ready-made trips in every month, and none has a closed park", async () => {
-    const T = lib("trip"), at = (s) => { const r = RECORDS.find((x) => x.slug === s); return r && { ...places.find((p) => p.slug === s), partly_open: r.season.partly_open, no_official_closure: r.season.no_official_closure }; };
+    const T = lib("trip"), at = (s) => { const r = RECORDS.find((x) => x.slug === s); return r ? { ...places.find((p) => p.slug === s), warn: r.alert, partly_open: r.season.partly_open, no_official_closure: r.season.no_official_closure, closed_dates: r.season.closed_dates ?? T.closureDates(r.season.closed_period) } : T.TOWNS.find((x) => x.slug === s); };
     for (let m = 1; m <= 12; m++) {
       const all = T.readyTrips(`2027-${String(m).padStart(2, "0")}-05`, at); ok(all.length >= 2, `only ${all.length} in month ${m}`);
-      for (const r of all) for (const s of T.timetable(r.trip, T.startOf(r.trip.from), at).stays) ok(T.openFor(s.place, s.arrive, s.nights), `${r.title}: ${s.place.slug} is closed`);
+      for (const r of all) {
+        const { stays, legs } = T.timetable(r.trip, T.startOf(r.trip.from), at);
+        for (const s of stays) ok(T.openFor(s.place, s.arrive, s.nights) && !s.place.warn, `${r.title}: ${s.place.slug} is closed or has an alert`);
+        for (const l of legs) ok(!l.total && !l.snow && (l.how === "road" || l.hills), `${r.title}: a day with too much driving`);
+        // Nobody goes up to sleep above 4,000 m without two nights high up first.
+        for (const [i, s] of stays.entries()) if (/^(changthang|kibber)$/.test(s.place.slug)) ok(stays.slice(0, i).filter((x) => x.place.town).reduce((n, x) => n + x.nights, 0) >= 2, `${r.title}: no rest before ${s.place.slug}`);
+      }
     }
   });
   test("trip: a first visit offers three ready-made trips, and one opens with a tap", async (p) => {
@@ -59,13 +65,13 @@ module.exports = ({ test, ok, until, worker, kept, U, RECORDS }) => {
     for (let i = 0; i < 9; i++) await stop(p, first).getByRole("button", { name: /One more night/ }).click({ force: true }); ok((await stop(p, first).locator("output").textContent()) === "7 nights", "more than 7 nights");
   });
   test("trip: a closed park warns, and can be swapped for one that is open", async (p) => {
-    await open(p, "/trip?from=jaipur&on=2027-07-10&stops=ranthambore.2,hemis.2"); ok(/Closed in July/.test(await stop(p, "ranthambore").textContent()), "no warning"); ok(!/Closed in/.test(await stop(p, "hemis").textContent()), "warned about an open park");
+    await open(p, "/trip?from=jaipur&on=2027-07-10&stops=ranthambore.2,hemis.2"); ok(/Closed from 1 July to 30 September/.test(await stop(p, "ranthambore").textContent()), "no warning"); ok(!/Closed (in|from)/.test(await stop(p, "hemis").textContent()), "warned about an open park");
     await p.getByRole("button", { name: /^Swap for/ }).first().click(); await until(p, () => !document.querySelector('[data-stop="ranthambore"]')); ok((await order(p)).length === 2 && !(await p.locator(".alert.shut").count()), "the swap is closed too");
     await p.getByRole("button", { name: "Swap it back" }).click(); await stop(p, "ranthambore").waitFor();
   });
   test("trip: the yearly closure is checked to the day, not only to the month", async (p) => {
-    await open(p, "/trip?from=ahmedabad&on=2027-06-20&stops=gir.2"); ok(/Closed on/.test(await stop(p, "gir").textContent()), "20 June is inside Gir's closure, but there is no warning");
-    await p.goto(`${U}/trip?from=ahmedabad&on=2027-06-05&stops=gir.2`); await p.getByRole("button", { name: "Open the shared trip" }).click(); await stop(p, "gir").waitFor(); await until(p, () => !/Closed on/.test(document.querySelector('[data-stop="gir"]').textContent));
+    await open(p, "/trip?from=ahmedabad&on=2027-06-20&stops=gir.2"); ok(/Closed from 16 June to 15 October/.test(await stop(p, "gir").textContent()), "20 June is inside Gir's closure, but there is no warning");
+    await p.goto(`${U}/trip?from=ahmedabad&on=2027-06-05&stops=gir.2`); await p.getByRole("button", { name: "Open the shared trip" }).click(); await stop(p, "gir").waitFor(); await until(p, () => !/Closed from/.test(document.querySelector('[data-stop="gir"]').textContent));
   });
   test("trip: a shared link opens the same trip for a friend", async (p, c) => {
     await open(p, GUJARAT.replace("gir.2", "gir.3") + ",little-rann-of-kutch.2&back=0"); await p.evaluate(() => { Object.defineProperty(navigator, "share", { value: undefined }); Object.defineProperty(navigator, "clipboard", { value: { writeText: async (t) => { window.sent = t; } } }); });
@@ -125,5 +131,79 @@ module.exports = ({ test, ok, until, worker, kept, U, RECORDS }) => {
     await p.keyboard.type("pench"); await p.keyboard.press("ArrowDown"); await p.keyboard.press("Enter"); await until(p, () => document.querySelectorAll("[data-stop]").length === 2); ok((await order(p)).some((s) => s === "pench-maharashtra"), "the arrow keys did not choose the second park");
     await p.evaluate(() => { document.activeElement.blur(); window.scrollTo(0, 0); }); await tabTo(/^Move .* later$/); const before = await order(p); await p.keyboard.press("Enter"); await until(p, (b) => [...document.querySelectorAll("[data-stop]")].map((x) => x.dataset.stop).join() !== b, before.join()); ok(/^Move .* later$/.test(await on()), "the focus was lost");
     await tabTo(/^Remove/); await p.keyboard.press("Enter"); await until(p, () => document.querySelectorAll("[data-stop]").length === 1); ok(/park/.test(await on()), `the focus went to "${await on()}"`);
+  });
+
+  /** A made-up park, for the rules that depend on what a record says. */
+  const park = (more) => ({ slug: "a", name: "A", short: "A", state: "Gujarat", lat: 22, lng: 72, open_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], best_months: [], ...more });
+  const words = (p, arrive, nights = 1, now = "2027-01-01", first) => lib("trip").warningsFor({ place: p, arrive, leave: arrive, nights }, now, first).map((w) => `${w.lead} ${w.text}`).join(" ");
+  test("trip: closed dates count to the day, also over New Year, and a day visit counts as a day", async () => {
+    const T = lib("trip"), june = park({ closed_dates: [["06-16", "10-15"]] }), xmas = park({ closed_dates: [["12-25", "01-05"]] });
+    for (const [p, day, nights, shut] of [[june, "2027-06-15", 1, false], [june, "2027-06-15", 2, true], [june, "2027-06-16", 0, true], [june, "2027-10-15", 0, true], [june, "2027-10-16", 2, false], [xmas, "2027-12-24", 1, false], [xmas, "2027-12-31", 0, true], [xmas, "2028-01-05", 0, true], [xmas, "2028-01-06", 2, false]])
+      ok(T.openFor(p, day, nights) === !shut && /Closed from/.test(words(p, day, nights)) === shut, `${day}, ${nights} nights: should be ${shut ? "closed" : "open"}`);
+    const vague = park({ open_months: [10, 11, 12, 1, 2, 3, 4, 5, 6], closing: "Shut in the monsoon, from mid-June" });
+    ok(/Check the exact closing dates.*mid-June/.test(words(vague, "2027-06-03")) && !T.openFor(vague, "2027-06-03", 1) && !T.openFor(vague, "2027-10-20", 1) && T.openFor(vague, "2027-01-10", 2), "the first and last open month are not treated with care");
+  });
+  test("trip: a stop alert comes first and whole, and such a park is never suggested", async () => {
+    const T = lib("trip"), long = `${"People have been hurt here. ".repeat(12)}Do not go without asking the police.`, bad = park({ slug: "bad", alert_stop: true, alert: true, warn: long, best_months: [1] }), closed = park({ slug: "c", lat: 22.1, closed_dates: [["01-01", "01-31"]] });
+    const all = T.warningsFor({ place: bad, arrive: "2027-01-10", leave: "2027-01-12", nights: 2 }, "2027-01-01"); ok(all[0].kind === "stop" && all[0].text === long, "the alert is not first, or not whole");
+    const trip = { from: "ahmedabad", on: "2027-01-10", back: true, stops: [], own: false }, at = () => closed;
+    ok(!T.suggestions(trip, T.startOf("ahmedabad"), [bad], at).length && !T.suggestions({ ...trip, stops: [{ slug: "c", nights: 1 }] }, T.startOf("ahmedabad"), [bad], at).length && !T.swapsFor({ place: closed, arrive: "2027-01-10", leave: "2027-01-11", nights: 1 }, [bad], ["c"]).length, "it was suggested");
+  });
+  test("trip: permits, thin air and the last part are told, each in full only once", async () => {
+    for (const state of ["Arunachal Pradesh", "Nagaland", "Mizoram", "Manipur", "Lakshadweep", "Sikkim", "Ladakh"]) ok(/permit/i.test(words(park({ state }), "2027-02-01")) && /other countries/.test(words(park({ state }), "2027-02-01")), `no permit word for ${state}`);
+    ok(!/permit/i.test(words(park({ state: "Nagaland" }), "2027-02-01", 1, "2027-01-01", { state: false, high: false })), "the state's rule is said twice");
+    const high = park({ high_m: 4522, last_part: "The road ends at Pulna" }); ok(/about 4,500 m.*Ask a doctor/.test(words(high, "2027-07-01")) && /The last part: The road ends at Pulna\./.test(words(high, "2027-07-01")) && !/doctor/.test(words(high, "2027-07-01", 1, "2027-01-01", { state: false, high: false })), "high places are not explained");
+  });
+  test("trip: the booking line fits how soon the trip is", async () => {
+    const p = park({ book: "Opens 90 days ahead" }), at = (day) => words(p, day, 1, "2027-01-10");
+    ok(/phone first/.test(at("2027-01-12")) && /full by now/.test(at("2027-01-20")) && /already open/.test(at("2027-02-20")) && /booking opens about 1 Mar/.test(at("2027-05-30")) && !/Booking/.test(at("2027-01-05")), "the wrong words");
+  });
+  test("trip: a far drive takes the days it needs, and no far station is named", async () => {
+    const T = lib("trip"), at = (s) => ({ kibber: park({ slug: "kibber", short: "Kibber", lat: 32.33, lng: 78.01, high_m: 4270 }), gir: park({ slug: "gir", short: "Gir", lat: 21.17, lng: 70.6, rail: ["Sasan Gir", 1] }), lake: park({ slug: "lake", short: "Lake", lat: 23.13, lng: 72.4 }), ross: park({ slug: "ross", short: "Ross", lat: 13.3, lng: 93.07 }) })[s];
+    const table = (from, stops) => T.timetable({ from, on: "2027-06-01", back: true, stops: stops.map(([slug, nights]) => ({ slug, nights })), own: true }, T.startOf(from), at);
+    const spiti = table("shimla", [["kibber", 1]]), home = spiti.legs[1]; ok(home.nights === 2 && !/train|flight/.test(T.rideAdvice(home, at("kibber"), null)) && /2 nights on the way/.test(T.rideAdvice(home, at("kibber"), null)), "Kibber to Shimla is not split");
+    const rail = table("delhi", [["gir", 1]]); ok(/Take a train, .*Sasan Gir, about 1 km/.test(T.rideAdvice(rail.legs[0], null, at("gir"))) && rail.stays[0].arrive === "2027-06-02", "Delhi to Gir");
+    ok(table("kolkata", [["ross", 1]]).stays[0].arrive === "2027-06-03", "an island far from the airport needs two days");
+    const day = table("ahmedabad", [["lake", 0], ["gir", 1]]); ok(day.stays[0].arrive === day.stays[1].arrive && day.days === 2 && T.dayByDay(day, T.startOf("ahmedabad")).some((d) => /Day visit/.test(d.text)), "a day visit takes a night");
+  });
+  test("trip: a link keeps the place of the visitor to itself", async () => {
+    const T = lib("trip"), at = (s) => places.find((p) => p.slug === s), trip = { from: "23.05,72.43", on: "2027-02-06", back: true, stops: [{ slug: "gir", nights: 0 }], own: false }, link = T.toLink(trip);
+    ok(link === "/trip#from=ahmedabad&on=2027-02-06&stops=gir.0", link); ok(T.fromLink(link.slice(5), at, "2027-01-01").trip.stops[0].nights === 0 && T.fromLink("?from=23.05,72.43&stops=gir.2", at, "2027-01-01").trip.from === "ahmedabad", "the link is read wrongly");
+    ok(T.fromLink("#on=2099-12-31&stops=gir.2", at, "2027-01-01").trip.on === T.firstDay("2027-01-01"), "a date far ahead is taken");
+    const ten = places.slice(0, 10).map((p) => `${p.slug}.1`).join(); ok(/10 stops.*last 2 were left out/.test(T.fromLink(`#stops=${ten}`, at, "2027-01-01").lost) && /not in our list/.test(T.fromLink("#stops=gir.1,nowhere.1", at, "2027-01-01").lost), "parks vanish without a word");
+    ok(T.dateText("2028-02-05", false, "2027-01-01") === "Sat 5 Feb 2028" && T.dateText("2027-02-06", false, "2027-01-01") === "Sat 6 Feb" && T.spanText("2027-01-11", "2027-01-21") === "11 to 21 January 2027" && T.spanText("2027-12-30", "2028-01-02") === "30 December 2027 to 2 January 2028", "the year is missing");
+    for (let d = 1; d <= 7; d++) ok(T.daysBetween(`2027-01-0${d}`, T.firstDay(`2027-01-0${d}`)) >= 7, "less than a week to book");
+  });
+  test("trip: after a shared link, Guide and then Back show the trip at the same spot", async (p) => {
+    const asked = []; p.on("request", (r) => asked.push(r.url())); await open(p, "/trip#from=ahmedabad&on=2027-02-06&stops=gir.2,velavadar.1,little-rann-of-kutch.2"); await p.waitForURL(`${U}/trip`); ok(!asked.some((u) => /from=|stops=/.test(u)), "the trip was sent to the server");
+    const guide = p.locator("[data-stop]").last().getByRole("link", { name: /Guide/ }); await guide.scrollIntoViewIfNeeded(); const y = await p.evaluate(() => scrollY); ok(y > 100, "nothing to scroll");
+    await guide.click(); await p.waitForURL(/\/parks\//); await p.goBack(); await p.waitForSelector("[data-stop]"); ok((await order(p)).length === 3, "no trip after Back"); await until(p, (was) => Math.abs(scrollY - was) < 60, y);
+    await p.goto(U + GUJARAT); await p.waitForSelector(".guest"); ok(!(await p.evaluate(() => location.search)), "the address of an old link was not replaced"); await p.goto("about:blank"); await p.goto(`${U}/trip#on=2027-02-06&stops=kanha.2,nowhere.2`); await p.waitForSelector(".guest"); ok(/not in our list/.test(await text(p, ".aside")), "nothing says that a place was left out");
+  });
+  test("trip: Start again forgets where you were", async (p, c) => {
+    await c.grantPermissions(["geolocation"]); await c.setGeolocation({ latitude: 23.05312, longitude: 72.43217 }); await p.goto(`${U}/trip`); await p.getByRole("button", { name: "Use my location" }).click(); await until(p, () => /23\.05/.test(localStorage.getItem("wild-india-trip")));
+    await p.locator(".tips button").first().click(); await p.waitForSelector("[data-stop]"); await p.getByRole("button", { name: "Start again" }).click(); await p.waitForSelector(".ready"); await until(p, () => !/23\.05/.test(localStorage.getItem("wild-india-trip")));
+    ok(await p.evaluate(() => document.activeElement.id === "ready"), "the focus was lost"); await p.getByRole("button", { name: "Bring it back" }).click(); await p.waitForSelector("[data-stop]"); ok(await p.evaluate(() => document.activeElement.id === "stops"), "the focus was lost");
+  });
+  test("trip: on a phone the message, the new number of days and an undo are on screen", async (p) => {
+    await p.setViewportSize({ width: 360, height: 740 }); await open(p, GUJARAT); const add = p.locator(".tips button").first(); await add.scrollIntoViewIfNeeded(); await add.click(); await p.waitForSelector(".said span");
+    const seen = () => p.evaluate(() => { const r = document.querySelector(".said > div").getBoundingClientRect(), nav = [...document.querySelectorAll("nav")].map((n) => n.getBoundingClientRect()).filter((n) => n.top > 400)[0]; return r.top > 0 && r.bottom <= (nav ? nav.top : innerHeight) + 1; });
+    ok(await seen(), "the message is not on screen"); ok(/was added.*Your trip is (now|still) \d+ days/.test(await text(p, ".said span")), await text(p, ".said span")); ok(await p.evaluate(() => document.activeElement.classList.contains("adding")), "the focus was lost");
+    await p.locator(".said").getByRole("button", { name: "Undo" }).click(); await until(p, () => document.querySelectorAll("[data-stop]").length === 2);
+    await p.getByRole("button", { name: /^Remove Gir/ }).click(); await until(p, () => /Gir was removed/.test(document.querySelector(".said").textContent)); ok(await seen(), "the message is not on screen"); await p.getByRole("button", { name: "Put it back" }).click(); await stop(p, "gir").waitFor();
+  });
+  test("trip: a stop can be a day visit", async (p) => {
+    await open(p, GUJARAT); const less = stop(p, "velavadar").getByRole("button", { name: /One night less|One less night|less/i }); await less.click(); await until(p, () => document.querySelector('[data-stop="velavadar"] output').textContent === "Day visit"); ok(await less.evaluate((b) => b.disabled || b.getAttribute("aria-disabled") === "true"), "fewer than 0 nights"); ok(/Day visit/.test(await text(p, ".days")), "not in the day by day list");
+  });
+  test("trip: everyday spellings find the park", async (p) => {
+    await p.goto(`${U}/trip`); const box = p.locator("[role=combobox]"); await box.waitFor();
+    for (const [typed, want] of [["ranthambhore", "Ranthambore"], ["sunderbans", "Sundarbans"], ["nalsarovar", "Nal Sarovar"], ["tadoba andhari", "Tadoba"], ["sasan gir", "Gir"], ["gir forest", "Gir"], ["bandavgarh", "Bandhavgarh"], ["top slip", "Anamalai"], ["ghnp", "Great Himalayan"], ["jammu & kashmir", ""], ["leh", "Leh"]]) { await box.fill(typed); await until(p, (w) => (document.querySelector("[role=option]")?.textContent ?? "-").includes(w), want); }
+  });
+  test("trip: every alert is shown whole", async (p) => {
+    const long = RECORDS.filter((r) => r.alert && r.access?.status !== "no_visits").sort((a, b) => b.alert.length - a.alert.length).slice(0, 4);
+    await open(p, `/trip#on=2027-02-06&stops=${long.map((r) => `${r.slug}.1`).join()}`); const flat = (x) => x.replace(/\s+/g, " ").trim(); for (const r of long) ok(flat(await stop(p, r.slug).textContent()).includes(flat(r.alert)), `${r.slug}: the alert is cut`);
+  });
+  test("trip: the printed sheet says whose trip it is and when", async (p) => {
+    await open(p, GUJARAT); await p.emulateMedia({ media: "print" }); ok(/^Our trip from Ahmedabad, 6 to \d+ February 2027$/.test(await text(p, ".sheet-title")) && (await p.locator(".sheet-title").isVisible()) && (await p.locator(".site").isVisible()) && !(await p.locator("h1").isVisible()) && !(await p.locator(".adding").isVisible()), await text(p, ".sheet-title"));
   });
 };

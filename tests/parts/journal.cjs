@@ -90,7 +90,7 @@ module.exports = ({ test, ok, until, worker, kept, U }) => {
   });
   test("journal: a browser that keeps nothing is told so kindly, and the lists can still be read", async (p) => {
     await p.addInitScript(() => { IDBFactory.prototype.open = () => { throw new DOMException("no", "SecurityError"); }; });
-    await p.goto(`${U}/journal`); await p.waitForSelector(".alert"); ok(/Private windows/.test(await p.textContent(".alert")), "no reason given"); ok(!(await p.locator("text=Add your first sighting").count()), "still offers to add");
+    await p.goto(`${U}/journal`); await p.waitForSelector(".alert"); ok(/private windows/.test(await p.textContent(".alert")), "no reason given"); ok(!(await p.locator("text=Add your first sighting").count()), "still offers to add");
     await p.goto(`${U}/checklist?park=gir`); await p.waitForSelector(".ticklist li"); ok(/cannot be kept/.test(await p.textContent(".alert")), "no word on the list"); ok(await p.locator(".ticklist input").first().isDisabled(), "a tick that cannot be kept");
   });
   test("journal: a phone with no space left keeps the old journal and says why", async (p) => {
@@ -98,11 +98,117 @@ module.exports = ({ test, ok, until, worker, kept, U }) => {
     await list(p, "gir"); await row(p, "Leopard").locator("label").click(); await holds(p, 1); await p.evaluate(() => { window.noSpace = true; }); await row(p, "Sambar").locator("label").click(); await p.waitForSelector(".told .bad"); ok(/out of space/.test(await p.textContent(".told")), await p.textContent(".told")); ok(!(await row(p, "Sambar").locator("input").isChecked()), "shown as kept"); await holds(p, 1);
   });
   test("journal: a tick in one tab shows in the other", async (p, c) => { await journal(p); const q = await c.newPage(); await list(q, "gir"); await row(q, "Leopard").locator("label").click(); await p.waitForSelector(".stamps"); });
+  /** Puts sightings straight into the database, each with a small made-up photo when asked. */
+  const seed = (p, n, photo) => p.evaluate(async ([n, photo]) => {
+    const db = await new Promise((yes) => { const r = indexedDB.open("wild-journal"); r.onsuccess = () => yes(r.result); }), t = db.transaction("sightings", "readwrite");
+    const c = document.createElement("canvas"); c.width = c.height = 40; const shot = await new Promise((yes) => c.toBlob(yes, "image/jpeg")), t2 = db.transaction("sightings", "readwrite");
+    for (let i = 0; i < n; i++) t2.objectStore("sightings").put({ id: `s${i}`, kind: "leopard", name: "Leopard", group: "mammal", park: "gir", place: null, date: `2025-0${1 + (i % 9)}-1${i % 10}`, made: 1.7e12 + i, quick: false, note: `note ${i}`, ...(photo && { photo: shot, thumb: shot }) });
+    await new Promise((yes) => { t2.oncomplete = yes; }); db.close();
+  }, [n, photo]);
+  const said = (p, words) => until(p, (w) => new RegExp(w).test(document.querySelector(".told")?.textContent ?? ""), words.source).catch(async () => { throw new Error(`expected ${words}, but it says "${await p.textContent(".told")}"`); });
+  const entry = (p) => p.locator(".entry"), shutEntry = (p) => entry(p).waitFor({ state: "detached" });
+
+  test("journal: a half-written sighting survives Esc, the cross, Back and a reload", async (p) => {
+    await journal(p); await p.locator(".main button").click(); await p.keyboard.press("Escape"); await p.keyboard.press("Escape"); await shutEntry(p); ok(!(await p.textContent(".told")), "a message about an empty form");
+    await add(p, "Leopard", "gir"); await p.fill(".entry textarea", "On the wall at dusk"); await p.locator(".shot input[type=file]").setInputFiles(require("node:path").join(__dirname, "../../public/photos/ayaan-leopard-s.webp")); await p.waitForSelector(".shot img");
+    const whole = async (photo) => { ok((await p.inputValue("[name=kind]")) === "Leopard" && (await p.inputValue(".entry textarea")) === "On the wall at dusk" && /Gir/.test(await p.inputValue("[name=park]")), "the words are gone"); ok((await p.locator(".shot img").count()) === (photo ? 1 : 0), "the photo is wrong"); };
+    await p.keyboard.press("Escape"); await shutEntry(p); await said(p, /was not saved/); await p.click("text=Go on writing"); await whole(true);
+    await p.click(".entry .close"); await shutEntry(p); await p.click(".told .shut"); await p.locator(".main button").click(); await whole(true);
+    await p.click("text=Open a tick list", { force: true }).catch(() => {}); await p.evaluate(() => [...document.querySelectorAll("main a")].find((a) => /tick list/.test(a.textContent)).click()); await p.waitForSelector(".places.long li"); await p.goBack(); await said(p, /was not saved/); await p.click("text=Go on writing"); await whole(true);
+    await p.reload(); await said(p, /was not saved/); await p.click("text=Go on writing"); await whole(false); ok(/choose the photo again/.test(await p.textContent(".entry .offer")), "no word about the photo");
+    await p.click("text=Save sighting"); await holds(p, 1); ok((await stored(p))[0].note === "On the wall at dusk", "the note is not stored"); await p.reload(); await p.waitForSelector(".stamps"); await p.waitForTimeout(300); ok(!(await p.textContent(".told")), "a saved sighting is offered again");
+    await p.locator(".main button").click(); ok((await p.inputValue("[name=kind]")) === "", "the next one is not empty");
+  });
+  test("journal: changes that were not saved can be taken up again or undone, and each sighting has its own", async (p) => {
+    await list(p, "gir"); for (const n of ["Leopard", "Sambar"]) await row(p, n).locator("label").click(); await holds(p, 2);
+    for (const [n, t] of [["Leopard", "first"], ["Sambar", "second"]]) { await row(p, n).locator("text=Add details").click(); await p.fill(".entry textarea", t); await p.keyboard.press("Escape"); await shutEntry(p); }
+    await row(p, "Leopard").locator("text=Add details").click(); ok((await p.inputValue(".entry textarea")) === "first", "the first one is lost"); await p.click("text=Undo my changes"); ok((await p.inputValue(".entry textarea")) === "", "not undone"); await p.keyboard.press("Escape"); await shutEntry(p);
+    await row(p, "Leopard").locator("text=Add details").click(); ok(!(await p.locator(".entry .offer").count()), "thrown away, but back again"); await p.keyboard.press("Escape"); await shutEntry(p);
+    await row(p, "Sambar").locator("text=Add details").click(); ok((await p.inputValue(".entry textarea")) === "second", "the second one is lost"); await p.click("text=Save changes"); await shutEntry(p); ok((await stored(p)).map((s) => s.note ?? "").sort().join() === ",second", "stored wrongly");
+    await journal(p); await p.click("text=Erase my journal"); await p.click("text=Erase everything"); await p.waitForSelector(".first"); ok((await p.evaluate(() => sessionStorage.getItem("wild-drafts"))) === "{}", "a draft outlives erasing");
+  });
+  test("journal: closing the window while it saves still saves", async (p) => {
+    await journal(p); await add(p, "Leopard", "gir"); await p.evaluate(() => { document.querySelector(".entry-foot .btn").click(); document.querySelector(".entry .close").click(); }); await holds(p, 1); await said(p, /is in your journal/); ok(!(await entry(p).count()), "the window is back");
+  });
+  test("journal: two tabs changing one sighting keep both changes, and erasing in one leaves the other writing", async (p, c) => {
+    await journal(p); await seed(p, 1, true); await p.reload(); await p.click(".diary .sighting"); const q = await c.newPage(); await journal(q); await q.click(".diary .sighting");
+    await q.getByLabel("How many").fill("4"); await q.click("text=Remove the photo"); await q.click("text=Save changes"); await shutEntry(q); await p.fill(".entry textarea", "from the first tab"); await p.click("text=Save changes"); await shutEntry(p);
+    let [s] = await stored(p); ok(s.note === "from the first tab" && s.count === 4 && !s.photo && !("photo" in s && s.photo), JSON.stringify({ ...s, photo: !!s.photo }));
+    await p.waitForSelector(".diary :text('4 seen')"); await p.click(".diary .sighting"); await p.fill(".entry textarea", "still writing"); await q.click("text=Erase my journal"); await q.click("text=Erase everything"); await q.waitForSelector(".first"); await p.waitForSelector(".first", { state: "attached" });
+    ok((await p.inputValue(".entry textarea")) === "still writing", "the window went away"); await p.click("text=Save changes"); await holds(p, 1); [s] = await stored(p); ok(s.note === "still writing" && s.count === 4 && s.name === "Leopard", JSON.stringify(s));
+  });
+  test("journal: a failed read is tried again, and never looks like an empty journal", async (p, c) => {
+    await c.addInitScript(() => { const all = IDBObjectStore.prototype.getAll; window.fail = Number(sessionStorage.getItem("fail") || 0); IDBObjectStore.prototype.getAll = function () { if (window.fail > 0) { window.fail--; throw new DOMException("Connection to Indexed Database server lost", "UnknownError"); } return all.call(this); }; });
+    await journal(p); await seed(p, 2); await p.evaluate(() => sessionStorage.setItem("fail", "1")); await p.reload(); await p.waitForSelector(".stamps");
+    await p.evaluate(() => sessionStorage.setItem("fail", "2")); await p.reload(); await p.waitForSelector("h1:text('did not open')"); const words = await p.textContent("main"); ok(/Nothing has been erased/.test(words) && !/private/i.test(words), words); await p.click("text=Try again"); await p.waitForSelector(".stamps");
+    await p.goto(`${U}/checklist?park=gir`); await p.waitForSelector(".alert"); ok(/did not open/.test(await p.textContent(".alert")) && (await p.locator(".ticklist input").first().isDisabled()), "the list takes ticks"); await p.click("text=Try again"); await p.waitForSelector(".tick.on");
+    await p.evaluate(() => { window.fail = 9; }); const q = await c.newPage(); await q.addInitScript(() => sessionStorage.clear()); await list(q, "gir"); await row(q, "Sambar").locator("label").click(); await holds(q, 3); await p.waitForTimeout(500); ok((await p.locator(".tick.on").count()) === 1, "the list on the screen went away");
+  });
+  test("journal: a page saved before an update can still open the newer journal", async (p) => {
+    await p.goto(`${U}/about`); await p.evaluate(() => new Promise((yes, no) => { const r = indexedDB.open("wild-journal", 2); r.onupgradeneeded = () => { r.result.createObjectStore("sightings", { keyPath: "id" }); r.result.createObjectStore("later"); }; r.onsuccess = () => { r.result.close(); yes(); }; r.onerror = () => no(r.error); }));
+    await list(p, "gir"); await row(p, "Leopard").locator("label").click(); await holds(p, 1); await p.reload(); await p.waitForSelector(".tick.on");
+  });
+  test("journal: a damaged backup gives back every good line, and a good copy fills the gaps", async (p) => {
+    await journal(p); await seed(p, 45, true); await p.reload(); await p.waitForSelector(".stamps"); const [d] = await Promise.all([p.waitForEvent("download"), p.click("text=Save a backup")]), text = require("node:fs").readFileSync(await d.path(), "utf8"), lines = text.split("\n"); ok(lines.length === 47, `${lines.length} lines`);
+    const empty = async () => { await p.click("text=Erase my journal"); await p.click("text=Erase everything"); await p.waitForSelector(".first"); await p.evaluate(() => document.querySelector(".told .shut")?.click()); };
+    const give = (t, name = "wild-india-journal-x.json") => p.setInputFiles("[name=backup]", { name, mimeType: "application/json", buffer: Buffer.from(t) });
+    await empty(); await give(text); await said(p, /^45 sightings brought back\.×$/); await holds(p, 45); ok((await stored(p)).every((s) => s.photo.startsWith("\xff\xd8") && /^note/.test(s.note)), "not the same");
+    await empty(); await give(lines.slice(0, 31).join("\n") + "\n" + lines[31].slice(0, 400)); await said(p, /^31 sightings brought back\. One of them came back without its photo\. The file is damaged, and 14 more could not be read/); await holds(p, 31);
+    await p.evaluate(() => document.querySelector(".told .shut")?.click()); await give(text); await said(p, /^14 sightings and 1 missing photo brought back\. 31 were already here\.×$/); await holds(p, 45); ok((await stored(p)).every((s) => s.photo), "a photo is still missing");
+    const hurt = [...lines]; hurt[5] = hurt[5].replace(/(base64,.{50})./, "$1*"); hurt[6] = hurt[6].replace(/(base64,.{50})./, '$1"'); hurt[7] = hurt[7].replace(/"date":"[^"]+"/, '"date":"2026-02-30"'); hurt[8] = hurt[8].slice(3);
+    await empty(); await give(hurt.join("\r\n")); await said(p, /^43 sightings brought back\. 2 of them came back without their photos\. The file is damaged, and 2 more could not be read/); await holds(p, 43); ok((await stored(p)).filter((s) => !s.photo).every((s) => s.note), "the words beside a bad photo are gone");
+    await empty(); await give("x" + lines.slice(1).join("\n")); await said(p, /^4[45] sightings brought back/);
+    await empty(); await give(text.replace('"version":1', '"version":2')); await said(p, /newer version/); await holds(p, 0); await give(lines[0]); await said(p, /damaged and no sighting/);
+  });
+  test("journal: a bigger backup fills the device only part of the way, and says so", async (p) => {
+    await journal(p); await seed(p, 50); await p.reload(); await p.waitForSelector(".stamps"); const [d] = await Promise.all([p.waitForEvent("download"), p.click("text=Save a backup")]), file = await d.path(); await p.click("text=Erase my journal"); await p.click("text=Erase everything"); await p.waitForSelector(".first");
+    await p.evaluate(() => { const put = IDBObjectStore.prototype.put; let n = 0; IDBObjectStore.prototype.put = function (x) { if (++n > 47) throw new DOMException("full", "QuotaExceededError"); return put.call(this, x); }; }); await p.setInputFiles("[name=backup]", file); await said(p, /^40 sightings brought back, but not the rest\. This device is out of space/); await holds(p, 40);
+  });
+  test("journal: a full device is named as the reason, and the words stay in the window", async (p) => {
+    await journal(p); await seed(p, 1); await p.reload(); await p.click(".diary .sighting"); await p.fill(".entry textarea", "keep me");
+    // The browser refuses the request, and gives its reason only when the whole job is called off.
+    await p.evaluate(() => { const put = IDBObjectStore.prototype.put; IDBObjectStore.prototype.put = function (x) { const t = this.transaction, r = put.call(this, x); let why = null; if (window.room) return r; Object.defineProperty(t, "error", { get: () => why }); t.db.addEventListener("abort", () => { why = new DOMException("full", "QuotaExceededError"); }, true); t.abort(); return r; }; });
+    await p.click("text=Save changes"); await p.waitForSelector(".entry-foot .wrong"); ok(/out of space/.test(await p.textContent(".entry-foot .wrong")), await p.textContent(".entry-foot .wrong")); ok((await p.inputValue(".entry textarea")) === "keep me", "the words are gone");
+    await p.evaluate(() => { window.room = true; }); await p.click("text=Save changes"); await shutEntry(p); ok((await stored(p))[0].note === "keep me", "not stored");
+  });
+  test("journal: odd days, numbers and long texts are spoken about, not changed in silence", async (p) => {
+    await journal(p); await add(p, "Leopard", "gir"); const wrong = async (words) => { await p.click(".entry-foot .btn"); await until(p, (w) => new RegExp(w).test(document.querySelector(".entry .wrong")?.textContent ?? ""), words.source); };
+    await p.fill("[name=date]", "0026-12-31"); await wrong(/too long ago/); await p.fill("[name=date]", "2999-01-01"); await wrong(/not come yet/); await p.fill("[name=date]", "2025-01-31"); await p.fill("[name=count]", "-3"); await wrong(/whole number/); ok(await p.evaluate(() => document.activeElement.name === "count"), "the focus is not on the mistake"); await p.fill("[name=count]", "");
+    await p.fill(".entry textarea", "a".repeat(10000)); ok(!/full/.test(await p.textContent(".entry")), "full too soon"); await p.fill(".entry textarea", ""); await p.focus(".entry textarea"); await p.evaluate(() => document.execCommand("insertText", false, "b".repeat(25000))); await p.waitForSelector(".entry :text('This note is full')"); ok((await p.getAttribute("[name=kind]", "maxlength")) === "120", "a name of any length");
+    await p.click("text=Save sighting"); await holds(p, 1); ok((await stored(p))[0].note.length === 20000, "the note was cut again");
+    // Written down in India just after midnight, and opened in London, where it is still yesterday.
+    await p.evaluate(async () => { const db = await new Promise((yes) => { const r = indexedDB.open("wild-journal"); r.onsuccess = () => yes(r.result); }), d = new Date(Date.now() + 864e5), day = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; db.transaction("sightings", "readwrite").objectStore("sightings").put({ id: "x", kind: "sambar", name: "Sambar", group: "mammal", park: "gir", place: null, date: day, made: 1, quick: true }); db.close(); });
+    await p.reload(); await p.locator(".diary .sighting", { hasText: "Sambar" }).click(); await p.fill(".entry textarea", "seen from the train"); await p.click("text=Save changes"); await shutEntry(p);
+  });
+  test("journal: the browser is asked again to keep the journal once the app is on the home screen", async (p) => {
+    await p.addInitScript(() => { window.asked = 0; navigator.storage.persisted = async () => false; navigator.storage.persist = async () => { window.asked++; return false; }; const m = window.matchMedia; window.matchMedia = (q) => (/standalone/.test(q) ? { matches: localStorage.getItem("home") === "yes" } : m.call(window, q)); });
+    await list(p, "gir"); const times = async (n, what) => { await p.waitForTimeout(200); const a = await p.evaluate(() => window.asked); ok(a === n, `${what}: asked ${a} times`); };
+    await row(p, "Leopard").locator("label").click(); await holds(p, 1); await times(1, "the first save"); await row(p, "Sambar").locator("label").click(); await holds(p, 2); await times(1, "the second save"); await p.evaluate(() => window.dispatchEvent(new Event("appinstalled"))); await times(2, "installed");
+    await p.evaluate(() => { localStorage.setItem("wild-journal-asked", "2026-01-01"); }); await row(p, "Nilgai").locator("label").click(); await holds(p, 3); await times(2, "in a tab on another day"); await p.evaluate(() => localStorage.setItem("home", "yes")); await row(p, "Nilgai").locator("label").click(); await row(p, "Nilgai").locator("label").click(); await holds(p, 3); await times(3, "from the home screen");
+  });
+  test("journal: after deleting and undoing, the keyboard is still where the visitor was", async (p) => {
+    await journal(p); await p.locator(".main button").focus(); await p.keyboard.press("Enter"); await p.fill("[name=kind]", "Leopard"); await p.keyboard.press("Enter"); await p.click("text=Save sighting"); await holds(p, 1); await until(p, () => document.activeElement.dataset.id || document.activeElement.tagName === "H1");
+    await seed(p, 3); await p.reload(); await p.waitForSelector(".stamps"); const on = () => p.evaluate(() => document.activeElement.textContent);
+    for (const park of [false, true]) { if (park) await p.click(".stamps button"); await p.locator(`${park ? "dialog" : ".diary"} .sighting`).first().click(); await p.locator("text=Delete this sighting").focus(); await p.keyboard.press("Enter"); await until(p, () => document.activeElement.textContent === "Undo").catch(async () => { throw new Error(`after deleting: ${await on()}`); }); await p.keyboard.press("Enter"); await said(p, /is back/); await until(p, () => document.activeElement.matches(".sighting")).catch(async () => { throw new Error(`after undo: ${await on()}`); }); }
+  });
+  test("journal: the name and the cross of a window stay in view, and never lie over the form", async (p) => {
+    await p.setViewportSize({ width: 360, height: 640 }); await journal(p); await seed(p, 40); await p.reload(); await p.click(".stamps button"); const seen = (what, sel) => p.evaluate(([what, sel]) => { const d = document.querySelector(sel), b = d.querySelector(".close").getBoundingClientRect(), hit = document.elementFromPoint(b.x + b.width / 2, b.y + b.height / 2); return hit?.matches(".close") && b.y >= 0 && b.right <= innerWidth ? "" : `${what}: the cross is at ${Math.round(b.x)}, ${Math.round(b.y)}`; }, [what, sel]);
+    await p.evaluate(() => { document.querySelector(".visit").scrollTop = 1500; }); let bad = await seen("the park window", ".visit"); ok(!bad, bad); await p.locator(".visit .sighting").last().click();
+    await p.evaluate(() => { document.querySelector(".entry-body").scrollTop = 300; }); bad = await seen("the form", ".entry"); ok(!bad, bad); const over = await p.evaluate(() => { const b = document.querySelector(".entry .close").getBoundingClientRect(), r = document.querySelector(".entry-body").getBoundingClientRect(); return r.top < b.bottom; }); ok(!over, "the form is under the cross"); await p.keyboard.press("Escape"); await shutEntry(p);
+    await p.click(".visit button:text('Share this trip')"); await p.waitForSelector("canvas[data-ready]"); await p.evaluate(() => { document.querySelector(".share").scrollTop = 400; }); bad = await seen("the share window", ".share"); ok(!bad, bad); await p.setViewportSize({ width: 1000, height: 420 }); await p.evaluate(() => { document.querySelector(".share").scrollTop = 200; }); bad = await seen("the wide share window", ".share"); ok(!bad, bad);
+    ok(await p.evaluate(() => document.querySelector(".share-side").getBoundingClientRect().left > document.querySelector(".share canvas").getBoundingClientRect().right), "the choices are not beside the picture");
+  });
+  test("journal: iPhones hear about the week on both pages, and once more after 20 new sightings", async (p, c) => {
+    await c.addInitScript(() => { Object.defineProperty(navigator, "userAgent", { get: () => "iPhone" }); }); await journal(p); ok(/In a private window, your journal is deleted/.test(await p.textContent(".first")), "no word about private windows");
+    await seed(p, 3); await p.reload(); await p.waitForSelector(".hint"); ok(/In a private window/.test(await p.textContent(".keep")), "no word about private windows under Keep it safe"); await p.goto(`${U}/checklist?park=gir`); await p.waitForSelector("text=clear a website's ticks"); await journal(p); await p.click("text=Close this note"); ok(!(await p.locator(".hint").count()), "still there");
+    await p.evaluate(() => localStorage.setItem("wild-journal-hint", "2023-01-01")); await p.reload(); await p.waitForSelector(".stamps"); ok(!(await p.locator(".hint").count()), "back too soon"); await seed(p, 25); await p.reload(); await p.waitForSelector(".hint"); ok(/added 25 sightings that are not in a backup/.test(await p.textContent(".hint")), await p.textContent(".hint"));
+    await p.click("text=Do not show this again"); await p.reload(); await p.waitForSelector(".stamps"); ok(!(await p.locator(".hint").count()), "back a third time");
+  });
   test("tick list: birds out of season are hidden until asked for, and a search looks everywhere", async (p) => {
     await p.addInitScript(() => { const D = Date, jul = new D(2026, 6, 10, 9).getTime(); window.Date = class extends D { constructor(...a) { super(...(a.length ? a : [jul])); } static now() { return jul; } }; });
     await list(p, "keoladeo"); await p.locator(".switch button", { hasText: "Birds" }).click(); ok(/here in July/.test(await p.textContent(".toggle.only")), "wrong month"); const few = await p.locator(".ticklist li").count();
     await p.click(".toggle.only"); await until(p, (n) => document.querySelectorAll(".ticklist li").length > n, few); await p.fill("[name=find]", "jackal"); await p.waitForSelector(".ticklist :text('Golden Jackal')");
-    await p.fill("[name=find]", "unicorn"); await p.click("text=Add “unicorn”"); ok((await p.inputValue("[name=kind]")) === "unicorn" && /Keoladeo/.test(await p.inputValue("[name=park]")), "the form starts empty"); await p.click("text=Save sighting"); await p.waitForSelector("#extra"); ok(/1 more you added/.test(await p.textContent(".tallies")), await p.textContent(".tallies"));
+    await p.fill("[name=find]", "kangaroo"); await p.click("text=Add “kangaroo”"); ok((await p.inputValue("[name=kind]")) === "kangaroo" && /Keoladeo/.test(await p.inputValue("[name=park]")), "the form starts empty"); await p.click("text=Save sighting"); await p.waitForSelector("#extra"); ok(/1 more you added/.test(await p.textContent(".tallies")), await p.textContent(".tallies"));
   });
   test("tick list: it can be used from the keyboard, and the park guide leads to it", async (p) => {
     // Leaving while the gate map is still zooming makes Leaflet complain, so let it finish first.
@@ -117,17 +223,88 @@ module.exports = ({ test, ok, until, worker, kept, U }) => {
   test("journal: the picture to share is drawn, and holds no note or place of your own", async (p) => {
     await list(p, "gir"); await row(p, "Leopard").locator("label").click(); await row(p, "Leopard").locator("text=Add details").click(); await p.fill(".entry textarea", "SECRET NOTE"); await p.click("text=Save changes"); await holds(p, 1); await journal(p);
     await p.evaluate(() => { window.drawn = []; const f = CanvasRenderingContext2D.prototype.fillText; CanvasRenderingContext2D.prototype.fillText = function (t, ...a) { window.drawn.push(t); return f.call(this, t, ...a); }; });
-    await p.click(".stamps button"); await p.click("text=Share my trip"); await p.waitForSelector("canvas[data-ready]");
+    await p.click(".stamps button"); await p.click(".visit button:text('Share this trip')"); await p.waitForSelector("canvas[data-ready]");
     const look = await p.evaluate(() => { const c = document.querySelector("canvas"), d = c.getContext("2d").getImageData(0, 0, c.width, c.height).data, seen = new Set(); for (let i = 0; i < d.length; i += 4000) seen.add(`${d[i] >> 5},${d[i + 1] >> 5},${d[i + 2] >> 5}`); return { w: c.width, h: c.height, colours: seen.size, words: window.drawn.join(" ") }; });
     ok(look.w === 1080 && look.h === 1350 && look.colours > 3, JSON.stringify(look)); ok(/Leopard/.test(look.words) && /Leopard seen in Gir/.test(look.words) && /ayaan-wildlife\.vercel\.app/.test(look.words), look.words); ok(!/SECRET/.test(look.words), "the note is in the picture");
     const [d] = await Promise.all([p.waitForEvent("download"), p.click("text=Save the picture")]); ok(d.suggestedFilename() === "wild-india.png", d.suggestedFilename());
+  });
+  /** The day n days ago, as the journal writes it. */
+  const ago = (n) => { const d = new Date(Date.now() - n * 864e5); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
+  /** Puts these sightings in the journal: kind, name, park and day, and anything else. */
+  const put = async (p, ...all) => { await journal(p); await p.evaluate(async (all) => { const db = await new Promise((yes) => { const r = indexedDB.open("wild-journal"); r.onsuccess = () => yes(r.result); }), t = db.transaction("sightings", "readwrite"); all.forEach(([kind, name, park, date, more], i) => t.objectStore("sightings").put({ id: `p${i}`, kind, name, group: "mammal", park, place: null, date, made: 1e12 + i, quick: true, ...more })); await new Promise((yes) => { t.oncomplete = yes; }); db.close(); }, all); };
+  /** Changes the list of kinds on its way to the page. */
+  const kinds = (c, change) => c.route("**/checklist.json", async (r) => { const x = await r.fetch(), j = await x.json(); change(j.kinds); await r.fulfill({ response: x, json: j }); });
+  const names = (p, sel) => p.locator(`${sel} .tick-name b`).allTextContents();
+
+  test("tick list: ticks go to the day you choose, until you close the list", async (p) => {
+    await list(p, "gir"); ok(/^Ticks are for today, \d+ [A-Z][a-z]+\.$/.test(await p.textContent(".tick-day p")), await p.textContent(".tick-day p")); await row(p, "Nilgai").locator("label").click(); await holds(p, 1);
+    await p.click("text=Change the day"); await p.fill("[name=day]", "2999-01-01"); await p.waitForSelector(".tick-day .wrong"); ok(/today/.test(await p.textContent(".tick-day p")), "took a day that has not come"); await p.fill("[name=day]", "2026-02-14"); await until(p, () => /14 February 2026/.test(document.querySelector(".tick-day p").textContent)); ok(!(await p.locator(".tick-day .wrong").count()), "still says it is wrong");
+    await row(p, "Leopard").locator("label").click(); await row(p, "Sambar").locator("label").click(); await holds(p, 3); const days = Object.fromEntries((await stored(p)).map((s) => [s.kind, s.date])); ok(days.leopard === "2026-02-14" && days.sambar === "2026-02-14" && days.nilgai === ago(0), JSON.stringify(days));
+    await row(p, "Sambar").locator("label").click(); await holds(p, 2); await row(p, "Nilgai").locator("label").click(); await said(p, /Seen it again on 14 Feb 2026/); await p.click("text=Add that day"); await holds(p, 3); ok((await stored(p)).some((s) => s.kind === "nilgai" && s.date === "2026-02-14"), "the second nilgai has the wrong day");
+    await p.click("text=All tick lists"); await p.locator(".places a", { hasText: "Gir" }).first().click(); await until(p, () => /for today/.test(document.querySelector(".tick-day p")?.textContent ?? ""));
+  });
+  test("tick list: a wrong tick from another day can be opened and deleted", async (p) => {
+    await put(p, ["leopard", "Leopard", "gir", ago(3)]); await list(p, "gir"); await row(p, "Leopard").locator("label").click(); await said(p, /so the tick stays\. Seen it again today\? Or open it to change or delete it/); ok((await p.locator(".told button").allTextContents()).join() === "Add today,Open it,×", "the wrong buttons");
+    await p.click(".told button:text-is('Open it')"); await p.click("text=Delete this sighting"); await holds(p, 0); ok(!(await row(p, "Leopard").locator("input").isChecked()), "still ticked");
+  });
+  test("tick list: a row shows that a photo, a note or a number was kept", async (p) => {
+    await put(p, ["leopard", "Leopard", "gir", ago(3), { note: "On the wall" }], ["sambar", "Sambar", "gir", ago(3), { count: 7 }], ["nilgai", "Nilgai", "gir", ago(3)]); await list(p, "gir"); await p.waitForSelector(".tick.on");
+    await row(p, "Nilgai").locator("text=Add details").click(); await p.locator(".shot input[type=file]").setInputFiles(require("node:path").join(__dirname, "../../public/photos/ayaan-leopard-s.webp")); await p.waitForSelector(".shot img"); await p.click("text=Save changes"); await shutEntry(p);
+    for (const [n, w] of [["Leopard", "Your note"], ["Sambar", "7 seen"], ["Nilgai", "Your photo"]]) ok((await row(p, n).locator("button").textContent()) === w, `${n}: ${await row(p, n).locator("button").textContent()}`); ok(await row(p, "Nilgai").locator("button img").count(), "no small photo");
+  });
+  test("tick list: a search that finds little in the park looks through every kind", async (p) => {
+    await list(p, "gir"); await p.fill("[name=find]", "red panda"); await p.waitForSelector("#more"); ok((await names(p, ".ticklist"))[0] === "Red Panda", (await names(p, ".ticklist")).join()); ok(!(await p.locator("text=Nothing like that").count()), "says there is nothing");
+    await row(p, "Red Panda").locator("label").click(); await holds(p, 1); await p.fill("[name=find]", ""); await p.waitForSelector("#extra"); await row(p, "Red Panda").locator("label").click(); await holds(p, 0); ok(!(await p.locator("#extra").count()), "cannot be unticked"); await p.fill("[name=find]", "leopard"); await p.waitForTimeout(300); ok((await names(p, ".ticklist"))[0] === "Leopard", "the park's own leopard is not first");
+  });
+  test("tick list: everyday names find the right animal, and the middle of a scientific name finds nothing", async (p) => {
+    await list(p, "all"); const first = async (typed, want) => { await p.fill("[name=find]", typed); await until(p, (w) => new RegExp(w).test(document.querySelector(".ticklist .tick-name b")?.textContent ?? ""), want, 3000).catch(async () => { throw new Error(`"${typed}" finds ${(await names(p, ".ticklist")).slice(0, 4)}`); }); };
+    for (const [typed, want] of [["hanuman langur", "Grey Langur"], ["hanuman langur monkey", "Grey Langur"], ["seven sisters", "Jungle Babbler"], ["crow pheasant", "Greater Coucal"], ["jungle crow", "Large-billed Crow"], ["bat", "Bat|Flying Fox"], ["tiger", "Tiger$"], ["crab", "Crab"], ["Panthera pardus", "^Leopard$"], ["kingfishr", "Kingfisher"]]) await first(typed, want);
+    await p.fill("[name=find]", "bat"); await p.waitForTimeout(400); const bats = await names(p, ".ticklist"); ok(!bats.some((n) => /Frogmouth|Turtle|Terrapin|Cheetah/.test(n)), bats.join()); await p.fill("[name=find]", "crab"); await p.waitForTimeout(400); const crabs = await names(p, ".ticklist"); ok(/Crab( \(|$)/.test(crabs[0]), crabs.slice(0, 4).join());
+  });
+  test("tick list: Hindi names are shown and can be searched", async (p, c) => {
+    await kinds(c, (all) => { all.find((k) => k.id === "leopard").hindi = "tendua"; }); await list(p, "gir"); ok(/Hindi: tendua/.test(await row(p, "Leopard").textContent()), "not shown"); await p.fill("[name=find]", "tendua"); await until(p, () => document.querySelector(".ticklist .tick-name b")?.textContent === "Leopard");
+  });
+  test("journal: a name typed by hand joins the kind that is added to the list later", async (p, c) => {
+    await kinds(c, (all) => { all.push({ id: "test-gecko", name: "Test Gecko (Wall Lizard)", group: "reptile", track: "reptile", also: "Room Gecko, House Lizard" }); });
+    await put(p, [null, "room gecko", "gir", ago(9), { quick: false }], [null, "Wall lizard", "gir", ago(8), { quick: false }], ["test-gecko", "Test Gecko (Wall Lizard)", "gir", ago(7)], [null, "butterfly", "gir", ago(6), { group: "other" }]); await p.reload();
+    await until(p, () => /2 kinds of wildlife in 1 park/.test(document.querySelector("h1").textContent)).catch(async () => { throw new Error(await p.textContent("h1")); }); const life = await p.textContent("[aria-labelledby=life]"); ok(/Seen 3 times/.test(life) && /butterfly/.test(life), life); ok((await stored(p)).some((s) => s.kind === null && s.name === "room gecko"), "what was typed is changed");
+  });
+  test("journal: the next park of a planned trip is waiting among the stamps and the tick lists", async (p) => {
+    await put(p, ["leopard", "Leopard", "gir", ago(9)]); await p.reload(); ok((await p.locator(".stamps .next a").getAttribute("href")) === "/", "no general next park");
+    await p.evaluate(() => localStorage.setItem("wild-india-trip", JSON.stringify({ trip: { stops: [{ slug: "gir" }, { slug: "no-such-park" }, { slug: "velavadar" }] } }))); await p.reload(); await until(p, () => /Velavadar is next on your trip/.test(document.querySelector(".stamps .next")?.textContent ?? ""));
+    await p.click(".stamps .next a"); await p.waitForURL(/park=velavadar/); await p.click("text=All tick lists"); await p.waitForSelector("#planned"); ok((await p.locator("[aria-labelledby=planned] b").allTextContents()).join() === "Gir,Velavadar", "the wrong parks");
+    for (const bad of ["{}", "nonsense", '{"trip":{"stops":5}}', '{"trip":null}']) { await p.evaluate((b) => localStorage.setItem("wild-india-trip", b), bad); await p.reload(); await p.waitForSelector(".places.long li"); ok(!(await p.locator("#planned").count()), `a trip from ${bad}`); }
+  });
+  /** Everything written in the picture since the last look, and its size. */
+  const drawn = async (p) => { await p.waitForTimeout(700); await p.waitForSelector("canvas[data-ready]"); return p.evaluate(() => { const c = document.querySelector(".share canvas"), words = window.drawn.join("|"); window.drawn = []; return { words, size: `${c.width}x${c.height}` }; }); };
+  const spy = (p) => p.addInitScript(() => { window.drawn = []; const f = CanvasRenderingContext2D.prototype.fillText; CanvasRenderingContext2D.prototype.fillText = function (t, ...a) { window.drawn.push(t); return f.call(this, t, ...a); }; });
+  test("journal: a trip can be shared from the diary, in two shapes, and today's date is never in it by itself", async (p) => {
+    await spy(p); await put(p, ["leopard", "Leopard", "gir", ago(1)], ["sambar", "Sambar", "gir", ago(2)], ["bengal-tiger", "Bengal Tiger", "kanha", ago(30)]); await p.reload(); await p.waitForSelector(".diary"); ok((await p.locator(".diary button:text('Share this trip')").count()) === 2, "not one button for each trip"); ok(/Only you can see this/.test(await p.textContent("main")), "no word on who can see it");
+    await p.locator(".diary button:text('Share this trip')").first().click(); let d = await drawn(p); ok(/2 kinds seen in Gir/.test(d.words) && !/20\d\d/.test(d.words) && d.size === "1080x1350", JSON.stringify(d)); ok(/yesterday/.test(await p.textContent(".share")) && /Only you can see this/.test(await p.textContent(".share")), "no reason given");
+    await p.click("text=Show the dates"); d = await drawn(p); ok(/20\d\d/.test(d.words), "no dates when asked for"); await p.click(".share .switch :text('Tall')"); d = await drawn(p); ok(d.size === "1080x1920" && /Leopard/.test(d.words) && /Sambar/.test(d.words), JSON.stringify(d)); await p.click(".share .close");
+    await p.click("text=Share my life list"); d = await drawn(p); ok(!/20\d\d/.test(d.words), "the life list shows yesterday"); await p.click(".share .close"); await p.locator(".diary button:text('Share this trip')").last().click(); d = await drawn(p); ok(/20\d\d/.test(d.words), "an old trip has no date");
+    ok((d.words.match(/Bengal Tiger/g) ?? []).length === 1 && (d.words.match(/20\d\d/g) ?? []).length === 1, `said twice: ${d.words}`);
+  });
+  test("journal: the picture names all four animals of a park with a long name, and asks to check a photo", async (p) => {
+    await spy(p); await put(p, ...[["nicobar-megapode", "Nicobar Megapode"], ["nicobar-pigeon", "Nicobar Pigeon"], ["saltwater-crocodile", "Saltwater Crocodile"], ["leatherback-sea-turtle", "Leatherback Sea Turtle"]].map(([k, n]) => [k, n, "nicobar-sanctuaries", ago(9)])); await p.reload(); await p.locator(".diary .sighting").first().click();
+    await p.locator(".shot input[type=file]").setInputFiles(require("node:path").join(__dirname, "../../public/photos/ayaan-leopard-s.webp")); await p.waitForSelector(".shot img"); await p.click("text=Save changes"); await shutEntry(p); await p.click(".diary button:text('Share this trip')");
+    for (const how of ["plain", "photo"]) { if (how === "photo") { ok(!/number plate/.test(await p.textContent(".share")), "asks before there is a photo"); await p.locator(".pick-photo button").nth(1).click(); ok(/number plate/.test(await p.textContent(".share")), "does not ask"); } for (const shape of ["For a chat", "Tall"]) { await p.click(`.share .switch :text('${shape}')`); const { words } = await drawn(p); if (words) ok(/Megapode/.test(words) && /Pigeon/.test(words) && /Crocodile/.test(words) && /Leatherback/.test(words) && !/more/.test(words), `${how}, ${shape}: ${words}`); } }
+  });
+  test("journal: a long journal has links to its parts and a short first life list", async (p) => {
+    await p.goto(`${U}/journal`); const some = await p.evaluate(async () => (await (await fetch("/checklist.json")).json()).kinds.slice(0, 30).map((k) => [k.id, k.name])); await put(p, ...some.map(([k, n], i) => [k, n, "gir", ago(9 + i)])); await p.reload(); await p.waitForSelector(".jumps"); ok((await p.locator("[aria-labelledby=life] .sightings li").count()) === 12, "not twelve");
+    await p.click("text=Show 18 more"); ok((await p.locator("[aria-labelledby=life] .sightings li").count()) === 30, "not all"); await p.setViewportSize({ width: 390, height: 740 }); for (const at of ["diary", "keep"]) { await p.click(`.jumps a[href='#${at}']`); await p.waitForTimeout(400); const y = await p.evaluate((id) => document.getElementById(id).getBoundingClientRect().top, at); ok(y > 50 && y < 300, `${at} is at ${y}`); }
+    ok(await p.evaluate(() => { const d = document.body.appendChild(document.createElement("p")); d.className = "what"; return getComputedStyle(d).display === "block"; }), "the journal's rules reach the trip page");
+  });
+  test("tick list: on a phone the search box moves up, so the answers fit above the keyboard", async (p, c) => {
+    const phone = await c.browser().newContext({ viewport: { width: 360, height: 640 }, hasTouch: true, isMobile: true }), q = await phone.newPage();
+    try { await list(q, "nalsarovar"); await q.tap("[name=find]"); await q.fill("[name=find]", "duck"); await q.waitForTimeout(500); const b = await q.evaluate(() => { const r = (s) => document.querySelector(s).getBoundingClientRect(); return { box: r("[name=find]").top, first: r(".ticklist li").bottom }; }); ok(b.box >= 56 && b.box < 80 && b.first < 220, JSON.stringify(b)); } finally { await phone.close(); }
   });
   test("journal and tick lists still fit with large text", async (p) => {
     await p.setViewportSize({ width: 320, height: 740 }); const bad = [];
     const look = async (what) => { await p.addStyleTag({ content: "html{font-size:200%!important}" }); await p.waitForTimeout(200); bad.push(...await p.evaluate((what) => [...document.querySelectorAll("main *, dialog[open] *")].filter((e) => !e.closest("svg *, .sr") && e.getBoundingClientRect().width > 1 && e.getBoundingClientRect().right > innerWidth + 1).map((e) => `${what}: ${e.tagName} ${e.getAttribute("class")} "${e.textContent.slice(0, 20)}"`).slice(0, 3), what)); };
     await journal(p); await look("the first visit"); await p.goto(`${U}/privacy`); await look("/privacy"); await p.goto(`${U}/checklist`); await p.waitForSelector(".places.long li"); await look("the park picker");
     await list(p, "gir"); await look("a tick list"); await p.locator(".ticklist label").first().click(); await holds(p, 1); await look("a ticked list"); await journal(p); await look("the journal");
-    await p.click(".stamps button"); await look("a visit"); await p.click("text=Share my trip"); await p.waitForSelector("canvas[data-ready]"); await look("the share window"); await journal(p); await p.locator(".main button").click(); await look("the form"); ok(!bad.length, bad.join("; "));
+    await p.click(".stamps button"); await look("a visit"); await p.click(".visit button:text('Share this trip')"); await p.waitForSelector("canvas[data-ready]"); await look("the share window"); await journal(p); await p.locator(".main button").click(); await look("the form"); ok(!bad.length, bad.join("; "));
   });
   test("journal and tick lists fit a small phone", async (p) => {
     await p.setViewportSize({ width: 360, height: 740 }); const wide = async (what) => { const w = await p.evaluate(() => document.documentElement.scrollWidth); ok(w <= 360, `${what} is ${w} wide`); };

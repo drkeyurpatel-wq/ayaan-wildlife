@@ -18,6 +18,8 @@
   "established": 1985,
   "summary": "Oak and fir forest below Churdhar, at 3,647 m the highest peak in the outer Himalayas of Himachal. There is no jeep safari. Visitors trek up to the Shirgul Maharaj temple near the top, from Nohradhar or from the shorter Sarain side. It is a hard climb, so it suits fit families with older children.",
   "alert": "Treks to Churdhar are banned each winter, from 1 December until about mid-April, because of deep snow. The local administration can take legal action against anyone who goes.",
+  "high_m": 3647,
+  "last_part": "No road goes to the top. The walk is about 18 km each way from Nohradhar, or a steep 8 km each way from Sarain.",
   "forest_types": [
     "montane_temperate",
     "alpine"
@@ -105,6 +107,12 @@
       10
     ],
     "weekly_closure": null,
+    "closed_dates": [
+      [
+        "12-01",
+        "04-13"
+      ]
+    ],
     "sources": [
       "https://www.tribuneindia.com/news/himachal/winter-freeze-shuts-churdhar",
       "https://thenewshimachal.com/2024/12/churdhar-temple-closed-for-winter-administration-warn-against-unauthorized-treks/",

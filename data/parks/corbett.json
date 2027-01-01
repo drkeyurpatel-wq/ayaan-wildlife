@@ -102,10 +102,22 @@
       "sighting_chance": "high"
     },
     {
+      "name": "Tarai Grey Langur",
+      "scientific": "Semnopithecus hector",
+      "iucn": "NT",
+      "sighting_chance": "high"
+    },
+    {
       "name": "Golden Jackal",
       "scientific": "Canis aureus",
       "iucn": "LC",
       "sighting_chance": "medium"
+    },
+    {
+      "name": "Smooth-coated Otter",
+      "scientific": "Lutrogale perspicillata",
+      "iucn": "VU",
+      "sighting_chance": null
     }
   ],
   "reptiles_and_others": [
@@ -157,6 +169,194 @@
       {
         "name": "Brown Fish Owl",
         "scientific": "Ketupa zeylonensis"
+      },
+      {
+        "name": "Rock Pigeon",
+        "scientific": "Columba livia"
+      },
+      {
+        "name": "Cattle Egret",
+        "scientific": "Ardea coromanda"
+      },
+      {
+        "name": "Black Kite",
+        "scientific": "Milvus migrans"
+      },
+      {
+        "name": "Little Cormorant",
+        "scientific": "Microcarbo niger"
+      },
+      {
+        "name": "Purple Sunbird",
+        "scientific": "Cinnyris asiaticus"
+      },
+      {
+        "name": "Large-billed Crow",
+        "scientific": "Corvus macrorhynchos"
+      },
+      {
+        "name": "Red-vented Bulbul",
+        "scientific": "Pycnonotus cafer"
+      },
+      {
+        "name": "Himalayan Bulbul",
+        "scientific": "Pycnonotus leucogenys"
+      },
+      {
+        "name": "Oriental Magpie-Robin",
+        "scientific": "Copsychus saularis"
+      },
+      {
+        "name": "Jungle Babbler",
+        "scientific": "Argya striata"
+      },
+      {
+        "name": "Indian Peafowl",
+        "scientific": "Pavo cristatus"
+      },
+      {
+        "name": "Lineated Barbet",
+        "scientific": "Psilopogon lineatus"
+      },
+      {
+        "name": "Blue-throated Barbet",
+        "scientific": "Psilopogon asiaticus"
+      },
+      {
+        "name": "Pallas's Fish Eagle",
+        "scientific": "Icthyophaga leucoryphus"
+      },
+      {
+        "name": "Common Kingfisher",
+        "scientific": "Alcedo atthis"
+      },
+      {
+        "name": "Rose-ringed Parakeet",
+        "scientific": "Psittacula krameri"
+      },
+      {
+        "name": "Plum-headed Parakeet",
+        "scientific": "Psittacula cyanocephala"
+      },
+      {
+        "name": "Grey-headed Woodpecker",
+        "scientific": "Picus canus"
+      },
+      {
+        "name": "Fulvous-breasted Woodpecker",
+        "scientific": "Dendrocopos macei"
+      },
+      {
+        "name": "Bar-winged Flycatcher-shrike",
+        "scientific": "Hemipus picatus"
+      },
+      {
+        "name": "Indian Grey Hornbill",
+        "scientific": "Ocyceros birostris"
+      },
+      {
+        "name": "Slaty-headed Parakeet",
+        "scientific": "Himalayapsitta himalayana"
+      },
+      {
+        "name": "Brown-headed Barbet",
+        "scientific": "Psilopogon zeylanicus"
+      },
+      {
+        "name": "Coppersmith Barbet",
+        "scientific": "Psilopogon haemacephalus"
+      },
+      {
+        "name": "Greater Yellownape",
+        "scientific": "Chrysophlegma flavinucha"
+      },
+      {
+        "name": "Himalayan Flameback",
+        "scientific": "Dinopium shorii"
+      },
+      {
+        "name": "Stork-billed Kingfisher",
+        "scientific": "Pelargopsis capensis"
+      },
+      {
+        "name": "Pied Kingfisher",
+        "scientific": "Ceryle rudis"
+      },
+      {
+        "name": "Brown Dipper",
+        "scientific": "Cinclus pallasii"
+      },
+      {
+        "name": "Tawny Fish Owl",
+        "scientific": "Ketupa flavipes"
+      },
+      {
+        "name": "White-throated Kingfisher",
+        "scientific": "Halcyon smyrnensis"
+      },
+      {
+        "name": "Asian Green Bee-eater",
+        "scientific": "Merops orientalis"
+      },
+      {
+        "name": "Indian White-eye",
+        "scientific": "Zosterops palpebrosus"
+      },
+      {
+        "name": "Red-breasted Parakeet",
+        "scientific": "Psittacula alexandri"
+      },
+      {
+        "name": "Greater Coucal",
+        "scientific": "Centropus sinensis"
+      },
+      {
+        "name": "Black Francolin",
+        "scientific": "Francolinus francolinus"
+      },
+      {
+        "name": "Red-wattled Lapwing",
+        "scientific": "Vanellus indicus"
+      },
+      {
+        "name": "Black-rumped Flameback",
+        "scientific": "Dinopium benghalense"
+      },
+      {
+        "name": "Chestnut-headed Bee-eater",
+        "scientific": "Merops leschenaulti"
+      },
+      {
+        "name": "Indian Roller",
+        "scientific": "Coracias benghalensis"
+      },
+      {
+        "name": "Common Myna",
+        "scientific": "Acridotheres tristis"
+      },
+      {
+        "name": "Asian Koel",
+        "scientific": "Eudynamys scolopaceus"
+      },
+      {
+        "name": "Spotted Owlet",
+        "scientific": "Athene brama"
+      },
+      {
+        "name": "Spotted Dove",
+        "scientific": "Spilopelia chinensis"
+      },
+      {
+        "name": "Emerald Dove",
+        "scientific": "Chalcophaps indica"
+      },
+      {
+        "name": "Black-hooded Oriole",
+        "scientific": "Oriolus xanthornus"
+      },
+      {
+        "name": "Great Thick-knee",
+        "scientific": "Esacus recurvirostris"
       }
     ],
     "migratory": [
@@ -275,6 +475,20 @@
         ],
         "comes_from": "Southern India / Sri Lanka (comes north to breed)",
         "flyway": "Central Asian Flyway"
+      },
+      {
+        "name": "Himalayan Griffon",
+        "scientific": "Gyps himalayensis",
+        "kind": "winter_visitor",
+        "months_present": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "comes_from": "Himalaya and Tibetan Plateau",
+        "flyway": "Central Asian Flyway"
       }
     ],
     "best_birding_months": [
@@ -286,7 +500,15 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Jim_Corbett_National_Park",
-      "https://datazone.birdlife.org/country/factsheet/india"
+      "https://datazone.birdlife.org/country/factsheet/india",
+      "https://corbett-national-park.com/birding-corbett-national-park.html",
+      "https://avibase.bsc-eoc.org/checklist.jsp?region=INwhuk01",
+      "https://wildlifeofeverywhere.com/explore/place/corbett-tiger-reserve-ind",
+      "http://jimcorbettpark.com/birds_jim_corbett_park.asp",
+      "https://jimsjungleretreat.com/blog/birds-of-jims-jungle-retreat",
+      "https://corbettnationalpark.org/birdwatchers-guide-to-jim-corbett",
+      "https://jimcorbett.org/birds-of-jim-corbett",
+      "https://kaladhungi.in/blogs/corbett-winter-bird-checklist"
     ]
   },
   "season": {
@@ -315,6 +537,7 @@
       5
     ],
     "weekly_closure": null,
+    "closed_dates": [],
     "sources": [
       "https://corbettgov.org/",
       "https://corbettgov.org/pricing.html",

@@ -31,6 +31,12 @@
   ],
   "mammals": [
     {
+      "name": "Kashmir Grey Langur",
+      "scientific": "Semnopithecus ajax",
+      "iucn": "EN",
+      "sighting_chance": null
+    },
+    {
       "name": "Pir Panjal Markhor",
       "scientific": "Capra falconeri",
       "iucn": "NT",
@@ -141,6 +147,7 @@
     ],
     "weekly_closure": null,
     "no_official_closure": true,
+    "closed_dates": [],
     "sources": [
       "https://jkmedia.net/mughal-road-reopens-for-traffic-from-april-23-timings-fixed-from-10-am-to-5-pm/",
       "https://etvbharat.com/en/bharat/kashmir-weather-snowfall-dal-lake-freezes-srinagar-records-4th-lowest-december-temperature-in-history-kupwara-breaks-all-time-record-enn26123001218",
@@ -253,5 +260,6 @@
       "kind": "wildlife_sanctuary",
       "name": "Hirpora Wildlife Sanctuary"
     }
-  ]
+  ],
+  "high_m": 3490
 }
