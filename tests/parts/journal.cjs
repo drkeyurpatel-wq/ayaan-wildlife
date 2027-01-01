@@ -225,7 +225,7 @@ module.exports = ({ test, ok, until, worker, kept, U }) => {
     await p.evaluate(() => { window.drawn = []; const f = CanvasRenderingContext2D.prototype.fillText; CanvasRenderingContext2D.prototype.fillText = function (t, ...a) { window.drawn.push(t); return f.call(this, t, ...a); }; });
     await p.click(".stamps button"); await p.click(".visit button:text('Share this trip')"); await p.waitForSelector("canvas[data-ready]");
     const look = await p.evaluate(() => { const c = document.querySelector("canvas"), d = c.getContext("2d").getImageData(0, 0, c.width, c.height).data, seen = new Set(); for (let i = 0; i < d.length; i += 4000) seen.add(`${d[i] >> 5},${d[i + 1] >> 5},${d[i + 2] >> 5}`); return { w: c.width, h: c.height, colours: seen.size, words: window.drawn.join(" ") }; });
-    ok(look.w === 1080 && look.h === 1350 && look.colours > 3, JSON.stringify(look)); ok(/Leopard/.test(look.words) && /Leopard seen in Gir/.test(look.words) && /ayaan-wildlife\.vercel\.app/.test(look.words), look.words); ok(!/SECRET/.test(look.words), "the note is in the picture");
+    ok(look.w === 1080 && look.h === 1350 && look.colours > 3, JSON.stringify(look)); ok(/Leopard/.test(look.words) && /Leopard seen in Gir/.test(look.words) && /wildindia\.app/.test(look.words), look.words); ok(!/SECRET/.test(look.words), "the note is in the picture");
     const [d] = await Promise.all([p.waitForEvent("download"), p.click("text=Save the picture")]); ok(d.suggestedFilename() === "wild-india.png", d.suggestedFilename());
   });
   /** The day n days ago, as the journal writes it. */

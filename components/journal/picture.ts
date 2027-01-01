@@ -170,6 +170,6 @@ export async function drawPicture(c: HTMLCanvasElement, p: Picture, shape: Shape
   g.fillStyle = colour("--bar"); g.fillRect(0, foot, WIDE, look.foot);
   g.drawImage(await drawing(TRACK_SVG.paw, 24, 96, light), EDGE, mid - 19 * big, 36 * big, 36 * big);
   g.fillStyle = light; g.textAlign = "left"; g.font = font(800, 36 * big); g.fillText("Wild India", EDGE + 50 * big, mid + 12 * big);
-  g.textAlign = "right"; g.font = font(500, 30 * big, false); g.fillText("ayaan-wildlife.vercel.app", WIDE - EDGE, mid + 11 * big);
+  g.textAlign = "right"; g.font = font(500, 30 * big, false); g.fillText("wildindia.app", WIDE - EDGE, mid + 11 * big);
   if (shape === "tall") { g.globalAlpha = 0.16; await trail(g, "paw", foot + 168, 54, light); g.globalAlpha = 1; }
 }

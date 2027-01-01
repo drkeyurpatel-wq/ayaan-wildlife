@@ -60,4 +60,11 @@ module.exports = ({ test, ok, ready, U, RECORDS }) => {
     ok((await first("nalsarovar"))[0]?.includes("Nal Sarovar"), "nalsarovar is not found"); const sher = await first("sher"); ok(sher.length && sher.length < 12 && sher[0].includes("Gir"), `sher finds ${sher.length}: ${sher.slice(0, 4)}`); ok((await first("bagh")).length > 30, "bagh finds no tigers"); ok((await first("fisher")).length > 5, "the middle of a name finds nothing");
     await first("zzzz"); ok(!/filter/.test(await p.textContent(".empty")), "speaks of a filter that is not set"); ok(await p.locator("a[href='#save']").first().isVisible(), "no way to the offline box");
   });
+  test("address: links to the first address lead to the same page on wildindia.app, and no page names the old one", async (p) => {
+    const ask = (path, host) => new Promise((done, fail) => { const at = new URL(U); require("http").get({ hostname: at.hostname, port: at.port, path, headers: { host } }, (r) => { r.resume(); done(r); }).on("error", fail); });
+    const old = await ask("/parks/gir?a=1", "ayaan-wildlife.vercel.app"); ok(old.statusCode === 308 && old.headers.location === "https://wildindia.app/parks/gir?a=1", `${old.statusCode} ${old.headers.location}`);
+    ok((await ask("/parks/gir", "wildindia.app")).statusCode === 200, "the new address is sent away too");
+    for (const u of ["/", "/parks/gir", "/sitemap.xml", "/robots.txt"]) { const t = await (await p.request.get(U + u)).text(); ok(!t.includes("ayaan-wildlife.vercel.app"), `${u} still names the old address`); }
+    await p.goto(`${U}/parks/gir`); ok((await p.getAttribute("link[rel=canonical]", "href")) === "https://wildindia.app/parks/gir", "wrong canonical address");
+  });
 };

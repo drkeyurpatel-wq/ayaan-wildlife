@@ -1,1 +1,1 @@
-export const SITE = "https://ayaan-wildlife.vercel.app";
+export const SITE = "https://wildindia.app";

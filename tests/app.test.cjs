@@ -88,7 +88,7 @@ test("the map opens offline after a first visit to a page without one", async (p
   await p.goto(`${U}/parks/ranthambore`); await worker(p); await p.waitForTimeout(6000); await c.setOffline(true); await p.goto(`${U}/`); await ready(p);
 });
 test("saving goes on when you leave the page, and says so when you return", async (p) => {
-  await p.goto(`${U}/`); await ready(p); await worker(p); await p.click("text=Save all guides"); await p.waitForFunction(() => /Saving/.test(document.querySelector(".offline [role=status]").textContent));
+  await p.goto(`${U}/`); await ready(p); await worker(p); await p.click(".offline button:has-text(\"Save all guides\")"); await p.waitForFunction(() => /Saving/.test(document.querySelector(".offline [role=status]").textContent));
   await p.goto(`${U}/parks/gir`); await until(p, async (total) => { let n = 0; for (const k of await caches.keys()) for (const r of await (await caches.open(k)).keys()) if (r.url.includes("/parks/")) n++; return n >= total; }, COUNT, 40000);
   await p.goto(`${U}/`); await ready(p); await p.waitForFunction((n) => new RegExp(`All ${n} are saved`).test(document.querySelector(".offline").textContent), COUNT);
 });
@@ -96,12 +96,12 @@ test("a full phone is told to free space, not to find better signal", async (p, 
   await p.goto(`${U}/`); await ready(p); await worker(p); await p.waitForTimeout(5500);
   const used = await p.evaluate(async () => (await navigator.storage.estimate()).usage), cdp = await c.newCDPSession(p);
   await cdp.send("Storage.overrideQuotaForOrigin", { origin: new URL(U).origin, quotaSize: used + 1.5e6 });
-  await p.click("text=Save all guides"); await p.waitForFunction(() => /out of space/.test(document.querySelector(".offline [role=status]").textContent), null, { timeout: 40000 });
+  await p.click(".offline button:has-text(\"Save all guides\")"); await p.waitForFunction(() => /out of space/.test(document.querySelector(".offline [role=status]").textContent), null, { timeout: 40000 });
   await cdp.send("Storage.overrideQuotaForOrigin", { origin: new URL(U).origin });
 });
 test("save all: one page that never answers does not block the button", async (p) => middleman(async (S, mode) => {
   await p.goto(`${S}/`); await ready(p); await worker(p); await p.waitForTimeout(1500); mode.only = "/parks/keoladeo"; mode.now = "hang";
-  await p.click("text=Save all guides"); await p.waitForFunction(() => /did not download/.test(document.querySelector(".offline [role=status]").textContent), null, { timeout: 60000 });
+  await p.click(".offline button:has-text(\"Save all guides\")"); await p.waitForFunction(() => /did not download/.test(document.querySelector(".offline [role=status]").textContent), null, { timeout: 60000 });
   ok(/1 did not/.test(await p.locator(".offline [role=status]").textContent()), "wrong count"); ok(await p.locator(".offline .btn").isEnabled(), "button stuck");
 }));
 test("guides saved by an earlier version are carried over", async (p) => {
@@ -349,7 +349,7 @@ test("buttons and links are big enough to tap", async (p) => {
 });
 test("offline: saved guides open styled, by tapping and by address", async (p, c) => {
   await p.goto(`${U}/`); await ready(p); await p.evaluate(() => navigator.serviceWorker.ready); await p.waitForTimeout(500);
-  await p.click("text=Save all guides"); await p.waitForFunction(() => /are saved|did not/.test(document.querySelector(".offline [role=status]").textContent), null, { timeout: 60000 });
+  await p.click(".offline button:has-text(\"Save all guides\")"); await p.waitForFunction(() => /are saved|did not/.test(document.querySelector(".offline [role=status]").textContent), null, { timeout: 60000 });
   ok(/^All/.test(await p.locator(".offline [role=status]").textContent()), await p.locator(".offline [role=status]").textContent());
   const cdp = await c.newCDPSession(p); await cdp.send("Network.clearBrowserCache"); await c.setOffline(true);
   await p.reload(); await ready(p);
