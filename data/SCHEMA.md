@@ -211,3 +211,9 @@ A subspecies counts as its species, except where visitors see two different anim
 Red Fox and Desert Fox. A few kinds stand for a group that visitors know by one name, such as Mudskipper or
 Fan-throated Lizard, and have no scientific name. Dragonfly, Honey Bee and House Bat are such groups: a family cannot tell the species apart. Do
 not do this where the list also has a species from that group.
+
+## Names in Hindi and Gujarati letters: `data/spoken.json`
+
+What people type in the search boxes. `states` by state name, `parks` by slug, `kinds` by the id in `data/wildlife.json`.
+Write only the name, without "राष्ट्रीय उद्यान". Leave out a word that means something else as well: काली is also "black".
+`npm run check-data` says when a name belongs to nothing, or mixes the two scripts.

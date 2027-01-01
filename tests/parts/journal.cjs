@@ -356,7 +356,7 @@ module.exports = ({ test, ok, until, worker, kept, U }) => {
   });
   test("journal: Enter never puts another animal in place of a Hindi word", async (p) => {
     await p.addInitScript(() => localStorage.setItem("wild-journal-park", "gir")); await journal(p); await p.locator(".main button").click(); await p.waitForSelector(".combo-title");
-    for (const [typed, want] of [["બાઘડો", "બાઘડો"], ["வரையாடு", "வரையாடு"], ["🐯", "🐯"], ["साँप", "साँप"], ["चिड़िया", "चिड़िया"], ["मुर्गी", "मुर्गी"], ["વાઘ", "Bengal Tiger"], ["बाघ", "Bengal Tiger"], ["मोर", "Indian Peafowl"], ["मगरमच्छ", "Mugger Crocodile"], ["लंगूर", "Northern Plains Grey Langur"], ["sambhar", "Sambar"]]) {
+    for (const [typed, want] of [["બાઘડો", "બાઘડો"], ["வரையாடு", "வரையாடு"], ["🐯", "🐯"], ["साँप", "साँप"], ["चिड़िया", "चिड़िया"], ["मुर्गी", "मुर्गी"], ["વાઘ", "Bengal Tiger"], ["बाघ", "Bengal Tiger"], ["मोर", "Indian Peafowl"], ["मगरमच्छ", "Mugger Crocodile"], ["लंगूर", "Northern Plains Grey Langur"], ["sambhar", "Sambar"], ["રીંછ", "રીંછ"], ["દીપડો", "Leopard"], ["કાળિયાર", "Blackbuck"]]) {
       await p.fill("[name=kind]", typed); await p.waitForTimeout(60); ok(!/Often seen/.test(await p.textContent(".combo")), `"${typed}" counts as nothing`); await p.press("[name=kind]", "Enter"); await p.waitForTimeout(60);
       const now = await p.inputValue("[name=kind]"); ok(now === want, `"${typed}" became "${now}"`); ok((await p.locator(".what").count()) === (want === typed ? 1 : 0), `"${typed}": the question what it is`);
     }

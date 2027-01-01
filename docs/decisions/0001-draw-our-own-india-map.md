@@ -45,5 +45,5 @@ for a map that is always available.
 
 ## Follow-up
 
-1. [ ] Look again at the gate maps, which still depend on OpenStreetMap's server.
+1. [x] Look again at the gate maps, which still depend on OpenStreetMap's server. See ADR-0002.
 2. [ ] Group pins that overlap once there are more than about 200 parks.

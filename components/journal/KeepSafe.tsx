@@ -54,7 +54,7 @@ export function KeepSafe({ list, tell }: { list: Sighting[]; tell: (t: Told) => 
   return (
     <section className="keep" id="keep">
       {!list.length ? <><h2>Have you kept a journal before?</h2><p>If you saved a backup on another device or browser, you can bring it back here.</p></> : <><h2>Keep it safe</h2>
-      <p>Your journal is only on this device. If the device is lost or the browser is cleared, it goes too. {PRIVATE_WINDOW} A backup is one file with everything in it, photos included.{last && ` You last saved one on ${longDay(last)}.`}</p></>}
+      <p>Your journal is only on this device. If the device is lost or the browser is cleared, it goes too. Another browser on the same phone does not have it, so take a backup with you if you change browsers. {PRIVATE_WINDOW} A backup is one file with everything in it, photos included.{last && ` You last saved one on ${longDay(last)}.`}</p></>}
       <p className="row">
         {list.length > 0 && <button type="button" className="btn quiet" disabled={!!busy} onClick={save}>Save a backup</button>}
         <button type="button" className="btn quiet" disabled={!!busy} onClick={() => pick.current?.click()}>Bring back a backup</button>

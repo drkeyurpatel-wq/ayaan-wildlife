@@ -1,3 +1,4 @@
+import { letters } from "@/lib/spoken";
 import type { Kind } from "@/lib/wildlife-types";
 
 // Finding an animal or a park by typing. Forgiving on purpose: accents, hyphens, "gray" for "grey",
@@ -67,12 +68,12 @@ const FAMILY_WORDS = new Set(FAMILY.flatMap(([, words]) => words.split(" ")).map
 export const isFamily = (typed: string) => FAMILY_WORDS.has(sound(plain(typed)));
 
 /** `name` is the name alone, without what stands in brackets. `text` is every name of its own in one line, and `words` the same in pieces, with the words for its family. */
-export interface Findable { key: string; name: string; text: string; words: string[]; sci: string[]; hindi?: string }
+export interface Findable { key: string; name: string; text: string; words: string[]; sci: string[]; hindi?: string; /** Names in Hindi and Gujarati letters, each in one spelling. */ said?: string[] }
 const bare = (name: string) => plain(name.replace(/\s*\([^)]*\)/g, ""));
 export const findable = (key: string, ...names: (string | undefined)[]): Findable => { const text = plain(names.filter(Boolean).join(" ")); return { key, name: bare(names[0] ?? ""), text, words: text.split(" "), sci: [] }; };
 export function kindFindable(k: Kind): Findable {
   const f = findable(k.id, k.name, ALSO[k.id], k.also, k.hindi), is = `${k.group} ${k.track} ${k.name}`;
-  return { ...f, words: [...f.words, ...FAMILY.flatMap(([family, words]) => (family.test(is) ? words.split(" ") : []))], sci: k.sci ? plain(k.sci).split(" ") : [], hindi: plain(k.hindi ?? "") };
+  return { ...f, words: [...f.words, ...FAMILY.flatMap(([family, words]) => (family.test(is) ? words.split(" ") : []))], sci: k.sci ? plain(k.sci).split(" ") : [], hindi: plain(k.hindi ?? ""), said: k.said?.map(letters) };
 }
 
 /** True when everything that was typed is a whole word of this one. */
@@ -123,8 +124,10 @@ export function find(typed: string, list: Findable[]): string[] {
   const best = (q: string, list: Findable[]) => list.map((f) => ({ f, n: fit(q, f) })).filter((x) => x.n).sort((a, b) => b.n - a.n).map((x) => x.f);
   let hits = hindi ? [] : best(q, list);
   if (!hits.length) hits = best(sound(q), list.map(heard));
+  const told = hindi ? list.filter((f) => f.said?.includes(letters(typed))) : [];
   // A whole word in Hindi letters says exactly what is meant: चीता is a cheetah, and not the start of chital.
   const exact = hindi ? hits.filter((f) => whole(sound(q), f)) : [];
+  if (told.length) return [...new Set([...told, ...exact].map((f) => f.key))];
   if (hits.length) return (exact.length ? exact : hits).map((f) => f.key);
   const words = (hindi ? sound(q) : q).split(" ").filter((w) => w.length > 3), all = hindi ? list.map(heard) : list;
   return words.length ? all.filter((f) => words.every((w) => [...f.words, ...f.sci].some((x) => near(w, x, w.length > 6 ? 2 : 1)))).map((f) => f.key) : [];
